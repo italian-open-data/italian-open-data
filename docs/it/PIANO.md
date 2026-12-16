@@ -91,7 +91,7 @@ italian-open-data/
 ├── scores/latest.json · scores/history.csv        GENERATI
 ├── src/ItalianOpenData.Cli/                       lo strumento `iod` (C#, Native AOT)
 ├── tests/ItalianOpenData.Tests/
-└── .github/workflows/ci.yml · check.yml
+└── .github/workflows/ci.yml · check.yml · site.yml
 ```
 
 I nomi delle cartelle contengono i codici ISTAT (`16-puglia/071-foggia/071020-cerignola`): sono
@@ -240,6 +240,7 @@ paga solo quando cambia il codice: il workflow tiene il binario in cache.
 |---|---|---|
 | `check.yml` | il lunedì alle 03:17 UTC + avvio manuale | `iod run` → commit → pubblica il sito; apre una issue se fallisce |
 | `ci.yml` | a ogni push e pull request | test, compilazione AOT, `iod validate` |
+| `site.yml` | a ogni push su `main` che cambia codice o dati + avvio manuale | `iod site` → pubblica il sito, dai dati già nel repository (nessuna richiesta ai siti dei comuni) |
 
 Cortesia verso i server della PA: `User-Agent` che nomina il progetto e il link al repository;
 rispetto di `robots.txt`; al massimo **una richiesta ogni 2 secondi per sito**, al massimo 3 siti

@@ -1,0 +1,65 @@
+# Rebuilds and publishes the statistics site when code or data change on main, from what is already
+# in the repository: no request to municipal websites (that is the weekly check's job).
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/**"
+      - "catalog/**"
+      - "territories/**"
+      - "survey/**"
+      - "discoveries/**"
+      - "scores/**"
+      - "state/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Restore the iod binary
+        id: binary
+        uses: actions/cache@v6
+        with:
+          path: out/iod
+          key: iod-${{ runner.os }}-${{ hashFiles('src/**', 'global.json', 'Directory.Build.props') }}
+
+      - if: steps.binary.outputs.cache-hit != 'true'
+        uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: global.json
+
+      - if: steps.binary.outputs.cache-hit != 'true'
+        name: Build the iod binary (Native AOT)
+        run: dotnet publish src/ItalianOpenData.Cli -c Release -r linux-x64 -o out
+
+      - name: Build the site
+        run: ./out/iod site
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

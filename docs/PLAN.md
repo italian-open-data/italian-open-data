@@ -89,7 +89,7 @@ italian-open-data/
 ├── scores/latest.json · scores/history.csv        GENERATED
 ├── src/ItalianOpenData.Cli/                       the `iod` tool (C#, Native AOT)
 ├── tests/ItalianOpenData.Tests/
-└── .github/workflows/ci.yml · check.yml
+└── .github/workflows/ci.yml · check.yml · site.yml
 ```
 
 Folder names carry the ISTAT codes (`16-puglia/071-foggia/071020-cerignola`), so they stay
@@ -233,6 +233,7 @@ changes: the workflow caches the binary.
 |---|---|---|
 | `check.yml` | Mondays 03:17 UTC + manual start | `iod run` → commit → publish the site; opens an issue if it fails |
 | `ci.yml` | every push and pull request | tests, AOT build, `iod validate` |
+| `site.yml` | every push to `main` that changes code or data + manual start | `iod site` → publish the site, from the data already in the repository (no request to municipal websites) |
 
 Politeness towards public servers: a `User-Agent` naming the project and linking the repository;
 `robots.txt` respected; at most **one request every 2 seconds per host**, at most 3 hosts in
