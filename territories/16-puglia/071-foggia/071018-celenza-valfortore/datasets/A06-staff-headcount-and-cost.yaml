@@ -13,6 +13,8 @@ editions:
     distributions:
       - url: https://trasparenza.parsec326.it/repo/docs/C429/35/3193421_DelGC_2024_52_v3modifica_sez._3_000006085.pdf
         declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C429/35/3003575_DelGC_2024_10_v2_000005435.pdf
+        declared_format: PDF
   - period: "2023"
     distributions:
       - url: https://trasparenza.parsec326.it/repo/docs/C429/35/2792948_DelGC_2023_68_v2_000004565.pdf
@@ -21,10 +23,8 @@ editions:
         declared_format: PDF
       - url: https://trasparenza.parsec326.it/repo/docs/C429/35/2758338_DelGC_2023_32_v2_000004337.pdf
         declared_format: PDF
-  - period: "2021"
+  - period: "2022"
     distributions:
-      - url: https://trasparenza.parsec326.it/repo/docs/C429/35/3003575_DelGC_2024_10_v2_000005435.pdf
-        declared_format: PDF
       - url: https://trasparenza.parsec326.it/repo/docs/C429/35/2151958_000003231_DELIBERA_ADOZIONE_PIAO.pdf
         declared_format: PDF
 other_sources: []

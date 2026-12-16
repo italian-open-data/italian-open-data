@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T17:50:07+00:00",
+  "updated_at": "2026-12-16T21:21:36+00:00",
   "source": "IndicePA (AgID), dataset \u0022Enti\u0022, CC BY 4.0",
   "platforms_version": "0.3",
   "municipalities": [
@@ -381,7 +381,7 @@
       "istat_code": "071024",
       "name": "Foggia",
       "ipa_code": "c_d643",
-      "surveyed_at": "2026-12-16T17:07:39+00:00",
+      "surveyed_at": "2026-12-16T21:21:21+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.foggia.it",
       "website": "https://www.comune.foggia.it/it/privacy",
@@ -391,7 +391,7 @@
       "transparency_url": "https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
       "transparency_http_status": 200,
       "transparency_platform": "apkappa-hypersic",
-      "adapter": "planned"
+      "adapter": "available"
     },
     {
       "istat_code": "071025",
@@ -460,7 +460,7 @@
       "istat_code": "071029",
       "name": "Manfredonia",
       "ipa_code": "c_e885",
-      "surveyed_at": "2026-12-16T17:07:52+00:00",
+      "surveyed_at": "2026-12-16T21:21:26+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.manfredonia.fg.it",
       "website": "https://www.comune.manfredonia.fg.it/",
@@ -470,7 +470,7 @@
       "transparency_url": "https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
       "transparency_http_status": 200,
       "transparency_platform": "apkappa-hypersic",
-      "adapter": "planned"
+      "adapter": "available"
     },
     {
       "istat_code": "071031",
@@ -874,7 +874,7 @@
       "istat_code": "071058",
       "name": "Troia",
       "ipa_code": "c_l447",
-      "surveyed_at": "2026-12-16T17:08:52+00:00",
+      "surveyed_at": "2026-12-16T21:21:32+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.troia.fg.it",
       "website": "https://www.comune.troia.fg.it/it",
@@ -884,13 +884,13 @@
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativa.aspx",
       "transparency_http_status": 200,
       "transparency_platform": "apkappa-hypersic",
-      "adapter": "planned"
+      "adapter": "available"
     },
     {
       "istat_code": "071059",
       "name": "Vico del Gargano",
       "ipa_code": "c_l842",
-      "surveyed_at": "2026-12-16T17:08:54+00:00",
+      "surveyed_at": "2026-12-16T21:21:37+00:00",
       "result": "known_platform",
       "website_listed": "https://www.comune.vicodelgargano.fg.it/wordpress/",
       "website": "https://www.comune.vicodelgargano.fg.it/it",
@@ -900,7 +900,7 @@
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativa.aspx",
       "transparency_http_status": 200,
       "transparency_platform": "apkappa-hypersic",
-      "adapter": "planned"
+      "adapter": "available"
     },
     {
       "istat_code": "071060",

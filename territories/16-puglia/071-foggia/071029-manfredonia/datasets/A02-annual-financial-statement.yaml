@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Manfredonia"
+landing_page: https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=111
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/getfile.aspx?ref=2438
+        declared_format: null
+      - url: https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/getfile.aspx?ref=2439
+        declared_format: PDF
+      - url: https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/getfile.aspx?ref=2436
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 1 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

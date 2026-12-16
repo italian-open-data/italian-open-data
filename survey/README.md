@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-16 17:50 UTC · 61 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-16 21:21 UTC · 61 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -22,7 +22,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 |---|---:|---|
 | Halley Informatica (`halley`) | 34 | planned |
 | Parsec 3.26 (`parsec326`) | 16 | available |
-| APKAPPA Hypersic (`apkappa-hypersic`) | 4 | planned |
+| APKAPPA Hypersic (`apkappa-hypersic`) | 4 | available |
 | Siscom (`siscom`) | 2 | planned |
 | *not recognised* | 1 | – |
 | DG eGov PA (`dg-egov`) | 1 | none |
@@ -106,12 +106,12 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 071021 | Chieuti | [www.comune.chieuti.fg.it](https://www.comune.chieuti.fg.it/) | halley | halley | planned |
 | 071022 | Deliceto | [comune.deliceto.fg.it](https://comune.deliceto.fg.it/) | wordpress-agid | traspare | none |
 | 071023 | Faeto | [comune.faeto.fg.it](https://comune.faeto.fg.it/) | – | parsec326 | available |
-| 071024 | Foggia | [www.comune.foggia.it](https://www.comune.foggia.it/it/privacy) | municipium | apkappa-hypersic | planned |
+| 071024 | Foggia | [www.comune.foggia.it](https://www.comune.foggia.it/it/privacy) | municipium | apkappa-hypersic | available |
 | 071025 | Ischitella | [www.comune.ischitella.fg.it](https://www.comune.ischitella.fg.it/) | halley | halley | planned |
 | 071026 | Isole Tremiti | [www.comune.isoletremiti.fg.it](https://www.comune.isoletremiti.fg.it/) | halley | halley | planned |
 | 071027 | Lesina | [comune.lesina.fg.it](https://comune.lesina.fg.it/) | wordpress | halley | planned |
 | 071028 | Lucera | [www.comune.lucera.fg.it](https://www.comune.lucera.fg.it/) | halley | halley | planned |
-| 071029 | Manfredonia | [www.comune.manfredonia.fg.it](https://www.comune.manfredonia.fg.it/) | – | apkappa-hypersic | planned |
+| 071029 | Manfredonia | [www.comune.manfredonia.fg.it](https://www.comune.manfredonia.fg.it/) | – | apkappa-hypersic | available |
 | 071031 | Mattinata | [www.comune.mattinata.fg.it](https://www.comune.mattinata.fg.it/) | halley | halley | planned |
 | 071032 | Monteleone di Puglia | [www.comune.monteleonedipuglia.fg.it](https://www.comune.monteleonedipuglia.fg.it/) | halley | halley | planned |
 | 071033 | Monte Sant'Angelo | [www.montesantangelo.it](https://www.montesantangelo.it/it) | municipium | maggioli-jcitygov | planned |
@@ -137,8 +137,8 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 071054 | Stornara | [www.comune.stornara.fg.it](https://www.comune.stornara.fg.it/it) | municipium | maggioli-sipal | planned |
 | 071055 | Stornarella | [comune.stornarella.fg.it](https://comune.stornarella.fg.it/) | wordpress-agid | halley | planned |
 | 071056 | Torremaggiore | [www.comune.torremaggiore.fg.it](https://www.comune.torremaggiore.fg.it/it) | municipium | dg-egov | none |
-| 071058 | Troia | [www.comune.troia.fg.it](https://www.comune.troia.fg.it/it) | municipium | apkappa-hypersic | planned |
-| 071059 | Vico del Gargano | [www.comune.vicodelgargano.fg.it](https://www.comune.vicodelgargano.fg.it/it) | municipium | apkappa-hypersic | planned |
+| 071058 | Troia | [www.comune.troia.fg.it](https://www.comune.troia.fg.it/it) | municipium | apkappa-hypersic | available |
+| 071059 | Vico del Gargano | [www.comune.vicodelgargano.fg.it](https://www.comune.vicodelgargano.fg.it/it) | municipium | apkappa-hypersic | available |
 | 071060 | Vieste | [www.comune.vieste.fg.it](https://www.comune.vieste.fg.it/) | halley | halley | planned |
 | 071061 | Volturara Appula | [www.comune.volturaraappula.fg.it](https://www.comune.volturaraappula.fg.it/) | wordpress-agid | parsec326 | available |
 | 071062 | Volturino | [www.comune.volturino.fg.it](https://www.comune.volturino.fg.it/) | halley | halley | planned |

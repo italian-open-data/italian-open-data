@@ -23,6 +23,8 @@ editions:
     distributions:
       - url: https://trasparenza.parsec326.it/repo/docs/M266/86/3106100_PIAO_2024-2026_PDF_000035450.pdf
         declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/M266/86/2082461_000025564_PIAO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover

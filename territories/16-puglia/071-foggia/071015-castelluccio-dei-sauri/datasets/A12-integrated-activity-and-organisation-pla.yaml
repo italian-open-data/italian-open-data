@@ -25,14 +25,8 @@ editions:
         declared_format: PDF
       - url: https://trasparenza.parsec326.it/repo/docs/C198/86/3564943_CSS_PIAO_2025(5)_000014915.pdf
         declared_format: PDF
-  - period: "2024"
-    distributions:
-      - url: https://trasparenza.parsec326.it/repo/docs/C198/86/3299100_DelGC_2024_72_v3_-_modifica_Piao_000013758.pdf
-        declared_format: PDF
-      - url: https://trasparenza.parsec326.it/repo/docs/C198/86/3299101_allegato_modifica_piao_000013759.pdf
-        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-16
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'APPROVAZIONE POLA'. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'APPROVAZIONE POLA'. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

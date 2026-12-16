@@ -9,7 +9,7 @@ landing_page: https://trasparenza.parsec326.it/it/web/carapelle/tassi-di-assenza
 license: null
 documented: false
 editions:
-  - period: "2013-Q4"
+  - period: "2024-Q4"
     distributions:
       - url: https://trasparenza.parsec326.it/repo/docs/B724/37/3436971_Statistiche_giorni_lavorativi_pres_assenza_2024_000011833.pdf
         declared_format: PDF

@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Manfredonia"
+landing_page: https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=137
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/getfile.aspx?ref=2776
+        declared_format: null
+      - url: https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/getfile.aspx?ref=2775
+        declared_format: null
+      - url: https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/getfile.aspx?ref=2774
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/getfile.aspx?ref=1513
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/getfile.aspx?ref=1516
+        declared_format: null
+      - url: https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/getfile.aspx?ref=1515
+        declared_format: null
+      - url: https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/getfile.aspx?ref=1514
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

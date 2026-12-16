@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Vico del Gargano"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=122
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=2532
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=2533
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=2534
+        declared_format: null
+  - period: "2026-Q2"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=2297
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=2298
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=2292
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=2111
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=2112
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=2115
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

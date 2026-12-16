@@ -6,9 +6,9 @@ ISTAT 071034 · Province of Foggia · Puglia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 57.8 | 90.9 % | 36.7 % | 54 / 55 |
+| 56.7 | 91.7 % | 40 % | 57 / 58 |
 
-Method v0.1 · reference date 2026-12-16 · links checked 2026-12-16 19:33 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.1 · reference date 2026-12-16 · links checked 2026-12-16 21:02 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -43,6 +43,12 @@ Method v0.1 · reference date 2026-12-16 · links checked 2026-12-16 19:33 UTC �
 **A04 · Payment timeliness indicator** — score 40, medium priority
 - Also publish it in a machine-readable format (CSV).
 - Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A08 · Real estate and asset management** — score 43.3, medium priority
+- Also publish it in a machine-readable format (CSV or GEOJSON).
+- Publish the 2025 edition (due since 2026-03).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
@@ -89,7 +95,7 @@ Method v0.1 · reference date 2026-12-16 · links checked 2026-12-16 19:33 UTC �
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2026 | 2025 | PDF-TEXT | 3 / 3 | 71.7 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2026-Q3 | 2026-Q3 | PDF-TEXT | 3 / 3 | 75 |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2023 | 2025 | PDF-TEXT | 3 / 3 | 43.3 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2027 | 2026 | PDF-TEXT | 8 / 9 | 71.7 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
@@ -115,5 +121,5 @@ Method v0.1 · reference date 2026-12-16 · links checked 2026-12-16 19:33 UTC �
 
 ## Not researched yet
 
-19 datasets still have to be researched: A08, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+18 datasets still have to be researched: B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Vico del Gargano"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=2557
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=2558
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=2559
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=2560
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=1330
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=2561
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=2562
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/getfile.aspx?ref=843
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

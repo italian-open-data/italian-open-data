@@ -6,9 +6,9 @@ ISTAT 071017 · Province of Foggia · Puglia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 53.7 | 91.7 % | 40 % | 51 / 52 |
+| 53.9 | 91.7 % | 40 % | 50 / 51 |
 
-Method v0.1 · reference date 2026-12-16 · links checked 2026-12-16 19:33 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.1 · reference date 2026-12-16 · links checked 2026-12-16 21:02 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -57,7 +57,7 @@ Method v0.1 · reference date 2026-12-16 · links checked 2026-12-16 19:33 UTC �
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A06 · Staff headcount and cost** — score 55.3, medium priority
+**A06 · Staff headcount and cost** — score 58.7, medium priority
 - Also publish it in a machine-readable format (CSV).
 - Publish the 2025 edition (due since 2026-07).
 - Declare an explicit open license (e.g. CC BY 4.0).
@@ -96,7 +96,7 @@ Method v0.1 · reference date 2026-12-16 · links checked 2026-12-16 19:33 UTC �
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2024-Q3 | 2026-Q3 | PDF-TEXT | 5 / 5 | 40 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2024-Q3 | 2026-Q3 | PDF-TEXT | 3 / 3 | 40 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2024 | 2025 | PDF-TEXT | 6 / 6 | 55.3 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2024 | 2025 | PDF-TEXT | 5 / 5 | 58.7 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2021-Q4 | 2026-Q3 | PDF-TEXT | 2 / 2 | 40 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2023 | 2025 | PDF-TEXT | 3 / 3 | 43.3 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2026 | 2026 | PDF-TEXT | 4 / 5 | 71.7 |

@@ -13,9 +13,13 @@ editions:
     distributions:
       - url: https://trasparenza.parsec326.it/repo/docs/M266/59/3879248_Stampa_bilancio_di_previsione_2026_000048246.pdf
         declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/M266/59/3879255_DUP_semplificato_2026-2028_000048249.pdf
+        declared_format: PDF
   - period: "2025"
     distributions:
       - url: https://trasparenza.parsec326.it/repo/docs/M266/59/3522324_Stampa_bilancio_di_previsione_2025_000047333.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/M266/59/3513587_DUP_semplificato_2025-2027_000047322.pdf
         declared_format: PDF
   - period: "2024"
     distributions:

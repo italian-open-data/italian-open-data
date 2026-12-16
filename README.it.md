@@ -26,28 +26,31 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 
 | | |
 |---|---:|
-| Comuni indicizzati | **16** |
-| Dataset censiti | **194** su 480 (40,4 %) |
-| Pubblicati · Mancanti · Non applicabili | 133 · 59 · 2 |
-| Link controllati | 579, funzionanti **99,7 %** |
+| Comuni indicizzati | **19** |
+| Dataset censiti | **228** su 570 (40 %) |
+| Pubblicati · Mancanti · Non applicabili | 165 · 61 · 2 |
+| Link controllati | 749, funzionanti **99,7 %** |
 | File leggibili da una macchina | **0,9 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
 
 | Comune | Indice di pubblicazione | Indice di copertura | Censimento |
 |---|---:|---:|---:|
 | Casalvecchio di Puglia | 66,5 | 100 | 36,7 % |
+| Manfredonia | 63,6 | 100 | 36,7 % |
+| Troia | 62,6 | 100 | 36,7 % |
 | Foggia | 61,5 | 75 | 66,7 % |
+| Vico del Gargano | 58 | 83,3 | 40 % |
 | Orsara di Puglia | 57,9 | 90,9 | 36,7 % |
-| Motta Montecorvino | 57,8 | 90,9 | 36,7 % |
 | Biccari | 57,5 | 91,7 | 40 % |
-| Castelnuovo della Daunia | 53,7 | 91,7 | 40 % |
+| Motta Montecorvino | 56,7 | 91,7 | 40 % |
+| Castelnuovo della Daunia | 53,9 | 91,7 | 40 % |
 | Ordona | 47,9 | 63,6 | 36,7 % |
 | Pietramontecorvino | 47,3 | 75 | 40 % |
 | Faeto | 44,8 | 63,6 | 36,7 % |
-| Castelluccio dei Sauri | 44,3 | 54,5 | 36,7 % |
+| Castelluccio dei Sauri | 44,2 | 54,5 | 36,7 % |
 | Carapelle | 41,1 | 70 | 33,3 % |
 | Celle di San Vito | 36,6 | 54,5 | 36,7 % |
 | Cerignola | 33,8 | 37,5 | 26,7 % |
-| Celenza Valfortore | 33,3 | 54,5 | 36,7 % |
+| Celenza Valfortore | 32,9 | 50 | 33,3 % |
 | Volturara Appula | 32,7 | 45,5 | 36,7 % |
 | Stornara | 22,7 | 47,4 | 70 % |
 

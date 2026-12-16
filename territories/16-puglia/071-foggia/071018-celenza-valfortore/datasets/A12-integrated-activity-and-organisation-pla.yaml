@@ -9,17 +9,13 @@ landing_page: https://trasparenza.parsec326.it/it/web/celenza-valfortore/piano-t
 license: null
 documented: false
 editions:
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C429/42/3003577_DelGC_2024_10_v2_000005437.pdf
+        declared_format: PDF
   - period: "2023"
     distributions:
       - url: https://trasparenza.parsec326.it/repo/docs/C429/42/2772484_PIAO_2023_CELENZA_000004407.pdf
-        declared_format: PDF
-  - period: "2021"
-    distributions:
-      - url: https://trasparenza.parsec326.it/repo/docs/C429/86/2151974_000003235_DELIBERA_ADOZIONE_PIAO.pdf
-        declared_format: PDF
-      - url: https://trasparenza.parsec326.it/repo/docs/C429/42/3003577_DelGC_2024_10_v2_000005437.pdf
-        declared_format: PDF
-      - url: https://trasparenza.parsec326.it/repo/docs/C429/42/2151963_000003233_DELIBERA_ADOZIONE_PIAO.pdf
         declared_format: PDF
 other_sources: []
 curation:

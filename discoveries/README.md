@@ -2,7 +2,7 @@
 
 # Discoveries
 
-Updated 2026-12-16 18:47 UTC · 13 municipalities · sections map v0.1
+Updated 2026-12-16 20:45 UTC · 17 municipalities · sections map v0.1
 
 What the platform adapters found, without any human help, in each municipality's *Amministrazione trasparente*. These are **proposals**: a person checks them before they become records.
 
@@ -11,20 +11,24 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Municipality | A01 | A02 | A03 | A04 | A05 | A06 | A07 | A08 | A09 | A10 | A11 | A12 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Biccari | **2026** PDF | **2025** PDF | **2026-Q2** PDF | **2026-Q2** PDF | ∅ | **2026** PDF | **2025*** PDF | **2018** PDF | **2026** PDF | **current** PDF | **current** PDF+RAR | **2026** PDF |
-| Carapelle | **2026** PDF | **2025** PDF | **2026*** | **2026-Q1** | (no period) | **2024** PDF | **2013*** PDF | **2010** XLSX | ∅ | ∅ | ∅ | **2026** PDF |
+| Carapelle | **2026** PDF | **2025** PDF | **2026*** | **2026-Q1** | (no period) | **2024** PDF | **2024*** PDF | **2010** XLSX | ∅ | ∅ | ∅ | **2026** PDF |
 | Casalvecchio di Puglia | **2026** PDF | **2025** PDF | **2024-Q1** PDF | **2026-Q3** PDF | (no period) | **2026** PDF | **2026*** PDF | **2026** PDF | **2026** PDF | **current** PDF | **current** PDF | **2026** PDF |
 | Castelluccio Dei Sauri | **2026** PDF+XLSX | **2025** PDF | **2026-Q3** PDF | **2026-Q3** PDF | ∅ | **2026** PDF | ∅ | ∅ | **2025** | ∅ | ∅ | **2026** PDF |
 | Castelnuovo della Daunia | **2026** PDF+XLSX | **2025** PDF+XLSX | **2024-Q2** PDF | **2024-Q3** PDF | ∅ | **2024** PDF | **2021*** PDF | **2023** PDF | **2026** PDF | **current** JPG+PDF | **current** PDF | **2025** PDF |
-| Celenza Valfortore | **2026** PDF | **2024** PDF | ∅ | **2025*** | ∅ | **2024** PDF | ∅ | **2008** PDF | **2027** PDF | ∅ | ∅ | **2025** |
+| Celenza Valfortore | **2026** PDF | **2024** PDF | ∅ | **2025*** | ∅ | **2024** PDF | ∅ | (no period) | **2027** PDF | ∅ | ∅ | **2025** |
 | Celle di San Vito | **2026** PDF | **2025** PDF | ∅ | **2024*** PDF | ∅ | **2026** PDF+XLSX | ∅ | ∅ | **2025** PDF | ∅ | **current** | **2026** PDF+XLSX |
 | Faeto | **2026** PDF+XLSX | **2025** PDF+XLSX | **2026-Q3** PDF | **2026-Q3** PDF | (no period) | **2024** PDF | **2025*** PDF | ∅ | ∅ | ∅ | ∅ | **2022** PDF |
-| Motta Montecorvino | **2026** PDF+XLSX | **2025** PDF+XLSX | **2026*** PDF | **2025*** PDF | ∅ | **2026** PDF | **2026-Q3** PDF | (no period) | **2027** PDF | **current** PDF+RAR | **current** PDF | **2026** PDF |
+| Foggia | **2026** 2026 | **2025** | **2026*** | **2026*** 2026 | **2026** | **2025** | **2026*** | **2025** | **2026** | **current** PDF | **current** | ≠ |
+| Manfredonia | **2026** P7M+PDF | **2024** P7M+PDF+ZIP | **2026-Q2** | **2026*** | (no period) | **2026** | **2025*** | **2024** | **2026** | **current** | **current** | **2026** |
+| Motta Montecorvino | **2026** PDF+XLSX | **2025** PDF+XLSX | **2026*** PDF | **2025*** PDF | ∅ | **2026** PDF | **2026-Q3** PDF | **2023** PDF | **2027** PDF | **current** PDF+RAR | **current** PDF | **2026** PDF |
 | Orsara di Puglia | **2026** PDF+XLSX | **2025** PDF+XLSX | **2026-Q2** CSV | **2026-Q2** PDF | ∅ | **2024** PDF+XLSX | **2025-Q4** PDF | (no period) | **2024** PDF | **current** JPG+PDF | **current** PDF | **2023** PDF |
 | Pietramontecorvino | **2027** PDF | **2025** PDF | **2022-Q4** PDF | **2026-Q1** PDF | ∅ | **2025** PDF | ∅ | **2023** XLS | **2026** PDF | **current** JPG+PDF+TIF | ∅ | **2026** PDF |
+| Troia | **2026** | **2025** | **2025*** | **2026*** | **2025** PDF | **2025** | **2026*** | (no period) | **2022** | **current** | **current** | **2026** 2026 |
+| Vico del Gargano | **2027** | **2025** | **2026-Q3** | **2026-Q3** 2026 | **2025** PDF | **2025** | **2026-Q3** | ∅ | ∅ | **current** 2018 | **current** | **2026** 2026 |
 | Volturara Appula | **2026** XLSX | **2025** XLSX | **2026-Q1** PDF | **2026-Q1** PDF | ∅ | ∅ | ∅ | ∅ | ∅ | **current** JPEG+PDF | ∅ | ≠ |
 | Ordona | **2026** PDF | **2025** PDF | ∅ | **2026-Q3** PDF | (no period) | **2025** PDF | ∅ | ∅ | **2026** PDF | ∅ | **current** P7M | **2026** PDF |
 
-Found: **116** of 156 dataset searches.
+Found: **161** of 204 dataset searches.
 
 Datasets: A01 Bilancio di previsione · A02 Rendiconto di gestione (bilancio consuntivo) · A03 Dati sui pagamenti · A04 Indicatore di tempestività dei pagamenti · A05 Sovvenzioni, contributi, sussidi e vantaggi economici · A06 Dotazione organica e costo del personale · A07 Tassi di assenza del personale · A08 Beni immobili e gestione del patrimonio · A09 Opere pubbliche (programma triennale) · A10 Pianificazione e governo del territorio · A11 Informazioni ambientali · A12 Piano integrato di attività e organizzazione (PIAO)
 
@@ -65,7 +69,6 @@ Platform `parsec326` · [Amministrazione trasparente](https://www.comune.biccari
   - 2026: ADOZIONE PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI - TRIENNIO 2026 – 2028 — 21 files (PDF)
   - 2025: PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI - TRIENNIO 2025 – 2027 — 20 files (PDF)
   - 2024: PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI - TRIENNIO 2024 – 2026 — 7 files (PDF)
-  - without a period in the title: Avviso efficientamento energetico · Avviso infrastrutture sociali
 - **A10** Pianificazione e governo del territorio ([section](https://www.comune.biccari.fg.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio))
   - current: PIANO ELIMINAZIONE BARRIERE ARCHITETTONICHE 2023-2033 · Trasparenza dell'attività di pianificazione e governo del territorio — 12 files (PDF)
 - **A11** Informazioni ambientali ([section](https://www.comune.biccari.fg.it/amministrazione-trasparente/informazioni-ambientali))
@@ -91,6 +94,7 @@ Platform `parsec326` · [Amministrazione trasparente](https://trasparenza.parsec
   - 2026 (whole year): FLUSSI DI CASSA ANNO 2026 · DATI SUI PAGAMENTI ANNO 2026 — 0 files
   - 2025 (whole year): DATI SUI PAGAMENTI ANNO 2025 — 0 files
   - 2024 (whole year): DATI SUI PAGAMENTI - 2024 — 0 files
+  - without a period in the title: Dati sui pagamenti
 - **A04** Indicatore di tempestività dei pagamenti ([section](https://trasparenza.parsec326.it/it/web/carapelle/indicatore-di-tempestivita-dei-pagamenti))
   - 2026-Q1: Indicatore di tempestività di pagamenti anno 2026 — 0 files
   - 2025-Q4: Indicatore di tempestività dei pagamenti-IV trimestre 2025 — 1 files (PDF)
@@ -102,7 +106,7 @@ Platform `parsec326` · [Amministrazione trasparente](https://trasparenza.parsec
   - 2023: CONTO ANNUALE DEL PERSONALE ANNO 2023 · Piano triennale del fabbisogno del personale — 2 files (PDF)
   - 2022: CONTO ANNUALE DEL PERSONALE ANNO 2022 · Piano triennale del fabbisogno del personale — 2 files (PDF)
 - **A07** Tassi di assenza del personale ([section](https://trasparenza.parsec326.it/it/web/carapelle/tassi-di-assenza))
-  - 2013 (whole year): Tassi di assenza — 1 files (PDF)
+  - 2024 (whole year): Tassi di assenza — 1 files (PDF)
 - **A08** Beni immobili e gestione del patrimonio ([section](https://trasparenza.parsec326.it/it/web/carapelle/patrimonio-immobiliare))
   - 2010: BENI CONFISCATI ALLA CRIMINALITA' ORGANIZZATA — 1 files (XLSX)
   - without a period in the title: AVVISO PUBBLICO PER LA CONCESSIONE DI CONTRIBUTI AD ASSOCIAZIONI DI PROMOZIONE SOCIALE, ORGANIZZAZIONI DI VOLONTARIATO, ENTI DEL TERZO SETTORE ED ALTRI ENTI PUBBLICI O PRIVATI PER LA REALIZZAZIONE DI ATTIVITA', PROGETTI E INTERVENTI A FAVORE DI PERSONE CON DISABILITA’ . · Beni confiscati acquisiti al patrimonio immobiliare indisponibile
@@ -183,20 +187,20 @@ Platform `parsec326` · [Amministrazione trasparente](https://www.comune.castell
 - **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.castellucciodeisauri.fg.it/amministrazione-trasparente/pagamenti-dellamministrazione/indicatore-di-tempestivita-dei-pagamenti))
   - 2026-Q3: Indicatore di tempestivita' dei pagamenti - terzo trimestre 2026 — 1 files (PDF)
   - 2026-Q2: Indicatore_di_ tempestivita dei pagamenti II_TRIM_2026 — 1 files (PDF)
-  - 2026-Q1: Indicatore_di_ tempestività dei pagamenti I_TRIM_2026 — 1 files (PDF)
+  - 2026 (whole year): TEMEPETIVITà DEI PAGAMENTI DELLE PUBBLICHE AMMINISTRAZIONI. ADOZIONE MISURE ORGANIZZATIVE (ART. 9, D.L. N. 78/2009) — 1 files (PDF)
 - **A06** Dotazione organica e costo del personale ([section](https://www.comune.castellucciodeisauri.fg.it/amministrazione-trasparente/personale/dotazione-organica))
   - 2026: PIAO 2026-2028 — 1 files (PDF)
   - 2025: APPROVAZIONE PIAO 2025/2027. PIANO INTEGRATO E ORGANIZZAZIONE 2025/2027, AI SENSI DELL'ART. 6 DEL DECRETO-LEGGE N. 80(2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 2 files (PDF)
   - 2024: APPROVAZIONE POLA · PIAO 2024-2026 — 7 files (PDF)
 - **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.castellucciodeisauri.fg.it/amministrazione-trasparente/bandi-di-gara-e-contratti/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture))
   - 2025: Controllo estintori edifici scolastici II SEMESTRE 2025 · CUSTODIA CANI RANDAGI II SEMESTRE 2025 · REFERENDUM DELL'08 E 09 GIUGNO 2025. IMPEGNO DI SPESA PER SANIFICAZIONE LOCALI SCOLASTICI — 0 files
-  - 2024: SERVIZIO DI MENSA SCOLASTICA A.S. 2024-2025 · ACQUISTO CARNET PER SERVIZIO DI REFEZIONE SCOLASTICA A.S. 2024-2025 · FORNITURA LIBRI SCOLASTICI SCUOLA PRIMARIA A.S. 2024-2025 — 0 files; files of 8 publications not loaded (request budget)
+  - 2024: SERVIZIO DI MENSA SCOLASTICA A.S. 2024-2025 · ACQUISTO CARNET PER SERVIZIO DI REFEZIONE SCOLASTICA A.S. 2024-2025 · FORNITURA LIBRI SCOLASTICI SCUOLA PRIMARIA A.S. 2024-2025 — 0 files; files of 11 publications not loaded (request budget)
   - 2023: SERVIZIO DI VIGILANZA PATRIMONIO COMUNALE NOVEMBRE-DICEMBRE 2023 · LIQUIDAZIONE CANNONE STDE-A10 E SPUN-3 BIMESTRE NOVEMBRE-DICEMBRE 2023 · PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2023-2025 ED ELENCO ANNUALE DEI LAVORI ANNO 2023 E PROGRAMMA TRIENNALE DEGLI ACQUSTI DI BENI E SERVIZI 2023-2025 — 0 files; files of 3 publications not loaded (request budget)
   - without a period in the title: SERVIZIO STREAMING CONSIGLI COMUNALI · FORNITURA LIBRI SCOLASTICI SCUOLA PRIMARIA · POLIZZA ASSICURATIVA AUTOMEZZO IN DOTAZIONE ALL'UFFICIO DI POLIZIA LOCALE …
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.castellucciodeisauri.fg.it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza))
   - 2026: PIAO 2026-2028 · PIAO 2026/2028 - SEZ. 2 "VALORE PUBBLICO., PERFORANCE E ANTICORRUZIONE" SOTTOSEZIONE RISCHI CORRUTIVI E TRASPARENZA. L. 190/2012. CONFERMA PIANO TRIENNALE DI PREVENZIONE DELLA CORRUZIONE E PROGRAMMA TRASPARENZA E L'INTEGRITà. PERIODO 2026/2028 — 3 files (PDF)
   - 2025: PIAO 2025/2027. SEZIONE 2 "VALORE PUBBLICO, PERFORMANCE E ANTICORRUZIONE" - SOTTOSEZIONE RISCHI CORRUTIVI E TRASPARENZA. L. 190/2012. CONFERMA PIANO TRIENNALE DI PREVENZIONE DELLA CORRUZIONE E PROGRAMMA DELLA TRASPARENZA E L'INTEGRITà. PERIODO 2025/2027 · APPROVAZIONE PIAO 2025/2027. PIANO INTEGRATO E ORGANIZZAZIONE 2025/2027, AI SENSI DELL'ART. 6 DEL DECRETO-LEGGE N. 80(2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 6 files (PDF)
-  - 2024: Sezione 3 organizzazione e capitale umano, Sotto sezione 3.1. struttura organizzativa del Piao 2024/2026 in forma semplificata, ai sensi dell'art. 6 D.l. 9 giugno 2021, n. 80 convertito dalla L. 6 agosto 2021, n. 113 del Dpr n. 81/2022 e del D.M. 30 giugno 2022 n. 132 - Modifica · APPORVAZIONE POLA · PIAO 2024-2026 — 2 files (PDF); files of 4 publications not loaded (request budget)
+  - 2024: Sezione 3 organizzazione e capitale umano, Sotto sezione 3.1. struttura organizzativa del Piao 2024/2026 in forma semplificata, ai sensi dell'art. 6 D.l. 9 giugno 2021, n. 80 convertito dalla L. 6 agosto 2021, n. 113 del Dpr n. 81/2022 e del D.M. 30 giugno 2022 n. 132 - Modifica · APPORVAZIONE POLA · PIAO 2024-2026 — 0 files; files of 5 publications not loaded (request budget)
   - without a period in the title: APPROVAZIONE POLA
 
 ### Castelnuovo della Daunia (071017)
@@ -221,8 +225,8 @@ Platform `parsec326` · [Amministrazione trasparente](https://www.comune.casteln
   - 2024-Q1: INDICATORE TEMPESTIVITA' DEI PAGAMENTI ANNO 2024 — 1 files (PDF)
 - **A06** Dotazione organica e costo del personale ([section](https://www.comune.castelnuovodelladaunia.fg.it/amministrazione-trasparente/personale/dotazione-organica))
   - 2024: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024/2026 — 1 files (PDF)
+  - 2023: Adozione del Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021 - 2023/2025. — 2 files (PDF)
   - 2022: Conto annuale deo personale e.f. 2022 — 2 files (PDF)
-  - 2021: CONTO ANNUALE DEL PERSONALE ANNO 2021 · Adozione del Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021 - 2023/2025. — 3 files (PDF)
 - **A07** Tassi di assenza del personale ([section](https://www.comune.castelnuovodelladaunia.fg.it/amministrazione-trasparente/personale/tassi-di-assenza))
   - 2021 (whole year): TASSI ASSENZA PERSONALE ANNO 2021 — 1 files (PDF)
   - 2020 (whole year): TASSI DI ASSENZA PERSONALE ANNO 2020 — 1 files (PDF)
@@ -241,7 +245,7 @@ Platform `parsec326` · [Amministrazione trasparente](https://www.comune.casteln
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.castelnuovodelladaunia.fg.it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza))
   - 2025: Piao semplificato 2025/2027 · PIAO semplificato 2025/2027 — 2 files (PDF)
   - 2024: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024/2026 · Sezione 3.2 - Rischi corruttvi - Piano Triennale di prevenzione della corruzione e trasparenza 2024/2026 — 1 files (PDF)
-  - 2021: Adozione del Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021 - 2023/2025. — 4 files (PDF)
+  - 2023: Adozione del Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021 - 2023/2025. — 4 files (PDF)
   - without a period in the title: Piano Integrato di Attività e Organizzazione ( PIAO) · Piano Integrato di Attività e Organizzazione ( PIAO)
 
 ### Celenza Valfortore (071018)
@@ -259,19 +263,19 @@ Platform `parsec326` · [Amministrazione trasparente](https://trasparenza.parsec
 - **A04** Indicatore di tempestività dei pagamenti ([section](https://trasparenza.parsec326.it/it/web/celenza-valfortore/indicatore-di-tempestivita-dei-pagamenti))
   - 2025 (whole year): INDICATORI TEMPESTIVITA DEI PAGAMENTI 2025 — 0 files
 - **A06** Dotazione organica e costo del personale ([section](https://trasparenza.parsec326.it/it/web/celenza-valfortore/dotazione-organica))
-  - 2024: Modifica alla sezione 3.3 "Piano triennale dei fabbisogni di personale" del Piano Integrato di Attività e Organizzazione (PIAO) triennio 2024/2026 approvato con deliberazione n. 10 del 23.01.2024, ai sensi dell'art. 6 del D. L. n. 80/2021 convertito con modificazioni in Legge n.113/2021. — 1 files (PDF)
+  - 2024: Modifica alla sezione 3.3 "Piano triennale dei fabbisogni di personale" del Piano Integrato di Attività e Organizzazione (PIAO) triennio 2024/2026 approvato con deliberazione n. 10 del 23.01.2024, ai sensi dell'art. 6 del D. L. n. 80/2021 convertito con modificazioni in Legge n.113/2021. · Adozione del Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021 - 2024 - 2026 (Enti con meno di 50 dipendenti) — 2 files (PDF)
   - 2023: PIANO TRIENNALE DEL FABBISOGNO DEL PERSONALE. TRIENNIO 2023-2025. AI SENSI DEL D. M. 17/03/2020 ADOTTATO IN ESECUZIONE DELL’ART. 33, COMMA 2, DEL DECRETO-LEGGE N. 34/2019, COME CONVERTITO IN LEGGE 28 GIUGNO 2019, N. 58. – MODIFICA E INTEGRAZIONE. · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE 2023-2025 · PIANO TRIENNALE DEL FABBISOGNO DEL PERSONALE. TRIENNIO 2023-2025. AI SENSI DEL D. M. 17/03/2020 ADOTTATO IN ESECUZIONE DELL’ART. 33, COMMA 2, DEL DECRETO-LEGGE N. 34/2019, COME CONVERTITO IN LEGGE 28 GIUGNO 2019, N. 58. — 3 files (PDF)
-  - 2021: Adozione del Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021 - 2024 - 2026 (Enti con meno di 50 dipendenti) · Adozione del Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021 - 2022 - 2024 — 2 files (PDF)
+  - 2022: Adozione del Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021 - 2022 - 2024 — 1 files (PDF)
 - **A08** Beni immobili e gestione del patrimonio ([section](https://trasparenza.parsec326.it/it/web/celenza-valfortore/patrimonio-immobiliare))
-  - 2008: RICOGNIZIONE E VALORIZZAZIONE DEL PATRIMONIO IMMOBILIARE DEL COMUNE, IN ADEMPIMENTO ALLE DISPOSIZIONI DI CUI ALL’ART. 58 DEL D.L. 112/2008, COME CONVERTITO DALLA LEGGE N. 133 DEL 06.05.2008 — 1 files (PDF)
+  - without a period in the title: RICOGNIZIONE E VALORIZZAZIONE DEL PATRIMONIO IMMOBILIARE DEL COMUNE, IN ADEMPIMENTO ALLE DISPOSIZIONI DI CUI ALL’ART. 58 DEL D.L. 112/2008, COME CONVERTITO DALLA LEGGE N. 133 DEL 06.05.2008
 - **A09** Opere pubbliche (programma triennale) ([section](https://trasparenza.parsec326.it/it/web/celenza-valfortore/atti-di-programmazione-delle-opere-pubbliche))
   - 2027: ADOZIONE Programma triennale dei lavori pubblici 2027 - 2028 - 2029 e dell’elenco annuale dei lavori per l’anno 2027 e del programma triennale di beni e servizi 2027 - 2028 - 2029 (art. 37, co. 1 del D.Lgs. n. 36/2023) · RENDE NOTO - AVVISO - ADOZIONE PROGRAMMA TRIENNALE OO. PP. 2027-2029; ELENCO ANNUALE 2027 E PROGRAMMA TRIENNALE ACQUISTI FORNITURE E SERVIZI 2027-2029. ART. 37 E ALLEGATO I.5 AL D. L.VO N. 36/2023 — 2 files (PDF)
   - 2026: APPROVAZIONE Programma triennale dei lavori pubblici 2026 - 2027 - 2028 e dell’elenco annuale dei lavori per l’anno 2026 e del programma triennale di beni e servizi 2026 - 2027 - 2028 (art. 37, co. 1 del D.Lgs. n. 36/2023) · ADOZIONE Programma triennale dei lavori pubblici 2026 - 2027 - 2028 e dell’elenco annuale dei lavori per l’anno 2026 e del programma triennale di beni e servizi 2026 - 2027 - 2028 (art. 37, co. 1 del D.Lgs. n. 36/2023) · RENDE NOTO - ADOZIONE PROGRAMMA TRIENNALE OO. PP. 2026-2028; ELENCO ANNUALE 2026 E PROGRAMMA TRIENNALE ACQUISTI FORNITURE E SERVIZI 2026-2028. ART. 37 E ALLEGATO I.5 AL D. L.VO N. 36/2023 — 3 files (PDF)
   - 2025: APPROVAZIONE - INTEGRAZIONE GIU. 2025 - Programma triennale dei lavori pubblici 2025 – 2026 - 2027 e dell’elenco annuale dei lavori per l’anno 2025 e del programma triennale di beni e servizi 2025 – 2026 - 2027 (art. 37, co. 1 del D.Lgs. n. 36/2023) · ADOZIONE - INTEGRAZIONE GIU. 2025 - Programma triennale dei lavori pubblici 2025 – 2026 - 2027 e dell’elenco annuale dei lavori per l’anno 2025 e del programma triennale di beni e servizi 2025 – 2026 - 2027 (art. 37, co. 1 del D.Lgs. n. 36/2023) · RENDE NOTO - ADOZIONE - INTEGRAZIONE GIUGNO 2025 - PROGRAMMA TRIENNALE OO. PP. 2025-2027; ELENCO ANNUALE 2025 E PROGRAMMA TRIENNALE ACQUISTI FORNITURE E SERVIZI 2025-2027. ART. 37 E ALLEGATO I.5 AL D. L.VO N. 36/2023 — 6 files (PDF)
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://trasparenza.parsec326.it/it/web/celenza-valfortore/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza))
   - 2025: PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE 2025 – 2027 — 0 files
+  - 2024: Adozione del Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021 - 2024 - 2026 (Enti con meno di 50 dipendenti) — 1 files (PDF)
   - 2023: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE 2023-2025 — 1 files (PDF)
-  - 2021: Adozione del Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021 - 2022 - 2024 · Adozione del Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021 - 2024 - 2026 (Enti con meno di 50 dipendenti) — 3 files (PDF)
 
 ### Celle di San Vito (071019)
 
@@ -340,6 +344,96 @@ Platform `parsec326` · [Amministrazione trasparente](https://trasparenza.parsec
   - 2022: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2022/2024 — 1 files (PDF)
   - note: first page of the listing only (25 most recent publications)
 
+### Foggia (071024)
+
+Platform `apkappa-hypersic` · [Amministrazione trasparente](https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700)
+
+- **A01** Bilancio di previsione ([section](https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=384))
+  - 2026: BILANCIO DI PREVISIONE 2026-2028 — 2 files (?, 2026)
+  - 2025: BILANCIO DI PREVISIONE 2025 2027 — 5 files (?, 2025)
+  - 2024: BILANCIO DI PREVISIONE 2024-2026 — 5 files (RAR, ?)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=384))
+  - 2025: RENDICONTO 2025 · Rendiconto di Gestione — 5 files (?)
+  - 2024: RENDICONTO 2024 · Rendiconto di Gestione — 3 files (?)
+  - 2023: RENDICONTO 2023 · Rendiconto di Gestione — 4 files (2024, ?)
+- **A03** Dati sui pagamenti ([section](https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=401))
+  - 2026 (whole year): File scaricabili · Dati sui pagamenti 2026 — 3 files (?)
+  - 2025 (whole year): File scaricabili · Dati sui pagamenti 2025 — 4 files (?)
+  - 2024 (whole year): File scaricabili · Dati sui pagamenti 2024 — 6 files (?)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=404))
+  - 2026 (whole year): Tempi pagamento 2026 · Tempi medi pagamenti 2026 · Indicatore di tempestività dei pagamenti · Relazione risultati indici di tempestività dei pagamenti al 30.06.2026 · Tempi medi pagamenti 2026 · Indicatore di tempestività dei pagamenti — 4 files (?, 2026)
+  - 2025 (whole year): File scaricabile · Tempi medi pagamenti 2025 · Indicatore di tempestività dei pagamenti — 5 files (?)
+  - 2024 (whole year): File scaricabile · Tempi Medi Pagamenti 2024 · Indicatore di tempestività dei pagamenti — 7 files (?, PDF)
+  - without a period in the title: File scaricabili · Misure organizzative per la tempestività’ dei pagamenti · Indicatore di tempestività dei pagamenti · Archivio storico · Indicatore di tempestività dei pagamenti · File scaricabili · Archivio storico · Indicatore di tempestività dei pagamenti …
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=381))
+  - 2026: 2 publications (titles withheld: they name people)
+  - formats: ?
+- **A06** Dotazione organica e costo del personale ([section](https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=317))
+  - 2025: Riferimento normativo:Art. 16, c. 2, d.lgs. n. 33/2013 In questa sezione si pubblicano i dati relativi al costo complessivo del personale a tempo indeterminato in servizio, articolato per aree professionali, con particolare riguardo al personale assegnato agli uffici di diretta collaborazione con gli organi di indirizzo politico · Costo personale a tempo indeterminato · Costo personale tempo indeterminato — 1 files (?)
+  - 2024: Elenco file scaricabili · Conto Annuale · Conto annuale del personale · Riferimento normativo:Art. 16, c. 2, d.lgs. n. 33/2013 In questa sezione si pubblicano i dati relativi al costo complessivo del personale a tempo indeterminato in servizio, articolato per aree professionali, con particolare riguardo al personale assegnato agli uffici di diretta collaborazione con gli organi di indirizzo politico · Costo personale a tempo indeterminato · Costo personale tempo indeterminato · Elenco file scaricabili · Atti Piano dei Fabbisogni — 4 files (?)
+  - 2023: Elenco file scaricabili · Conto Annuale · Conto annuale del personale · Riferimento normativo:Art. 16, c. 2, d.lgs. n. 33/2013 In questa sezione si pubblicano i dati relativi al costo complessivo del personale a tempo indeterminato in servizio, articolato per aree professionali, con particolare riguardo al personale assegnato agli uffici di diretta collaborazione con gli organi di indirizzo politico · Costo personale a tempo indeterminato · Costo personale tempo indeterminato · Elenco file scaricabili · Atti Piano dei Fabbisogni — 3 files (?, PDF)
+- **A07** Tassi di assenza del personale ([section](https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=322))
+  - 2026 (whole year): File scaricabili · Tassi di assenza 2026 — 3 files (?)
+  - 2025 (whole year): File scaricabili · Tassi di Assenza 2025 — 4 files (?)
+  - 2024 (whole year): File scaricabili · Tassi di assenza 2024 — 12 files (?)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=387))
+  - 2025: Immobili confiscati alla mafia 2025 · Elenco fabbricati al 31_12_2025 · Elenco Beni Immobili · Elenco terreni al 31_12_2025 · Elenco Beni Immobili — 3 files (?)
+  - 2024: Immobili confiscati alla mafia · Immobili confiscati alla mafia 2024 · Elenco Immobili di proprietà comunale identificati catastalmente suddivisi in terreni e fabbricati · Elenco Beni Immobili · Elenco Beni Immobili suddivisi in terreni e fabbricati aggiornato al 29/11/2024 — 5 files (?, ODS)
+  - 2023: file scaricabili · Beni Immobili Confiscati Alla Mafia - Anno 2023 — 1 files (PDF)
+- **A09** Opere pubbliche (programma triennale) ([section](https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=410))
+  - 2026: APPROVAZIONE PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2026- 2028 ED ELENCO ANNUALE 2026 E DEL PROGRAMMA TRIENNALE DEGLI ACQUISTI DI BENI E SERVIZI 2026-2028 GIUSTA D.G.C. N. 310 del 23.12.2025 · PROGRAMMA TRIENNALE LAVORI PUBBLICI, ACQUISTI DI BENI E SERVIZI 2026/2028 DCC N. 5 DEL 16/03/2026 — 3 files (?)
+  - 2025: PROGRAMMA TRIENNALE LAVORI PUBBLICI, ACQUISTI DI BENI E SERVIZI 2025/2027_AGGIORNAMENTO N. 3 DGG N. 266 DEL 19/11/2025 · PROGRAMMA TRIENNALE LAVORI PUBBLICI, ACQUISTI DI BENI E SERVIZI 2025/2027_AGGIORNAMENTO N. 2 DGG N. 203 DEL 12/09/2025 · PROGRAMMA TRIENNALE LAVORI PUBBLICI, ACQUISTI DI BENI E SERVIZI 2025/2027_DCC N. 19 DEL 17/03/2025 — 16 files (?, P7M, PDF)
+  - 2024: File scaricabili · PROGRAMMA TRIENNALE LAVORI PUBBLICI, ACQUISITI DI BENI E SERVIZI 2024/2026 — 3 files (?)
+- **A10** Pianificazione e governo del territorio ([section](https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=412))
+  - current: File Scaricabili · Piano Regolatore Generale Benevolo · File Scaricabili · Piano Urbano della Mobilità Sostenibile · File Scaricabili · Piano Comunale dei Tratturi — 266 files (?, PDF); files of 5 publications not loaded (request budget)
+- **A11** Informazioni ambientali ([section](https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=413))
+  - current: Elenco documenti scaricabili · Campagna Di Autocertificazione Degli Impianti Termici 2014-2017 · Misure incidenti sull'ambiente e relative analisi di impatto · Elenco documenti scaricabili · Igiene Urbana · Misure incidenti sull'ambiente e relative analisi di impatto · Elenco documenti scaricabili · Interventi Sul Verde - Corso Roma Istanza Di Abbattimento · Misure incidenti sull'ambiente e relative analisi di impatto — 54 files (?); files of 8 publications not loaded (request budget)
+
+### Manfredonia (071029)
+
+Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700)
+
+- **A01** Bilancio di previsione ([section](https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=111))
+  - 2026: ESERCIZIO FINANZIARIO 2026 - DELIBERA NR.14 ( CONSIGLIO COMUNALE) del: 27/02/2026 · Bilancio Preventivo — 29 files (?, PDF, P7M)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=111))
+  - 2024: APPROVAZIONE RENDICONTO DELLA GESTIONE PER L'ESERCIZIO 2024 E SUOI ALLEGATI. · Esercizio Finanziario 2025 — 85 files (P7M, PDF, ZIP)
+- **A03** Dati sui pagamenti ([section](https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=128))
+  - 2026-Q2: Dati sui pagamenti — 1 files (?)
+  - 2026-Q1: Dati sui pagamenti — 1 files (?)
+  - 2025-Q4: Dati sui pagamenti — 1 files (?)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=131))
+  - 2026 (whole year): Indicatore trimestrale dei pagamenti Anno 2026 — 3 files (?)
+  - 2025 (whole year): Indicatore trimestrale dei pagamenti Anno 2025 — 4 files (?)
+  - 2024 (whole year): Indicatore trimestrale dei pagamenti Anno 2024 — 5 files (?)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=108))
+  - 2 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40))
+  - 2026: SOTTOSEZIONE 3.3 - P.I.A.O. 2026 - 2028 · Fabbisogno del Personale — 1 files (?)
+  - 2025: Fabbisogno del Personale triennio 2025 - 2027 · Piano Integrato di Attività e Organizzazione 2025-2027 (PIAO) · Fabbisogno del Personale — 2 files (?)
+  - 2024: Conto annuale del personale anno 2024 · Piano integrato di attività e organizzazione 2024 - 2026 · Fabbisogno del Personale · Piano dei fabbisogni del personale per il triennio 2024/2026. Art. 6 D.lgs. n. 165/2001 e Art. 91 D.lgs. n. 267/2000 secondo aggiornamento 2024 e modifica alla sezione 3.3 del PIANO 2024-2026 · Fabbisogno del Personale — 3 files (?)
+  - without a period in the title: Piano del Fabbisogno del personale e dotazione organica. Decisione Cosfel del 16/12/2020. Attuazione · Piano triennale del fabbisogno di personale. Ricognizione della spesa. · Fabbisogno del Personale
+- **A07** Tassi di assenza del personale ([section](https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=45))
+  - 2025 (whole year): Tassi di assenza 2025 · Tassi di assenza anno 2025 — 2 files (?)
+  - 2024 (whole year): Tassi di assenza del Personale anno 2024 · Tassi di assenza anno 2024 — 1 files (?)
+  - 2022-Q4: Tassi di assenza quarto trimestre 2022 · Tassi di assenza anno 2022 — 1 files (?)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=114))
+  - 2024: Patrimonio immobiliare · Piano delle alienazioni e valorizzazioni immobili comunali — 5 files (?)
+  - 2021: Piano delle alienazioni e valorizzazioni immobili comunali — 2 files (?)
+  - 2020: Piano delle alienazioni e valorizzazioni immobili comunali — 1 files (?)
+  - without a period in the title: Immobili confiscati alla criminalità organizzata
+- **A09** Opere pubbliche (programma triennale) ([section](https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=137))
+  - 2026: Programma Triennale delle Opere Pubbliche — 3 files (?)
+  - 2024: Programma Triennale delle Opere Pubbliche — 1 files (?)
+  - 2023: Programma Triennale delle Opere Pubbliche — 3 files (?)
+- **A10** Pianificazione e governo del territorio ([section](https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=139))
+  - current: Atti di Pianificazione 2024 · Atti di Pianificazione 2023 · Atti di Pianificazione 2022 — 276 files (?); files of 11 publications not loaded (request budget)
+- **A11** Informazioni ambientali ([section](https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=140))
+  - current: Atti di Provvedimenti Ambientali · Informazioni ambientali · Ordinanze · Stato dell'ambiente · Documenti · Misure incidenti sull'ambiente e relative analisi di impatto — 41 files (?)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2))
+  - 2026: P.I.A.O. 2026 - 2028 - Sottosezione Anticorruzione - Aggiornamento del PTPCT · Piano triennale per la prevenzione della corruzione e della trasparenza · SOTTOSEZIONE 2.2 - P.I.A.O. 2026 - 2028 · Piano Integrato di Attività e Organizzazione (PIAO) — 5 files (?)
+  - 2025: P.I.A.O 2025 - 2027 · Piano triennale per la prevenzione della corruzione e della trasparenza · AGGIORNAMENTO SOTTOSEZIONE 02.03 RISCHI CORRUTTIVI TRASPARENZA DEL P.I.A.O. 2025-2027 · Piano triennale per la prevenzione della corruzione e della trasparenza · Piano Integrato di Attività e Organizzazione 2025-2027 (PIAO) · Piano triennale per la prevenzione della corruzione e della trasparenza — 6 files (PDF, P7M, ?)
+  - 2024: Piano Integrato di Attività e Organizzazione 2024-2026 · Piano triennale per la prevenzione della corruzione e della trasparenza · Piano Integrato di Attività e Organizzazione (PIAO) — 2 files (?)
+
 ### Motta Montecorvino (071034)
 
 Platform `parsec326` · [Amministrazione trasparente](https://www.comune.mottamontecorvino.fg.it/amministrazione-trasparente/)
@@ -364,13 +458,13 @@ Platform `parsec326` · [Amministrazione trasparente](https://www.comune.mottamo
   - 2026: PIAO 2026 - 2028 — 1 files (PDF)
   - 2025: PIAO 2025 – 2027 — 1 files (PDF)
   - 2024: PIAO 2024 – 2026 — 1 files (PDF)
-  - without a period in the title: Conto annuale e costo complessivo
 - **A07** Tassi di assenza del personale ([section](https://www.comune.mottamontecorvino.fg.it/amministrazione-trasparente/personale/tassi-di-assenza))
   - 2026-Q3: TASSI DI ASSENZA 2026 — 1 files (PDF)
   - 2026-Q2: TASSI DI ASSENZA 2026 — 1 files (PDF)
   - 2026-Q1: TASSI DI ASSENZA 2026 — 1 files (PDF)
 - **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.mottamontecorvino.fg.it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare))
-  - without a period in the title: PATRIMONIO IMMOBILIARE_31/12/2025 · PATRIMONIO IMMOBILIARE_31/12/2024 · PATRIMONIO IMMOBILIARE …
+  - 2023: PATRIMONIO IMMOBILIARE_31/12/2024 · PATRIMONIO IMMOBILIARE — 4 files (PDF)
+  - without a period in the title: PATRIMONIO IMMOBILIARE_31/12/2025 · Patrimonio immobiliare · PATRIMONIO IMMOBILIARE
 - **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.mottamontecorvino.fg.it/amministrazione-trasparente/bandi-di-gara-e-contratti/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture))
   - 2027: SCHEMA DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2027/2029 E SCHEMA DEL PROGRAMMA TRIENNALE PER L’ACQUISIZIONE DI BENI E SERVIZI 2027/2029 - AVVISO DI ADOZIONE — 3 files (PDF)
   - 2026: PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2026/2028 E PROGRAMMA TRIENNALE PER L’ACQUISIZIONE DI BENI E SERVIZI 2026/2028 · AVVISO PUBBLICO - SCHEMA DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2026/2028 E SCHEMA DEL PROGRAMMA TRIENNALE PER L’ACQUISIZIONE DI BENI E SERVIZI 2026/2028 - AVVISO DI ADOZIONE — 5 files (PDF)
@@ -424,8 +518,8 @@ Platform `parsec326` · [Amministrazione trasparente](https://www.comune.orsarad
 - **A11** Informazioni ambientali ([section](https://www.comune.orsaradipuglia.fg.it/amministrazione-trasparente/informazioni-ambientali))
   - current: Adempimenti ex art.7 L.R. Puglia n.5 del 08.03.2002 - Piano annuale di installazione impianti di telefonia cellulare nel territorio comunale - Anno 2023 · Adempimenti ex art.7 L.R. Puglia n.5 del 08.03.2002 - Piano annuale di installazione impianti di telefonia cellulare nel territorio comunale - Anno 2024 · Adempimenti ex art.7 L.R. Puglia n.5 del 08.03.2002 - Piano annuale di installazione impianti di telefonia cellulare nel territorio comunale - Anno 2025 — 8 files (PDF); files of 7 publications not loaded (request budget)
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.orsaradipuglia.fg.it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza))
-  - 2023: PIAO 2023-2025 · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAIZONE (P.I.A.O.) 2023-2025 — 3 files (PDF)
-  - 2022: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAIZONE (P.I.A.O.) 2022-2024 — 2 files (PDF)
+  - 2023: PIAO 2023-2025 · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAIZONE (P.I.A.O.) 2023-2025 — 2 files (PDF); files of 1 publications not loaded (request budget)
+  - 2022: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAIZONE (P.I.A.O.) 2022-2024 — 0 files; files of 1 publications not loaded (request budget)
 
 ### Pietramontecorvino (071039)
 
@@ -447,7 +541,7 @@ Platform `parsec326` · [Amministrazione trasparente](https://www.comune.pietram
   - 2026-Q1: indicatore tempestivita' pagamenti 1 trimestre 2026 — 1 files (PDF)
   - 2025 (whole year): indicatore tempestivita' pagamenti anno 2025 — 4 files (PDF)
   - 2023-Q4: Tempestività pagamenti I-II-III- IV trimestre 2023 — 1 files (PDF)
-  - without a period in the title: indicatore tempestività pagamenti annuale · Indicatore tempestivtà dei pagamenti
+  - without a period in the title: indicatore tempestività pagamenti annuale
 - **A06** Dotazione organica e costo del personale ([section](https://www.comune.pietramontecorvino.fg.it/amministrazione-trasparente/personale/dotazione-organica))
   - 2025: PIAO (Piano Integrato di Attività e Organizzazione) 2025-2027 · P.I.A.O. 2025/2027 - sezione 3 “organizzazione e capitale umano” - sottosezione Programmazione Piano Triennale dei Fabbisogni di Personale. Approvazione Piano triennale del fabbisogno del personale. Triennio 2025-2026 e piano assunzioni 2025. Determinazioni. — 6 files (PDF)
   - 2024: P.I.A.O. Piano integrato di attività e organizzazione 2024-2026. Sezione 4. Monitoraggio - Sottosezione Programmazione delle Performance. Modifica obiettivi piano performance. · D.G.C. N. 84 DEL 25/06/2024 - P.I.A.O. Piano integrato di attività e organizzazione 2024-2026. Sezione 4. Monitoraggio - Sottosezione Programmazione delle Performance. Modifica obiettivi piano performance. Determinazioni. · PIANO TRIENNALE DEL FABBISOGNO DI PERSONALE - TRIENNIO 2024-2026 E PIANO ASSUNZIONI 2024. — 8 files (PDF)
@@ -465,6 +559,99 @@ Platform `parsec326` · [Amministrazione trasparente](https://www.comune.pietram
   - 2026: PIAO 2026/2026 APPROVATO CON DGC N. 33/2026 E MODIFICATO CON DGC N. 83/2026 — 3 files (PDF)
   - 2025: PIAO 2025/2027 APPROVATO CON DGC N. 50/2025 · PIAO (Piano Integrato di Attività e Organizzazione) 2025-2027 — 11 files (PDF)
   - 2024: PIAO 2024/2026 E SS.MM.II. · P.I.A.O. Piano integrato di attività e organizzazione 2024-2026. Sezione 4. Monitoraggio - Sottosezione Programmazione delle Performance. Modifica obiettivi piano performance. · DGC N. 4 del 01/0272024, ad oggetto "P.I.A.O. 2024/2026 - sezione 2 “valore pubblico, performance e anticorruzione” - sottosezione rischi corruttivi e trasparenza. Legge n. 190/2012. Conferma Piano triennale di prevenzione della corruzione e programma della trasparenza e l’integrità. Periodo 2024/2026". — 15 files (PDF); files of 2 publications not loaded (request budget)
+
+### Troia (071058)
+
+Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativa.aspx)
+
+- **A01** Bilancio di previsione ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=107))
+  - 2026: Anno 2026 - 2028 · Bilancio Preventivo — 10 files (?)
+  - 2024: ANNO 2024-2026 · Bilancio Preventivo — 22 files (PDF)
+  - 2023: ANNO 2023-2025 · Bilancio Preventivo — 20 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=107))
+  - 2025: ANNO 2025 · Bilancio Consuntivo — 20 files (?)
+  - 2024: ANNO 2024 · Bilancio Consuntivo — 18 files (?, 2024)
+  - 2023: Anno 2023 · Bilancio Consuntivo — 14 files (?)
+- **A03** Dati sui pagamenti ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=124))
+  - 2025 (whole year): Anno 2025 — 2 files (?)
+  - 2024 (whole year): Anno 2024 — 2 files (2024)
+  - 2023 (whole year): Anno 2023 — 2 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=127))
+  - 2026 (whole year): ANNO 2026 · Indicatore di tempestività dei pagamenti — 2 files (?)
+  - 2025 (whole year): ANNO 2025 · Indicatore di tempestività dei pagamenti — 4 files (?, 2025)
+  - 2024 (whole year): Anno 2024 · Indicatore di tempestività dei pagamenti — 4 files (?, PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=104))
+  - 2025: 1 publications (titles withheld: they name people)
+  - 2024: 1 publications (titles withheld: they name people)
+  - 2023: 1 publications (titles withheld: they name people)
+  - formats: ?, PDF
+- **A06** Dotazione organica e costo del personale ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40))
+  - 2025: ORGANIGRAMMA AL 01.03.205 DA PIAO 2025 - 2027 · DOTAZIONE ORGANICA AL 01.03.2025 · SPESA PERSONALE · Costo personale tempo indeterminato — 2 files (?)
+  - 2024: ANNO 2024 · Conto annuale del personale · SPESA DEL PERSONALE ANNO 2024 DA RENDICONTO · SPESA PERSONALE · Costo personale tempo indeterminato — 2 files (?)
+  - 2023: Anno 2023 · Conto annuale del personale · SPESA PERSONALE · Costo personale tempo indeterminato — 3 files (PDF, ?)
+  - without a period in the title: ORGANIGRAMMA · Spesa del personale · Fascicolo documentale · Costo personale tempo indeterminato
+- **A07** Tassi di assenza del personale ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=45))
+  - 2026 (whole year): Anno 2026 — 11 files (?)
+  - 2025 (whole year): Anno 2025 — 12 files (?)
+  - 2024 (whole year): Anno 2024 — 12 files (?, PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=110))
+  - without a period in the title: Patrimonio immobiliare
+- **A09** Opere pubbliche (programma triennale) ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=133))
+  - 2022: Anno 2022 — 2 files (?)
+  - 2021: Anno 2021 — 4 files (?)
+  - 2020: Anno 2020 — 3 files (?)
+- **A10** Pianificazione e governo del territorio ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=135))
+  - current: Piano eliminazione delle barriere architettoniche P.E.B.A · Pianificazione e governo del territorio — 14 files (?)
+- **A11** Informazioni ambientali ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=136))
+  - current: Informazioni ambientali — 26 files (?)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2))
+  - 2026: 2026 · Pubblicazione del PIAO · PIANO DELLA PERFORMANCE 2026 - 2028 ALLEGATO AL PIAO · Anno 2026 — 14 files (?, 2026)
+  - 2025: PUBBLICAZIONE PIAO 2025 - 2027 CONTENENTE IL PIANO ANTICORRUZIONE · Pubblicazione del PIAO · MODIFICA ALLA SEZIONE 2.3 DEL PIAO · 2025 · Pubblicazione del PIAO · PIANO DELLA PERFORMANCE 2025 - 2027 ALLEGATO AL PIAO · Anno 2025 — 22 files (?, 3)
+  - 2024: 2024 · Pubblicazione del PIAO — 2 files (?)
+
+### Vico del Gargano (071059)
+
+Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativa.aspx)
+
+- **A01** Bilancio di previsione ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=102))
+  - 2027: DUP 2027_2029 · DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) — 3 files (?)
+  - 2026: NOTA INTEGRATIVA AL BILANCIO DI PREVISIONE 2026-2028 · BILANCIO PREVENTIVO · PARERE REVISORE DEI CONTI SU BILANCIO DI PREVISIONE 2026-2028 · BILANCIO PREVENTIVO · BILANCIO DI PREVISIONE 2026-2028 ENTRATA · BILANCIO PREVENTIVO — 4 files (?); files of 3 publications not loaded (request budget)
+  - 2025: BILANCIO DI PREVISIONE 2025/2027 · BILANCIO PREVENTIVO · DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) PERIODO 2025- 2027 (ART. 170, COMMA 1, DEL D.LGS. N. 267/2000). — 0 files; files of 2 publications not loaded (request budget)
+  - without a period in the title: DELIBERA DI CONSIGLIO N° 61 DEL 20/12/2024 · DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=102))
+  - 2025: RENDICONTO DELLA GESTIONE 2025 — 21 files (?)
+  - 2024: RENDICONTO DELLA GESTIONE 2024 — 23 files (?)
+  - 2023: VERBALE DI DELIBERAZIONE DEL CONSIGLIO COMUNALE APPROVAZIONE DEL RENDICONTO DELLA GESTIONE PER L’ESERCIZIO 2023 · RENDICONTO DELLA GESTIONE 2023 · RELAZIONE DELL'ORGANO DI REVISIONE SUL RENDICONTO DELLA GESTIONE 2023 — 5 files (?)
+- **A03** Dati sui pagamenti ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=119))
+  - 2026-Q3: Dati sui pagamenti (art.4-bis,c.2, D.lgs. 33/2013): III TRIM. 2026 — 2 files (?)
+  - 2026-Q2: Dati sui pagamenti (art.4-bis,c.2, D.lgs. 33/2013): II TRIM. 2026 — 2 files (?)
+  - 2026-Q1: Dati sui pagamenti (art.4-bis,c.2, D.lgs. 33/2013): I TRIM. 2026 — 2 files (?, XLS)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=122))
+  - 2026-Q3: INDICATORE RITARDO PAGAMENTI - IRT - ANNO 2026 - III TRIMESTRE · Indicatore tempestività pagamenti · Indicatore di tempestività dei pagamenti art.9 DPCM 22/09/2014 - III TRIM.2026 — 7 files (?, 2026)
+  - 2026-Q2: INDICATORE RITARDO PAGAMENTI - IRT - ANNO 2026 - II TRIMESTRE · Indicatore tempestività pagamenti · Indicatore di tempestività dei pagamenti art.9 DPCM 22/09/2014 - II TRIM.2026 — 7 files (?, 2026)
+  - 2026-Q1: INDICATORE RITARDO PAGAMENTI - IRT - ANNO 2026 - I TRIMESTRE · Indicatore tempestività pagamenti · Indicatore di tempestività dei pagamenti art.9 DPCM 22/09/2014 - I TRIM.2026 — 7 files (?, PDF, XLS)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=99))
+  - 2025: 1 publications (titles withheld: they name people)
+  - 2024: 4 publications (titles withheld: they name people)
+  - 4 publications without a period in the title (titles withheld: they name people)
+  - formats: ?, PDF
+- **A06** Dotazione organica e costo del personale ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40))
+  - 2025: APPROVAZIONE P.I.A.O. (PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE) 2025-2027 · Fascicolo documentale · CONTO ANNUALE DEL PERSONALE - ANNO 2025 · Fascicolo documentale · COSTO DEL PARSONALE A TEMPO INDETERMINATO - ANNO 2025 · Fascicolo documentale · Costo personale tempo indeterminato — 23 files (?)
+  - 2024: APPROVAZIONE P.I.A.O. (PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE) 2024-2026 · Fascicolo documentale — 15 files (?, 2023)
+  - 2023: DELIBERA GIUNTA COMUNALE N 59 DEL 21.04.2023 - APPROVAZIONE P.I.A.O. (PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE) 2023-2025 · Fascicolo documentale — 2 files (?)
+  - without a period in the title: G.C. N. 109 DEL 5.5.2025 RIDETERMINAZIONE DELLA CONSISTENZA DELLA DOTAZIONE ORGANICA CON APPENDICE PERSONALE DA ADIBIRE ALL’UFFICIO DI PIANO DI ZONA, AI SENSI DELL’ART. 6, COMMA 3, DEL D.LGS. N. 165/2001. RETTIFICA DELIBERAZIONE DI GIUNTA COMUNALE N. 103 DEL 7.5.2024. · Fascicolo documentale · G.C. N. 103 DEL 07.05.2024_RIDETERMINAZIONE DELLA CONSISTENZA DELLA DOTAZIONE ORGANICA CON APPENDICE PERSONALE DA ADIBIRE ALL’UFFICIO DI PIANO DI ZONA, AI SENSI DELL’ART. 6, COMMA 3, DEL D.LGS. N. 165/2001. RETTIFICA DELLA DELIBERA DI GIUNTA COMUNALE N. 183 DEL 29.11.2021. · Fascicolo documentale · G.C. N. 34 DEL 15.03.2021_RIDETERMINAZIONE DELLA CONSISTENZA DELLA DOTAZIONE ORGANICA CON APPENDICE AI SENSI DELL’ART. 6, COMMA 3, DEL D.LGS. N. 165/2001 · Fascicolo documentale
+- **A07** Tassi di assenza del personale ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=45))
+  - 2026-Q3: Tassi Assenza art.16, comma 3 del D.Lgs. 33/2013 - Da Luglio a Settembre 2026 · Fascicolo documentale — 2 files (?)
+  - 2026-Q2: Tassi Assenza art.16, comma 3 del D.Lgs. 33/2013 - Da Aprile a Giugno 2026 · Fascicolo documentale — 2 files (?)
+  - 2026 (whole year): TASSI ASSENZA PER SETTORE GENNAIO MARZO 2026 · Fascicolo documentale — 2 files (?)
+- **A10** Pianificazione e governo del territorio ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=130))
+  - current: P.U.G. (PIANO URBANISTICO GENERALE) CON ALLEGATI E DELIBERA DI APPROVAZIONE · Fascicolo documentale — 77 files (?, 2018)
+- **A11** Informazioni ambientali ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=131))
+  - current: Informazioni ambientali · Fascicolo documentale · Piano Urbanistico Generale (PUG) – Valutazione Ambientale Strategica (VAS) – Elaborati ambientali · Fascicolo documentale — 3 files (?)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2))
+  - 2026: Piano Integrato di Attività e Organizzazione (PIAO) 2026-2028. Integrale - Sezione 2.3 Trasparenza e Anticorruzione. · Piano triennale — 2 files (?, 2026)
+  - 2025: Piano Integrato di Attività e Organizzazione (PIAO) 2025-2027. Integrale - Sezione 2.3 Trasparenza e Anticorruzione. · Piano triennale · APPROVAZIONE P.I.A.O. (PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE) 2025-2027 · Fascicolo documentale — 34 files (?, 2025)
+  - 2024: Piano Integrato di Attività e Organizzazione (PIAO) 2024-2026. Integrale - Sezione 2.3 Trasparenza e Anticorruzione. · Piano triennale · APPROVAZIONE P.I.A.O. (PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE) 2024-2026 · Fascicolo documentale — 32 files (?, 2024, 2023)
 
 ### Volturara Appula (071061)
 
@@ -494,8 +681,8 @@ Platform `parsec326` · [Amministrazione trasparente](https://www.comune.voltura
 Platform `parsec326` · [Amministrazione trasparente](https://trasparenza.parsec326.it/it/web/ordona/amministrazione-trasparente)
 
 - **A01** Bilancio di previsione ([section](https://trasparenza.parsec326.it/it/web/ordona/bilancio-preventivo-e-consuntivo))
-  - 2026: Bilancio di previsione finanziario 2026/2028: approvazione ai sensi dell’art. 151 del D.Lgs. n. 267/2000 e dell’art. 10 del D.Lgs. n. 118/2011 e ss.mm.ii. — 1 files (PDF)
-  - 2025: Bilancio di previsione finanziario 2025/2027: approvazione ai sensi dell’art. 151 del D.Lgs. n. 267/2000 e dell’art. 10 del D.Lgs. n. 118/2011 e ss.mm.ii. — 1 files (PDF)
+  - 2026: Bilancio di previsione finanziario 2026/2028: approvazione ai sensi dell’art. 151 del D.Lgs. n. 267/2000 e dell’art. 10 del D.Lgs. n. 118/2011 e ss.mm.ii. · Documento Unico di Programmazione (DUP) semplificato di cui all’art. 170, comma 1, D.Lgs. n. 267/2000 - Periodo 2026/2028 — 2 files (PDF)
+  - 2025: Bilancio di previsione finanziario 2025/2027: approvazione ai sensi dell’art. 151 del D.Lgs. n. 267/2000 e dell’art. 10 del D.Lgs. n. 118/2011 e ss.mm.ii. · Documento Unico di Programmazione (DUP) semplificato di cui all’art. 170, comma 1, D.Lgs. n. 267/2000 - Periodo 2025/2027 — 2 files (PDF)
   - 2024: APPROVAZIONE BILANCIO DI PREVISIONE PER L’ESERCIZIO FINANZIARIO 2024 E BILANCIO PLURIENNALE PER IL TRIENNIO 2024/2026. — 1 files (PDF)
 - **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://trasparenza.parsec326.it/it/web/ordona/bilancio-preventivo-e-consuntivo))
   - 2025: RENDICONTO DELLA GESTIONE – ESERCIZIO FINANZIARIO 2025 – E RELATIVI ALLEGATI. — 1 files (PDF)
@@ -509,7 +696,7 @@ Platform `parsec326` · [Amministrazione trasparente](https://trasparenza.parsec
   - 17 publications without a period in the title (titles withheld: they name people)
 - **A06** Dotazione organica e costo del personale ([section](https://trasparenza.parsec326.it/it/web/ordona/dotazione-organica))
   - 2025: Conto Annuale 2025 - Certificato e sottoscritto. · Relazione al Conto Annuale 2025. - Attestazione di trasmissione. — 2 files (PDF)
-  - 2024: Conto Annuale 2024 - Certificato e sottoscritto. · Relazione al Conto Annuale 2024. - Attestazione di trasmissione. · Dotazione organica 2024 — 3 files (PDF)
+  - 2024: Conto Annuale 2024 - Certificato e sottoscritto. · Relazione al Conto Annuale 2024. - Attestazione di trasmissione. · Dotazione organica 2024 — 4 files (PDF)
   - 2023: CONTO ANNUALE - ANNO 2023 · Dotazione organica 2023 — 2 files (P7M, PDF)
 - **A09** Opere pubbliche (programma triennale) ([section](https://trasparenza.parsec326.it/it/web/ordona/atti-di-programmazione-delle-opere-pubbliche))
   - 2026: PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2026/2028 · PROGRAMMA TRIENNALE DEGLI ACQUISTI DI BENI E SERVIZI 2026/2028 — 2 files (PDF)
@@ -521,4 +708,4 @@ Platform `parsec326` · [Amministrazione trasparente](https://trasparenza.parsec
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://trasparenza.parsec326.it/it/web/ordona/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza))
   - 2026: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026-2028 AI SENSI DELL'ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021. — 1 files (PDF)
   - 2025: Approvazione modifica al Piano integrato di attività e organizzazione (PIAO) per il triennio 2025 – 2027 ai sensi dell’art. 6 Decreto Legge 9 giugno 2021, n. 80, convertito dalla L. 6 agosto 2021, del D.P.R. 24 giugno 2022, n. 81 e del D.M. 30 giugno 2022, n. 132 · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025- 2027 AI SENSI DELL'ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021. — 2 files (PDF)
-  - 2024: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024- 2026 AI SENSI DELL'ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021. APPROVAZIONE. — 1 files (PDF)
+  - 2024: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024- 2026 AI SENSI DELL'ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021. APPROVAZIONE. · Piano Integrato di Attività e Organizzazione (PIAO) Art. 6, D. L. n. 80/2021 – 20220/2024 — 2 files (PDF)

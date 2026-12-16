@@ -8,7 +8,7 @@ ISTAT 071010 · Province of Foggia · Puglia · small municipality
 |---|---|---|---|
 | 41.1 | 70 % | 33.3 % | 22 / 22 |
 
-Method v0.1 · reference date 2026-12-16 · links checked 2026-12-16 19:33 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.1 · reference date 2026-12-16 · links checked 2026-12-16 21:02 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -74,7 +74,7 @@ Method v0.1 · reference date 2026-12-16 · links checked 2026-12-16 19:33 UTC �
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2025-Q4 | 2026-Q3 | PDF-TEXT | 2 / 2 | 40 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2024 | 2025 | PDF-TEXT | 6 / 6 | 58.7 |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2013-Q4 | 2026-Q3 | PDF-TEXT | 1 / 1 | 40 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2024-Q4 | 2026-Q3 | PDF-TEXT | 1 / 1 | 40 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2010 | 2025 | XLSX | 1 / 1 | 50 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | missing | – | 2026 | – | – | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |

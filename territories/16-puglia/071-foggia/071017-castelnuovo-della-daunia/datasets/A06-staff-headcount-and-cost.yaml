@@ -13,19 +13,17 @@ editions:
     distributions:
       - url: https://trasparenza.parsec326.it/repo/docs/C222/35/3035288_PIAO_2024_TUTTO_Castelnuovo__000011331.pdf
         declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/35/2324437_PIAO_Castelnuovo_della_Daunia_000010219.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/35/2324438_Allegato_A_scheda_del_fabbisogno_000010220.pdf
+        declared_format: PDF
   - period: "2022"
     distributions:
       - url: https://trasparenza.parsec326.it/repo/docs/C222/35/3374956_Conto_annuale_del_personale_e.f._2022_000011031.pdf
         declared_format: PDF
       - url: https://trasparenza.parsec326.it/repo/docs/C222/35/3374957_Conto_annuale_del_personale_anno_2022_000013117.pdf
-        declared_format: PDF
-  - period: "2021"
-    distributions:
-      - url: https://trasparenza.parsec326.it/repo/docs/C222/35/2852915_Conto_annuale_del_personale_anno_2021_certificato_000010750.pdf
-        declared_format: PDF
-      - url: https://trasparenza.parsec326.it/repo/docs/C222/35/2324437_PIAO_Castelnuovo_della_Daunia_000010219.pdf
-        declared_format: PDF
-      - url: https://trasparenza.parsec326.it/repo/docs/C222/35/2324438_Allegato_A_scheda_del_fabbisogno_000010220.pdf
         declared_format: PDF
 other_sources: []
 curation:

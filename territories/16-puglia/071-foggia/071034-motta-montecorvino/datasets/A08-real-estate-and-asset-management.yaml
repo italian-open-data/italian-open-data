@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Motta Montecorvino"
 landing_page: https://www.comune.mottamontecorvino.fg.it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F777/61/3473697_BeniImmobili-Fabbricati_CF-82001550712_Anno-2023_000005247.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F777/61/3473698_BeniImmobili-Terreni_CF-82001550712_Anno-2023_000005248.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F777/61/3473693_BeniImmobili-Terreni_CF-82001550712_Anno-2023_000005242.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-16
-  notes: "Publications found, but their titles give no period (e.g. 'PATRIMONIO IMMOBILIARE_31/12/2025'): set the periods by hand. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. 3 more publications whose title gives no period, e.g. 'PATRIMONIO IMMOBILIARE_31/12/2025'. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

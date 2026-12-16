@@ -19,10 +19,10 @@ editions:
         declared_format: PDF
   - period: "2026-Q1"
     distributions:
-      - url: https://trasparenza.parsec326.it/repo/docs/C198/67/4045163_Indicatore_di__tempestivita_dei_pagamenti_I_TRIM_2026_000017197.pdf
+      - url: https://trasparenza.parsec326.it/repo/docs/C198/67/3918025_DelGC_2026_18_v2_tempestivit%E0_dei_pagamenti_000016594.pdf
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-16
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

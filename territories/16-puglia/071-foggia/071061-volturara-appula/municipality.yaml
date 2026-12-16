@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../../../schema/municipality.schema.json
-# Created by `iod discover --apply` on 2026-12-16; website from IndicePA (AgID), population from ISTAT.
+# Created by `iod apply` on 2026-12-16; website from IndicePA (AgID), population from ISTAT.
 istat_code: "071061"
 name: "Volturara Appula"
 province:
