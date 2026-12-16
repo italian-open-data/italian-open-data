@@ -183,7 +183,17 @@ so nobody has to read records one by one:
 - link health: results of the last check;
 - the datasets most often missing;
 - the Publication Index over time;
-- downloads: `aggregates.json`, `scores.json`, `history.csv` (CC BY 4.0).
+- downloads: `aggregates.json`, `scores.json`, `history.csv`, `links.json`, `survey.json`,
+  `discoveries.json` (CC BY 4.0).
+
+Alongside it, pages that make everything we hold readable without opening JSON or YAML:
+
+- **one page per municipality**: every dataset with its editions, its files and the result of the
+  last check of each link; records proposed by the adapters and not yet reviewed are marked *to review*;
+- **the platform survey** (`survey/latest.json`), with a filter;
+- **the discoveries** (`discoveries/latest.json`): the latest period found for every dataset, and the
+  details; titles of publications that name people are never shown, only their number;
+- **broken links**: every link that failed at the last check, with since when.
 
 No external scripts or fonts, light and dark theme, works on phones.
 

@@ -145,7 +145,7 @@ public static class SurveyWriter
         sb.AppendLine();
     }
 
-    private static string Describe(SurveyClass result) => result switch
+    internal static string Describe(SurveyClass result) => result switch
     {
         SurveyClass.KnownPlatform => "Known transparency platform",
         SurveyClass.UnknownPlatform => "Unknown platform: to study",

@@ -486,11 +486,21 @@ bool Site()
 
     var state = StateFile.Load(Path.Combine(root, RepoPaths.StateFile));
     var aggregates = Aggregates.Compute(root, scores, state);
-    var written = SiteGenerator.Write(root, scores, aggregates, RepositoryUrl());
+    // The pages also show the records, the survey and the discoveries; problems in them are reported by `validate`.
+    var quiet = new Diagnostics();
+    var survey = File.Exists(Path.Combine(root, SurveyWriter.LatestFile)) ? SurveyWriter.Load(root) : null;
+    var input = new SitePages.Inputs(
+        scores,
+        RepositoryLoader.Load(root, quiet),
+        state,
+        survey,
+        File.Exists(Path.Combine(root, DiscoveryWriter.LatestFile)) ? DiscoveryWriter.Load(root) : null,
+        File.Exists(Path.Combine(root, PlatformCatalog.FileName)) ? PlatformCatalog.Load(root, quiet) : null,
+        RepositoryUrl());
+    var written = SiteGenerator.Write(root, aggregates, input);
     Console.WriteLine($"site: {written.Count} files written to {RepoPaths.SiteDir}/");
 
     // The same figures, in short, on the repository's main page (README.md and README.it.md).
-    var survey = File.Exists(Path.Combine(root, SurveyWriter.LatestFile)) ? SurveyWriter.Load(root) : null;
     var readmes = ReadmeStats.Update(root, aggregates, survey, ReadmeStats.SiteUrl());
     Console.WriteLine(readmes.Count == 0 ? "site: README figures unchanged" : $"site: figures updated in {string.Join(", ", readmes)}");
     return true;

@@ -1,0 +1,132 @@
+using System.Net;
+using System.Text;
+
+namespace ItalianOpenData.Site;
+
+/// <summary>The frame shared by every page of the site: styles, navigation, footer and the tooltip and filter scripts.</summary>
+public static class SiteLayout
+{
+    /// <summary>The pages in the navigation bar: file (from the site root), label.</summary>
+    public static readonly (string File, string Label)[] Navigation =
+    [
+        ("index.html", "Overview"),
+        ("municipalities/index.html", "Municipalities"),
+        ("survey.html", "Platform survey"),
+        ("discoveries.html", "Discoveries"),
+        ("links.html", "Broken links"),
+    ];
+
+    private const string Css = """
+        :root{color-scheme:light;--surface:#ffffff;--page:#f9f9f9;--ink:#191919;--ink-2:#666666;--grid:#e7e7e7;--axis:#c2c2c2;--border:rgba(11,11,11,.10);--accent:#257de0;--track:#cce3fd;--link:#1b64be}
+        @media (prefers-color-scheme:dark){:root{color-scheme:dark;--surface:#191919;--page:#0b0b0b;--ink:#efefef;--ink-2:#9c9c9c;--grid:#303030;--axis:#474747;--border:rgba(255,255,255,.10);--accent:#338ced;--track:#0e3d7e;--link:#6aabf1}}
+        *{box-sizing:border-box}
+        body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+        .viz-root{background:var(--page);min-height:100vh}
+        main{max-width:960px;margin:0 auto;padding:32px 20px 64px}
+        a{color:var(--link)}
+        h1{font-size:28px;margin:0 0 4px}
+        h2{font-size:20px;margin:0 0 4px}
+        .sub,.note{color:var(--ink-2)}
+        .note{font-size:14px;margin:8px 0 0}
+        section.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px;margin-top:20px}
+        .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:20px}
+        .kpi{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px}
+        .kpi .label{color:var(--ink-2);font-size:14px}
+        .kpi .value{font-size:32px;font-weight:600;line-height:1.2}
+        .kpi .detail{color:var(--ink-2);font-size:13px}
+        .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+        table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+        th,td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--grid);vertical-align:middle}
+        th{color:var(--ink-2);font-weight:500;font-size:14px}
+        td.num,th.num{text-align:right}
+        .meter{display:flex;align-items:center;gap:8px;min-width:140px}
+        .meter .track{flex:1;height:8px;border-radius:4px;background:var(--track);overflow:hidden}
+        .meter .fill{height:100%;border-radius:4px;background:var(--accent)}
+        .meter .fig{width:3.2em;text-align:right}
+        .bars{display:grid;grid-template-columns:minmax(96px,auto) minmax(60px,1fr) auto;gap:10px 12px;align-items:center;margin-top:12px}
+        .bars .name small{display:block;color:var(--ink-2);font-size:12px}
+        .bars .bar{height:12px;border-radius:0 4px 4px 0;background:var(--accent);min-width:2px}
+        .bars .row{display:contents}
+        .bars .fig{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+        .empty{color:var(--ink-2);font-style:italic;margin:12px 0 0}
+        .legend{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0;color:var(--ink-2);font-size:14px}
+        .legend i{display:inline-block;width:12px;height:2px;vertical-align:middle;margin-right:6px}
+        svg text{fill:var(--ink-2);font-size:12px}
+        [data-tip]{cursor:default}
+        [data-tip]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+        #tip{position:fixed;z-index:10;pointer-events:none;background:var(--surface);color:var(--ink);border:1px solid var(--border);border-radius:8px;padding:6px 10px;font-size:13px;box-shadow:0 4px 16px rgba(0,0,0,.15);max-width:320px}
+        footer{color:var(--ink-2);font-size:14px;margin-top:32px}
+        nav.site{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 24px;font-size:15px;border-bottom:1px solid var(--grid);padding-bottom:12px}
+        nav.site a{text-decoration:none}
+        nav.site a[aria-current]{font-weight:600;color:var(--ink)}
+        nav.site .brand{font-weight:600;color:var(--ink);margin-right:8px}
+        .badge{display:inline-block;padding:1px 8px;border-radius:10px;font-size:13px;line-height:1.5;border:1px solid var(--border);white-space:nowrap;background:var(--page)}
+        .st-published{background:#d9f3e5}.st-missing{background:#fde2e1}.st-to_verify{background:#fdf0cc}.st-not_applicable{background:var(--grid)}
+        .st-machine{background:#e8e2fb}
+        @media (prefers-color-scheme:dark){.st-published{background:#0f3d27}.st-missing{background:#4a1717}.st-to_verify{background:#423208}.st-machine{background:#2d2356}}
+        details{border-top:1px solid var(--grid);padding:10px 0}
+        details:last-of-type{border-bottom:1px solid var(--grid)}
+        summary{cursor:pointer}
+        summary .badge{margin-left:6px}
+        details .body{padding:8px 0 4px 18px}
+        details ul{margin:6px 0;padding-left:20px}
+        .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;word-break:break-all}
+        small.sub,td small{color:var(--ink-2)}
+        input.filter{width:100%;max-width:360px;padding:8px 10px;margin:12px 0 4px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit}
+        table.matrix td,table.matrix th{text-align:center;white-space:nowrap;font-size:13px;padding:6px 6px}
+        table.matrix td:first-child,table.matrix th:first-child{text-align:left}
+        .ok{color:#008a17}.bad{color:#d02f30}
+        @media (prefers-color-scheme:dark){.ok{color:#0aac23}.bad{color:#eb6263}}
+        .crumbs{font-size:14px;color:var(--ink-2);margin:0 0 4px}
+        .nowrap{white-space:nowrap}
+        section.card>p:first-child{margin-top:0}
+        section.card>p:last-child{margin-bottom:0}
+        """;
+
+    /// <param name="prefix">The way back to the site root from this page: "" or "../".</param>
+    /// <param name="current">The navigation entry of this page, by file.</param>
+    public static void Open(StringBuilder b, string title, string description, string prefix, string? current)
+    {
+        b.Append("<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n");
+        b.Append("<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n");
+        b.Append($"<title>{E(title)}</title>\n<meta name=\"description\" content=\"{E(description)}\">\n");
+        b.Append("<style>\n").Append(Css).Append("\n</style>\n</head>\n<body>\n<div class=\"viz-root\">\n<main>\n");
+        b.Append($"<nav class=\"site\" aria-label=\"Site\"><a class=\"brand\" href=\"{prefix}index.html\">Italian Open Data</a>");
+        foreach (var (file, label) in Navigation)
+        {
+            b.Append($"<a href=\"{prefix}{file}\"{(file == current ? " aria-current=\"page\"" : "")}>{E(label)}</a>");
+        }
+
+        b.Append("</nav>\n");
+    }
+
+    public static void Close(StringBuilder b)
+    {
+        b.Append("<footer><p>Italian Open Data is a civic, independent project. It is not affiliated with any public administration. Data is linked from its official sources; we only store descriptions, check results and file fingerprints.</p></footer>\n");
+        b.Append("""
+            </main>
+            </div>
+            <div id="tip" role="tooltip" hidden></div>
+            <script>
+            (()=>{const tip=document.getElementById('tip');
+            const show=(el,x,y)=>{tip.textContent=el.dataset.tip;tip.hidden=false;place(x,y)};
+            const place=(x,y)=>{const w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.min(x+14,innerWidth-w-8)+'px';tip.style.top=Math.min(y+14,innerHeight-h-8)+'px'};
+            document.addEventListener('pointerover',e=>{const el=e.target.closest('[data-tip]');if(el)show(el,e.clientX,e.clientY);else tip.hidden=true});
+            document.addEventListener('pointermove',e=>{if(!tip.hidden)place(e.clientX,e.clientY)});
+            document.addEventListener('focusin',e=>{const el=e.target.closest('[data-tip]');if(el){const r=el.getBoundingClientRect();show(el,r.left,r.bottom)}else tip.hidden=true});
+            document.addEventListener('focusout',()=>{tip.hidden=true});
+            for(const input of document.querySelectorAll('input[data-filter]')){const rows=[...document.querySelectorAll(input.dataset.filter)];
+            input.hidden=false;input.addEventListener('input',()=>{const q=input.value.trim().toLowerCase();for(const r of rows)r.hidden=q!==''&&!r.textContent.toLowerCase().includes(q)})}})();
+            </script>
+            </body>
+            </html>
+
+            """);
+    }
+
+    /// <summary>A text box that hides the elements matching <paramref name="selector"/> whose text does not contain what is typed. Hidden without JavaScript.</summary>
+    public static void Filter(StringBuilder b, string selector, string placeholder) =>
+        b.Append($"<input class=\"filter\" type=\"search\" hidden data-filter=\"{E(selector)}\" placeholder=\"{E(placeholder)}\" aria-label=\"{E(placeholder)}\">");
+
+    private static string E(string text) => WebUtility.HtmlEncode(text);
+}

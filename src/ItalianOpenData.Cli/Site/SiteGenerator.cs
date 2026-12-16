@@ -9,7 +9,7 @@ using ItalianOpenData.Util;
 namespace ItalianOpenData.Site;
 
 /// <summary>
-/// Builds the static GitHub Pages site: one page of aggregate statistics plus the raw data files.
+/// Builds the static GitHub Pages site: the page of aggregate statistics, the pages of <see cref="SitePages"/> and the raw data files.
 /// No JavaScript framework and no external assets: the page works offline and loads instantly.
 /// </summary>
 public static class SiteGenerator
@@ -30,11 +30,18 @@ public static class SiteGenerator
         ("#ee7fac", "#e24d8b"), ("#008a17", "#0aac23"), ("#6a4ce2", "#9887ef"), ("#ec4647", "#eb6263"),
     ];
 
-    public static IReadOnlyList<string> Write(string root, ScoresFile scores, Aggregates aggregates, string? repositoryUrl)
+    public static IReadOnlyList<string> Write(string root, Aggregates aggregates, SitePages.Inputs input)
     {
         var site = Path.Combine(root, RepoPaths.SiteDir);
         var data = Path.Combine(site, "data");
+        var municipalities = Path.Combine(site, "municipalities");
         Directory.CreateDirectory(data);
+        if (Directory.Exists(municipalities))
+        {
+            Directory.Delete(municipalities, recursive: true); // pages of municipalities no longer in the archive go away
+        }
+
+        Directory.CreateDirectory(municipalities);
         var utf8 = new UTF8Encoding(false);
 
         var written = new List<string>();
@@ -45,10 +52,31 @@ public static class SiteGenerator
             written.Add(RepoPaths.Relative(root, path));
         }
 
-        Save("index.html", Page(aggregates, repositoryUrl));
+        Save("index.html", Page(aggregates, input.RepositoryUrl));
         Save(".nojekyll", "");
+        Save("municipalities/index.html", SitePages.MunicipalityList(input));
+        foreach (var m in input.Scores.Municipalities)
+        {
+            Save(SitePages.MunicipalityFile(m.IstatCode), SitePages.Municipality(input, m));
+        }
+
+        Save("survey.html", SitePages.Survey(input));
+        Save("discoveries.html", SitePages.Discoveries(input, input.Repository?.Catalog));
+        Save("links.html", SitePages.Links(input));
+
         Save("data/aggregates.json", JsonSerializer.Serialize(aggregates, AppJsonContext.Default.Aggregates) + "\n");
-        Save("data/scores.json", JsonSerializer.Serialize(scores, AppJsonContext.Default.ScoresFile) + "\n");
+        Save("data/scores.json", JsonSerializer.Serialize(input.Scores, AppJsonContext.Default.ScoresFile) + "\n");
+        Save("data/links.json", JsonSerializer.Serialize(input.State, AppJsonContext.Default.StateFile) + "\n");
+        if (input.Survey is not null)
+        {
+            Save("data/survey.json", JsonSerializer.Serialize(input.Survey, AppJsonContext.Default.SurveyFile) + "\n");
+        }
+
+        if (input.Discoveries is not null)
+        {
+            Save("data/discoveries.json", JsonSerializer.Serialize(input.Discoveries, AppJsonContext.Default.DiscoveryFile) + "\n");
+        }
+
         var history = Path.Combine(root, RepoPaths.ScoresHistoryFile);
         if (File.Exists(history))
         {
@@ -61,61 +89,7 @@ public static class SiteGenerator
     public static string Page(Aggregates a, string? repositoryUrl)
     {
         var b = new StringBuilder();
-        b.Append("""
-            <!DOCTYPE html>
-            <html lang="en">
-            <head>
-            <meta charset="utf-8">
-            <meta name="viewport" content="width=device-width, initial-scale=1">
-            <title>Italian Open Data — statistics</title>
-            <meta name="description" content="How Italian municipalities publish open data: availability, formats, timeliness and what is missing.">
-            <style>
-            :root{color-scheme:light;--surface:#ffffff;--page:#f9f9f9;--ink:#191919;--ink-2:#666666;--grid:#e7e7e7;--axis:#c2c2c2;--border:rgba(11,11,11,.10);--accent:#257de0;--track:#cce3fd;--link:#1b64be}
-            @media (prefers-color-scheme:dark){:root{color-scheme:dark;--surface:#191919;--page:#0b0b0b;--ink:#efefef;--ink-2:#9c9c9c;--grid:#303030;--axis:#474747;--border:rgba(255,255,255,.10);--accent:#338ced;--track:#0e3d7e;--link:#6aabf1}}
-            *{box-sizing:border-box}
-            body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-            .viz-root{background:var(--page);min-height:100vh}
-            main{max-width:960px;margin:0 auto;padding:32px 20px 64px}
-            a{color:var(--link)}
-            h1{font-size:28px;margin:0 0 4px}
-            h2{font-size:20px;margin:0 0 4px}
-            .sub,.note{color:var(--ink-2)}
-            .note{font-size:14px;margin:8px 0 0}
-            section.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px;margin-top:20px}
-            .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:20px}
-            .kpi{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px}
-            .kpi .label{color:var(--ink-2);font-size:14px}
-            .kpi .value{font-size:32px;font-weight:600;line-height:1.2}
-            .kpi .detail{color:var(--ink-2);font-size:13px}
-            .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
-            table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-            th,td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--grid);vertical-align:middle}
-            th{color:var(--ink-2);font-weight:500;font-size:14px}
-            td.num,th.num{text-align:right}
-            .meter{display:flex;align-items:center;gap:8px;min-width:140px}
-            .meter .track{flex:1;height:8px;border-radius:4px;background:var(--track);overflow:hidden}
-            .meter .fill{height:100%;border-radius:4px;background:var(--accent)}
-            .meter .fig{width:3.2em;text-align:right}
-            .bars{display:grid;grid-template-columns:minmax(96px,auto) minmax(60px,1fr) auto;gap:10px 12px;align-items:center;margin-top:12px}
-            .bars .name small{display:block;color:var(--ink-2);font-size:12px}
-            .bars .bar{height:12px;border-radius:0 4px 4px 0;background:var(--accent);min-width:2px}
-            .bars .row{display:contents}
-            .bars .fig{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
-            .empty{color:var(--ink-2);font-style:italic;margin:12px 0 0}
-            .legend{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0;color:var(--ink-2);font-size:14px}
-            .legend i{display:inline-block;width:12px;height:2px;vertical-align:middle;margin-right:6px}
-            svg text{fill:var(--ink-2);font-size:12px}
-            [data-tip]{cursor:default}
-            [data-tip]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-            #tip{position:fixed;z-index:10;pointer-events:none;background:var(--surface);color:var(--ink);border:1px solid var(--border);border-radius:8px;padding:6px 10px;font-size:13px;box-shadow:0 4px 16px rgba(0,0,0,.15);max-width:320px}
-            footer{color:var(--ink-2);font-size:14px;margin-top:32px}
-            </style>
-            </head>
-            <body>
-            <div class="viz-root">
-            <main>
-            """);
-
+        SiteLayout.Open(b, "Italian Open Data — statistics", "How Italian municipalities publish open data: availability, formats, timeliness and what is missing.", "", "index.html");
         b.Append("<h1>Italian Open Data</h1>");
         b.Append("<p class=\"sub\">An independent, citizen-built index of the public data published by Italian municipalities: what exists, where it is, in what state, and what is missing.</p>");
         b.Append($"<p class=\"note\">Scoring method v{E(a.MethodVersion)} · catalog v{E(a.CatalogVersion)} · reference date {a.ReferenceDate:yyyy-MM-dd} · links checked {(a.LinksCheckedAt is { } c ? c.UtcDateTime.ToString("yyyy-MM-dd HH:mm 'UTC'", CultureInfo.InvariantCulture) : "never")}</p>");
@@ -136,7 +110,7 @@ public static class SiteGenerator
         b.Append("<div class=\"table-wrap\"><table><thead><tr><th>Municipality</th><th>Size</th><th>Publication index</th><th>Coverage index</th><th>Census</th><th class=\"num\">Links</th></tr></thead><tbody>");
         foreach (var m in a.MunicipalityScores.OrderBy(m => m.Name, StringComparer.Ordinal))
         {
-            b.Append($"<tr><td>{E(m.Name)}<br><small class=\"sub\">{E(m.Province)} · ISTAT {E(m.IstatCode)}</small></td><td>{E(m.SizeClass)}</td>");
+            b.Append($"<tr><td><a href=\"{SitePages.MunicipalityFile(m.IstatCode)}\">{E(m.Name)}</a><br><small class=\"sub\">{E(m.Province)} · ISTAT {E(m.IstatCode)}</small></td><td>{E(m.SizeClass)}</td>");
             Meter(b, m.PublicationIndex, $"{m.Name}: publication index", "/ 100");
             Meter(b, m.CoverageIndex, $"{m.Name}: coverage index", "%");
             Meter(b, m.CensusProgress, $"{m.Name}: census progress", "%");
@@ -221,31 +195,16 @@ public static class SiteGenerator
         b.Append("<li><a href=\"data/aggregates.json\">aggregates.json</a> — the statistics on this page</li>");
         b.Append("<li><a href=\"data/scores.json\">scores.json</a> — every score, dataset by dataset, with the actions that would raise it</li>");
         b.Append("<li><a href=\"data/history.csv\">history.csv</a> — every index over time</li>");
+        b.Append("<li><a href=\"data/links.json\">links.json</a> — the last check of every link: outcome, format found, size, since when it fails</li>");
+        b.Append("<li><a href=\"data/survey.json\">survey.json</a> — the platform of every municipality (<a href=\"survey.html\">as a page</a>)</li>");
+        b.Append("<li><a href=\"data/discoveries.json\">discoveries.json</a> — what the adapters found (<a href=\"discoveries.html\">as a page</a>)</li>");
         if (repositoryUrl is not null)
         {
             b.Append($"<li><a href=\"{E(repositoryUrl)}\">The repository</a> — catalog, records, the full log of observations and the source code</li>");
         }
 
         b.Append("</ul></section>");
-        b.Append("<footer><p>Italian Open Data is a civic, independent project. It is not affiliated with any public administration. Data is linked from its official sources; we only store descriptions, check results and file fingerprints.</p></footer>");
-
-        b.Append("""
-            </main>
-            </div>
-            <div id="tip" role="tooltip" hidden></div>
-            <script>
-            (()=>{const tip=document.getElementById('tip');
-            const show=(el,x,y)=>{tip.textContent=el.dataset.tip;tip.hidden=false;place(x,y)};
-            const place=(x,y)=>{const w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.min(x+14,innerWidth-w-8)+'px';tip.style.top=Math.min(y+14,innerHeight-h-8)+'px'};
-            document.addEventListener('pointerover',e=>{const el=e.target.closest('[data-tip]');if(el)show(el,e.clientX,e.clientY);else tip.hidden=true});
-            document.addEventListener('pointermove',e=>{if(!tip.hidden)place(e.clientX,e.clientY)});
-            document.addEventListener('focusin',e=>{const el=e.target.closest('[data-tip]');if(el){const r=el.getBoundingClientRect();show(el,r.left,r.bottom)}else tip.hidden=true});
-            document.addEventListener('focusout',()=>{tip.hidden=true});})();
-            </script>
-            </body>
-            </html>
-
-            """);
+        SiteLayout.Close(b);
         return b.ToString();
     }
 
