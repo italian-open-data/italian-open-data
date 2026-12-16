@@ -26,18 +26,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # The AOT binary is rebuilt only when the source code changes.
       - name: Restore the iod binary
         id: binary
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: out/iod
           key: iod-${{ runner.os }}-${{ hashFiles('src/**', 'global.json', 'Directory.Build.props') }}
 
       - if: steps.binary.outputs.cache-hit != 'true'
-        uses: actions/setup-dotnet@v4
+        uses: actions/setup-dotnet@v6
         with:
           global-json-file: global.json
 
@@ -61,7 +61,7 @@ jobs:
           git pull --rebase
           git push
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
@@ -73,7 +73,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
   report-failure:
     needs: check
