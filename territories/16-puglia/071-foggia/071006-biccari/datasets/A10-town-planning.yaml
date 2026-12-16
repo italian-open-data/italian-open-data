@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Biccari"
+landing_page: https://www.comune.biccari.fg.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/19/2050385_000054055_01_PEBA-Bic_Elab_00EE.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/19/2050386_000054056_02_PEBA-Bic_Elab_01RI.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/19/2050387_000054057_03_PEBA-Bic_Elab_02NR.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

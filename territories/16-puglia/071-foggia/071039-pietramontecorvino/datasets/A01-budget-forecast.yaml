@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Pietramontecorvino"
+landing_page: https://www.comune.pietramontecorvino.fg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G604/59/4339174_bilancio_di_previsione_2027_000021133.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G604/59/4339175_G_-Relazione_nota_integrativa_2027_000021134.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G604/59/4339176_1-_EQUILIBRI_DI_BILANCIO_41486304_000021135.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G604/59/3907497_Stampa_bilancio_di_previsione_entrate_tabellare_20_36149985_000019003.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/G604/59/3907540_Stampa_bilancio_di_previsione_uscite_tabellare_202_36150296_000019004.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/G604/59/3907577_Stampa_bilancio_di_previsione_entrate_2024_36150681_000019006.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G604/59/4196668_Stampa_bilancio_di_previsione_entrate_tabellare_20_40262278_000020217.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/G604/59/4196678_Stampa_bilancio_di_previsione_uscite_tabellare_202_40262527_000020218.xlsx
+        declared_format: XLSX
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

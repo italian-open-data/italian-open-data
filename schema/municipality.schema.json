@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Italian Open Data - municipality",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "istat_code",
+    "name",
+    "province",
+    "region",
+    "size_class"
+  ],
+  "properties": {
+    "istat_code": {
+      "type": "string",
+      "pattern": "^[0-9]{6}$",
+      "description": "6-digit ISTAT code, in quotes."
+    },
+    "name": {
+      "type": "string"
+    },
+    "province": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "istat_code",
+        "name"
+      ],
+      "properties": {
+        "istat_code": {
+          "type": "string",
+          "pattern": "^[0-9]+$"
+        },
+        "name": {
+          "type": "string"
+        },
+        "code": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "region": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "istat_code",
+        "name"
+      ],
+      "properties": {
+        "istat_code": {
+          "type": "string",
+          "pattern": "^[0-9]+$"
+        },
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "size_class": {
+      "enum": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "description": "small < 10,000 · medium 10,000-100,000 · large > 100,000 inhabitants"
+    },
+    "population": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "year"
+      ],
+      "properties": {
+        "value": {
+          "type": "integer"
+        },
+        "year": {
+          "type": "integer"
+        },
+        "source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "website": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https?://"
+    },
+    "transparency_section": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https?://"
+    },
+    "open_data_portal": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https?://"
+    },
+    "federated_catalogs": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string",
+        "pattern": "^https?://"
+      }
+    },
+    "services": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "properties": {
+        "urban_public_transport": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

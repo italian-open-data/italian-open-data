@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A03 · Payments data (Dati sui pagamenti)
+# Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
+# Field reference: CONTRIBUTING.md
+expected: A03
+status: published
+holder: "Comune di Orsara di Puglia"
+landing_page: https://www.comune.orsaradipuglia.fg.it/amministrazione-trasparente/pagamenti-dellamministrazione/dati-sui-pagamenti
+license: null
+documented: false
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/81/4145580_Dati_sui_pagamenti_2026_II_TRIMESTRE_000022161.csv
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/81/4145575_Dati_sui_pagamenti_2026_I_TRIMESTRE_000022160.csv
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/81/4145545_Dati_sui_pagamenti_2025_IV_TRIMESTRE_000022159.csv
+        declared_format: CSV
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 3 more publications whose title gives no period, e.g. 'DATI SUI PAGAMENTI AL 31.05.2024'. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

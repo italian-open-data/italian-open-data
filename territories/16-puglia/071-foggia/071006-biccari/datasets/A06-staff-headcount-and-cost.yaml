@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Biccari"
+landing_page: https://www.comune.biccari.fg.it/amministrazione-trasparente/personale/dotazione-organica
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/35/4012723_PIAO_2026_2028_000065374.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/35/4012724_DelGC_49_2026_Approvazione_PIAO_000065375.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/35/4012725_ALLEGATO_1_Mappatura_Processi_2026_000065376.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/35/3519005_PIAO_2025_2027_000062299.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/35/3519006_DG_37_000062300.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/35/3519007_ALLEGATO_1_Mappatura_Processi_2025_000062301.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/35/3378304_delibera_gc147-2024__ulteriore_modifica_sezione_3_3_del_PIAO_000061218.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/35/3378305_STRALCIO_PIAO_2024_2026_SEZIONE_3_3_000061219.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/35/3212569_DelGC_2024_80_000060392.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

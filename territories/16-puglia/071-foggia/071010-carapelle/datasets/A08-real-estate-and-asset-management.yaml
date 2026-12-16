@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Carapelle"
+landing_page: https://trasparenza.parsec326.it/it/web/carapelle/patrimonio-immobiliare
+license: null
+documented: false
+editions:
+  - period: "2010"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/B724/61/3162257_ELENCO_ANBSC_000010032.xlsx
+        declared_format: XLSX
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. 2 more publications whose title gives no period, e.g. 'AVVISO PUBBLICO PER LA CONCESSIONE DI CONTRIBUTI AD ASSOCIAZIONI DI PROMOZIONE SOCIALE, ORGANIZZAZIONI DI VOLONTARIATO, ENTI DEL TERZO SETTORE ED ALTRI ENTI PUBBLICI O PRIVATI PER LA REALIZZAZIONE DI ATTIVITA', PROGETTI E INTERVENTI A FAVORE DI PERSONE CON DISABILITA’ .'. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

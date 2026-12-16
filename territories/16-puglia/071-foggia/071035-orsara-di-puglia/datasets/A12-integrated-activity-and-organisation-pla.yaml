@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Orsara di Puglia"
+landing_page: https://www.comune.orsaradipuglia.fg.it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/90/2783345_000012430_2783323_000012406_PIAO_2023-2025_ORSARA_DI_PUGLIA.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/86/2783323_000012406_PIAO_2023-2025_ORSARA_DI_PUGLIA.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/42/3174584__PIAO_2023-2025_ORSARA_DI_PUGLIA_000016100.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/86/2760032_000012177_PIANO_2022-2024.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/86/2760033_000012178_DELIBERA_G.C._N.147-2022_APPROVAZIONE_PIAO_2022-2024.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 2 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

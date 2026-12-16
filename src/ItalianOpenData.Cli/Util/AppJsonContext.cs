@@ -1,0 +1,21 @@
+using System.Text.Json.Serialization;
+using ItalianOpenData.Checks;
+using ItalianOpenData.Scoring;
+using ItalianOpenData.Site;
+using ItalianOpenData.Discovery;
+using ItalianOpenData.Survey;
+
+namespace ItalianOpenData.Util;
+
+/// <summary>Source-generated JSON serialization: no reflection, safe for Native AOT.</summary>
+[JsonSourceGenerationOptions(
+    PropertyNamingPolicy = JsonKnownNamingPolicy.SnakeCaseLower,
+    DictionaryKeyPolicy = JsonKnownNamingPolicy.Unspecified,
+    WriteIndented = true,
+    DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull)]
+[JsonSerializable(typeof(StateFile))]
+[JsonSerializable(typeof(ScoresFile))]
+[JsonSerializable(typeof(Aggregates))]
+[JsonSerializable(typeof(SurveyFile))]
+[JsonSerializable(typeof(DiscoveryFile))]
+internal sealed partial class AppJsonContext : JsonSerializerContext;

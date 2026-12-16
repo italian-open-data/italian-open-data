@@ -1,0 +1,349 @@
+# yaml-language-server: $schema=../schema/catalog.schema.json
+# Catalog of expected datasets.
+#
+# The reference list of what every municipality should publish. Without it nothing can be called
+# "missing". Every change to this file must bump `version`, because it changes the scores.
+#
+# Fields of each dataset:
+#   id                 Category letter + two digits, stable forever (never reuse a retired id).
+#   frequency          annual | semiannual | quarterly | monthly | on_event | continuous | current
+#   due_after_months   Periodic datasets only: months after the START of a period by which its
+#                      edition should be published (includes a reasonable grace margin).
+#                      Default: period length + 2.
+#   priority           high (weight 3) | medium (2) | low (1)
+#   holder             municipality | other — who is expected to publish it.
+#   applies_when       "always", or a service flag of municipality.yaml (e.g. urban_public_transport).
+#   preferred_formats  Formats that would earn full marks.
+
+version: "0.1"
+
+categories:
+  - id: A
+    name: Mandatory transparency (Legislative Decree 33/2013)
+    name_it: Trasparenza obbligatoria (d.lgs. 33/2013)
+    counts_for_publication_index: true
+  - id: B
+    name: Service data
+    name_it: Dati di servizio
+    counts_for_publication_index: true
+  - id: C
+    name: Data about the territory published by other bodies
+    name_it: Dati sul territorio pubblicati da altri enti
+    counts_for_publication_index: false
+
+datasets:
+  # ── A · Mandatory transparency ────────────────────────────────────────────────────────────────
+  - id: A01
+    category: A
+    title: Budget forecast
+    title_it: Bilancio di previsione
+    legal_basis: "D.Lgs. 33/2013, art. 29"
+    frequency: annual
+    due_after_months: 4
+    priority: high
+    holder: municipality
+    preferred_formats: [CSV, XLSX]
+    notes: Approved by 31 December of the previous year, often later; published within 30 days.
+
+  - id: A02
+    category: A
+    title: Annual financial statement
+    title_it: Rendiconto di gestione (bilancio consuntivo)
+    legal_basis: "D.Lgs. 33/2013, art. 29"
+    frequency: annual
+    due_after_months: 17
+    priority: high
+    holder: municipality
+    preferred_formats: [CSV, XLSX]
+    notes: Approved by 30 April of the following year; published within 30 days.
+
+  - id: A03
+    category: A
+    title: Payments data
+    title_it: Dati sui pagamenti
+    legal_basis: "D.Lgs. 33/2013, art. 4-bis"
+    frequency: quarterly
+    due_after_months: 4
+    priority: high
+    holder: municipality
+    preferred_formats: [CSV]
+
+  - id: A04
+    category: A
+    title: Payment timeliness indicator
+    title_it: Indicatore di tempestività dei pagamenti
+    legal_basis: "D.Lgs. 33/2013, art. 33"
+    frequency: quarterly
+    due_after_months: 4
+    priority: medium
+    holder: municipality
+    preferred_formats: [CSV]
+
+  - id: A05
+    category: A
+    title: Grants, subsidies and economic benefits
+    title_it: Sovvenzioni, contributi, sussidi e vantaggi economici
+    legal_basis: "D.Lgs. 33/2013, artt. 26-27"
+    frequency: annual
+    due_after_months: 14
+    priority: high
+    holder: municipality
+    preferred_formats: [CSV]
+    notes: Contains personal data of beneficiaries; we only check that it exists and how it is published.
+
+  - id: A06
+    category: A
+    title: Staff headcount and cost
+    title_it: Dotazione organica e costo del personale
+    legal_basis: "D.Lgs. 33/2013, art. 16"
+    frequency: annual
+    due_after_months: 18
+    priority: medium
+    holder: municipality
+    preferred_formats: [CSV]
+
+  - id: A07
+    category: A
+    title: Staff absence rates
+    title_it: Tassi di assenza del personale
+    legal_basis: "D.Lgs. 33/2013, art. 16"
+    frequency: quarterly
+    due_after_months: 5
+    priority: low
+    holder: municipality
+    preferred_formats: [CSV]
+
+  - id: A08
+    category: A
+    title: Real estate and asset management
+    title_it: Beni immobili e gestione del patrimonio
+    legal_basis: "D.Lgs. 33/2013, art. 30"
+    frequency: annual
+    due_after_months: 14
+    priority: medium
+    holder: municipality
+    preferred_formats: [CSV, GEOJSON]
+
+  - id: A09
+    category: A
+    title: Public works programme
+    title_it: Opere pubbliche (programma triennale)
+    legal_basis: "D.Lgs. 33/2013, art. 38"
+    frequency: annual
+    due_after_months: 4
+    priority: high
+    holder: municipality
+    preferred_formats: [CSV]
+
+  - id: A10
+    category: A
+    title: Town planning
+    title_it: Pianificazione e governo del territorio
+    legal_basis: "D.Lgs. 33/2013, art. 39"
+    frequency: on_event
+    priority: medium
+    holder: municipality
+    preferred_formats: [SHP, GEOJSON]
+
+  - id: A11
+    category: A
+    title: Environmental information
+    title_it: Informazioni ambientali
+    legal_basis: "D.Lgs. 33/2013, art. 40"
+    frequency: on_event
+    priority: medium
+    holder: municipality
+    preferred_formats: [CSV]
+
+  - id: A12
+    category: A
+    title: Integrated activity and organisation plan (PIAO)
+    title_it: Piano integrato di attività e organizzazione (PIAO)
+    legal_basis: "D.L. 80/2021, art. 6"
+    frequency: annual
+    due_after_months: 4
+    priority: low
+    holder: municipality
+    preferred_formats: [PDF]
+
+  # ── B · Service data ──────────────────────────────────────────────────────────────────────────
+  - id: B01
+    category: B
+    title: Urban public transport timetables and stops
+    title_it: Trasporto pubblico urbano - orari e fermate
+    frequency: current
+    priority: high
+    holder: municipality
+    applies_when: urban_public_transport
+    preferred_formats: [GTFS]
+    notes: Often published by the transport operator on behalf of the municipality.
+
+  - id: B02
+    category: B
+    title: Urban public transport real-time positions
+    title_it: Trasporto pubblico urbano - posizioni in tempo reale
+    frequency: continuous
+    priority: medium
+    holder: municipality
+    applies_when: urban_public_transport
+    preferred_formats: [GTFS-RT]
+
+  - id: B03
+    category: B
+    title: Waste collection calendar and zones
+    title_it: Raccolta rifiuti - calendario e zone
+    frequency: annual
+    due_after_months: 1
+    priority: high
+    holder: municipality
+    preferred_formats: [CSV, GEOJSON, ICS]
+
+  - id: B04
+    category: B
+    title: Municipal facilities (offices, sports facilities, libraries)
+    title_it: Strutture comunali (uffici, impianti sportivi, biblioteche)
+    frequency: current
+    priority: medium
+    holder: municipality
+    preferred_formats: [CSV, GEOJSON]
+
+  - id: B05
+    category: B
+    title: Parking, limited traffic zones and disabled parking spaces
+    title_it: Parcheggi, ZTL e stalli per disabili
+    frequency: current
+    priority: medium
+    holder: municipality
+    preferred_formats: [GEOJSON, CSV]
+
+  - id: B06
+    category: B
+    title: Public defibrillators (AED)
+    title_it: Defibrillatori (DAE) pubblici
+    frequency: current
+    priority: medium
+    holder: municipality
+    preferred_formats: [CSV, GEOJSON]
+
+  - id: B07
+    category: B
+    title: Events and culture
+    title_it: Eventi e cultura
+    frequency: current
+    priority: low
+    holder: municipality
+    preferred_formats: [ICS, CSV]
+
+  - id: B08
+    category: B
+    title: Public Wi-Fi hotspots
+    title_it: Wi-Fi pubblico
+    frequency: current
+    priority: low
+    holder: municipality
+    preferred_formats: [CSV, GEOJSON]
+
+  - id: B09
+    category: B
+    title: Markets and fairs
+    title_it: Mercati e fiere
+    frequency: current
+    priority: low
+    holder: municipality
+    preferred_formats: [CSV]
+
+  # ── C · Data about the territory published by other bodies ───────────────────────────────────
+  - id: C01
+    category: C
+    title: Resident population
+    title_it: Popolazione residente
+    frequency: annual
+    due_after_months: 18
+    priority: high
+    holder: other
+    typical_source: ISTAT
+    preferred_formats: [CSV]
+
+  - id: C02
+    category: C
+    title: Harmonised budgets
+    title_it: Bilanci armonizzati
+    frequency: annual
+    due_after_months: 20
+    priority: high
+    holder: other
+    typical_source: MEF - BDAP / OpenBDAP
+    preferred_formats: [CSV]
+
+  - id: C03
+    category: C
+    title: Receipts and payments (SIOPE)
+    title_it: Incassi e pagamenti (SIOPE)
+    frequency: monthly
+    due_after_months: 3
+    priority: medium
+    holder: other
+    typical_source: SIOPE - Banca d'Italia / MEF
+    preferred_formats: [CSV]
+
+  - id: C04
+    category: C
+    title: Municipal waste and separate collection
+    title_it: Rifiuti urbani e raccolta differenziata
+    frequency: annual
+    due_after_months: 24
+    priority: high
+    holder: other
+    typical_source: ISPRA - Catasto rifiuti
+    preferred_formats: [CSV]
+
+  - id: C05
+    category: C
+    title: Public contracts
+    title_it: Contratti pubblici
+    frequency: continuous
+    priority: high
+    holder: other
+    typical_source: ANAC - BDNCP
+    preferred_formats: [CSV, JSON]
+
+  - id: C06
+    category: C
+    title: Funded projects (cohesion policy, PNRR)
+    title_it: Progetti finanziati (coesione, PNRR)
+    frequency: current
+    priority: medium
+    holder: other
+    typical_source: OpenCoesione, Italia Domani
+    preferred_formats: [CSV]
+
+  - id: C07
+    category: C
+    title: Transparency compliance checks
+    title_it: Esiti dei controlli di trasparenza
+    frequency: current
+    priority: low
+    holder: other
+    typical_source: ANAC - TrasparenzAI
+    preferred_formats: [CSV, JSON]
+
+  - id: C08
+    category: C
+    title: Election results
+    title_it: Risultati elettorali
+    frequency: on_event
+    priority: low
+    holder: other
+    typical_source: Ministero dell'Interno - Eligendo
+    preferred_formats: [CSV]
+
+  - id: C09
+    category: C
+    title: Land consumption
+    title_it: Consumo di suolo
+    frequency: annual
+    due_after_months: 22
+    priority: low
+    holder: other
+    typical_source: ISPRA
+    preferred_formats: [CSV, SHP]

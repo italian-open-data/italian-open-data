@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A11 · Environmental information (Informazioni ambientali)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
+# Field reference: CONTRIBUTING.md
+expected: A11
+status: missing
+holder: null
+landing_page: null
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: pilot-census
+  verified_on: 2026-12-16
+  notes: >-
+    'Informazioni ambientali' and all its sub-sections are empty on both portals.

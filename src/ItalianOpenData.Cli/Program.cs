@@ -1,0 +1,534 @@
+using System.Globalization;
+using System.Net;
+using ItalianOpenData;
+using ItalianOpenData.Checks;
+using ItalianOpenData.Loading;
+using ItalianOpenData.Report;
+using ItalianOpenData.Scoring;
+using ItalianOpenData.Site;
+using ItalianOpenData.Discovery;
+using ItalianOpenData.Discovery.Adapters;
+using ItalianOpenData.Survey;
+using ItalianOpenData.Web;
+using ItalianOpenData.Yaml;
+
+const string Usage = """
+    Italian Open Data — index and score the open data of Italian municipalities.
+
+    Usage: iod <command> [options]
+
+    Commands:
+      validate               Check the catalog, municipalities and dataset records
+      scaffold <istat-code>  Create a 'to_verify' record for every catalog entry a municipality lacks
+      check                  Check every link; append to observations/ and update state/latest.json
+      score                  Compute scores/latest.json and scores/history.csv
+      report                 Write the README.md of every municipality and territories/README.md
+      site                   Build the statistics site into site/
+      run                    validate, check, score, report and site, in this order
+      survey                 Recognise the software platforms of municipalities (list from IndicePA);
+                             writes survey/latest.json and survey/README.md
+      apply                  Turn discoveries/latest.json into records (new municipalities included), marked
+                             'verified_by: iod-discover' until a person reviews them
+      discover               Read the transparency sections of surveyed municipalities whose platform has
+                             an adapter; writes proposals to discoveries/latest.json and discoveries/README.md
+
+    Options:
+      --root <dir>       Repository root (default: found from the current folder)
+      --today <date>     Reference date YYYY-MM-DD for timeliness (default: today, UTC)
+      --only <istat>     check: only this municipality
+      --delay <seconds>  check: pause between two requests to the same host (default 2)
+      --timeout <secs>   check: per-request timeout (default 30)
+      --max-mb <n>       check: largest file to download, in MB (default 100)
+      --province <code>  survey, discover: the municipalities of this province (3-digit ISTAT code, e.g. 071)
+      --istat <code>     survey, discover: a single municipality (6-digit ISTAT code)
+    """;
+
+if (args.Length == 0 || args[0] is "-h" or "--help" or "help")
+{
+    Console.WriteLine(Usage);
+    return args.Length == 0 ? 2 : 0;
+}
+
+var command = args[0];
+var positional = new List<string>();
+var options = new Dictionary<string, string>(StringComparer.Ordinal);
+for (var i = 1; i < args.Length; i++)
+{
+    if (args[i].StartsWith("--", StringComparison.Ordinal))
+    {
+        if (i + 1 >= args.Length)
+        {
+            return UsageError($"option {args[i]} needs a value");
+        }
+
+        options[args[i][2..]] = args[++i];
+    }
+    else
+    {
+        positional.Add(args[i]);
+    }
+}
+
+string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat"];
+foreach (var key in options.Keys.Where(k => !known.Contains(k)))
+{
+    return UsageError($"unknown option --{key}");
+}
+
+var root = options.TryGetValue("root", out var rootOption) ? Path.GetFullPath(rootOption) : RepoPaths.FindRoot(Environment.CurrentDirectory);
+if (root is null || !File.Exists(Path.Combine(root, RepoPaths.CatalogFile)))
+{
+    Console.Error.WriteLine($"error: cannot find {RepoPaths.CatalogFile}; run inside the repository or pass --root");
+    return 2;
+}
+
+// Whole seconds: keeps timestamps in the committed files short and the diffs readable.
+var now = DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds());
+var today = DateOnly.FromDateTime(now.UtcDateTime);
+if (options.TryGetValue("today", out var todayOption))
+{
+    if (!DateOnly.TryParseExact(todayOption, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out today))
+    {
+        return UsageError("--today must be a date in the form YYYY-MM-DD");
+    }
+}
+
+try
+{
+    switch (command)
+    {
+        case "validate":
+            return Validate(out _) ? 0 : 1;
+
+        case "scaffold":
+            return RunScaffold();
+
+        case "check":
+            {
+                if (!Validate(out var repository))
+                {
+                    return 1;
+                }
+
+                return await Check(repository!) ? 0 : 3;
+            }
+
+        case "score":
+            {
+                if (!Validate(out var repository))
+                {
+                    return 1;
+                }
+
+                Score(repository!);
+                return 0;
+            }
+
+        case "report":
+            return Report() ? 0 : 3;
+
+        case "site":
+            return Site() ? 0 : 3;
+
+        case "run":
+            {
+                if (!Validate(out var repository))
+                {
+                    return 1;
+                }
+
+                var checkedOk = await Check(repository!);
+                Score(repository!);
+                var ok = Report() && Site();
+                return checkedOk && ok ? 0 : 3;
+            }
+
+        case "survey":
+            return await RunSurvey();
+
+        case "discover":
+            return await RunDiscover();
+
+        case "apply":
+            return await RunApply();
+
+        default:
+            return UsageError($"unknown command '{command}'");
+    }
+}
+catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or System.Text.Json.JsonException or ArgumentException or HttpRequestException or InvalidDataException)
+{
+    Console.Error.WriteLine($"error: {ex.Message}");
+    return 3;
+}
+
+bool Validate(out Repository? repository)
+{
+    var diagnostics = new Diagnostics();
+    repository = RepositoryLoader.Load(root, diagnostics);
+
+    // The platforms catalog is only used by `survey`, but a broken signature should fail CI like any other file.
+    var platforms = File.Exists(Path.Combine(root, PlatformCatalog.FileName)) ? PlatformCatalog.Load(root, diagnostics) : null;
+    if (repository is not null && File.Exists(Path.Combine(root, TransparencySections.FileName)))
+    {
+        TransparencySections.Load(root, repository.Catalog, diagnostics);
+    }
+    var annotate = Environment.GetEnvironmentVariable("GITHUB_ACTIONS") == "true";
+    foreach (var d in diagnostics.Items)
+    {
+        Console.Error.WriteLine(annotate ? d.ToGitHubAnnotation() : d.ToString());
+    }
+
+    if (repository is not null)
+    {
+        var records = repository.Municipalities.Sum(m => m.Datasets.Count);
+        Console.WriteLine($"validate: catalog v{repository.Catalog.Version} ({repository.Catalog.Datasets.Count} datasets), {repository.Municipalities.Count} municipalities, {records} records{(platforms is null ? "" : $", {platforms.Platforms.Count} platforms")}; {diagnostics.ErrorCount} errors, {diagnostics.WarningCount} warnings");
+    }
+
+    return repository is not null && !diagnostics.HasErrors;
+}
+
+int RunScaffold()
+{
+    if (positional.Count != 1)
+    {
+        return UsageError("scaffold needs exactly one ISTAT code");
+    }
+
+    if (!Validate(out var repository))
+    {
+        return 1;
+    }
+
+    var municipality = repository!.Municipalities.FirstOrDefault(m => m.Info.IstatCode == positional[0]);
+    if (municipality is null)
+    {
+        Console.Error.WriteLine($"error: no municipality with ISTAT code {positional[0]} (create its municipality.yaml first)");
+        return 2;
+    }
+
+    var created = Scaffold.Run(repository, municipality);
+    foreach (var file in created)
+    {
+        Console.WriteLine($"  created {file}");
+    }
+
+    Console.WriteLine($"scaffold: {created.Count} records created for {municipality.Info.Name}");
+    return 0;
+}
+
+async Task<bool> Check(Repository repository)
+{
+    var checkOptions = new CheckOptions
+    {
+        DelayPerHost = TimeSpan.FromSeconds(Number("delay", 2)),
+        Timeout = TimeSpan.FromSeconds(Number("timeout", 30)),
+        MaxBytes = (long)(Number("max-mb", 100) * 1024 * 1024),
+        OnlyIstatCode = options.GetValueOrDefault("only"),
+        UserAgent = $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})",
+    };
+
+    using var handler = new SocketsHttpHandler
+    {
+        AllowAutoRedirect = true,
+        MaxAutomaticRedirections = 5,
+        AutomaticDecompression = DecompressionMethods.All,
+        ConnectTimeout = TimeSpan.FromSeconds(15),
+        PooledConnectionLifetime = TimeSpan.FromMinutes(2),
+    };
+
+    var statePath = Path.Combine(root, RepoPaths.StateFile);
+    var previous = StateFile.Load(statePath);
+    var targets = Checker.CollectTargets(repository, checkOptions.OnlyIstatCode);
+    Console.WriteLine($"check: {targets.Select(t => t.Url).Distinct(StringComparer.Ordinal).Count()} links from {targets.Count} references");
+
+    var checker = new Checker(handler, checkOptions, () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()), Console.Out);
+    var result = await checker.RunAsync(repository, previous, CancellationToken.None);
+    result.State.Save(statePath);
+    var log = result.Targets.Count == 0 ? null : ObservationLog.Append(root, result, previous, repository.Catalog.Version);
+
+    var summary = string.Join(", ", result.OutcomeCounts.OrderBy(c => c.Key).Select(c => $"{c.Value} {EnumText.ToSnake(c.Key)}"));
+    Console.WriteLine($"check: {result.UrlsChecked} links checked ({(summary.Length == 0 ? "none" : summary)}); {result.UrlsChanged} changed since last run");
+    if (log is not null)
+    {
+        Console.WriteLine($"check: observations appended to {RepoPaths.Relative(root, log)}");
+    }
+
+    return true;
+}
+
+async Task<int> RunSurvey()
+{
+    var province = options.GetValueOrDefault("province");
+    var istat = options.GetValueOrDefault("istat");
+    if ((province is null) == (istat is null))
+    {
+        return UsageError("survey needs either --province <3-digit code> or --istat <6-digit code>");
+    }
+
+    if ((province is not null && (province.Length != 3 || !province.All(char.IsAsciiDigit)))
+        || (istat is not null && (istat.Length != 6 || !istat.All(char.IsAsciiDigit))))
+    {
+        return UsageError("--province takes a 3-digit ISTAT code (e.g. 071), --istat a 6-digit one (e.g. 071020)");
+    }
+
+    var diagnostics = new Diagnostics();
+    var platforms = PlatformCatalog.Load(root, diagnostics);
+    foreach (var d in diagnostics.Items)
+    {
+        Console.Error.WriteLine(d.ToString());
+    }
+
+    if (platforms is null)
+    {
+        return 1;
+    }
+
+    using var handler = new SocketsHttpHandler
+    {
+        AllowAutoRedirect = true,
+        MaxAutomaticRedirections = 8,
+        AutomaticDecompression = DecompressionMethods.All,
+        ConnectTimeout = TimeSpan.FromSeconds(15),
+        PooledConnectionLifetime = TimeSpan.FromMinutes(2),
+    };
+    using var client = new HttpClient(handler) { Timeout = System.Threading.Timeout.InfiniteTimeSpan };
+    var userAgent = $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})";
+    client.DefaultRequestHeaders.TryAddWithoutValidation("User-Agent", userAgent);
+
+    var all = await IndicePa.FetchMunicipalitiesAsync(client, CancellationToken.None);
+    var selected = all.Where(m => istat is not null ? m.IstatCode == istat : m.IstatCode.StartsWith(province!, StringComparison.Ordinal)).ToList();
+    Console.WriteLine($"survey: {selected.Count} municipalities selected out of {all.Count} in IndicePA");
+    if (selected.Count == 0)
+    {
+        return 2;
+    }
+
+    var surveyOptions = new SurveyOptions
+    {
+        DelayPerHost = TimeSpan.FromSeconds(Number("delay", 2)),
+        Timeout = TimeSpan.FromSeconds(Number("timeout", 25)),
+        UserAgent = userAgent,
+    };
+    var surveyor = new Surveyor(client, platforms, surveyOptions, () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()), Console.Out);
+    var entries = await surveyor.RunAsync(selected, CancellationToken.None);
+
+    var merged = SurveyWriter.Merge(SurveyWriter.Load(root), entries, platforms, now);
+    SurveyWriter.Save(root, merged);
+    SurveyWriter.WriteReport(root, merged, platforms);
+    var counts = entries.GroupBy(e => e.Result).OrderByDescending(g => g.Count()).Select(g => $"{g.Count()} {g.Key.Replace('_', ' ')}");
+    Console.WriteLine($"survey: {string.Join(", ", counts)}");
+    Console.WriteLine($"survey: written {SurveyWriter.LatestFile} and {SurveyWriter.ReportFile}");
+    return 0;
+}
+
+async Task<int> RunDiscover()
+{
+    var province = options.GetValueOrDefault("province");
+    var istat = options.GetValueOrDefault("istat");
+    if ((province is not null && (province.Length != 3 || !province.All(char.IsAsciiDigit)))
+        || (istat is not null && (istat.Length != 6 || !istat.All(char.IsAsciiDigit))))
+    {
+        return UsageError("--province takes a 3-digit ISTAT code (e.g. 071), --istat a 6-digit one (e.g. 071020)");
+    }
+
+    if (!Validate(out var repository))
+    {
+        return 1;
+    }
+
+    var diagnostics = new Diagnostics();
+    var sections = TransparencySections.Load(root, repository!.Catalog, diagnostics);
+    foreach (var d in diagnostics.Items)
+    {
+        Console.Error.WriteLine(d.ToString());
+    }
+
+    if (sections is null)
+    {
+        return 1;
+    }
+
+    var survey = SurveyWriter.Load(root);
+    if (survey.Municipalities.Count == 0)
+    {
+        Console.Error.WriteLine($"error: {SurveyWriter.LatestFile} is empty: run 'iod survey' first");
+        return 3;
+    }
+
+    using var handler = new SocketsHttpHandler
+    {
+        AllowAutoRedirect = true,
+        MaxAutomaticRedirections = 8,
+        AutomaticDecompression = DecompressionMethods.All,
+        ConnectTimeout = TimeSpan.FromSeconds(15),
+        PooledConnectionLifetime = TimeSpan.FromMinutes(2),
+    };
+    using var client = new HttpClient(handler) { Timeout = System.Threading.Timeout.InfiniteTimeSpan };
+    var userAgent = $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})";
+    var web = new PoliteFetcher(client, new FetcherOptions
+    {
+        UserAgent = userAgent,
+        DelayPerHost = TimeSpan.FromSeconds(Number("delay", 2)),
+        Timeout = TimeSpan.FromSeconds(Number("timeout", 25)),
+    });
+    var discoverer = new Discoverer(
+        web,
+        [new ParsecAdapter()],
+        sections,
+        repository.Catalog,
+        new DiscoveryOptions(),
+        () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()),
+        Console.Out);
+
+    var selected = survey.Municipalities
+        .Where(e => istat is not null ? e.IstatCode == istat : province is null || e.IstatCode.StartsWith(province, StringComparison.Ordinal))
+        .Where(e => discoverer.HasAdapter(e.TransparencyPlatform) && e.TransparencyUrl is not null && e.Result != EnumText.ToSnake(SurveyClass.RobotsBlocked))
+        .ToList();
+    Console.WriteLine($"discover: {selected.Count} municipalities on a platform with an adapter");
+    if (selected.Count == 0)
+    {
+        return 2;
+    }
+
+    var results = await discoverer.RunAsync(selected, CancellationToken.None);
+    var merged = DiscoveryWriter.Merge(DiscoveryWriter.Load(root), results, sections.Version, now);
+    DiscoveryWriter.Save(root, merged);
+    DiscoveryWriter.WriteReport(root, merged, repository.Catalog);
+    Console.WriteLine($"discover: written {DiscoveryWriter.LatestFile} and {DiscoveryWriter.ReportFile}");
+    return 0;
+}
+
+async Task<int> RunApply()
+{
+    var province = options.GetValueOrDefault("province");
+    var istat = options.GetValueOrDefault("istat");
+    if (!Validate(out var repository))
+    {
+        return 1;
+    }
+
+    var diagnostics = new Diagnostics();
+    var sections = TransparencySections.Load(root, repository!.Catalog, diagnostics);
+    if (sections is null)
+    {
+        return 1;
+    }
+
+    var discoveries = DiscoveryWriter.Load(root);
+    discoveries.Municipalities = discoveries.Municipalities
+        .Where(m => istat is not null ? m.IstatCode == istat : province is null || m.IstatCode.StartsWith(province, StringComparison.Ordinal))
+        .ToList();
+    if (discoveries.Municipalities.Count == 0)
+    {
+        Console.Error.WriteLine($"error: nothing to apply in {DiscoveryWriter.LatestFile}: run 'iod discover' first");
+        return 3;
+    }
+
+    using var client = new HttpClient { Timeout = TimeSpan.FromSeconds(30) };
+    client.DefaultRequestHeaders.TryAddWithoutValidation("User-Agent", $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})");
+    var result = await DiscoveryApplier.ApplyAsync(
+        repository, discoveries, SurveyWriter.Load(root), sections, code => DiscoveryApplier.FetchPopulationAsync(client, code), today);
+    foreach (var skipped in result.Skipped)
+    {
+        Console.WriteLine($"apply: skipped {skipped}");
+    }
+
+    // The datasets outside the transparency map (B, C) get 'to_verify' records, as `iod scaffold` would.
+    var scaffolded = 0;
+    if (result.CreatedMunicipalities.Count > 0 && Validate(out var reloaded))
+    {
+        foreach (var directory in result.CreatedMunicipalities)
+        {
+            var entry = reloaded!.Municipalities.First(m => m.RelativeDirectory == directory);
+            scaffolded += Scaffold.Run(reloaded, entry).Count;
+        }
+    }
+
+    Console.WriteLine($"apply: {result.CreatedMunicipalities.Count} municipalities created, {result.WrittenRecords.Count} records written from discoveries, {scaffolded} to research by hand, {result.KeptRecords.Count} kept (already verified by a person)");
+    return Validate(out _) ? 0 : 1;
+}
+
+void Score(Repository repository)
+{
+    var state = StateFile.Load(Path.Combine(root, RepoPaths.StateFile));
+    var scores = Scorer.Score(repository, state, today, now);
+    ScoreWriter.WriteLatest(root, scores);
+    ScoreWriter.AppendHistory(root, scores);
+    foreach (var m in scores.Municipalities)
+    {
+        Console.WriteLine($"score: {m.Name,-12} publication {Show(m.PublicationIndex),5}  coverage {Show(m.CoverageIndex),5}  census {Show(m.CensusProgress),5}%");
+    }
+}
+
+bool Report()
+{
+    var scores = ScoreWriter.ReadLatest(root);
+    if (scores is null)
+    {
+        Console.Error.WriteLine($"error: {RepoPaths.ScoresLatestFile} not found: run 'iod score' first");
+        return false;
+    }
+
+    var written = ReportGenerator.Write(root, scores);
+    Console.WriteLine($"report: {written.Count} files written");
+    return true;
+}
+
+bool Site()
+{
+    var scores = ScoreWriter.ReadLatest(root);
+    if (scores is null)
+    {
+        Console.Error.WriteLine($"error: {RepoPaths.ScoresLatestFile} not found: run 'iod score' first");
+        return false;
+    }
+
+    var state = StateFile.Load(Path.Combine(root, RepoPaths.StateFile));
+    var aggregates = Aggregates.Compute(root, scores, state);
+    var written = SiteGenerator.Write(root, scores, aggregates, RepositoryUrl());
+    Console.WriteLine($"site: {written.Count} files written to {RepoPaths.SiteDir}/");
+
+    // The same figures, in short, on the repository's main page (README.md and README.it.md).
+    var survey = File.Exists(Path.Combine(root, SurveyWriter.LatestFile)) ? SurveyWriter.Load(root) : null;
+    var readmes = ReadmeStats.Update(root, aggregates, survey, ReadmeStats.SiteUrl());
+    Console.WriteLine(readmes.Count == 0 ? "site: README figures unchanged" : $"site: figures updated in {string.Join(", ", readmes)}");
+    return true;
+}
+
+double Number(string key, double fallback)
+{
+    if (!options.TryGetValue(key, out var text))
+    {
+        return fallback;
+    }
+
+    if (double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) && value >= 0)
+    {
+        return value;
+    }
+
+    throw new ArgumentException($"--{key} must be a non-negative number");
+}
+
+static string? RepositoryUrl()
+{
+    var explicitUrl = Environment.GetEnvironmentVariable("IOD_REPOSITORY_URL");
+    if (!string.IsNullOrEmpty(explicitUrl))
+    {
+        return explicitUrl;
+    }
+
+    var server = Environment.GetEnvironmentVariable("GITHUB_SERVER_URL");
+    var repository = Environment.GetEnvironmentVariable("GITHUB_REPOSITORY");
+    return string.IsNullOrEmpty(server) || string.IsNullOrEmpty(repository) ? null : $"{server}/{repository}";
+}
+
+static string Show(double? value) => value?.ToString("0.0", CultureInfo.InvariantCulture) ?? "–";
+
+static int UsageError(string message)
+{
+    Console.Error.WriteLine($"error: {message}");
+    Console.Error.WriteLine("run 'iod --help' for usage");
+    return 2;
+}

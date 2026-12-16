@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# B01 · Urban public transport timetables and stops (Trasporto pubblico urbano - orari e fermate)
+# Frequency: current · priority: high
+# Field reference: CONTRIBUTING.md
+expected: B01
+status: published
+holder: ATAF S.p.A.
+landing_page: https://www.ataf.fg.it/?page_id=1064
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.ataf.fg.it/wp-content/uploads/2026/08/ORARIO_2_aggiornato_7_settembre_2026.pdf
+        declared_format: PDF
+      - url: https://www.ataf.fg.it/wp-content/uploads/2026/07/RETE-SCOLASTICA-2026-2027.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: pilot-census
+  verified_on: 2026-12-16
+  notes: >-
+    Urban buses run by ATAF S.p.A. (municipal company). Timetables and network maps are PDF (winter timetable updated 7 September 2026); stop times only through a web app (ssl.autoroute.it). No GTFS found on the ATAF site, dati.puglia.it or dati.gov.it.

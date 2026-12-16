@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Celle di San Vito"
+landing_page: https://www.comune.celledisanvito.fg.it/amministrazione-trasparente/personale/dotazione-organica
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C442/35/4263432__DelGC_2026_45_v2_000010335.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C442/35/4263433_PIAO_CELLE_MODIFICATO_G.C._n._45_2026_000010336.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C442/35/4047818_delibera_di_G.C._n._23_del_20.03.2026_000009815.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C442/35/3646970_PIAO_2025-2027_000008757.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C442/35/3820650_modello_2024_C_2140_1_RALN_000009289.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C442/35/3646971_dotazione_organica_2024_000008756.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

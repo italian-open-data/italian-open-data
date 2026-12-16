@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Volturara Appula"
+landing_page: https://www.comune.volturaraappula.fg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/M131/59/3885373_entrate_tabellare_2026_35789741_000008895.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/M131/59/3885374_uscite_tabellare_2026_35789759_000008894.xlsx
+        declared_format: XLSX
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/M131/59/3436000_Bilancio_di_previsione_entrate_tabellare_2025-2027_28721563_000007633.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/M131/59/3436001_bilancio_di_previsione_uscite_tabellare_2025-2027_28721602_000007634.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/M131/59/2992554_Stampa_bilancio_di_previsione_uscite_tabellare_202_21430549_000006452.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/M131/59/2992555_Stampa_bilancio_di_previsione_entrate_tabellare_20_21427736_000006453.xlsx
+        declared_format: XLSX
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

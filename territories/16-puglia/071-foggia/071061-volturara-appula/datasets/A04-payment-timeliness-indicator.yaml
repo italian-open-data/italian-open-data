@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Volturara Appula"
+landing_page: https://www.comune.volturaraappula.fg.it/amministrazione-trasparente/pagamenti-dellamministrazione/indicatore-di-tempestivita-dei-pagamenti
+license: null
+documented: false
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/M131/67/4028039_Stampa_indicatore_di_tempestivit%E0_dei_pagamenti_20_37951906_000009200.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/M131/67/3885498__tempestivit%E0_dei_pagamenti_2025_4_35790823_000008902.pdf
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/M131/67/3885480_tempestivit%E0_dei_pagamenti_2025_3_35790786_000008901.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

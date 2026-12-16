@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Castelnuovo della Daunia"
+landing_page: https://www.comune.castelnuovodelladaunia.fg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/59/4147695_BILANCIO_2026_2028_ENTRATE_000015545.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/59/4147696_BILANCIO_2026_2028_USCITE_000015546.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/59/4147697_bilancio_di_previsione_2026_2028_entrate_tabellare_000015547.xlsx
+        declared_format: XLSX
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/59/3424925_ENTRATE_DATI_PREVISIONI_2025_000013342.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/59/3424926_SPESE_DATI_PREVISIONALI_2025_2027_000013343.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/59/3424927_Entrate__bilancio_di_previsione_2025_2027_taellare_000013344.xlsx
+        declared_format: XLSX
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/59/3371073_Stampa_bilancio_di_previsione_entrate_2024_24370175_000011727.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/59/3371074_Stampa_bilancio_di_previsione_uscite_2024_24370183_000011728.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/59/3371075_Stampa_bilancio_di_previsione_2024_-_indicatori_24370208_000011729.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

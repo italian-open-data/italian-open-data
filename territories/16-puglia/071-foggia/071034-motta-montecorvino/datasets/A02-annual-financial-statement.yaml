@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Motta Montecorvino"
+landing_page: https://www.comune.mottamontecorvino.fg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F777/59/4077635_Stampa_conto_del_bilancio_2025_37447194_000006843.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F777/59/4077636_delibera_2_del_28.04.2026_000006844.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F777/59/4077637_Relazione_bilancio_consuntivo_2025_37447441_000006845.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F777/59/4077653_Stampa_conto_del_bilancio_2024_30453722_000005634.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F777/59/4077654_Relazione_bilancio_consuntivo_2024_30167492_000005717.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F777/59/4077655_Stampa_conto_del_bilancio_entrate_2024_38452966_000006903.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F777/59/3605312_Stampa_conto_del_bilancio_2023_23592327_000003877.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F777/59/3605313_Relazione_bilancio_consuntivo_2023_23592142_000003878.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: Comune di Foggia
+landing_page: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=410
+license: null
+documented: true
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=13884
+        declared_format: PDF
+      - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=13883
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=7605
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: pilot-census
+  verified_on: 2026-12-16
+  notes: >-
+    Three-year public works programme 2026-2028 (standard ministerial schedules, PDF) and 2025-2027 with its updates. Section page describes the content and shows a last-update date per item (documented: true). The portal offers a CSV/XML export of the section's item list, not of the data itself.

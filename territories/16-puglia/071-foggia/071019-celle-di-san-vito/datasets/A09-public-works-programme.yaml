@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Celle di San Vito"
+landing_page: https://www.comune.celledisanvito.fg.it/amministrazione-trasparente/bandi-di-gara-e-contratti/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C442/84/3646978_opere_pubbliche_2025-2027_000008760.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C442/84/2835715__avviso_decreto_crescita_anno_2023_celledisanvito_000006856_000006871.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C442/84/2241397_ATT_000015215_6514_000006311.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C442/84/2241398_All000012457_allegato_000006313.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 2 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

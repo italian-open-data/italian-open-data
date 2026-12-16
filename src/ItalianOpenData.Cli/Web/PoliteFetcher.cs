@@ -1,0 +1,201 @@
+using System.Collections.Concurrent;
+using System.Text;
+using ItalianOpenData.Checks;
+using ItalianOpenData.Survey;
+
+namespace ItalianOpenData.Web;
+
+public sealed class FetcherOptions
+{
+    public TimeSpan DelayPerHost { get; init; } = TimeSpan.FromSeconds(2);
+
+    public TimeSpan Timeout { get; init; } = TimeSpan.FromSeconds(25);
+
+    /// <summary>Pages larger than this are cut: a listing page never needs more.</summary>
+    public int MaxPageBytes { get; init; } = 3 * 1024 * 1024;
+
+    public required string UserAgent { get; init; }
+}
+
+/// <summary>What robots.txt says for a site, plus what it reveals about the site (its text and Server header).</summary>
+public sealed record RobotsInfo(RobotsTxt Rules, string? Text, string? Server);
+
+/// <summary>The outcome of one page request.</summary>
+public sealed record WebPage(bool Ok, Uri? FinalUrl, int? Status, string? Html, string? Problem, string? Server = null, RobotsInfo? Robots = null)
+{
+    /// <summary>robots.txt forbids this page: we never try another way in.</summary>
+    public bool RobotsBlocked { get; init; }
+}
+
+/// <summary>
+/// Downloads public HTML pages the polite way: robots.txt is read once per site and respected, requests to the
+/// same host are one at a time with a pause between them, anti-bot pages are reported, not bypassed.
+/// Shared by the survey and the adapters.
+/// </summary>
+public sealed class PoliteFetcher
+{
+    private readonly HttpClient _client;
+    private readonly FetcherOptions _options;
+    private readonly ConcurrentDictionary<string, SemaphoreSlim> _hostGates = new(StringComparer.OrdinalIgnoreCase);
+    private readonly ConcurrentDictionary<string, Task<RobotsInfo>> _robots = new(StringComparer.OrdinalIgnoreCase);
+
+    public PoliteFetcher(HttpClient client, FetcherOptions options)
+    {
+        _client = client;
+        _options = options;
+    }
+
+    public HttpClient Client => _client;
+
+    /// <summary>
+    /// Fetches a page trying, in order: https, the address as given, and (if asked) the root of the host.
+    /// A robots.txt refusal ends the attempts.
+    /// </summary>
+    public async Task<WebPage> GetBestAsync(Uri url, bool tryRoot, CancellationToken cancellationToken)
+    {
+        var attempts = new List<Uri> { HtmlLinks.UpgradeToHttps(url), url };
+        if (tryRoot && url.AbsolutePath != "/")
+        {
+            attempts.Add(new Uri(HtmlLinks.UpgradeToHttps(url), "/"));
+        }
+
+        WebPage? first = null;
+        foreach (var attempt in attempts.DistinctBy(u => u.AbsoluteUri))
+        {
+            var page = await GetAsync(attempt, cancellationToken);
+            if (page.Ok || page.RobotsBlocked)
+            {
+                return page;
+            }
+
+            first ??= page;
+        }
+
+        return first!;
+    }
+
+    public async Task<WebPage> GetAsync(Uri url, CancellationToken cancellationToken)
+    {
+        var robots = await _robots.GetOrAdd($"{url.Scheme}://{url.Authority}", _ => FetchRobotsAsync(url, cancellationToken));
+        if (!robots.Rules.IsAllowed(url))
+        {
+            return new WebPage(false, url, null, null, "blocked by robots.txt", robots.Server, robots) { RobotsBlocked = true };
+        }
+
+        var gate = _hostGates.GetOrAdd(url.Host, _ => new SemaphoreSlim(1));
+        await gate.WaitAsync(cancellationToken);
+        try
+        {
+            using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+            timeout.CancelAfter(_options.Timeout);
+            using var request = new HttpRequestMessage(HttpMethod.Get, url);
+            request.Headers.TryAddWithoutValidation("User-Agent", _options.UserAgent);
+            request.Headers.TryAddWithoutValidation("Accept", "text/html,application/xhtml+xml;q=0.9,*/*;q=0.5");
+            request.Headers.TryAddWithoutValidation("Accept-Language", "it-IT,it;q=0.9");
+            using var response = await _client.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, timeout.Token);
+            var final = response.RequestMessage?.RequestUri ?? url;
+            var status = (int)response.StatusCode;
+            var server = ServerHeader(response);
+            if (!response.IsSuccessStatusCode)
+            {
+                return new WebPage(false, final, status, null, $"HTTP {status}", server, robots);
+            }
+
+            var html = await ReadTextAsync(response, timeout.Token);
+            return HtmlLinks.IsBotChallenge(html)
+                ? new WebPage(false, final, status, null, "anti-bot challenge page instead of content (retry later)", server, robots)
+                : new WebPage(true, final, status, html, null, server, robots);
+        }
+        catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested)
+        {
+            return new WebPage(false, url, null, null, $"no answer within {_options.Timeout.TotalSeconds:0} s", null, robots);
+        }
+        catch (HttpRequestException ex)
+        {
+            return new WebPage(false, url, null, null, Describe(ex), null, robots);
+        }
+        finally
+        {
+            _ = ReleaseLaterAsync(gate);
+        }
+    }
+
+    public static string Describe(HttpRequestException ex)
+    {
+        var inner = ex.InnerException?.Message ?? ex.Message;
+        return ex.HttpRequestError switch
+        {
+            HttpRequestError.NameResolutionError => "the address does not exist (DNS)",
+            HttpRequestError.ConnectionError => $"connection refused or reset ({inner})",
+            HttpRequestError.SecureConnectionError => $"TLS/certificate error ({inner})",
+            _ => inner,
+        };
+    }
+
+    private static string? ServerHeader(HttpResponseMessage response) =>
+        response.Headers.TryGetValues("Server", out var values) ? string.Join(' ', values) : null;
+
+    private async Task ReleaseLaterAsync(SemaphoreSlim gate)
+    {
+        try
+        {
+            await Task.Delay(_options.DelayPerHost);
+        }
+        finally
+        {
+            gate.Release();
+        }
+    }
+
+    private async Task<string> ReadTextAsync(HttpResponseMessage response, CancellationToken cancellationToken)
+    {
+        await using var stream = await response.Content.ReadAsStreamAsync(cancellationToken);
+        var buffer = new byte[_options.MaxPageBytes];
+        var total = 0;
+        int read;
+        while (total < buffer.Length && (read = await stream.ReadAsync(buffer.AsMemory(total), cancellationToken)) > 0)
+        {
+            total += read;
+        }
+
+        var charset = response.Content.Headers.ContentType?.CharSet?.Trim('"');
+        Encoding encoding;
+        try
+        {
+            encoding = charset is null ? Encoding.UTF8 : Encoding.GetEncoding(charset);
+        }
+        catch (ArgumentException)
+        {
+            encoding = Encoding.UTF8;
+        }
+
+        return encoding.GetString(buffer, 0, total);
+    }
+
+    private async Task<RobotsInfo> FetchRobotsAsync(Uri url, CancellationToken cancellationToken)
+    {
+        var allowAll = new RobotsInfo(RobotsTxt.AllowAll, null, null);
+        try
+        {
+            using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+            timeout.CancelAfter(TimeSpan.FromSeconds(10));
+            using var request = new HttpRequestMessage(HttpMethod.Get, new Uri(url, "/robots.txt"));
+            request.Headers.TryAddWithoutValidation("User-Agent", _options.UserAgent);
+            using var response = await _client.SendAsync(request, timeout.Token);
+            var server = ServerHeader(response);
+            var mediaType = response.Content.Headers.ContentType?.MediaType;
+            if (!response.IsSuccessStatusCode
+                || (mediaType is not null && !mediaType.StartsWith("text/plain", StringComparison.OrdinalIgnoreCase)))
+            {
+                return allowAll with { Server = server }; // missing, or an HTML error page served as robots.txt
+            }
+
+            var text = await response.Content.ReadAsStringAsync(timeout.Token);
+            return new RobotsInfo(RobotsTxt.Parse(text, CheckOptions.ProductToken), text, server);
+        }
+        catch (Exception ex) when (ex is HttpRequestException or OperationCanceledException)
+        {
+            return allowAll;
+        }
+    }
+}

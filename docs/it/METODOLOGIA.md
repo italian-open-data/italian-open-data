@@ -1,0 +1,71 @@
+# Metodologia del punteggio (v0.1)
+
+> Traduzione di [docs/METHODOLOGY.md](../METHODOLOGY.md), che fa fede.
+> Il codice che la applica è [`Scorer.cs`](../../src/ItalianOpenData.Cli/Scoring/Scorer.cs).
+> Ogni modifica al metodo ne cambia la versione, e ogni punteggio pubblicato indica la versione usata.
+
+## Principi
+
+1. **Misurare ciò che vive il cittadino**: il dato si trova, si apre, si riusa, è aggiornato?
+2. **Misurare solo ciò che si può verificare in automatico e che chiunque può ripetere.** Il
+   giudizio umano si limita al censimento (il dato esiste? dove?).
+3. **Non premiare né penalizzare ciò che non si può misurare.** Una componente che non si applica
+   viene esclusa e il totale viene riproporzionato.
+4. **Ogni punteggio basso è accompagnato da azioni concrete** per migliorarlo.
+
+## Stato di un dato
+
+| Stato | Significato | Conta negli indici? |
+|---|---|---|
+| `published` | almeno un'edizione ha un link | sì |
+| `missing` | cercato e non trovato | sì, con 0 punti |
+| `not_applicable` | non si applica (es. niente autobus urbani) | no |
+| `to_verify` | non ancora cercato | no, ma abbassa l'avanzamento del censimento |
+
+Se `municipality.yaml` imposta un servizio a `false` (es. `urban_public_transport: false`), i dati
+che ne dipendono sono `not_applicable` qualunque cosa dica la scheda.
+
+## Punteggio di un dato (0–100)
+
+Contano solo i link **funzionanti all'ultimo controllo** (`ok` o `not_modified`).
+
+| Componente | Max | Regola |
+|---|---|---|
+| **Disponibilità** | 30 | 30 se l'ultima edizione elencata ha un link funzionante; 15 se funzionano solo edizioni precedenti; 0 se non funziona niente |
+| **Formato** | 25 | il miglior formato *realmente trovato* tra i link funzionanti dell'ultima edizione disponibile: leggibile da macchina (CSV, JSON, XML, GeoJSON, GTFS, GTFS-RT, SHP, KML, ICS, ZIP di file di dati) 25 · foglio di calcolo (XLSX, ODS, XLS) 18 · documento (PDF con testo, pagina web, Word) 8 · PDF scansionato o immagine 2 |
+| **Tempestività** | 25 | solo dati periodici. 25 se l'ultima edizione disponibile è quella che dovrebbe già esserci; 12 se è indietro di un periodo; 0 se di più |
+| **Completezza storica** | 10 | solo dati periodici. Quota degli ultimi 3 periodi attesi disponibili |
+| **Licenza e documentazione** | 10 | licenza aperta esplicita 5 (nessuna licenza: 2, perché per legge il dato è aperto per default; licenza non aperta: 0) + pagina che descrive contenuto e data di aggiornamento 5 |
+
+**Totale** = punti ottenuti ÷ massimo delle componenti applicabili × 100. Un dato `missing` vale 0.
+
+### Quale edizione dovrebbe già esserci?
+
+Ogni voce periodica del catalogo ha `due_after_months`: quanti mesi dopo l'**inizio** del periodo
+l'edizione deve essere pubblicata, margine compreso. Esempio: il rendiconto (A02) è atteso 17 mesi
+dopo il 1° gennaio del suo anno, cioè da giugno dell'anno successivo. Al 16 dicembre 2026
+l'edizione attesa è quindi il 2025; al 31 maggio 2026 era ancora il 2024.
+
+## Indici di un comune
+
+- **Indice di Pubblicazione (0–100)**: media pesata dei punteggi dei dati censiti delle categorie
+  A e B di cui il comune è titolare. Pesi: priorità alta 3, media 2, bassa 1.
+- **Indice di Copertura (%)**: quota dei dati censiti (A, B e C) disponibili da qualche parte, cioè
+  con un link funzionante del comune o di un altro ente (`other_sources`).
+- **Punteggi per categoria**: la stessa media pesata, per categoria (la C misura gli altri enti).
+- **Avanzamento del censimento (%)**: quota delle voci del catalogo non più `to_verify`.
+
+## Regole di correttezza
+
+- I comuni di dimensioni diverse **non vengono messi in classifica tra loro**: si confronta un
+  comune con se stesso nel tempo, o con altri della stessa classe dimensionale.
+- Non si confrontano punteggi calcolati con versioni diverse del metodo.
+- Il metodo, il codice e le osservazioni grezze sono pubblici: chiunque può ricalcolare ogni numero.
+
+## Limiti noti della v0.1
+
+- Il controllo dei PDF trova i font, non valuta la qualità dell'OCR: una scansione con un livello
+  di testo OCR invisibile conta come PDF con testo.
+- Un foglio di calcolo che contiene solo l'immagine di una tabella conta come foglio di calcolo.
+- La tempestività dei dati `current`, `continuous` e `on_event` non viene valutata.
+- Il campo `documented` si compila a mano durante il censimento.

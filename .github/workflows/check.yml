@@ -1,0 +1,89 @@
+# The weekly run: check every link, append the observations, compute scores, regenerate the
+# reports, commit the results and publish the statistics site on GitHub Pages.
+#
+# One-time setup in the repository settings:
+#   Settings → Pages → Source: "GitHub Actions"
+name: Weekly check
+
+on:
+  schedule:
+    - cron: "17 3 * * 1" # Mondays at 03:17 UTC: off-peak for public servers, off the busy :00 minute
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+
+# Never two runs writing at the same time.
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      # The AOT binary is rebuilt only when the source code changes.
+      - name: Restore the iod binary
+        id: binary
+        uses: actions/cache@v4
+        with:
+          path: out/iod
+          key: iod-${{ runner.os }}-${{ hashFiles('src/**', 'global.json', 'Directory.Build.props') }}
+
+      - if: steps.binary.outputs.cache-hit != 'true'
+        uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+
+      - if: steps.binary.outputs.cache-hit != 'true'
+        name: Build the iod binary (Native AOT)
+        run: dotnet publish src/ItalianOpenData.Cli -c Release -r linux-x64 -o out
+
+      - name: Validate, check, score, report and build the site
+        run: ./out/iod run
+
+      - name: Commit the results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add observations state scores territories README.md README.it.md
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "Weekly check $(date -u +%F)"
+          git pull --rebase
+          git push
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: check
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  report-failure:
+    needs: check
+    if: failure()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Open an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "Weekly check failed ($(date -u +%F))" \
+            --body "The weekly check failed: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"

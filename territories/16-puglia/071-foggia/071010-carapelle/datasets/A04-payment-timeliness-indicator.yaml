@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Carapelle"
+landing_page: https://trasparenza.parsec326.it/it/web/carapelle/indicatore-di-tempestivita-dei-pagamenti
+license: null
+documented: false
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/B724/67/3895086_Indicatore_di_tempestivit%E0_dei_pagamenti_4-2025_000014896.pdf
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/B724/67/3748929_indicatore_di_tempestivit%E0_dei_pagamenti_3_2025.pdf_000014037.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 2 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

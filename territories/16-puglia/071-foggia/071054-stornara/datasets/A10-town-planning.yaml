@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: missing
+holder: null
+landing_page: null
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: pilot-census
+  verified_on: 2026-12-16
+  notes: >-
+    'Pianificazione e governo del territorio' is empty on both portals.

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Orsara di Puglia"
+landing_page: https://www.comune.orsaradipuglia.fg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/59/4145250_BILANCIO_DI_PREVISIONE_2026-2028_000022143.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/59/4145356_Stampa_bilancio_di_previsione_entrate_tabellare_20_39579238_000022145.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/59/4145365_Stampa_bilancio_di_previsione_uscite_tabellare_202_39579248_000022146.xlsx
+        declared_format: XLSX
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/59/3875404_ENTRATE_BILANCIO_DI_PREVISIONE_2025-2027_000020857.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/59/3875405_SPESE_BILANCIO_2025-2027_000020858.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/59/3875406_RIEPILOGO_GENERALE_ENTRATE_BILANCIO_2025-2027_000020859.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/59/3875441_Stampa_bilancio_di_previsione_entrate_tabellare_2024-2026_000020869.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/59/3875442_Stampa_bilancio_di_previsione_uscite_tabellare_2024-2026_000020870.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/59/3875400_ENTRATE_BILANCIO_2024-2026_000020853.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

@@ -1,0 +1,356 @@
+using System.Text.RegularExpressions;
+using ItalianOpenData.Model;
+using ItalianOpenData.Survey;
+using ItalianOpenData.Web;
+using ItalianOpenData.Yaml;
+
+namespace ItalianOpenData.Discovery;
+
+public sealed class DiscoveryOptions
+{
+    /// <summary>Most recent editions kept per dataset (older ones are not read).</summary>
+    public int MaxPeriods { get; init; } = 3;
+
+    /// <summary>Requests a municipality may cost for loading documents, on top of the section pages.</summary>
+    public int MaxDocumentRequests { get; init; } = 60;
+
+    /// <summary>Of those, how many one dataset may use, so a long list does not starve the next datasets.</summary>
+    public int MaxDocumentRequestsPerDataset { get; init; } = 8;
+
+    public int MaxParallel { get; init; } = 4;
+}
+
+/// <summary>
+/// Finds, for each municipality on a platform with an adapter, the editions of the catalog datasets in its
+/// "Amministrazione trasparente". The search for sections is the same for every platform (by the names fixed
+/// by Allegato 1); only reading a section's listing is platform-specific.
+/// Results are proposals: a person reviews them before they become records.
+/// </summary>
+public sealed partial class Discoverer
+{
+    private readonly PoliteFetcher _web;
+    private readonly IReadOnlyDictionary<string, ITransparencyAdapter> _adapters;
+    private readonly TransparencySections _sections;
+    private readonly Catalog _catalog;
+    private readonly DiscoveryOptions _options;
+    private readonly Func<DateTimeOffset> _clock;
+    private readonly TextWriter _log;
+    private readonly Lock _logLock = new();
+
+    public Discoverer(
+        PoliteFetcher web,
+        IEnumerable<ITransparencyAdapter> adapters,
+        TransparencySections sections,
+        Catalog catalog,
+        DiscoveryOptions options,
+        Func<DateTimeOffset> clock,
+        TextWriter log)
+    {
+        _web = web;
+        _adapters = adapters.ToDictionary(a => a.PlatformId, StringComparer.Ordinal);
+        _sections = sections;
+        _catalog = catalog;
+        _options = options;
+        _clock = clock;
+        _log = log;
+    }
+
+    public bool HasAdapter(string? platform) => platform is not null && _adapters.ContainsKey(platform);
+
+    public async Task<IReadOnlyList<MunicipalityDiscovery>> RunAsync(IEnumerable<SurveyEntry> entries, CancellationToken cancellationToken)
+    {
+        using var gate = new SemaphoreSlim(_options.MaxParallel);
+        var tasks = entries.Select(async entry =>
+        {
+            await gate.WaitAsync(cancellationToken);
+            try
+            {
+                var result = await DiscoverAsync(entry, cancellationToken);
+                lock (_logLock)
+                {
+                    var found = result.Datasets.Count(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.Found));
+                    _log.WriteLine($"  {result.IstatCode} {result.Name,-30} {found,2}/{result.Datasets.Count} datasets found {result.Problem}");
+                }
+
+                return result;
+            }
+            finally
+            {
+                gate.Release();
+            }
+        });
+
+        var results = await Task.WhenAll(tasks);
+        return results.OrderBy(r => r.IstatCode, StringComparer.Ordinal).ToList();
+    }
+
+    public async Task<MunicipalityDiscovery> DiscoverAsync(SurveyEntry entry, CancellationToken cancellationToken)
+    {
+        var result = new MunicipalityDiscovery
+        {
+            IstatCode = entry.IstatCode,
+            Name = entry.Name,
+            Platform = entry.TransparencyPlatform ?? "?",
+            TransparencyUrl = entry.TransparencyUrl,
+            DiscoveredAt = _clock(),
+        };
+
+        if (entry.TransparencyPlatform is null || !_adapters.TryGetValue(entry.TransparencyPlatform, out var adapter))
+        {
+            result.Problem = "no adapter for this platform";
+            return result;
+        }
+
+        if (entry.TransparencyUrl is null || !Uri.TryCreate(entry.TransparencyUrl, UriKind.Absolute, out var transparency))
+        {
+            result.Problem = "the survey found no transparency address";
+            return result;
+        }
+
+        var run = new Run(this, adapter);
+        var root = adapter.Root(transparency);
+        result.TransparencyUrl = root.AbsoluteUri;
+        var rootPage = await run.PageAsync(root, cancellationToken);
+        if (!rootPage.Ok)
+        {
+            result.Problem = $"transparency root: {rootPage.Problem}";
+            return result;
+        }
+
+        foreach (var target in _sections.Targets)
+        {
+            var dataset = _catalog.Dataset(target.Dataset);
+            if (dataset is null)
+            {
+                continue;
+            }
+
+            result.Datasets.Add(await DiscoverDatasetAsync(run, rootPage, target, dataset, cancellationToken));
+        }
+
+        return result;
+    }
+
+    private async Task<DatasetDiscovery> DiscoverDatasetAsync(Run run, WebPage rootPage, SectionTarget target, ExpectedDataset dataset, CancellationToken cancellationToken)
+    {
+        var discovery = new DatasetDiscovery { Dataset = target.Dataset, Outcome = EnumText.ToSnake(DiscoveryOutcome.SectionNotFound) };
+        var urls = await run.LocateAsync(rootPage, target, cancellationToken);
+        if (urls.Count == 0)
+        {
+            return discovery;
+        }
+
+        discovery.SectionUrls = urls.Select(u => u.AbsoluteUri).ToList();
+        var listings = new List<SectionListing>();
+        foreach (var url in urls)
+        {
+            var listing = await run.ListingAsync(url, cancellationToken);
+            if (listing is not null)
+            {
+                listings.Add(listing);
+            }
+        }
+
+        if (listings.Count == 0 || listings.All(l => !l.Recognised))
+        {
+            discovery.Outcome = EnumText.ToSnake(DiscoveryOutcome.SectionUnreadable);
+            discovery.Note = "the section page is not a listing the adapter knows";
+            return discovery;
+        }
+
+        discovery.Note = string.Join("; ", listings.Select(l => l.Note).Where(n => n is not null).Distinct());
+        if (discovery.Note.Length == 0)
+        {
+            discovery.Note = null;
+        }
+
+        if (listings.All(l => l.Items.Count == 0))
+        {
+            discovery.Outcome = EnumText.ToSnake(DiscoveryOutcome.SectionEmpty);
+            return discovery;
+        }
+
+        // Which publications are this dataset, and of which period.
+        var kind = dataset.Frequency.ExpectedPeriodKind() ?? PeriodKind.Current;
+        var byPeriod = new SortedDictionary<Period, List<(SectionListing Listing, Publication Item)>>(Comparer<Period>.Create((a, b) => b.CompareTo(a)));
+        var wholeYears = new HashSet<Period>();
+        foreach (var listing in listings)
+        {
+            foreach (var item in listing.Items.Where(i => target.Accepts(i.Text)))
+            {
+                var period = TitleParser.Period(item.Text, kind, out var coarser);
+                if (period is null)
+                {
+                    if (target.PersonalData)
+                    {
+                        discovery.WithoutPeriodWithheld++;
+                    }
+                    else
+                    {
+                        discovery.WithoutPeriod.Add(item.Title);
+                    }
+
+                    continue;
+                }
+
+                if (coarser)
+                {
+                    wholeYears.Add(period.Value);
+                }
+
+                if (!byPeriod.TryGetValue(period.Value, out var list))
+                {
+                    byPeriod[period.Value] = list = [];
+                }
+
+                list.Add((listing, item));
+            }
+        }
+
+        if (byPeriod.Count == 0)
+        {
+            var unperiodised = discovery.WithoutPeriod.Count + discovery.WithoutPeriodWithheld;
+            discovery.Outcome = EnumText.ToSnake(unperiodised > 0 ? DiscoveryOutcome.Found : DiscoveryOutcome.NoMatchingItems);
+            return discovery;
+        }
+
+        // Only the latest editions: they are what the score looks at, and each costs requests.
+        var datasetBudget = _options.MaxDocumentRequestsPerDataset;
+        foreach (var (period, items) in byPeriod.Take(_options.MaxPeriods))
+        {
+            var notLoaded = 0;
+            foreach (var group in items.GroupBy(i => i.Listing))
+            {
+                var needing = group.Select(g => g.Item).Where(i => i.DocumentsKey is not null && i.Documents.Count == 0).ToList();
+                var allowed = run.TakeDocumentBudget(Math.Min(needing.Count, datasetBudget));
+                datasetBudget -= allowed;
+                notLoaded += needing.Count - allowed;
+                if (allowed > 0)
+                {
+                    await run.Adapter.LoadDocumentsAsync(_web, group.Key, needing.Take(allowed).ToList(), cancellationToken);
+                }
+            }
+
+            var edition = new DiscoveredEdition
+            {
+                Period = period.ToString(),
+                WholeYear = wholeYears.Contains(period),
+                ItemCount = items.Count,
+                FilesNotLoaded = notLoaded,
+                Withheld = target.PersonalData,
+            };
+
+            if (target.PersonalData)
+            {
+                // Titles and files of these publications name people: keep only how many and in which formats.
+                discovery.WithheldFormats.AddRange(items.SelectMany(i => i.Item.Documents).Select(d => d.Format ?? "?"));
+            }
+            else
+            {
+                edition.Items = items.Select(i => new DiscoveredItem
+                {
+                    Title = i.Item.Title,
+                    PublishedOn = i.Item.PublishedOn,
+                    Documents = i.Item.Documents.DistinctBy(d => d.Url).ToList(),
+                }).ToList();
+            }
+
+            discovery.Editions.Add(edition);
+        }
+
+        discovery.WithheldFormats = discovery.WithheldFormats.Distinct().Order(StringComparer.Ordinal).ToList();
+        discovery.Outcome = EnumText.ToSnake(DiscoveryOutcome.Found);
+        return discovery;
+    }
+
+    /// <summary>The state of one municipality's discovery: pages already fetched, budget left.</summary>
+    private sealed class Run(Discoverer owner, ITransparencyAdapter adapter)
+    {
+        private readonly Dictionary<string, Task<WebPage>> _pages = new(StringComparer.Ordinal);
+        private readonly Dictionary<string, SectionListing?> _listings = new(StringComparer.Ordinal);
+        private int _documentBudget = owner._options.MaxDocumentRequests;
+
+        public ITransparencyAdapter Adapter => adapter;
+
+        public int TakeDocumentBudget(int wanted)
+        {
+            var granted = Math.Min(wanted, _documentBudget);
+            _documentBudget -= granted;
+            return granted;
+        }
+
+        public Task<WebPage> PageAsync(Uri url, CancellationToken cancellationToken)
+        {
+            var key = url.AbsoluteUri;
+            if (!_pages.TryGetValue(key, out var page))
+            {
+                _pages[key] = page = owner._web.GetBestAsync(url, tryRoot: false, cancellationToken);
+            }
+
+            return page;
+        }
+
+        public async Task<SectionListing?> ListingAsync(Uri url, CancellationToken cancellationToken)
+        {
+            if (_listings.TryGetValue(url.AbsoluteUri, out var cached))
+            {
+                return cached;
+            }
+
+            var page = await PageAsync(url, cancellationToken);
+            var listing = page.Ok ? await adapter.ReadSectionAsync(owner._web, page.FinalUrl!, page.Html!, cancellationToken) : null;
+            _listings[url.AbsoluteUri] = listing;
+            return listing;
+        }
+
+        /// <summary>
+        /// The pages of a target's sections: links named like the subsection on the root page; failing that,
+        /// on the page of the parent section (portals that show subsections only one level down).
+        /// </summary>
+        public async Task<IReadOnlyList<Uri>> LocateAsync(WebPage rootPage, SectionTarget target, CancellationToken cancellationToken)
+        {
+            var found = new List<Uri>();
+            var rootLinks = Links(rootPage);
+            foreach (var path in target.Sections)
+            {
+                var names = new List<string> { path.Leaf };
+                names.AddRange(target.Aliases);
+                var here = Find(rootLinks, names);
+                if (here.Count == 0 && path.Subsection is not null)
+                {
+                    foreach (var parent in Find(rootLinks, [path.Section]).Take(2))
+                    {
+                        var parentPage = await PageAsync(parent, cancellationToken);
+                        if (parentPage.Ok)
+                        {
+                            here.AddRange(Find(Links(parentPage), names));
+                        }
+                    }
+                }
+
+                found.AddRange(here);
+            }
+
+            return found.DistinctBy(u => u.AbsoluteUri).Take(4).ToList();
+        }
+
+        private static List<(string Text, Uri Url)> Links(WebPage page) =>
+            HtmlLinks.Anchors(page.Html!, page.FinalUrl!)
+                .Where(l => string.Equals(l.Url.Host, page.FinalUrl!.Host, StringComparison.OrdinalIgnoreCase))
+                .Select(l => (SectionNames.Normalize(l.Text), Clean(l.Url)))
+                .ToList();
+
+        private static List<Uri> Find(List<(string Text, Uri Url)> links, IReadOnlyList<string> names) =>
+            links.Where(l => names.Any(n => SectionNames.Matches(l.Text, n))).Select(l => l.Url).DistinctBy(u => u.AbsoluteUri).ToList();
+
+        /// <summary>Drops session ids (";jsessionid=…") and fragments, which would make every run's address different.</summary>
+        private static Uri Clean(Uri url)
+        {
+            var text = JsessionRegex().Replace(url.GetLeftPart(UriPartial.Query), string.Empty);
+            return new Uri(text);
+        }
+    }
+
+    [GeneratedRegex(@";jsessionid=[^?#/]*", RegexOptions.IgnoreCase)]
+    private static partial Regex JsessionRegex();
+}

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# B09 · Markets and fairs (Mercati e fiere)
+# Frequency: current · priority: low
+# Field reference: CONTRIBUTING.md
+expected: B09
+status: missing
+holder: null
+landing_page: null
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: pilot-census
+  verified_on: 2026-12-16
+  notes: >-
+    No markets or fairs information found on the municipal website (Luoghi, Imprese e Commercio). The site search needs JavaScript, so this check is not exhaustive.

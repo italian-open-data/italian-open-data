@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A11 · Environmental information (Informazioni ambientali)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
+# Field reference: CONTRIBUTING.md
+expected: A11
+status: published
+holder: "Comune di Castelnuovo della Daunia"
+landing_page: https://www.comune.castelnuovodelladaunia.fg.it/amministrazione-trasparente/informazioni-ambientali
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/20/2158206_000009673_Carta_dei_servizi_castelnuovo.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

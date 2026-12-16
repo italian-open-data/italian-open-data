@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Faeto"
+landing_page: https://trasparenza.parsec326.it/it/web/faeto/dotazione-organica
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/D459/35/3806483_modello_2024_C_2917_1_RALN_000011301.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/D459/35/3806487_modello_2022_C_2917_1_RALN_000011305.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/D459/35/2090396_2090365_ATT_000029033_11786_000006845.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 2 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

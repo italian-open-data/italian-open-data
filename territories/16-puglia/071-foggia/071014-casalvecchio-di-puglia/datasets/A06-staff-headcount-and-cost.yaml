@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Casalvecchio di Puglia"
+landing_page: https://trasparenza.parsec326.it/it/web/casalvecchiodipuglia/dotazione-organica
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/B917/35/4268125_N._119_DGC_MODIFICA_PIAO_SOTT.3.3.1_000017776.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/B917/35/4006781_PIAO_2026-2028_000016018.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/B917/35/4073978_2025_000016643.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/B917/35/3794759_2%5E_Modifica_PIAO_2025.2027_000015391.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/B917/35/3595046_Modifica_PIAO_2025.2027_000014301.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/B917/35/4073960_2024_000016639.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/B917/35/3054366_PIAO_2024-26_DEFINITIVO_000012171.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

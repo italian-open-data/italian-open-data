@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# B02 · Urban public transport real-time positions (Trasporto pubblico urbano - posizioni in tempo reale)
+# Frequency: continuous · priority: medium
+# Field reference: CONTRIBUTING.md
+expected: B02
+status: missing
+holder: null
+landing_page: null
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: pilot-census
+  verified_on: 2026-12-16
+  notes: >-
+    ATAF shows bus positions in a web app ('Dov'è il mio bus', ssl.autoroute.it) but publishes no open real-time feed (GTFS-RT or API).

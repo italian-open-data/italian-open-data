@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Pietramontecorvino"
+landing_page: https://www.comune.pietramontecorvino.fg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G604/59/4019953_DELIBERA_DI_GIUNTA_N._35_DEL_02_APRILE_2026_APPROVAZIONE_RELAZIONE_E_SCHEMA_DI_RENDICONTO_000019412.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G604/59/4019943_RELAZIONE_DELLA_GESTIONE_2025_000019392.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G604/59/4019944_SCHEMA_DI_RENDICONTO_000019393.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G604/59/4196699_Stampa_conto_del_bilancio_entrate_tabellare_2023_40262616_000020219.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/G604/59/4196706_Stampa_conto_del_bilancio_uscite_tabellare_2023_40262673_000020220.xlsx
+        declared_format: XLSX
+  - period: "2021"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G604/59/1921801_000011280_1890275_DelCC_2022_7_v3.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G604/59/1921802_000011281_Stampa_conto_del_bilancio_entrate_2021.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G604/59/1921803_000011282_Stampa_conto_del_bilancio_uscite_2021.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

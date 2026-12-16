@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# B03 · Waste collection calendar and zones (Raccolta rifiuti - calendario e zone)
+# Frequency: annual · priority: high
+# Field reference: CONTRIBUTING.md
+expected: B03
+status: to_verify
+holder: null
+landing_page: null
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: pilot-census
+  verified_on: 2026-12-16
+  notes: >-
+    Waste collection is run by AMIU Puglia. The ARERA transparency page (infoserviziorifiuti.it/puglia-foggia) links a 'raccolta e trasporto' PDF on globaluserfiles.com and the AMIU page amiupuglia.it/foggia/servizi/servizi-di-spazzamento-e-raccolta/; neither could be opened from the census environment. The municipal website's calendar page says 'Il Servizio non è disponibile'.

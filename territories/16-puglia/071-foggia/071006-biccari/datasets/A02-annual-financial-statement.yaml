@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Biccari"
+landing_page: https://www.comune.biccari.fg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/59/4094194_conto_del_bilancio_entrate_2025_000066158.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/59/4094195_conto_del_bilancio_uscite_2025_000066159.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/59/3562432_conto_del_bilancio_2024_-_indicatori_000062561.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/59/3562433_conto_del_bilancio_entrate_2024_000062562.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/59/3562434_conto_del_bilancio_uscite_2024_000062563.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/59/3127305_conto_del_bilancio_2023_-_indicatori_000059736.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/59/3127306_conto_del_bilancio_entrate_2023_000059737.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/59/3127307_conto_del_bilancio_uscite_2023_000059738.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

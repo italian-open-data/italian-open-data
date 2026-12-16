@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# B01 · Urban public transport timetables and stops (Trasporto pubblico urbano - orari e fermate)
+# Frequency: current · priority: high
+# Field reference: CONTRIBUTING.md
+expected: B01
+status: published
+holder: Comune di Cerignola
+landing_page: https://comune.cerignola.fg.it/servizio-trasporto-urbano-nuovi-orari/
+license: null
+documented: false
+editions:
+  - period: current
+    distributions:
+      - url: https://raw.githubusercontent.com/Comune-di-Cerignola/trasporti-gtfs/main/Cerignola_static_gtfs.zip
+        declared_format: GTFS
+      - url: https://comune.cerignola.fg.it/wp-content/uploads/2026/12/Orari-Linea-4-Scalo.pdf
+        declared_format: PDF
+      - url: https://comune.cerignola.fg.it/wp-content/uploads/2023/07/Orari-LINEA-1-23122021.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: pilot-census
+  verified_on: 2026-12-16
+  notes: >-
+    Urban buses operated by STC - Società Trasporti Cerignola. The municipality publishes a GTFS (publisher: Comune di Cerignola, valid 01/10/2026-31/12/2027) on GitHub, but it covers only line 4 (Scalo): 1 route, 41 stops, 156 trips. Lines 1, 2, 3, 5 and 6 are only PDF timetables from December 2021. Page updated 14/12/2026. No license stated.

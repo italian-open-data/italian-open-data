@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# B03 · Waste collection calendar and zones (Raccolta rifiuti - calendario e zone)
+# Frequency: annual · priority: high
+# Field reference: CONTRIBUTING.md
+expected: B03
+status: to_verify
+holder: null
+landing_page: null
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: pilot-census
+  verified_on: 2026-12-16
+  notes: >-
+    Waste collection by Consorzio Igiene Ambientale FG4 / Teknoservice since 20/07/2024. The municipal 'Raccolta differenziata' page has no calendar; the ARERA transparency page links the W-MYSIR app (wmysir.com) and trasparenzatari.it, not reachable from the census environment.

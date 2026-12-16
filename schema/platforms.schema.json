@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Italian Open Data - software platforms of municipalities",
+  "description": "catalog/platforms.yaml: how `iod survey` recognises the platform behind a website or an Amministrazione Trasparente.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "platforms"],
+  "properties": {
+    "version": { "type": "string" },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "kind", "adapter"],
+        "anyOf": [
+          { "required": ["match_host"] },
+          { "required": ["match_html"] },
+          { "required": ["match_server"] },
+          { "required": ["match_robots"] },
+          { "required": ["match_dns"] }
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Unique per kind." },
+          "name": { "type": "string" },
+          "kind": { "enum": ["website", "transparency"] },
+          "adapter": { "enum": ["none", "planned", "available"], "description": "Can `iod` read this platform's content by itself?" },
+          "match_host": { "$ref": "#/$defs/list", "description": "Regular expressions on the host name (after redirects)." },
+          "match_html": { "$ref": "#/$defs/list", "description": "Case-insensitive text found only in this platform's pages." },
+          "match_server": { "$ref": "#/$defs/list", "description": "Regular expressions on the HTTP Server header." },
+          "match_robots": { "$ref": "#/$defs/list", "description": "Case-insensitive text found only in this platform's robots.txt." },
+          "match_dns": { "$ref": "#/$defs/list", "description": "Regular expressions on the DNS answer (CNAME targets, IP addresses)." },
+          "seen_in": { "type": "string", "description": "Municipalities where it was first seen (free text)." }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "list": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } }
+  }
+}

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Biccari"
+landing_page: https://www.comune.biccari.fg.it/amministrazione-trasparente/bandi-di-gara-e-contratti/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/84/3955981_ADOZIONE_con_DelGC_195_2025_000065007.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/84/3955982_gc195-2025_Programma_triennale_LLPP_SCHEDA_A_adozione_000065008.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/84/3955983_gc195-2025_Programma_triennale_LLPP_SCHEDA_B_adozione_000065009.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/84/3943876_ADOZIONE_con_DelGC_143_2024_000064945.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/84/3943877_Gc143-2024_Programma_triennale_LLPP_SCHEDA_A_000064946.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/84/3943878_Gc143-2024_Programma_triennale_LLPP_SCHEDA_B_000064947.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/84/3943869_ADOZIONE_DelGC_161_2023_000064938.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/84/3943870_gc161-2023_Programma_triennale_LLPP_SCHEDA_A_000064939.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/A854/84/3943871_gc161-2023_Programma_triennale_LLPP_SCHEDA_B_000064940.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Avviso efficientamento energetico'. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

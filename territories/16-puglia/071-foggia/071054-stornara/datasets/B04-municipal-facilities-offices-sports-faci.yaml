@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# B04 · Municipal facilities (offices, sports facilities, libraries) (Strutture comunali (uffici, impianti sportivi, biblioteche))
+# Frequency: current · priority: medium
+# Field reference: CONTRIBUTING.md
+expected: B04
+status: published
+holder: Comune di Stornara
+landing_page: https://www.comune.stornara.fg.it/it/point-of-interests
+license: null
+documented: false
+editions:
+  - period: current
+    distributions:
+      - url: https://www.comune.stornara.fg.it/it/point-of-interests
+        declared_format: HTML
+other_sources: []
+curation:
+  verified_by: pilot-census
+  verified_on: 2026-12-16
+  notes: >-
+    The 'Luoghi' page lists only 4 places (library, waste collection centre, a palace, a square); no sports facilities or schools. HTML only.

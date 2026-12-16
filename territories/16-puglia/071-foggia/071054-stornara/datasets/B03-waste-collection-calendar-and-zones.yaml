@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# B03 · Waste collection calendar and zones (Raccolta rifiuti - calendario e zone)
+# Frequency: annual · priority: high
+# Field reference: CONTRIBUTING.md
+expected: B03
+status: published
+holder: Comune di Stornara
+landing_page: https://www.comune.stornara.fg.it/it/garbage-calendars
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.stornara.fg.it/it/garbage-calendar/11178?year=2024&month=11
+        declared_format: HTML
+  - period: "2025"
+    status: missing
+  - period: "2026"
+    status: missing
+other_sources: []
+curation:
+  verified_by: pilot-census
+  verified_on: 2026-12-16
+  notes: >-
+    Waste calendar on the municipal website (Municipium platform), single zone. The page has collection days for 2024 only: months in 2025 and 2026 return an empty calendar. No ICS or CSV export.

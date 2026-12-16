@@ -1,0 +1,164 @@
+# yaml-language-server: $schema=../schema/platforms.schema.json
+# Software platforms used by Italian municipalities, and how to recognise them.
+#
+# `iod survey` visits each municipality's website, follows its "Amministrazione trasparente" link
+# and matches both pages against this list (first match wins, in file order).
+#   kind:        website (the institutional site) or transparency (the Amministrazione Trasparente)
+#   adapter:     none · planned · available — whether `iod` can read the platform's content by itself
+#   match_host:  regular expressions on the host name of the page (after redirects)
+#   match_html:  case-insensitive text that only this platform puts in its pages
+#   match_server: regular expressions on the HTTP Server header (some hosting platforms brand it)
+#   match_robots: case-insensitive text that only this platform puts in its robots.txt
+#   match_dns:   regular expressions on the DNS answer (CNAME targets, IP addresses); used only for websites
+#                that cannot be opened, to tell at least where they are hosted
+# A platform matches when any of its markers matches. match_server and match_robots also work on sites
+# whose robots.txt forbids everything else: robots.txt itself is public by definition.
+# The same id may appear once per kind (a vendor that makes both the website and the transparency section).
+# Add a platform when the survey reports an unknown one: that is the job that needs a person or the AI.
+version: "0.3"
+platforms:
+  # --- Amministrazione Trasparente ---
+  - id: halley
+    name: Halley Informatica
+    kind: transparency
+    adapter: planned
+    # halleyegov.it and hseweb.it are Halley too (same /zf/index.php/trasparenza paths, same Server header).
+    match_host: ['(^|\.)halleyweb\.(it|com)$', '(^|\.)halleyegov\.it$', '(^|\.)hseweb\.it$']
+    match_html: ['halleyweb.com/', 'halleyweb.it/']
+    match_server: ['^HGATE$']
+    # Halley's older farm (www.halleyweb.com, 195.78.210.236) resets connections from cloud addresses.
+    match_dns: ['^(www\.)?halleyweb\.com$', '^egov\.hseweb\.it$', '^195\.78\.210\.236$']
+    seen_in: Cerignola, Bovino, Lesina, Zapponeta, San Giovanni Rotondo
+
+  - id: maggioli-sipal
+    name: Maggioli (Sipal, older portal)
+    kind: transparency
+    adapter: planned
+    match_host: ['\.maggiolicloud\.it$']
+    match_html: ['Sipal/css/Sipal.css']
+    seen_in: Stornara (until 26/11/2026)
+
+  - id: maggioli-jcitygov
+    name: Maggioli JCityGov
+    kind: transparency
+    adapter: planned
+    match_host: ['\.trasparenza-valutazione-merito\.it$']
+    match_html: ['jcitygov-albi-theme', 'jcitygovalbiportlet']
+    seen_in: Stornara
+
+  - id: apkappa-hypersic
+    name: APKAPPA Hypersic
+    kind: transparency
+    adapter: planned
+    match_host: ['^portalehypersic\.', '(^|\.)hypersicapp\.net$']
+    # WSDN_STEMMA: the coat-of-arms image key of the portal (getimg.aspx?KEY=WSDN_STEMMA), also on self-hosted copies.
+    match_html: ['/portale/trasparenza/trasparenzaamministrativa', 'www.apsystems.it', 'WSDN_STEMMA']
+    seen_in: Foggia, Manfredonia, Troia
+
+  - id: parsec326
+    name: Parsec 3.26
+    kind: transparency
+    adapter: available
+    # One back end, two front ends: the Liferay portal trasparenza.parsec326.it/it/web/<comune>/, or the
+    # municipality's own WordPress site (/amministrazione-trasparente/…), which Parsec builds on a staging copy
+    # at <comune>.parsec326.cloud and whose SEO metadata still names it. Not www.parsec326.it: that is the
+    # vendor's own site, linked from the footer credit of every site it builds.
+    match_host: ['^trasparenza\.parsec326\.it$']
+    # The footer credit counts only because it is matched on the transparency page itself: a Parsec-built site
+    # whose transparency section is elsewhere links out, and that other page is the one matched.
+    match_html: ['parsec326.cloud\/amministrazione-trasparente', 'parsec326.cloud/amministrazione-trasparente', 'ws-amministrazione-trasparente/ws-documenti', 'title="Realizzato da Parsec 3.26"']
+    match_dns: ['\.web\.parsec326\.cloud$']
+    seen_in: Biccari, Faeto, Ordona, Carapelle, Cagnano Varano
+
+  - id: traspare
+    name: Traspare
+    kind: transparency
+    adapter: none
+    match_host: ['(^|\.)traspare\.com$']
+    seen_in: Deliceto
+
+  - id: siscom
+    name: Siscom
+    kind: transparency
+    adapter: planned
+    match_html: ['SiscomVociMenu', '/SiscomArchivio/']
+    seen_in: Accadia, Candela
+
+  - id: dg-egov
+    name: DG eGov PA
+    kind: transparency
+    adapter: none
+    match_host: ['(^|\.)dgegovpa\.it$']
+    seen_in: Torremaggiore
+
+  - id: gazzetta-amministrativa
+    name: Gazzetta Amministrativa
+    kind: transparency
+    adapter: none
+    match_host: ['(^|\.)gazzettaamministrativa\.it$']
+    match_html: ['gazzettaamministrativa.it/']
+
+  - id: wordpress-wpgov-trasparenza
+    name: WordPress with the "Amministrazione Trasparente" plugin (WPGov)
+    kind: transparency
+    adapter: none
+    match_html: ['wp-content/plugins/amministrazione-trasparente']
+
+  # --- Institutional websites ---
+  - id: halley
+    name: Halley Informatica (hosted website)
+    kind: website
+    adapter: planned
+    # Every Halley-hosted site serves the same robots.txt (it forbids all unnamed bots) and "Server: HGATE".
+    match_host: ['(^|\.)halleyweb\.(it|com)$', '(^|\.)halleyegov\.it$']
+    match_server: ['^HGATE$']
+    match_robots: ['User-agent: concierge_bot']
+    match_dns: ['^(www\.)?halleyweb\.com$', '^egov\.hseweb\.it$', '^195\.78\.210\.236$']
+    seen_in: Lucera, San Severo, Vieste, Apricena
+
+  - id: parsec326
+    name: Parsec 3.26 (WordPress, AGID theme)
+    kind: website
+    adapter: planned
+    match_dns: ['\.web\.parsec326\.cloud$']
+    seen_in: Anzano di Puglia, San Marco La Catola
+
+  - id: siscom
+    name: Siscom
+    kind: website
+    adapter: planned
+    match_html: ['SiscomVociMenu', '/SiscomArchivio/']
+    seen_in: Accadia, Candela
+
+  - id: municipium
+    name: Municipium (Maggioli)
+    kind: website
+    adapter: planned
+    match_host: ['\.municipiumapp\.it$']
+    match_html: ['municipiumapp.it']
+    seen_in: Foggia, Stornara
+
+  - id: wordpress-agid
+    name: WordPress with the AGID municipal theme (Design Comuni Italia)
+    kind: website
+    adapter: planned
+    match_html: ['wp-content/themes/design-comuni', 'wp-content/themes/design-italia', 'design-comuni-italia']
+    seen_in: Cerignola
+
+  - id: wordpress
+    name: WordPress (other theme)
+    kind: website
+    adapter: none
+    match_html: ['/wp-content/', '/wp-includes/']
+
+  - id: joomla
+    name: Joomla
+    kind: website
+    adapter: none
+    match_html: ['content="Joomla', '/media/jui/', '/media/system/js/']
+
+  - id: drupal
+    name: Drupal
+    kind: website
+    adapter: none
+    match_html: ['content="Drupal', 'Drupal.settings', 'drupal-settings-json']

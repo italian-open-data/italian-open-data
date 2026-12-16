@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: Comune di Foggia
+landing_page: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=387
+license: null
+documented: true
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=14741
+        declared_format: ODS
+      - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=14742
+        declared_format: ODS
+  - period: "2024"
+    distributions:
+      - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=6783
+        declared_format: ODS
+      - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=6780
+        declared_format: ODS
+other_sources: []
+curation:
+  verified_by: pilot-census
+  verified_on: 2026-12-16
+  notes: >-
+    Lists of municipal buildings and land as ODS spreadsheets (as of 31/12/2025 and 30/11/2024); also lists of assets confiscated from organised crime. Section page describes the content and shows a last-update date per item (documented: true). The portal offers a CSV/XML export of the section's item list, not of the data itself.

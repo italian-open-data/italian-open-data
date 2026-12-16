@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# B05 · Parking, limited traffic zones and disabled parking spaces (Parcheggi, ZTL e stalli per disabili)
+# Frequency: current · priority: medium
+# Field reference: CONTRIBUTING.md
+expected: B05
+status: published
+holder: GPS - Foggia Parcheggi / ATAF S.p.A.
+landing_page: https://foggiaparcheggi.it/tariffe-e-orari/
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://foggiaparcheggi.it/tariffe-e-orari/
+        declared_format: HTML
+      - url: https://www.ataf.fg.it/wp-content/uploads/2023/07/PLANIMETRIA-ZONE-SOSTA-RESIDENTI-1.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: pilot-census
+  verified_on: 2026-12-16
+  notes: >-
+    Paid parking is run by GPS (Foggia Parcheggi) and ATAF: rates and hours as a web page, residents' parking zones as a 2023 PDF map. No machine-readable data on parking areas or ZTL.

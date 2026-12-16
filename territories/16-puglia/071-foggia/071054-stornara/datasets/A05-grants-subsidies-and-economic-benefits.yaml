@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A05 · Grants, subsidies and economic benefits (Sovvenzioni, contributi, sussidi e vantaggi economici)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, artt. 26-27
+# Field reference: CONTRIBUTING.md
+expected: A05
+status: missing
+holder: null
+landing_page: null
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: pilot-census
+  verified_on: 2026-12-16
+  notes: >-
+    'Atti di concessione' is empty on both portals. 'Criteri e modalità' only holds three 2020 COVID food-voucher resolutions.

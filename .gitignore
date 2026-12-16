@@ -1,0 +1,9 @@
+bin/
+obj/
+out/
+/site/
+*.dbg
+.vs/
+.idea/
+*.user
+TestResults/

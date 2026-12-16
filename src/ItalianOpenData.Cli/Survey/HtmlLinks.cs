@@ -1,0 +1,173 @@
+using System.Net;
+using System.Text.RegularExpressions;
+
+namespace ItalianOpenData.Survey;
+
+public readonly record struct HtmlLink(string Text, Uri Url);
+
+/// <summary>Small, tolerant HTML helpers: enough to find links in real-world municipal pages, without a DOM.</summary>
+public static partial class HtmlLinks
+{
+    [GeneratedRegex(@"<a\b([^>]*)>(.*?)</a\s*>", RegexOptions.IgnoreCase | RegexOptions.Singleline | RegexOptions.CultureInvariant)]
+    private static partial Regex AnchorRegex();
+
+    [GeneratedRegex(@"<iframe\b[^>]*\bsrc\s*=\s*[""']([^""']+)[""']", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex IframeRegex();
+
+    [GeneratedRegex(@"\bhref\s*=\s*(?:""([^""]*)""|'([^']*)'|([^\s>]+))", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex HrefRegex();
+
+    [GeneratedRegex(@"\b(?:title|aria-label)\s*=\s*[""']([^""']*)[""']", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex TitleRegex();
+
+    [GeneratedRegex(@"<(script|style)\b.*?</\1\s*>", RegexOptions.IgnoreCase | RegexOptions.Singleline | RegexOptions.CultureInvariant)]
+    private static partial Regex ScriptRegex();
+
+    [GeneratedRegex(@"<[^>]+>", RegexOptions.CultureInvariant)]
+    private static partial Regex TagRegex();
+
+    [GeneratedRegex(@"\s+", RegexOptions.CultureInvariant)]
+    private static partial Regex SpaceRegex();
+
+    [GeneratedRegex(@"<meta\b[^>]*name\s*=\s*[""']generator[""'][^>]*content\s*=\s*[""']([^""']+)[""']|<meta\b[^>]*content\s*=\s*[""']([^""']+)[""'][^>]*name\s*=\s*[""']generator[""']", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex GeneratorRegex();
+
+    [GeneratedRegex(@"amm(?:inistrazione|\.)?\s*trasparente", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex TransparencyTextRegex();
+
+    [GeneratedRegex(@"trasparen", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex TransparencyHrefRegex();
+
+    /// <summary>Every link of the page with its visible text (or title), resolved against <paramref name="baseUrl"/>.</summary>
+    public static IReadOnlyList<HtmlLink> Anchors(string html, Uri baseUrl)
+    {
+        var clean = ScriptRegex().Replace(html, " ");
+        var links = new List<HtmlLink>();
+        foreach (Match m in AnchorRegex().Matches(clean))
+        {
+            var attributes = m.Groups[1].Value;
+            var href = HrefRegex().Match(attributes);
+            if (!href.Success)
+            {
+                continue;
+            }
+
+            var raw = WebUtility.HtmlDecode(href.Groups[1].Success ? href.Groups[1].Value : href.Groups[2].Success ? href.Groups[2].Value : href.Groups[3].Value).Trim();
+            if (raw.Length == 0 || raw.StartsWith('#') || raw.StartsWith("javascript:", StringComparison.OrdinalIgnoreCase)
+                || raw.StartsWith("mailto:", StringComparison.OrdinalIgnoreCase) || raw.StartsWith("tel:", StringComparison.OrdinalIgnoreCase))
+            {
+                continue;
+            }
+
+            if (!Uri.TryCreate(baseUrl, raw, out var url) || (url.Scheme != Uri.UriSchemeHttp && url.Scheme != Uri.UriSchemeHttps))
+            {
+                continue;
+            }
+
+            var text = Text(m.Groups[2].Value);
+            if (text.Length == 0)
+            {
+                var title = TitleRegex().Match(attributes);
+                text = title.Success ? Text(title.Groups[1].Value) : "";
+            }
+
+            links.Add(new HtmlLink(text, url));
+        }
+
+        return links;
+    }
+
+    public static IReadOnlyList<Uri> Iframes(string html, Uri baseUrl) =>
+        IframeRegex().Matches(html)
+            .Select(m => Uri.TryCreate(baseUrl, WebUtility.HtmlDecode(m.Groups[1].Value), out var u) ? u : null)
+            .Where(u => u is not null && (u.Scheme == Uri.UriSchemeHttp || u.Scheme == Uri.UriSchemeHttps))
+            .Select(u => u!)
+            .ToList();
+
+    public static string? Generator(string html)
+    {
+        var m = GeneratorRegex().Match(html);
+        return !m.Success ? null : WebUtility.HtmlDecode(m.Groups[1].Success ? m.Groups[1].Value : m.Groups[2].Value).Trim();
+    }
+
+    /// <summary>
+    /// The link to "Amministrazione trasparente": first a link whose text says so, then a link whose
+    /// address contains "trasparen". Links to the same page are ignored.
+    /// </summary>
+    public static Uri? FindTransparencyLink(IReadOnlyList<HtmlLink> links, Uri page)
+    {
+        bool NotSelf(HtmlLink l) => !SamePage(l.Url, page);
+        var byText = links.Where(l => TransparencyTextRegex().IsMatch(l.Text) && NotSelf(l)).ToList();
+        if (byText.Count > 0)
+        {
+            // Prefer a link that leaves the page's own site area less ambiguously: the shortest text is usually the menu entry.
+            return byText.OrderBy(l => l.Text.Length).First().Url;
+        }
+
+        return links.FirstOrDefault(l => TransparencyHrefRegex().IsMatch(l.Url.AbsoluteUri) && NotSelf(l)).Url;
+    }
+
+    /// <summary>
+    /// The address written in IndicePA, as a URL: adds https:// when missing, drops a trailing dot in the host
+    /// ("www.comune.x.fg.it.") and stray spaces. Returns null when nothing usable is left.
+    /// </summary>
+    public static Uri? NormalizeWebsite(string? raw)
+    {
+        if (string.IsNullOrWhiteSpace(raw))
+        {
+            return null;
+        }
+
+        var text = raw.Trim();
+        if (!text.Contains("://", StringComparison.Ordinal))
+        {
+            text = "https://" + text;
+        }
+
+        if (!Uri.TryCreate(text, UriKind.Absolute, out var uri) || (uri.Scheme != Uri.UriSchemeHttp && uri.Scheme != Uri.UriSchemeHttps))
+        {
+            return null;
+        }
+
+        var builder = new UriBuilder(uri) { Host = uri.Host.TrimEnd('.').ToLowerInvariant() };
+        if (builder.Uri.IsDefaultPort)
+        {
+            builder.Port = -1;
+        }
+
+        return builder.Uri;
+    }
+
+    private static readonly string[] ChallengeTitles =
+        ["<title>One moment, please", "<title>Just a moment", "<title>Attention Required", "<title>Un momento", "<title>Bot Verification"];
+
+    /// <summary>
+    /// True for anti-bot interstitials ("One moment, please...", "Just a moment..."): small pages that only reload
+    /// themselves with JavaScript. We report them; we do not try to get past them.
+    /// </summary>
+    public static bool IsBotChallenge(string html) =>
+        html.Length < 64 * 1024 && ChallengeTitles.Any(t => html.Contains(t, StringComparison.OrdinalIgnoreCase));
+
+    /// <summary>The same address over https (default port), or the address itself if it already is.</summary>
+    public static Uri UpgradeToHttps(Uri url)
+    {
+        if (url.Scheme != Uri.UriSchemeHttp)
+        {
+            return url;
+        }
+
+        var builder = new UriBuilder(url) { Scheme = Uri.UriSchemeHttps };
+        if (url.IsDefaultPort)
+        {
+            builder.Port = -1;
+        }
+
+        return builder.Uri;
+    }
+
+    internal static string Text(string html) =>
+        SpaceRegex().Replace(WebUtility.HtmlDecode(TagRegex().Replace(html, " ")), " ").Trim();
+
+    private static bool SamePage(Uri a, Uri b) =>
+        string.Equals(a.GetLeftPart(UriPartial.Query).TrimEnd('/'), b.GetLeftPart(UriPartial.Query).TrimEnd('/'), StringComparison.OrdinalIgnoreCase);
+}

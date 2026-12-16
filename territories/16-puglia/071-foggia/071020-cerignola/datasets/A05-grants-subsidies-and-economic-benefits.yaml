@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A05 · Grants, subsidies and economic benefits (Sovvenzioni, contributi, sussidi e vantaggi economici)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, artt. 26-27
+# Field reference: CONTRIBUTING.md
+expected: A05
+status: to_verify
+holder: null
+landing_page: null
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: pilot-census
+  verified_on: 2026-12-16
+  notes: >-
+    Not verified yet: Cerignola's 'Amministrazione Trasparente' is on cerignola.halleyweb.it, which refuses connections from the cloud census environment (TLS reset). To be checked from a connection in Italy.

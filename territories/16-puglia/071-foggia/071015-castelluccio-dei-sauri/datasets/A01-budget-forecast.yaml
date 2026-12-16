@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Castelluccio dei Sauri"
+landing_page: https://www.comune.castellucciodeisauri.fg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C198/59/4045120_Bilancio_di_previsione__uscite__tabellare__2026_000017189.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/C198/59/4045121_Bilancio_di_previsione__entrate__tabellare_2026_000017188.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/C198/59/4045122_Bilancio_di_previsione__uscite__2026_000017187.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C198/59/3449376_Stampa_bilancio_di_previsione_entrate_tabellare_20_28954185_000014284.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/C198/59/3449377_BILANCIO_000014283.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C198/59/3449494_Stampa_bilancio_di_previsione_uscite_tabellare_202_28954304_000014287.xlsx
+        declared_format: XLSX
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 2 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

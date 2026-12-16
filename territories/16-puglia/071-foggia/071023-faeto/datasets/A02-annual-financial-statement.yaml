@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Faeto"
+landing_page: https://trasparenza.parsec326.it/it/web/faeto/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/D459/59/4037739_conto_del_bilancio_uscite_tabellare_2025_pubblicazione_trasparenza_000012249.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/D459/59/4037740_conto_del_bilancio_entrate_tabellare_2025_pubblicazione_trasparenza_000012248.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/D459/59/4037741_conto_del_bilancio_uscite_2025_pubblicazione_trasparenza_000012247.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/D459/59/3608541_conto_del_bilancio_uscite_tabellare_2024_000010528.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/D459/59/3608542_conto_del_bilancio_entrate_tabellare_2024_000010527.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/D459/59/3608543_conto_del_bilancio_uscite_2024_000010526.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/D459/59/3164195_Conto_del_bilancio_uscite_tabellare_2023_000009144.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/D459/59/3164196_Conto_del_bilancio_entrate_tabellare_2023_000009143.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/D459/59/3164197_Conto_del_bilancio_uscite_2023_000009142.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Adapter note: first page of the listing only (25 most recent publications). Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

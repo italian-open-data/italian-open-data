@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Castelnuovo della Daunia"
+landing_page: https://www.comune.castelnuovodelladaunia.fg.it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/61/3137707_Stato_Patrimoniale_allegato_al_rendiconto_2023_000011766.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/61/3137706_Stato_Patrimoniale_allegato_al_rendiconto_2022_000011765.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/61/3137705_Stato_Patrimoniale_allegato_al_rendiconto_2021_000011764.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

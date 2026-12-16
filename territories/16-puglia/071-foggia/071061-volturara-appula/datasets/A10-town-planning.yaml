@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Volturara Appula"
+landing_page: https://www.comune.volturaraappula.fg.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/M131/19/4333273_Programma_di_Fabbricazione_nta_000009877.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/M131/19/4333274_Zonizzazione_000009878.jpeg
+        declared_format: null
+      - url: https://trasparenza.parsec326.it/repo/docs/M131/19/2007760_000004623_ATT_000031762_5031.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

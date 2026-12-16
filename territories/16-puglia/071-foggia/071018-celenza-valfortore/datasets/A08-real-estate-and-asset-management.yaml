@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Celenza Valfortore"
+landing_page: https://trasparenza.parsec326.it/it/web/celenza-valfortore/patrimonio-immobiliare
+license: null
+documented: false
+editions:
+  - period: "2008"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C429/61/2772460_elenco_immobili_patrimonio_Celenza_V_000003881.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

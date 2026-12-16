@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A05 · Grants, subsidies and economic benefits (Sovvenzioni, contributi, sussidi e vantaggi economici)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, artt. 26-27
+# Field reference: CONTRIBUTING.md
+expected: A05
+status: published
+holder: Comune di Foggia
+landing_page: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=381
+license: null
+documented: true
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=15868
+        declared_format: PDF
+      - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=16890
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: pilot-census
+  verified_on: 2026-12-16
+  notes: >-
+    'Atti di concessione' holds only two 2026 determinations (school textbooks, youth council), PDF; no register of beneficiaries in tabular form and nothing for earlier years. Section page describes the content and shows a last-update date per item (documented: true). The portal offers a CSV/XML export of the section's item list, not of the data itself.

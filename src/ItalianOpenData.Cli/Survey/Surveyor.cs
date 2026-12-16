@@ -1,0 +1,307 @@
+using ItalianOpenData.Web;
+using ItalianOpenData.Yaml;
+
+namespace ItalianOpenData.Survey;
+
+public sealed class SurveyOptions
+{
+    public TimeSpan DelayPerHost { get; init; } = TimeSpan.FromSeconds(2);
+
+    public TimeSpan Timeout { get; init; } = TimeSpan.FromSeconds(25);
+
+    public int MaxParallel { get; init; } = 4;
+
+    /// <summary>Pages larger than this are cut: a home page never needs more.</summary>
+    public int MaxPageBytes { get; init; } = 3 * 1024 * 1024;
+
+    public required string UserAgent { get; init; }
+
+    /// <summary>
+    /// DNS-over-HTTPS endpoint (JSON API) used to see where an unreachable website is hosted; null to skip.
+    /// </summary>
+    public Uri? DnsOverHttps { get; init; } = new("https://dns.google/resolve");
+}
+
+/// <summary>
+/// Visits each municipality's website, finds its "Amministrazione trasparente" and recognises the software
+/// platforms behind both. Two or three requests per municipality; robots.txt is respected.
+/// </summary>
+public sealed class Surveyor
+{
+    private readonly HttpClient _client;
+    private readonly PoliteFetcher _web;
+    private readonly PlatformCatalog _platforms;
+    private readonly SurveyOptions _options;
+    private readonly Func<DateTimeOffset> _clock;
+    private readonly TextWriter _log;
+    private readonly Lock _logLock = new();
+
+    public Surveyor(HttpClient client, PlatformCatalog platforms, SurveyOptions options, Func<DateTimeOffset> clock, TextWriter log)
+    {
+        _client = client;
+        _web = new PoliteFetcher(client, new FetcherOptions
+        {
+            UserAgent = options.UserAgent,
+            DelayPerHost = options.DelayPerHost,
+            Timeout = options.Timeout,
+            MaxPageBytes = options.MaxPageBytes,
+        });
+        _platforms = platforms;
+        _options = options;
+        _clock = clock;
+        _log = log;
+    }
+
+    public async Task<IReadOnlyList<SurveyEntry>> RunAsync(IReadOnlyList<IpaMunicipality> municipalities, CancellationToken cancellationToken)
+    {
+        using var gate = new SemaphoreSlim(_options.MaxParallel);
+        var tasks = municipalities.Select(async m =>
+        {
+            await gate.WaitAsync(cancellationToken);
+            try
+            {
+                var entry = await SurveyAsync(m, cancellationToken);
+                lock (_logLock)
+                {
+                    _log.WriteLine($"  {entry.IstatCode} {entry.Name,-30} {entry.Result,-22} {entry.TransparencyPlatform ?? "-",-24} {entry.Problem}");
+                }
+
+                return entry;
+            }
+            finally
+            {
+                gate.Release();
+            }
+        });
+
+        var entries = await Task.WhenAll(tasks);
+        return entries.OrderBy(e => e.IstatCode, StringComparer.Ordinal).ToList();
+    }
+
+    public async Task<SurveyEntry> SurveyAsync(IpaMunicipality municipality, CancellationToken cancellationToken)
+    {
+        var entry = new SurveyEntry
+        {
+            IstatCode = municipality.IstatCode,
+            Name = municipality.Name,
+            IpaCode = municipality.IpaCode,
+            WebsiteListed = municipality.Website,
+            SurveyedAt = _clock(),
+            Result = EnumText.ToSnake(SurveyClass.WebsiteUnreachable),
+        };
+
+        var website = HtmlLinks.NormalizeWebsite(municipality.Website);
+        if (website is null)
+        {
+            entry.Problem = "no usable website address in IndicePA";
+            return entry;
+        }
+
+        // 1. The institutional website (https first; then the address as listed; then the root of the host,
+        //    because IndicePA sometimes lists a stale path).
+        var home = await _web.GetBestAsync(website, tryRoot: true, cancellationToken);
+        entry.Website = (home.FinalUrl ?? website).AbsoluteUri;
+        entry.WebsiteHttpStatus = home.Status;
+        entry.WebsiteServer = home.Server ?? home.Robots?.Server;
+        if (home.RobotsBlocked)
+        {
+            // We may not open the site, but robots.txt and the Server header are public and often name the vendor.
+            var site = _platforms.DetectByFingerprint(PlatformKind.Website, home.FinalUrl, entry.WebsiteServer, home.Robots?.Text);
+            var inferred = _platforms.DetectByFingerprint(PlatformKind.Transparency, home.FinalUrl, entry.WebsiteServer, home.Robots?.Text);
+            entry.WebsitePlatform = site?.Id;
+            SetTransparencyPlatform(entry, inferred);
+            entry.Result = EnumText.ToSnake(SurveyClass.RobotsBlocked);
+            entry.Problem = inferred is null
+                ? "website: robots.txt forbids automated access"
+                : "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)";
+            return entry;
+        }
+
+        if (!home.Ok)
+        {
+            entry.Problem = $"website: {home.Problem}";
+
+            // The DNS answer is public: it often shows the hosting platform even when its servers refuse us.
+            entry.WebsiteDns = await ResolveAsync((home.FinalUrl ?? website).Host, cancellationToken);
+            if (entry.WebsiteDns is { Count: > 0 } dns)
+            {
+                entry.WebsitePlatform = _platforms.DetectByFingerprint(PlatformKind.Website, null, null, null, dns)?.Id;
+                var inferred = _platforms.DetectByFingerprint(PlatformKind.Transparency, null, null, null, dns);
+                SetTransparencyPlatform(entry, inferred);
+                if (inferred is not null || entry.WebsitePlatform is not null)
+                {
+                    entry.Problem += " (platform recognised from DNS)";
+                }
+            }
+
+            return entry;
+        }
+
+        entry.WebsitePlatform = (_platforms.Detect(PlatformKind.Website, home.FinalUrl, home.Html, home.Server)
+            ?? _platforms.DetectByFingerprint(PlatformKind.Website, null, null, home.Robots?.Text))?.Id;
+        entry.WebsiteGenerator = HtmlLinks.Generator(home.Html!);
+
+        // 2. The link to "Amministrazione trasparente"; failing that, any link to a known vendor's portal.
+        var links = HtmlLinks.Anchors(home.Html!, home.FinalUrl!);
+        var transparency = HtmlLinks.FindTransparencyLink(links, home.FinalUrl!) ?? KnownPortalLinks(links).FirstOrDefault().Url;
+        if (transparency is null)
+        {
+            entry.Result = EnumText.ToSnake(SurveyClass.NoTransparencyLink);
+            entry.Problem = "no link to 'Amministrazione trasparente' on the home page";
+            return entry;
+        }
+
+        entry.TransparencyUrl = transparency.AbsoluteUri;
+
+        // 3. Recognise the transparency platform: from the address, then from the page, then one level deeper
+        //    (sites often have their own page that links or embeds the vendor's portal).
+        var platform = _platforms.DetectByHost(PlatformKind.Transparency, transparency);
+        var page = await _web.GetBestAsync(transparency, tryRoot: false, cancellationToken);
+        entry.TransparencyHttpStatus = page.Status;
+        if (page.Ok)
+        {
+            entry.TransparencyUrl = page.FinalUrl!.AbsoluteUri;
+            entry.TransparencyGenerator = HtmlLinks.Generator(page.Html!);
+            platform ??= _platforms.Detect(PlatformKind.Transparency, page.FinalUrl, page.Html, page.Server);
+            if (platform is null)
+            {
+                (platform, var deeper) = await LookDeeperAsync(page.FinalUrl!, page.Html!, cancellationToken);
+                if (deeper is not null)
+                {
+                    entry.TransparencyUrl = deeper.AbsoluteUri;
+                }
+            }
+        }
+        else if (page.RobotsBlocked)
+        {
+            platform ??= _platforms.DetectByFingerprint(PlatformKind.Transparency, page.FinalUrl, page.Robots?.Server, page.Robots?.Text);
+        }
+        else
+        {
+            platform ??= _platforms.DetectByFingerprint(PlatformKind.Transparency, null, page.Server, null);
+        }
+
+        SetTransparencyPlatform(entry, platform);
+        if (page.RobotsBlocked)
+        {
+            entry.Result = EnumText.ToSnake(SurveyClass.RobotsBlocked);
+            entry.Problem = "transparency page: robots.txt forbids automated access";
+        }
+        else if (platform is not null)
+        {
+            entry.Result = EnumText.ToSnake(SurveyClass.KnownPlatform);
+            entry.Problem = page.Ok ? null : $"transparency page: {page.Problem} (platform recognised from its address)";
+        }
+        else
+        {
+            entry.Result = EnumText.ToSnake(SurveyClass.UnknownPlatform);
+            entry.Problem = page.Ok ? null : $"transparency page: {page.Problem}";
+        }
+
+        return entry;
+    }
+
+    private static void SetTransparencyPlatform(SurveyEntry entry, Platform? platform)
+    {
+        entry.TransparencyPlatform = platform?.Id;
+        entry.Adapter = platform is null ? null : EnumText.ToSnake(platform.Adapter);
+    }
+
+    /// <summary>Links that point to the host of a known transparency platform, those that mention it first.</summary>
+    private IEnumerable<(Uri Url, Platform Platform)> KnownPortalLinks(IEnumerable<HtmlLink> links) =>
+        links
+            .Select(l => (Link: l, Platform: _platforms.DetectByHost(PlatformKind.Transparency, l.Url)))
+            .Where(x => x.Platform is not null)
+            .OrderByDescending(x => (x.Link.Text + " " + x.Link.Url.AbsoluteUri).Contains("traspar", StringComparison.OrdinalIgnoreCase))
+            .Select(x => (x.Link.Url, x.Platform!));
+
+    private async Task<(Platform? Platform, Uri? Url)> LookDeeperAsync(Uri pageUrl, string html, CancellationToken cancellationToken)
+    {
+        var anchors = HtmlLinks.Anchors(html, pageUrl);
+
+        // A link to a known vendor's portal settles it without another request.
+        foreach (var (url, platform) in KnownPortalLinks(anchors))
+        {
+            return (platform, url);
+        }
+
+        var candidates = new List<Uri>();
+        candidates.AddRange(HtmlLinks.Iframes(html, pageUrl));
+        var next = HtmlLinks.FindTransparencyLink(
+            anchors.Where(l => !string.Equals(l.Url.Host, pageUrl.Host, StringComparison.OrdinalIgnoreCase)).ToList(),
+            pageUrl);
+        if (next is not null)
+        {
+            candidates.Add(next);
+        }
+
+        foreach (var candidate in candidates.Take(3))
+        {
+            var byHost = _platforms.DetectByHost(PlatformKind.Transparency, candidate);
+            if (byHost is not null)
+            {
+                return (byHost, candidate);
+            }
+
+            var deeper = await _web.GetBestAsync(candidate, tryRoot: false, cancellationToken);
+            var found = deeper.Ok ? _platforms.Detect(PlatformKind.Transparency, deeper.FinalUrl, deeper.Html, deeper.Server) : null;
+            if (found is not null)
+            {
+                return (found, deeper.FinalUrl);
+            }
+        }
+
+        return (null, null);
+    }
+
+    /// <summary>CNAME targets and addresses for a host, through DNS-over-HTTPS; null if unavailable.</summary>
+    private async Task<List<string>?> ResolveAsync(string host, CancellationToken cancellationToken)
+    {
+        if (_options.DnsOverHttps is null)
+        {
+            return null;
+        }
+
+        try
+        {
+            using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+            timeout.CancelAfter(TimeSpan.FromSeconds(10));
+            var url = new Uri($"{_options.DnsOverHttps}?name={Uri.EscapeDataString(host)}&type=A");
+            using var request = new HttpRequestMessage(HttpMethod.Get, url);
+            request.Headers.TryAddWithoutValidation("Accept", "application/dns-json");
+            using var response = await _client.SendAsync(request, timeout.Token);
+            if (!response.IsSuccessStatusCode)
+            {
+                return null;
+            }
+
+            await using var stream = await response.Content.ReadAsStreamAsync(timeout.Token);
+            using var json = await System.Text.Json.JsonDocument.ParseAsync(stream, cancellationToken: timeout.Token);
+            return ParseDnsAnswer(json);
+        }
+        catch (Exception ex) when (ex is HttpRequestException or OperationCanceledException or System.Text.Json.JsonException)
+        {
+            return null;
+        }
+    }
+
+    /// <summary>The "data" of each answer of a DNS JSON response, without trailing dots.</summary>
+    internal static List<string> ParseDnsAnswer(System.Text.Json.JsonDocument json)
+    {
+        var names = new List<string>();
+        if (json.RootElement.ValueKind == System.Text.Json.JsonValueKind.Object
+            && json.RootElement.TryGetProperty("Answer", out var answers)
+            && answers.ValueKind == System.Text.Json.JsonValueKind.Array)
+        {
+            foreach (var answer in answers.EnumerateArray())
+            {
+                if (answer.TryGetProperty("data", out var data) && data.GetString() is { Length: > 0 } text)
+                {
+                    names.Add(text.TrimEnd('.').ToLowerInvariant());
+                }
+            }
+        }
+
+        return names;
+    }
+}

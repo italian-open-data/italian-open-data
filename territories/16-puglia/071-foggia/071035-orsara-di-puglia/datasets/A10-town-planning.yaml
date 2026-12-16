@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Orsara di Puglia"
+landing_page: https://www.comune.orsaradipuglia.fg.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/19/3584312_Avviso_pubblico_avvio_VAS_Atto_Indirizzo_Orsara_000018896.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/19/3584313_Elenco_soggetti_competenti_avvio_VAS_Atto_Indirizzo_Orsara_000018897.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G125/19/3584314_00_AI_ORSARA_relazione_accompagnamento_17_12_2024_000018898.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

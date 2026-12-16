@@ -1,0 +1,14 @@
+Data license
+
+The catalog (catalog/), the municipality and dataset records (territories/), the observations
+(observations/), the link state (state/), the scores (scores/) and the generated statistics are
+licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+
+  https://creativecommons.org/licenses/by/4.0/
+
+Attribution: "Italian Open Data contributors", with a link to this repository.
+
+The datasets linked from these files are NOT covered by this license: they belong to their
+publishers and keep their own licenses. Where a public body publishes data without stating a
+license, Italian law (art. 52, para. 2, of the Codice dell'Amministrazione Digitale) considers it
+open data.

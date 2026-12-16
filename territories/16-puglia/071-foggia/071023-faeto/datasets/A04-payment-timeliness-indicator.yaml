@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Faeto"
+landing_page: https://trasparenza.parsec326.it/it/web/faeto/indicatore-di-tempestivita-dei-pagamenti
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/D459/67/4253234_indicatore_di_tempestivita_dei_pagamenti_30_09_2026_000013053.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/D459/67/4137092_indicatore_tempestivita_pagamenti_secondo_trim_2026_000012672.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/D459/67/4032509_indicatore_tempestivita_pagamenti_primo_trimestre_2026_000012245.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Adapter note: first page of the listing only (25 most recent publications). Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

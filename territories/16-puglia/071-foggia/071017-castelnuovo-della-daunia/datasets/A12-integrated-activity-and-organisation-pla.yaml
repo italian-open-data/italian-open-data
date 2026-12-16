@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Castelnuovo della Daunia"
+landing_page: https://www.comune.castelnuovodelladaunia.fg.it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/90/3472912_piao_2025_2027_000013526.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/86/3472911_piao_2025_2027_000013525.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/86/3035299_PIAO_2024_TUTTO_Castelnuovo__000011332.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/90/2324369_PIAO_Castelnuovo_della_Daunia_000010217.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/90/2324370_Allegato_A_scheda_del_fabbisogno_000010218.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C222/86/2324451_PIAO_Castelnuovo_della_Daunia_000010221.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-16
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Piano Integrato di Attività e Organizzazione ( PIAO)'. Proposed by iod discover on 2026-12-16: not reviewed by a person yet."

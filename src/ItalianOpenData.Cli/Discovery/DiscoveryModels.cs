@@ -1,0 +1,162 @@
+using ItalianOpenData.Web;
+
+namespace ItalianOpenData.Discovery;
+
+/// <summary>A file attached to a publication.</summary>
+public sealed record DiscoveredDocument(string Url, string Name, string? Format);
+
+/// <summary>One item of a section listing, as the portal shows it.</summary>
+public sealed class Publication
+{
+    public required string Title { get; init; }
+
+    public string? Content { get; init; }
+
+    public DateOnly? PublishedOn { get; init; }
+
+    public DateOnly? ModifiedOn { get; init; }
+
+    public List<DiscoveredDocument> Documents { get; } = [];
+
+    /// <summary>For the adapter only: what it needs to load the documents later (null if they came with the listing).</summary>
+    public string? DocumentsKey { get; init; }
+
+    /// <summary>Title and content together, for matching.</summary>
+    public string Text => Content is null || Content == Title ? Title : $"{Title} {Content}";
+}
+
+/// <summary>A section page as read by an adapter.</summary>
+public sealed class SectionListing
+{
+    public required Uri Url { get; init; }
+
+    /// <summary>False when the page does not look like a listing this adapter knows.</summary>
+    public required bool Recognised { get; init; }
+
+    public List<Publication> Items { get; init; } = [];
+
+    /// <summary>Limits of what was read (e.g. "first page only").</summary>
+    public string? Note { get; init; }
+
+    /// <summary>For the adapter only: anything it needs to load documents later.</summary>
+    public string? State { get; init; }
+}
+
+/// <summary>
+/// Reads the publications of one transparency platform. Finding the right section is not its job: the
+/// discoverer does it in the same way for every platform, by the names Allegato 1 gives the sections.
+/// </summary>
+public interface ITransparencyAdapter
+{
+    /// <summary>The platform id in catalog/platforms.yaml.</summary>
+    string PlatformId { get; }
+
+    /// <summary>The page to start from, given the transparency address found by the survey.</summary>
+    Uri Root(Uri transparencyUrl);
+
+    Task<SectionListing> ReadSectionAsync(PoliteFetcher web, Uri sectionUrl, string html, CancellationToken cancellationToken);
+
+    /// <summary>Loads the documents of the given items when the listing does not carry them (no-op otherwise).</summary>
+    Task LoadDocumentsAsync(PoliteFetcher web, SectionListing listing, IReadOnlyList<Publication> items, CancellationToken cancellationToken);
+}
+
+// ---- discoveries/latest.json ----
+
+public sealed class DiscoveryFile
+{
+    public int SchemaVersion { get; set; } = 1;
+
+    public DateTimeOffset UpdatedAt { get; set; }
+
+    public string? SectionsVersion { get; set; }
+
+    public List<MunicipalityDiscovery> Municipalities { get; set; } = [];
+}
+
+public sealed class MunicipalityDiscovery
+{
+    public required string IstatCode { get; set; }
+
+    public required string Name { get; set; }
+
+    public required string Platform { get; set; }
+
+    public string? TransparencyUrl { get; set; }
+
+    public DateTimeOffset DiscoveredAt { get; set; }
+
+    /// <summary>What stopped the whole municipality, if anything.</summary>
+    public string? Problem { get; set; }
+
+    public List<DatasetDiscovery> Datasets { get; set; } = [];
+}
+
+/// <summary>How far the discovery got for one dataset.</summary>
+public enum DiscoveryOutcome
+{
+    /// <summary>Editions found.</summary>
+    Found,
+
+    /// <summary>The section exists and lists publications, but none matches this dataset.</summary>
+    NoMatchingItems,
+
+    /// <summary>The section exists but is empty.</summary>
+    SectionEmpty,
+
+    /// <summary>The section exists but its page is not a listing the adapter can read.</summary>
+    SectionUnreadable,
+
+    /// <summary>No link with the section's name was found.</summary>
+    SectionNotFound,
+}
+
+public sealed class DatasetDiscovery
+{
+    public required string Dataset { get; set; }
+
+    /// <summary>snake_case <see cref="DiscoveryOutcome"/>.</summary>
+    public required string Outcome { get; set; }
+
+    public List<string> SectionUrls { get; set; } = [];
+
+    public List<DiscoveredEdition> Editions { get; set; } = [];
+
+    /// <summary>Publications of the section that match this dataset but whose period could not be read.</summary>
+    public List<string> WithoutPeriod { get; set; } = [];
+
+    /// <summary>Like <see cref="WithoutPeriod"/> for datasets whose titles are withheld: only how many.</summary>
+    public int WithoutPeriodWithheld { get; set; }
+
+    /// <summary>Formats of the files of withheld editions (personal data).</summary>
+    public List<string> WithheldFormats { get; set; } = [];
+
+    public string? Note { get; set; }
+}
+
+public sealed class DiscoveredEdition
+{
+    /// <summary>"2025", "2025-Q3", "current"…</summary>
+    public required string Period { get; set; }
+
+    /// <summary>The titles give only the year where the dataset expects quarters or semesters (one file per year).</summary>
+    public bool WholeYear { get; set; }
+
+    /// <summary>Publications name people: titles and files are not kept, only their number and formats.</summary>
+    public bool Withheld { get; set; }
+
+    public int ItemCount { get; set; }
+
+    /// <summary>Files of this edition not loaded because the municipality's request budget ran out.</summary>
+    public int FilesNotLoaded { get; set; }
+
+    public List<DiscoveredItem> Items { get; set; } = [];
+}
+
+public sealed class DiscoveredItem
+{
+    public required string Title { get; set; }
+
+    public DateOnly? PublishedOn { get; set; }
+
+    public List<DiscoveredDocument> Documents { get; set; } = [];
+}

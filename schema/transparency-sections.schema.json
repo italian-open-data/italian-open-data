@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Italian Open Data - where catalog datasets live in Amministrazione trasparente",
+  "description": "catalog/transparency-sections.yaml, used by `iod discover`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "datasets"],
+  "properties": {
+    "version": { "type": "string" },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["dataset", "sections"],
+        "properties": {
+          "dataset": { "type": "string", "pattern": "^[A-Z][0-9]{2}$" },
+          "sections": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "minLength": 1 },
+            "description": "\"Section > Subsection\" as named in D.Lgs. 33/2013, Allegato 1."
+          },
+          "aliases": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+          "include": { "type": "string", "description": "Case-insensitive regular expression a publication must match." },
+          "exclude": { "type": "string", "description": "Case-insensitive regular expression that rules a publication out." },
+          "personal_data": { "type": "boolean", "description": "Publications name people: keep counts, periods and formats only." }
+        }
+      }
+    }
+  }
+}

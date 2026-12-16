@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Italian Open Data - catalog of expected datasets",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "categories",
+    "datasets"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "name_it": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "counts_for_publication_index": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "category",
+          "title",
+          "frequency",
+          "priority",
+          "holder"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z][0-9]{2}$"
+          },
+          "category": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "title_it": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "legal_basis": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "frequency": {
+            "enum": [
+              "annual",
+              "semiannual",
+              "quarterly",
+              "monthly",
+              "on_event",
+              "continuous",
+              "current"
+            ]
+          },
+          "due_after_months": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "priority": {
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "holder": {
+            "enum": [
+              "municipality",
+              "other"
+            ]
+          },
+          "applies_when": {
+            "type": "string"
+          },
+          "preferred_formats": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "CSV",
+                "JSON",
+                "GEOJSON",
+                "XML",
+                "RDF",
+                "ICS",
+                "GTFS",
+                "GTFS-RT",
+                "SHP",
+                "KML",
+                "API",
+                "XLSX",
+                "XLS",
+                "ODS",
+                "PDF",
+                "HTML",
+                "DOCX",
+                "DOC",
+                "ODT",
+                "ZIP"
+              ]
+            }
+          },
+          "typical_source": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "notes": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

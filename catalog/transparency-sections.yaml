@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/transparency-sections.schema.json
+# Where each dataset of the catalog lives inside "Amministrazione trasparente".
+#
+# The tree of that section is fixed by law (D.Lgs. 33/2013, Allegato 1; ANAC resolution 495/2024), so the same
+# names appear on every platform. `iod discover` uses this file to find the right page of a municipality's
+# transparency section, whatever software it runs on, and to recognise which publications are which edition.
+#
+#   dataset:   id from catalog/expected.yaml
+#   sections:  "Section > Subsection" as named in Allegato 1. Matched against the link texts of the portal,
+#              ignoring case, accents, punctuation and a trailing "(Del. ANAC 495/2024)". The first is the main one.
+#   aliases:   other names some portals use for the same subsection
+#   include:   regular expression (case-insensitive) a publication's title or content must match
+#   exclude:   regular expression that rules a publication out
+#   personal_data: true when publications name people (e.g. beneficiaries): only counts, periods and formats
+#              are kept, never titles, file names or file addresses
+# Periods are read from titles: a year (2025), a quarter (I trimestre 2025, 2025 Q1, gennaio-marzo 2025)
+# or a semester (I semestre 2025).
+version: "0.1"
+datasets:
+  - dataset: A01
+    sections: ["Bilanci > Bilancio preventivo e consuntivo"]
+    include: 'previsio|preventiv|\bdup\b|documento unico di programmazione'
+    exclude: 'rendicont|consuntiv|conto del bilancio|variazion|assestament|salvaguardia|riaccertament'
+
+  - dataset: A02
+    sections: ["Bilanci > Bilancio preventivo e consuntivo"]
+    include: 'rendicont|consuntiv|conto del bilancio|conto economico|stato patrimoniale'
+    exclude: 'previsio|preventiv|riaccertament'
+
+  - dataset: A03
+    sections: ["Pagamenti dell'amministrazione > Dati sui pagamenti"]
+    exclude: 'ammontare complessivo|stock|debit'
+
+  - dataset: A04
+    sections: ["Pagamenti dell'amministrazione > Indicatore di tempestività dei pagamenti"]
+    aliases: ["Indicatore di tempestività dei pagamenti e ammontare complessivo dei debiti"]
+    exclude: 'debiti commerciali|ammontare complessivo'
+
+  - dataset: A05
+    sections: ["Sovvenzioni, contributi, sussidi, vantaggi economici > Atti di concessione"]
+    personal_data: true
+
+  - dataset: A06
+    sections: ["Personale > Dotazione organica"]
+    aliases: ["Conto annuale del personale", "Costo personale tempo indeterminato"]
+
+  - dataset: A07
+    sections: ["Personale > Tassi di assenza"]
+    aliases: ["Tassi di assenza del personale"]
+
+  - dataset: A08
+    sections: ["Beni immobili e gestione patrimonio > Patrimonio immobiliare"]
+
+  - dataset: A09
+    sections: ["Opere pubbliche > Atti di programmazione delle opere pubbliche"]
+    aliases: ["Programma triennale dei lavori pubblici", "Atti relativi alla programmazione di lavori, opere, servizi e forniture"]
+    exclude: 'servizi e forniture(?!.*lavori)'
+
+  - dataset: A10
+    sections: ["Pianificazione e governo del territorio"]
+
+  - dataset: A11
+    sections: ["Informazioni ambientali"]
+
+  - dataset: A12
+    sections:
+      - "Disposizioni generali > Piano triennale per la prevenzione della corruzione e della trasparenza"
+      - "Altri contenuti > Prevenzione della corruzione"
+      - "Performance > Piano della performance"
+    include: '\bpiao\b|p\.i\.a\.o|piano integrato'
+    exclude: 'avviso|consultazione|stakeholder'
