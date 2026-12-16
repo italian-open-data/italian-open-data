@@ -2,7 +2,7 @@
 
 # Territories
 
-Method v0.1 · reference date 2026-12-16 · links checked 2026-12-16 18:55 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.1 · reference date 2026-12-16 · links checked 2026-12-16 19:33 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|

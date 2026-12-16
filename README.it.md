@@ -53,7 +53,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 
 **Censimento delle piattaforme** (61 comuni): piattaforma riconosciuta per 60, il robots.txt vieta l'accesso automatico per 21, sito irraggiungibile dal cloud per 12 → [dettagli](survey/README.md)
 
-📊 La pagina delle statistiche è pubblicata su GitHub Pages dal giro settimanale (copia locale: `site/index.html`).
+📊 **[Apri la pagina delle statistiche](https://italian-open-data.github.io/italian-open-data/)**: grafici, storico e tutti i dati in formato aperto.
 <!-- iod:stats:end -->
 
 ## La sperimentazione

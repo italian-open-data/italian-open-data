@@ -53,7 +53,7 @@ and file fingerprints.
 
 **Platform survey** (61 municipalities): platform recognised for 60, robots.txt forbids automated access for 21, website unreachable from the cloud for 12 → [details](survey/README.md)
 
-📊 The statistics page is published on GitHub Pages by the weekly run (local build: `site/index.html`).
+📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data.
 <!-- iod:stats:end -->
 
 ## Pilot
