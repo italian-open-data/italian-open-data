@@ -132,9 +132,13 @@ personali; il file pulito pesa meno di 50 MB. Nella sperimentazione puntiamo a *
    **`iod discover`** legge poi le sezioni. Trovare una sezione funziona allo stesso modo per ogni
    piattaforma: i nomi fissati dall'Allegato 1 sono collegati al nostro catalogo in
    `catalog/transparency-sections.yaml`, con regole che distinguono le pubblicazioni (bilancio di
-   previsione o rendiconto) e ne leggono il periodo dal titolo. Un adattatore deve solo elencare le
-   pubblicazioni di una sezione e i loro file. Il primo, Parsec 3.26 (16 comuni in provincia di
-   Foggia, 13 raggiungibili), ha trovato un'edizione per 116 ricerche su 156 senza alcun aiuto umano.
+   previsione o rendiconto) e ne leggono il periodo dal titolo, o dai nomi dei file quando il titolo
+   non lo dice ("Dati sui pagamenti" → "pagamenti I trimestre 2026.pdf"). Un adattatore deve solo
+   elencare le pubblicazioni di una sezione e i loro file. Gli adattatori sono due: **Parsec 3.26**
+   (16 comuni in provincia di Foggia, 13 raggiungibili) e **APKAPPA Hypersic** (4: Foggia,
+   Manfredonia, Troia, Vico del Gargano; legge anche le sottosezioni che i comuni aggiungono sotto una
+   sezione). Insieme hanno trovato un'edizione per 161 ricerche su 204 senza alcun aiuto umano; su
+   Foggia, censita a mano nella sperimentazione, trovano 11 dei 12 dataset trovati dal censimento.
    Il risultato è un elenco di proposte (`discoveries/`); **`iod apply`** le scrive come schede
    firmate `verified_by: iod-discover`, così chiunque distingue una proposta della macchina da una
    scheda controllata da una persona. Una persona le rivede e ci mette il proprio nome; `iod apply`

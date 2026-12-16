@@ -40,7 +40,7 @@ public static partial class TitleParser
             return Model.Period.Current;
         }
 
-        var clean = DateRegex().Replace(text.Replace('_', ' ').ToLowerInvariant(), " ");
+        var clean = ActNumberRegex().Replace(DateRegex().Replace(text.Replace('_', ' ').ToLowerInvariant(), " "), " ");
         var yearMatch = YearRegex().Match(clean);
         if (!yearMatch.Success)
         {
@@ -155,6 +155,13 @@ public static partial class TitleParser
 
     [GeneratedRegex(@"\b\d{1,2}[./-]\d{1,2}[./-](?:19|20)\d{2}\b")]
     private static partial Regex DateRegex();
+
+    /// <summary>
+    /// Numbers of laws and acts, whose year is not the period: "d.lgs. 33/2013", "art. 16 del d.lgs. n. 33/2013",
+    /// "delibera n. 9/2022", "l. 190/2012".
+    /// </summary>
+    [GeneratedRegex(@"\b(?:d\.?\s*lgs|d\.?\s*p\.?\s*r|legge|l|n|nr|num)\.?\s*(?:n\.?\s*)?\d{1,4}\s*/\s*(?:19|20)\d{2}(?!\d)|(?<!\d)33\s*/\s*2013(?!\d)")]
+    private static partial Regex ActNumberRegex();
 
     [GeneratedRegex(@"(?<!\d)(20\d{2})(?!\d)")]
     private static partial Regex YearRegex();

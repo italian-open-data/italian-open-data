@@ -316,7 +316,10 @@ public static class SitePages
                 transparency = $"<a href=\"{E(e.TransparencyUrl)}\">{transparency}</a>";
             }
 
-            if (e.Adapter == "available")
+            var adapter = e.TransparencyPlatform is null ? null
+                : input.Platforms?.Platforms.FirstOrDefault(p => p.Kind == PlatformKind.Transparency && p.Id == e.TransparencyPlatform) is { } known ? EnumText.ToSnake(known.Adapter)
+                : e.Adapter;
+            if (adapter == "available")
             {
                 transparency += " <span class=\"badge st-published\" data-tip=\"The tool reads this platform by itself\">adapter</span>";
             }

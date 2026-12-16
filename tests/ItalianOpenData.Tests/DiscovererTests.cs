@@ -1,0 +1,108 @@
+using System.Net;
+using System.Text;
+using ItalianOpenData.Discovery;
+using ItalianOpenData.Discovery.Adapters;
+using ItalianOpenData.Survey;
+using ItalianOpenData.Web;
+using ItalianOpenData.Yaml;
+
+namespace ItalianOpenData.Tests;
+
+/// <summary>The whole discovery of one municipality against a fake Hypersic portal.</summary>
+public class DiscovererTests
+{
+    private const string Base = "https://portale.example.it/cmsx/portale/trasparenza/";
+
+    private sealed class FakePortal(Dictionary<string, string> pages) : HttpMessageHandler
+    {
+        public List<string> Requested { get; } = [];
+
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            var url = request.RequestUri!.AbsoluteUri;
+            Requested.Add(url);
+            var response = pages.TryGetValue(url, out var html)
+                ? new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent(html, Encoding.UTF8, "text/html") }
+                : new HttpResponseMessage(HttpStatusCode.NotFound) { Content = new StringContent("not found") };
+            response.RequestMessage = request;
+            return Task.FromResult(response);
+        }
+    }
+
+    private static Dictionary<string, string> Portal() => new(StringComparer.Ordinal)
+    {
+        [Base + "trasparenzaamministrativa.aspx"] = """
+            <html><body><div id="x_trasparenza_container"><ul>
+            <li><a href="trasparenzaamministrativadocs.aspx?CP=44">Personale</a></li>
+            <li><a href="trasparenzaamministrativadocs.aspx?CP=45">Tassi di assenza</a></li>
+            </ul></div></body></html>
+            """,
+        // One publication for all the years: the periods are only in the names of its files.
+        [Base + "trasparenzaamministrativadocs.aspx?CP=45"] = """
+            <html><body><div id="x_trasparenza_container"><ul class="it-list">
+            <li><div class="text-dark fs-6"><p>Tassi di assenza del personale</p></div>
+            <span class="chip-label">Aggiornato al 15/07/2026</span>
+            <a href="trasparenzaamministrativadettaglio.aspx?CP=45&amp;CDOC=7">Vai alla scheda</a></li>
+            </ul></div></body></html>
+            """,
+        [Base + "trasparenzaamministrativadettaglio.aspx?CP=45&CDOC=7"] = """
+            <html><body><div id="x_trasparenza_container"><article id="sidebar_art4_allegati" title="Allegati"><ul>
+            <li><a href="getfile.aspx?ref=1"><div class="text-dark fs-6"> Tassi assenza gennaio-marzo 2026.pdf </div></a></li>
+            <li><a href="getfile.aspx?ref=2"><div class="text-dark fs-6"> Tassi assenza aprile-giugno 2026.pdf </div></a></li>
+            <li><a href="getfile.aspx?ref=3"><div class="text-dark fs-6"> Modulo vuoto.pdf </div></a></li>
+            </ul></article></div></body></html>
+            """,
+    };
+
+    private static TransparencySections Sections()
+    {
+        var diagnostics = new Diagnostics();
+        var map = YamlMap.Parse(new StringReader("""
+            version: "1"
+            datasets:
+              - dataset: A07
+                sections: ["Personale > Tassi di assenza"]
+            """), TransparencySections.FileName, diagnostics);
+        return TransparencySections.Parse(map!, Fixtures.Catalog())!;
+    }
+
+    private static async Task<(MunicipalityDiscovery Result, FakePortal Server)> Discover(DiscoveryOptions? options = null)
+    {
+        var server = new FakePortal(Portal());
+        using var client = new HttpClient(server);
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+        var discoverer = new Discoverer(web, [new HypersicAdapter()], Sections(), Fixtures.Catalog(), options ?? new DiscoveryOptions(),
+            () => new DateTimeOffset(2026, 12, 16, 0, 0, 0, TimeSpan.Zero), TextWriter.Null);
+        var entry = new SurveyEntry
+        {
+            IstatCode = "071099",
+            Name = "Esempio",
+            Result = "known_platform",
+            TransparencyPlatform = "apkappa-hypersic",
+            TransparencyUrl = Base + "trasparenzaamministrativa.aspx",
+        };
+        var results = await discoverer.RunAsync([entry], CancellationToken.None);
+        return (Assert.Single(results), server);
+    }
+
+    [Fact]
+    public async Task Reads_periods_from_file_names_when_the_title_has_none()
+    {
+        var (result, _) = await Discover();
+        var a07 = Assert.Single(result.Datasets);
+        Assert.Equal("found", a07.Outcome);
+        Assert.Equal(["2026-Q2", "2026-Q1"], a07.Editions.Select(e => e.Period));
+        Assert.Equal(Base + "getfile.aspx?ref=2", Assert.Single(a07.Editions[0].Items.SelectMany(i => i.Documents)).Url);
+        Assert.Empty(a07.WithoutPeriod);
+    }
+
+    [Fact]
+    public async Task Without_budget_the_files_are_not_opened()
+    {
+        var (result, server) = await Discover(new DiscoveryOptions { MaxUnperiodisedItems = 0 });
+        var a07 = Assert.Single(result.Datasets);
+        Assert.Empty(a07.Editions);
+        Assert.Equal(["Tassi di assenza del personale"], a07.WithoutPeriod);
+        Assert.DoesNotContain(server.Requested, u => u.Contains("dettaglio", StringComparison.Ordinal));
+    }
+}

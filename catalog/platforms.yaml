@@ -49,11 +49,11 @@ platforms:
   - id: apkappa-hypersic
     name: APKAPPA Hypersic
     kind: transparency
-    adapter: planned
+    adapter: available
     match_host: ['^portalehypersic\.', '(^|\.)hypersicapp\.net$']
     # WSDN_STEMMA: the coat-of-arms image key of the portal (getimg.aspx?KEY=WSDN_STEMMA), also on self-hosted copies.
     match_html: ['/portale/trasparenza/trasparenzaamministrativa', 'www.apsystems.it', 'WSDN_STEMMA']
-    seen_in: Foggia, Manfredonia, Troia
+    seen_in: Foggia, Manfredonia, Troia, Vico del Gargano
 
   - id: parsec326
     name: Parsec 3.26

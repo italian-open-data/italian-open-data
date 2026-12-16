@@ -128,10 +128,14 @@ clean file is under 50 MB. The pilot aims for **zero or one** copy.
    robots.txt forbids automated access are reported as such: we never try to get around it.
    **`iod discover`** then reads the sections. Finding a section is the same for every platform: the
    names fixed by Allegato 1 are mapped to our catalog in `catalog/transparency-sections.yaml`, with
-   rules that tell publications apart (forecast vs final budget) and read their period from the title.
-   An adapter only has to list a section's publications and their files. The first one, Parsec 3.26
-   (16 municipalities in the province of Foggia, 13 reachable), found an edition for 116 of 156
-   dataset searches with no human help. Its output is a list of proposals (`discoveries/`);
+   rules that tell publications apart (forecast vs final budget) and read their period from the title,
+   or from the names of the files when the title gives none ("Dati sui pagamenti" →
+   "pagamenti I trimestre 2026.pdf"). An adapter only has to list a section's publications and their
+   files. Two adapters exist: **Parsec 3.26** (16 municipalities in the province of Foggia, 13
+   reachable) and **APKAPPA Hypersic** (4: Foggia, Manfredonia, Troia, Vico del Gargano; it also reads
+   the subsections municipalities add under a section). Together they found an edition for 161 of
+   204 dataset searches with no human help; on Foggia, where the pilot was researched by hand, they
+   find 11 of the 12 datasets the pilot found. Their output is a list of proposals (`discoveries/`);
    **`iod apply`** writes them as records signed `verified_by: iod-discover`, so that anyone can tell
    a machine proposal from a record a person has checked. A person reviews them and puts their own
    name there; `iod apply` never overwrites a record a person has verified. For datasets whose publications name people (grants, A05) only

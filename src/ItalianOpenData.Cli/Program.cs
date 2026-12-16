@@ -374,7 +374,7 @@ async Task<int> RunDiscover()
     });
     var discoverer = new Discoverer(
         web,
-        [new ParsecAdapter()],
+        [new ParsecAdapter(), new HypersicAdapter()],
         sections,
         repository.Catalog,
         new DiscoveryOptions(),

@@ -111,7 +111,7 @@ public static class DiscoveryApplier
         var size = population is null ? "small" : population.Value > 100_000 ? "large" : population.Value >= 10_000 ? "medium" : "small";
         var b = new StringBuilder();
         b.Append("# yaml-language-server: $schema=../../../../schema/municipality.schema.json\n");
-        b.Append(CultureInfo.InvariantCulture, $"# Created by `iod discover --apply` on {today:yyyy-MM-dd}; website from IndicePA (AgID), population from ISTAT.\n");
+        b.Append(CultureInfo.InvariantCulture, $"# Created by `iod apply` on {today:yyyy-MM-dd}; website from IndicePA (AgID), population from ISTAT.\n");
         b.Append(CultureInfo.InvariantCulture, $"istat_code: \"{discovery.IstatCode}\"\n");
         b.Append(CultureInfo.InvariantCulture, $"name: {Quote(discovery.Name)}\n");
         b.Append("province:\n");

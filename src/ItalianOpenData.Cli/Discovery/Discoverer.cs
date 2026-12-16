@@ -17,6 +17,9 @@ public sealed class DiscoveryOptions
     /// <summary>Of those, how many one dataset may use, so a long list does not starve the next datasets.</summary>
     public int MaxDocumentRequestsPerDataset { get; init; } = 8;
 
+    /// <summary>Publications without a period in the title whose files are opened to find the periods in their names.</summary>
+    public int MaxUnperiodisedItems { get; init; } = 3;
+
     public int MaxParallel { get; init; } = 4;
 }
 
@@ -174,6 +177,22 @@ public sealed partial class Discoverer
         var kind = dataset.Frequency.ExpectedPeriodKind() ?? PeriodKind.Current;
         var byPeriod = new SortedDictionary<Period, List<(SectionListing Listing, Publication Item)>>(Comparer<Period>.Create((a, b) => b.CompareTo(a)));
         var wholeYears = new HashSet<Period>();
+        void Add(Period period, bool coarser, SectionListing listing, Publication item)
+        {
+            if (coarser)
+            {
+                wholeYears.Add(period);
+            }
+
+            if (!byPeriod.TryGetValue(period, out var list))
+            {
+                byPeriod[period] = list = [];
+            }
+
+            list.Add((listing, item));
+        }
+
+        var unperiodised = new List<(SectionListing Listing, Publication Item)>();
         foreach (var listing in listings)
         {
             foreach (var item in listing.Items.Where(i => target.Accepts(i.Text)))
@@ -181,41 +200,60 @@ public sealed partial class Discoverer
                 var period = TitleParser.Period(item.Text, kind, out var coarser);
                 if (period is null)
                 {
-                    if (target.PersonalData)
-                    {
-                        discovery.WithoutPeriodWithheld++;
-                    }
-                    else
-                    {
-                        discovery.WithoutPeriod.Add(item.Title);
-                    }
-
+                    unperiodised.Add((listing, item));
                     continue;
                 }
 
-                if (coarser)
-                {
-                    wholeYears.Add(period.Value);
-                }
+                Add(period.Value, coarser, listing, item);
+            }
+        }
 
-                if (!byPeriod.TryGetValue(period.Value, out var list))
-                {
-                    byPeriod[period.Value] = list = [];
-                }
+        // A publication whose title gives no period ("Dati sui pagamenti", updated over the years) often names the
+        // period in its files ("pagamenti I trimestre 2026.pdf"): load the files of a few and sort them by period.
+        var datasetBudget = _options.MaxDocumentRequestsPerDataset;
+        var opened = 0;
+        foreach (var (listing, item) in unperiodised)
+        {
+            if (target.PersonalData)
+            {
+                discovery.WithoutPeriodWithheld++; // their files name people: not opened
+                continue;
+            }
 
-                list.Add((listing, item));
+            if (item.Documents.Count == 0 && item.DocumentsKey is not null && opened < _options.MaxUnperiodisedItems && datasetBudget > 0
+                && run.TakeDocumentBudget(1) == 1)
+            {
+                datasetBudget--;
+                opened++;
+                await run.Adapter.LoadDocumentsAsync(_web, listing, [item], cancellationToken);
+            }
+
+            var dated = item.Documents
+                .Select(d => (Document: d, Period: TitleParser.Period($"{d.Name} {Uri.UnescapeDataString(d.Url)}", kind, out var coarser), Coarser: coarser))
+                .Where(x => x.Period is not null)
+                .ToList();
+            if (dated.Count == 0)
+            {
+                discovery.WithoutPeriod.Add(item.Title);
+                continue;
+            }
+
+            foreach (var group in dated.GroupBy(x => (x.Period!.Value, x.Coarser)))
+            {
+                var part = new Publication { Title = item.Title, Content = item.Content, PublishedOn = item.PublishedOn, ModifiedOn = item.ModifiedOn };
+                part.Documents.AddRange(group.Select(x => x.Document));
+                Add(group.Key.Value, group.Key.Coarser, listing, part);
             }
         }
 
         if (byPeriod.Count == 0)
         {
-            var unperiodised = discovery.WithoutPeriod.Count + discovery.WithoutPeriodWithheld;
-            discovery.Outcome = EnumText.ToSnake(unperiodised > 0 ? DiscoveryOutcome.Found : DiscoveryOutcome.NoMatchingItems);
+            var withoutPeriod = discovery.WithoutPeriod.Count + discovery.WithoutPeriodWithheld;
+            discovery.Outcome = EnumText.ToSnake(withoutPeriod > 0 ? DiscoveryOutcome.Found : DiscoveryOutcome.NoMatchingItems);
             return discovery;
         }
 
         // Only the latest editions: they are what the score looks at, and each costs requests.
-        var datasetBudget = _options.MaxDocumentRequestsPerDataset;
         foreach (var (period, items) in byPeriod.Take(_options.MaxPeriods))
         {
             var notLoaded = 0;

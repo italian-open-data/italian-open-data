@@ -32,6 +32,23 @@ public class TitleParserTests
         Assert.Equal(expected, TitleParser.Period(title, PeriodKind.Quarter)?.ToString());
     }
 
+    [Theory]
+    [InlineData("Riferimento normativo: Art. 16, c. 2, d.lgs. n. 33/2013")]
+    [InlineData("Tassi Assenza art.16, comma 3 del D.Lgs. 33/2013")]
+    [InlineData("Delibera C.C. n. 9/2022")]
+    [InlineData("Obblighi ex l. 190/2012")]
+    public void Law_and_act_numbers_are_not_periods(string title)
+    {
+        Assert.Null(TitleParser.Period(title, PeriodKind.Year));
+    }
+
+    [Fact]
+    public void A_period_next_to_a_law_reference_is_still_read()
+    {
+        Assert.Equal("2026-Q1", TitleParser.Period("Tassi di assenza gennaio-marzo 2026 (art. 16 d.lgs. 33/2013)", PeriodKind.Quarter)?.ToString());
+        Assert.Equal("2025", TitleParser.Period("Programma triennale 2025-2027 - delibera n. 12/2024", PeriodKind.Year)?.ToString());
+    }
+
     [Fact]
     public void Falls_back_to_the_whole_year_when_a_quarter_is_expected()
     {
