@@ -11,7 +11,7 @@ and the outcome.
 | # | Point | Why it is open | What would close it |
 |---|---|---|---|
 | 1 | **Reading the municipalities on Halley** (34 in the province of Foggia, the largest group) | Halley's transparency portals (`*.halleyweb.it`, `www.halleyweb.com`, `egov.hseweb.it`) reset connections from cloud addresses; Halley-hosted websites forbid unnamed bots in `robots.txt`; Lesina's portal (`halleyegov.it`) does the same. We do not get around either, from another network or through copies. | Halley or the municipalities allow `ItalianOpenDataBot` (draft request: [outreach/halley-access-request.it.md](outreach/halley-access-request.it.md)), or an official read-only export. Then: study the portal and write the adapter. |
-| 2 | **Websites unreachable from the cloud** (12 in the province) | Some are Halley, some are not; we cannot tell a block from a fault from here. Since method v0.2 their datasets score 0 until a program can read them. | Same request as point 1 for Halley; for the others, ask the municipality. |
+| 2 | **Websites unreachable from the cloud** (12 in the province) | Some are Halley, some are not; we cannot tell a block from a fault from here. Since method v0.2 their datasets score 0 until a program can read them. Some block only data-centre addresses: Deliceto (website and Traspare portal) answers HTTP 403 to GitHub's servers since 2026-12-17, while other networks read it. | Same request as point 1 for Halley; for the others, ask the municipality. |
 | 4 | **Parsec's SOAP API** | It exposes write operations without authentication. We never use it. | Report it privately to Parsec. |
 
 ## Coverage and quality

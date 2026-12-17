@@ -11,7 +11,7 @@ l'esito.
 | # | Punto | Perché è aperto | Cosa lo chiuderebbe |
 |---|---|---|---|
 | 1 | **Leggere i comuni su Halley** (34 in provincia di Foggia, il gruppo più grande) | I portali trasparenza Halley (`*.halleyweb.it`, `www.halleyweb.com`, `egov.hseweb.it`) chiudono le connessioni dagli indirizzi cloud; i siti ospitati da Halley vietano nel `robots.txt` i bot non elencati; il portale di Lesina (`halleyegov.it`) fa lo stesso. Non aggiriamo nessuno dei due blocchi, né da un'altra rete né tramite copie. | Halley o i comuni ammettono `ItalianOpenDataBot` (bozza di richiesta: [outreach/halley-access-request.it.md](../outreach/halley-access-request.it.md)), oppure un export ufficiale in sola lettura. Poi: studiare il portale e scrivere l'adattatore. |
-| 2 | **Siti irraggiungibili dal cloud** (12 in provincia) | Alcuni sono Halley, altri no; da qui non si distingue un blocco da un guasto. Dal metodo v0.2 i loro dati valgono 0 finché un programma non riesce a leggerli. | Per Halley, la stessa richiesta del punto 1; per gli altri, chiedere al comune. |
+| 2 | **Siti irraggiungibili dal cloud** (12 in provincia) | Alcuni sono Halley, altri no; da qui non si distingue un blocco da un guasto. Dal metodo v0.2 i loro dati valgono 0 finché un programma non riesce a leggerli. Alcuni bloccano solo gli indirizzi dei data center: Deliceto (sito e portale Traspare) risponde HTTP 403 ai server di GitHub dal 2026-12-17, mentre da altre reti si legge. | Per Halley, la stessa richiesta del punto 1; per gli altri, chiedere al comune. |
 | 4 | **API SOAP di Parsec** | Espone operazioni di scrittura senza autenticazione. Non la usiamo mai. | Segnalarla in privato a Parsec. |
 
 ## Copertura e qualità
