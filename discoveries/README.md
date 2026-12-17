@@ -2,7 +2,7 @@
 
 # Discoveries
 
-Updated 2026-12-17 12:20 UTC · 31 municipalities · sections map v0.1
+Updated 2026-12-17 13:47 UTC · 32 municipalities · sections map v0.1
 
 What the platform adapters found, without any human help, in each municipality's *Amministrazione trasparente*. These are **proposals**: a person checks them before they become records.
 
@@ -36,13 +36,14 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Altamura | **2026** | **2025** | **2026*** | **2026*** | **2026** | **2026** | **2026*** | **2026** | **2027** | **current** PDF | **current** | **2026** |
 | Bitonto | **2026** ODS+P7M+PDF | **2025** ODS+P7M+PDF | **2026*** ODS | **2026*** PDF | **2028** | **2025** PDF | **2026*** PDF | **2025** ODS+PDF | **2023** P7M+PDF | **current** P7M+PDF+ZIP | **current** P7M+PDF+XLSX+ZIP | **2026** P7M+PDF+XLS+XLSX |
 | Corato | **2026** P7M+PDF | **2025** DOC+P7M+PDF+XLS+ZIP | **2026-Q3** PDF | **2026-Q3** PDF | **2026** | **2026** PDF | **2026-Q3** PDF | **2026** DOC+P7M+PDF | **2026** DOC+P7M+PDF | **current** P7M+PDF+ZIP | **current** DOC+P7M+PDF+ZIP | **2026** |
+| Gravina In Puglia | **2026** PDF | **2025** PDF | **2025*** PDF | **2026*** | (no period) | **2026** PDF | **2026-Q3** PDF | **2025** XLS | **2026** PDF | **current** P7M+PDF | **current** ODT+PDF | **2026** PDF |
 | Locorotondo | transparency root: HTTP 404 | | | | | | | | | | | |
 | Monopoli | **2026** CSV+P7M+PDF | **2025** CSV+P7M+PDF | **2026-Q3** ODS | **2026-Q3** ODS+PDF | **2028** | **2024** ODS+PDF | **2026*** PDF | **2026** PDF | **2025** PDF | **current** P7M+PDF | **current** P7M+PDF | **2024** PDF |
 | Noicattaro | **2027** PDF | **2025** CSV+PDF | **2026-Q3** PDF | **2026-Q3** PDF | **2026** | **2025** P7M+PDF | **2026-Q3** PDF | **2025** DOC+P7M+PDF | **2027** PDF | **current** P7M+PDF | **current** PDF | **2026** P7M+PDF+XLSX |
 | Santeramo in Colle | **2026** 2028 | **2025** | **2026-Q3** | **2026-Q3** | **2026** OK+PDF | **2026** | **2025*** | **2055** PDF | ∅ | **current** A+B+C+D+P7M+PDF | **current** | **2026** |
 | Triggiano | – | – | **2026-Q3** CSV | **2026-Q3** PDF | **2026** | ∅ | **2026*** ODS+PDF+XLS+XLSX | **2024** PDF | **2023** P7M+PDF | – | **current** PDF | **2026** DOCX+PDF |
 
-Found: **283** of 360 dataset searches.
+Found: **295** of 372 dataset searches.
 
 Datasets: A01 Bilancio di previsione · A02 Rendiconto di gestione (bilancio consuntivo) · A03 Dati sui pagamenti · A04 Indicatore di tempestività dei pagamenti · A05 Sovvenzioni, contributi, sussidi e vantaggi economici · A06 Dotazione organica e costo del personale · A07 Tassi di assenza del personale · A08 Beni immobili e gestione del patrimonio · A09 Opere pubbliche (programma triennale) · A10 Pianificazione e governo del territorio · A11 Informazioni ambientali · A12 Piano integrato di attività e organizzazione (PIAO)
 
@@ -1090,6 +1091,57 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://corato.tra
   - 2024: ADOZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024-2026 AI SENSI DELL'ART. 6, D.L. N. 80/2021 · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024-2026 AI SENSI DELL'ART. 6, D.L. N. 80/2021. MODIFICA. — 0 files; files of 3 publications not loaded (request budget)
   - without a period in the title: ALLEGATI AL PIAO - PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE
   - note: first page of 2 read (newest publications)
+
+### Gravina In Puglia (072023)
+
+Platform `parsec326` · [Amministrazione trasparente](https://trasparenza.parsec326.it/it/web/gravina-in-puglia/amministrazione-trasparente)
+
+- **A01** Bilancio di previsione ([section](https://trasparenza.parsec326.it/it/web/gravina-in-puglia/bilancio-preventivo-e-consuntivo))
+  - 2026: Bilancio di Previsione 2026 - 2028 — 1 files (PDF)
+  - 2025: Bilancio di Previsione 2025 - 2027 — 1 files (PDF)
+  - 2024: Bilancio di Previsione 2024 - 2026 — 1 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://trasparenza.parsec326.it/it/web/gravina-in-puglia/bilancio-preventivo-e-consuntivo))
+  - 2025: Rendiconto della Gestione. Esercizio 2025. — 1 files (PDF)
+  - 2024: Rendiconto della Gestione Anno 2024 — 1 files (PDF)
+  - 2023: Rendiconto della Gestione Anno 2023 — 1 files (PDF)
+- **A03** Dati sui pagamenti ([section](https://trasparenza.parsec326.it/it/web/gravina-in-puglia/dati-sui-pagamenti))
+  - 2025 (whole year): Pagamenti dell'Amministrazione anno 2025 — 1 files (PDF)
+  - 2024 (whole year): Pagamenti dell'Amministrazione anno 2024 — 0 files
+  - 2023 (whole year): Pagamenti dell'Amministrazione anno 2023 — 0 files
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://trasparenza.parsec326.it/it/web/gravina-in-puglia/indicatore-di-tempestivita-dei-pagamenti))
+  - 2026 (whole year): INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI - ANNO 2026 — 0 files
+  - 2025 (whole year): INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI - ANNO 2025 — 0 files
+  - 2024 (whole year): INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI - ANNO 2024 — 0 files
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://trasparenza.parsec326.it/it/web/gravina-in-puglia/atti-di-concessione))
+  - 25 publications without a period in the title (titles withheld: they name people)
+  - note: first page of the listing only (25 most recent publications)
+- **A06** Dotazione organica e costo del personale ([section](https://trasparenza.parsec326.it/it/web/gravina-in-puglia/dotazione-organica))
+  - 2026: MODIFICA PIANO ASSUNZIONALE 2026-2028 · PIAO 2026-2028 — 2 files (PDF)
+  - 2025: PIAO_2025_2027_SOTTOSEZIONE_3.3_AGGIORNATO · PIAO 2025-2027 — 2 files (PDF)
+  - 2024: PIAO 2024-2026 — 1 files (PDF)
+  - without a period in the title: CONTO ANNUALE DEL PERSONALE · Costo del personale a tempo indeterminato
+- **A07** Tassi di assenza del personale ([section](https://trasparenza.parsec326.it/it/web/gravina-in-puglia/tassi-di-assenza))
+  - 2026-Q3: III TRIMESTRE 2026 - TASSO ASSENZA/PRESENZA - INIZIO 01/07/2026 FINE 30/09/2026 - ANNO 2026 — 1 files (PDF)
+  - 2026-Q2: II Trimestre 2026 tasso Assenza_Presenza — 1 files (PDF)
+  - 2026-Q1: Tasso presenzaassenza I Trimestre 2026 — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://trasparenza.parsec326.it/it/web/gravina-in-puglia/patrimonio-immobiliare))
+  - 2025: Elenco dei beni confiscati alla criminalità organizzata 2025 — 1 files (XLS)
+  - 2024: Piano delle alienazioni e valorizzazioni immobiliari 2024 — 1 files (PDF)
+  - 2023: Elenco beni confiscati alla criminalità organizzata. Anno 2023. · Piano delle alienazioni e valorizzazioni immobiliari 2023 — 2 files (PDF)
+  - without a period in the title: Regolamento per la gestione del patrimonio immobiliare · Elenco dei beni confiscati alla criminalita organizzata in formato tabellare
+- **A09** Opere pubbliche (programma triennale) ([section](https://trasparenza.parsec326.it/it/web/gravina-in-puglia/atti-di-programmazione-delle-opere-pubbliche))
+  - 2026: Documento Unico di Programmazione (DUP) 2026-2028 — 1 files (PDF)
+  - 2025: Documento Unico di Programmazione (DUP) 2025-2027 — 1 files (PDF)
+  - 2024: ADOZIONE PROGRAMMA TRIENNALE LAVORI PUBBLICI 2024-2026 ERELATIVO PROGRAMMA TRIENNALE DEGLI ACQUISTI EFORNITURE 2024-2026 — 1 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](https://trasparenza.parsec326.it/it/web/gravina-in-puglia/pianificazione-e-governo-del-territorio))
+  - current: Legge Regionale Puglia 29 luglio 2008, n. 21 e ss.mm.ii. – Documento Strategico per la Rigenerazione Urbana (DSRU) del comune di Gravina in Puglia – presa d`atto della proposta di documento strategico e del percorso partecipativo svolto – proposta al consigliocomunale per l`adozione ai sensi dell`art. 3, comma 1, della l.r. n. 21/2008. · DGC 248_2026_Adozione del Piano di Lottizzazione C3.4.C · Adozione del Piano di Lottizzazione C3.4.B. — 25 files (P7M, PDF)
+  - note: first page of the listing only (25 most recent publications)
+- **A11** Informazioni ambientali ([section](https://trasparenza.parsec326.it/it/web/gravina-in-puglia/informazioni-ambientali))
+  - current: Procedimento di verifica di assoggettabilità a valutazione di impatto ambientale - VIA · Piano Urbano Mobilità Sostenibile (PUMS) redatto ai sensi dalle Linee Guida nazionali approvate con Decreto del Ministero delle Infrastrutture del 4/8/2017 e della Linee Guida della Regione Puglia approvate con Delibera di Giunta Regionale n° 193 del 20/2/2018. · Piano degli indicatori e dei risultati attesi di bilancio — 18 files (PDF, ODT)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://trasparenza.parsec326.it/it/web/gravina-in-puglia/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza))
+  - 2026: PIAO 2026-2028 · PIAO 2026 - 2028 MODIFICA — 3 files (PDF)
+  - 2025: PIAO 2025-2027 — 2 files (PDF)
+  - 2024: PTPCT 2024-2026 · PIAO 2024-2026 — 2 files (PDF)
 
 ### Monopoli (072030)
 

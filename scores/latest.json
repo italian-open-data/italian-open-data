@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-17T12:30:47+00:00",
+  "generated_at": "2026-12-17T13:50:56+00:00",
   "reference_date": "2026-12-17",
-  "links_checked_at": "2026-12-17T12:30:47+00:00",
+  "links_checked_at": "2026-12-17T13:50:56+00:00",
   "municipalities": [
     {
       "istat_code": "071001",
@@ -43391,23 +43391,23 @@
       "directory": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 70,
       "categories": {
         "A": 0,
-        "B": null,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
+      "to_verify": 9,
+      "unreadable": 21,
       "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: HTTP 403",
-        "surveyed_at": "2026-12-17T12:19:16+00:00"
+        "scope": "website",
+        "reason": "anti_bot",
+        "problem": "website: anti-bot challenge page instead of content (retry later)",
+        "surveyed_at": "2026-12-17T13:46:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -43431,7 +43431,7 @@
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -43453,7 +43453,7 @@
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -43475,7 +43475,7 @@
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -43497,7 +43497,7 @@
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -43519,7 +43519,7 @@
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -43541,7 +43541,7 @@
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -43563,7 +43563,7 @@
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -43585,7 +43585,7 @@
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -43607,7 +43607,7 @@
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -43627,7 +43627,7 @@
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -43647,7 +43647,7 @@
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -43669,7 +43669,7 @@
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -43680,14 +43680,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B02",
@@ -43697,14 +43700,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B03",
@@ -43714,8 +43720,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -43723,7 +43730,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B04",
@@ -43733,14 +43742,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B05",
@@ -43750,14 +43762,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B06",
@@ -43767,14 +43782,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B07",
@@ -43784,14 +43802,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B08",
@@ -43801,14 +43822,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B09",
@@ -43818,14 +43842,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072001-acquaviva-delle-fonti/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "C01",
@@ -44017,7 +44044,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T12:19:16+00:00"
+        "surveyed_at": "2026-12-17T13:46:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -44654,7 +44681,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-17T12:19:16+00:00"
+        "surveyed_at": "2026-12-17T13:46:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -46144,7 +46171,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-17T12:19:16+00:00"
+        "surveyed_at": "2026-12-17T13:46:17+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -46781,7 +46808,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-17T12:19:19+00:00"
+        "surveyed_at": "2026-12-17T13:46:21+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -47391,7 +47418,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-17T12:19:21+00:00"
+        "surveyed_at": "2026-12-17T13:46:22+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -48903,7 +48930,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-17T12:19:34+00:00"
+        "surveyed_at": "2026-12-17T13:46:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -50079,7 +50106,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: HTTP 403",
-        "surveyed_at": "2026-12-17T12:19:40+00:00"
+        "surveyed_at": "2026-12-17T13:46:42+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -50716,7 +50743,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-17T12:19:42+00:00"
+        "surveyed_at": "2026-12-17T13:46:43+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -51326,7 +51353,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-17T12:19:46+00:00"
+        "surveyed_at": "2026-12-17T13:46:46+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -51918,18 +51945,26 @@
       "region": "Puglia",
       "size_class": "small",
       "directory": "territories/16-puglia/072-bari/072018-cellamare",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 70,
       "categories": {
-        "A": null,
-        "B": null,
+        "A": 0,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
-      "unreadable": 0,
+      "to_verify": 9,
+      "unreadable": 21,
+      "access": {
+        "scope": "website",
+        "reason": "anti_bot",
+        "problem": "website: anti-bot challenge page instead of content (retry later)",
+        "surveyed_at": "2026-12-17T13:46:48+00:00"
+      },
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -51941,8 +51976,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -51950,7 +51986,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A02",
@@ -51960,8 +51998,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -51969,7 +52008,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A03",
@@ -51979,8 +52020,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -51988,7 +52030,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A04",
@@ -51998,8 +52042,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -52007,7 +52052,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A05",
@@ -52017,8 +52064,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -52026,7 +52074,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A06",
@@ -52036,8 +52086,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -52045,7 +52096,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A07",
@@ -52055,8 +52108,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -52064,7 +52118,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A08",
@@ -52074,8 +52130,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -52083,7 +52140,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A09",
@@ -52093,8 +52152,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -52102,7 +52162,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A10",
@@ -52112,14 +52174,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A11",
@@ -52129,14 +52194,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A12",
@@ -52146,8 +52214,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -52155,7 +52224,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B01",
@@ -52165,14 +52236,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B02",
@@ -52182,14 +52256,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B03",
@@ -52199,8 +52276,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -52208,7 +52286,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B04",
@@ -52218,14 +52298,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B05",
@@ -52235,14 +52318,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B06",
@@ -52252,14 +52338,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B07",
@@ -52269,14 +52358,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B08",
@@ -52286,14 +52378,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B09",
@@ -52303,14 +52398,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072018-cellamare/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "C01",
@@ -53923,23 +54021,23 @@
       "directory": "territories/16-puglia/072-bari/072021-gioia-del-colle",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 70,
       "categories": {
         "A": 0,
-        "B": null,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
+      "to_verify": 9,
+      "unreadable": 21,
       "access": {
-        "scope": "transparency",
-        "reason": "robots_txt",
-        "problem": "transparency page: robots.txt forbids automated access",
-        "surveyed_at": "2026-12-17T12:19:53+00:00"
+        "scope": "website",
+        "reason": "anti_bot",
+        "problem": "website: anti-bot challenge page instead of content (retry later)",
+        "surveyed_at": "2026-12-17T13:46:55+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -53963,7 +54061,7 @@
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -53985,7 +54083,7 @@
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -54007,7 +54105,7 @@
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -54029,7 +54127,7 @@
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -54051,7 +54149,7 @@
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -54073,7 +54171,7 @@
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -54095,7 +54193,7 @@
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -54117,7 +54215,7 @@
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -54139,7 +54237,7 @@
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -54159,7 +54257,7 @@
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -54179,7 +54277,7 @@
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -54201,7 +54299,7 @@
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -54212,14 +54310,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B02",
@@ -54229,14 +54330,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B03",
@@ -54246,8 +54350,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -54255,7 +54360,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B04",
@@ -54265,14 +54372,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B05",
@@ -54282,14 +54392,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B06",
@@ -54299,14 +54412,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B07",
@@ -54316,14 +54432,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B08",
@@ -54333,14 +54452,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B09",
@@ -54350,14 +54472,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072021-gioia-del-colle/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "C01",
@@ -55097,28 +55222,22 @@
       "region": "Puglia",
       "size_class": "medium",
       "directory": "territories/16-puglia/072-bari/072023-gravina-in-puglia",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 70,
+      "publication_index": 68.4,
+      "coverage_index": 100,
+      "census_progress": 33.3,
       "categories": {
-        "A": 0,
-        "B": 0,
+        "A": 68.4,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
+      "published": 10,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
-      "access": {
-        "scope": "website",
-        "reason": "unreachable",
-        "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-17T12:19:59+00:00"
-      },
-      "links_total": 0,
-      "links_working": 0,
+      "to_verify": 20,
+      "unreadable": 0,
+      "links_total": 35,
+      "links_working": 34,
       "datasets": [
         {
           "id": "A01",
@@ -55128,18 +55247,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -55150,18 +55295,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -55172,18 +55343,45 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 40,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q4",
+          "latest_available_period": "2025-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026-Q3 edition (due since 2026-11).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -55194,9 +55392,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -55204,9 +55401,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -55216,9 +55411,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -55226,9 +55420,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -55238,18 +55430,44 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 5,
+          "links_working": 5,
+          "available_anywhere": true,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -55260,18 +55478,44 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -55282,18 +55526,44 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 85,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 18,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "XLS",
+          "format_class": "spreadsheet",
+          "links_total": 4,
+          "links_working": 4,
+          "available_anywhere": true,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV or GEOJSON).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -55304,18 +55574,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -55326,16 +55622,34 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 61.5,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (SHP or GEOJSON).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -55346,16 +55660,40 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 61.5,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 2,
+          "available_anywhere": true,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/A11-environmental-information.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/4113203_000789137_0001_Avvio%20consultazione%20VAS-VincA_PUMUS_signed-signed_000037722.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T13:50:56+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -55366,18 +55704,43 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 7,
+          "links_working": 7,
+          "available_anywhere": true,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -55388,17 +55751,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -55408,17 +55768,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -55428,9 +55785,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -55438,9 +55794,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -55450,17 +55804,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -55470,17 +55821,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -55490,17 +55838,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -55510,17 +55855,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -55530,17 +55872,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -55550,17 +55889,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072023-gravina-in-puglia/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -55752,7 +56088,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T12:19:59+00:00"
+        "surveyed_at": "2026-12-17T13:46:59+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -56955,7 +57291,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: HTTP 403",
-        "surveyed_at": "2026-12-17T12:20:03+00:00"
+        "surveyed_at": "2026-12-17T13:47:01+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -57592,7 +57928,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-17T12:20:05+00:00"
+        "surveyed_at": "2026-12-17T13:47:03+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -58202,7 +58538,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: HTTP 403",
-        "surveyed_at": "2026-12-17T12:20:06+00:00"
+        "surveyed_at": "2026-12-17T13:47:04+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -59739,7 +60075,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: HTTP 403",
-        "surveyed_at": "2026-12-17T12:20:09+00:00"
+        "surveyed_at": "2026-12-17T13:47:09+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -61275,7 +61611,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T12:20:12+00:00"
+        "surveyed_at": "2026-12-17T13:47:10+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -61912,7 +62248,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T12:20:13+00:00"
+        "surveyed_at": "2026-12-17T13:47:11+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -62549,7 +62885,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-17T12:20:13+00:00"
+        "surveyed_at": "2026-12-17T13:47:12+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -63159,7 +63495,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T12:20:14+00:00"
+        "surveyed_at": "2026-12-17T13:47:12+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -63796,7 +64132,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-17T12:20:15+00:00"
+        "surveyed_at": "2026-12-17T13:47:14+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -64406,7 +64742,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-17T12:20:19+00:00"
+        "surveyed_at": "2026-12-17T13:47:15+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -65016,7 +65352,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-17T12:20:25+00:00"
+        "surveyed_at": "2026-12-17T13:47:18+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -65626,7 +65962,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-17T12:20:29+00:00"
+        "surveyed_at": "2026-12-17T13:47:24+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -67110,7 +67446,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T12:20:33+00:00"
+        "surveyed_at": "2026-12-17T13:47:27+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -67747,7 +68083,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T12:20:34+00:00"
+        "surveyed_at": "2026-12-17T13:47:28+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -69161,18 +69497,26 @@
       "region": "Puglia",
       "size_class": "medium",
       "directory": "territories/16-puglia/072-bari/072047-turi",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 70,
       "categories": {
-        "A": null,
-        "B": null,
+        "A": 0,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
-      "unreadable": 0,
+      "to_verify": 9,
+      "unreadable": 21,
+      "access": {
+        "scope": "website",
+        "reason": "anti_bot",
+        "problem": "website: anti-bot challenge page instead of content (retry later)",
+        "surveyed_at": "2026-12-17T13:47:35+00:00"
+      },
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -69184,8 +69528,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -69193,7 +69538,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A02",
@@ -69203,8 +69550,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -69212,7 +69560,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A03",
@@ -69222,8 +69572,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -69231,7 +69582,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A04",
@@ -69241,8 +69594,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -69250,7 +69604,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A05",
@@ -69260,8 +69616,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -69269,7 +69626,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A06",
@@ -69279,8 +69638,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -69288,7 +69648,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A07",
@@ -69298,8 +69660,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -69307,7 +69670,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A08",
@@ -69317,8 +69682,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -69326,7 +69692,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A09",
@@ -69336,8 +69704,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -69345,7 +69714,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A10",
@@ -69355,14 +69726,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A11",
@@ -69372,14 +69746,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A12",
@@ -69389,8 +69766,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -69398,7 +69776,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B01",
@@ -69408,14 +69788,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B02",
@@ -69425,14 +69808,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B03",
@@ -69442,8 +69828,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -69451,7 +69838,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B04",
@@ -69461,14 +69850,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B05",
@@ -69478,14 +69870,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B06",
@@ -69495,14 +69890,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B07",
@@ -69512,14 +69910,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B08",
@@ -69529,14 +69930,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B09",
@@ -69546,14 +69950,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/072-bari/072047-turi/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "C01",
@@ -69745,7 +70152,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T12:20:38+00:00"
+        "surveyed_at": "2026-12-17T13:47:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T12:20:50+00:00",
+  "updated_at": "2026-12-17T13:47:46+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -212,7 +212,7 @@
       "name": "Biccari",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.biccari.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T09:39:13+00:00",
+      "discovered_at": "2026-12-17T13:47:46+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -33759,6 +33759,1267 @@
           "without_period_withheld": 0,
           "withheld_formats": [],
           "note": "first page of 2 read (newest publications)"
+        }
+      ]
+    },
+    {
+      "istat_code": "072023",
+      "name": "Gravina In Puglia",
+      "platform": "parsec326",
+      "transparency_url": "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/amministrazione-trasparente",
+      "discovered_at": "2026-12-17T13:47:46+00:00",
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/bilancio-preventivo-e-consuntivo"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di Previsione 2026 - 2028",
+                  "published_on": "2026-04-16",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/59/4015457_DelCC_2026_8_Approvazione_Bilancio_2026_-_2028_000033981.pdf",
+                      "name": "4015457_DelCC_2026_8_Approvazione_Bilancio_2026_-_2028_000033981.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di Previsione 2025 - 2027",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/59/3608755_DelCC_2025_8_v13_000026511.pdf",
+                      "name": "3608755_DelCC_2025_8_v13_000026511.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di Previsione 2024 - 2026",
+                  "published_on": "2024-04-23",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/59/3109231_DelCC_2024_10_v4_000019446.pdf",
+                      "name": "3109231_DelCC_2024_10_v4_000019446.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/bilancio-preventivo-e-consuntivo"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della Gestione. Esercizio 2025.",
+                  "published_on": "2026-06-03",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/59/4079920_DelCC_2026_25_v1_000036838.pdf",
+                      "name": "4079920_DelCC_2026_25_v1_000036838.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della Gestione Anno 2024",
+                  "published_on": "2025-05-31",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/59/3736936_DelCC_2025_12_v5_Rendiconto_000028719.pdf",
+                      "name": "3736936_DelCC_2025_12_v5_Rendiconto_000028719.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della Gestione Anno 2023",
+                  "published_on": "2024-10-11",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/59/3343812_DelCC_2024_13_v6_000022368.pdf",
+                      "name": "3343812_DelCC_2024_13_v6_000022368.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/dati-sui-pagamenti",
+            "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/dati-sui-pagamenti-del.-anac-495/2024-"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti dell\u0027Amministrazione anno 2025",
+                  "published_on": "2026-05-22",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/81/4064987_Riepilogo_mandati_anno_2025_000035590.pdf",
+                      "name": "4064987_Riepilogo_mandati_anno_2025_000035590.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti dell\u0027Amministrazione anno 2024",
+                  "published_on": "2024-06-19",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti dell\u0027Amministrazione anno 2023",
+                  "published_on": "2023-04-19",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/indicatore-di-tempestivita-dei-pagamenti"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE DI TEMPESTIVITA\u0027 DEI PAGAMENTI - ANNO 2026",
+                  "published_on": "2026-05-25",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE DI TEMPESTIVITA\u0027 DEI PAGAMENTI - ANNO 2025",
+                  "published_on": "2025-09-11",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE DI TEMPESTIVITA\u0027 DEI PAGAMENTI - ANNO 2024",
+                  "published_on": "2024-06-19",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/atti-di-concessione"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 25,
+          "withheld_formats": [],
+          "note": "first page of the listing only (25 most recent publications)"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/dotazione-organica"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "MODIFICA PIANO ASSUNZIONALE 2026-2028",
+                  "published_on": "2026-07-28",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/35/4148442_PIANO_ASSUNZIONALE_2026_2028_primo__aggiornamento_000038353.pdf",
+                      "name": "4148442_PIANO_ASSUNZIONALE_2026_2028_primo__aggiornamento_000038353.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026-2028",
+                  "published_on": "2026-04-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/35/3996332_PIAO_2026_2028_000033217.pdf",
+                      "name": "3996332_PIAO_2026_2028_000033217.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO_2025_2027_SOTTOSEZIONE_3.3_AGGIORNATO",
+                  "published_on": "2025-12-17",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/35/3850301_PIAO_2025_2027_SOTTOSEZIONE_3.3_AGGIORNATA_000031236.pdf",
+                      "name": "3850301_PIAO_2025_2027_SOTTOSEZIONE_3.3_AGGIORNATA_000031236.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2025-2027",
+                  "published_on": "2025-05-27",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/35/3599519_PIAO_2025_2027-498-499_000026345.pdf",
+                      "name": "3599519_PIAO_2025_2027-498-499_000026345.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024-2026",
+                  "published_on": "2024-04-26",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/35/3348903_Delibera_approvazione_000019530.pdf",
+                      "name": "3348903_Delibera_approvazione_000019530.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "CONTO ANNUALE DEL PERSONALE",
+            "Costo del personale a tempo indeterminato"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/tassi-di-assenza"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "III TRIMESTRE 2026 - TASSO ASSENZA/PRESENZA - INIZIO 01/07/2026 FINE 30/09/2026 - ANNO 2026",
+                  "published_on": "2026-10-05",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/37/4235087_III_Trimestre_2026_Tasso_Assenza_Presenza_000039533.pdf",
+                      "name": "4235087_III_Trimestre_2026_Tasso_Assenza_Presenza_000039533.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "II Trimestre 2026 tasso Assenza_Presenza",
+                  "published_on": "2026-07-10",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/37/4127275_II_TRIMESTRE_2026_Tasso_assenza_presenza_000037996.pdf",
+                      "name": "4127275_II_TRIMESTRE_2026_Tasso_assenza_presenza_000037996.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tasso presenzaassenza I Trimestre 2026",
+                  "published_on": "2026-06-05",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/37/4081926_Tasso_presenzaassenza_I_Trimestre_2026_000036945.pdf",
+                      "name": "4081926_Tasso_presenzaassenza_I_Trimestre_2026_000036945.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/patrimonio-immobiliare"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Elenco dei beni confiscati alla criminalit\u00E0 organizzata 2025",
+                  "published_on": "2025-03-26",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/61/3521187_MARZO_2025-Elenco_dei_beni_confiscati_alla_criminalit%E0_organizzata_-_Copia_000025232.xls",
+                      "name": "3521187_MARZO_2025-Elenco_dei_beni_confiscati_alla_criminalit\u00E0_organizzata_-_Copia_000025232.xls",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano delle alienazioni e valorizzazioni immobiliari 2024",
+                  "published_on": "2024-01-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/61/3166619_DelCC_2024_6_v0_000020375.pdf",
+                      "name": "3166619_DelCC_2024_6_v0_000020375.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Elenco beni confiscati alla criminalit\u00E0 organizzata. Anno 2023.",
+                  "published_on": "2023-07-14",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/61/2766984_FILE_EXCEL_BENI_PER_ANBSC_2023_000015122.pdf",
+                      "name": "2766984_FILE_EXCEL_BENI_PER_ANBSC_2023_000015122.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano delle alienazioni e valorizzazioni immobiliari 2023",
+                  "published_on": "2023-01-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/61/3166617_DelCC_2023_28_v5_000020373.pdf",
+                      "name": "3166617_DelCC_2023_28_v5_000020373.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Regolamento per la gestione del patrimonio immobiliare",
+            "Elenco dei beni confiscati alla criminalita organizzata in formato tabellare"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/atti-di-programmazione-delle-opere-pubbliche"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Documento Unico di Programmazione (DUP) 2026-2028",
+                  "published_on": "2026-03-11",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/84/4001645_DelCC_2026_9_v6_000033682.pdf",
+                      "name": "4001645_DelCC_2026_9_v6_000033682.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Documento Unico di Programmazione (DUP) 2025-2027",
+                  "published_on": "2025-07-16",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/84/3666081_DGC_n.40_06-02-2025_000027479.pdf",
+                      "name": "3666081_DGC_n.40_06-02-2025_000027479.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ADOZIONE PROGRAMMA TRIENNALE LAVORI PUBBLICI 2024-2026 ERELATIVO PROGRAMMA TRIENNALE DEGLI ACQUISTI EFORNITURE 2024-2026",
+                  "published_on": "2024-03-11",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/84/3072780_DGC_n.45_07-03-2024_000019047.pdf",
+                      "name": "3072780_DGC_n.45_07-03-2024_000019047.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/pianificazione-e-governo-del-territorio"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 25,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Legge Regionale Puglia 29 luglio 2008, n. 21 e ss.mm.ii. \u2013 Documento Strategico per la Rigenerazione Urbana (DSRU) del comune di Gravina in Puglia \u2013 presa d\u0060atto della proposta di documento strategico e del percorso partecipativo svolto \u2013 proposta al consigliocomunale per l\u0060adozione ai sensi dell\u0060art. 3, comma 1, della l.r. n. 21/2008.",
+                  "published_on": "2026-12-11",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/4336295_PropDelGC_2026_362_v2.pdf_000040929.p7m",
+                      "name": "4336295_PropDelGC_2026_362_v2.pdf_000040929.p7m",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "DGC 248_2026_Adozione del Piano di Lottizzazione C3.4.C",
+                  "published_on": "2026-12-02",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/4321833_DGC_248_2026_Adozione_del_Piano_di_Lottizzazione_C3.4.C_000040686.pdf",
+                      "name": "4321833_DGC_248_2026_Adozione_del_Piano_di_Lottizzazione_C3.4.C_000040686.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Adozione del Piano di Lottizzazione C3.4.B.",
+                  "published_on": "2026-11-24",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/4314401_DGC_249_2026_000040600.pdf",
+                      "name": "4314401_DGC_249_2026_000040600.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERAZIONE DEL CONSIGLIO COMUNALE N. 36 DEL 30/07/2026",
+                  "published_on": "2026-11-14",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/4295222_DCC_36_2026_000040462.pdf",
+                      "name": "4295222_DCC_36_2026_000040462.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dichiarazione Assenza di varianti urbanistiche ai sensi dell\u2019art. 8 del D.P.R. n. 160_2010 Annualit\u00E0 2022_ 2024_2026.",
+                  "published_on": "2026-09-10",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/4200704_Dichiarazione_Assenza_di_varianti_urbanistiche_ai_sensi_dell%E2%80%99art._8_del_D.P.R._n._160_2010_Annualit%E0_2022__2024_2026_signed_000038918.pdf",
+                      "name": "4200704_Dichiarazione_Assenza_di_varianti_urbanistiche_ai_sensi_dell\u00E2\u0080\u0099art._8_del_D.P.R._n._160_2010_Annualit\u00E0_2022__2024_2026_signed_000038918.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano Urbano Mobilit\u00E0 Sostenibile (P.U.M.S.) redatto ai sensi dalle Linee Guida nazionali approvate con Decreto del Ministero delle Infrastrutture del 4/8/2017 e della Linee Guida della Regione Puglia approvate con Delibera di Giunta Regionale n\u00B0 193 del 20/2/2018. Avviso di deposito della delibera di adozione n. 137 del 09.06.202 completo di allegati.",
+                  "published_on": "2026-06-22",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/4103291_Avviso_pubblico_D.C.C._n._34_del_04.11.2025-signed_000037621.pdf",
+                      "name": "4103291_Avviso_pubblico_D.C.C._n._34_del_04.11.2025-signed_000037621.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Adozione del Piano Urbano Mobilit\u00E0 Sostenibile (P.U.M.S.) \u2013 ai sensi dalle Linee Guida nazionali approvate con Decreto del Ministero delle Infrastrutture del 4/8/2017 e della Linee Guida della Regione Puglia approvate con Delibera di Giunta Regionale n\u00B0 193 del 20/2/2018.",
+                  "published_on": "2026-06-16",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/4096461_4085881_ATT_000069580_49572_000037446.pdf",
+                      "name": "4096461_4085881_ATT_000069580_49572_000037446.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "D.C.C. n.2 del 11.03.2026",
+                  "published_on": "2026-03-31",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/3995556_D.C.C._n.2_del_11.03.26_000033200.pdf",
+                      "name": "3995556_D.C.C._n.2_del_11.03.26_000033200.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera di Consiglio Comunale n. 14 del 11.03.2026.",
+                  "published_on": "2026-03-16",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/4067539_DelCC_2026_14_v6_000035727.pdf",
+                      "name": "4067539_DelCC_2026_14_v6_000035727.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Variante al Piano Regolatore Generale per la digitalizzazione e l\u2019aggiornamento della cartografia ai sensi dell\u2019art. 12 commi 3 e 3-bis della L.R. 20/2001.",
+                  "published_on": "2025-12-20",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/3855210_ATT_000067351_46778_000031311.pdf",
+                      "name": "3855210_ATT_000067351_46778_000031311.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERAZIONE DEL CONSIGLIO COMUNALE N. 34 DEL 04/11/2025",
+                  "published_on": "2025-12-15",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/4157952_3802827_ATT_000066802_46095_000031211.pdf",
+                      "name": "4157952_3802827_ATT_000066802_46095_000031211.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PROPOSTA DI VARIANTE URBANISTICA AL PRG PER LA REALIZZAZIONE DI UNAPIATTAFORMA PER IL RICOVERO DI ATTREZZI \u2013 MEZZI AGRICOLI. INTEGRAZIONEELABORATI.",
+                  "published_on": "2025-12-04",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/4157954_DelCC_36_25_000031042.pdf",
+                      "name": "4157954_DelCC_36_25_000031042.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DGC 32_2025 - Documento preliminare di P.U.M.S. - Piano di Mobilit\u00E0 Ciclistica e Ciclopedonale - Approvazione.",
+                  "published_on": "2025-10-29",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/3779221_DelGC_2025_32_v4_000029577.pdf",
+                      "name": "3779221_DelGC_2025_32_v4_000029577.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RETTIFICA ADEGUAMENTO E AGGIORNAMENTO TARIFFE DIRITTIDI SEGRETERIA E ISTRUTTORIA RELATIVI AI PROCEDIMENTI DICOMPETENZA DEL SERVIZIO SUE",
+                  "published_on": "2025-09-18",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/3732361_RETTIFICA_ADEGUAMENTO_E_AGGIORNAMENTO_TARIFFE_DIRITTIDI_SEGRETERIA_SUE_000028644.pdf",
+                      "name": "3732361_RETTIFICA_ADEGUAMENTO_E_AGGIORNAMENTO_TARIFFE_DIRITTIDI_SEGRETERIA_SUE_000028644.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Incarico per indagini geognostiche dirette e indirette per mezzo di sondaggi ed indagini sismiche relativo all\u0060area di pianificazione della maglia B4-3. Determinazione a contrarre per i servizi tecnici - CIG: B0FF1CFBE1.",
+                  "published_on": "2025-09-09",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/3721338_Det_2024_161_v1_000028344.pdf",
+                      "name": "3721338_Det_2024_161_v1_000028344.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DETERMINAZIONE- REG. GEN.LE N. 214 DEL 21/03/2025",
+                  "published_on": "2025-09-09",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/3721353_Det_2025_214_v2_000028345.pdf",
+                      "name": "3721353_Det_2025_214_v2_000028345.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Incarico per per la predisposizione della documentazione necessaria ai fini dell\u2019ottenimento del parere paesaggistico ai sensi dell\u2019art.96 co.1 lett. d) delle NTA del PPTR relativo all\u0060area oggetto di pianificazione della maglia B4/3.Determinazione a contrarre per i servizi tecnici - CIG: B2B102B00A",
+                  "published_on": "2025-09-09",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/3721357_Det_2024_561_v2_000028346.pdf",
+                      "name": "3721357_Det_2024_561_v2_000028346.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Incarico per la redazione di relazione geologica per la richiesta di parere ai sensi dell\u0060art.89 del DPR 380-01 relativo all\u0060area oggetto di pianificazione della maglia B4-3. Determinazione a contrarre per i servizi tecnici\u201D - CIG: Z933CA9BB2",
+                  "published_on": "2025-09-09",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/3721333_2869116_ATT_000038425_33619_000028343.pdf",
+                      "name": "3721333_2869116_ATT_000038425_33619_000028343.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ADEGUAMENTO DEL COSTO DEGLI SPAZI PER PARCHEGGIPERTINENZIALI, nel caso di interventi di cui all\u2019art. 4 co. 3 della L.R. n.33/2007 \u201CRecupero dei sottotetti, dei porticati, di locali seminterrati einterventi esistenti e di aree pubbliche non autorizzate\u201D e all\u2019art. 3 co. 6 dellaL.R. n. 36/2023 \u201CInterventi di ristrutturazione edilizia con incentivivolumetrici\u0027",
+                  "published_on": "2025-08-07",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/3693488_3690866_ATT_000065508_44598_000027984.pdf",
+                      "name": "3693488_3690866_ATT_000065508_44598_000027984.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ADEGUAMENTO E AGGIORNAMENTO 2025 TARIFFE DIRITTI DI SEGRETERIA E ISTRUTTORIA RELATIVI AI PROCEDIMENTIAMMINISTRATIVI DI COMPETENZA DEI SERVIZI SUAP \u2013 SUE \u2013URBANISTICA - PAESAGGIO",
+                  "published_on": "2025-08-07",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/3693521_Diritti_di_segreteria_aggiornati_2025_000027991.pdf",
+                      "name": "3693521_Diritti_di_segreteria_aggiornati_2025_000027991.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Contributo di Costruzione \u2013 Approvazione per l\u2019annualit\u00E0 2025 delle tabelle \u201CA\u201D, \u201CB\u201D e \u201CC\u201D, adeguate ed aggiornate con applicazione indice ISTAT e oneri per cambi d\u2019uso in zona D1-PIP a commerciale/direzionale.",
+                  "published_on": "2025-08-07",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/3693740_Det_2025_713__000027992.pdf",
+                      "name": "3693740_Det_2025_713__000027992.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Variazioni al P.R.G. a seguito della L.R. 19 dicembre 2023, n. 36 \u201CDisciplina regionale degliinterventi di ristrutturazione edilizia ai sensi dell\u2019articolo 3, comma 1, lettera d), del decreto delPresidente della Repubblica 6 giugno 2001, n. 380 (Testo unico delle disposizioni legislative eregolamentari in materia edilizia) e disposizioni diverse\u201D. Approvazione.",
+                  "published_on": "2025-07-15",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/3665256_DCC_15_2025_APPROVAZIONE__000027460.pdf",
+                      "name": "3665256_DCC_15_2025_APPROVAZIONE__000027460.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Adozione/Presa d\u0060atto delle Linee di Indirizzo del Piano Urbano per laMobilit\u00E0 Sostenibile (P.U.M.S.)",
+                  "published_on": "2025-07-15",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/3665268_DGC_175_2025_LINEE_DI_INDIRIZZO_PUMS_000027463.pdf",
+                      "name": "3665268_DGC_175_2025_LINEE_DI_INDIRIZZO_PUMS_000027463.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Variante zona PIP - Possibilit\u00E0 di conversione delle areeartigianali/piccolaindustria in direzionali e commerciali - Approvazione",
+                  "published_on": "2025-06-23",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/3635974_DGC_160_2025_VARIANTE_PIP_000027054.pdf",
+                      "name": "3635974_DGC_160_2025_VARIANTE_PIP_000027054.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE PEBA",
+                  "published_on": "2025-05-29",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/19/3603798_DCC_23_2024-APPROVAZIONE_PEBA_000026464.pdf",
+                      "name": "3603798_DCC_23_2024-APPROVAZIONE_PEBA_000026464.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of the listing only (25 most recent publications)"
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/informazioni-ambientali"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 22,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Procedimento di verifica di assoggettabilit\u00E0 a valutazione di impatto ambientale - VIA",
+                  "published_on": "2026-08-06",
+                  "documents": []
+                },
+                {
+                  "title": "Piano Urbano Mobilit\u00E0 Sostenibile (PUMS) redatto ai sensi dalle Linee Guida nazionali approvate con Decreto del Ministero delle Infrastrutture del 4/8/2017 e della Linee Guida della Regione Puglia approvate con Delibera di Giunta Regionale n\u00B0 193 del 20/2/2018.",
+                  "published_on": "2026-06-29",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/4113203_000789137_0001_Avvio%20consultazione%20VAS-VincA_PUMUS_signed-signed_000037722.pdf",
+                      "name": "4113203_000789137_0001_Avvio consultazione VAS-VincA_PUMUS_signed-signed_000037722.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano degli indicatori e dei risultati attesi di bilancio",
+                  "published_on": "2025-09-16",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/3729581_Stato_ambiente_000028604.pdf",
+                      "name": "3729581_Stato_ambiente_000028604.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Misure incidenti sull\u0027ambiente e relative analisi di impatto",
+                  "published_on": "2025-09-16",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/3729595_Misure_incidenti_000028607.pdf",
+                      "name": "3729595_Misure_incidenti_000028607.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Fattori inquinanti",
+                  "published_on": "2025-09-16",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/3729596_Fattori_inquinanti_000028606.pdf",
+                      "name": "3729596_Fattori_inquinanti_000028606.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione sullo stato dell\u0027ambiente del Ministero dell\u0027Ambiente e della tutela del territorio",
+                  "published_on": "2025-09-16",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/3729602_Relazione_stato_ambiente_000028611.pdf",
+                      "name": "3729602_Relazione_stato_ambiente_000028611.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Stato della salute e della sicurezza umana",
+                  "published_on": "2025-09-16",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/3729603_Stato_della_salute_e_sicurezza_umana_000028610.pdf",
+                      "name": "3729603_Stato_della_salute_e_sicurezza_umana_000028610.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazioni sull\u0027attuazione della legislazione",
+                  "published_on": "2025-09-16",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/3729604_Relazione_legislazione_ambientale_000028609.pdf",
+                      "name": "3729604_Relazione_legislazione_ambientale_000028609.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Misure a protezione dell\u0027ambiente e relative analisi",
+                  "published_on": "2025-09-16",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/3729605_Misure_protezione_ambiente_000028608.pdf",
+                      "name": "3729605_Misure_protezione_ambiente_000028608.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "INDAGINI INTEGRATIVE DI CARATTERIZZAZIONE EX DISCARICA RSU IN LOCALITA\u0027 \u0022COZZAROLO\u0022.",
+                  "published_on": "2025-05-19",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/3585672_Comunicato_Cozzarolo_000026204.pdf",
+                      "name": "3585672_Comunicato_Cozzarolo_000026204.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Procedimento di verifica di assoggettabilit\u00E0 a valutazione di impatto ambientale (V.I.A.) ai sensi dell\u2019art. 19 e seguenti del d.lgs. 152/2006 e ss. mm. ii. e dell\u2019art. 5, comma 1 e seguenti della l.r. n\u00B0 26 del 7/11/2022.",
+                  "published_on": "2025-05-05",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/3796121_Avviso_pubblico-signed-4_000025936.pdf",
+                      "name": "3796121_Avviso_pubblico-signed-4_000025936.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Adozione del Piano di lottizzazione dello stralcio della zona omogenea B2/3.",
+                  "published_on": "2025-04-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/4087275_089_DIR_2025_00330_DeterminaPUB_000037100.pdf",
+                      "name": "4087275_089_DIR_2025_00330_DeterminaPUB_000037100.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO DI ELIMINAZIONE DELLE BARRIERE ARCHITETTONICHE (PEBA) DEL COMUNE DI GRAVINA IN PUGLIA",
+                  "published_on": "2024-08-28",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/3263735_Prot._33489_del_28.08.2024_000021335.pdf",
+                      "name": "3263735_Prot._33489_del_28.08.2024_000021335.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Procedimento di verifica di assoggettabilit\u00E0 a valutazione di impatto ambientale (V.I.A.) ai sensi dell\u2019art. 19 e seguenti del d.lgs. 152/2006 e ss. mm. ii. e dell\u2019art. 5, comma 1 e seguenti della l.r. n\u00B0 26 del 7/11/2022",
+                  "published_on": "2024-07-31",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/3627127_Avviso_pubblico-signed-3_000020945.pdf",
+                      "name": "3627127_Avviso_pubblico-signed-3_000020945.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Procedimento di verifica di assoggettabilit\u00E0 a valutazione ambientale strategica (V.A.S.) semplificata ai sensi dell\u2019art. 12 e seguenti del D.lgs. 52/2006 e ss. mm. ii. e dell\u2019art. 8 della L.R. n\u00B0 44 /2012 e ss.mm.ii. - art. 6 del R.R. n\u00B0 18/2013 e ss.mm.ii..",
+                  "published_on": "2024-05-21",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/3305528_Avvio_consultazione_VAS_000019963.pdf",
+                      "name": "3305528_Avvio_consultazione_VAS_000019963.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Procedimento di verifica di assoggettabilit\u00E0 a valutazione di impatto ambientale (V.I.A.) ai sensi dell\u2019art. 19 e seguenti del d.lgs. 152/2006 e ss. mm. ii. e dell\u2019art. 5, comma 1 e seguenti della l.r. n\u00B0 26 del 7/11/2022.",
+                  "published_on": "2024-05-13",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/3964832_Avviso_pubblico-signed_000019834.pdf",
+                      "name": "3964832_Avviso_pubblico-signed_000019834.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Adozione del Piano Particolareggiato dello stralcio della zona omogenea B4/3 del Comune di Gravina in Puglia. Procedimento di Verifica di assoggettabilit\u00E0 a VAS \u2013 VincA.",
+                  "published_on": "2024-04-24",
+                  "documents": []
+                },
+                {
+                  "title": "informazioni ambientali nazinali MASE",
+                  "published_on": "2024-01-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/3596975_informazioni_ambientali_nazionali_000026328.odt",
+                      "name": "3596975_informazioni_ambientali_nazionali_000026328.odt",
+                      "format": "ODT"
+                    }
+                  ]
+                },
+                {
+                  "title": "Report sulla qualit\u00E0 dell\u0027aria in Puglia - Dati ARPA Puglia",
+                  "published_on": "2023-06-15",
+                  "documents": []
+                },
+                {
+                  "title": "Documenti per la Valutazione di Incidenza Ambientale (VINCA)",
+                  "published_on": "2023-06-15",
+                  "documents": []
+                },
+                {
+                  "title": "Catalogo pubblico delle informazioni ambientali",
+                  "published_on": "2023-06-15",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/2350084_Catalogo_000014556.pdf",
+                      "name": "2350084_Catalogo_000014556.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Ditta DEFINO \u0026 GIANCASPRO Srl \u2013 DETERMINAZIONE DI NON ASSOGGETTABILITA\u0060 A VAS: Progetto di ampliamento volumetrico dell\u2019opificio industriale sito in via Archimede n. 27, ang. Via Paolo Baffi, ang. via Copernico, in catasto Foglio 106, p.lla 1057 sub. 9 e 1058 sub.7, p.lla 2956 sub.1\u201D.",
+                  "published_on": "2023-04-13",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/20/2277584_D.D._n._247_del_13_Aprile_2023_000012476.pdf",
+                      "name": "2277584_D.D._n._247_del_13_Aprile_2023_000012476.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza",
+            "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/prevenzione-della-corruzione",
+            "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/piano-della-performance"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026-2028",
+                  "published_on": "2026-04-02",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/86/3998266_DELIBERA_PIAO_2026-2028_000033365.pdf",
+                      "name": "3998266_DELIBERA_PIAO_2026-2028_000033365.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026 - 2028 MODIFICA",
+                  "published_on": "2026-07-28",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/42/4148458_PIAO_2026_2028_Aggiornamento_Luglio_2026._000038355.pdf",
+                      "name": "4148458_PIAO_2026_2028_Aggiornamento_Luglio_2026._000038355.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026-2028",
+                  "published_on": "2026-04-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/42/3996365_PIAO_2026_2028_000033220.pdf",
+                      "name": "3996365_PIAO_2026_2028_000033220.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025-2027",
+                  "published_on": "2025-04-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/86/3877333_PIAO_2025-2027_Gravina_in_P_000025333.pdf",
+                      "name": "3877333_PIAO_2025-2027_Gravina_in_P_000025333.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2025-2027",
+                  "published_on": "2025-05-27",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/42/3599526_PIAO_2025_2027-64-107_000026346.pdf",
+                      "name": "3599526_PIAO_2025_2027-64-107_000026346.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PTPCT 2024-2026",
+                  "published_on": "2024-04-26",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/86/3348867_Delibera_approvazione_000019536.pdf",
+                      "name": "3348867_Delibera_approvazione_000019536.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2024-2026",
+                  "published_on": "2024-04-26",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/E155/42/3348884_Delibera_approvazione_000019532.pdf",
+                      "name": "3348884_Delibera_approvazione_000019532.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
         }
       ]
     },

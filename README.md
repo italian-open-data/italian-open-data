@@ -27,16 +27,16 @@ and file fingerprints.
 | | |
 |---|---:|
 | Municipalities indexed | **102** |
-| Datasets researched | **1568** of 3060 (51.2 %) |
-| Published · Missing · Not applicable · Closed to robots | 280 · 78 · 2 · 1208 |
-| Links checked | 1287, working **94.1 %** |
-| Machine-readable files | **1.6 %** of working links (CSV, JSON, XML, GTFS…) |
-| Closed to robots | **67** of 102: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
+| Datasets researched | **1617** of 3060 (52.8 %) |
+| Published · Missing · Not applicable · Closed to robots | 290 · 78 · 2 · 1247 |
+| Links checked | 1322, working **94.2 %** |
+| Machine-readable files | **1.5 %** of working links (CSV, JSON, XML, GTFS…) |
+| Closed to robots | **68** of 102: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
 
 | Municipality | Publication index | Coverage index | Census |
 |---|---:|---:|---:|
 | Accadia | 2.9 | 9.1 | 36.7 % |
-| Acquaviva delle Fonti 🔒 | 0 | 0 | 40 % |
+| Acquaviva delle Fonti 🔒 | 0 | 0 | 70 % |
 | Adelfia 🔒 | 0 | 0 | 70 % |
 | Alberobello 🔒 | 0 | 0 | 70 % |
 | Alberona 🔒 | 0 | 0 | 70 % |
@@ -66,7 +66,7 @@ and file fingerprints.
 | Castelluccio dei Sauri | 44.2 | 54.5 | 36.7 % |
 | Castelnuovo della Daunia | 53.9 | 91.7 | 40 % |
 | Celenza Valfortore | 32.9 | 50 | 33.3 % |
-| Cellamare | – | – | 0 % |
+| Cellamare 🔒 | 0 | 0 | 70 % |
 | Celle di San Vito | 36.6 | 54.5 | 36.7 % |
 | Cerignola 🔒 | 11.6 | 15 | 66.7 % |
 | Chieuti 🔒 | 0 | 0 | 70 % |
@@ -75,9 +75,9 @@ and file fingerprints.
 | Deliceto 🔒 | 0 | 0 | 70 % |
 | Faeto | 44.8 | 63.6 | 36.7 % |
 | Foggia | 61.5 | 75 | 66.7 % |
-| Gioia del Colle 🔒 | 0 | 0 | 40 % |
+| Gioia del Colle 🔒 | 0 | 0 | 70 % |
 | Giovinazzo | – | – | 0 % |
-| Gravina In Puglia 🔒 | 0 | 0 | 70 % |
+| Gravina In Puglia | 68.4 | 100 | 33.3 % |
 | Grumo Appula 🔒 | 0 | 0 | 70 % |
 | Ischitella 🔒 | 0 | 0 | 70 % |
 | Isole Tremiti 🔒 | 0 | 0 | 70 % |
@@ -130,7 +130,7 @@ and file fingerprints.
 | Torremaggiore 🔒 | 0 | 0 | 40 % |
 | Triggiano | 58.9 | 88.9 | 30 % |
 | Troia | 62.6 | 100 | 36.7 % |
-| Turi | – | – | 0 % |
+| Turi 🔒 | 0 | 0 | 70 % |
 | Valenzano 🔒 | 0 | 0 | 70 % |
 | Vico del Gargano | 58 | 83.3 | 40 % |
 | Vieste 🔒 | 0 | 0 | 70 % |
@@ -142,7 +142,7 @@ and file fingerprints.
 
 In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings](https://italian-open-data.github.io/italian-open-data/rankings.html)**: category A only, same size, full research only.
 
-**Platform survey** (102 municipalities): platform recognised for 86, robots.txt forbids automated access for 30, website unreachable from the cloud for 19 → [details](survey/README.md)
+**Platform survey** (102 municipalities): platform recognised for 87, robots.txt forbids automated access for 29, website unreachable from the cloud for 22 → [details](survey/README.md)
 
 📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data.
 <!-- iod:stats:end -->

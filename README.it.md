@@ -27,16 +27,16 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | | |
 |---|---:|
 | Comuni indicizzati | **102** |
-| Dataset censiti | **1568** su 3060 (51,2 %) |
-| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 280 · 78 · 2 · 1208 |
-| Link controllati | 1287, funzionanti **94,1 %** |
-| File leggibili da una macchina | **1,6 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
-| Chiusi ai robot | **67** su 102: il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0 |
+| Dataset censiti | **1617** su 3060 (52,8 %) |
+| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 290 · 78 · 2 · 1247 |
+| Link controllati | 1322, funzionanti **94,2 %** |
+| File leggibili da una macchina | **1,5 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
+| Chiusi ai robot | **68** su 102: il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0 |
 
 | Comune | Indice di pubblicazione | Indice di copertura | Censimento |
 |---|---:|---:|---:|
 | Accadia | 2,9 | 9,1 | 36,7 % |
-| Acquaviva delle Fonti 🔒 | 0 | 0 | 40 % |
+| Acquaviva delle Fonti 🔒 | 0 | 0 | 70 % |
 | Adelfia 🔒 | 0 | 0 | 70 % |
 | Alberobello 🔒 | 0 | 0 | 70 % |
 | Alberona 🔒 | 0 | 0 | 70 % |
@@ -66,7 +66,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Castelluccio dei Sauri | 44,2 | 54,5 | 36,7 % |
 | Castelnuovo della Daunia | 53,9 | 91,7 | 40 % |
 | Celenza Valfortore | 32,9 | 50 | 33,3 % |
-| Cellamare | – | – | 0 % |
+| Cellamare 🔒 | 0 | 0 | 70 % |
 | Celle di San Vito | 36,6 | 54,5 | 36,7 % |
 | Cerignola 🔒 | 11,6 | 15 | 66,7 % |
 | Chieuti 🔒 | 0 | 0 | 70 % |
@@ -75,9 +75,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Deliceto 🔒 | 0 | 0 | 70 % |
 | Faeto | 44,8 | 63,6 | 36,7 % |
 | Foggia | 61,5 | 75 | 66,7 % |
-| Gioia del Colle 🔒 | 0 | 0 | 40 % |
+| Gioia del Colle 🔒 | 0 | 0 | 70 % |
 | Giovinazzo | – | – | 0 % |
-| Gravina In Puglia 🔒 | 0 | 0 | 70 % |
+| Gravina In Puglia | 68,4 | 100 | 33,3 % |
 | Grumo Appula 🔒 | 0 | 0 | 70 % |
 | Ischitella 🔒 | 0 | 0 | 70 % |
 | Isole Tremiti 🔒 | 0 | 0 | 70 % |
@@ -130,7 +130,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Torremaggiore 🔒 | 0 | 0 | 40 % |
 | Triggiano | 58,9 | 88,9 | 30 % |
 | Troia | 62,6 | 100 | 36,7 % |
-| Turi | – | – | 0 % |
+| Turi 🔒 | 0 | 0 | 70 % |
 | Valenzano 🔒 | 0 | 0 | 70 % |
 | Vico del Gargano | 58 | 83,3 | 40 % |
 | Vieste 🔒 | 0 | 0 | 70 % |
@@ -142,7 +142,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 
 In ordine alfabetico: comuni di dimensione diversa, e censiti in misura diversa, non sono confrontabili. 🏆 **[Classifiche](https://italian-open-data.github.io/italian-open-data/it/rankings.html)**: solo categoria A, stessa dimensione, solo comuni censiti per intero.
 
-**Censimento delle piattaforme** (102 comuni): piattaforma riconosciuta per 86, il robots.txt vieta l'accesso automatico per 30, sito irraggiungibile dal cloud per 19 → [dettagli](survey/README.md)
+**Censimento delle piattaforme** (102 comuni): piattaforma riconosciuta per 87, il robots.txt vieta l'accesso automatico per 29, sito irraggiungibile dal cloud per 22 → [dettagli](survey/README.md)
 
 📊 **[Apri la pagina delle statistiche](https://italian-open-data.github.io/italian-open-data/it/)**: grafici, storico e tutti i dati in formato aperto.
 <!-- iod:stats:end -->

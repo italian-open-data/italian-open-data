@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gravina In Puglia"
+landing_page: https://trasparenza.parsec326.it/it/web/gravina-in-puglia/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E155/20/4113203_000789137_0001_Avvio%20consultazione%20VAS-VincA_PUMUS_signed-signed_000037722.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E155/20/3729581_Stato_ambiente_000028604.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E155/20/3729595_Misure_incidenti_000028607.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-17 12:19 UTC · 102 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-17 13:46 UTC · 102 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,31 +10,32 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 45 | 44 % |
-| Unknown platform: to study | 8 | 8 % |
+| Known transparency platform | 47 | 46 % |
+| Unknown platform: to study | 4 | 4 % |
 | No 'Amministrazione trasparente' link found | 0 | 0 % |
-| robots.txt forbids automated access | 30 | 29 % |
-| Website unreachable | 19 | 19 % |
+| robots.txt forbids automated access | 29 | 28 % |
+| Website unreachable | 22 | 22 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
 | Halley Informatica (`halley`) | 51 | planned |
-| Parsec 3.26 (`parsec326`) | 17 | available |
-| *not recognised* | 16 | – |
+| Parsec 3.26 (`parsec326`) | 18 | available |
+| *not recognised* | 15 | – |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 8 | available |
 | APKAPPA Hypersic (`apkappa-hypersic`) | 6 | available |
-| DG eGov PA (`dg-egov`) | 2 | none |
 | Siscom (`siscom`) | 2 | available |
+| Akropolis (`akropolis`) | 1 | none |
+| DG eGov PA (`dg-egov`) | 1 | none |
 
 ## Institutional websites: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
 | Halley Informatica (hosted website) (`halley`) | 35 | planned |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 25 | planned |
-| *not recognised* | 21 | – |
+| *not recognised* | 23 | – |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 23 | planned |
 | Municipium (Maggioli) (`municipium`) | 14 | planned |
 | Parsec 3.26 (WordPress, AGID theme) (`parsec326`) | 3 | planned |
 | WordPress (other theme) (`wordpress`) | 3 | none |
@@ -77,29 +78,27 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 071056 | Torremaggiore | robots blocked | [dgegovpa.it](https://dgegovpa.it/Torremaggiore/AmministrazioneTrasparente/AmministrazioneTrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
 | 071060 | Vieste | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 071062 | Volturino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 072001 | Acquaviva delle Fonti | unknown platform | [acquaviva.soluzionipa.it](https://acquaviva.soluzionipa.it/openweb/trasparenza/) | acquaviva.soluzionipa.it | transparency page: HTTP 403 |
+| 072001 | Acquaviva delle Fonti | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
 | 072002 | Adelfia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 072003 | Alberobello | website unreachable | – | – | website: no answer within 25 s |
 | 072006 | Bari | website unreachable | – | – | website: no answer within 25 s |
-| 072014 | Capurso | unknown platform | [trasparenza-capurso-ba.akropolis.cloud](https://trasparenza-capurso-ba.akropolis.cloud/fo/) | trasparenza-capurso-ba.akropolis.cloud | – |
-| 072015 | Casamassima | website unreachable | – | server: BunnyCDN-IT1-1202 | website: HTTP 403 |
-| 072018 | Cellamare | unknown platform | [comune.cellamare.ba.it](https://comune.cellamare.ba.it/amministrazione-trasparente/) | WordPress 7.2 | – |
+| 072015 | Casamassima | website unreachable | – | server: BunnyCDN-DE1-1332 | website: HTTP 403 |
+| 072018 | Cellamare | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
 | 072019 | Conversano | unknown platform | [servizi.comune.conversano.ba.it](https://servizi.comune.conversano.ba.it/sito/trasparenza) | servizi.comune.conversano.ba.it | – |
-| 072021 | Gioia del Colle | robots blocked | [dgegovpa.it](https://dgegovpa.it/Gioiadelcolle/AmministrazioneTrasparente/AmministrazioneTrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
+| 072021 | Gioia del Colle | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
 | 072022 | Giovinazzo | unknown platform | [www.comune.giovinazzo.ba.it](https://www.comune.giovinazzo.ba.it/amministrazione-trasparente/) | WordPress 7.1.5 | – |
-| 072023 | Gravina In Puglia | website unreachable | – | – | website: no answer within 25 s |
 | 072024 | Grumo Appula | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 072027 | Modugno | website unreachable | – | server: Microsoft-Azure-Application-Gateway/v2 | website: HTTP 403 |
 | 072028 | Mola di Bari | unknown platform | [servizionline.comune.moladibari.ba.it](https://servizionline.comune.moladibari.ba.it/ServiziOnLine/Istanze/landingIstanza?Id=17) | servizionline.comune.moladibari.ba.it | transparency page: no answer within 25 s |
-| 072029 | Molfetta | website unreachable | – | server: BunnyCDN-IT1-1432 | website: HTTP 403 |
-| 072031 | Noci | website unreachable | – | server: BunnyCDN-DE1-1332 | website: HTTP 403 |
+| 072029 | Molfetta | website unreachable | – | server: BunnyCDN-DE1-1329 | website: HTTP 403 |
+| 072031 | Noci | website unreachable | – | server: BunnyCDN-DE1-1329 | website: HTTP 403 |
 | 072033 | Palo del Colle | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 072034 | Poggiorsini | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 072036 | Putignano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 072038 | Ruvo di Puglia | unknown platform | [servizi.comune.ruvodipuglia.ba.it](https://servizi.comune.ruvodipuglia.ba.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente) | servizi.comune.ruvodipuglia.ba.it | transparency page: no answer within 25 s |
 | 072043 | Terlizzi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 072044 | Toritto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 072047 | Turi | unknown platform | [www.comune.turi.ba.it](https://www.comune.turi.ba.it/amministrazione-trasparente/) | WordPress 7.1.5 | – |
+| 072047 | Turi | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
 | 072048 | Valenzano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 
 ## All municipalities
@@ -176,16 +175,16 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 072010 | Bitetto | [www.comune.bitetto.ba.it](https://www.comune.bitetto.ba.it/) | wordpress-agid | halley | planned |
 | 072011 | Bitonto | [www.comune.bitonto.ba.it](https://www.comune.bitonto.ba.it/it) | municipium | maggioli-jcitygov | available |
 | 072012 | Bitritto | [comune.bitritto.ba.it](https://comune.bitritto.ba.it/) | wordpress-agid | halley | planned |
-| 072014 | Capurso | [www.comune.capurso.bari.it](https://www.comune.capurso.bari.it/) | wordpress-agid | – | – |
+| 072014 | Capurso | [www.comune.capurso.bari.it](https://www.comune.capurso.bari.it/) | wordpress-agid | akropolis | none |
 | 072015 | Casamassima | [www.comune.casamassima.ba.it](https://www.comune.casamassima.ba.it/) | – | – | – |
 | 072016 | Cassano delle Murge | [www.comune.cassanodellemurge.ba.it](https://www.comune.cassanodellemurge.ba.it/) | wordpress-agid | halley | planned |
 | 072017 | Castellana Grotte | [www.comune.castellanagrotte.ba.it](https://www.comune.castellanagrotte.ba.it/it) | municipium | halley | planned |
-| 072018 | Cellamare | [comune.cellamare.ba.it](https://comune.cellamare.ba.it/) | wordpress-agid | – | – |
+| 072018 | Cellamare | [www.comune.cellamare.ba.it](https://www.comune.cellamare.ba.it/) | – | – | – |
 | 072019 | Conversano | [www.comune.conversano.ba.it](https://www.comune.conversano.ba.it/) | wordpress | – | – |
 | 072020 | Corato | [www.comune.corato.ba.it](https://www.comune.corato.ba.it/) | drupal | maggioli-jcitygov | available |
-| 072021 | Gioia del Colle | [www.comune.gioiadelcolle.ba.it](https://www.comune.gioiadelcolle.ba.it/) | – | dg-egov | none |
+| 072021 | Gioia del Colle | [www.comune.gioiadelcolle.ba.it](https://www.comune.gioiadelcolle.ba.it/) | – | – | – |
 | 072022 | Giovinazzo | [www.comune.giovinazzo.ba.it](https://www.comune.giovinazzo.ba.it/) | wordpress-agid | – | – |
-| 072023 | Gravina In Puglia | [www.comune.gravina.ba.it](https://www.comune.gravina.ba.it/) | – | – | – |
+| 072023 | Gravina In Puglia | [www.comune.gravina.ba.it](https://www.comune.gravina.ba.it/) | – | parsec326 | available |
 | 072024 | Grumo Appula | [www.comune.grumoappula.ba.it](https://www.comune.grumoappula.ba.it/) | halley | halley | planned |
 | 072025 | Locorotondo | [www.comune.locorotondo.ba.it](https://www.comune.locorotondo.ba.it/it) | municipium | maggioli-jcitygov | available |
 | 072027 | Modugno | [servizi.comune.modugno.ba.it](https://servizi.comune.modugno.ba.it/openweb/trasparenza/) | – | – | – |
@@ -206,5 +205,5 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 072043 | Terlizzi | [www.comune.terlizzi.ba.it](https://www.comune.terlizzi.ba.it/) | halley | halley | planned |
 | 072044 | Toritto | [www.comune.toritto.ba.it](https://www.comune.toritto.ba.it/) | halley | halley | planned |
 | 072046 | Triggiano | [www.comune.triggiano.ba.it](https://www.comune.triggiano.ba.it/) | municipium | maggioli-jcitygov | available |
-| 072047 | Turi | [www.comune.turi.ba.it](https://www.comune.turi.ba.it/) | wordpress-agid | – | – |
+| 072047 | Turi | [www.comune.turi.ba.it](https://www.comune.turi.ba.it/) | – | – | – |
 | 072048 | Valenzano | [www.comune.valenzano.ba.it](https://www.comune.valenzano.ba.it/) | halley | halley | planned |
