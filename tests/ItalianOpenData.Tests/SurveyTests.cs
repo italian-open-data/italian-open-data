@@ -47,9 +47,11 @@ public class PlatformCatalogTests
     [InlineData("https://comunedeliceto.traspare.com/transparency", "traspare")]
     [InlineData("https://dgegovpa.it/Torremaggiore/AmministrazioneTrasparente/", "dg-egov")]
     [InlineData("https://acquaviva.soluzionipa.it/openweb/trasparenza/", "soluzionipa-openweb")]
+    [InlineData("https://servizi.comune.giovinazzo.ba.it/openweb/trasparenza/", "soluzionipa-openweb")]
+    [InlineData("https://retecivica.comune.sanferdinandodipuglia.bt.it/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700", "apkappa-hypersic")]
     public void Recognises_transparency_portals_by_address(string url, string expected)
     {
-        Assert.Equal(expected, RepositoryCatalog().DetectByHost(PlatformKind.Transparency, new Uri(url))?.Id);
+        Assert.Equal(expected, RepositoryCatalog().DetectByLink(PlatformKind.Transparency, new Uri(url))?.Id);
     }
 
     [Theory]
@@ -243,6 +245,17 @@ public class HtmlLinksTests
             """;
         Assert.Equal("WordPress 7.2", HtmlLinks.Generator(html));
         Assert.Equal("https://portal.example.com/at", Assert.Single(HtmlLinks.Iframes(html, Home)).AbsoluteUri);
+    }
+
+    [Fact]
+    public void Follows_an_html_redirect()
+    {
+        Assert.Equal("https://www.comune.example.it/sito/",
+            HtmlLinks.MetaRefresh("""<meta http-equiv="refresh" content="0;URL=https://www.comune.example.it/sito/">""", Home)?.AbsoluteUri);
+        Assert.Equal("https://www.comune.example.it/home",
+            HtmlLinks.MetaRefresh("""<META HTTP-EQUIV='Refresh' CONTENT='5; url=/home'>""", Home)?.AbsoluteUri);
+        Assert.Null(HtmlLinks.MetaRefresh("""<meta http-equiv="refresh" content="300">""", Home));
+        Assert.Null(HtmlLinks.MetaRefresh("<title>Comune</title>", Home));
     }
 
     [Fact]

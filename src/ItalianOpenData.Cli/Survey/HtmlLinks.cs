@@ -84,6 +84,27 @@ public static partial class HtmlLinks
             .Select(u => u!)
             .ToList();
 
+    /// <summary>
+    /// The address a page sends the browser to with <c>&lt;meta http-equiv="refresh" content="0;URL=…"&gt;</c>, the
+    /// HTML form of a redirect (Barletta's home page is only that); null when there is none.
+    /// </summary>
+    public static Uri? MetaRefresh(string html, Uri pageUrl)
+    {
+        var m = MetaRefreshRegex().Match(html);
+        if (!m.Success)
+        {
+            return null;
+        }
+
+        var target = WebUtility.HtmlDecode(m.Groups[1].Value).Trim().Trim('\'', '"');
+        return target.Length > 0 && Uri.TryCreate(pageUrl, target, out var url) && url.Scheme is "http" or "https" && url.AbsoluteUri != pageUrl.AbsoluteUri
+            ? url
+            : null;
+    }
+
+    [GeneratedRegex(@"<meta\b[^>]*http-equiv\s*=\s*[""']?refresh[""']?[^>]*content\s*=\s*[""']\s*\d+\s*;\s*url\s*=\s*([^""'>]+)", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex MetaRefreshRegex();
+
     public static string? Generator(string html)
     {
         var m = GeneratorRegex().Match(html);

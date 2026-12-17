@@ -9,8 +9,11 @@
 #   match_html:  case-insensitive text that only this platform puts in its pages
 #   match_server: regular expressions on the HTTP Server header (some hosting platforms brand it)
 #   match_robots: case-insensitive text that only this platform puts in its robots.txt
-#   match_dns:   regular expressions on the DNS answer (CNAME targets, IP addresses); used only for websites
+#   match_dns:   regular expressions on the DNS answer (CNAME targets, IP addresses); used only for pages
 #                that cannot be opened, to tell at least where they are hosted
+#   match_link:  case-insensitive text in the address of the platform's index, on whatever host it is served:
+#                a page that links such an address leads to the platform, and the survey takes the link as the
+#                transparency section (a municipality's "Amministrazione trasparente" page that only points there)
 # A platform matches when any of its markers matches. match_server and match_robots also work on sites
 # whose robots.txt forbids everything else: robots.txt itself is public by definition.
 # The same id may appear once per kind (a vendor that makes both the website and the transparency section).
@@ -53,7 +56,8 @@ platforms:
     match_host: ['^portalehypersic\.', '(^|\.)hypersicapp\.net$']
     # WSDN_STEMMA: the coat-of-arms image key of the portal (getimg.aspx?KEY=WSDN_STEMMA), also on self-hosted copies.
     match_html: ['/portale/trasparenza/trasparenzaamministrativa', 'www.apsystems.it', 'WSDN_STEMMA']
-    seen_in: Foggia, Manfredonia, Troia, Vico del Gargano
+    match_link: ['/portale/trasparenza/trasparenzaamministrativa.aspx']
+    seen_in: Foggia, Manfredonia, Troia, Vico del Gargano, San Ferdinando di Puglia
 
   - id: parsec326
     name: Parsec 3.26
@@ -103,7 +107,7 @@ platforms:
     # ("The request is blocked") to automated clients, robots.txt included: closed, no adapter.
     adapter: none
     match_host: ['(^|\.)soluzionipa\.it$']
-    match_html: ['/openweb/trasparenza']
+    match_link: ['/openweb/trasparenza']
     match_dns: ['\.soluzionipa\.it$']
     seen_in: Giovinazzo, Modugno, Acquaviva delle Fonti
 
@@ -113,7 +117,7 @@ platforms:
     # servizi.comune.<nome>.ba.it/ServiziOnLine/AmministrazioneTrasparente/, hosted on <comune>.comuneweb.it: the
     # server drops connections from cloud networks, robots.txt included. Closed, no adapter.
     adapter: none
-    match_html: ['/ServiziOnLine/AmministrazioneTrasparente/']
+    match_link: ['/ServiziOnLine/AmministrazioneTrasparente/']
     match_dns: ['\.comuneweb\.it$']
     seen_in: Ruvo di Puglia, Mola di Bari
 

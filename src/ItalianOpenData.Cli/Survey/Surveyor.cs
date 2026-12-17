@@ -113,6 +113,16 @@ public sealed class Surveyor
         // 1. The institutional website (https first; then the address as listed; then the root of the host,
         //    because IndicePA sometimes lists a stale path).
         var home = await _web.GetBestAsync(website, tryRoot: true, cancellationToken);
+        if (home.Ok && HtmlLinks.MetaRefresh(home.Html!, home.FinalUrl!) is { } refresh)
+        {
+            // An HTML redirect, followed like an HTTP one: once.
+            var target = await _web.GetBestAsync(refresh, tryRoot: false, cancellationToken);
+            if (target.Ok || target.RobotsBlocked)
+            {
+                home = target;
+            }
+        }
+
         entry.Website = (home.FinalUrl ?? website).AbsoluteUri;
         entry.WebsiteHttpStatus = home.Status;
         entry.WebsiteServer = home.Server ?? home.Robots?.Server;
@@ -162,7 +172,9 @@ public sealed class Surveyor
         if (transparency is null)
         {
             entry.Result = EnumText.ToSnake(SurveyClass.NoTransparencyLink);
-            entry.Problem = "no link to 'Amministrazione trasparente' on the home page";
+            entry.Problem = links.Count == 0 && home.Html!.Contains("<script", StringComparison.OrdinalIgnoreCase)
+                ? "the home page is built by JavaScript: it has no link a program can follow"
+                : "no link to 'Amministrazione trasparente' on the home page";
             return entry;
         }
 
@@ -170,14 +182,14 @@ public sealed class Surveyor
 
         // 3. Recognise the transparency platform: from the address, then from the page, then one level deeper
         //    (sites often have their own page that links or embeds the vendor's portal).
-        var platform = _platforms.DetectByHost(PlatformKind.Transparency, transparency);
+        var platform = _platforms.DetectByLink(PlatformKind.Transparency, transparency);
         var page = await _web.GetBestAsync(transparency, tryRoot: false, cancellationToken);
         if (!page.Ok && !page.RobotsBlocked && known is not null && fromHome is not null && fromHome.AbsoluteUri != known.AbsoluteUri)
         {
             // The address in the record no longer answers: the home page may know the new one.
             transparency = fromHome;
             entry.TransparencyUrl = transparency.AbsoluteUri;
-            platform = _platforms.DetectByHost(PlatformKind.Transparency, transparency);
+            platform = _platforms.DetectByLink(PlatformKind.Transparency, transparency);
             page = await _web.GetBestAsync(transparency, tryRoot: false, cancellationToken);
         }
 
@@ -188,6 +200,16 @@ public sealed class Surveyor
             entry.TransparencyUrl = page.FinalUrl!.AbsoluteUri;
             entry.TransparencyGenerator = HtmlLinks.Generator(page.Html!);
             platform ??= _platforms.Detect(PlatformKind.Transparency, page.FinalUrl, page.Html, page.Server);
+            if (platform is not null && platform.MatchLink.Count > 0 && !platform.MatchesLink(page.FinalUrl!) && !platform.MatchesHost(page.FinalUrl!))
+            {
+                // The municipality's own page points to the portal ("Trasparenza dal 01-02.2026"): the portal is the section.
+                var portal = KnownPortalLinks(HtmlLinks.Anchors(page.Html!, page.FinalUrl!)).FirstOrDefault(p => p.Platform == platform).Url;
+                if (portal is not null)
+                {
+                    entry.TransparencyUrl = portal.AbsoluteUri;
+                }
+            }
+
             if (platform is null)
             {
                 (platform, var deeper) = await LookDeeperAsync(page.FinalUrl!, page.Html!, cancellationToken);
@@ -246,7 +268,7 @@ public sealed class Surveyor
     private IEnumerable<(Uri Url, Platform Platform)> KnownPortalLinks(IEnumerable<HtmlLink> links) =>
         links
             .Where(l => !HtmlLinks.IsAlboPretorio(l))
-            .Select(l => (Link: l, Platform: _platforms.DetectByHost(PlatformKind.Transparency, l.Url)))
+            .Select(l => (Link: l, Platform: _platforms.DetectByLink(PlatformKind.Transparency, l.Url)))
             .Where(x => x.Platform is not null)
             .OrderByDescending(x => (x.Link.Text + " " + x.Link.Url.AbsoluteUri).Contains("traspar", StringComparison.OrdinalIgnoreCase))
             .Select(x => (x.Link.Url, x.Platform!));

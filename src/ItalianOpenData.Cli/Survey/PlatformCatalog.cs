@@ -39,12 +39,20 @@ public sealed class Platform
     /// <summary>Patterns on the DNS answer for the host (CNAME targets and IP addresses).</summary>
     public IReadOnlyList<Regex> MatchDns { get; init; } = [];
 
+    /// <summary>
+    /// Text in the address of the platform's index (<c>/openweb/trasparenza</c>), on whatever host it is served: a page
+    /// that links such an address leads to the platform, and the link is the transparency section.
+    /// </summary>
+    public IReadOnlyList<string> MatchLink { get; init; } = [];
+
     public bool Matches(Uri? uri, string? html, string? server = null) =>
-        (uri is not null && MatchesHost(uri))
-        || (html is not null && MatchHtml.Any(m => html.Contains(m, StringComparison.OrdinalIgnoreCase)))
+        (uri is not null && (MatchesHost(uri) || MatchesLink(uri)))
+        || (html is not null && MatchHtml.Concat(MatchLink).Any(m => html.Contains(m, StringComparison.OrdinalIgnoreCase)))
         || MatchesServer(server);
 
     public bool MatchesHost(Uri uri) => MatchHost.Any(r => r.IsMatch(uri.Host));
+
+    public bool MatchesLink(Uri uri) => MatchLink.Any(m => uri.AbsoluteUri.Contains(m, StringComparison.OrdinalIgnoreCase));
 
     /// <summary>
     /// Recognition without opening any page: from the Server header and the robots.txt, which every site lets
@@ -76,6 +84,10 @@ public sealed class PlatformCatalog
     public Platform? DetectByHost(PlatformKind kind, Uri uri) =>
         Platforms.FirstOrDefault(p => p.Kind == kind && p.MatchesHost(uri));
 
+    /// <summary>A link to a platform's portal: by its host, or by the shape of its address.</summary>
+    public Platform? DetectByLink(PlatformKind kind, Uri uri) =>
+        Platforms.FirstOrDefault(p => p.Kind == kind && (p.MatchesHost(uri) || p.MatchesLink(uri)));
+
     /// <summary>Recognition from the address, the Server header and robots.txt only (see <see cref="Platform.MatchesFingerprint"/>).</summary>
     public Platform? DetectByFingerprint(PlatformKind kind, Uri? uri, string? server, string? robots, IReadOnlyList<string>? dns = null) =>
         Platforms.FirstOrDefault(p => p.Kind == kind && p.MatchesFingerprint(uri, server, robots, dns));
@@ -102,6 +114,7 @@ public sealed class PlatformCatalog
             var servers = Patterns(item, "match_server");
             var robots = item.StringList("match_robots");
             var dns = Patterns(item, "match_dns");
+            var link = item.StringList("match_link");
             item.String("seen_in");
             item.ReportUnknownKeys();
 
@@ -116,9 +129,9 @@ public sealed class PlatformCatalog
                 item.Error(item.MarkOf("id"), $"duplicate platform id '{id}' for kind {EnumText.ToSnake(kind.Value)}");
             }
 
-            if (hosts.Count == 0 && html.Count == 0 && servers.Count == 0 && robots.Count == 0 && dns.Count == 0)
+            if (hosts.Count == 0 && html.Count == 0 && servers.Count == 0 && robots.Count == 0 && dns.Count == 0 && link.Count == 0)
             {
-                item.Error($"platform '{id}' needs at least one of match_host, match_html, match_server, match_robots, match_dns");
+                item.Error($"platform '{id}' needs at least one of match_host, match_html, match_server, match_robots, match_dns, match_link");
             }
 
             platforms.Add(new Platform
@@ -132,6 +145,7 @@ public sealed class PlatformCatalog
                 MatchServer = servers,
                 MatchRobots = robots,
                 MatchDns = dns,
+                MatchLink = link,
             });
         }
 
