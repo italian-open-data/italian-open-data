@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T13:46:13+00:00",
+  "updated_at": "2026-12-17T14:24:44+00:00",
   "source": "IndicePA (AgID), dataset \u0022Enti\u0022, CC BY 4.0",
   "platforms_version": "0.3",
   "municipalities": [
@@ -1608,6 +1608,165 @@
       "transparency_platform": "halley",
       "adapter": "planned",
       "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+    },
+    {
+      "istat_code": "110001",
+      "name": "Andria",
+      "ipa_code": "c_a285",
+      "surveyed_at": "2026-12-17T14:24:46+00:00",
+      "result": "known_platform",
+      "website_listed": "www.comune.andria.bt.it",
+      "website": "https://www.comune.andria.bt.it/it",
+      "website_http_status": 200,
+      "website_platform": "municipium",
+      "website_server": "Web",
+      "transparency_url": "https://andria.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
+      "transparency_http_status": 200,
+      "transparency_platform": "maggioli-jcitygov",
+      "adapter": "available"
+    },
+    {
+      "istat_code": "110002",
+      "name": "Barletta",
+      "ipa_code": "c_a669",
+      "surveyed_at": "2026-12-17T14:24:46+00:00",
+      "result": "no_transparency_link",
+      "website_listed": "www.comune.barletta.bt.it",
+      "website": "https://www.comune.barletta.bt.it/sito/",
+      "website_http_status": 200,
+      "website_server": "openresty/1.29.2.5",
+      "problem": "the home page is built by JavaScript: it has no link a program can follow"
+    },
+    {
+      "istat_code": "110003",
+      "name": "Bisceglie",
+      "ipa_code": "c_a883",
+      "surveyed_at": "2026-12-17T14:24:46+00:00",
+      "result": "known_platform",
+      "website_listed": "www.comune.bisceglie.bt.it",
+      "website": "https://www.comune.bisceglie.bt.it/",
+      "website_http_status": 200,
+      "website_platform": "wordpress-agid",
+      "website_generator": "WordPress 7.2",
+      "website_server": "nginx",
+      "transparency_url": "https://www.comune.bisceglie.bt.it/amministrazione-trasparente/",
+      "transparency_http_status": 200,
+      "transparency_platform": "wordpress-agid",
+      "transparency_generator": "WordPress 7.2",
+      "adapter": "available"
+    },
+    {
+      "istat_code": "110004",
+      "name": "Canosa di Puglia",
+      "ipa_code": "c_b619",
+      "surveyed_at": "2026-12-17T14:24:46+00:00",
+      "result": "known_platform",
+      "website_listed": "www.comune.canosa.bt.it/",
+      "website": "https://www.comune.canosa.bt.it/it",
+      "website_http_status": 200,
+      "website_platform": "municipium",
+      "website_server": "Web",
+      "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscanosadipuglia/portale/trasparenza/trasparenzaamministrativa.aspx",
+      "transparency_http_status": 200,
+      "transparency_platform": "apkappa-hypersic",
+      "adapter": "available"
+    },
+    {
+      "istat_code": "110005",
+      "name": "Margherita di Savoia",
+      "ipa_code": "c_e946",
+      "surveyed_at": "2026-12-17T14:24:48+00:00",
+      "result": "website_unreachable",
+      "website_listed": "www.comune.margheritadisavoia.bt.it",
+      "website": "https://www.comune.margheritadisavoia.bt.it/",
+      "website_http_status": 200,
+      "website_server": "Apache/2",
+      "website_dns": [
+        "81.31.158.4"
+      ],
+      "problem": "website: anti-bot challenge page instead of content (retry later)"
+    },
+    {
+      "istat_code": "110006",
+      "name": "Minervino Murge",
+      "ipa_code": "c_f220",
+      "surveyed_at": "2026-12-17T14:24:49+00:00",
+      "result": "website_unreachable",
+      "website_listed": "www.comune.minervinomurge.bt.it/",
+      "website": "https://www.comune.minervinomurge.bt.it/",
+      "website_platform": "halley",
+      "website_dns": [
+        "195.78.210.236"
+      ],
+      "transparency_platform": "halley",
+      "adapter": "planned",
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)"
+    },
+    {
+      "istat_code": "110007",
+      "name": "San Ferdinando di Puglia",
+      "ipa_code": "c_h839",
+      "surveyed_at": "2026-12-17T14:24:50+00:00",
+      "result": "website_unreachable",
+      "website_listed": "www.comune.sanferdinandodipuglia.bt.it",
+      "website": "https://www.comune.sanferdinandodipuglia.bt.it/",
+      "website_http_status": 200,
+      "website_server": "nginx/1.31.9",
+      "website_dns": [
+        "46.252.146.14"
+      ],
+      "problem": "website: anti-bot challenge page instead of content (retry later)"
+    },
+    {
+      "istat_code": "110008",
+      "name": "Spinazzola",
+      "ipa_code": "c_i907",
+      "surveyed_at": "2026-12-17T14:24:50+00:00",
+      "result": "website_unreachable",
+      "website_listed": "www.comune.spinazzola.bt.it",
+      "website": "https://www.comune.spinazzola.bt.it/",
+      "website_http_status": 200,
+      "website_server": "nginx",
+      "website_dns": [
+        "80.88.84.23"
+      ],
+      "problem": "website: anti-bot challenge page instead of content (retry later)"
+    },
+    {
+      "istat_code": "110009",
+      "name": "Trani",
+      "ipa_code": "c_l328",
+      "surveyed_at": "2026-12-17T14:24:51+00:00",
+      "result": "known_platform",
+      "website_listed": "https://www.comune.trani.bt.it",
+      "website": "https://www.comune.trani.bt.it/it",
+      "website_http_status": 200,
+      "website_platform": "municipium",
+      "website_server": "Web",
+      "transparency_url": "https://trani.trasparenza-valutazione-merito.it/",
+      "transparency_http_status": 200,
+      "transparency_platform": "maggioli-jcitygov",
+      "adapter": "available"
+    },
+    {
+      "istat_code": "110010",
+      "name": "Trinitapoli",
+      "ipa_code": "c_b915",
+      "surveyed_at": "2026-12-17T14:24:51+00:00",
+      "result": "website_unreachable",
+      "website_listed": "www.comune.trinitapoli.bt.it",
+      "website": "https://www.comune.trinitapoli.bt.it/",
+      "website_http_status": 403,
+      "website_platform": "opencity",
+      "website_server": "BunnyCDN-DE1-1332",
+      "website_dns": [
+        "wwwtrinitapolibt.webpa.cliosrv.it",
+        "opencity02a.b-cdn.net",
+        "185.111.111.155"
+      ],
+      "transparency_platform": "opencity",
+      "adapter": "none",
+      "problem": "website: HTTP 403 (platform recognised from DNS)"
     }
   ]
 }

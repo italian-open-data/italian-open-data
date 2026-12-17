@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Canosa di Puglia"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmscanosadipuglia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=110
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscanosadipuglia/portale/trasparenza/getfile.aspx?ref=5984
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscanosadipuglia/portale/trasparenza/getfile.aspx?ref=5985
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscanosadipuglia/portale/trasparenza/getfile.aspx?ref=5974
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscanosadipuglia/portale/trasparenza/getfile.aspx?ref=4719
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscanosadipuglia/portale/trasparenza/getfile.aspx?ref=4721
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscanosadipuglia/portale/trasparenza/getfile.aspx?ref=4722
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscanosadipuglia/portale/trasparenza/getfile.aspx?ref=1416
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscanosadipuglia/portale/trasparenza/getfile.aspx?ref=1417
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscanosadipuglia/portale/trasparenza/getfile.aspx?ref=1419
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

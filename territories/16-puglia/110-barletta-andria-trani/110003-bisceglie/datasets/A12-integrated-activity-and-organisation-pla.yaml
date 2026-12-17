@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Bisceglie"
+landing_page: https://www.comune.bisceglie.bt.it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/
+license: null
+documented: false
+editions:
+  - period: "2031"
+    distributions:
+      - url: https://www.comune.bisceglie.bt.it/wp-content/uploads/2025/02/DGC-2031_31.10.23.zip
+        declared_format: ZIP
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.bisceglie.bt.it/wp-content/uploads/2026/11/Delibera-di-G.C.-n.198-del-01.10.2026_Aggiornamento-PTFP.pdf
+        declared_format: PDF
+      - url: https://www.comune.bisceglie.bt.it/wp-content/uploads/2026/09/PIAO-26-28_AGGIORNAMENTO-DGC-139_20.07.2026.zip
+        declared_format: ZIP
+      - url: https://www.comune.bisceglie.bt.it/wp-content/uploads/2026/06/PIAO-STRALCIO-26-28_DGC-117_18.06.2026.zip
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bisceglie.bt.it/wp-content/uploads/2025/12/DGC-293-16.12.2025.zip
+        declared_format: ZIP
+      - url: https://www.comune.bisceglie.bt.it/wp-content/uploads/2025/02/DGC_284_27.12.2024.zip
+        declared_format: ZIP
+      - url: https://www.comune.bisceglie.bt.it/wp-content/uploads/2025/12/PIAO-25-27_SEZIONE-PREVENZIONE-DELLA-CORRUZIONE-SITO.zip
+        declared_format: ZIP
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'P.I.A.O. – Piano Integrato di Attività e Organizzazione'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

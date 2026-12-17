@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` on 2026-12-17; website from IndicePA (AgID), population from ISTAT.
+istat_code: "110009"
+name: "Trani"
+province:
+  istat_code: "110"
+  name: "Barletta-Andria-Trani"
+  code: "BT"
+region:
+  istat_code: "16"
+  name: "Puglia"
+size_class: medium
+population: { value: 54731, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.trani.bt.it/it
+transparency_section: https://trani.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

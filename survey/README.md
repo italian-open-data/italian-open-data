@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-17 13:46 UTC · 102 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-17 14:24 UTC · 112 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,36 +10,39 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 47 | 46 % |
+| Known transparency platform | 51 | 46 % |
 | Unknown platform: to study | 4 | 4 % |
-| No 'Amministrazione trasparente' link found | 0 | 0 % |
-| robots.txt forbids automated access | 29 | 28 % |
-| Website unreachable | 22 | 22 % |
+| No 'Amministrazione trasparente' link found | 1 | 1 % |
+| robots.txt forbids automated access | 29 | 26 % |
+| Website unreachable | 27 | 24 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| Halley Informatica (`halley`) | 51 | planned |
+| Halley Informatica (`halley`) | 52 | planned |
+| *not recognised* | 19 | – |
 | Parsec 3.26 (`parsec326`) | 18 | available |
-| *not recognised* | 15 | – |
-| Maggioli JCityGov (`maggioli-jcitygov`) | 8 | available |
-| APKAPPA Hypersic (`apkappa-hypersic`) | 6 | available |
+| Maggioli JCityGov (`maggioli-jcitygov`) | 10 | available |
+| APKAPPA Hypersic (`apkappa-hypersic`) | 7 | available |
 | Siscom (`siscom`) | 2 | available |
 | Akropolis (`akropolis`) | 1 | none |
 | DG eGov PA (`dg-egov`) | 1 | none |
+| OpenCity Italia (OpenContent) (`opencity`) | 1 | none |
+| WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 1 | available |
 
 ## Institutional websites: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| Halley Informatica (hosted website) (`halley`) | 35 | planned |
-| *not recognised* | 23 | – |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 23 | planned |
-| Municipium (Maggioli) (`municipium`) | 14 | planned |
+| Halley Informatica (hosted website) (`halley`) | 36 | planned |
+| *not recognised* | 27 | – |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 24 | planned |
+| Municipium (Maggioli) (`municipium`) | 17 | planned |
 | Parsec 3.26 (WordPress, AGID theme) (`parsec326`) | 3 | planned |
 | WordPress (other theme) (`wordpress`) | 3 | none |
 | Drupal (`drupal`) | 1 | none |
+| OpenCity Italia (OpenContent) (`opencity`) | 1 | none |
 
 ## To study (unknown platform or problems)
 
@@ -100,6 +103,12 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 072044 | Toritto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 072047 | Turi | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
 | 072048 | Valenzano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 110002 | Barletta | no transparency link | – | server: openresty/1.29.2.5 | the home page is built by JavaScript: it has no link a program can follow |
+| 110005 | Margherita di Savoia | website unreachable | – | server: Apache/2 | website: anti-bot challenge page instead of content (retry later) |
+| 110006 | Minervino Murge | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
+| 110007 | San Ferdinando di Puglia | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
+| 110008 | Spinazzola | website unreachable | – | server: nginx | website: anti-bot challenge page instead of content (retry later) |
+| 110010 | Trinitapoli | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
 
 ## All municipalities
 
@@ -207,3 +216,13 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 072046 | Triggiano | [www.comune.triggiano.ba.it](https://www.comune.triggiano.ba.it/) | municipium | maggioli-jcitygov | available |
 | 072047 | Turi | [www.comune.turi.ba.it](https://www.comune.turi.ba.it/) | – | – | – |
 | 072048 | Valenzano | [www.comune.valenzano.ba.it](https://www.comune.valenzano.ba.it/) | halley | halley | planned |
+| 110001 | Andria | [www.comune.andria.bt.it](https://www.comune.andria.bt.it/it) | municipium | maggioli-jcitygov | available |
+| 110002 | Barletta | [www.comune.barletta.bt.it](https://www.comune.barletta.bt.it/sito/) | – | – | – |
+| 110003 | Bisceglie | [www.comune.bisceglie.bt.it](https://www.comune.bisceglie.bt.it/) | wordpress-agid | wordpress-agid | available |
+| 110004 | Canosa di Puglia | [www.comune.canosa.bt.it](https://www.comune.canosa.bt.it/it) | municipium | apkappa-hypersic | available |
+| 110005 | Margherita di Savoia | [www.comune.margheritadisavoia.bt.it](https://www.comune.margheritadisavoia.bt.it/) | – | – | – |
+| 110006 | Minervino Murge | [www.comune.minervinomurge.bt.it](https://www.comune.minervinomurge.bt.it/) | halley | halley | planned |
+| 110007 | San Ferdinando di Puglia | [www.comune.sanferdinandodipuglia.bt.it](https://www.comune.sanferdinandodipuglia.bt.it/) | – | – | – |
+| 110008 | Spinazzola | [www.comune.spinazzola.bt.it](https://www.comune.spinazzola.bt.it/) | – | – | – |
+| 110009 | Trani | [www.comune.trani.bt.it](https://www.comune.trani.bt.it/it) | municipium | maggioli-jcitygov | available |
+| 110010 | Trinitapoli | [www.comune.trinitapoli.bt.it](https://www.comune.trinitapoli.bt.it/) | opencity | opencity | none |

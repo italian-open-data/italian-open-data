@@ -26,12 +26,12 @@ and file fingerprints.
 
 | | |
 |---|---:|
-| Municipalities indexed | **102** |
-| Datasets researched | **1617** of 3060 (52.8 %) |
-| Published · Missing · Not applicable · Closed to robots | 290 · 78 · 2 · 1247 |
-| Links checked | 1322, working **94.2 %** |
-| Machine-readable files | **1.5 %** of working links (CSV, JSON, XML, GTFS…) |
-| Closed to robots | **68** of 102: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
+| Municipalities indexed | **112** |
+| Datasets researched | **1766** of 3360 (52.6 %) |
+| Published · Missing · Not applicable · Closed to robots | 334 · 78 · 2 · 1352 |
+| Links checked | 1541, working **95 %** |
+| Machine-readable files | **1.6 %** of working links (CSV, JSON, XML, GTFS…) |
+| Closed to robots | **73** of 112: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
 
 | Municipality | Publication index | Coverage index | Census |
 |---|---:|---:|---:|
@@ -41,18 +41,22 @@ and file fingerprints.
 | Alberobello 🔒 | 0 | 0 | 70 % |
 | Alberona 🔒 | 0 | 0 | 70 % |
 | Altamura | 64 | 100 | 33.3 % |
+| Andria | 68.1 | 100 | 33.3 % |
 | Anzano di Puglia 🔒 | 0 | 0 | 70 % |
 | Apricena 🔒 | 0 | 0 | 70 % |
 | Ascoli Satriano 🔒 | 0 | 0 | 70 % |
 | Bari 🔒 | 0 | 0 | 70 % |
+| Barletta | – | – | 0 % |
 | Biccari | 57.5 | 91.7 | 40 % |
 | Binetto 🔒 | 0 | 0 | 40 % |
+| Bisceglie | 73.3 | 100 | 36.7 % |
 | Bitetto 🔒 | 0 | 0 | 40 % |
 | Bitonto | 65.4 | 100 | 40 % |
 | Bitritto 🔒 | 0 | 0 | 40 % |
 | Bovino 🔒 | 0 | 0 | 40 % |
 | Cagnano Varano | 44.7 | 70 | 33.3 % |
 | Candela | 6.5 | 8.3 | 40 % |
+| Canosa di Puglia | 70.9 | 100 | 36.7 % |
 | Capurso | – | – | 0 % |
 | Carapelle | 40.1 | 66.7 | 30 % |
 | Carlantino 🔒 | 0 | 0 | 70 % |
@@ -85,7 +89,9 @@ and file fingerprints.
 | Locorotondo | – | – | 0 % |
 | Lucera 🔒 | 0 | 0 | 70 % |
 | Manfredonia | 63.6 | 100 | 36.7 % |
+| Margherita di Savoia 🔒 | 0 | 0 | 70 % |
 | Mattinata 🔒 | 0 | 0 | 70 % |
+| Minervino Murge 🔒 | 0 | 0 | 70 % |
 | Modugno 🔒 | 0 | 0 | 70 % |
 | Mola di Bari 🔒 | 0 | 0 | 40 % |
 | Molfetta 🔒 | 0 | 0 | 70 % |
@@ -113,6 +119,7 @@ and file fingerprints.
 | Rutigliano 🔒 | 0 | 0 | 40 % |
 | Ruvo di Puglia 🔒 | 0 | 0 | 40 % |
 | Sammichele di Bari 🔒 | 0 | 0 | 40 % |
+| San Ferdinando di Puglia 🔒 | 0 | 0 | 70 % |
 | San Giovanni Rotondo 🔒 | 0 | 0 | 40 % |
 | San Marco In Lamis 🔒 | 0 | 0 | 70 % |
 | San Marco La Catola 🔒 | 0 | 0 | 70 % |
@@ -123,12 +130,15 @@ and file fingerprints.
 | Sant'Agata di Puglia 🔒 | 0 | 0 | 70 % |
 | Santeramo in Colle | 61.3 | 91.7 | 40 % |
 | Serracapriola 🔒 | 0 | 0 | 70 % |
+| Spinazzola 🔒 | 0 | 0 | 70 % |
 | Stornara | 22.7 | 47.4 | 70 % |
 | Stornarella 🔒 | 0 | 0 | 40 % |
 | Terlizzi 🔒 | 0 | 0 | 70 % |
 | Toritto 🔒 | 0 | 0 | 70 % |
 | Torremaggiore 🔒 | 0 | 0 | 40 % |
+| Trani | 70.9 | 100 | 40 % |
 | Triggiano | 58.9 | 88.9 | 30 % |
+| Trinitapoli 🔒 | 0 | 0 | 70 % |
 | Troia | 62.6 | 100 | 36.7 % |
 | Turi 🔒 | 0 | 0 | 70 % |
 | Valenzano 🔒 | 0 | 0 | 70 % |
@@ -142,7 +152,7 @@ and file fingerprints.
 
 In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings](https://italian-open-data.github.io/italian-open-data/rankings.html)**: category A only, same size, full research only.
 
-**Platform survey** (102 municipalities): platform recognised for 87, robots.txt forbids automated access for 29, website unreachable from the cloud for 22 → [details](survey/README.md)
+**Platform survey** (112 municipalities): platform recognised for 93, robots.txt forbids automated access for 29, website unreachable from the cloud for 27 → [details](survey/README.md)
 
 📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data.
 <!-- iod:stats:end -->

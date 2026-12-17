@@ -2,7 +2,7 @@
 
 # Territories
 
-Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 13:50 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 14:29 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|
@@ -47,6 +47,16 @@ Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 13:50 UTC �
 | [Triggiano](16-puglia/072-bari/072046-triggiano/) | Bari | medium | 58.9 | 88.9 % | 30 % | 42 / 42 |
 | [Turi](16-puglia/072-bari/072047-turi/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Valenzano](16-puglia/072-bari/072048-valenzano/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Andria](16-puglia/110-barletta-andria-trani/110001-andria/) | Barletta-Andria-Trani | medium | 68.1 | 100 % | 33.3 % | 46 / 46 |
+| [Barletta](16-puglia/110-barletta-andria-trani/110002-barletta/) | Barletta-Andria-Trani | medium | – | – | 0 % | 0 / 0 |
+| [Bisceglie](16-puglia/110-barletta-andria-trani/110003-bisceglie/) | Barletta-Andria-Trani | medium | 73.3 | 100 % | 36.7 % | 63 / 63 |
+| [Canosa di Puglia](16-puglia/110-barletta-andria-trani/110004-canosa-di-puglia/) | Barletta-Andria-Trani | medium | 70.9 | 100 % | 36.7 % | 48 / 48 |
+| [Margherita di Savoia](16-puglia/110-barletta-andria-trani/110005-margherita-di-savoia/) | Barletta-Andria-Trani | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Minervino Murge](16-puglia/110-barletta-andria-trani/110006-minervino-murge/) | Barletta-Andria-Trani | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Ferdinando di Puglia](16-puglia/110-barletta-andria-trani/110007-san-ferdinando-di-puglia/) | Barletta-Andria-Trani | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Spinazzola](16-puglia/110-barletta-andria-trani/110008-spinazzola/) | Barletta-Andria-Trani | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Trani](16-puglia/110-barletta-andria-trani/110009-trani/) | Barletta-Andria-Trani | medium | 70.9 | 100 % | 40 % | 65 / 65 |
+| [Trinitapoli](16-puglia/110-barletta-andria-trani/110010-trinitapoli/) | Barletta-Andria-Trani | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Accadia](16-puglia/071-foggia/071001-accadia/) | Foggia | small | 2.9 | 9.1 % | 36.7 % | 3 / 3 |
 | [Alberona](16-puglia/071-foggia/071002-alberona/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Anzano di Puglia](16-puglia/071-foggia/071003-anzano-di-puglia/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
