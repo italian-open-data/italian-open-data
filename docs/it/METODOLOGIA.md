@@ -60,6 +60,18 @@ l'edizione attesa è quindi il 2025; al 31 maggio 2026 era ancora il 2024.
 - I comuni di dimensioni diverse **non vengono messi in classifica tra loro**: si confronta un
   comune con se stesso nel tempo, o con altri della stessa classe dimensionale.
 - Non si confrontano punteggi calcolati con versioni diverse del metodo.
+
+## Classifiche
+
+La [pagina delle classifiche](https://italian-open-data.github.io/italian-open-data/rankings.html)
+applica le regole qui sopra:
+
+- mette in classifica solo il **punteggio della categoria A**: i dati che ogni comune deve
+  pubblicare in "Amministrazione Trasparente", così tutti sono misurati sulla stessa lista;
+- un comune entra quando **tutti i suoi dati di categoria A sono censiti** (nessuno `to_verify`);
+  fino ad allora il punteggio parziale è mostrato a parte, con il motivo;
+- una classifica **per classe dimensionale**, e una classe va in classifica solo da 3 comuni
+  confrontabili; a pari punteggio, pari posizione.
 - Il metodo, il codice e le osservazioni grezze sono pubblici: chiunque può ricalcolare ogni numero.
 
 ## Limiti noti della v0.1

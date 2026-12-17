@@ -60,6 +60,18 @@ expected edition is therefore 2025; on 31 May 2026 it was still 2024.
 - Municipalities of different size are **not ranked against each other**: compare a municipality
   with itself over time, or with others of the same size class.
 - Scores of different method versions are not compared.
+
+## Rankings
+
+The [rankings page](https://italian-open-data.github.io/italian-open-data/rankings.html) applies the
+fairness rules above:
+
+- it ranks the **category A score** only: the datasets every municipality must publish in
+  "Amministrazione Trasparente", so every municipality is measured on the same list;
+- a municipality enters once **all its category A datasets are researched** (none `to_verify`);
+  until then its partial score is shown apart, with the reason;
+- one ranking **per size class**, and a class is ranked only from 3 comparable municipalities;
+  ties share a position.
 - The method, the code and the raw observations are public: anyone can recompute every number.
 
 ## Known limits of v0.1

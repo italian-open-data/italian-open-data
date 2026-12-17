@@ -11,6 +11,7 @@ public static class SiteLayout
     [
         ("index.html", "Overview"),
         ("municipalities/index.html", "Municipalities"),
+        ("rankings.html", "Rankings"),
         ("survey.html", "Platform survey"),
         ("discoveries.html", "Discoveries"),
         ("links.html", "Broken links"),
@@ -79,6 +80,22 @@ public static class SiteLayout
         @media (prefers-color-scheme:dark){.ok{color:#0aac23}.bad{color:#eb6263}}
         .crumbs{font-size:14px;color:var(--ink-2);margin:0 0 4px}
         .nowrap{white-space:nowrap}
+        ol.rank{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:2em minmax(120px,auto) minmax(60px,1fr) auto;gap:10px 12px;align-items:center}
+        ol.rank .row{display:contents}
+        ol.rank .pos{color:var(--ink-2);text-align:right;font-variant-numeric:tabular-nums}
+        ol.rank .pos.top{color:var(--ink);font-weight:600}
+        ol.rank .name small{display:block;color:var(--ink-2);font-size:12px}
+        ol.rank .track{display:block}
+        ol.rank .bar{display:block;height:12px;border-radius:0 4px 4px 0;background:var(--accent);min-width:2px}
+        ol.rank .fig{font-variant-numeric:tabular-nums;text-align:right;font-weight:600}
+        ol.rank .mbar{display:none}
+        @media (max-width:560px){ol.rank{grid-template-columns:2em minmax(0,1fr) auto}ol.rank .track{display:none}ol.rank .mbar{display:block;height:8px;margin-top:4px;border-radius:0 4px 4px 0;background:var(--accent);min-width:2px}}
+        .stack{display:flex;gap:2px;height:24px;margin:12px 0 4px;background:var(--surface)}
+        .stack span{min-width:4px}
+        .stack span:first-child{border-radius:4px 0 0 4px}.stack span:last-child{border-radius:0 4px 4px 0}
+        .legend i.sw{width:12px;height:12px;border-radius:3px}
+        .f1{background:#0e3d7e}.f2{background:#1b64be}.f3{background:#338ced}.f4{background:#84b9f3}.f0{background:#c2c2c2}
+        @media (prefers-color-scheme:dark){.f1{background:#84b9f3}.f2{background:#519ced}.f3{background:#2370cd}.f4{background:#1757ac}.f0{background:#474747}}
         section.card>p:first-child{margin-top:0}
         section.card>p:last-child{margin-bottom:0}
         """;

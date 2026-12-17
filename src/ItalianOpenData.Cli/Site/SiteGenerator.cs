@@ -60,6 +60,7 @@ public static class SiteGenerator
             Save(SitePages.MunicipalityFile(m.IstatCode), SitePages.Municipality(input, m));
         }
 
+        Save("rankings.html", RankingsPage.Page(input));
         Save("survey.html", SitePages.Survey(input));
         Save("discoveries.html", SitePages.Discoveries(input, input.Repository?.Catalog));
         Save("links.html", SitePages.Links(input));

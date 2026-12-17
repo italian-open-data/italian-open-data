@@ -194,6 +194,9 @@ Alongside it, pages that make everything we hold readable without opening JSON o
 
 - **one page per municipality**: every dataset with its editions, its files and the result of the
   last check of each link; records proposed by the adapters and not yet reviewed are marked *to review*;
+- **rankings**: the category A score of the municipalities fully researched, one ranking per size
+  class, where the points are lost, formats and the good examples (rules in
+  [METHODOLOGY.md](METHODOLOGY.md#rankings));
 - **the platform survey** (`survey/latest.json`), with a filter;
 - **the discoveries** (`discoveries/latest.json`): the latest period found for every dataset, and the
   details; titles of publications that name people are never shown, only their number;
@@ -288,11 +291,6 @@ starts.
 - **A dedicated GitHub organisation** from the start, so the project can have several maintainers.
 - **Contributions**: every new or changed record goes through a pull request validated by CI.
 
-## 14. Open decisions
+## 14. Open points
 
-| # | Decision | Proposal |
-|---|---|---|
-| 1 | Name | "Italian Open Data" for now |
-| 2 | Code license | MIT (provisional) or EUPL-1.2 |
-| 3 | GitHub organisation | to create |
-| 4 | Catalog v0.1 | review entries A, B and C before the census |
+Decisions and work put aside for later are tracked in [OPEN-POINTS.md](OPEN-POINTS.md).

@@ -199,6 +199,9 @@ Accanto, pagine che rendono leggibile tutto ciò che abbiamo senza aprire JSON o
 
 - **una pagina per comune**: ogni dataset con le sue edizioni, i file e l'esito dell'ultimo controllo
   di ogni link; le schede proposte dagli adattatori e non ancora riviste sono segnate *to review*;
+- **le classifiche**: il punteggio di categoria A dei comuni censiti per intero, una classifica per
+  classe dimensionale, dove si perdono i punti, i formati e i buoni esempi (regole in
+  [METODOLOGIA.md](METODOLOGIA.md#classifiche));
 - **il censimento delle piattaforme** (`survey/latest.json`), con un filtro;
 - **le scoperte** (`discoveries/latest.json`): l'ultimo periodo trovato per ogni dataset e i dettagli;
   i titoli delle pubblicazioni che nominano persone non sono mai mostrati, solo il loro numero;
@@ -295,11 +298,6 @@ automatico fin dalla prima scheda.
 - **Un'organizzazione GitHub dedicata** fin da subito, perché il progetto possa avere più manutentori.
 - **Contributi**: ogni scheda nuova o modificata passa da una pull request validata dalla CI.
 
-## 14. Decisioni aperte
+## 14. Punti aperti
 
-| # | Decisione | Proposta |
-|---|---|---|
-| 1 | Nome | "Italian Open Data" per ora |
-| 2 | Licenza del codice | MIT (provvisoria) o EUPL-1.2 |
-| 3 | Organizzazione GitHub | da creare |
-| 4 | Catalogo v0.1 | rivedere le voci A, B e C prima del censimento |
+Decisioni e lavori messi da parte per più avanti sono raccolti in [PUNTI-APERTI.md](PUNTI-APERTI.md).

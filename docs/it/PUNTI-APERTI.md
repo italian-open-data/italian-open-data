@@ -1,0 +1,41 @@
+# Punti aperti
+
+> Versione originale in inglese: [docs/OPEN-POINTS.md](../OPEN-POINTS.md).
+
+Questioni e lavori messi da parte, da chiudere più avanti in una sessione dedicata. Ogni punto dice
+perché è aperto e cosa lo chiuderebbe. Un punto si chiude spostandolo in *Chiusi* con la data e
+l'esito.
+
+## Accesso
+
+| # | Punto | Perché è aperto | Cosa lo chiuderebbe |
+|---|---|---|---|
+| 1 | **Leggere i comuni su Halley** (34 in provincia di Foggia, il gruppo più grande) | I portali trasparenza Halley (`*.halleyweb.it`, `www.halleyweb.com`, `egov.hseweb.it`) chiudono le connessioni dagli indirizzi cloud; i siti ospitati da Halley vietano nel `robots.txt` i bot non elencati; il portale di Lesina (`halleyegov.it`) fa lo stesso. Non aggiriamo nessuno dei due blocchi, né da un'altra rete né tramite copie. | Halley o i comuni ammettono `ItalianOpenDataBot` (bozza di richiesta: [outreach/halley-access-request.it.md](../outreach/halley-access-request.it.md)), oppure un export ufficiale in sola lettura. Poi: studiare il portale e scrivere l'adattatore. |
+| 2 | **Siti irraggiungibili dal cloud** (12 in provincia) | Alcuni sono Halley, altri no; da qui non si distingue un blocco da un guasto. | Per Halley, la stessa richiesta del punto 1; per gli altri, chiedere al comune. |
+| 3 | **Cagnano Varano** | Il sito risponde con una pagina anti-bot. | Chiedere al comune. |
+| 4 | **API SOAP di Parsec** | Espone operazioni di scrittura senza autenticazione. Non la usiamo mai. | Segnalarla in privato a Parsec. |
+
+## Copertura e qualità
+
+| # | Punto | Perché è aperto | Cosa lo chiuderebbe |
+|---|---|---|---|
+| 5 | **54 schede da censire a mano** | Gli adattatori non le hanno trovate (nessuna sezione corrispondente, o nessun periodo nei titoli e nei file). | Una sessione di censimento, comune per comune; la pagina delle classifiche elenca cosa manca. |
+| 6 | **Foggia: A12 (PIAO) non trovato dall'adattatore** | Foggia lo pubblica nella sezione del piano della performance. | Insegnare quell'alternativa al localizzatore delle sezioni, o lasciarlo alla scheda verificata a mano. |
+| 7 | **Categoria C (C01–C09)** | Dati pubblicati da altri enti; la fonte è nota (Cruscotto Italia) ma non collegata. | Un lettore per Cruscotto Italia. |
+| 8 | **Il controllo settimanale dei link supererà i 60 minuti** | Quasi tutti i link stanno su un solo host Parsec, a 2 s l'uno dall'altro; più comuni significano più link. | Controllare ogni settimana l'ultima edizione e ruotare le edizioni più vecchie. |
+
+## Progetto
+
+| # | Punto | Perché è aperto | Cosa lo chiuderebbe |
+|---|---|---|---|
+| 9 | **Licenza del codice** | MIT è provvisoria; l'alternativa è EUPL-1.2, pensata per il software pubblico. | Una decisione dei maintainer. |
+| 10 | **Guida per contribuire con l'AI** | Concordata come passo successivo: AGENTS.md / CLAUDE.md, una casella nel modello di pull request, un modulo di issue "Segnala un dataset". | Scriverla. |
+| 11 | **Chi ha verificato una scheda** | `verified_by` dovrebbe riportare l'handle GitHub di chi l'ha controllata. | Concordare l'handle da usare. |
+| 12 | **Revisione del catalogo v0.1** | Le voci A, B e C sono state scritte prima del censimento; il censimento ha mostrato dove i comuni le pubblicano. | Rivedere le voci alla luce del censimento. |
+
+## Chiusi
+
+| Data | Punto | Esito |
+|---|---|---|
+| 2026-12-16 | Organizzazione GitHub | Creata: `italian-open-data`. |
+| 2026-12-16 | Nome | "Italian Open Data", per ora. |

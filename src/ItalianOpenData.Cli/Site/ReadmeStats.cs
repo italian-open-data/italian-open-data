@@ -32,6 +32,7 @@ public static class ReadmeStats
         string PublicationIndex,
         string CoverageIndex,
         string Census,
+        string NotARanking,
         string Survey,
         string SiteLink,
         string SiteLocal);
@@ -55,6 +56,7 @@ public static class ReadmeStats
         "Publication index",
         "Coverage index",
         "Census",
+        "In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings]({0})**: category A only, same size, full research only.",
         "**Platform survey** ({0} municipalities): platform recognised for {1}, robots.txt forbids automated access for {2}, website unreachable from the cloud for {3} → [details](survey/README.md)",
         "📊 **[Open the statistics page]({0})**: charts, history and all the data as open data.",
         "📊 The statistics page is published on GitHub Pages by the weekly run (local build: `site/index.html`).");
@@ -78,6 +80,7 @@ public static class ReadmeStats
         "Indice di pubblicazione",
         "Indice di copertura",
         "Censimento",
+        "In ordine alfabetico: comuni di dimensione diversa, e censiti in misura diversa, non sono confrontabili. 🏆 **[Classifiche]({0})**: solo categoria A, stessa dimensione, solo comuni censiti per intero.",
         "**Censimento delle piattaforme** ({0} comuni): piattaforma riconosciuta per {1}, il robots.txt vieta l'accesso automatico per {2}, sito irraggiungibile dal cloud per {3} → [dettagli](survey/README.md)",
         "📊 **[Apri la pagina delle statistiche]({0})**: grafici, storico e tutti i dati in formato aperto.",
         "📊 La pagina delle statistiche è pubblicata su GitHub Pages dal giro settimanale (copia locale: `site/index.html`).");
@@ -183,13 +186,15 @@ public static class ReadmeStats
         {
             sb.Append(CultureInfo.InvariantCulture, $"| {l.Municipality} | {l.PublicationIndex} | {l.CoverageIndex} | {l.Census} |\n");
             sb.Append("|---|---:|---:|---:|\n");
-            foreach (var m in a.MunicipalityScores.OrderByDescending(m => m.PublicationIndex ?? -1).ThenBy(m => m.Name, StringComparer.Ordinal))
+            foreach (var m in a.MunicipalityScores.OrderBy(m => m.Name, StringComparer.Ordinal))
             {
                 sb.Append(CultureInfo.InvariantCulture,
                     $"| {m.Name} | {(m.PublicationIndex is { } p ? N(p) : "–")} | {(m.CoverageIndex is { } c ? N(c) : "–")} | {N(m.CensusProgress)} % |\n");
             }
 
             sb.Append('\n');
+            var rankings = siteUrl is null ? "site/rankings.html" : siteUrl.TrimEnd('/') + "/rankings.html";
+            sb.Append(string.Format(CultureInfo.InvariantCulture, l.NotARanking, rankings)).Append("\n\n");
         }
 
         if (survey is { Municipalities.Count: > 0 })

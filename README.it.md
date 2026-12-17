@@ -34,25 +34,27 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 
 | Comune | Indice di pubblicazione | Indice di copertura | Censimento |
 |---|---:|---:|---:|
-| Casalvecchio di Puglia | 66,5 | 100 | 36,7 % |
-| Manfredonia | 63,6 | 100 | 36,7 % |
-| Troia | 62,6 | 100 | 36,7 % |
-| Foggia | 61,5 | 75 | 66,7 % |
-| Vico del Gargano | 58 | 83,3 | 40 % |
-| Orsara di Puglia | 57,9 | 90,9 | 36,7 % |
 | Biccari | 57,5 | 91,7 | 40 % |
-| Motta Montecorvino | 56,7 | 91,7 | 40 % |
-| Castelnuovo della Daunia | 53,9 | 91,7 | 40 % |
-| Ordona | 47,9 | 63,6 | 36,7 % |
-| Pietramontecorvino | 47,3 | 75 | 40 % |
-| Faeto | 44,8 | 63,6 | 36,7 % |
-| Castelluccio dei Sauri | 44,2 | 54,5 | 36,7 % |
 | Carapelle | 41,1 | 70 | 33,3 % |
+| Casalvecchio di Puglia | 66,5 | 100 | 36,7 % |
+| Castelluccio dei Sauri | 44,2 | 54,5 | 36,7 % |
+| Castelnuovo della Daunia | 53,9 | 91,7 | 40 % |
+| Celenza Valfortore | 32,9 | 50 | 33,3 % |
 | Celle di San Vito | 36,6 | 54,5 | 36,7 % |
 | Cerignola | 33,8 | 37,5 | 26,7 % |
-| Celenza Valfortore | 32,9 | 50 | 33,3 % |
-| Volturara Appula | 32,7 | 45,5 | 36,7 % |
+| Faeto | 44,8 | 63,6 | 36,7 % |
+| Foggia | 61,5 | 75 | 66,7 % |
+| Manfredonia | 63,6 | 100 | 36,7 % |
+| Motta Montecorvino | 56,7 | 91,7 | 40 % |
+| Ordona | 47,9 | 63,6 | 36,7 % |
+| Orsara di Puglia | 57,9 | 90,9 | 36,7 % |
+| Pietramontecorvino | 47,3 | 75 | 40 % |
 | Stornara | 22,7 | 47,4 | 70 % |
+| Troia | 62,6 | 100 | 36,7 % |
+| Vico del Gargano | 58 | 83,3 | 40 % |
+| Volturara Appula | 32,7 | 45,5 | 36,7 % |
+
+In ordine alfabetico: comuni di dimensione diversa, e censiti in misura diversa, non sono confrontabili. 🏆 **[Classifiche](https://italian-open-data.github.io/italian-open-data/rankings.html)**: solo categoria A, stessa dimensione, solo comuni censiti per intero.
 
 **Censimento delle piattaforme** (61 comuni): piattaforma riconosciuta per 60, il robots.txt vieta l'accesso automatico per 21, sito irraggiungibile dal cloud per 12 → [dettagli](survey/README.md)
 
@@ -73,6 +75,7 @@ tradotta in italiano nella cartella [`docs/it/`](docs/it/):
 
 - [Piano d'azione](docs/it/PIANO.md)
 - [Metodologia del punteggio](docs/it/METODOLOGIA.md)
+- [Punti aperti](docs/it/PUNTI-APERTI.md): questioni messe da parte per più avanti
 - [Come contribuire](docs/it/CONTRIBUIRE.md): per censire un dato bastano un browser e un file YAML
 
 I report dei comuni sono in inglese, ma usano termini semplici e codici stabili (A01, B03…)

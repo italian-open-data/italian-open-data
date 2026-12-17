@@ -34,25 +34,27 @@ and file fingerprints.
 
 | Municipality | Publication index | Coverage index | Census |
 |---|---:|---:|---:|
-| Casalvecchio di Puglia | 66.5 | 100 | 36.7 % |
-| Manfredonia | 63.6 | 100 | 36.7 % |
-| Troia | 62.6 | 100 | 36.7 % |
-| Foggia | 61.5 | 75 | 66.7 % |
-| Vico del Gargano | 58 | 83.3 | 40 % |
-| Orsara di Puglia | 57.9 | 90.9 | 36.7 % |
 | Biccari | 57.5 | 91.7 | 40 % |
-| Motta Montecorvino | 56.7 | 91.7 | 40 % |
-| Castelnuovo della Daunia | 53.9 | 91.7 | 40 % |
-| Ordona | 47.9 | 63.6 | 36.7 % |
-| Pietramontecorvino | 47.3 | 75 | 40 % |
-| Faeto | 44.8 | 63.6 | 36.7 % |
-| Castelluccio dei Sauri | 44.2 | 54.5 | 36.7 % |
 | Carapelle | 41.1 | 70 | 33.3 % |
+| Casalvecchio di Puglia | 66.5 | 100 | 36.7 % |
+| Castelluccio dei Sauri | 44.2 | 54.5 | 36.7 % |
+| Castelnuovo della Daunia | 53.9 | 91.7 | 40 % |
+| Celenza Valfortore | 32.9 | 50 | 33.3 % |
 | Celle di San Vito | 36.6 | 54.5 | 36.7 % |
 | Cerignola | 33.8 | 37.5 | 26.7 % |
-| Celenza Valfortore | 32.9 | 50 | 33.3 % |
-| Volturara Appula | 32.7 | 45.5 | 36.7 % |
+| Faeto | 44.8 | 63.6 | 36.7 % |
+| Foggia | 61.5 | 75 | 66.7 % |
+| Manfredonia | 63.6 | 100 | 36.7 % |
+| Motta Montecorvino | 56.7 | 91.7 | 40 % |
+| Ordona | 47.9 | 63.6 | 36.7 % |
+| Orsara di Puglia | 57.9 | 90.9 | 36.7 % |
+| Pietramontecorvino | 47.3 | 75 | 40 % |
 | Stornara | 22.7 | 47.4 | 70 % |
+| Troia | 62.6 | 100 | 36.7 % |
+| Vico del Gargano | 58 | 83.3 | 40 % |
+| Volturara Appula | 32.7 | 45.5 | 36.7 % |
+
+In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings](https://italian-open-data.github.io/italian-open-data/rankings.html)**: category A only, same size, full research only.
 
 **Platform survey** (61 municipalities): platform recognised for 60, robots.txt forbids automated access for 21, website unreachable from the cloud for 12 → [details](survey/README.md)
 
@@ -83,6 +85,7 @@ GitHub Pages                    aggregate statistics
 
 - [Action plan](docs/PLAN.md)
 - [Scoring methodology](docs/METHODOLOGY.md)
+- [Open points](docs/OPEN-POINTS.md): questions put aside for later
 - [How to contribute](CONTRIBUTING.md): researching a dataset only takes a browser and a YAML file
 
 ## The `iod` tool

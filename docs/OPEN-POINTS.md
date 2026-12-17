@@ -1,0 +1,41 @@
+# Open points
+
+> Italian translation: [docs/it/PUNTI-APERTI.md](it/PUNTI-APERTI.md).
+
+Questions and work put aside to settle later, when there is time for a dedicated session. Each point
+says why it is open and what would close it. Close a point by moving it to *Closed* with the date
+and the outcome.
+
+## Access
+
+| # | Point | Why it is open | What would close it |
+|---|---|---|---|
+| 1 | **Reading the municipalities on Halley** (34 in the province of Foggia, the largest group) | Halley's transparency portals (`*.halleyweb.it`, `www.halleyweb.com`, `egov.hseweb.it`) reset connections from cloud addresses; Halley-hosted websites forbid unnamed bots in `robots.txt`; Lesina's portal (`halleyegov.it`) does the same. We do not get around either, from another network or through copies. | Halley or the municipalities allow `ItalianOpenDataBot` (draft request: [outreach/halley-access-request.it.md](outreach/halley-access-request.it.md)), or an official read-only export. Then: study the portal and write the adapter. |
+| 2 | **Websites unreachable from the cloud** (12 in the province) | Some are Halley, some are not; we cannot tell a block from a fault from here. | Same request as point 1 for Halley; for the others, ask the municipality. |
+| 3 | **Cagnano Varano** | Its website serves an anti-bot page. | Ask the municipality. |
+| 4 | **Parsec's SOAP API** | It exposes write operations without authentication. We never use it. | Report it privately to Parsec. |
+
+## Coverage and quality
+
+| # | Point | Why it is open | What would close it |
+|---|---|---|---|
+| 5 | **54 records to research by hand** | The adapters did not find them (no matching section, or no period in titles and files). | A census session, municipality by municipality; the rankings page lists what is missing. |
+| 6 | **Foggia: A12 (PIAO) not found by the adapter** | Foggia publishes it under the performance plan section. | Teach the section locator that alternative, or leave it to the person-verified record. |
+| 7 | **Category C (C01–C09)** | Data published by other bodies; a source is known (Cruscotto Italia) but not wired. | A reader for Cruscotto Italia. |
+| 8 | **Weekly link check will outgrow 60 minutes** | Most links are on one Parsec host, 2 s apart; more municipalities mean more links. | Check the latest edition every week and rotate older editions. |
+
+## Project
+
+| # | Point | Why it is open | What would close it |
+|---|---|---|---|
+| 9 | **Code license** | MIT is provisional; EUPL-1.2 is the alternative, designed for public-sector software. | A decision by the maintainers. |
+| 10 | **Guide for contributing with AI** | Agreed as a later step: AGENTS.md / CLAUDE.md, a checkbox in the pull request template, an issue form "Report a dataset". | Write it. |
+| 11 | **Who verified a record** | `verified_by` should carry the GitHub handle of the person who checked it. | Agree on the handle to use. |
+| 12 | **Catalog v0.1 review** | Entries A, B and C were written before the census; the census showed where municipalities publish them. | Review the entries with what the census found. |
+
+## Closed
+
+| Date | Point | Outcome |
+|---|---|---|
+| 2026-12-16 | GitHub organisation | Created: `italian-open-data`. |
+| 2026-12-16 | Name | "Italian Open Data", for now. |
