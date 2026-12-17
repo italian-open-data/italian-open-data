@@ -22,7 +22,7 @@ and file fingerprints.
 <!-- iod:stats:start -->
 ## Latest figures
 
-*Updated automatically by the weekly run on 2026-12-17 · scoring method v0.2*
+*Updated automatically by the daily run on 2026-12-17 · scoring method v0.2*
 
 | | |
 |---|---:|

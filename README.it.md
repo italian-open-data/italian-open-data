@@ -22,7 +22,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 <!-- iod:stats:start -->
 ## Gli ultimi numeri
 
-*Aggiornati automaticamente dal giro settimanale del 2026-12-17 · metodo di punteggio v0.2*
+*Aggiornati automaticamente dal giro giornaliero del 2026-12-17 · metodo di punteggio v0.2*
 
 | | |
 |---|---:|
