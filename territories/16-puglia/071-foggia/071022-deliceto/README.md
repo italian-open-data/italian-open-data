@@ -6,9 +6,9 @@ ISTAT 071022 · Province of Foggia · Puglia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 58 | 90 % | 33.3 % | 30 / 30 |
+| 0 | 0 % | 70 % | 0 / 30 |
 
-Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 09:12 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 09:57 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,82 +16,157 @@ Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 09:12 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 40, high priority
-- Also publish it in a machine-readable format (CSV).
+**A01 · Budget forecast** — score 0, high priority
+- None of the links works: fix or replace them.
 - Publish the 2026 edition (due since 2026-05).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A05 · Grants, subsidies and economic benefits** — score 68.3, high priority
-- Also publish it in a machine-readable format (CSV).
+**A02 · Annual financial statement** — score 0, high priority
+- Make the site reachable by automated clients: the server refuses or drops their connections.
+
+**A03 · Payments data** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2026-Q3 edition (due since 2026-11).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A09 · Public works programme** — score 68.3, high priority
-- Also publish it in a machine-readable format (CSV).
+**A05 · Grants, subsidies and economic benefits** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2025 edition (due since 2026-03).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A03 · Payments data** — score 75, high priority
-- Also publish it in a machine-readable format (CSV).
+**A09 · Public works programme** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**B01 · Urban public transport timetables and stops** — score 0, high priority
+- Make the site reachable by automated clients: the server refuses or drops their connections.
+
+**B03 · Waste collection calendar and zones** — score 0, high priority
+- Make the site reachable by automated clients: the server refuses or drops their connections.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- None of the links works: fix or replace them.
+- Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- None of the links works: fix or replace them.
+- Publish the 2025 edition (due since 2026-07).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Make the site reachable by automated clients: the server refuses or drops their connections.
+
+**A10 · Town planning** — score 0, medium priority
+- None of the links works: fix or replace them.
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
 **A11 · Environmental information** — score 0, medium priority
 - Publish "Environmental information" as CSV.
 
-**A10 · Town planning** — score 61.5, medium priority
-- Also publish it in a machine-readable format (SHP or GEOJSON).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
+**B02 · Urban public transport real-time positions** — score 0, medium priority
+- Make the site reachable by automated clients: the server refuses or drops their connections.
 
-**A04 · Payment timeliness indicator** — score 75, medium priority
-- Also publish it in a machine-readable format (CSV).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
+**B04 · Municipal facilities (offices, sports facilities, libraries)** — score 0, medium priority
+- Make the site reachable by automated clients: the server refuses or drops their connections.
 
-**A06 · Staff headcount and cost** — score 75, medium priority
-- Also publish it in a machine-readable format (CSV).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
+**B05 · Parking, limited traffic zones and disabled parking spaces** — score 0, medium priority
+- Make the site reachable by automated clients: the server refuses or drops their connections.
 
-**A07 · Staff absence rates** — score 40, low priority
-- Also publish it in a machine-readable format (CSV).
+**B06 · Public defibrillators (AED)** — score 0, medium priority
+- Make the site reachable by automated clients: the server refuses or drops their connections.
+
+**A07 · Staff absence rates** — score 0, low priority
+- None of the links works: fix or replace them.
 - Publish the 2026-Q3 edition (due since 2026-12).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A12 · Integrated activity and organisation plan (PIAO)** — score 58.7, low priority
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- None of the links works: fix or replace them.
 - Publish the 2026 edition (due since 2026-05).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
+
+**B07 · Events and culture** — score 0, low priority
+- Make the site reachable by automated clients: the server refuses or drops their connections.
+
+**B08 · Public Wi-Fi hotspots** — score 0, low priority
+- Make the site reachable by automated clients: the server refuses or drops their connections.
+
+**B09 · Markets and fairs** — score 0, low priority
+- Make the site reachable by automated clients: the server refuses or drops their connections.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://comunedeliceto.traspare.com/transparency/download_upload/66> | broken_link | 2026-12-17 |
+| A03 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=139852> | broken_link | 2026-12-17 |
+| A03 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=142829> | broken_link | 2026-12-17 |
+| A03 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=146281> | broken_link | 2026-12-17 |
+| A04 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=139851> | broken_link | 2026-12-17 |
+| A04 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=142828> | broken_link | 2026-12-17 |
+| A04 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=146280> | broken_link | 2026-12-17 |
+| A05 | <https://comunedeliceto.traspare.com/transparency?area=244&reset=true> | broken_link | 2026-12-17 |
+| A06 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=103566> | broken_link | 2026-12-17 |
+| A06 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment&id=41929> | broken_link | 2026-12-17 |
+| A06 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment&id=41930> | broken_link | 2026-12-17 |
+| A06 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment&id=46659> | broken_link | 2026-12-17 |
+| A06 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=127299> | broken_link | 2026-12-17 |
+| A06 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment&id=63126> | broken_link | 2026-12-17 |
+| A06 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment&id=63127> | broken_link | 2026-12-17 |
+| A07 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=129685> | broken_link | 2026-12-17 |
+| A07 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=129686> | broken_link | 2026-12-17 |
+| A07 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=129687> | broken_link | 2026-12-17 |
+| A09 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=147969> | broken_link | 2026-12-17 |
+| A09 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=136927> | broken_link | 2026-12-17 |
+| A10 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=106054> | broken_link | 2026-12-17 |
+| A12 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=103566> | broken_link | 2026-12-17 |
+| A12 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment&id=41929> | broken_link | 2026-12-17 |
+| A12 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment&id=41930> | broken_link | 2026-12-17 |
+| A12 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=114598> | broken_link | 2026-12-17 |
+| A12 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment&id=51592> | broken_link | 2026-12-17 |
+| A12 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment&id=51593> | broken_link | 2026-12-17 |
+| A12 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document&id=127299> | broken_link | 2026-12-17 |
+| A12 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment&id=63126> | broken_link | 2026-12-17 |
+| A12 | <https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment&id=63127> | broken_link | 2026-12-17 |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2016 | 2026 | PDF-TEXT | 1 / 1 | 40 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2026-Q3 | 2026-Q3 | PDF-TEXT | 3 / 3 | 75 |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2026-Q3 | 2026-Q3 | PDF-TEXT | 3 / 3 | 75 |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 68.3 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2025 | 2025 | PDF-TEXT | 7 / 7 | 75 |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2025-Q2 | 2026-Q3 | PDF-TEXT | 3 / 3 | 40 |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2026 | 2026 | PDF-TEXT | 2 / 2 | 68.3 |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-TEXT | 1 / 1 | 61.5 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 1 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | unreadable | – | 2025 | – | – | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 7 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | unreadable | – | 2025 | – | – | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 2 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 1 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2025 | 2026 | PDF-TEXT | 9 / 9 | 58.7 |
-| B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
-| B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
-| B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
-| B04 | [Municipal facilities (offices, sports facilities, libraries)](datasets/B04-municipal-facilities-offices-sports-faci.yaml) | to verify | – | – | – | – | – |
-| B05 | [Parking, limited traffic zones and disabled parking spaces](datasets/B05-parking-limited-traffic-zones-and-disabl.yaml) | to verify | – | – | – | – | – |
-| B06 | [Public defibrillators (AED)](datasets/B06-public-defibrillators-aed.yaml) | to verify | – | – | – | – | – |
-| B07 | [Events and culture](datasets/B07-events-and-culture.yaml) | to verify | – | – | – | – | – |
-| B08 | [Public Wi-Fi hotspots](datasets/B08-public-wi-fi-hotspots.yaml) | to verify | – | – | – | – | – |
-| B09 | [Markets and fairs](datasets/B09-markets-and-fairs.yaml) | to verify | – | – | – | – | – |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | unreadable | – | – | – | – | 0 |
+| B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | unreadable | – | – | – | – | 0 |
+| B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | unreadable | – | 2026 | – | – | 0 |
+| B04 | [Municipal facilities (offices, sports facilities, libraries)](datasets/B04-municipal-facilities-offices-sports-faci.yaml) | unreadable | – | – | – | – | 0 |
+| B05 | [Parking, limited traffic zones and disabled parking spaces](datasets/B05-parking-limited-traffic-zones-and-disabl.yaml) | unreadable | – | – | – | – | 0 |
+| B06 | [Public defibrillators (AED)](datasets/B06-public-defibrillators-aed.yaml) | unreadable | – | – | – | – | 0 |
+| B07 | [Events and culture](datasets/B07-events-and-culture.yaml) | unreadable | – | – | – | – | 0 |
+| B08 | [Public Wi-Fi hotspots](datasets/B08-public-wi-fi-hotspots.yaml) | unreadable | – | – | – | – | 0 |
+| B09 | [Markets and fairs](datasets/B09-markets-and-fairs.yaml) | unreadable | – | – | – | – | 0 |
 | C01 | [Resident population](datasets/C01-resident-population.yaml) | to verify | – | 2025 | – | – | – |
 | C02 | [Harmonised budgets](datasets/C02-harmonised-budgets.yaml) | to verify | – | 2025 | – | – | – |
 | C03 | [Receipts and payments (SIOPE)](datasets/C03-receipts-and-payments-siope.yaml) | to verify | – | 2026-09 | – | – | – |
@@ -104,5 +179,5 @@ Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 09:12 UTC �
 
 ## Not researched yet
 
-20 datasets still have to be researched: A02, A08, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+9 datasets still have to be researched: C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

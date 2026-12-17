@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-17 08:50 UTC · 61 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-17 09:37 UTC · 61 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,11 +10,11 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 29 | 48 % |
+| Known transparency platform | 28 | 46 % |
 | Unknown platform: to study | 0 | 0 % |
 | No 'Amministrazione trasparente' link found | 0 | 0 % |
 | robots.txt forbids automated access | 21 | 34 % |
-| Website unreachable | 11 | 18 % |
+| Website unreachable | 12 | 20 % |
 
 ## Amministrazione trasparente: platforms
 
@@ -25,17 +25,17 @@ Which software each municipality uses for its website and its *Amministrazione t
 | APKAPPA Hypersic (`apkappa-hypersic`) | 4 | available |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 2 | available |
 | Siscom (`siscom`) | 2 | available |
+| *not recognised* | 1 | – |
 | DG eGov PA (`dg-egov`) | 1 | none |
-| Traspare (`traspare`) | 1 | available |
 
 ## Institutional websites: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
 | Halley Informatica (hosted website) (`halley`) | 27 | planned |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 15 | planned |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 14 | planned |
+| *not recognised* | 8 | – |
 | Municipium (Maggioli) (`municipium`) | 8 | planned |
-| *not recognised* | 7 | – |
 | Parsec 3.26 (WordPress, AGID theme) (`parsec326`) | 3 | planned |
 | WordPress (other theme) (`wordpress`) | 1 | none |
 
@@ -52,6 +52,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 071013 | Casalnuovo Monterotaro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 071016 | Castelluccio Valmaggiore | website unreachable | – | platform: parsec326 | website: HTTP 403 (platform recognised from DNS) |
 | 071021 | Chieuti | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
+| 071022 | Deliceto | website unreachable | – | server: awselb/2.0 | website: HTTP 403 |
 | 071025 | Ischitella | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 071026 | Isole Tremiti | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
 | 071027 | Lesina | robots blocked | [lesina.halleyegov.it](https://lesina.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
@@ -101,7 +102,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 071019 | Celle di San Vito | [www.comune.celledisanvito.fg.it](https://www.comune.celledisanvito.fg.it/) | wordpress-agid | parsec326 | available |
 | 071020 | Cerignola | [comune.cerignola.fg.it](https://comune.cerignola.fg.it/) | wordpress-agid | halley | planned |
 | 071021 | Chieuti | [www.comune.chieuti.fg.it](https://www.comune.chieuti.fg.it/) | halley | halley | planned |
-| 071022 | Deliceto | [comune.deliceto.fg.it](https://comune.deliceto.fg.it/) | wordpress-agid | traspare | available |
+| 071022 | Deliceto | [www.comune.deliceto.fg.it](https://www.comune.deliceto.fg.it/) | – | – | – |
 | 071023 | Faeto | [comune.faeto.fg.it](https://comune.faeto.fg.it/) | – | parsec326 | available |
 | 071024 | Foggia | [www.comune.foggia.it](https://www.comune.foggia.it/it/privacy) | municipium | apkappa-hypersic | available |
 | 071025 | Ischitella | [www.comune.ischitella.fg.it](https://www.comune.ischitella.fg.it/) | halley | halley | planned |

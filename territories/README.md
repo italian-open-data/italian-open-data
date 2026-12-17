@@ -2,7 +2,7 @@
 
 # Territories
 
-Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 09:12 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 09:57 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|
@@ -27,7 +27,7 @@ Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 09:12 UTC �
 | [Celle di San Vito](16-puglia/071-foggia/071019-celle-di-san-vito/) | Foggia | small | 36.6 | 54.5 % | 36.7 % | 38 / 38 |
 | [Cerignola](16-puglia/071-foggia/071020-cerignola/) | Foggia | medium | 11.6 | 15 % | 66.7 % | 6 / 6 |
 | [Chieuti](16-puglia/071-foggia/071021-chieuti/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Deliceto](16-puglia/071-foggia/071022-deliceto/) | Foggia | small | 58 | 90 % | 33.3 % | 30 / 30 |
+| [Deliceto](16-puglia/071-foggia/071022-deliceto/) | Foggia | small | 0 | 0 % | 70 % | 0 / 30 |
 | [Faeto](16-puglia/071-foggia/071023-faeto/) | Foggia | small | 44.8 | 63.6 % | 36.7 % | 30 / 30 |
 | [Foggia](16-puglia/071-foggia/071024-foggia/) | Foggia | large | 61.5 | 75 % | 66.7 % | 42 / 42 |
 | [Ischitella](16-puglia/071-foggia/071025-ischitella/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |

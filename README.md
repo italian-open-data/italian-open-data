@@ -27,11 +27,11 @@ and file fingerprints.
 | | |
 |---|---:|
 | Municipalities indexed | **61** |
-| Datasets researched | **1008** of 1830 (55.1 %) |
-| Published · Missing · Not applicable · Closed to robots | 204 · 76 · 2 · 726 |
-| Links checked | 907, working **94.3 %** |
+| Datasets researched | **1019** of 1830 (55.7 %) |
+| Published · Missing · Not applicable · Closed to robots | 204 · 76 · 2 · 737 |
+| Links checked | 907, working **91.6 %** |
 | Machine-readable files | **0.8 %** of working links (CSV, JSON, XML, GTFS…) |
-| Closed to robots | **38** of 61: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
+| Closed to robots | **39** of 61: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
 
 | Municipality | Publication index | Coverage index | Census |
 |---|---:|---:|---:|
@@ -56,7 +56,7 @@ and file fingerprints.
 | Celle di San Vito | 36.6 | 54.5 | 36.7 % |
 | Cerignola 🔒 | 11.6 | 15 | 66.7 % |
 | Chieuti 🔒 | 0 | 0 | 70 % |
-| Deliceto | 58 | 90 | 33.3 % |
+| Deliceto 🔒 | 0 | 0 | 70 % |
 | Faeto | 44.8 | 63.6 | 36.7 % |
 | Foggia | 61.5 | 75 | 66.7 % |
 | Ischitella 🔒 | 0 | 0 | 70 % |
@@ -101,7 +101,7 @@ and file fingerprints.
 
 In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings](https://italian-open-data.github.io/italian-open-data/rankings.html)**: category A only, same size, full research only.
 
-**Platform survey** (61 municipalities): platform recognised for 61, robots.txt forbids automated access for 21, website unreachable from the cloud for 11 → [details](survey/README.md)
+**Platform survey** (61 municipalities): platform recognised for 60, robots.txt forbids automated access for 21, website unreachable from the cloud for 12 → [details](survey/README.md)
 
 📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data.
 <!-- iod:stats:end -->

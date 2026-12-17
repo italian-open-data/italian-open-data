@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T08:52:39+00:00",
+  "updated_at": "2026-12-17T09:39:13+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8,7 +8,7 @@
       "name": "Accadia",
       "platform": "siscom",
       "transparency_url": "https://www.comune.accadia.fg.it/Menu?IDVoceMenu=282636",
-      "discovered_at": "2026-12-17T08:52:39+00:00",
+      "discovered_at": "2026-12-17T09:39:13+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -212,7 +212,7 @@
       "name": "Biccari",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.biccari.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T08:52:39+00:00",
+      "discovered_at": "2026-12-17T09:39:13+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -1841,7 +1841,7 @@
       "name": "Cagnano Varano",
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/cagnano-varano/amministrazione-trasparente",
-      "discovered_at": "2026-12-17T08:52:39+00:00",
+      "discovered_at": "2026-12-17T09:39:13+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -2356,7 +2356,7 @@
       "name": "Candela",
       "platform": "siscom",
       "transparency_url": "https://www.comune.candela.fg.it/Menu?IDVoceMenu=237091",
-      "discovered_at": "2026-12-17T08:52:39+00:00",
+      "discovered_at": "2026-12-17T09:39:13+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -5220,7 +5220,7 @@
       "name": "Carapelle",
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/carapelle/amministrazione-trasparente",
-      "discovered_at": "2026-12-17T08:53:29+00:00",
+      "discovered_at": "2026-12-17T09:40:02+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -5805,7 +5805,7 @@
       "name": "Casalvecchio di Puglia",
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/casalvecchiodipuglia/amministrazione-trasparente",
-      "discovered_at": "2026-12-17T08:53:42+00:00",
+      "discovered_at": "2026-12-17T09:40:13+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -6876,7 +6876,7 @@
       "name": "Castelluccio Dei Sauri",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.castellucciodeisauri.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T08:54:10+00:00",
+      "discovered_at": "2026-12-17T09:40:40+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -7814,7 +7814,7 @@
       "name": "Castelnuovo della Daunia",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.castelnuovodelladaunia.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T08:54:55+00:00",
+      "discovered_at": "2026-12-17T09:41:34+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -8882,7 +8882,7 @@
       "name": "Celenza Valfortore",
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/celenza-valfortore/amministrazione-trasparente",
-      "discovered_at": "2026-12-17T08:55:10+00:00",
+      "discovered_at": "2026-12-17T09:41:45+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -9479,7 +9479,7 @@
       "name": "Celle di San Vito",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.celledisanvito.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T08:56:03+00:00",
+      "discovered_at": "2026-12-17T09:42:37+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -11277,7 +11277,7 @@
       "name": "Faeto",
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/faeto/amministrazione-trasparente",
-      "discovered_at": "2026-12-17T08:57:13+00:00",
+      "discovered_at": "2026-12-17T09:42:49+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -11993,7 +11993,7 @@
       "name": "Foggia",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
-      "discovered_at": "2026-12-17T08:57:41+00:00",
+      "discovered_at": "2026-12-17T09:43:38+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -14451,7 +14451,7 @@
       "name": "Manfredonia",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
-      "discovered_at": "2026-12-17T08:58:06+00:00",
+      "discovered_at": "2026-12-17T09:43:58+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -17186,7 +17186,7 @@
       "name": "Monte Sant\u0027Angelo",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://montesantangelo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-17T08:58:12+00:00",
+      "discovered_at": "2026-12-17T09:44:49+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -19170,7 +19170,7 @@
       "name": "Motta Montecorvino",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.mottamontecorvino.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T08:58:19+00:00",
+      "discovered_at": "2026-12-17T09:44:50+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -20437,7 +20437,7 @@
       "name": "Orsara di Puglia",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.orsaradipuglia.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T09:01:31+00:00",
+      "discovered_at": "2026-12-17T09:47:17+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -21741,7 +21741,7 @@
       "name": "Pietramontecorvino",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.pietramontecorvino.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T09:01:39+00:00",
+      "discovered_at": "2026-12-17T09:48:01+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -22880,7 +22880,7 @@
       "name": "Stornara",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://stornara.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-17T09:01:42+00:00",
+      "discovered_at": "2026-12-17T09:48:07+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -23035,7 +23035,7 @@
       "name": "Troia",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativa.aspx",
-      "discovered_at": "2026-12-17T09:02:18+00:00",
+      "discovered_at": "2026-12-17T09:49:32+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -24677,7 +24677,7 @@
       "name": "Vico del Gargano",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativa.aspx",
-      "discovered_at": "2026-12-17T09:03:08+00:00",
+      "discovered_at": "2026-12-17T09:50:53+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -26424,7 +26424,7 @@
       "name": "Volturara Appula",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.volturaraappula.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T09:04:43+00:00",
+      "discovered_at": "2026-12-17T09:55:11+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -26914,7 +26914,7 @@
       "name": "Ordona",
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/ordona/amministrazione-trasparente",
-      "discovered_at": "2026-12-17T09:05:38+00:00",
+      "discovered_at": "2026-12-17T09:55:50+00:00",
       "datasets": [
         {
           "dataset": "A01",

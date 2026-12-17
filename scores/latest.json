@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-17T09:13:11+00:00",
+  "generated_at": "2026-12-17T09:57:29+00:00",
   "reference_date": "2026-12-17",
-  "links_checked_at": "2026-12-17T09:12:11+00:00",
+  "links_checked_at": "2026-12-17T09:57:29+00:00",
   "municipalities": [
     {
       "istat_code": "071001",
@@ -658,7 +658,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:50:43+00:00"
+        "surveyed_at": "2026-12-17T09:37:56+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -1295,7 +1295,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: HTTP 403 (platform recognised from DNS)",
-        "surveyed_at": "2026-12-17T08:50:43+00:00"
+        "surveyed_at": "2026-12-17T09:37:56+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -1932,7 +1932,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:50:43+00:00"
+        "surveyed_at": "2026-12-17T09:37:56+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -2569,7 +2569,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:50:44+00:00"
+        "surveyed_at": "2026-12-17T09:37:56+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -4083,7 +4083,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-17T08:50:45+00:00"
+        "surveyed_at": "2026-12-17T09:37:57+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -7347,7 +7347,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:50:49+00:00"
+        "surveyed_at": "2026-12-17T09:38:03+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -7984,7 +7984,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:50:51+00:00"
+        "surveyed_at": "2026-12-17T09:38:04+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -8621,7 +8621,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:50:52+00:00"
+        "surveyed_at": "2026-12-17T09:38:05+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -10886,7 +10886,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: HTTP 403 (platform recognised from DNS)",
-        "surveyed_at": "2026-12-17T08:50:55+00:00"
+        "surveyed_at": "2026-12-17T09:38:06+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -13896,7 +13896,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-17T08:51:00+00:00"
+        "surveyed_at": "2026-12-17T09:38:10+00:00"
       },
       "links_total": 6,
       "links_working": 6,
@@ -14582,7 +14582,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-17T08:51:05+00:00"
+        "surveyed_at": "2026-12-17T09:38:12+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -15201,22 +15201,28 @@
       "region": "Puglia",
       "size_class": "small",
       "directory": "territories/16-puglia/071-foggia/071022-deliceto",
-      "publication_index": 58,
-      "coverage_index": 90,
-      "census_progress": 33.3,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 70,
       "categories": {
-        "A": 58,
-        "B": null,
+        "A": 0,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 9,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 20,
-      "unreadable": 0,
+      "to_verify": 9,
+      "unreadable": 11,
+      "access": {
+        "scope": "website",
+        "reason": "unreachable",
+        "problem": "website: HTTP 403",
+        "surveyed_at": "2026-12-17T09:38:13+00:00"
+      },
       "links_total": 30,
-      "links_working": 30,
+      "links_working": 0,
       "datasets": [
         {
           "id": "A01",
@@ -15228,13 +15234,13 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 40,
+          "score": 0,
           "availability": {
-            "points": 30,
+            "points": 0,
             "max": 30
           },
           "format": {
-            "points": 8,
+            "points": 0,
             "max": 25
           },
           "timeliness": {
@@ -15250,18 +15256,22 @@
             "max": 10
           },
           "latest_listed_period": "2016",
-          "latest_available_period": "2016",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "best_format": "PDF-TEXT",
-          "format_class": "document",
+          "format_class": "none",
           "links_total": 1,
-          "links_working": 1,
-          "available_anywhere": true,
+          "links_working": 0,
+          "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://comunedeliceto.traspare.com/transparency/download_upload/66",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            }
+          ],
           "actions": [
-            "Also publish it in a machine-readable format (CSV).",
+            "None of the links works: fix or replace them.",
             "Publish the 2026 edition (due since 2026-05).",
             "Declare an explicit open license (e.g. CC BY 4.0).",
             "Describe the content and the date of the last update on the landing page."
@@ -15275,8 +15285,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -15284,7 +15295,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A03",
@@ -15296,21 +15309,21 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 75,
+          "score": 0,
           "availability": {
-            "points": 30,
+            "points": 0,
             "max": 30
           },
           "format": {
-            "points": 8,
+            "points": 0,
             "max": 25
           },
           "timeliness": {
-            "points": 25,
+            "points": 0,
             "max": 25
           },
           "completeness": {
-            "points": 10,
+            "points": 0,
             "max": 10
           },
           "license": {
@@ -15318,18 +15331,33 @@
             "max": 10
           },
           "latest_listed_period": "2026-Q3",
-          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "best_format": "PDF-TEXT",
-          "format_class": "document",
+          "format_class": "none",
           "links_total": 3,
-          "links_working": 3,
-          "available_anywhere": true,
+          "links_working": 0,
+          "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/A03-payments-data.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=139852",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=142829",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=146281",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            }
+          ],
           "actions": [
-            "Also publish it in a machine-readable format (CSV).",
+            "None of the links works: fix or replace them.",
+            "Publish the 2026-Q3 edition (due since 2026-11).",
             "Declare an explicit open license (e.g. CC BY 4.0).",
             "Describe the content and the date of the last update on the landing page."
           ]
@@ -15344,21 +15372,21 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 75,
+          "score": 0,
           "availability": {
-            "points": 30,
+            "points": 0,
             "max": 30
           },
           "format": {
-            "points": 8,
+            "points": 0,
             "max": 25
           },
           "timeliness": {
-            "points": 25,
+            "points": 0,
             "max": 25
           },
           "completeness": {
-            "points": 10,
+            "points": 0,
             "max": 10
           },
           "license": {
@@ -15366,18 +15394,33 @@
             "max": 10
           },
           "latest_listed_period": "2026-Q3",
-          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "best_format": "PDF-TEXT",
-          "format_class": "document",
+          "format_class": "none",
           "links_total": 3,
-          "links_working": 3,
-          "available_anywhere": true,
+          "links_working": 0,
+          "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=139851",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=142828",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=146280",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            }
+          ],
           "actions": [
-            "Also publish it in a machine-readable format (CSV).",
+            "None of the links works: fix or replace them.",
+            "Publish the 2026-Q3 edition (due since 2026-11).",
             "Declare an explicit open license (e.g. CC BY 4.0).",
             "Describe the content and the date of the last update on the landing page."
           ]
@@ -15392,21 +15435,21 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 68.3,
+          "score": 0,
           "availability": {
-            "points": 30,
+            "points": 0,
             "max": 30
           },
           "format": {
-            "points": 8,
+            "points": 0,
             "max": 25
           },
           "timeliness": {
-            "points": 25,
+            "points": 0,
             "max": 25
           },
           "completeness": {
-            "points": 3.3,
+            "points": 0,
             "max": 10
           },
           "license": {
@@ -15414,18 +15457,23 @@
             "max": 10
           },
           "latest_listed_period": "2026",
-          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "best_format": "HTML",
-          "format_class": "document",
+          "format_class": "none",
           "links_total": 1,
-          "links_working": 1,
-          "available_anywhere": true,
+          "links_working": 0,
+          "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://comunedeliceto.traspare.com/transparency?area=244\u0026reset=true",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            }
+          ],
           "actions": [
-            "Also publish it in a machine-readable format (CSV).",
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
             "Declare an explicit open license (e.g. CC BY 4.0).",
             "Describe the content and the date of the last update on the landing page."
           ]
@@ -15440,21 +15488,21 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 75,
+          "score": 0,
           "availability": {
-            "points": 30,
+            "points": 0,
             "max": 30
           },
           "format": {
-            "points": 8,
+            "points": 0,
             "max": 25
           },
           "timeliness": {
-            "points": 25,
+            "points": 0,
             "max": 25
           },
           "completeness": {
-            "points": 10,
+            "points": 0,
             "max": 10
           },
           "license": {
@@ -15462,18 +15510,53 @@
             "max": 10
           },
           "latest_listed_period": "2025",
-          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "best_format": "PDF-TEXT",
-          "format_class": "document",
+          "format_class": "none",
           "links_total": 7,
-          "links_working": 7,
-          "available_anywhere": true,
+          "links_working": 0,
+          "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=103566",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment\u0026id=41929",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment\u0026id=41930",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment\u0026id=46659",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=127299",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment\u0026id=63126",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment\u0026id=63127",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            }
+          ],
           "actions": [
-            "Also publish it in a machine-readable format (CSV).",
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-07).",
             "Declare an explicit open license (e.g. CC BY 4.0).",
             "Describe the content and the date of the last update on the landing page."
           ]
@@ -15488,13 +15571,13 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 40,
+          "score": 0,
           "availability": {
-            "points": 30,
+            "points": 0,
             "max": 30
           },
           "format": {
-            "points": 8,
+            "points": 0,
             "max": 25
           },
           "timeliness": {
@@ -15510,18 +15593,32 @@
             "max": 10
           },
           "latest_listed_period": "2025-Q2",
-          "latest_available_period": "2025-Q2",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "best_format": "PDF-TEXT",
-          "format_class": "document",
+          "format_class": "none",
           "links_total": 3,
-          "links_working": 3,
-          "available_anywhere": true,
+          "links_working": 0,
+          "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=129685",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=129686",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=129687",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            }
+          ],
           "actions": [
-            "Also publish it in a machine-readable format (CSV).",
+            "None of the links works: fix or replace them.",
             "Publish the 2026-Q3 edition (due since 2026-12).",
             "Declare an explicit open license (e.g. CC BY 4.0).",
             "Describe the content and the date of the last update on the landing page."
@@ -15535,8 +15632,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -15544,7 +15642,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A09",
@@ -15556,21 +15656,21 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 68.3,
+          "score": 0,
           "availability": {
-            "points": 30,
+            "points": 0,
             "max": 30
           },
           "format": {
-            "points": 8,
+            "points": 0,
             "max": 25
           },
           "timeliness": {
-            "points": 25,
+            "points": 0,
             "max": 25
           },
           "completeness": {
-            "points": 3.3,
+            "points": 0,
             "max": 10
           },
           "license": {
@@ -15578,18 +15678,28 @@
             "max": 10
           },
           "latest_listed_period": "2026",
-          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "best_format": "PDF-TEXT",
-          "format_class": "document",
+          "format_class": "none",
           "links_total": 2,
-          "links_working": 2,
-          "available_anywhere": true,
+          "links_working": 0,
+          "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=147969",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=136927",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            }
+          ],
           "actions": [
-            "Also publish it in a machine-readable format (CSV).",
+            "None of the links works: fix or replace them.",
+            "Publish the 2026 edition (due since 2026-05).",
             "Declare an explicit open license (e.g. CC BY 4.0).",
             "Describe the content and the date of the last update on the landing page."
           ]
@@ -15604,13 +15714,13 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 61.5,
+          "score": 0,
           "availability": {
-            "points": 30,
+            "points": 0,
             "max": 30
           },
           "format": {
-            "points": 8,
+            "points": 0,
             "max": 25
           },
           "license": {
@@ -15618,16 +15728,20 @@
             "max": 10
           },
           "latest_listed_period": "current",
-          "latest_available_period": "current",
-          "best_format": "PDF-TEXT",
-          "format_class": "document",
+          "format_class": "none",
           "links_total": 1,
-          "links_working": 1,
-          "available_anywhere": true,
+          "links_working": 0,
+          "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/A10-town-planning.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=106054",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            }
+          ],
           "actions": [
-            "Also publish it in a machine-readable format (SHP or GEOJSON).",
+            "None of the links works: fix or replace them.",
             "Declare an explicit open license (e.g. CC BY 4.0).",
             "Describe the content and the date of the last update on the landing page."
           ]
@@ -15662,21 +15776,21 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 58.7,
+          "score": 0,
           "availability": {
-            "points": 30,
+            "points": 0,
             "max": 30
           },
           "format": {
-            "points": 8,
+            "points": 0,
             "max": 25
           },
           "timeliness": {
-            "points": 12,
+            "points": 0,
             "max": 25
           },
           "completeness": {
-            "points": 6.7,
+            "points": 0,
             "max": 10
           },
           "license": {
@@ -15684,17 +15798,62 @@
             "max": 10
           },
           "latest_listed_period": "2025",
-          "latest_available_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "best_format": "PDF-TEXT",
-          "format_class": "document",
+          "format_class": "none",
           "links_total": 9,
-          "links_working": 9,
-          "available_anywhere": true,
+          "links_working": 0,
+          "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=103566",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment\u0026id=41929",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment\u0026id=41930",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=114598",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment\u0026id=51592",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment\u0026id=51593",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document\u0026id=127299",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment\u0026id=63126",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            },
+            {
+              "url": "https://comunedeliceto.traspare.com/fs_public_action?do=download_document_attachment\u0026id=63127",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-17T09:57:29+00:00"
+            }
+          ],
           "actions": [
+            "None of the links works: fix or replace them.",
             "Publish the 2026 edition (due since 2026-05).",
             "Declare an explicit open license (e.g. CC BY 4.0).",
             "Describe the content and the date of the last update on the landing page."
@@ -15708,14 +15867,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B02",
@@ -15725,14 +15887,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B03",
@@ -15742,8 +15907,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -15751,7 +15917,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B04",
@@ -15761,14 +15929,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B05",
@@ -15778,14 +15949,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B06",
@@ -15795,14 +15969,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B07",
@@ -15812,14 +15989,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B08",
@@ -15829,14 +16009,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B09",
@@ -15846,14 +16029,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/071-foggia/071022-deliceto/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "C01",
@@ -17795,7 +17981,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:51:11+00:00"
+        "surveyed_at": "2026-12-17T09:38:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -18432,7 +18618,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-17T08:51:12+00:00"
+        "surveyed_at": "2026-12-17T09:38:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -19069,7 +19255,7 @@
         "scope": "transparency",
         "reason": "robots_txt",
         "problem": "transparency page: robots.txt forbids automated access",
-        "surveyed_at": "2026-12-17T08:51:13+00:00"
+        "surveyed_at": "2026-12-17T09:38:17+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -19679,7 +19865,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:51:22+00:00"
+        "surveyed_at": "2026-12-17T09:38:21+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -21190,7 +21376,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-17T08:51:23+00:00"
+        "surveyed_at": "2026-12-17T09:38:23+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -21827,7 +22013,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-17T08:51:25+00:00"
+        "surveyed_at": "2026-12-17T09:38:25+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -25071,7 +25257,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-17T08:51:38+00:00"
+        "surveyed_at": "2026-12-17T09:38:31+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -25708,7 +25894,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:51:38+00:00"
+        "surveyed_at": "2026-12-17T09:38:33+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -26345,7 +26531,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:51:39+00:00"
+        "surveyed_at": "2026-12-17T09:38:34+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -27814,7 +28000,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:51:43+00:00"
+        "surveyed_at": "2026-12-17T09:38:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -28451,7 +28637,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-17T08:51:44+00:00"
+        "surveyed_at": "2026-12-17T09:38:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -29088,7 +29274,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-17T08:51:44+00:00"
+        "surveyed_at": "2026-12-17T09:38:36+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -29698,7 +29884,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:51:45+00:00"
+        "surveyed_at": "2026-12-17T09:38:39+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -30335,7 +30521,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:51:47+00:00"
+        "surveyed_at": "2026-12-17T09:38:40+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -30972,7 +31158,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-17T08:51:48+00:00"
+        "surveyed_at": "2026-12-17T09:38:40+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -31582,7 +31768,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:51:57+00:00"
+        "surveyed_at": "2026-12-17T09:38:40+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -32219,7 +32405,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: HTTP 403 (platform recognised from DNS)",
-        "surveyed_at": "2026-12-17T08:51:58+00:00"
+        "surveyed_at": "2026-12-17T09:38:42+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -32856,7 +33042,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:51:59+00:00"
+        "surveyed_at": "2026-12-17T09:38:43+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -33493,7 +33679,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-17T08:52:01+00:00"
+        "surveyed_at": "2026-12-17T09:38:43+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -34130,7 +34316,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:52:03+00:00"
+        "surveyed_at": "2026-12-17T09:38:45+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -34767,7 +34953,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:52:04+00:00"
+        "surveyed_at": "2026-12-17T09:38:47+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -35404,7 +35590,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-17T08:52:05+00:00"
+        "surveyed_at": "2026-12-17T09:38:50+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -36898,7 +37084,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-17T08:52:08+00:00"
+        "surveyed_at": "2026-12-17T09:38:52+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -37508,7 +37694,7 @@
         "scope": "transparency",
         "reason": "robots_txt",
         "problem": "transparency page: robots.txt forbids automated access",
-        "surveyed_at": "2026-12-17T08:52:19+00:00"
+        "surveyed_at": "2026-12-17T09:38:53+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -39838,7 +40024,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:52:23+00:00"
+        "surveyed_at": "2026-12-17T09:38:59+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -41200,7 +41386,7 @@
         "scope": "website",
         "reason": "robots_txt",
         "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
-        "surveyed_at": "2026-12-17T08:52:24+00:00"
+        "surveyed_at": "2026-12-17T09:38:59+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -42611,7 +42797,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-17T08:52:27+00:00"
+        "surveyed_at": "2026-12-17T09:39:00+00:00"
       },
       "links_total": 0,
       "links_working": 0,

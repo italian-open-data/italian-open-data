@@ -27,11 +27,11 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | | |
 |---|---:|
 | Comuni indicizzati | **61** |
-| Dataset censiti | **1008** su 1830 (55,1 %) |
-| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 204 · 76 · 2 · 726 |
-| Link controllati | 907, funzionanti **94,3 %** |
+| Dataset censiti | **1019** su 1830 (55,7 %) |
+| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 204 · 76 · 2 · 737 |
+| Link controllati | 907, funzionanti **91,6 %** |
 | File leggibili da una macchina | **0,8 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
-| Chiusi ai robot | **38** su 61: il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0 |
+| Chiusi ai robot | **39** su 61: il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0 |
 
 | Comune | Indice di pubblicazione | Indice di copertura | Censimento |
 |---|---:|---:|---:|
@@ -56,7 +56,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Celle di San Vito | 36,6 | 54,5 | 36,7 % |
 | Cerignola 🔒 | 11,6 | 15 | 66,7 % |
 | Chieuti 🔒 | 0 | 0 | 70 % |
-| Deliceto | 58 | 90 | 33,3 % |
+| Deliceto 🔒 | 0 | 0 | 70 % |
 | Faeto | 44,8 | 63,6 | 36,7 % |
 | Foggia | 61,5 | 75 | 66,7 % |
 | Ischitella 🔒 | 0 | 0 | 70 % |
@@ -101,7 +101,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 
 In ordine alfabetico: comuni di dimensione diversa, e censiti in misura diversa, non sono confrontabili. 🏆 **[Classifiche](https://italian-open-data.github.io/italian-open-data/it/rankings.html)**: solo categoria A, stessa dimensione, solo comuni censiti per intero.
 
-**Censimento delle piattaforme** (61 comuni): piattaforma riconosciuta per 61, il robots.txt vieta l'accesso automatico per 21, sito irraggiungibile dal cloud per 11 → [dettagli](survey/README.md)
+**Censimento delle piattaforme** (61 comuni): piattaforma riconosciuta per 60, il robots.txt vieta l'accesso automatico per 21, sito irraggiungibile dal cloud per 12 → [dettagli](survey/README.md)
 
 📊 **[Apri la pagina delle statistiche](https://italian-open-data.github.io/italian-open-data/it/)**: grafici, storico e tutti i dati in formato aperto.
 <!-- iod:stats:end -->
