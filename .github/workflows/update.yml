@@ -1,0 +1,204 @@
+# The update, always on. It starts every 2 hours and reads only what is due:
+#
+#   never read          first (a province just added)
+#   read and fine       again when it gets old: survey and discover every 30 days, links every 7 days
+#                       (each item a little earlier or later, so that work spreads over the days)
+#   failed              again after a wait that depends on the reason: 1 hour for a server that did not answer,
+#                       doubling at every new failure; 6 hours for an anti-bot page or an access denied;
+#                       1 day for an address not found. robots.txt is read again only when the item gets old.
+#
+#   survey    the platform of each municipality, and whether a program may read the site
+#   discover  new editions in "Amministrazione trasparente", for municipalities on a platform with an adapter
+#   apply     the findings into records; records reviewed by a person are never rewritten, and a reading that
+#             finds less than an earlier one is held (both listed in one issue, "Records to review")
+#   run       the links due; then score, report and the site
+#
+# Each step has a time budget: it starts nothing new once it is spent and saves what it did. A run that stops on
+# its budget leaves work for the next one, which GitHub keeps waiting (concurrency below) and starts as soon as
+# this one ends. A run that finds nothing due ends in a couple of minutes and commits nothing. So the index is
+# always being read while there is work, and rests when there is none.
+#
+# Why each item is not up to date (and who must act) is on the site: reasons.html.
+#
+# To add provinces: Actions → Update → Run workflow, with their ISTAT codes in "province" ("073 074 075").
+#
+# One-time setup in the repository settings: Settings → Pages → Source: "GitHub Actions".
+name: Update
+
+on:
+  schedule:
+    - cron: "17 */2 * * *" # every 2 hours at minute 17, off the busy :00 minute
+  workflow_dispatch:
+    inputs:
+      province:
+        description: "Add provinces to the index: their 3-digit ISTAT codes, separated by spaces or commas (e.g. 072 for Bari; 073 074 075). Leave empty for a normal run."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+
+# Never two runs writing at the same time. GitHub keeps at most one run waiting: the next one starts as soon as this
+# one ends, and the others scheduled meanwhile are dropped (they would read the same things).
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    # Budgets below: 45 + 120 + 120 minutes, plus build, apply, score and the site; one item read when a budget
+    # runs out can still take a few minutes.
+    timeout-minutes: 330
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v7
+
+      # The AOT binary is rebuilt only when the source code changes.
+      - name: Restore the iod binary
+        id: binary
+        uses: actions/cache@v6
+        with:
+          path: out/iod
+          key: iod-${{ runner.os }}-${{ hashFiles('src/**', 'global.json', 'Directory.Build.props') }}
+
+      - if: steps.binary.outputs.cache-hit != 'true'
+        uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: global.json
+
+      - if: steps.binary.outputs.cache-hit != 'true'
+        name: Build the iod binary (Native AOT)
+        run: dotnet publish src/ItalianOpenData.Cli -c Release -r linux-x64 -o out
+
+      # Provinces to add are surveyed whole; their municipalities, never read, then come first in every other step.
+      - name: Survey the platforms
+        env:
+          PROVINCE: ${{ inputs.province }}
+        run: |
+          codes=$(echo "$PROVINCE" | tr ',;' '  ')
+          if [ -n "${codes// /}" ]; then
+            for code in $codes; do
+              if ! [[ "$code" =~ ^[0-9]{3}$ ]]; then
+                echo "::error::'$code' is not a 3-digit ISTAT province code"
+                exit 1
+              fi
+            done
+            for code in $codes; do
+              ./out/iod survey --province "$code" | tee -a work.log
+            done
+          else
+            ./out/iod survey --max-age 30 --budget 45 | tee -a work.log
+          fi
+
+      - name: Discover the publications
+        run: ./out/iod discover --max-age 30 --budget 120 | tee -a work.log
+
+      - name: Apply the findings
+        run: |
+          ./out/iod apply | tee apply.log
+          grep -E '^apply: (held|newer edition)' apply.log > to-review.txt || true
+
+      - name: Validate, check, score, report and build the site
+        run: ./out/iod run --max-age 7 --budget 120 | tee -a work.log
+
+      - name: Commit the results
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add survey discoveries territories observations state scores README.md README.it.md
+          if grep -q '^iod: work left for the next run' work.log; then
+            echo "Work left: the next run continues it." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Nothing left to do until something is due again." >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if git diff --cached --quiet; then
+            echo "Nothing changed." | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "Update $(date -u '+%F %H:%M') UTC"
+          git pull --rebase
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # One issue, kept up to date, rather than one a run: the same held record is found again at every run
+      # until a person looks at it. The issue is edited only when the list changes.
+      - name: List the records a person should look at
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Records to review"
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number,title \
+            --jq "map(select(.title == \"$title\")) | .[0].number // empty")
+          if [ ! -s to-review.txt ]; then
+            if [ -n "$number" ]; then
+              gh issue close "$number" --repo "$GITHUB_REPOSITORY" --comment "Nothing left to review after the update of $(date -u +%F)."
+            fi
+            exit 0
+          fi
+          if [ -n "$number" ] && gh issue view "$number" --repo "$GITHUB_REPOSITORY" --json body --jq .body \
+              | tr -d '\r' | awk '/^```/{n++; next} n==1' | diff -q - to-review.txt > /dev/null; then
+            echo "The list of records to review did not change."
+            exit 0
+          fi
+          {
+            echo "The update left these records as they were. Look at each and update it by hand:"
+            echo
+            echo "- **held**: the new reading found less than the record lists (a page that failed for a moment, or a section that moved);"
+            echo "- **newer edition**: a record reviewed by a person, for which a newer period is now published."
+            echo
+            echo '```'
+            cat to-review.txt
+            echo '```'
+            echo
+            echo "Updated $(date -u +%F) by $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          } > body.md
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --repo "$GITHUB_REPOSITORY" --body-file body.md
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body-file body.md
+          fi
+
+      - if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  # The site is published only when something changed (or on a manual start, to publish it anew).
+  deploy:
+    needs: update
+    if: needs.update.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
+
+  report-failure:
+    needs: update
+    if: failure()
+    runs-on: ubuntu-latest
+    steps:
+      # One open issue for failures, with a comment per failed run: with a run every 2 hours, an issue per run
+      # would bury the first one.
+      - name: Open or update an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Update failed"
+          link="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number,title \
+            --jq "map(select(.title == \"$title\")) | .[0].number // empty")
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --repo "$GITHUB_REPOSITORY" --body "Failed again on $(date -u '+%F %H:%M') UTC: $link"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "The update failed on $(date -u '+%F %H:%M') UTC: $link"
+          fi

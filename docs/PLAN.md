@@ -89,7 +89,7 @@ italian-open-data/
 ├── scores/latest.json · scores/history.csv        GENERATED
 ├── src/ItalianOpenData.Cli/                       the `iod` tool (C#, Native AOT)
 ├── tests/ItalianOpenData.Tests/
-└── .github/workflows/ci.yml · daily.yml · site.yml
+└── .github/workflows/ci.yml · update.yml · site.yml
 ```
 
 Folder names carry the ISTAT codes (`16-puglia/071-foggia/071020-cerignola`), so they stay
@@ -256,7 +256,7 @@ changes: the workflow caches the binary.
 
 | Workflow | When | What |
 |---|---|---|
-| `daily.yml` | every night at 01:43 UTC + manual start (with "province": add a province, surveyed whole) | a share of the index, the part refreshed longest ago: `iod survey --max-age 30 --budget 20`, `iod discover --max-age 30 --budget 90`, `iod apply`, `iod run --max-age 7 --budget 120` → commit → publish the site; keeps one issue, *Records to review*, with the records held or with a newer edition; opens an issue if it fails |
+| `update.yml` | every 2 hours at minute 17 + manual start (with "province": add provinces, surveyed whole) | only what is due (never read first; then what got old; failures after a wait by reason): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod run --max-age 7 --budget 120` → commit and publish the site only when something changed; a run that stops on its budget leaves the rest to the next, which GitHub keeps waiting; keeps one issue, *Records to review*, with the records held or with a newer edition; keeps one issue, *Update failed*, with a comment per failed run |
 | `ci.yml` | every push and pull request | tests, AOT build, `iod validate` |
 | `site.yml` | every push to `main` that changes code or data + manual start | `iod site` → publish the site, from the data already in the repository (no request to municipal websites) |
 

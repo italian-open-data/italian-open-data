@@ -86,6 +86,10 @@ public static partial class L
     {
         "robots_txt" => T("robots.txt forbids it", "lo vieta il robots.txt"),
         "anti_bot" => T("anti-bot page", "pagina anti-bot"),
+        "refused" => T("access denied", "accesso negato"),
+        "not_found" => T("address not found", "indirizzo inesistente"),
+        "server_error" => T("server error", "errore del server"),
+        "rate_limited" => T("too many requests", "troppe richieste"),
         _ => T("does not answer robots", "non risponde ai robot"),
     };
 

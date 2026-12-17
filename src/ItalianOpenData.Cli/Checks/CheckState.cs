@@ -34,6 +34,17 @@ public enum Outcome
 public static class OutcomeExtensions
 {
     public static bool IsWorking(this Outcome outcome) => outcome is Outcome.Ok or Outcome.NotModified;
+
+    /// <summary>Why a link failed, in the reasons shared with the survey and the discovery.</summary>
+    public static Reason ReasonOf(this Outcome outcome, int? httpStatus) => outcome switch
+    {
+        Outcome.Ok or Outcome.NotModified or Outcome.TooLarge => Reason.Ok, // too large is our limit, not the site's fault
+        Outcome.BlockedByRobots => Reason.RobotsTxt,
+        Outcome.BrokenLink => Reasons.OfRequest(httpStatus, null),
+        Outcome.ServerError => Reason.ServerError,
+        Outcome.Corrupted => Reason.Unreadable,
+        _ => Reason.Unreachable,
+    };
 }
 
 /// <summary>What we know about one URL after its last check.</summary>
@@ -71,6 +82,20 @@ public sealed class UrlState
 
     /// <summary>When the URL started failing; null while it works.</summary>
     public DateTimeOffset? FailingSince { get; set; }
+
+    /// <summary>Why the last check failed (snake_case <see cref="Util.Reason"/>), "ok" when it did not.</summary>
+    public string? Reason { get; set; }
+
+    /// <summary>Checks in a row that failed: the wait before the next one grows with it.</summary>
+    public int Failures { get; set; }
+
+    /// <summary>The last check as an attempt of the rotation.</summary>
+    public Attempt Attempt()
+    {
+        var reason = Reason is not null ? Reasons.Parse(Reason)
+            : Enum.TryParse<Outcome>(Checker.ToPascal(Outcome), out var outcome) ? outcome.ReasonOf(HttpStatus) : Util.Reason.Ok;
+        return new Attempt(LastCheckedAt, reason, Failures);
+    }
 
     public string? Detail { get; set; }
 }

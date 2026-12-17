@@ -15,6 +15,7 @@ public static class SiteLayout
         ("survey.html", L.T("Platform survey", "Piattaforme")),
         ("discoveries.html", L.T("Discoveries", "Scoperte")),
         ("links.html", L.T("Broken links", "Link rotti")),
+        ("reasons.html", L.T("Why not updated", "Perché non si aggiorna")),
     ];
 
     private const string Css = """

@@ -30,6 +30,9 @@ public static class DiscoveryWriter
         var byCode = previous.Municipalities.ToDictionary(m => m.IstatCode, StringComparer.Ordinal);
         foreach (var result in results)
         {
+            var reason = MunicipalityDiscovery.ReasonOf(result.Problem);
+            result.Reason = Reasons.ToText(reason);
+            result.Failures = Reasons.IsFailure(reason) ? (byCode.GetValueOrDefault(result.IstatCode)?.Failures ?? 0) + 1 : 0;
             byCode[result.IstatCode] = result;
         }
 

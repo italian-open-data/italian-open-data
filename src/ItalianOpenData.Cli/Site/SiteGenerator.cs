@@ -73,6 +73,7 @@ public static class SiteGenerator
             Save(folder + "survey.html", SitePages.Survey(input));
             Save(folder + "discoveries.html", SitePages.Discoveries(input, input.Repository?.Catalog));
             Save(folder + "links.html", SitePages.Links(input));
+            Save(folder + "reasons.html", ReasonsPage.Page(input));
         }
 
         L.Set("en");

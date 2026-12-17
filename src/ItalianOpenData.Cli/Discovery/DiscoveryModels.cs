@@ -88,7 +88,26 @@ public sealed class MunicipalityDiscovery
     /// <summary>What stopped the whole municipality, if anything.</summary>
     public string? Problem { get; set; }
 
+    /// <summary>Why the discovery stopped (snake_case <see cref="Util.Reason"/>), "ok" when it did not.</summary>
+    public string? Reason { get; set; }
+
+    /// <summary>Discoveries in a row that stopped: the wait before the next one grows with it.</summary>
+    public int Failures { get; set; }
+
     public List<DatasetDiscovery> Datasets { get; set; } = [];
+
+    /// <summary>The reason of a discovery, from its problem (also for discoveries written before reasons existed).</summary>
+    public static Util.Reason ReasonOf(string? problem) => problem switch
+    {
+        null => Util.Reason.Ok,
+        _ when problem.StartsWith("no adapter", StringComparison.Ordinal) => Util.Reason.NoAdapter,
+        _ when problem.Contains("no transparency address", StringComparison.Ordinal) => Util.Reason.NoTransparencyLink,
+        _ when problem.Contains("none of the sections", StringComparison.Ordinal) => Util.Reason.Incomplete,
+        _ => Util.Reasons.OfRequest(null, problem),
+    };
+
+    /// <summary>The discovery as the last attempt of the rotation.</summary>
+    public Util.Attempt Attempt() => new(DiscoveredAt, Reason is null ? ReasonOf(Problem) : Util.Reasons.Parse(Reason), Failures);
 }
 
 /// <summary>How far the discovery got for one dataset.</summary>

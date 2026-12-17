@@ -126,6 +126,8 @@ public static class Scorer
             {
                 "robots_txt" => "Allow automated clients in robots.txt: data that a program cannot read cannot be reused.",
                 "anti_bot" => "Serve the pages to automated clients too, without an anti-bot challenge.",
+                "refused" => "Let automated clients in: the server refuses them (HTTP 401 or 403).",
+                "not_found" => "Fix the address of the site or of its transparency section: it leads nowhere.",
                 _ => "Make the site reachable by automated clients: the server refuses or drops their connections.",
             });
             return score;

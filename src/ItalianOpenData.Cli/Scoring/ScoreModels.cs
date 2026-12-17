@@ -7,7 +7,7 @@ public sealed class ScoresFile
 
     public required string CatalogVersion { get; init; }
 
-    public required DateTimeOffset GeneratedAt { get; init; }
+    public required DateTimeOffset GeneratedAt { get; set; }
 
     /// <summary>The date used to judge timeliness.</summary>
     public required DateOnly ReferenceDate { get; init; }

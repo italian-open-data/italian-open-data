@@ -58,6 +58,9 @@ public sealed class CheckResult
 
     public int UrlsChecked { get; init; }
 
+    /// <summary>Links due in this run (all of them without rotation): more than <see cref="UrlsChecked"/> when the budget ran out.</summary>
+    public int UrlsDue { get; init; }
+
     public int UrlsChanged { get; init; }
 
     public IReadOnlyDictionary<Outcome, int> OutcomeCounts { get; init; } = new Dictionary<Outcome, int>();
@@ -126,7 +129,7 @@ public sealed class Checker
 
         // Rotation: the links checked longest ago first, within each host too.
         var selected = _options.MaxAge is { } maxAge
-            ? Rotation.Select(declared.Keys, url => previous.Urls.GetValueOrDefault(url)?.LastCheckedAt, maxAge, startedAt)
+            ? Rotation.Select(declared.Keys, url => previous.Urls.GetValueOrDefault(url)?.Attempt(), url => url, maxAge, startedAt)
             : declared.Keys.Order(StringComparer.Ordinal).ToList();
         var byHost = selected
             .GroupBy(url => new Uri(url).GetLeftPart(UriPartial.Authority), StringComparer.OrdinalIgnoreCase)
@@ -166,6 +169,7 @@ public sealed class Checker
             Targets = targets,
             State = state,
             UrlsChecked = results.Count,
+            UrlsDue = selected.Count,
             UrlsChanged = changed,
             OutcomeCounts = counts,
         };
@@ -358,7 +362,8 @@ public sealed class Checker
         out int changed)
     {
         changed = 0;
-        var state = new StateFile { UpdatedAt = checkedAt };
+        // A run that checked nothing keeps the time of the last check: nothing new was learned.
+        var state = new StateFile { UpdatedAt = results.Count == 0 && previous.UpdatedAt != default ? previous.UpdatedAt : checkedAt };
 
         // Links not checked in this run keep their last state: all of them when only one municipality was checked,
         // otherwise those the records still reference (the rotation reaches them in a later run).
@@ -420,6 +425,9 @@ public sealed class Checker
 
             var working = fetch.Outcome.IsWorking();
             entry.FailingSince = working ? null : (prior?.FailingSince ?? checkedAt);
+            var reason = fetch.Outcome.ReasonOf(fetch.HttpStatus);
+            entry.Reason = Reasons.ToText(reason);
+            entry.Failures = Reasons.IsFailure(reason) ? (prior?.Failures ?? 0) + 1 : 0;
             state.Urls[url] = entry;
         }
 

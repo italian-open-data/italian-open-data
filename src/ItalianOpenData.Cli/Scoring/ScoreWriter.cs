@@ -10,11 +10,28 @@ public static class ScoreWriter
 {
     public static readonly IReadOnlyList<string> HistoryHeader = ["date", "istat_code", "method_version", "metric", "value"];
 
-    public static void WriteLatest(string root, ScoresFile scores)
+    /// <summary>
+    /// Writes the scores, unless only the time would change: a run that read nothing new leaves the file, and the
+    /// pages built from it, as they were (no commit). Scores keeps the earlier time in that case.
+    /// </summary>
+    public static bool WriteLatest(string root, ScoresFile scores)
     {
         var path = Path.Combine(root, RepoPaths.ScoresLatestFile);
+        if (ReadLatest(root) is { } previous)
+        {
+            var generatedAt = scores.GeneratedAt;
+            scores.GeneratedAt = previous.GeneratedAt;
+            if (JsonSerializer.Serialize(scores, AppJsonContext.Default.ScoresFile) == JsonSerializer.Serialize(previous, AppJsonContext.Default.ScoresFile))
+            {
+                return false;
+            }
+
+            scores.GeneratedAt = generatedAt;
+        }
+
         Directory.CreateDirectory(Path.GetDirectoryName(path)!);
         File.WriteAllText(path, JsonSerializer.Serialize(scores, AppJsonContext.Default.ScoresFile) + "\n", new UTF8Encoding(false));
+        return true;
     }
 
     public static ScoresFile? ReadLatest(string root)

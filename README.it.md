@@ -309,10 +309,10 @@ La provincia di Foggia, tutti i 61 comuni; **Foggia** (grande), **Cerignola** (m
 
 ## Come funziona
 
-Un giro automatico ogni notte su GitHub Actions, più una persona dove un programma non arriva:
+Un aggiornamento automatico sempre attivo su GitHub Actions, più una persona dove un programma non arriva:
 
 ```
-OGNI NOTTE, una quota dell'indice: ciò che è aggiornato da più tempo (prima ciò che non è mai stato letto)
+OGNI 2 ORE, solo ciò che è dovuto: prima il mai letto, poi ciò che è vecchio, poi gli errori dopo la loro attesa
   iod survey     ogni comune almeno ogni 30 giorni: che piattaforma, un programma può leggere il sito?
   iod discover   ogni comune con un adattatore almeno ogni 30 giorni: la sua "Amministrazione trasparente"
   iod apply      le nuove edizioni nelle schede; una lettura che trova meno viene fermata per una persona
@@ -333,15 +333,22 @@ volta, legge tutti i comuni che la usano), un dato che l'adattatore non ha ricon
 revisione delle schede proposte dal programma. Le schede riviste da una persona non vengono mai
 riscritte da un programma.
 
-Ogni passo ha un tempo massimo: finito quello non comincia niente di nuovo, e ciò che resta viene per primo la
-notte dopo. Così nessun giro si avvicina al limite di tempo di GitHub, per quanti comuni ci siano; se i tempi
-non bastano si allunga il ciclo, non il giro.
+Ogni passo ha un tempo massimo: finito quello non comincia niente di nuovo, e il giro successivo, che GitHub
+tiene in attesa, continua subito. Un giro che non trova niente di dovuto finisce in un paio di minuti e non fa
+commit. Così nessun giro si avvicina al limite di tempo di GitHub, per quanti comuni ci siano: ciò che è dovuto
+viene letto appena lo è.
 
-Per aggiungere province: su GitHub, *Actions → Daily update → Run workflow*, con i loro codici ISTAT in
+Un errore viene riprovato dopo un'attesa che dipende dal motivo: 1 ora per un server che non ha risposto
+(raddoppia a ogni nuovo errore), 6 ore per una pagina anti-bot o un accesso negato, 1 giorno per un indirizzo
+inesistente; il robots.txt viene riletto quando la voce invecchia. La pagina *Perché non si aggiorna*
+(`it/reasons.html`) elenca ogni comune o file che non si è potuto leggere, raggruppati per chi deve agire: il
+comune deve aprire ai programmi (da contattare), il comune deve correggere i link rotti, noi dobbiamo scrivere un
+adattatore, oppure nessuno (un errore temporaneo).
+
+Per aggiungere province: su GitHub, *Actions → Update → Run workflow*, con i loro codici ISTAT in
 "province" (ad esempio `072` per Bari, oppure `073 074 075` per tre insieme). Quel giro censisce le province intere
-e crea i loro comuni (provincia e regione dall'elenco ISTAT); da lì in poi ogni notte li legge per primi, perché non
-sono mai stati letti. Molti comuni insieme richiedono qualche notte per essere letti tutti: ogni passo si ferma al
-suo limite di tempo e il resto passa per primo la notte dopo.
+e crea i loro comuni (provincia e regione dall'elenco ISTAT); da lì in poi l'aggiornamento li legge per primi,
+perché non sono mai stati letti, giro dopo giro finché non sono letti tutti.
 
 ## Perché in inglese?
 

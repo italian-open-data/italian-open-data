@@ -309,10 +309,10 @@ and **Stornara** (small) were researched by hand first.
 
 ## How it works
 
-One automatic run every night on GitHub Actions, plus a person where a program cannot go:
+An automatic update always on, on GitHub Actions, plus a person where a program cannot go:
 
 ```
-EVERY NIGHT, a share of the index: what was refreshed longest ago (never read first)
+EVERY 2 HOURS, only what is due: never read first, then what got old, then failures after their wait
   iod survey     each municipality at least every 30 days: which platform, may a program read the site?
   iod discover   each one with an adapter at least every 30 days: its "Amministrazione trasparente"
   iod apply      new editions into the records; a reading that finds less is held for a person
@@ -332,15 +332,21 @@ A person is needed only where the program stops: a platform with no adapter yet 
 reads every municipality on that platform), a dataset the adapter did not recognise, and the review of
 the records the program proposed. Records reviewed by a person are never rewritten by a program.
 
-Each step has a time budget: it starts nothing new once it is spent, and what is left comes first the next
-night. So no run gets near GitHub's time limit, however many municipalities there are; if the budgets do not
-suffice, the cycle gets longer, not the run.
+Each step has a time budget: it starts nothing new once it is spent, and the next run, which GitHub keeps
+waiting, continues at once. A run that finds nothing due ends in a couple of minutes and commits nothing. So no
+run gets near GitHub's time limit, however many municipalities there are: work is read as soon as it is due.
 
-To add provinces: on GitHub, *Actions → Daily update → Run workflow*, with their ISTAT codes in "province"
+A failure is tried again after a wait that depends on its reason: 1 hour for a server that did not answer
+(doubling at every new failure), 6 hours for an anti-bot page or an access denied, 1 day for an address not
+found; robots.txt is read again when the item gets old. The page *Why not updated* (`reasons.html`) lists every
+municipality or file that could not be read, grouped by who must act: the municipality must let programs in
+(to be contacted), the municipality must fix broken links, we must write an adapter, or nobody (a temporary
+failure).
+
+To add provinces: on GitHub, *Actions → Update → Run workflow*, with their ISTAT codes in "province"
 (e.g. `072` for Bari, or `073 074 075` for three at once). That run surveys the whole provinces and creates their
-municipalities (province and region from the ISTAT list); from then on every night reads them first, because they
-were never read. Many municipalities at once take a few nights to be read in full: each step stops at its time
-budget and the rest comes first the next night.
+municipalities (province and region from the ISTAT list); from then on the update reads them first, because they
+were never read, run after run until they are all read.
 
 - [Action plan](docs/PLAN.md)
 - [Scoring methodology](docs/METHODOLOGY.md)

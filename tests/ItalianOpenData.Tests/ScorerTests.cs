@@ -178,7 +178,7 @@ public class ScorerTests
     [InlineData("robots_blocked", "website: robots.txt forbids automated access", null, "website", "robots_txt")]
     [InlineData("robots_blocked", "transparency page: robots.txt forbids automated access", null, "transparency", "robots_txt")]
     [InlineData("website_unreachable", "website: anti-bot challenge page instead of content (retry later)", 200, "website", "anti_bot")]
-    [InlineData("website_unreachable", "website: HTTP 403 (platform recognised from DNS)", 403, "website", "unreachable")]
+    [InlineData("website_unreachable", "website: HTTP 403 (platform recognised from DNS)", 403, "website", "refused")]
     [InlineData("known_platform", "transparency page: TLS/certificate error (Connection reset by peer.)", null, "transparency", "unreachable")]
     [InlineData("known_platform", null, null, "open", "open")]
     public void The_survey_says_what_was_closed_and_why(string result, string? problem, int? status, string scope, string reason)

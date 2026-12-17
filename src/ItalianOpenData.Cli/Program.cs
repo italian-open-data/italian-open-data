@@ -42,9 +42,9 @@ const string Usage = """
       --delay <seconds>  check: pause between two requests to the same host (default 2)
       --timeout <secs>   check: per-request timeout (default 30)
       --max-mb <n>       check: largest file to download, in MB (default 100)
-      --max-age <days>   survey, discover, check: rotation. The items refreshed longest ago come first; those
-                         refreshed within <days> wait, except a daily share (all items / <days>) that keeps
-                         the work spread over the days
+      --max-age <days>   survey, discover, check: rotation. Only what is due is read: never read, read over
+                         <days> ago (±15%, fixed per item), or failed and due for a retry (after 1 h, 2 h,
+                         4 h… for temporary failures, 6 h… for refusals, 1 day… for broken links)
       --budget <minutes> survey, discover, check: start nothing new after this many minutes; what is left
                          comes first in the next run
       --province <code>  survey, discover, apply: the municipalities of this province (3-digit ISTAT code, e.g. 071)
@@ -252,7 +252,7 @@ async Task<bool> Check(Repository repository)
     var previous = StateFile.Load(statePath);
     var targets = Checker.CollectTargets(repository, checkOptions.OnlyIstatCode);
     Console.WriteLine($"check: {targets.Select(t => t.Url).Distinct(StringComparer.Ordinal).Count()} links from {targets.Count} references"
-        + (checkOptions.MaxAge is { } age ? $"; rotation: links checked in the last {age.TotalDays:0} days wait, unless needed for the daily share" : "")
+        + (checkOptions.MaxAge is { } age ? $"; rotation: only the links due (checked over {age.TotalDays:0} days ago, or failed and due for a retry)" : "")
         + (checkOptions.Deadline is { } end ? $"; budget until {end:HH:mm} UTC" : ""));
 
     var checker = new Checker(handler, checkOptions, () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()), Console.Out);
@@ -262,6 +262,11 @@ async Task<bool> Check(Repository repository)
 
     var summary = string.Join(", ", result.OutcomeCounts.OrderBy(c => c.Key).Select(c => $"{c.Value} {EnumText.ToSnake(c.Key)}"));
     Console.WriteLine($"check: {result.UrlsChecked} links checked ({(summary.Length == 0 ? "none" : summary)}); {result.UrlsChanged} changed since last run");
+    if (result.UrlsChecked < result.UrlsDue)
+    {
+        Console.WriteLine($"check: time budget spent: {result.UrlsDue - result.UrlsChecked} links due are left for the next run");
+        Console.WriteLine(WorkLeft());
+    }
     if (log is not null)
     {
         Console.WriteLine($"check: observations appended to {RepoPaths.Relative(root, log)}");
@@ -322,11 +327,17 @@ async Task<int> RunSurvey()
     var candidates = all.Where(m => istat is not null ? m.IstatCode == istat : provinces.Any(p => m.IstatCode.StartsWith(p, StringComparison.Ordinal))).ToList();
     var previousSurvey = SurveyWriter.Load(root).Municipalities.ToDictionary(e => e.IstatCode, StringComparer.Ordinal);
     var selected = MaxAge() is { } maxAge && istat is null
-        ? Rotation.Select(candidates, m => previousSurvey.GetValueOrDefault(m.IstatCode)?.SurveyedAt, maxAge, now)
+        ? Rotation.Select(candidates, m => previousSurvey.GetValueOrDefault(m.IstatCode)?.Attempt(), m => m.IstatCode, maxAge, now)
         : candidates;
     Console.WriteLine($"survey: {selected.Count} municipalities selected out of {all.Count} in IndicePA{Rotated(selected.Count, candidates.Count)}");
     if (selected.Count == 0)
     {
+        if (candidates.Count > 0)
+        {
+            Console.WriteLine("survey: nothing is due");
+            return 0;
+        }
+
         return 2;
     }
 
@@ -342,6 +353,7 @@ async Task<int> RunSurvey()
     if (entries.Count < selected.Count)
     {
         Console.WriteLine($"survey: time budget spent after {entries.Count} municipalities: the other {selected.Count - entries.Count} come first next time");
+        Console.WriteLine(WorkLeft());
     }
 
     var merged = SurveyWriter.Merge(SurveyWriter.Load(root), entries, platforms, now);
@@ -433,11 +445,17 @@ async Task<int> RunDiscover()
         .ToList();
     var previousDiscoveries = DiscoveryWriter.Load(root).Municipalities.ToDictionary(m => m.IstatCode, StringComparer.Ordinal);
     var selected = MaxAge() is { } maxAge && istat is null
-        ? Rotation.Select(candidates, e => previousDiscoveries.GetValueOrDefault(e.IstatCode)?.DiscoveredAt, maxAge, now)
+        ? Rotation.Select(candidates, e => previousDiscoveries.GetValueOrDefault(e.IstatCode)?.Attempt(), e => e.IstatCode, maxAge, now)
         : candidates;
     Console.WriteLine($"discover: {selected.Count} municipalities on a platform with an adapter{Rotated(selected.Count, candidates.Count)}");
     if (selected.Count == 0)
     {
+        if (candidates.Count > 0)
+        {
+            Console.WriteLine("discover: nothing is due");
+            return 0;
+        }
+
         return 2;
     }
 
@@ -445,6 +463,7 @@ async Task<int> RunDiscover()
     if (results.Count < selected.Count)
     {
         Console.WriteLine($"discover: time budget spent after {results.Count} municipalities: the other {selected.Count - results.Count} come first next time");
+        Console.WriteLine(WorkLeft());
     }
     var merged = DiscoveryWriter.Merge(DiscoveryWriter.Load(root), results, sections.Version, now);
     DiscoveryWriter.Save(root, merged);
@@ -600,7 +619,10 @@ bool Site()
     return true;
 }
 
-// Rotation: --max-age <days> leaves out what was refreshed more recently (null: everything is refreshed).
+// Printed when a time budget ran out with work still due: the workflow then starts another run straight away.
+static string WorkLeft() => "iod: work left for the next run";
+
+// Rotation: --max-age <days> is the normal refresh interval; only what is due is read (null: everything is read).
 TimeSpan? MaxAge() => options.ContainsKey("max-age") ? TimeSpan.FromDays(Number("max-age", 0)) : null;
 
 // Time budget: --budget <minutes>, counted from the start of the command; nothing new is started after it.

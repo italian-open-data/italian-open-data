@@ -1,5 +1,5 @@
 # Rebuilds and publishes the statistics site when code or data change on main, from what is already
-# in the repository: no request to municipal websites (that is the daily run's job).
+# in the repository: no request to municipal websites (that is the job of update.yml).
 name: Publish site
 
 on:

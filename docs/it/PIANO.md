@@ -91,7 +91,7 @@ italian-open-data/
 ├── scores/latest.json · scores/history.csv        GENERATI
 ├── src/ItalianOpenData.Cli/                       lo strumento `iod` (C#, Native AOT)
 ├── tests/ItalianOpenData.Tests/
-└── .github/workflows/ci.yml · daily.yml · site.yml
+└── .github/workflows/ci.yml · update.yml · site.yml
 ```
 
 I nomi delle cartelle contengono i codici ISTAT (`16-puglia/071-foggia/071020-cerignola`): sono
@@ -266,7 +266,7 @@ paga solo quando cambia il codice: il workflow tiene il binario in cache.
 
 | Workflow | Quando | Cosa fa |
 |---|---|---|
-| `daily.yml` | ogni notte alle 01:43 UTC + avvio manuale (con "province": aggiunge una provincia, censita per intero) | una quota dell'indice, la parte aggiornata da più tempo: `iod survey --max-age 30 --budget 20`, `iod discover --max-age 30 --budget 90`, `iod apply`, `iod run --max-age 7 --budget 120` → commit → pubblica il sito; tiene aggiornata una sola issue, *Records to review*, con le schede fermate o con un'edizione più recente; apre una issue se fallisce |
+| `update.yml` | ogni 2 ore al minuto 17 + avvio manuale (con "province": aggiunge province, censite per intero) | solo ciò che è dovuto (prima il mai letto; poi ciò che è vecchio; gli errori dopo un'attesa che dipende dal motivo): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod run --max-age 7 --budget 120` → commit e pubblicazione del sito solo se qualcosa è cambiato; un giro che si ferma al suo tempo lascia il resto al successivo, che GitHub tiene in attesa; tiene aggiornata una sola issue, *Records to review*, con le schede fermate o con un'edizione più recente; una sola issue, *Update failed*, con un commento per ogni giro fallito |
 | `ci.yml` | a ogni push e pull request | test, compilazione AOT, `iod validate` |
 | `site.yml` | a ogni push su `main` che cambia codice o dati + avvio manuale | `iod site` → pubblica il sito, dai dati già nel repository (nessuna richiesta ai siti dei comuni) |
 

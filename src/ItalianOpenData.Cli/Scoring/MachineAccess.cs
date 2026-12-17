@@ -1,4 +1,5 @@
 using ItalianOpenData.Survey;
+using ItalianOpenData.Util;
 using ItalianOpenData.Yaml;
 
 namespace ItalianOpenData.Scoring;
@@ -41,20 +42,18 @@ public sealed record MachineAccess(AccessScope Scope, string Reason, string? Pro
 
         var problem = entry.Problem ?? string.Empty;
         var onWebsite = problem.StartsWith("website:", StringComparison.Ordinal);
-        var robots = problem.Contains("robots.txt", StringComparison.Ordinal);
-        var antiBot = problem.Contains("anti-bot", StringComparison.Ordinal);
-        string Reason(string fallback) => robots ? "robots_txt" : antiBot ? "anti_bot" : fallback;
+        var reason = Reasons.ToText(entry.ReasonOf());
 
         if (entry.Result == EnumText.ToSnake(SurveyClass.RobotsBlocked) || entry.Result == EnumText.ToSnake(SurveyClass.WebsiteUnreachable))
         {
             return new MachineAccess(onWebsite || entry.Result == EnumText.ToSnake(SurveyClass.WebsiteUnreachable) ? AccessScope.Website : AccessScope.Transparency,
-                Reason("unreachable"), entry.Problem, entry.SurveyedAt);
+                reason, entry.Problem, entry.SurveyedAt);
         }
 
         // The home page opened, but the transparency section did not.
         if (problem.StartsWith("transparency page:", StringComparison.Ordinal) && entry.TransparencyHttpStatus is null or >= 400)
         {
-            return new MachineAccess(AccessScope.Transparency, Reason("unreachable"), entry.Problem, entry.SurveyedAt);
+            return new MachineAccess(AccessScope.Transparency, reason, entry.Problem, entry.SurveyedAt);
         }
 
         return Open;
@@ -65,6 +64,10 @@ public sealed record MachineAccess(AccessScope Scope, string Reason, string? Pro
     {
         "robots_txt" => "its robots.txt forbids automated access",
         "anti_bot" => "it answers automated clients with an anti-bot page",
-        _ => "it cannot be opened by an automated client (the server refuses or drops the connection)",
+        "refused" => "the server refuses automated clients (HTTP 401 or 403)",
+        "not_found" => "its address leads nowhere (HTTP 404)",
+        "server_error" => "the server answers with an error (HTTP 5xx)",
+        "rate_limited" => "the server answered \"too many requests\" (HTTP 429)",
+        _ => "it cannot be opened by an automated client (no answer, or the connection is dropped)",
     };
 }

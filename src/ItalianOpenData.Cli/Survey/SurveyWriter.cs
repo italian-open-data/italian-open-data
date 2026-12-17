@@ -29,6 +29,9 @@ public static class SurveyWriter
         var byCode = previous.Municipalities.ToDictionary(e => e.IstatCode, StringComparer.Ordinal);
         foreach (var entry in entries)
         {
+            var reason = SurveyReasons.Of(entry);
+            entry.Reason = Reasons.ToText(reason);
+            entry.Failures = Reasons.IsFailure(reason) ? (byCode.GetValueOrDefault(entry.IstatCode)?.Failures ?? 0) + 1 : 0;
             byCode[entry.IstatCode] = entry;
         }
 

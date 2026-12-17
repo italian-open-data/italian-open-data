@@ -84,4 +84,54 @@ public sealed class SurveyEntry
 
     /// <summary>What went wrong, in plain words, when something did.</summary>
     public string? Problem { get; set; }
+
+    /// <summary>
+    /// Why this municipality cannot be read by itself (snake_case <see cref="Util.Reason"/>): "ok" when it can.
+    /// Decides who must act and when the survey tries again.
+    /// </summary>
+    public string? Reason { get; set; }
+
+    /// <summary>Surveys in a row that ended with a reason other than "ok": the wait before the next one grows with it.</summary>
+    public int Failures { get; set; }
+}
+
+public static class SurveyReasons
+{
+    /// <summary>The reason of a survey entry, from what the survey found (also for entries written before reasons existed).</summary>
+    public static Util.Reason Of(SurveyEntry entry)
+    {
+        var problem = entry.Problem ?? string.Empty;
+        if (entry.Result == Yaml.EnumText.ToSnake(SurveyClass.RobotsBlocked))
+        {
+            return Util.Reason.RobotsTxt;
+        }
+
+        if (entry.Result == Yaml.EnumText.ToSnake(SurveyClass.WebsiteUnreachable))
+        {
+            return Util.Reasons.OfRequest(entry.WebsiteHttpStatus is >= 400 ? entry.WebsiteHttpStatus : null, problem);
+        }
+
+        if (problem.StartsWith("transparency page:", StringComparison.Ordinal) && entry.TransparencyHttpStatus is null or >= 400)
+        {
+            return Util.Reasons.OfRequest(entry.TransparencyHttpStatus, problem);
+        }
+
+        if (entry.Result == Yaml.EnumText.ToSnake(SurveyClass.NoTransparencyLink))
+        {
+            return Util.Reason.NoTransparencyLink;
+        }
+
+        if (entry.Result == Yaml.EnumText.ToSnake(SurveyClass.UnknownPlatform))
+        {
+            return Util.Reason.UnknownPlatform;
+        }
+
+        return entry.Adapter == "available" ? Util.Reason.Ok : Util.Reason.NoAdapter;
+    }
+
+    /// <summary>The stored reason, or the one worked out from the entry.</summary>
+    public static Util.Reason ReasonOf(this SurveyEntry entry) => entry.Reason is null ? Of(entry) : Util.Reasons.Parse(entry.Reason);
+
+    /// <summary>The entry as the last attempt of the rotation.</summary>
+    public static Util.Attempt Attempt(this SurveyEntry entry) => new(entry.SurveyedAt, entry.ReasonOf(), entry.Failures);
 }
