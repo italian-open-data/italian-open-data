@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Candela"
+landing_page: https://www.comune.candela.fg.it/Menu?IDDettaglio=237179
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.candela.fg.it/portals/1863/SiscomArchivio/8/Immobili_Comune%20di%20Candela%201.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.candela.fg.it/portals/1863/SiscomArchivio/8/Immobili_Comune%20di%20Candela.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Candela"
+landing_page: https://www.comune.candela.fg.it/Menu?IDDettaglio=237132
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.candela.fg.it/portals/1863/SiscomArchivio/8/DGC%20%20ADOZIONE%20CATASTO%20INCENDI%20N%2048%20DEL%2029-04-2024%20AGGIORNAMENTO%20ANNO%202023.PDF
+        declared_format: PDF
+      - url: https://www.comune.candela.fg.it/portals/1863/SiscomArchivio/8/CATASTO%20AREE%20PERCORSE%20DAL%20FUOCO%20ANNO%202023.pdf
+        declared_format: PDF
+      - url: https://www.comune.candela.fg.it/portals/1863/SiscomArchivio/8/GC-2023-00084%20-AGGIORNAMENTO%20CATASTO%20%20AREE%20PERCORSE%20DAL%20FUOCO%20ANNO%202022PDF.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

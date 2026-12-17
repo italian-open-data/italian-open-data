@@ -22,39 +22,82 @@ and file fingerprints.
 <!-- iod:stats:start -->
 ## Latest figures
 
-*Updated automatically by the weekly run on 2026-12-17 · scoring method v0.1*
+*Updated automatically by the weekly run on 2026-12-17 · scoring method v0.2*
 
 | | |
 |---|---:|
-| Municipalities indexed | **21** |
-| Datasets researched | **249** of 630 (39.5 %) |
-| Published · Missing · Not applicable | 184 · 63 · 2 |
-| Links checked | 835, working **99.8 %** |
+| Municipalities indexed | **61** |
+| Datasets researched | **1019** of 1830 (55.7 %) |
+| Published · Missing · Not applicable · Closed to robots | 197 · 73 · 2 · 747 |
+| Links checked | 889, working **94.2 %** |
 | Machine-readable files | **0.8 %** of working links (CSV, JSON, XML, GTFS…) |
+| Closed to robots | **39** of 61: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
 
 | Municipality | Publication index | Coverage index | Census |
 |---|---:|---:|---:|
+| Accadia | 2.9 | 9.1 | 36.7 % |
+| Alberona 🔒 | 0 | 0 | 70 % |
+| Anzano di Puglia 🔒 | 0 | 0 | 70 % |
+| Apricena 🔒 | 0 | 0 | 70 % |
+| Ascoli Satriano 🔒 | 0 | 0 | 70 % |
 | Biccari | 57.5 | 91.7 | 40 % |
+| Bovino 🔒 | 0 | 0 | 40 % |
+| Cagnano Varano 🔒 | 0 | 0 | 70 % |
+| Candela | 6.5 | 8.3 | 40 % |
 | Carapelle | 40.1 | 66.7 | 30 % |
+| Carlantino 🔒 | 0 | 0 | 70 % |
+| Carpino 🔒 | 0 | 0 | 70 % |
+| Casalnuovo Monterotaro 🔒 | 0 | 0 | 70 % |
 | Casalvecchio di Puglia | 66.5 | 100 | 36.7 % |
+| Castelluccio Valmaggiore 🔒 | 0 | 0 | 70 % |
 | Castelluccio dei Sauri | 44.2 | 54.5 | 36.7 % |
 | Castelnuovo della Daunia | 53.9 | 91.7 | 40 % |
 | Celenza Valfortore | 32.9 | 50 | 33.3 % |
 | Celle di San Vito | 36.6 | 54.5 | 36.7 % |
-| Cerignola | 33.8 | 37.5 | 26.7 % |
+| Cerignola 🔒 | 11.6 | 15 | 66.7 % |
+| Chieuti 🔒 | 0 | 0 | 70 % |
 | Deliceto | 58 | 90 | 33.3 % |
 | Faeto | 44.8 | 63.6 | 36.7 % |
 | Foggia | 61.5 | 75 | 66.7 % |
+| Ischitella 🔒 | 0 | 0 | 70 % |
+| Isole Tremiti 🔒 | 0 | 0 | 70 % |
+| Lesina 🔒 | 0 | 0 | 40 % |
+| Lucera 🔒 | 0 | 0 | 70 % |
 | Manfredonia | 63.6 | 100 | 36.7 % |
+| Mattinata 🔒 | 0 | 0 | 70 % |
 | Monte Sant'Angelo | 63.6 | 91.7 | 40 % |
+| Monteleone di Puglia 🔒 | 0 | 0 | 70 % |
 | Motta Montecorvino | 56.7 | 91.7 | 40 % |
 | Ordona | 47.9 | 63.6 | 36.7 % |
 | Orsara di Puglia | 57.9 | 90.9 | 36.7 % |
+| Orta Nova 🔒 | 0 | 0 | 70 % |
+| Panni 🔒 | 0 | 0 | 70 % |
+| Peschici 🔒 | 0 | 0 | 70 % |
 | Pietramontecorvino | 47.3 | 75 | 40 % |
+| Poggio Imperiale 🔒 | 0 | 0 | 70 % |
+| Rignano Garganico 🔒 | 0 | 0 | 70 % |
+| Rocchetta Sant'Antonio 🔒 | 0 | 0 | 40 % |
+| Rodi Garganico 🔒 | 0 | 0 | 70 % |
+| Roseto Valfortore 🔒 | 0 | 0 | 70 % |
+| San Giovanni Rotondo 🔒 | 0 | 0 | 40 % |
+| San Marco In Lamis 🔒 | 0 | 0 | 70 % |
+| San Marco La Catola 🔒 | 0 | 0 | 70 % |
+| San Nicandro Garganico 🔒 | 0 | 0 | 70 % |
+| San Paolo di Civitate 🔒 | 0 | 0 | 70 % |
+| San Severo 🔒 | 0 | 0 | 70 % |
+| Sant'Agata di Puglia 🔒 | 0 | 0 | 70 % |
+| Serracapriola 🔒 | 0 | 0 | 70 % |
 | Stornara | 22.7 | 47.4 | 70 % |
+| Stornarella 🔒 | 0 | 0 | 40 % |
+| Torremaggiore 🔒 | 0 | 0 | 40 % |
 | Troia | 62.6 | 100 | 36.7 % |
 | Vico del Gargano | 58 | 83.3 | 40 % |
+| Vieste 🔒 | 0 | 0 | 70 % |
 | Volturara Appula | 32.7 | 45.5 | 36.7 % |
+| Volturino 🔒 | 0 | 0 | 70 % |
+| Zapponeta 🔒 | 0 | 0 | 40 % |
+
+🔒 closed to robots: what nobody could research there scores 0 (method v0.2).
 
 In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings](https://italian-open-data.github.io/italian-open-data/rankings.html)**: category A only, same size, full research only.
 

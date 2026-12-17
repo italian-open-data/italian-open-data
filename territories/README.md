@@ -2,30 +2,70 @@
 
 # Territories
 
-Method v0.1 · reference date 2026-12-17 · links checked 2026-12-17 07:14 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 07:53 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|
+| [Accadia](16-puglia/071-foggia/071001-accadia/) | Foggia | small | 2.9 | 9.1 % | 36.7 % | 3 / 3 |
+| [Alberona](16-puglia/071-foggia/071002-alberona/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Anzano di Puglia](16-puglia/071-foggia/071003-anzano-di-puglia/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Apricena](16-puglia/071-foggia/071004-apricena/) | Foggia | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Ascoli Satriano](16-puglia/071-foggia/071005-ascoli-satriano/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Biccari](16-puglia/071-foggia/071006-biccari/) | Foggia | small | 57.5 | 91.7 % | 40 % | 64 / 64 |
+| [Bovino](16-puglia/071-foggia/071007-bovino/) | Foggia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Cagnano Varano](16-puglia/071-foggia/071008-cagnano-varano/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Candela](16-puglia/071-foggia/071009-candela/) | Foggia | small | 6.5 | 8.3 % | 40 % | 1 / 51 |
 | [Carapelle](16-puglia/071-foggia/071010-carapelle/) | Foggia | small | 40.1 | 66.7 % | 30 % | 21 / 21 |
+| [Carlantino](16-puglia/071-foggia/071011-carlantino/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Carpino](16-puglia/071-foggia/071012-carpino/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Casalnuovo Monterotaro](16-puglia/071-foggia/071013-casalnuovo-monterotaro/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Casalvecchio di Puglia](16-puglia/071-foggia/071014-casalvecchio-di-puglia/) | Foggia | small | 66.5 | 100 % | 36.7 % | 44 / 44 |
+| [Castelluccio Valmaggiore](16-puglia/071-foggia/071016-castelluccio-valmaggiore/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Castelluccio dei Sauri](16-puglia/071-foggia/071015-castelluccio-dei-sauri/) | Foggia | small | 44.2 | 54.5 % | 36.7 % | 32 / 32 |
 | [Castelnuovo della Daunia](16-puglia/071-foggia/071017-castelnuovo-della-daunia/) | Foggia | small | 53.9 | 91.7 % | 40 % | 50 / 51 |
 | [Celenza Valfortore](16-puglia/071-foggia/071018-celenza-valfortore/) | Foggia | small | 32.9 | 50 % | 33.3 % | 23 / 23 |
 | [Celle di San Vito](16-puglia/071-foggia/071019-celle-di-san-vito/) | Foggia | small | 36.6 | 54.5 % | 36.7 % | 38 / 38 |
-| [Cerignola](16-puglia/071-foggia/071020-cerignola/) | Foggia | medium | 33.8 | 37.5 % | 26.7 % | 6 / 6 |
+| [Cerignola](16-puglia/071-foggia/071020-cerignola/) | Foggia | medium | 11.6 | 15 % | 66.7 % | 6 / 6 |
+| [Chieuti](16-puglia/071-foggia/071021-chieuti/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Deliceto](16-puglia/071-foggia/071022-deliceto/) | Foggia | small | 58 | 90 % | 33.3 % | 30 / 30 |
 | [Faeto](16-puglia/071-foggia/071023-faeto/) | Foggia | small | 44.8 | 63.6 % | 36.7 % | 30 / 30 |
 | [Foggia](16-puglia/071-foggia/071024-foggia/) | Foggia | large | 61.5 | 75 % | 66.7 % | 42 / 42 |
+| [Ischitella](16-puglia/071-foggia/071025-ischitella/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Isole Tremiti](16-puglia/071-foggia/071026-isole-tremiti/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Lesina](16-puglia/071-foggia/071027-lesina/) | Foggia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Lucera](16-puglia/071-foggia/071028-lucera/) | Foggia | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Manfredonia](16-puglia/071-foggia/071029-manfredonia/) | Foggia | medium | 63.6 | 100 % | 36.7 % | 49 / 49 |
+| [Mattinata](16-puglia/071-foggia/071031-mattinata/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Monte Sant'Angelo](16-puglia/071-foggia/071033-monte-sant-angelo/) | Foggia | medium | 63.6 | 91.7 % | 40 % | 63 / 63 |
+| [Monteleone di Puglia](16-puglia/071-foggia/071032-monteleone-di-puglia/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Motta Montecorvino](16-puglia/071-foggia/071034-motta-montecorvino/) | Foggia | small | 56.7 | 91.7 % | 40 % | 57 / 58 |
 | [Ordona](16-puglia/071-foggia/071063-ordona/) | Foggia | small | 47.9 | 63.6 % | 36.7 % | 29 / 29 |
 | [Orsara di Puglia](16-puglia/071-foggia/071035-orsara-di-puglia/) | Foggia | small | 57.9 | 90.9 % | 36.7 % | 51 / 51 |
+| [Orta Nova](16-puglia/071-foggia/071036-orta-nova/) | Foggia | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Panni](16-puglia/071-foggia/071037-panni/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Peschici](16-puglia/071-foggia/071038-peschici/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Pietramontecorvino](16-puglia/071-foggia/071039-pietramontecorvino/) | Foggia | small | 47.3 | 75 % | 40 % | 51 / 51 |
+| [Poggio Imperiale](16-puglia/071-foggia/071040-poggio-imperiale/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Rignano Garganico](16-puglia/071-foggia/071041-rignano-garganico/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Rocchetta Sant'Antonio](16-puglia/071-foggia/071042-rocchetta-sant-antonio/) | Foggia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Rodi Garganico](16-puglia/071-foggia/071043-rodi-garganico/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Roseto Valfortore](16-puglia/071-foggia/071044-roseto-valfortore/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Giovanni Rotondo](16-puglia/071-foggia/071046-san-giovanni-rotondo/) | Foggia | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [San Marco In Lamis](16-puglia/071-foggia/071047-san-marco-in-lamis/) | Foggia | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [San Marco La Catola](16-puglia/071-foggia/071048-san-marco-la-catola/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Nicandro Garganico](16-puglia/071-foggia/071049-san-nicandro-garganico/) | Foggia | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [San Paolo di Civitate](16-puglia/071-foggia/071050-san-paolo-di-civitate/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Severo](16-puglia/071-foggia/071051-san-severo/) | Foggia | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant'Agata di Puglia](16-puglia/071-foggia/071052-sant-agata-di-puglia/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Serracapriola](16-puglia/071-foggia/071053-serracapriola/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Stornara](16-puglia/071-foggia/071054-stornara/) | Foggia | small | 22.7 | 47.4 % | 70 % | 14 / 14 |
+| [Stornarella](16-puglia/071-foggia/071055-stornarella/) | Foggia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Torremaggiore](16-puglia/071-foggia/071056-torremaggiore/) | Foggia | medium | 0 | 0 % | 40 % | 0 / 0 |
 | [Troia](16-puglia/071-foggia/071058-troia/) | Foggia | small | 62.6 | 100 % | 36.7 % | 65 / 65 |
 | [Vico del Gargano](16-puglia/071-foggia/071059-vico-del-gargano/) | Foggia | small | 58 | 83.3 % | 40 % | 59 / 59 |
+| [Vieste](16-puglia/071-foggia/071060-vieste/) | Foggia | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Volturara Appula](16-puglia/071-foggia/071061-volturara-appula/) | Foggia | small | 32.7 | 45.5 % | 36.7 % | 21 / 21 |
+| [Volturino](16-puglia/071-foggia/071062-volturino/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Zapponeta](16-puglia/071-foggia/071064-zapponeta/) | Foggia | small | 0 | 0 % | 40 % | 0 / 0 |
 
 Municipalities of different size are not directly comparable: compare each one with itself over time, or with municipalities of the same size.

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Candela"
+landing_page: https://www.comune.candela.fg.it/Menu?IDDettaglio=237194
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.candela.fg.it/portals/1863/SiscomArchivio/8/PROGRAMMA%20TRIENNALE%20%20LLPP%202025-2027%20-%20VARIAZIONE%20DCC%20n%2028%20DEL%2027-09-2025_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.candela.fg.it/portals/1863/SiscomArchivio/8/PROGRAMMA%20TRIENNALE%20FORNITURE%20BENI%20E%20SERVIZI%202025-2027%20-%20VARIAZIONE%20DCC%20n%2029%20DEL%2027-09-2025_004.pdf
+        declared_format: PDF
+      - url: https://www.comune.candela.fg.it/portals/1863/SiscomArchivio/8/PTOOPP%20%202025-2027%20-ADOTTATO-%20AGGIORNATO%20-DGC%20N%205%20DEL%2013-01-25.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.candela.fg.it/portals/1863/SiscomArchivio/8/PTOOPP%20%202024-2026%20-VARIATO%20CON%20DCC%20N%2024%20DEL%2007-11-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.candela.fg.it/portals/1863/SiscomArchivio/8/DCC%20N%2024%20DEL%2007-11-2024%20APPROVAZIONE%20PTOOPP%20-%202024-2026%20VARIAZIONE.PDF
+        declared_format: PDF
+      - url: https://www.comune.candela.fg.it/portals/1863/SiscomArchivio/8/PTOOPP%20%202024-2026%20-Approvato%20con%20DCC%20n%206%20del%2005-03-24.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.candela.fg.it/portals/1863/SiscomArchivio/8/PBDEGLI%20ACQUISTI%20DI%20FORNITURE%20E%20SERVIZI%202023-2024%20-%20II%20VARIAZIONE%20%20DGC%20N%20160%20DEL%20%2010-11-23.pdf
+        declared_format: PDF
+      - url: https://www.comune.candela.fg.it/portals/1863/SiscomArchivio/8/DGC%20%20N%20160%20DEL%2010-11-23%20-%20ADOZIONE%20PBDEGLI%20ACQUISTI%20DI%20FORNITURE%20E%20SERVIZI%202023-2024-%20%20II%20VARIAZIONE-4543%20KB.PDF
+        declared_format: PDF
+      - url: https://www.comune.candela.fg.it/portals/1863/SiscomArchivio/8/PTOOPP%202023-2025-%20VARIAZIONE%20-%20APPROVAZIONE%20DCC%20N%2040%20DEL%2029-11-2023.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'AVVISO ASSEMBLEA PUBBLICA_003'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."
