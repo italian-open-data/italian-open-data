@@ -253,6 +253,7 @@ changes: the workflow caches the binary.
 | Workflow | When | What |
 |---|---|---|
 | `check.yml` | Mondays 03:17 UTC + manual start | `iod run` → commit → publish the site; opens an issue if it fails |
+| `discover.yml` | the 2nd of every month, 01:43 UTC + manual start | `iod survey` and `iod discover` on every province in the index, `iod apply`, then `iod run` → commit → publish the site; records held, or reviewed by a person with a newer edition published, are listed in an issue |
 | `ci.yml` | every push and pull request | tests, AOT build, `iod validate` |
 | `site.yml` | every push to `main` that changes code or data + manual start | `iod site` → publish the site, from the data already in the repository (no request to municipal websites) |
 

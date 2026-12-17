@@ -12,7 +12,6 @@ l'esito.
 |---|---|---|---|
 | 1 | **Leggere i comuni su Halley** (34 in provincia di Foggia, il gruppo più grande) | I portali trasparenza Halley (`*.halleyweb.it`, `www.halleyweb.com`, `egov.hseweb.it`) chiudono le connessioni dagli indirizzi cloud; i siti ospitati da Halley vietano nel `robots.txt` i bot non elencati; il portale di Lesina (`halleyegov.it`) fa lo stesso. Non aggiriamo nessuno dei due blocchi, né da un'altra rete né tramite copie. | Halley o i comuni ammettono `ItalianOpenDataBot` (bozza di richiesta: [outreach/halley-access-request.it.md](../outreach/halley-access-request.it.md)), oppure un export ufficiale in sola lettura. Poi: studiare il portale e scrivere l'adattatore. |
 | 2 | **Siti irraggiungibili dal cloud** (12 in provincia) | Alcuni sono Halley, altri no; da qui non si distingue un blocco da un guasto. Dal metodo v0.2 i loro dati valgono 0 finché un programma non riesce a leggerli. | Per Halley, la stessa richiesta del punto 1; per gli altri, chiedere al comune. |
-| 3 | **Cagnano Varano** | Il sito risponde con una pagina anti-bot; dal metodo v0.2 i suoi dati valgono 0. | Chiedere al comune. |
 | 4 | **API SOAP di Parsec** | Espone operazioni di scrittura senza autenticazione. Non la usiamo mai. | Segnalarla in privato a Parsec. |
 
 ## Copertura e qualità
@@ -24,7 +23,6 @@ l'esito.
 | 7 | **Categoria C (C01–C09)** | Dati pubblicati da altri enti; la fonte è nota (Cruscotto Italia) ma non collegata. | Un lettore per Cruscotto Italia. |
 | 8 | **Il controllo settimanale dei link supererà i 60 minuti** | Quasi tutti i link stanno su un solo host Parsec, a 2 s l'uno dall'altro; più comuni significano più link. | Controllare ogni settimana l'ultima edizione e ruotare le edizioni più vecchie. |
 | 14 | **Stornara tra due portali** | La home page ora porta a un nuovo portale trasparenza Maggioli JCityGov, ancora vuoto ("0 risultati"); le pubblicazioni sono su quello vecchio. Le schede censite a mano restano; la ricerca automatica non trova nulla di nuovo. | Ricontrollare tra qualche mese; quando il nuovo portale si riempie, rifare la ricerca per Stornara. |
-| 15 | **Rileggere i comuni chiusi** | Il censimento che dice se un sito è chiuso ai robot si lancia a mano; un comune che apre il sito resta a 0 fino al censimento successivo. | Un workflow mensile: `iod survey`, `iod apply`, poi punteggi, report e sito, nello stesso gruppo di concorrenza del controllo settimanale. |
 
 ## Progetto
 
@@ -42,3 +40,5 @@ l'esito.
 | 2026-12-16 | Organizzazione GitHub | Creata: `italian-open-data`. |
 | 2026-12-16 | Nome | "Italian Open Data", per ora. |
 | 2026-12-17 | 13 · Punteggio dei link vietati dal robots.txt | Deciso: ciò che un programma non può leggere conta come non pubblicato, 0 punti (metodo v0.2). Lo stesso vale per interi siti chiusi ai client automatici. Le schede Siscom ora vengono applicate. |
+| 2026-12-17 | 15 · Rileggere i comuni chiusi | Fatto: `discover.yml` lancia censimento, ricerca e applicazione ogni mese su ogni provincia indicizzata; le nuove edizioni entrano da sole, e le letture che trovano meno vengono fermate per una persona. |
+| 2026-12-17 | 3 · Cagnano Varano | Al censimento del 2026-12-17 la pagina anti-bot non c'era più: il suo portale Parsec è stato letto (8 dati su 12 trovati). |

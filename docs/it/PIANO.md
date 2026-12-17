@@ -263,6 +263,7 @@ paga solo quando cambia il codice: il workflow tiene il binario in cache.
 | Workflow | Quando | Cosa fa |
 |---|---|---|
 | `check.yml` | il lunedì alle 03:17 UTC + avvio manuale | `iod run` → commit → pubblica il sito; apre una issue se fallisce |
+| `discover.yml` | il 2 di ogni mese alle 01:43 UTC + avvio manuale | `iod survey` e `iod discover` su ogni provincia già indicizzata, `iod apply`, poi `iod run` → commit → pubblica il sito; le schede fermate, o riviste da una persona con un'edizione più recente pubblicata, finiscono in una issue |
 | `ci.yml` | a ogni push e pull request | test, compilazione AOT, `iod validate` |
 | `site.yml` | a ogni push su `main` che cambia codice o dati + avvio manuale | `iod site` → pubblica il sito, dai dati già nel repository (nessuna richiesta ai siti dei comuni) |
 

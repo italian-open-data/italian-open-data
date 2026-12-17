@@ -1,0 +1,122 @@
+# The monthly run: read the municipalities' websites again, so that what changed there enters the index on
+# its own: new editions (the 2027 budget, the last quarter's payments), municipalities that opened their
+# site to automated clients, platforms that changed. Then the same steps as the weekly check.
+#
+#   survey    every province already in the index: platform, and whether a program may read the site
+#   discover  the transparency sections of the municipalities whose platform has an adapter
+#   apply     the findings into records; records reviewed by a person are never rewritten, and a reading
+#             that finds less than an earlier one is held (listed in an issue for a person to look at)
+#   run       validate, check every link, score, report, site
+name: Monthly discovery
+
+on:
+  schedule:
+    - cron: "43 1 2 * *" # the 2nd of every month at 01:43 UTC: off-peak, and never on the Monday of the weekly check's slot
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+
+# The same group as the weekly check: never two runs writing at the same time.
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Restore the iod binary
+        id: binary
+        uses: actions/cache@v6
+        with:
+          path: out/iod
+          key: iod-${{ runner.os }}-${{ hashFiles('src/**', 'global.json', 'Directory.Build.props') }}
+
+      - if: steps.binary.outputs.cache-hit != 'true'
+        uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: global.json
+
+      - if: steps.binary.outputs.cache-hit != 'true'
+        name: Build the iod binary (Native AOT)
+        run: dotnet publish src/ItalianOpenData.Cli -c Release -r linux-x64 -o out
+
+      - name: Survey the platforms
+        run: ./out/iod survey
+
+      - name: Discover the publications
+        run: ./out/iod discover
+
+      - name: Apply the findings
+        run: |
+          ./out/iod apply | tee apply.log
+          grep -E '^apply: (held|newer edition)' apply.log > to-review.txt || true
+
+      - name: Validate, check, score, report and build the site
+        run: ./out/iod run
+
+      - name: Commit the results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add survey discoveries territories observations state scores README.md README.it.md
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "Monthly discovery $(date -u +%F)"
+          git pull --rebase
+          git push
+
+      - name: Ask a person to look at what was held
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -s to-review.txt ]; then exit 0; fi
+          {
+            echo "The monthly discovery left these records as they were. Look at each and update it by hand:"
+            echo
+            echo "- **held**: the new reading found less than the record lists (a page that failed for a moment, or a section that moved);"
+            echo "- **newer edition**: a record reviewed by a person, for which a newer period is now published."
+            echo
+            echo '```'
+            cat to-review.txt
+            echo '```'
+            echo
+            echo "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          } > body.md
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Records to review after the monthly discovery ($(date -u +%F))" --body-file body.md
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: discover
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
+
+  report-failure:
+    needs: discover
+    if: failure()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Open an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "Monthly discovery failed ($(date -u +%F))" \
+            --body "The monthly discovery failed: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"

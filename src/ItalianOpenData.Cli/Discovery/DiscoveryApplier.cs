@@ -32,7 +32,16 @@ public static partial class DiscoveryApplier
         "XLSX", "XLS", "ODS", "PDF", "HTML", "DOCX", "DOC", "ODT", "ZIP",
     };
 
-    public sealed record Result(List<string> CreatedMunicipalities, List<string> WrittenRecords, List<string> KeptRecords, List<string> Skipped);
+    /// <param name="Held">Machine records kept because the new reading found less than they list: a page that failed for
+    /// a moment must not undo what an earlier reading found. A person decides.</param>
+    /// <param name="NewerThanReviewed">Records reviewed by a person (never rewritten) for which a newer period was found.</param>
+    public sealed record Result(
+        List<string> CreatedMunicipalities,
+        List<string> WrittenRecords,
+        List<string> KeptRecords,
+        List<string> Skipped,
+        List<string> Held,
+        List<string> NewerThanReviewed);
 
     public static async Task<Result> ApplyAsync(
         Repository repository,
@@ -42,7 +51,7 @@ public static partial class DiscoveryApplier
         Func<string, Task<PopulationFigure?>> population,
         DateOnly today)
     {
-        var result = new Result([], [], [], []);
+        var result = new Result([], [], [], [], [], []);
         foreach (var discovery in discoveries.Municipalities)
         {
             if (discovery.Problem is not null || discovery.Datasets.Count == 0)
@@ -85,9 +94,21 @@ public static partial class DiscoveryApplier
                 }
 
                 var current = existing?.Datasets.GetValueOrDefault(found.Dataset);
+                var latestFound = LatestPeriod(expected, target, found);
                 if (current is not null && !MayReplace(current))
                 {
                     result.KeptRecords.Add(current.File);
+                    if (latestFound is { } newer && LatestPeriod(current) is { } listed && newer.CompareTo(listed) > 0)
+                    {
+                        result.NewerThanReviewed.Add($"{current.File}: {newer} found, the record lists up to {listed}");
+                    }
+
+                    continue;
+                }
+
+                if (current is not null && Shrinks(current, latestFound) is { } why)
+                {
+                    result.Held.Add($"{current.File}: {why}");
                     continue;
                 }
 
@@ -161,6 +182,53 @@ public static partial class DiscoveryApplier
     private static partial Regex ProposalDateRegex();
 
     /// <summary>Only empty records and records the machine itself proposed may be rewritten.</summary>
+    /// <summary>The latest period the discovery found for the dataset, as the record would list it.</summary>
+    internal static Period? LatestPeriod(ExpectedDataset expected, SectionTarget target, DatasetDiscovery found)
+    {
+        if (found.Outcome != "found")
+        {
+            return null;
+        }
+
+        var kind = expected.Frequency.ExpectedPeriodKind() ?? PeriodKind.Current;
+        Period? latest = null;
+        foreach (var (text, _) in Editions(found, kind, target.PersonalData))
+        {
+            if (Period.TryParse(text, out var period) && (latest is null || period.CompareTo(latest.Value) > 0))
+            {
+                latest = period;
+            }
+        }
+
+        return latest;
+    }
+
+    /// <summary>The latest published period a record lists.</summary>
+    internal static Period? LatestPeriod(DatasetRecord record) =>
+        record.Editions.Where(e => e.Status == DatasetStatus.Published).Select(e => (Period?)e.Period).Max();
+
+    /// <summary>
+    /// Why a new reading must not replace a published record, or null if it may: it finds no period at all (the section
+    /// failed, emptied or moved), or its latest period is older than the record's. Either can be a page that failed for a
+    /// moment, so the record stays until a person looks.
+    /// </summary>
+    internal static string? Shrinks(DatasetRecord current, Period? latestFound)
+    {
+        if (current.Status != DatasetStatus.Published || LatestPeriod(current) is not { } listed)
+        {
+            return null;
+        }
+
+        if (latestFound is null)
+        {
+            return $"the new reading found no period, the record lists up to {listed}: kept until a person looks";
+        }
+
+        return latestFound.Value.CompareTo(listed) < 0
+            ? $"the new reading goes up to {latestFound}, the record lists up to {listed}: kept until a person looks"
+            : null;
+    }
+
     internal static bool MayReplace(DatasetRecord record) =>
         record.Curation?.VerifiedBy == MachineCurator
         || (record.Curation?.VerifiedBy is null && record.Status == DatasetStatus.ToVerify);

@@ -1,3 +1,4 @@
+using System.Globalization;
 using ItalianOpenData.Discovery;
 using ItalianOpenData.Discovery.Adapters;
 using ItalianOpenData.Model;
@@ -376,5 +377,31 @@ public class ParsecFileUrlTests
         const string before = "curation:\n  verified_on: 2026-12-16\n  notes: \"Proposed by iod discover on 2026-12-16: not reviewed\"\nissued: 2026-10-22\n";
         Assert.True(DiscoveryApplier.SameButForDates(before, before.Replace("2026-12-16", "2026-12-17")));
         Assert.False(DiscoveryApplier.SameButForDates(before, before.Replace("2026-10-22", "2026-11-30")));
+    }
+    [Theory]
+    [InlineData("2027", null)] // a new edition: the record is rewritten
+    [InlineData("2026", null)] // the same: rewritten (or left alone when only dates differ)
+    [InlineData("2025", "goes up to 2025")] // less than before: a page that failed for a moment must not undo it
+    [InlineData(null, "found no period")] // the section failed or moved
+    public void An_unattended_reading_never_takes_away_what_an_earlier_one_found(string? found, string? held)
+    {
+        var record = new DatasetRecord
+        {
+            Expected = "A01",
+            Status = DatasetStatus.Published,
+            File = "a01.yaml",
+            Editions = [new Edition { Period = new Period(PeriodKind.Year, int.Parse("2024", CultureInfo.InvariantCulture), 0) }, new Edition { Period = new Period(PeriodKind.Year, int.Parse("2026", CultureInfo.InvariantCulture), 0) }],
+        };
+        var why = DiscoveryApplier.Shrinks(record, found is null ? null : new Period(PeriodKind.Year, int.Parse(found, CultureInfo.InvariantCulture), 0));
+        if (held is null)
+        {
+            Assert.Null(why);
+        }
+        else
+        {
+            Assert.Contains(held, why, StringComparison.Ordinal);
+        }
+
+        Assert.Null(DiscoveryApplier.Shrinks(new DatasetRecord { Expected = "A01", Status = DatasetStatus.ToVerify, File = "a01.yaml" }, null));
     }
 }

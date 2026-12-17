@@ -45,7 +45,7 @@ When it finds the **website** closed (robots.txt forbids it, an anti-bot page, a
 drops the connection), every category A and B dataset nobody has researched is `unreadable`; when only
 the **transparency section** is closed, the category A ones are. Records a person researched keep
 their own score, link by link. The survey states what it saw and when; a municipality that opens its
-site is read, and scored, at the next survey.
+site is read, and scored, at the next survey: the monthly run (`discover.yml`, the 2nd of every month).
 
 ## Score of a dataset (0–100)
 

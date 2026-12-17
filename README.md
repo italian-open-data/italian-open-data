@@ -27,11 +27,11 @@ and file fingerprints.
 | | |
 |---|---:|
 | Municipalities indexed | **61** |
-| Datasets researched | **1019** of 1830 (55.7 %) |
-| Published · Missing · Not applicable · Closed to robots | 197 · 73 · 2 · 747 |
-| Links checked | 889, working **94.2 %** |
+| Datasets researched | **1008** of 1830 (55.1 %) |
+| Published · Missing · Not applicable · Closed to robots | 204 · 76 · 2 · 726 |
+| Links checked | 907, working **94.3 %** |
 | Machine-readable files | **0.8 %** of working links (CSV, JSON, XML, GTFS…) |
-| Closed to robots | **39** of 61: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
+| Closed to robots | **38** of 61: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
 
 | Municipality | Publication index | Coverage index | Census |
 |---|---:|---:|---:|
@@ -42,7 +42,7 @@ and file fingerprints.
 | Ascoli Satriano 🔒 | 0 | 0 | 70 % |
 | Biccari | 57.5 | 91.7 | 40 % |
 | Bovino 🔒 | 0 | 0 | 40 % |
-| Cagnano Varano 🔒 | 0 | 0 | 70 % |
+| Cagnano Varano | 44.7 | 70 | 33.3 % |
 | Candela | 6.5 | 8.3 | 40 % |
 | Carapelle | 40.1 | 66.7 | 30 % |
 | Carlantino 🔒 | 0 | 0 | 70 % |
@@ -101,32 +101,44 @@ and file fingerprints.
 
 In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings](https://italian-open-data.github.io/italian-open-data/rankings.html)**: category A only, same size, full research only.
 
-**Platform survey** (61 municipalities): platform recognised for 60, robots.txt forbids automated access for 21, website unreachable from the cloud for 12 → [details](survey/README.md)
+**Platform survey** (61 municipalities): platform recognised for 61, robots.txt forbids automated access for 21, website unreachable from the cloud for 11 → [details](survey/README.md)
 
 📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data.
 <!-- iod:stats:end -->
 
 ## Pilot
 
-Three municipalities of different size in the province of Foggia (Puglia):
-**Foggia** (large), **Cerignola** (medium) and **Stornara** (small).
+The province of Foggia (Puglia), all 61 municipalities; **Foggia** (large), **Cerignola** (medium)
+and **Stornara** (small) were researched by hand first.
 → [Browse the territories](territories/)
 
 ## How it works
 
+Two automatic runs on GitHub Actions, plus a person when a program cannot do it:
+
 ```
-catalog/expected.yaml           what should exist (30 datasets in 3 categories)
-territories/…/datasets/*.yaml   what we found, researched by people
+MONTHLY (2nd of the month)            what is published, and where
+  iod survey     every province in the index: which platform, may a program read the site?
+  iod discover   reads the "Amministrazione trasparente" of the platforms with an adapter
+  iod apply      new editions into the records; a reading that finds less is held for a person
         │
-        ▼  iod check  (weekly, GitHub Actions)
-observations/YYYY/MM.csv        every check, forever (append-only)
-state/latest.json               the last known state of every link
+        ▼
+territories/…/datasets/*.yaml         one record per dataset (found by a program or by a person)
         │
-        ▼  iod score · iod report · iod site
-scores/                         indexes and their history
-territories/…/README.md         a readable report per municipality
-GitHub Pages                    aggregate statistics
+        ▼  WEEKLY (Mondays) and after the monthly run
+  iod check      opens every link: does it work, did it change, what format is it really
+  iod score · iod report · iod site
+        │
+        ▼
+scores/ · territories/…/README.md · GitHub Pages (English and Italian)
 ```
+
+A person is needed only where the program stops: a platform with no adapter yet (written once, it
+reads every municipality on that platform), a dataset the adapter did not recognise, and the review of
+the records the program proposed. Records reviewed by a person are never rewritten by a program.
+
+To add a province: `iod survey --province <code>`, `iod discover --province <code>`,
+`iod apply --province <code>`, `iod run`, then commit. From then on the two runs include it.
 
 - [Action plan](docs/PLAN.md)
 - [Scoring methodology](docs/METHODOLOGY.md)
@@ -144,9 +156,9 @@ A single binary written in C# (.NET 10, Native AOT):
 | `iod check` | check every link politely (robots.txt, 2 s between requests to the same host) |
 | `iod score` · `iod report` · `iod site` | compute scores, write reports, build the statistics site |
 | `iod run` | all of the above |
-| `iod discover --province <code>` | for municipalities on a platform with an adapter, find the editions of each dataset in their *Amministrazione trasparente* ([results](discoveries/README.md)) |
-| `iod apply` | turn the discoveries into records marked `verified_by: iod-discover`, to be reviewed by a person; records a person has verified are never touched |
-| `iod survey --province <code>` | recognise the software platform of every municipality's website and *Amministrazione trasparente* ([results](survey/README.md)) |
+| `iod discover [--province <code>]` | for municipalities on a platform with an adapter, find the editions of each dataset in their *Amministrazione trasparente* ([results](discoveries/README.md)) |
+| `iod apply` | turn the discoveries into records marked `verified_by: iod-discover`, to be reviewed by a person; records a person has verified are never touched, and a reading that finds less than the record lists is held |
+| `iod survey [--province <code>]` | recognise the software platform of every municipality's website and *Amministrazione trasparente*, and whether a program may read them; with no option, every province already in the index ([results](survey/README.md)) |
 
 ## Licenses
 

@@ -26,7 +26,8 @@ const string Usage = """
       site                   Build the statistics site into site/
       run                    validate, check, score, report and site, in this order
       survey                 Recognise the software platforms of municipalities (list from IndicePA);
-                             writes survey/latest.json and survey/README.md
+                             writes survey/latest.json and survey/README.md; with no option, every
+                             province already in the index
       apply                  Turn discoveries/latest.json into records (new municipalities included), marked
                              'verified_by: iod-discover' until a person reviews them; every surveyed
                              municipality without a folder gets one, with 'to_verify' records
@@ -40,8 +41,9 @@ const string Usage = """
       --delay <seconds>  check: pause between two requests to the same host (default 2)
       --timeout <secs>   check: per-request timeout (default 30)
       --max-mb <n>       check: largest file to download, in MB (default 100)
-      --province <code>  survey, discover: the municipalities of this province (3-digit ISTAT code, e.g. 071)
-      --istat <code>     survey, discover: a single municipality (6-digit ISTAT code)
+      --province <code>  survey, discover, apply: the municipalities of this province (3-digit ISTAT code, e.g. 071)
+      --istat <code>     survey, discover, apply: a single municipality (6-digit ISTAT code)
+                         (discover and apply with neither: every surveyed municipality)
     """;
 
 if (args.Length == 0 || args[0] is "-h" or "--help" or "help")
@@ -262,9 +264,9 @@ async Task<int> RunSurvey()
 {
     var province = options.GetValueOrDefault("province");
     var istat = options.GetValueOrDefault("istat");
-    if ((province is null) == (istat is null))
+    if (province is not null && istat is not null)
     {
-        return UsageError("survey needs either --province <3-digit code> or --istat <6-digit code>");
+        return UsageError("survey takes either --province or --istat, not both");
     }
 
     if ((province is not null && (province.Length != 3 || !province.All(char.IsAsciiDigit)))
@@ -297,8 +299,17 @@ async Task<int> RunSurvey()
     var userAgent = $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})";
     client.DefaultRequestHeaders.TryAddWithoutValidation("User-Agent", userAgent);
 
+    // With no option: every province already in the index, so that the automatic run reads them all again.
+    var provinces = province is not null
+        ? [province]
+        : (RepositoryLoader.Load(root, new Diagnostics())?.Municipalities ?? []).Select(m => m.Info.IstatCode[..3]).Distinct().ToList();
+    if (istat is null && provinces.Count == 0)
+    {
+        return UsageError("survey needs --province <3-digit code> or --istat <6-digit code> while the index has no municipality");
+    }
+
     var all = await IndicePa.FetchMunicipalitiesAsync(client, CancellationToken.None);
-    var selected = all.Where(m => istat is not null ? m.IstatCode == istat : m.IstatCode.StartsWith(province!, StringComparison.Ordinal)).ToList();
+    var selected = all.Where(m => istat is not null ? m.IstatCode == istat : provinces.Any(p => m.IstatCode.StartsWith(p, StringComparison.Ordinal))).ToList();
     Console.WriteLine($"survey: {selected.Count} municipalities selected out of {all.Count} in IndicePA");
     if (selected.Count == 0)
     {
@@ -483,7 +494,17 @@ async Task<int> RunApply()
         }
     }
 
-    Console.WriteLine($"apply: {result.CreatedMunicipalities.Count} municipalities created, {result.WrittenRecords.Count} records written from discoveries, {scaffolded} to research by hand, {result.KeptRecords.Count} kept (already verified by a person)");
+    foreach (var kept in result.Held)
+    {
+        Console.WriteLine($"apply: held {kept}");
+    }
+
+    foreach (var newer in result.NewerThanReviewed)
+    {
+        Console.WriteLine($"apply: newer edition for a reviewed record {newer}");
+    }
+
+    Console.WriteLine($"apply: {result.CreatedMunicipalities.Count} municipalities created, {result.WrittenRecords.Count} records written from discoveries, {scaffolded} to research by hand, {result.KeptRecords.Count} kept (already verified by a person), {result.Held.Count} held (the new reading found less), {result.NewerThanReviewed.Count} reviewed records with a newer edition to add by hand");
     return Validate(out _) ? 0 : 1;
 }
 
