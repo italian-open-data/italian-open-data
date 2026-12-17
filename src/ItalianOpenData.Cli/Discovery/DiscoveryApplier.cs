@@ -94,7 +94,7 @@ public static partial class DiscoveryApplier
                 }
 
                 var current = existing?.Datasets.GetValueOrDefault(found.Dataset);
-                var latestFound = LatestPeriod(expected, target, found);
+                var latestFound = LatestPeriod(expected, target, found, DateOnly.FromDateTime(discovery.DiscoveredAt.UtcDateTime));
                 if (current is not null && !MayReplace(current))
                 {
                     result.KeptRecords.Add(current.File);
@@ -178,12 +178,15 @@ public static partial class DiscoveryApplier
     internal static bool SameButForDates(string a, string b) =>
         ProposalDateRegex().Replace(a.ReplaceLineEndings("\n"), "$1DATE") == ProposalDateRegex().Replace(b.ReplaceLineEndings("\n"), "$1DATE");
 
+    [GeneratedRegex(@"\bal\s+(?<day>\d{1,2})[./\-_](?<month>\d{1,2})[./\-_](?<year>20\d{2})\b", RegexOptions.IgnoreCase)]
+    private static partial Regex QuarterEndRegex();
+
     [GeneratedRegex(@"(verified_on: |Proposed by iod discover on )\d{4}-\d{2}-\d{2}")]
     private static partial Regex ProposalDateRegex();
 
     /// <summary>Only empty records and records the machine itself proposed may be rewritten.</summary>
     /// <summary>The latest period the discovery found for the dataset, as the record would list it.</summary>
-    internal static Period? LatestPeriod(ExpectedDataset expected, SectionTarget target, DatasetDiscovery found)
+    internal static Period? LatestPeriod(ExpectedDataset expected, SectionTarget target, DatasetDiscovery found, DateOnly asOf)
     {
         if (found.Outcome != "found")
         {
@@ -192,7 +195,7 @@ public static partial class DiscoveryApplier
 
         var kind = expected.Frequency.ExpectedPeriodKind() ?? PeriodKind.Current;
         Period? latest = null;
-        foreach (var (text, _) in Editions(found, kind, target.PersonalData))
+        foreach (var (text, _) in Editions(found, kind, target.PersonalData, asOf))
         {
             if (Period.TryParse(text, out var period) && (latest is null || period.CompareTo(latest.Value) > 0))
             {
@@ -214,7 +217,8 @@ public static partial class DiscoveryApplier
     /// </summary>
     internal static string? Shrinks(DatasetRecord current, Period? latestFound)
     {
-        if (current.Status != DatasetStatus.Published || LatestPeriod(current) is not { } listed)
+        var listed = LatestPeriod(current);
+        if (current.Status != DatasetStatus.Published || listed is null)
         {
             return null;
         }
@@ -224,7 +228,7 @@ public static partial class DiscoveryApplier
             return $"the new reading found no period, the record lists up to {listed}: kept until a person looks";
         }
 
-        return latestFound.Value.CompareTo(listed) < 0
+        return latestFound.Value.CompareTo(listed.Value) < 0
             ? $"the new reading goes up to {latestFound}, the record lists up to {listed}: kept until a person looks"
             : null;
     }
@@ -267,7 +271,7 @@ public static partial class DiscoveryApplier
         // The date of the discovery, not of this run: applying the same discoveries again changes nothing.
         today = DateOnly.FromDateTime(municipality.DiscoveredAt.UtcDateTime);
         var kind = expected.Frequency.ExpectedPeriodKind() ?? PeriodKind.Current;
-        var editions = Editions(found, kind, target.PersonalData).ToList();
+        var editions = Editions(found, kind, target.PersonalData, today).ToList();
         var outcome = found.Outcome;
         var section = found.SectionUrls.FirstOrDefault();
         string status;
@@ -364,8 +368,15 @@ public static partial class DiscoveryApplier
     /// becomes the last quarter it can cover: Q4 for past years, the last quarter ended before publication for
     /// this year. Editions without files are left out (except where files are withheld on purpose).
     /// </summary>
-    internal static IEnumerable<(string Period, List<(string Url, string? Format)> Files)> Editions(DatasetDiscovery found, PeriodKind kind, bool personalData)
+    internal static IEnumerable<(string Period, List<(string Url, string? Format)> Files)> Editions(DatasetDiscovery found, PeriodKind kind, bool personalData, DateOnly? asOf = null)
     {
+        // A file that does not name its quarter is put in the last quarter it can cover, but never in one that had not
+        // ended when the section was read. Files that name their month are left alone: monthly data of the quarter in
+        // progress are real.
+        Period? lastEnded = asOf is { } on
+            ? (on.Month <= 3 ? new Period(PeriodKind.Quarter, on.Year - 1, 4) : new Period(PeriodKind.Quarter, on.Year, (on.Month - 1) / 3))
+            : null;
+
         var byPeriod = new Dictionary<Period, List<DiscoveredDocument>>();
         void Add(Period period, IEnumerable<DiscoveredDocument> documents)
         {
@@ -424,7 +435,18 @@ public static partial class DiscoveryApplier
 
             var published = edition.Items.Select(i => i.PublishedOn).Where(d => d is not null).Max();
             var quarter = published is { } date && date.Year == period.Year ? Math.Max(1, (date.Month - 1) / 3) : 4;
-            Add(new Period(PeriodKind.Quarter, period.Year, quarter), documents);
+            var assigned = new Period(PeriodKind.Quarter, period.Year, quarter);
+            if (lastEnded is { } last && assigned.CompareTo(last) > 0)
+            {
+                if (last.Year != period.Year)
+                {
+                    continue; // a year that has no ended quarter yet
+                }
+
+                assigned = last;
+            }
+
+            Add(assigned, documents);
         }
 
         foreach (var (period, documents) in byPeriod.OrderByDescending(p => p.Key).Take(3))
@@ -449,6 +471,17 @@ public static partial class DiscoveryApplier
         if (TitleParser.Exact(text, PeriodKind.Quarter) is { } quarter)
         {
             return quarter;
+        }
+
+        // "risultati al 30.06.2026": the quarter that ends on that date.
+        if (QuarterEndRegex().Match(text) is { Success: true } end)
+        {
+            var endMonth = int.Parse(end.Groups["month"].Value, CultureInfo.InvariantCulture);
+            var endDay = int.Parse(end.Groups["day"].Value, CultureInfo.InvariantCulture);
+            if ((endMonth, endDay) is (3, 31) or (6, 30) or (9, 30) or (12, 31))
+            {
+                return new Period(PeriodKind.Quarter, int.Parse(end.Groups["year"].Value, CultureInfo.InvariantCulture), endMonth / 3);
+            }
         }
 
         return TitleParser.Exact(text, PeriodKind.Month) is { } month

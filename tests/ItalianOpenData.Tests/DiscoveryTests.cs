@@ -355,6 +355,22 @@ public class DiscoveryApplierTests
         using var empty = System.Text.Json.JsonDocument.Parse("""{"errore": "non trovato"}""");
         Assert.Null(DiscoveryApplier.ParsePopulation(empty));
     }
+
+    [Fact]
+    public void A_quarter_that_has_not_ended_is_never_proposed()
+    {
+        var edition = Edition("2026", true, null, "indicatore III trimestre 2026.pdf", "delibera n. 235 risultati indici al 30.06.2026.pdf", "relazione.pdf");
+        var found = new DatasetDiscovery { Dataset = "A04", Outcome = "found", Editions = [edition] };
+        var result = DiscoveryApplier.Editions(found, PeriodKind.Quarter, personalData: false, new DateOnly(2026, 12, 17)).ToList();
+        Assert.Equal(["2026-Q3", "2026-Q2"], result.Select(r => r.Period)); // relazione.pdf: Q4 has not ended, so Q3
+        // In February 2026 no quarter of 2026 has ended: the file that names none is left out, those that name one stay.
+        Assert.Equal(["2026-Q3", "2026-Q2"], DiscoveryApplier.Editions(found, PeriodKind.Quarter, personalData: false, new DateOnly(2026, 2, 10)).Select(r => r.Period));
+        var monthly = Edition("2026", true, null, "Tassi Assenze Novembre 2026.pdf", "Tassi Assenze Settembre 2026.pdf");
+        var absences = new DatasetDiscovery { Dataset = "A07", Outcome = "found", Editions = [monthly] };
+        Assert.Equal(["2026-Q4", "2026-Q3"], DiscoveryApplier.Editions(absences, PeriodKind.Quarter, personalData: false, new DateOnly(2026, 12, 17)).Select(r => r.Period));
+        Assert.Equal("2026-Q2", DiscoveryApplier.OwnQuarter("risultati al 30.06.2026")?.ToString());
+        Assert.Null(DiscoveryApplier.OwnQuarter("delibera del 29.09.2026"));
+    }
 }
 
 public class ParsecFileUrlTests
@@ -404,4 +420,5 @@ public class ParsecFileUrlTests
 
         Assert.Null(DiscoveryApplier.Shrinks(new DatasetRecord { Expected = "A01", Status = DatasetStatus.ToVerify, File = "a01.yaml" }, null));
     }
+
 }
