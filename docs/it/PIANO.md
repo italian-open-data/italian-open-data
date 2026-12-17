@@ -140,8 +140,8 @@ personali; il file pulito pesa meno di 50 MB. Nella sperimentazione puntiamo a *
    sezione), **Maggioli JCityGov** (Monte Sant'Angelo, Stornara; legge la griglia dietro ogni sezione e
    mai l'albo pretorio, e per i contributi legge solo l'anno e la data di ogni atto), **Traspare**
    (Deliceto) e **Siscom** (Accadia, Candela). Il robots.txt di Siscom vieta la cartella che contiene
-   i file, quindi le sue proposte restano fuori dalle schede finché la metodologia non decide come
-   conta un file elencato ma non verificabile ([punto aperto 13](PUNTI-APERTI.md)): `iod apply` scrive
+   i file: l'adattatore li elenca dalle pagine delle sezioni e il metodo li valuta 0, perché nessun
+   programma può leggerli. `iod apply` scrive
    solo le proposte degli adattatori segnati `available` in `catalog/platforms.yaml`. Il censimento
    preferisce l'indirizzo della trasparenza già presente in una scheda e non scambia mai l'albo
    pretorio per la sezione trasparenza. Insieme hanno trovato un'edizione per 183 ricerche su 240 (20 comuni)
@@ -174,12 +174,17 @@ personali; il file pulito pesa meno di 50 MB. Nella sperimentazione puntiamo a *
 
 Limiti: 100 MB per file, 30 secondi di timeout, 2 nuovi tentativi per timeout ed errori del server.
 
-## 8. Punteggio (metodo v0.1)
+## 8. Punteggio (metodo v0.2)
 
-Dettagli in [METODOLOGIA.md](METODOLOGIA.md). In breve, ogni dato censito riceve da 0 a 100 punti:
-**disponibilità 30, formato 25, tempestività 25, completezza storica 10, licenza e documentazione
-10**. Un dato mancante vale 0. Le componenti che non si possono misurare (per esempio la
-tempestività di un orario senza periodo) vengono escluse e il totale viene riproporzionato.
+Dettagli in [METODOLOGIA.md](METODOLOGIA.md). L'obiettivo sono dati che chiunque possa riusare in
+modo automatico, facile e veloce, quindi **ciò che un programma non riesce a leggere conta come non
+pubblicato**. Ogni dato censito riceve da 0 a 100 punti: **disponibilità 30, formato 25,
+tempestività 25, completezza storica 10, licenza e documentazione 10**. Un dato mancante vale 0, e
+così uno di cui nessun link è leggibile da un programma (robots.txt, pagine anti-bot, server che
+rifiutano la connessione). Anche un comune il cui sito è chiuso ai client automatici viene
+valutato: ciò che lì nessuno ha potuto censire è `unreadable`, 0 punti. Le componenti che non si
+applicano (per esempio la tempestività di un orario senza periodo) vengono escluse e il totale viene
+riproporzionato.
 
 Per ogni comune, due indici separati:
 
@@ -214,6 +219,10 @@ Accanto, pagine che rendono leggibile tutto ciò che abbiamo senza aprire JSON o
 - **le scoperte** (`discoveries/latest.json`): l'ultimo periodo trovato per ogni dataset e i dettagli;
   i titoli delle pubblicazioni che nominano persone non sono mai mostrati, solo il loro numero;
 - **i link non funzionanti**: ogni link fallito all'ultimo controllo, con la data da cui fallisce.
+
+Ogni pagina esiste in inglese (`site/`) e in italiano (`site/it/`), con un link per cambiare lingua; i
+dati da scaricare sono in comune. I comuni chiusi agli accessi automatici sono segnalati in ogni pagina,
+con il motivo (robots.txt, pagina anti-bot, connessioni rifiutate).
 
 Nessuno script o font esterno, tema chiaro e scuro, funziona sui telefoni.
 

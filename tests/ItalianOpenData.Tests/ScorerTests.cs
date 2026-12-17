@@ -1,5 +1,6 @@
 using ItalianOpenData.Model;
 using ItalianOpenData.Scoring;
+using ItalianOpenData.Survey;
 
 namespace ItalianOpenData.Tests;
 
@@ -129,5 +130,69 @@ public class ScorerTests
         // 3 of 5 catalog entries researched.
         Assert.Equal(60, result.CensusProgress);
         Assert.Equal(2, result.ToVerify);
+    }
+
+    [Fact]
+    public void Files_robots_txt_forbids_score_zero_license_included()
+    {
+        var record = Fixtures.Published("A02", "CC-BY-4.0", true, ("2025", "https://e.org/25.pdf", "PDF"));
+        var state = Fixtures.State(("https://e.org/25.pdf", "blocked_by_robots", null));
+
+        var score = Score("A02", Fixtures.Municipality(), state, record);
+
+        Assert.Equal(0, score.Score);
+        Assert.Equal(0, score.LinksWorking);
+        Assert.Contains("robots.txt", Assert.Single(score.Actions), StringComparison.Ordinal); // the one thing to fix
+    }
+
+    [Fact]
+    public void A_site_closed_to_robots_scores_zero_where_nobody_could_research()
+    {
+        var a02 = Fixtures.Published("A02", "CC-BY-4.0", true,
+            ("2023", "https://e.org/23.csv", "CSV"), ("2024", "https://e.org/24.csv", "CSV"), ("2025", "https://e.org/25.csv", "CSV"));
+        var state = Fixtures.State(("https://e.org/23.csv", "ok", "CSV"), ("https://e.org/24.csv", "ok", "CSV"), ("https://e.org/25.csv", "ok", "CSV"));
+        var entry = Fixtures.Entry(Fixtures.Municipality(), a02);
+        var closed = MachineAccess.Of(new SurveyEntry
+        {
+            IstatCode = "071099",
+            Name = "Esempio",
+            Result = "robots_blocked",
+            Problem = "website: robots.txt forbids automated access",
+        });
+
+        var result = Scorer.ScoreMunicipality(Fixtures.Catalog(), entry, state, Today, closed);
+
+        // What a person researched keeps its own score; A07 (category A) and B01 (category B) become unreadable.
+        Assert.Equal(100, result.Datasets.Single(d => d.Id == "A02").Score);
+        var a07 = result.Datasets.Single(d => d.Id == "A07");
+        Assert.Equal(Scorer.Unreadable, a07.Status);
+        Assert.Equal(0, a07.Score);
+        Assert.Contains("robots.txt", Assert.Single(a07.Actions), StringComparison.Ordinal);
+        Assert.Equal(Scorer.Unreadable, result.Datasets.Single(d => d.Id == "B01").Status);
+        Assert.Equal("to_verify", result.Datasets.Single(d => d.Id == "C01").Status); // other bodies' data are elsewhere
+        Assert.Equal("robots_txt", result.Access!.Reason);
+        Assert.Equal("website", result.Access.Scope);
+    }
+
+    [Theory]
+    [InlineData("robots_blocked", "website: robots.txt forbids automated access", null, "website", "robots_txt")]
+    [InlineData("robots_blocked", "transparency page: robots.txt forbids automated access", null, "transparency", "robots_txt")]
+    [InlineData("website_unreachable", "website: anti-bot challenge page instead of content (retry later)", 200, "website", "anti_bot")]
+    [InlineData("website_unreachable", "website: HTTP 403 (platform recognised from DNS)", 403, "website", "unreachable")]
+    [InlineData("known_platform", "transparency page: TLS/certificate error (Connection reset by peer.)", null, "transparency", "unreachable")]
+    [InlineData("known_platform", null, null, "open", "open")]
+    public void The_survey_says_what_was_closed_and_why(string result, string? problem, int? status, string scope, string reason)
+    {
+        var access = MachineAccess.Of(new SurveyEntry
+        {
+            IstatCode = "071099",
+            Name = "Esempio",
+            Result = result,
+            Problem = problem,
+            WebsiteHttpStatus = status,
+            TransparencyHttpStatus = result == "known_platform" && problem is null ? 200 : null,
+        });
+        Assert.Equal(scope, ItalianOpenData.Yaml.EnumText.ToSnake(access.Scope));
+        Assert.Equal(reason, access.Reason);
     }
 }

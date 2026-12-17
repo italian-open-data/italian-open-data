@@ -1,4 +1,4 @@
-# Metodologia del punteggio (v0.1)
+# Metodologia del punteggio (v0.2)
 
 > Traduzione di [docs/METHODOLOGY.md](../METHODOLOGY.md), che fa fede.
 > Il codice che la applica è [`Scorer.cs`](../../src/ItalianOpenData.Cli/Scoring/Scorer.cs).
@@ -9,9 +9,21 @@
 1. **Misurare ciò che vive il cittadino**: il dato si trova, si apre, si riusa, è aggiornato?
 2. **Misurare solo ciò che si può verificare in automatico e che chiunque può ripetere.** Il
    giudizio umano si limita al censimento (il dato esiste? dove?).
-3. **Non premiare né penalizzare ciò che non si può misurare.** Una componente che non si applica
-   viene esclusa e il totale viene riproporzionato.
-4. **Ogni punteggio basso è accompagnato da azioni concrete** per migliorarlo.
+3. **Un dato aperto è un dato che un programma può leggere.** L'obiettivo sono dati che chiunque
+   possa riusare in modo automatico, facile e veloce. Ciò che un client automatico non riesce a
+   leggere (lo vieta il robots.txt, c'è una pagina anti-bot, il server rifiuta la connessione) conta
+   come non pubblicato: 0 punti.
+4. **Una componente che non si applica viene esclusa** e il totale viene riproporzionato (es. la
+   tempestività di un dato che non ha periodi).
+5. **Ogni punteggio basso è accompagnato da azioni concrete** per migliorarlo.
+
+### Cosa cambia nella v0.2 (dicembre 2026)
+
+- Un dato di cui nessun link è leggibile da un programma vale **0**, compresi licenza e
+  documentazione (nella v0.1 conservava fino a 10 punti).
+- Un comune il cui sito, o la cui "Amministrazione trasparente", è chiuso ai client automatici non
+  resta più fuori: ogni dato che lì nessuno ha potuto censire è `unreadable` e vale 0.
+- I link vietati dal robots.txt contano come non funzionanti, come già i link rotti.
 
 ## Stato di un dato
 
@@ -21,13 +33,26 @@
 | `missing` | cercato e non trovato | sì, con 0 punti |
 | `not_applicable` | non si applica (es. niente autobus urbani) | no |
 | `to_verify` | non ancora cercato | no, ma abbassa l'avanzamento del censimento |
+| `unreadable` | non censito perché il sito è chiuso ai client automatici (vedi sotto) | sì, con 0 punti |
 
 Se `municipality.yaml` imposta un servizio a `false` (es. `urban_public_transport: false`), i dati
 che ne dipendono sono `not_applicable` qualunque cosa dica la scheda.
 
+### Siti chiusi ai client automatici
+
+Il [censimento](../../survey/README.md) apre la home page e la sezione "Amministrazione trasparente"
+di ogni comune come farebbe un programma educato: legge prima il robots.txt e non lo aggira mai.
+Quando trova chiuso il **sito** (lo vieta il robots.txt, una pagina anti-bot, un server che rifiuta o
+interrompe la connessione), ogni dato delle categorie A e B che nessuno ha censito è `unreadable`;
+quando è chiusa solo la **sezione trasparenza**, lo sono quelli della categoria A. Le schede censite
+da una persona mantengono il proprio punteggio, link per link. Il censimento registra cosa ha visto e
+quando; un comune che apre il proprio sito viene letto, e valutato, al censimento successivo.
+
 ## Punteggio di un dato (0–100)
 
-Contano solo i link **funzionanti all'ultimo controllo** (`ok` o `not_modified`).
+Contano solo i link **funzionanti all'ultimo controllo** (`ok` o `not_modified`). Un link vietato
+dal robots.txt non viene aperto e conta come non funzionante. **Se nessun link del dato funziona,
+vale 0**, qualunque cosa diano le altre componenti.
 
 | Componente | Max | Regola |
 |---|---|---|
@@ -37,7 +62,8 @@ Contano solo i link **funzionanti all'ultimo controllo** (`ok` o `not_modified`)
 | **Completezza storica** | 10 | solo dati periodici. Quota degli ultimi 3 periodi attesi disponibili |
 | **Licenza e documentazione** | 10 | licenza aperta esplicita 5 (nessuna licenza: 2, perché per legge il dato è aperto per default; licenza non aperta: 0) + pagina che descrive contenuto e data di aggiornamento 5 |
 
-**Totale** = punti ottenuti ÷ massimo delle componenti applicabili × 100. Un dato `missing` vale 0.
+**Totale** = punti ottenuti ÷ massimo delle componenti applicabili × 100. Un dato `missing` o
+`unreadable`, o di cui nessun link funziona, vale 0.
 
 ### Quale edizione dovrebbe già esserci?
 
@@ -68,16 +94,19 @@ applica le regole qui sopra:
 
 - mette in classifica solo il **punteggio della categoria A**: i dati che ogni comune deve
   pubblicare in "Amministrazione Trasparente", così tutti sono misurati sulla stessa lista;
-- un comune entra quando **tutti i suoi dati di categoria A sono censiti** (nessuno `to_verify`);
-  fino ad allora il punteggio parziale è mostrato a parte, con il motivo;
+- un comune entra quando **tutti i suoi dati di categoria A sono censiti** (nessuno `to_verify`;
+  `unreadable` conta come censito, con 0 punti); fino ad allora il punteggio parziale è mostrato a
+  parte, con il motivo;
 - una classifica **per classe dimensionale**, e una classe va in classifica solo da 3 comuni
   confrontabili; a pari punteggio, pari posizione.
 - Il metodo, il codice e le osservazioni grezze sono pubblici: chiunque può ricalcolare ogni numero.
 
-## Limiti noti della v0.1
+## Limiti noti della v0.2
 
 - Il controllo dei PDF trova i font, non valuta la qualità dell'OCR: una scansione con un livello
   di testo OCR invisibile conta come PDF con testo.
 - Un foglio di calcolo che contiene solo l'immagine di una tabella conta come foglio di calcolo.
 - La tempestività dei dati `current`, `continuous` e `on_event` non viene valutata.
 - Il campo `documented` si compila a mano durante il censimento.
+- Un server che interrompe solo le connessioni dai data center (il controllo settimanale gira nel
+  cloud) è chiuso ai client automatici per questo metodo, anche se da una connessione di casa si apre.

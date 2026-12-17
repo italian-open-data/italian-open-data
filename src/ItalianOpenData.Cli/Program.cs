@@ -28,7 +28,8 @@ const string Usage = """
       survey                 Recognise the software platforms of municipalities (list from IndicePA);
                              writes survey/latest.json and survey/README.md
       apply                  Turn discoveries/latest.json into records (new municipalities included), marked
-                             'verified_by: iod-discover' until a person reviews them
+                             'verified_by: iod-discover' until a person reviews them; every surveyed
+                             municipality without a folder gets one, with 'to_verify' records
       discover               Read the transparency sections of surveyed municipalities whose platform has
                              an adapter; writes proposals to discoveries/latest.json and discoveries/README.md
 
@@ -435,7 +436,10 @@ async Task<int> RunApply()
     discoveries.Municipalities = discoveries.Municipalities
         .Where(m => istat is not null ? m.IstatCode == istat : province is null || m.IstatCode.StartsWith(province, StringComparison.Ordinal))
         .ToList();
-    if (discoveries.Municipalities.Count == 0)
+    var surveyed = SurveyWriter.Load(root).Municipalities
+        .Where(e => istat is not null ? e.IstatCode == istat : province is null || e.IstatCode.StartsWith(province, StringComparison.Ordinal))
+        .ToList();
+    if (discoveries.Municipalities.Count == 0 && surveyed.Count == 0)
     {
         Console.Error.WriteLine($"error: nothing to apply in {DiscoveryWriter.LatestFile}: run 'iod discover' first");
         return 3;
@@ -461,6 +465,13 @@ async Task<int> RunApply()
         Console.WriteLine($"apply: skipped {skipped}");
     }
 
+    // Every surveyed municipality gets a folder, even when nothing could be read: method v0.2 scores it too.
+    if (Validate(out var current))
+    {
+        result.CreatedMunicipalities.AddRange(await DiscoveryApplier.CreateSurveyedAsync(
+            current!, surveyed, code => DiscoveryApplier.FetchPopulationAsync(client, code), today));
+    }
+
     // The datasets outside the transparency map (B, C) get 'to_verify' records, as `iod scaffold` would.
     var scaffolded = 0;
     if (result.CreatedMunicipalities.Count > 0 && Validate(out var reloaded))
@@ -479,7 +490,7 @@ async Task<int> RunApply()
 void Score(Repository repository)
 {
     var state = StateFile.Load(Path.Combine(root, RepoPaths.StateFile));
-    var scores = Scorer.Score(repository, state, today, now);
+    var scores = Scorer.Score(repository, state, today, now, SurveyWriter.Load(root).Municipalities);
     ScoreWriter.WriteLatest(root, scores);
     ScoreWriter.AppendHistory(root, scores);
     foreach (var m in scores.Municipalities)

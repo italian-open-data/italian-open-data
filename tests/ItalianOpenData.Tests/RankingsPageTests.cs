@@ -96,14 +96,39 @@ public class RankingsPageTests
     [Fact]
     public void Explains_why_a_municipality_is_not_comparable()
     {
-        var blocked = Municipality("071001", "Blocked", "small", null, Dataset("A01", "to_verify"));
-        var survey = new SurveyFile
-        {
-            Municipalities = [new SurveyEntry { IstatCode = "071001", Name = "Blocked", Result = "robots_blocked" }],
-        };
-        var input = Inputs(survey, blocked);
-        Assert.Equal("1 of 1 datasets still to research: its website forbids automated reading (robots.txt)", RankingsPage.Why(input, RankingsPage.Entries(input)[0]));
+        var waiting = Municipality("071001", "Waiting", "small", null, Dataset("A01", "to_verify"));
+        var input = Inputs(null, waiting);
+        Assert.Equal("1 of 1 datasets still to research by hand", RankingsPage.Why(input, RankingsPage.Entries(input)[0]));
         Assert.Contains("Not yet comparable", RankingsPage.Page(input), StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public void A_municipality_closed_to_robots_is_ranked_at_zero_with_the_reason_in_both_languages()
+    {
+        var open = Municipality("071001", "Aperto", "small", 50, Dataset("A01", "published"));
+        var closed = Municipality("071002", "Chiuso", "small", 0, Dataset("A01", Scorer.Unreadable));
+        closed.Access = new AccessScore("website", "robots_txt", "website: robots.txt forbids automated access", DateTimeOffset.UnixEpoch);
+        var input = Inputs(null, open, closed, Municipality("071003", "Terzo", "small", 20, Dataset("A01", "published")));
+        try
+        {
+            L.Set("en");
+            var english = Text(RankingsPage.Page(input));
+            Assert.Contains("closed to robots: robots.txt forbids it", english, StringComparison.Ordinal);
+            Assert.True(english.IndexOf("Aperto", StringComparison.Ordinal) < english.IndexOf("Chiuso", StringComparison.Ordinal));
+
+            L.Set("it");
+            var italian = Text(RankingsPage.Page(input));
+            Assert.Contains("<html lang=\"it\">", italian, StringComparison.Ordinal);
+            Assert.Contains("<h2>Comuni piccoli</h2>", italian, StringComparison.Ordinal);
+            Assert.Contains("chiuso ai robot: lo vieta il robots.txt", italian, StringComparison.Ordinal);
+            Assert.Contains(">50,0<", italian, StringComparison.Ordinal); // decimal comma for people
+            Assert.Contains("width:50%", italian, StringComparison.Ordinal); // but never in CSS
+            Assert.Contains("href=\"../rankings.html\"", italian, StringComparison.Ordinal); // the way back to English
+        }
+        finally
+        {
+            L.Set("en");
+        }
     }
 
     [Fact]

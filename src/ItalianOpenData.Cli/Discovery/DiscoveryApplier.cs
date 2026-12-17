@@ -109,6 +109,48 @@ public static partial class DiscoveryApplier
     }
 
     /// <summary>
+    /// Creates the folder of every surveyed municipality that has none yet, so that it is scored too: a municipality
+    /// whose site is closed to automated clients scores 0 rather than being left out (method v0.2). Its records are
+    /// created afterwards by <see cref="Scaffold"/>, as 'to_verify'.
+    /// </summary>
+    public static async Task<List<string>> CreateSurveyedAsync(
+        Repository repository,
+        IEnumerable<SurveyEntry> entries,
+        Func<string, Task<PopulationFigure?>> population,
+        DateOnly today)
+    {
+        var created = new List<string>();
+        foreach (var entry in entries)
+        {
+            if (repository.Municipalities.Any(m => m.Info.IstatCode == entry.IstatCode))
+            {
+                continue;
+            }
+
+            var sibling = repository.Municipalities.FirstOrDefault(m => m.Info.Province.IstatCode == entry.IstatCode[..3]);
+            if (sibling is null)
+            {
+                continue;
+            }
+
+            var directory = Path.Combine(Path.GetDirectoryName(sibling.Directory)!, $"{entry.IstatCode}-{Scaffold.Slug(entry.Name)}");
+            if (Directory.Exists(directory))
+            {
+                continue;
+            }
+
+            Directory.CreateDirectory(Path.Combine(directory, RepoPaths.DatasetsDir));
+            var stub = new MunicipalityDiscovery { IstatCode = entry.IstatCode, Name = entry.Name, Platform = entry.TransparencyPlatform ?? "unknown", TransparencyUrl = entry.TransparencyUrl };
+            var yaml = MunicipalityYaml(stub, entry, sibling.Info, await population(entry.IstatCode), today)
+                .Replace("# Created by `iod apply`", "# Created by `iod apply` from the survey", StringComparison.Ordinal);
+            File.WriteAllText(Path.Combine(directory, RepoPaths.MunicipalityFile), yaml, new UTF8Encoding(false));
+            created.Add(RepoPaths.Relative(repository.Root, directory));
+        }
+
+        return created;
+    }
+
+    /// <summary>
     /// True when two records differ only in the date of the proposal (<c>verified_on</c> and "Proposed by iod discover
     /// on …"), so that finding the same thing again changes no file. Any other date, such as a publication's, counts.
     /// </summary>

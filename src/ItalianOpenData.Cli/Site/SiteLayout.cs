@@ -6,15 +6,15 @@ namespace ItalianOpenData.Site;
 /// <summary>The frame shared by every page of the site: styles, navigation, footer and the tooltip and filter scripts.</summary>
 public static class SiteLayout
 {
-    /// <summary>The pages in the navigation bar: file (from the site root), label.</summary>
-    public static readonly (string File, string Label)[] Navigation =
+    /// <summary>The pages in the navigation bar: file (from the root of the language), label in the page's language.</summary>
+    public static IEnumerable<(string File, string Label)> Navigation =>
     [
-        ("index.html", "Overview"),
-        ("municipalities/index.html", "Municipalities"),
-        ("rankings.html", "Rankings"),
-        ("survey.html", "Platform survey"),
-        ("discoveries.html", "Discoveries"),
-        ("links.html", "Broken links"),
+        ("index.html", L.T("Overview", "Panoramica")),
+        ("municipalities/index.html", L.T("Municipalities", "Comuni")),
+        ("rankings.html", L.T("Rankings", "Classifiche")),
+        ("survey.html", L.T("Platform survey", "Piattaforme")),
+        ("discoveries.html", L.T("Discoveries", "Scoperte")),
+        ("links.html", L.T("Broken links", "Link rotti")),
     ];
 
     private const string Css = """
@@ -61,6 +61,9 @@ public static class SiteLayout
         nav.site a{text-decoration:none}
         nav.site a[aria-current]{font-weight:600;color:var(--ink)}
         nav.site .brand{font-weight:600;color:var(--ink);margin-right:8px}
+        nav.site .lang{margin-left:auto;border:1px solid var(--border);border-radius:10px;padding:0 8px;font-size:14px}
+        .st-unreadable{background:#fde2e1}
+        @media (prefers-color-scheme:dark){.st-unreadable{background:#4a1717}}
         .badge{display:inline-block;padding:1px 8px;border-radius:10px;font-size:13px;line-height:1.5;border:1px solid var(--border);white-space:nowrap;background:var(--page)}
         .st-published{background:#d9f3e5}.st-missing{background:#fde2e1}.st-to_verify{background:#fdf0cc}.st-not_applicable{background:var(--grid)}
         .st-machine{background:#e8e2fb}
@@ -100,26 +103,35 @@ public static class SiteLayout
         section.card>p:last-child{margin-bottom:0}
         """;
 
-    /// <param name="prefix">The way back to the site root from this page: "" or "../".</param>
+    /// <param name="prefix">The way back to the root of the language from this page: "" or "../".</param>
     /// <param name="current">The navigation entry of this page, by file.</param>
-    public static void Open(StringBuilder b, string title, string description, string prefix, string? current)
+    /// <param name="self">This page, from the root of the language, for the link to the other language (default: <paramref name="current"/>).</param>
+    public static void Open(StringBuilder b, string title, string description, string prefix, string? current, string? self = null)
     {
-        b.Append("<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n");
+        self ??= current ?? "index.html";
+        var other = L.It ? $"../{prefix}{self}" : $"{prefix}it/{self}";
+        b.Append($"<!DOCTYPE html>\n<html lang=\"{L.Code}\">\n<head>\n<meta charset=\"utf-8\">\n");
         b.Append("<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n");
         b.Append($"<title>{E(title)}</title>\n<meta name=\"description\" content=\"{E(description)}\">\n");
+        b.Append($"<link rel=\"alternate\" hreflang=\"{(L.It ? "en" : "it")}\" href=\"{E(other)}\">\n");
         b.Append("<style>\n").Append(Css).Append("\n</style>\n</head>\n<body>\n<div class=\"viz-root\">\n<main>\n");
-        b.Append($"<nav class=\"site\" aria-label=\"Site\"><a class=\"brand\" href=\"{prefix}index.html\">Italian Open Data</a>");
+        b.Append($"<nav class=\"site\" aria-label=\"{L.T("Site", "Sito")}\"><a class=\"brand\" href=\"{prefix}index.html\">Italian Open Data</a>");
         foreach (var (file, label) in Navigation)
         {
             b.Append($"<a href=\"{prefix}{file}\"{(file == current ? " aria-current=\"page\"" : "")}>{E(label)}</a>");
         }
 
+        b.Append(L.It
+            ? $"<a class=\"lang\" href=\"{E(other)}\" hreflang=\"en\" lang=\"en\">English</a>"
+            : $"<a class=\"lang\" href=\"{E(other)}\" hreflang=\"it\" lang=\"it\">Italiano</a>");
         b.Append("</nav>\n");
     }
 
     public static void Close(StringBuilder b)
     {
-        b.Append("<footer><p>Italian Open Data is a civic, independent project. It is not affiliated with any public administration. Data is linked from its official sources; we only store descriptions, check results and file fingerprints.</p></footer>\n");
+        b.Append(L.T(
+            "<footer><p>Italian Open Data is a civic, independent project. It is not affiliated with any public administration. Data is linked from its official sources; we only store descriptions, check results and file fingerprints.</p></footer>\n",
+            "<footer><p>Italian Open Data è un progetto civico e indipendente, non legato ad alcuna pubblica amministrazione. I dati sono collegati dalle fonti ufficiali; conserviamo solo descrizioni, esiti dei controlli e impronte dei file.</p></footer>\n"));
         b.Append("""
             </main>
             </div>

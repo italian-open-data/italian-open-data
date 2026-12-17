@@ -136,9 +136,8 @@ clean file is under 50 MB. The pilot aims for **zero or one** copy.
    the subsections municipalities add under a section), **Maggioli JCityGov** (Monte Sant'Angelo,
    Stornara; it reads the grid behind each section and never the albo pretorio, and for grants it
    reads only the year and the date of each act), **Traspare** (Deliceto) and **Siscom** (Accadia,
-   Candela). Siscom's robots.txt forbids the folder that holds the files, so its proposals stay out
-   of the records until the method decides how a listed but unverifiable file counts
-   ([open point 13](OPEN-POINTS.md)): `iod apply` only writes proposals from adapters marked
+   Candela). Siscom's robots.txt forbids the folder that holds the files: the adapter lists them from the
+   section pages, and the method scores them 0, since no program may read them. `iod apply` only writes proposals from adapters marked
    `available` in `catalog/platforms.yaml`. The survey prefers the transparency address a record
    already holds, and never takes the albo pretorio for the transparency section. Together they found
    an edition for 183 of 240 dataset searches (20 municipalities) with no human help; on Foggia, where the pilot was
@@ -168,12 +167,16 @@ clean file is under 50 MB. The pilot aims for **zero or one** copy.
 
 Limits: 100 MB per file, 30 s timeout, 2 retries for timeouts and server errors.
 
-## 8. Score (method v0.1)
+## 8. Score (method v0.2)
 
-Full details in [METHODOLOGY.md](METHODOLOGY.md). In short, each researched dataset gets 0–100
-points: **availability 30, format 25, timeliness 25, historical completeness 10, license and
-documentation 10**. A missing dataset gets 0. Components that cannot be judged (e.g. timeliness of
-a timetable with no period) are left out and the total is rescaled.
+Full details in [METHODOLOGY.md](METHODOLOGY.md). The goal is data anyone can reuse automatically,
+easily and quickly, so **what a program cannot read counts as not published**. Each researched
+dataset gets 0–100 points: **availability 30, format 25, timeliness 25, historical completeness 10,
+license and documentation 10**. A missing dataset gets 0, and so does one none of whose links a
+program can read (robots.txt, anti-bot pages, servers that refuse the connection). A municipality
+whose site is closed to automated clients is scored too: what nobody could research there is
+`unreadable`, 0 points. Components that do not apply (e.g. timeliness of a timetable with no
+period) are left out and the total is rescaled.
 
 Per municipality, two separate indexes:
 
@@ -208,6 +211,10 @@ Alongside it, pages that make everything we hold readable without opening JSON o
 - **the discoveries** (`discoveries/latest.json`): the latest period found for every dataset, and the
   details; titles of publications that name people are never shown, only their number;
 - **broken links**: every link that failed at the last check, with since when.
+
+Every page exists in English (`site/`) and Italian (`site/it/`), with a link to switch language; the
+downloads are shared by both. Municipalities closed to automated clients are marked on every page,
+with the reason (robots.txt, anti-bot page, connections refused).
 
 No external scripts or fonts, light and dark theme, works on phones.
 

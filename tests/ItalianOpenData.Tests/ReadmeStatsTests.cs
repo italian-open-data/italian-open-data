@@ -69,6 +69,6 @@ public class ReadmeStatsTests
         var block = ReadmeStats.Block(Sample(), null, null, "it");
         Assert.Contains("| Foggia | 61,5 | 75 | 66,7 % |", block, StringComparison.Ordinal);
         Assert.Contains("**33,3 %**", block, StringComparison.Ordinal);
-        Assert.Contains("site/index.html", block, StringComparison.Ordinal);
+        Assert.Contains("site/it/index.html", block, StringComparison.Ordinal);
     }
 }

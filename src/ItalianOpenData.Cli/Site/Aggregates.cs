@@ -35,6 +35,9 @@ public sealed class Aggregates
 
     public int ToVerify { get; init; }
 
+    /// <summary>Datasets nobody could research because the site is closed to automated clients (score 0).</summary>
+    public int Unreadable { get; init; }
+
     public int LinksTotal { get; init; }
 
     public int LinksWorking { get; init; }
@@ -74,6 +77,7 @@ public sealed class Aggregates
             Missing = all.Count(d => d.Status == "missing"),
             NotApplicable = all.Count(d => d.Status == "not_applicable"),
             ToVerify = all.Count(d => d.Status == "to_verify"),
+            Unreadable = all.Count(d => d.Status == Scorer.Unreadable),
             LinksTotal = state.Urls.Count,
             LinksWorking = state.Urls.Values.Count(u => u.Outcome is "ok" or "not_modified"),
         };
@@ -99,7 +103,7 @@ public sealed class Aggregates
             .Take(10));
 
         aggregates.MunicipalityScores.AddRange(scores.Municipalities.Select(m => new MunicipalitySummary(
-            m.IstatCode, m.Name, m.Province, m.SizeClass, m.PublicationIndex, m.CoverageIndex, m.CensusProgress, m.LinksWorking, m.LinksTotal)));
+            m.IstatCode, m.Name, m.Province, m.SizeClass, m.PublicationIndex, m.CoverageIndex, m.CensusProgress, m.LinksWorking, m.LinksTotal, m.Access)));
 
         var historyPath = Path.Combine(root, RepoPaths.ScoresHistoryFile);
         if (File.Exists(historyPath))
@@ -133,6 +137,7 @@ public sealed record MunicipalitySummary(
     double? CoverageIndex,
     double CensusProgress,
     int LinksWorking,
-    int LinksTotal);
+    int LinksTotal,
+    AccessScore? Access = null);
 
 public sealed record HistoryPoint(DateOnly Date, string IstatCode, double Value);

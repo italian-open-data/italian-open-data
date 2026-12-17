@@ -35,7 +35,11 @@ public static class ReadmeStats
         string NotARanking,
         string Survey,
         string SiteLink,
-        string SiteLocal);
+        string SiteLocal,
+        string Folder,
+        string Closed,
+        string ClosedDetail,
+        string ClosedMark);
 
     private static readonly Labels English = new(
         '.',
@@ -59,7 +63,11 @@ public static class ReadmeStats
         "In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings]({0})**: category A only, same size, full research only.",
         "**Platform survey** ({0} municipalities): platform recognised for {1}, robots.txt forbids automated access for {2}, website unreachable from the cloud for {3} → [details](survey/README.md)",
         "📊 **[Open the statistics page]({0})**: charts, history and all the data as open data.",
-        "📊 The statistics page is published on GitHub Pages by the weekly run (local build: `site/index.html`).");
+        "📊 The statistics page is published on GitHub Pages by the weekly run (local build: `site/index.html`).",
+        "",
+        "Closed to robots",
+        "their website or Amministrazione trasparente cannot be read by a program: their data score 0",
+        "🔒 closed to robots: what nobody could research there scores 0 (method v0.2).");
 
     private static readonly Labels Italian = new(
         ',',
@@ -83,7 +91,11 @@ public static class ReadmeStats
         "In ordine alfabetico: comuni di dimensione diversa, e censiti in misura diversa, non sono confrontabili. 🏆 **[Classifiche]({0})**: solo categoria A, stessa dimensione, solo comuni censiti per intero.",
         "**Censimento delle piattaforme** ({0} comuni): piattaforma riconosciuta per {1}, il robots.txt vieta l'accesso automatico per {2}, sito irraggiungibile dal cloud per {3} → [dettagli](survey/README.md)",
         "📊 **[Apri la pagina delle statistiche]({0})**: grafici, storico e tutti i dati in formato aperto.",
-        "📊 La pagina delle statistiche è pubblicata su GitHub Pages dal giro settimanale (copia locale: `site/index.html`).");
+        "📊 La pagina delle statistiche è pubblicata su GitHub Pages dal giro settimanale (copia locale: `site/it/index.html`).",
+        "it/",
+        "Chiusi ai robot",
+        "il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0",
+        "🔒 chiuso ai robot: ciò che lì nessuno ha potuto censire vale 0 (metodo v0.2).");
 
     /// <summary>Rewrites the block in each README that has the markers; returns the files changed.</summary>
     public static IReadOnlyList<string> Update(string root, Aggregates aggregates, SurveyFile? survey, string? siteUrl)
@@ -177,9 +189,11 @@ public static class ReadmeStats
         sb.Append("| | |\n|---|---:|\n");
         sb.Append(CultureInfo.InvariantCulture, $"| {l.Municipalities} | **{a.Municipalities}** |\n");
         sb.Append(CultureInfo.InvariantCulture, $"| {l.Researched} | **{researched}** {l.Of} {pairs} ({Pct(researched, pairs)}) |\n");
-        sb.Append(CultureInfo.InvariantCulture, $"| {l.Published} · {l.Missing} · {l.NotApplicable} | {a.Published} · {a.Missing} · {a.NotApplicable} |\n");
+        sb.Append(CultureInfo.InvariantCulture, $"| {l.Published} · {l.Missing} · {l.NotApplicable} · {l.Closed} | {a.Published} · {a.Missing} · {a.NotApplicable} · {a.Unreadable} |\n");
         sb.Append(CultureInfo.InvariantCulture, $"| {l.Links} | {a.LinksTotal}, {l.Working} **{Pct(a.LinksWorking, a.LinksTotal)}** |\n");
         sb.Append(CultureInfo.InvariantCulture, $"| {l.MachineReadable} | **{Pct(machineReadable, a.LinksWorking)}** {l.MachineReadableNote} |\n");
+        var closed = a.MunicipalityScores.Count(m => m.Access is not null);
+        sb.Append(CultureInfo.InvariantCulture, $"| {l.Closed} | **{closed}** {l.Of} {a.Municipalities}: {l.ClosedDetail} |\n");
         sb.Append('\n');
 
         if (a.MunicipalityScores.Count > 0)
@@ -189,11 +203,16 @@ public static class ReadmeStats
             foreach (var m in a.MunicipalityScores.OrderBy(m => m.Name, StringComparer.Ordinal))
             {
                 sb.Append(CultureInfo.InvariantCulture,
-                    $"| {m.Name} | {(m.PublicationIndex is { } p ? N(p) : "–")} | {(m.CoverageIndex is { } c ? N(c) : "–")} | {N(m.CensusProgress)} % |\n");
+                    $"| {m.Name}{(m.Access is null ? "" : " 🔒")} | {(m.PublicationIndex is { } p ? N(p) : "–")} | {(m.CoverageIndex is { } c ? N(c) : "–")} | {N(m.CensusProgress)} % |\n");
             }
 
             sb.Append('\n');
-            var rankings = siteUrl is null ? "site/rankings.html" : siteUrl.TrimEnd('/') + "/rankings.html";
+            if (closed > 0)
+            {
+                sb.Append(l.ClosedMark).Append("\n\n");
+            }
+
+            var rankings = siteUrl is null ? $"site/{l.Folder}rankings.html" : $"{siteUrl.TrimEnd('/')}/{l.Folder}rankings.html";
             sb.Append(string.Format(CultureInfo.InvariantCulture, l.NotARanking, rankings)).Append("\n\n");
         }
 
@@ -207,7 +226,7 @@ public static class ReadmeStats
             sb.Append('\n');
         }
 
-        sb.Append(siteUrl is null ? l.SiteLocal : string.Format(CultureInfo.InvariantCulture, l.SiteLink, siteUrl)).Append('\n');
+        sb.Append(siteUrl is null ? l.SiteLocal : string.Format(CultureInfo.InvariantCulture, l.SiteLink, $"{siteUrl.TrimEnd('/')}/{l.Folder}")).Append('\n');
         return sb.ToString();
     }
 }

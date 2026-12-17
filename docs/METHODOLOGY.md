@@ -1,4 +1,4 @@
-# Scoring methodology (v0.1)
+# Scoring methodology (v0.2)
 
 > Italian translation: [docs/it/METODOLOGIA.md](it/METODOLOGIA.md).
 > The code that implements this document is [`Scorer.cs`](../src/ItalianOpenData.Cli/Scoring/Scorer.cs).
@@ -9,9 +9,20 @@
 1. **Measure what citizens experience**: can the data be found, opened, reused, and is it up to date?
 2. **Only measure what can be verified automatically and repeated by anyone.** Human judgement is
    limited to the census (does the dataset exist, where).
-3. **Never reward or punish what cannot be measured.** A component that does not apply is left out
-   and the total is rescaled.
-4. **Every low score comes with concrete actions** to raise it.
+3. **Open data are data a program can read.** The goal is data that anyone can reuse automatically,
+   easily and quickly. What an automated client cannot read (robots.txt forbids it, an anti-bot page
+   stands in the way, the server refuses the connection) counts as not published: 0 points.
+4. **A component that does not apply is left out** and the total is rescaled (e.g. timeliness of a
+   dataset that has no periods).
+5. **Every low score comes with concrete actions** to raise it.
+
+### What changed in v0.2 (December 2026)
+
+- A dataset none of whose links a program can read scores **0**, license and documentation included
+  (in v0.1 it kept up to 10 points).
+- A municipality whose site, or whose "Amministrazione trasparente", is closed to automated clients is
+  no longer left out: every dataset nobody could research there is `unreadable` and scores 0.
+- Links forbidden by robots.txt count as not working, as broken links already did.
 
 ## Status of a dataset
 
@@ -21,13 +32,26 @@
 | `missing` | researched and not found | yes, with 0 points |
 | `not_applicable` | does not apply (e.g. no urban buses) | no |
 | `to_verify` | not researched yet | no, but lowers the census progress |
+| `unreadable` | not researched because the site is closed to automated clients (see below) | yes, with 0 points |
 
 If `municipality.yaml` sets a service flag to `false` (e.g. `urban_public_transport: false`), the
 datasets that depend on it are `not_applicable` whatever their record says.
 
+### Sites closed to automated clients
+
+The [survey](../survey/README.md) opens the home page and the "Amministrazione trasparente" section of
+every municipality, as a polite program would: it reads robots.txt first and never gets around it.
+When it finds the **website** closed (robots.txt forbids it, an anti-bot page, a server that refuses or
+drops the connection), every category A and B dataset nobody has researched is `unreadable`; when only
+the **transparency section** is closed, the category A ones are. Records a person researched keep
+their own score, link by link. The survey states what it saw and when; a municipality that opens its
+site is read, and scored, at the next survey.
+
 ## Score of a dataset (0–100)
 
-Only links that **work at the last check** count (`ok` or `not_modified`).
+Only links that **work at the last check** count (`ok` or `not_modified`). A link that robots.txt
+forbids is not opened, and counts as not working. **If no link of the dataset works, it scores 0**,
+whatever the other components would give.
 
 | Component | Max | Rule |
 |---|---|---|
@@ -37,7 +61,8 @@ Only links that **work at the last check** count (`ok` or `not_modified`).
 | **Historical completeness** | 10 | periodic datasets only. Share of the last 3 expected periods that are available |
 | **License and documentation** | 10 | explicit open license 5 (none stated: 2, because Italian law makes it open by default; non-open license: 0) + landing page describing content and update date 5 |
 
-**Total** = points obtained ÷ maximum of the applicable components × 100. A `missing` dataset scores 0.
+**Total** = points obtained ÷ maximum of the applicable components × 100. A `missing` or `unreadable`
+dataset, and one none of whose links works, scores 0.
 
 ### Which edition should already be out?
 
@@ -68,15 +93,18 @@ fairness rules above:
 
 - it ranks the **category A score** only: the datasets every municipality must publish in
   "Amministrazione Trasparente", so every municipality is measured on the same list;
-- a municipality enters once **all its category A datasets are researched** (none `to_verify`);
-  until then its partial score is shown apart, with the reason;
+- a municipality enters once **all its category A datasets are researched** (none `to_verify`;
+  `unreadable` counts as researched, with 0 points); until then its partial score is shown apart,
+  with the reason;
 - one ranking **per size class**, and a class is ranked only from 3 comparable municipalities;
   ties share a position.
 - The method, the code and the raw observations are public: anyone can recompute every number.
 
-## Known limits of v0.1
+## Known limits of v0.2
 
 - The PDF check finds fonts, not OCR quality: a scan with an invisible OCR layer counts as text.
 - A spreadsheet that is really a picture of a table counts as a spreadsheet.
 - Timeliness of `current`, `continuous` and `on_event` datasets is not judged.
 - `documented` is set by hand during the census.
+- A server that drops connections from data-centre addresses only (as the weekly check runs in the
+  cloud) is closed to automated clients for this method, even if it opens from a home connection.

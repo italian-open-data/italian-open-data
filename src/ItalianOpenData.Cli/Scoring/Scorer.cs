@@ -1,18 +1,23 @@
 using ItalianOpenData.Checks;
 using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
+using ItalianOpenData.Survey;
 using ItalianOpenData.Yaml;
 
 namespace ItalianOpenData.Scoring;
 
 /// <summary>
-/// Scoring method v0.1 (see docs/METHODOLOGY.md). Each assessed dataset gets 0–100 points from five
-/// components; components that cannot be judged (e.g. timeliness of a non-periodic dataset) are left
-/// out and the total is rescaled, so no dataset gains or loses points for what cannot be measured.
+/// Scoring method v0.2 (see docs/METHODOLOGY.md). Each assessed dataset gets 0–100 points from five
+/// components; components that do not apply (e.g. timeliness of a non-periodic dataset) are left
+/// out and the total is rescaled. Data must be readable by an automated client: a dataset none of whose
+/// links can be read scores 0, and so does every dataset of a site closed to robots (<see cref="MachineAccess"/>).
 /// </summary>
 public static class Scorer
 {
-    public const string MethodVersion = "0.1";
+    public const string MethodVersion = "0.2";
+
+    /// <summary>The status of a dataset that could not be researched because the site is closed to automated clients.</summary>
+    public const string Unreadable = "unreadable";
 
     private const double AvailabilityMax = 30;
     private const double FormatMax = 25;
@@ -21,10 +26,11 @@ public static class Scorer
     private const double LicenseMax = 10;
     private const int CompletenessWindow = 3;
 
-    public static ScoresFile Score(Repository repository, StateFile state, DateOnly today, DateTimeOffset generatedAt)
+    public static ScoresFile Score(Repository repository, StateFile state, DateOnly today, DateTimeOffset generatedAt, IReadOnlyList<SurveyEntry>? survey = null)
     {
+        var entries = (survey ?? []).ToDictionary(e => e.IstatCode, StringComparer.Ordinal);
         var municipalities = repository.Municipalities
-            .Select(m => ScoreMunicipality(repository.Catalog, m, state, today))
+            .Select(m => ScoreMunicipality(repository.Catalog, m, state, today, MachineAccess.Of(entries.GetValueOrDefault(m.Info.IstatCode))))
             .ToList();
 
         return new ScoresFile
@@ -38,10 +44,11 @@ public static class Scorer
         };
     }
 
-    public static MunicipalityScore ScoreMunicipality(Catalog catalog, MunicipalityEntry municipality, StateFile state, DateOnly today)
+    public static MunicipalityScore ScoreMunicipality(Catalog catalog, MunicipalityEntry municipality, StateFile state, DateOnly today, MachineAccess? access = null)
     {
+        access ??= MachineAccess.Open;
         var datasets = catalog.Datasets
-            .Select(expected => ScoreDataset(catalog, expected, municipality, state, today))
+            .Select(expected => ScoreDataset(catalog, expected, municipality, state, today, access))
             .ToList();
 
         var result = new MunicipalityScore
@@ -58,6 +65,8 @@ public static class Scorer
             Missing = datasets.Count(d => d.Status == "missing"),
             NotApplicable = datasets.Count(d => d.Status == "not_applicable"),
             ToVerify = datasets.Count(d => d.Status == "to_verify"),
+            Unreadable = datasets.Count(d => d.Status == Unreadable),
+            Access = access.Scope == AccessScope.Open ? null : new AccessScore(EnumText.ToSnake(access.Scope), access.Reason, access.Problem, access.SurveyedAt),
             LinksTotal = datasets.Sum(d => d.LinksTotal),
             LinksWorking = datasets.Sum(d => d.LinksWorking),
         };
@@ -76,11 +85,16 @@ public static class Scorer
         return result;
     }
 
-    public static DatasetScore ScoreDataset(Catalog catalog, ExpectedDataset expected, MunicipalityEntry municipality, StateFile state, DateOnly today)
+    public static DatasetScore ScoreDataset(Catalog catalog, ExpectedDataset expected, MunicipalityEntry municipality, StateFile state, DateOnly today, MachineAccess? access = null)
     {
+        access ??= MachineAccess.Open;
         municipality.Datasets.TryGetValue(expected.Id, out var record);
         var status = EffectiveStatus(expected, municipality.Info, record);
         var category = catalog.Category(expected.Category);
+
+        // Nobody could research it, because the site is closed to automated clients: for the method that is the same
+        // as not publishing it. What a person found and recorded is still scored on its own links.
+        var unreadable = status == DatasetStatus.ToVerify && access.Closes(expected.Category);
         var score = new DatasetScore
         {
             Id = expected.Id,
@@ -90,7 +104,7 @@ public static class Scorer
             Priority = EnumText.ToSnake(expected.Priority),
             Frequency = EnumText.ToSnake(expected.Frequency),
             Holder = EnumText.ToSnake(expected.Holder),
-            Status = EnumText.ToSnake(status),
+            Status = unreadable ? Unreadable : EnumText.ToSnake(status),
             CountsForPublicationIndex = (category?.CountsForPublicationIndex ?? false) && expected.Holder == Holder.Municipality,
             RecordFile = record?.File,
         };
@@ -103,6 +117,18 @@ public static class Scorer
             expectedLatest = Period.ExpectedLatest(kind!.Value, expected.EffectiveDueAfterMonths, today);
             score.ExpectedLatestPeriod = expectedLatest.Value.ToString();
             score.ExpectedLatestDueDate = expectedLatest.Value.DueDate(expected.EffectiveDueAfterMonths);
+        }
+
+        if (unreadable)
+        {
+            score.Score = 0;
+            score.Actions.Add(access.Reason switch
+            {
+                "robots_txt" => "Allow automated clients in robots.txt: data that a program cannot read cannot be reused.",
+                "anti_bot" => "Serve the pages to automated clients too, without an anti-bot challenge.",
+                _ => "Make the site reachable by automated clients: the server refuses or drops their connections.",
+            });
+            return score;
         }
 
         if (record is null || status is DatasetStatus.NotApplicable or DatasetStatus.ToVerify)
@@ -138,6 +164,10 @@ public static class Scorer
         }
 
         score.AvailableAnywhere = available.Count > 0 || otherWorking;
+        if (score.LinkProblems.Any(p => p.Outcome == "blocked_by_robots"))
+        {
+            score.Actions.Add("Allow automated clients in robots.txt for these files: a program cannot read them today.");
+        }
 
         if (status == DatasetStatus.Missing)
         {
@@ -227,7 +257,17 @@ public static class Scorer
         ScoreComponent?[] components = [score.Availability, score.Format, score.Timeliness, score.Completeness, score.License];
         var points = components.Sum(c => c?.Points ?? 0);
         var max = components.Sum(c => c?.Max ?? 0);
-        score.Score = max == 0 ? 0 : Round(100.0 * points / max);
+
+        // Nothing a program can read: a license or a description does not make up for it.
+        score.Score = latestAvailable is null && !otherWorking ? 0 : max == 0 ? 0 : Round(100.0 * points / max);
+
+        // Published, but robots.txt forbids every file: that is the one thing to fix, the rest would follow.
+        if (score.Score == 0 && score.LinkProblems.Count > 0 && score.LinkProblems.All(p => p.Outcome == "blocked_by_robots"))
+        {
+            score.Actions.Clear();
+            score.Actions.Add("Allow automated clients in robots.txt for these files: a program cannot read them today.");
+        }
+
         return score;
     }
 

@@ -11,8 +11,8 @@ and the outcome.
 | # | Point | Why it is open | What would close it |
 |---|---|---|---|
 | 1 | **Reading the municipalities on Halley** (34 in the province of Foggia, the largest group) | Halley's transparency portals (`*.halleyweb.it`, `www.halleyweb.com`, `egov.hseweb.it`) reset connections from cloud addresses; Halley-hosted websites forbid unnamed bots in `robots.txt`; Lesina's portal (`halleyegov.it`) does the same. We do not get around either, from another network or through copies. | Halley or the municipalities allow `ItalianOpenDataBot` (draft request: [outreach/halley-access-request.it.md](outreach/halley-access-request.it.md)), or an official read-only export. Then: study the portal and write the adapter. |
-| 2 | **Websites unreachable from the cloud** (12 in the province) | Some are Halley, some are not; we cannot tell a block from a fault from here. | Same request as point 1 for Halley; for the others, ask the municipality. |
-| 3 | **Cagnano Varano** | Its website serves an anti-bot page. | Ask the municipality. |
+| 2 | **Websites unreachable from the cloud** (12 in the province) | Some are Halley, some are not; we cannot tell a block from a fault from here. Since method v0.2 their datasets score 0 until a program can read them. | Same request as point 1 for Halley; for the others, ask the municipality. |
+| 3 | **Cagnano Varano** | Its website serves an anti-bot page; since method v0.2 its datasets score 0. | Ask the municipality. |
 | 4 | **Parsec's SOAP API** | It exposes write operations without authentication. We never use it. | Report it privately to Parsec. |
 
 ## Coverage and quality
@@ -23,8 +23,8 @@ and the outcome.
 | 6 | **Foggia: A12 (PIAO) not found by the adapter** | Foggia publishes it under the performance plan section. | Teach the section locator that alternative, or leave it to the person-verified record. |
 | 7 | **Category C (C01–C09)** | Data published by other bodies; a source is known (Cruscotto Italia) but not wired. | A reader for Cruscotto Italia. |
 | 8 | **Weekly link check will outgrow 60 minutes** | Most links are on one Parsec host, 2 s apart; more municipalities mean more links. | Check the latest edition every week and rotate older editions. |
-| 13 | **Scoring links that robots.txt forbids** | Siscom (Accadia, Candela) lists its files on public pages, but robots.txt forbids the folder that holds them, so `iod check` cannot verify them. Today the score would count them as not working, which contradicts principle 3 of the methodology ("never punish what cannot be measured"). The Siscom adapter is written; its discoveries stay proposals. | Decide in the methodology (v0.2) how a listed but unverifiable file counts; then mark the Siscom adapter `available`. |
 | 14 | **Stornara between two portals** | The home page now links a new Maggioli JCityGov transparency portal, which is still empty ("0 risultati"); the publications are on the old one. The records researched by hand are kept; the discoverer finds nothing new. | Check again in a few months; when the new portal fills up, rediscover Stornara. |
+| 15 | **Reading closed municipalities again** | The survey that says a site is closed to robots runs by hand; a municipality that opens its site stays at 0 until the next survey. | A monthly workflow: `iod survey`, `iod apply`, then score, report and site, in the same concurrency group as the weekly check. |
 
 ## Project
 
@@ -41,3 +41,4 @@ and the outcome.
 |---|---|---|
 | 2026-12-16 | GitHub organisation | Created: `italian-open-data`. |
 | 2026-12-16 | Name | "Italian Open Data", for now. |
+| 2026-12-17 | 13 · Scoring links that robots.txt forbids | Decided: what a program cannot read counts as not published, 0 points (method v0.2). The same holds for whole sites closed to automated clients. Siscom records are now applied. |

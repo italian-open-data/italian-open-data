@@ -54,6 +54,12 @@ public sealed class MunicipalityScore
 
     public int ToVerify { get; set; }
 
+    /// <summary>Datasets nobody could research because the site is closed to automated clients (method v0.2: score 0).</summary>
+    public int Unreadable { get; set; }
+
+    /// <summary>Set when the last survey found the site, or its transparency section, closed to automated clients.</summary>
+    public AccessScore? Access { get; set; }
+
     public int LinksTotal { get; set; }
 
     public int LinksWorking { get; set; }
@@ -121,5 +127,8 @@ public sealed class DatasetScore
 }
 
 public sealed record ScoreComponent(double Points, double Max);
+
+/// <summary>What was closed (website or transparency), why (robots_txt, anti_bot, unreachable) and when it was seen.</summary>
+public sealed record AccessScore(string Scope, string Reason, string? Problem, DateTimeOffset? SurveyedAt);
 
 public sealed record LinkProblem(string Url, string Outcome, string? Problem, DateTimeOffset? FailingSince);

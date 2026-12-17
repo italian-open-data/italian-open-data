@@ -80,9 +80,9 @@ platforms:
   - id: siscom
     name: Siscom
     kind: transparency
-    # The adapter exists, but robots.txt forbids the folder of the files (/portals/<n>/SiscomArchivio/): their links
-    # cannot be checked, so the discoveries stay proposals until the method says how to score them (OPEN-POINTS #13).
-    adapter: planned
+    # robots.txt forbids the folder of the files (/portals/<n>/SiscomArchivio/): the adapter lists them from the
+    # section pages, and method v0.2 scores them 0 because no program may read them.
+    adapter: available
     match_html: ['SiscomVociMenu', '/SiscomArchivio/']
     seen_in: Accadia, Candela
 
