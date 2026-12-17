@@ -7,7 +7,7 @@
 #             finds less than an earlier one is held (both listed in one issue, "Records to review")
 #   run       every link at least every 7 days; then score, report and the site
 #
-# To add a province: Actions → Daily update → Run workflow, with its ISTAT code in "province".
+# To add provinces: Actions → Daily update → Run workflow, with their ISTAT codes in "province" ("073 074 075").
 #
 # Each step has a time budget: it starts nothing new once it is spent, saves what it did, and what is left comes
 # first the next night. Municipalities never read (a province just added) always come first.
@@ -21,7 +21,7 @@ on:
   workflow_dispatch:
     inputs:
       province:
-        description: "Add a province to the index: its 3-digit ISTAT code (e.g. 072 for Bari). Leave empty for a normal run."
+        description: "Add provinces to the index: their 3-digit ISTAT codes, separated by spaces or commas (e.g. 072 for Bari; 073 074 075). Leave empty for a normal run."
         required: false
         default: ""
 
@@ -60,13 +60,22 @@ jobs:
         name: Build the iod binary (Native AOT)
         run: dotnet publish src/ItalianOpenData.Cli -c Release -r linux-x64 -o out
 
-      # A province to add is surveyed whole; its municipalities, never read, then come first in every other step.
+      # Provinces to add are surveyed whole; their municipalities, never read, then come first in every other step.
       - name: Survey the platforms
         env:
           PROVINCE: ${{ inputs.province }}
         run: |
-          if [ -n "$PROVINCE" ]; then
-            ./out/iod survey --province "$PROVINCE"
+          codes=$(echo "$PROVINCE" | tr ',;' '  ')
+          if [ -n "${codes// /}" ]; then
+            for code in $codes; do
+              if ! [[ "$code" =~ ^[0-9]{3}$ ]]; then
+                echo "::error::'$code' is not a 3-digit ISTAT province code"
+                exit 1
+              fi
+            done
+            for code in $codes; do
+              ./out/iod survey --province "$code"
+            done
           else
             ./out/iod survey --max-age 30 --budget 20
           fi

@@ -192,9 +192,11 @@ Each step has a time budget: it starts nothing new once it is spent, and what is
 night. So no run gets near GitHub's time limit, however many municipalities there are; if the budgets do not
 suffice, the cycle gets longer, not the run.
 
-To add a province: on GitHub, *Actions → Daily update → Run workflow*, with its ISTAT code in "province"
-(e.g. `072` for Bari). That run surveys the whole province and creates its municipalities (province and region
-from the ISTAT list); from then on every night reads them first, because they were never read.
+To add provinces: on GitHub, *Actions → Daily update → Run workflow*, with their ISTAT codes in "province"
+(e.g. `072` for Bari, or `073 074 075` for three at once). That run surveys the whole provinces and creates their
+municipalities (province and region from the ISTAT list); from then on every night reads them first, because they
+were never read. Many municipalities at once take a few nights to be read in full: each step stops at its time
+budget and the rest comes first the next night.
 
 - [Action plan](docs/PLAN.md)
 - [Scoring methodology](docs/METHODOLOGY.md)
