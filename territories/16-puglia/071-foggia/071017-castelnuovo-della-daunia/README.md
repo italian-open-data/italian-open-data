@@ -8,7 +8,7 @@ ISTAT 071017 · Province of Foggia · Puglia · small municipality
 |---|---|---|---|
 | 53.9 | 91.7 % | 40 % | 50 / 51 |
 
-Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 15:22 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 16:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.

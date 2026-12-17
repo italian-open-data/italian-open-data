@@ -22,13 +22,13 @@ and file fingerprints.
 <!-- iod:stats:start -->
 ## Latest figures
 
-*Updated automatically by the daily run on 2026-12-17 · scoring method v0.2*
+*Updated automatically by the update run of 2026-12-17 · scoring method v0.2*
 
 | | |
 |---|---:|
 | Municipalities indexed | **256** |
-| Datasets researched | **3639** of 7680 (47.4 %) |
-| Published · Missing · Not applicable · Closed to robots | 598 · 121 · 2 · 2918 |
+| Datasets researched | **3621** of 7680 (47.1 %) |
+| Published · Missing · Not applicable · Closed to robots | 598 · 121 · 2 · 2900 |
 | Links checked | 2644, working **93.3 %** |
 | Machine-readable files | **1.2 %** of working links (CSV, JSON, XML, GTFS…) |
 | Closed to robots | **163** of 256: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
@@ -218,7 +218,7 @@ and file fingerprints.
 | Rutigliano 🔒 | 0 | 0 | 40 % |
 | Ruvo di Puglia 🔒 | 0 | 0 | 40 % |
 | Salice Salentino | 63.5 | 100 | 30 % |
-| Salve 🔒 | 0 | 0 | 70 % |
+| Salve 🔒 | 0 | 0 | 40 % |
 | Sammichele di Bari 🔒 | 0 | 0 | 40 % |
 | San Cassiano 🔒 | 0 | 0 | 70 % |
 | San Cesario di Lecce 🔒 | 0 | 0 | 40 % |
@@ -254,7 +254,7 @@ and file fingerprints.
 | Spinazzola 🔒 | 0 | 0 | 70 % |
 | Spongano 🔒 | 0 | 0 | 70 % |
 | Squinzano | 53.8 | 100 | 36.7 % |
-| Statte 🔒 | 0 | 0 | 70 % |
+| Statte 🔒 | 0 | 0 | 40 % |
 | Sternatia | 0 | 0 | 33.3 % |
 | Stornara | 22.7 | 47.4 | 70 % |
 | Stornarella 🔒 | 0 | 0 | 40 % |
@@ -296,7 +296,7 @@ and file fingerprints.
 
 In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings](https://italian-open-data.github.io/italian-open-data/rankings.html)**: category A only, same size, full research only.
 
-**Platform survey** (256 municipalities): platform recognised for 170, robots.txt forbids automated access for 31, website unreachable from the cloud for 80 → [details](survey/README.md)
+**Platform survey** (256 municipalities): platform recognised for 174, robots.txt forbids automated access for 39, website unreachable from the cloud for 78 → [details](survey/README.md)
 
 📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data.
 <!-- iod:stats:end -->

@@ -2,7 +2,7 @@
 
 # Discoveries
 
-Updated 2026-12-17 15:04 UTC · 66 municipalities · sections map v0.1
+Updated 2026-12-17 16:14 UTC · 66 municipalities · sections map v0.1
 
 What the platform adapters found, without any human help, in each municipality's *Amministrazione trasparente*. These are **proposals**: a person checks them before they become records.
 

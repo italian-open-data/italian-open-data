@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-17 15:00 UTC · 256 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-17 16:07 UTC · 256 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,18 +10,18 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 114 | 45 % |
-| Unknown platform: to study | 25 | 10 % |
+| Known transparency platform | 110 | 43 % |
+| Unknown platform: to study | 23 | 9 % |
 | No 'Amministrazione trasparente' link found | 6 | 2 % |
-| robots.txt forbids automated access | 31 | 12 % |
-| Website unreachable | 80 | 31 % |
+| robots.txt forbids automated access | 39 | 15 % |
+| Website unreachable | 78 | 30 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 86 | – |
-| Halley Informatica (`halley`) | 63 | planned |
+| *not recognised* | 82 | – |
+| Halley Informatica (`halley`) | 65 | planned |
 | Parsec 3.26 (`parsec326`) | 39 | available |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 14 | available |
 | OpenCity Italia (OpenContent) (`opencity`) | 14 | none |
@@ -29,24 +29,24 @@ Which software each municipality uses for its website and its *Amministrazione t
 | DG eGov PA (`dg-egov`) | 9 | none |
 | APKAPPA Hypersic (`apkappa-hypersic`) | 8 | available |
 | Siscom (`siscom`) | 6 | available |
+| ComuneWeb (comuneweb.it) (`comuneweb`) | 3 | none |
 | Gazzetta Amministrativa (`gazzetta-amministrativa`) | 2 | none |
 | Akropolis (`akropolis`) | 1 | none |
-| ComuneWeb (comuneweb.it) (`comuneweb`) | 1 | none |
 | WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 1 | available |
 
 ## Institutional websites: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 88 | – |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 64 | planned |
+| *not recognised* | 84 | – |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 65 | planned |
 | Halley Informatica (hosted website) (`halley`) | 37 | planned |
 | Municipium (Maggioli) (`municipium`) | 25 | planned |
-| OpenCity Italia (OpenContent) (`opencity`) | 22 | none |
+| OpenCity Italia (OpenContent) (`opencity`) | 24 | none |
 | Joomla (`joomla`) | 10 | none |
 | WordPress (other theme) (`wordpress`) | 5 | none |
+| Drupal (`drupal`) | 3 | none |
 | Parsec 3.26 (WordPress, AGID theme) (`parsec326`) | 3 | planned |
-| Drupal (`drupal`) | 2 | none |
 
 ## To study (unknown platform or problems)
 
@@ -96,41 +96,46 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 072022 | Giovinazzo | unknown platform | [www.comune.giovinazzo.ba.it](https://www.comune.giovinazzo.ba.it/amministrazione-trasparente/) | WordPress 7.1.5 | – |
 | 072024 | Grumo Appula | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 072027 | Modugno | website unreachable | – | server: Microsoft-Azure-Application-Gateway/v2 | website: HTTP 403 |
-| 072028 | Mola di Bari | unknown platform | [servizionline.comune.moladibari.ba.it](https://servizionline.comune.moladibari.ba.it/ServiziOnLine/Istanze/landingIstanza?Id=17) | servizionline.comune.moladibari.ba.it | transparency page: no answer within 25 s |
 | 072029 | Molfetta | website unreachable | – | server: BunnyCDN-DE1-1329 | website: HTTP 403 |
 | 072031 | Noci | website unreachable | – | server: BunnyCDN-DE1-1329 | website: HTTP 403 |
 | 072033 | Palo del Colle | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 072034 | Poggiorsini | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 072036 | Putignano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 072038 | Ruvo di Puglia | unknown platform | [servizi.comune.ruvodipuglia.ba.it](https://servizi.comune.ruvodipuglia.ba.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente) | servizi.comune.ruvodipuglia.ba.it | transparency page: no answer within 25 s |
 | 072043 | Terlizzi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 072044 | Toritto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 072047 | Turi | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
 | 072048 | Valenzano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 073002 | Carosino | robots blocked | [dgegovpa.it](https://dgegovpa.it/Carosino/AmministrazioneTrasparente/AmministrazioneTrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
 | 073003 | Castellaneta | no transparency link | – | server: openresty/1.29.2.5 | the home page is built by JavaScript: it has no link a program can follow |
 | 073004 | Crispiano | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
+| 073005 | Faggiano | robots blocked | [dgegovpa.it](https://dgegovpa.it/faggiano/AmministrazioneTrasparente/AmministrazioneTrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
 | 073006 | Fragagnano | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
 | 073007 | Ginosa | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
 | 073009 | Laterza | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 073010 | Leporano | robots blocked | [dgegovpa.it](https://dgegovpa.it/Leporano/AmministrazioneTrasparente/AmministrazioneTrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
+| 073011 | Lizzano | robots blocked | [dgegovpa.it](https://dgegovpa.it/lizzanota/AmministrazioneTrasparente/AmministrazioneTrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
 | 073013 | Martina Franca | unknown platform | [martinafranca.etrasparenza.it](https://martinafranca.etrasparenza.it/) | martinafranca.etrasparenza.it | transparency page: HTTP 403 |
 | 073014 | Maruggio | unknown platform | [trasparenza.tinnvision.cloud](https://trasparenza.tinnvision.cloud/traspamm/80008990733/2/home.html) | trasparenza.tinnvision.cloud | transparency page: HTTP 429 |
 | 073015 | Massafra | unknown platform | [trasparenza.tinnvision.cloud](https://trasparenza.tinnvision.cloud/traspamm/80009410731/2/home.html) | trasparenza.tinnvision.cloud | transparency page: HTTP 429 |
+| 073016 | Monteiasi | robots blocked | [dgegovpa.it](https://dgegovpa.it/monteiasi/AmministrazioneTrasparente/AmministrazioneTrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
 | 073018 | Monteparano | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
 | 073019 | Mottola | unknown platform | [trasparenza.tinnvision.cloud](https://trasparenza.tinnvision.cloud/traspamm/00243880739/2/home.html) | trasparenza.tinnvision.cloud | transparency page: HTTP 429 |
 | 073021 | Palagiano | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
+| 073022 | Pulsano | robots blocked | [dgegovpa.it](https://dgegovpa.it/pulsano/AmministrazioneTrasparente/AmministrazioneTrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
 | 073024 | San Giorgio Ionico | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) |
 | 073025 | San Marzano di San Giuseppe | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
+| 073026 | Sava | robots blocked | [dgegovpa.it](https://dgegovpa.it/sava/AmministrazioneTrasparente/AmministrazioneTrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
 | 073028 | Torricella | unknown platform | [www.comune.torricella.ta.it](https://www.comune.torricella.ta.it/servizio/amministrazione-trasparente/) | WordPress 7.1.5 | – |
-| 073029 | Statte | website unreachable | – | – | website: connection refused or reset (Connection refused) |
 | 074003 | Ceglie Messapica | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
 | 074006 | Erchie | unknown platform | [trasparenza.tinnvision.cloud](https://trasparenza.tinnvision.cloud/traspamm/80000960742/2/home.html) | trasparenza.tinnvision.cloud | transparency page: HTTP 429 |
 | 074007 | Fasano | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
 | 074008 | Francavilla Fontana | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
 | 074012 | Ostuni | unknown platform | [ostuni.portaleamministrazionetrasparente.it](https://ostuni.portaleamministrazionetrasparente.it/) | ostuni.portaleamministrazionetrasparente.it | transparency page: anti-bot challenge page instead of content (retry later) |
-| 074013 | San Donaci | website unreachable | – | – | website: connection refused or reset (No route to host) |
+| 074013 | San Donaci | website unreachable | – | – | website: no answer within 25 s |
 | 074014 | San Michele Salentino | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
 | 074017 | San Vito dei Normanni | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
 | 074018 | Torchiarolo | website unreachable | – | – | website: no answer within 25 s |
+| 074019 | Torre Santa Susanna | robots blocked | [dgegovpa.it](https://dgegovpa.it/TorreSantaSusanna/AmministrazioneTrasparente/AmministrazioneTrasparente.aspx) | platform: dg-egov | transparency page: robots.txt forbids automated access |
 | 075002 | Alessano | website unreachable | – | – | website: no answer within 25 s |
 | 075003 | Alezio | unknown platform | [trasparenza.tinnvision.cloud](https://trasparenza.tinnvision.cloud/traspamm/82001170750/2/home.html) | trasparenza.tinnvision.cloud | transparency page: HTTP 429 |
 | 075004 | Alliste | unknown platform | [www.comunedialliste.le.it](https://www.comunedialliste.le.it/l-amministrazione/trasparenza/amministrazione-trasparente) | Joomla! - Open Source Content Management | – |
@@ -170,7 +175,6 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 075058 | Palmariggi | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
 | 075060 | Patu' | unknown platform | [www.comune.patu.le.it](https://www.comune.patu.le.it/amministrazione/accesso-rapido/trasparenza-amministrativa) | Joomla! - Open Source Content Management | – |
 | 075061 | Poggiardo | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
-| 075066 | Salve | website unreachable | – | – | website: no answer within 25 s |
 | 075067 | Sanarica | website unreachable | – | – | website: no answer within 25 s |
 | 075068 | San Cesario di Lecce | unknown platform | [www.comune.sancesariodilecce.le.it](https://www.comune.sancesariodilecce.le.it/Menu?IDVoceMenu=276499) | www.comune.sancesariodilecce.le.it | transparency page: HTTP 403 |
 | 075070 | Sannicola | website unreachable | – | – | website: no answer within 25 s |
@@ -282,17 +286,17 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 072024 | Grumo Appula | [www.comune.grumoappula.ba.it](https://www.comune.grumoappula.ba.it/) | halley | halley | planned |
 | 072025 | Locorotondo | [www.comune.locorotondo.ba.it](https://www.comune.locorotondo.ba.it/it) | municipium | maggioli-jcitygov | available |
 | 072027 | Modugno | [servizi.comune.modugno.ba.it](https://servizi.comune.modugno.ba.it/openweb/trasparenza/) | – | – | – |
-| 072028 | Mola di Bari | [www.comune.moladibari.ba.it](https://www.comune.moladibari.ba.it/) | – | – | – |
+| 072028 | Mola di Bari | [www.comune.moladibari.ba.it](https://www.comune.moladibari.ba.it/) | – | comuneweb | none |
 | 072029 | Molfetta | [www.comune.molfetta.ba.it](https://www.comune.molfetta.ba.it/) | – | – | – |
 | 072030 | Monopoli | [www.comune.monopoli.ba.it](https://www.comune.monopoli.ba.it/) | – | maggioli-jcitygov | available |
 | 072031 | Noci | [www.comune.noci.ba.it](https://www.comune.noci.ba.it/) | – | – | – |
 | 072032 | Noicattaro | [www.comune.noicattaro.bari.it](https://www.comune.noicattaro.bari.it/it) | municipium | maggioli-jcitygov | available |
 | 072033 | Palo del Colle | [www.comune.palodelcolle.ba.it](https://www.comune.palodelcolle.ba.it/) | halley | halley | planned |
 | 072034 | Poggiorsini | [www.comune.poggiorsini.ba.it](https://www.comune.poggiorsini.ba.it/) | halley | halley | planned |
-| 072035 | Polignano a Mare | [www.comune.polignanoamare.ba.it](https://www.comune.polignanoamare.ba.it/) | – | halley | planned |
+| 072035 | Polignano a Mare | [www.comune.polignanoamare.ba.it](https://www.comune.polignanoamare.ba.it/) | opencity | halley | planned |
 | 072036 | Putignano | [www.comune.putignano.ba.it](https://www.comune.putignano.ba.it/) | halley | halley | planned |
 | 072037 | Rutigliano | [www.comune.rutigliano.ba.it](https://www.comune.rutigliano.ba.it/) | wordpress-agid | halley | planned |
-| 072038 | Ruvo di Puglia | [www.comune.ruvodipuglia.ba.it](https://www.comune.ruvodipuglia.ba.it/) | – | – | – |
+| 072038 | Ruvo di Puglia | [www.comune.ruvodipuglia.ba.it](https://www.comune.ruvodipuglia.ba.it/) | opencity | comuneweb | none |
 | 072039 | Sammichele di Bari | [comune.sammicheledibari.ba.it](https://comune.sammicheledibari.ba.it/) | wordpress-agid | halley | planned |
 | 072040 | Sannicandro di Bari | [comune.sannicandro.bari.it](https://comune.sannicandro.bari.it/) | wordpress-agid | halley | planned |
 | 072041 | Santeramo in Colle | [www.comune.santeramo.ba.it](https://www.comune.santeramo.ba.it/) | wordpress | apkappa-hypersic | available |
@@ -329,7 +333,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 073026 | Sava | [www.comune.sava.ta.it](https://www.comune.sava.ta.it/) | – | dg-egov | none |
 | 073027 | Taranto | [www.comune.taranto.it](https://www.comune.taranto.it/it) | municipium | maggioli-jcitygov | available |
 | 073028 | Torricella | [www.comune.torricella.ta.it](https://www.comune.torricella.ta.it/) | wordpress-agid | – | – |
-| 073029 | Statte | [www.comune.statte.ta.it](https://www.comune.statte.ta.it/) | – | – | – |
+| 073029 | Statte | [www.comune.statte.ta.it](https://www.comune.statte.ta.it/) | drupal | halley | planned |
 | 074001 | Brindisi | [www.comune.brindisi.it](https://www.comune.brindisi.it/) | wordpress-agid | soluzionipa-openweb | none |
 | 074002 | Carovigno | [www.comune.carovigno.br.it](https://www.comune.carovigno.br.it/it) | municipium | maggioli-jcitygov | available |
 | 074003 | Ceglie Messapica | [www.comune.ceglie-messapica.br.it](https://www.comune.ceglie-messapica.br.it/) | opencity | opencity | none |
@@ -413,7 +417,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 075063 | Racale | [www.comune.racale.le.it](https://www.comune.racale.le.it/) | – | siscom | available |
 | 075064 | Ruffano | [www.comune.ruffano.le.it](https://www.comune.ruffano.le.it/it) | municipium | halley | planned |
 | 075065 | Salice Salentino | [www.comune.salicesalentino.le.it](https://www.comune.salicesalentino.le.it/) | opencity | parsec326 | available |
-| 075066 | Salve | [www.comune.salve.le.it](https://www.comune.salve.le.it/) | – | – | – |
+| 075066 | Salve | [comune.salve.le.it](https://comune.salve.le.it/) | wordpress-agid | halley | planned |
 | 075067 | Sanarica | [www.comune.sanarica.le.it](https://www.comune.sanarica.le.it/) | – | – | – |
 | 075068 | San Cesario di Lecce | [www.comune.sancesariodilecce.le.it](https://www.comune.sancesariodilecce.le.it/) | – | – | – |
 | 075069 | San Donato di Lecce | [www.comune.sandonatodilecce.le.it](https://www.comune.sandonatodilecce.le.it/) | – | siscom | available |

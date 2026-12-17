@@ -22,13 +22,13 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 <!-- iod:stats:start -->
 ## Gli ultimi numeri
 
-*Aggiornati automaticamente dal giro giornaliero del 2026-12-17 · metodo di punteggio v0.2*
+*Aggiornati automaticamente dal giro di aggiornamento del 2026-12-17 · metodo di punteggio v0.2*
 
 | | |
 |---|---:|
 | Comuni indicizzati | **256** |
-| Dataset censiti | **3639** su 7680 (47,4 %) |
-| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 598 · 121 · 2 · 2918 |
+| Dataset censiti | **3621** su 7680 (47,1 %) |
+| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 598 · 121 · 2 · 2900 |
 | Link controllati | 2644, funzionanti **93,3 %** |
 | File leggibili da una macchina | **1,2 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
 | Chiusi ai robot | **163** su 256: il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0 |
@@ -218,7 +218,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Rutigliano 🔒 | 0 | 0 | 40 % |
 | Ruvo di Puglia 🔒 | 0 | 0 | 40 % |
 | Salice Salentino | 63,5 | 100 | 30 % |
-| Salve 🔒 | 0 | 0 | 70 % |
+| Salve 🔒 | 0 | 0 | 40 % |
 | Sammichele di Bari 🔒 | 0 | 0 | 40 % |
 | San Cassiano 🔒 | 0 | 0 | 70 % |
 | San Cesario di Lecce 🔒 | 0 | 0 | 40 % |
@@ -254,7 +254,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Spinazzola 🔒 | 0 | 0 | 70 % |
 | Spongano 🔒 | 0 | 0 | 70 % |
 | Squinzano | 53,8 | 100 | 36,7 % |
-| Statte 🔒 | 0 | 0 | 70 % |
+| Statte 🔒 | 0 | 0 | 40 % |
 | Sternatia | 0 | 0 | 33,3 % |
 | Stornara | 22,7 | 47,4 | 70 % |
 | Stornarella 🔒 | 0 | 0 | 40 % |
@@ -296,7 +296,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 
 In ordine alfabetico: comuni di dimensione diversa, e censiti in misura diversa, non sono confrontabili. 🏆 **[Classifiche](https://italian-open-data.github.io/italian-open-data/it/rankings.html)**: solo categoria A, stessa dimensione, solo comuni censiti per intero.
 
-**Censimento delle piattaforme** (256 comuni): piattaforma riconosciuta per 170, il robots.txt vieta l'accesso automatico per 31, sito irraggiungibile dal cloud per 80 → [dettagli](survey/README.md)
+**Censimento delle piattaforme** (256 comuni): piattaforma riconosciuta per 174, il robots.txt vieta l'accesso automatico per 39, sito irraggiungibile dal cloud per 78 → [dettagli](survey/README.md)
 
 📊 **[Apri la pagina delle statistiche](https://italian-open-data.github.io/italian-open-data/it/)**: grafici, storico e tutti i dati in formato aperto.
 <!-- iod:stats:end -->

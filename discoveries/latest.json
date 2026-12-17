@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T15:04:34+00:00",
+  "updated_at": "2026-12-17T16:14:10+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -9,6 +9,7 @@
       "platform": "siscom",
       "transparency_url": "https://www.comune.accadia.fg.it/Menu?IDVoceMenu=282636",
       "discovered_at": "2026-12-17T12:06:58+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -213,6 +214,7 @@
       "platform": "parsec326",
       "transparency_url": "https://www.comune.biccari.fg.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T13:47:46+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -1842,6 +1844,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/cagnano-varano/amministrazione-trasparente",
       "discovered_at": "2026-12-17T09:39:13+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -2357,6 +2360,7 @@
       "platform": "siscom",
       "transparency_url": "https://www.comune.candela.fg.it/Menu?IDVoceMenu=237091",
       "discovered_at": "2026-12-17T09:39:13+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -5221,6 +5225,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/carapelle/amministrazione-trasparente",
       "discovered_at": "2026-12-17T09:40:02+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -5806,6 +5811,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/casalvecchiodipuglia/amministrazione-trasparente",
       "discovered_at": "2026-12-17T09:40:13+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -6877,6 +6883,7 @@
       "platform": "parsec326",
       "transparency_url": "https://www.comune.castellucciodeisauri.fg.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T09:40:40+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -7815,6 +7822,7 @@
       "platform": "parsec326",
       "transparency_url": "https://www.comune.castelnuovodelladaunia.fg.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T09:41:34+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -8883,6 +8891,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/celenza-valfortore/amministrazione-trasparente",
       "discovered_at": "2026-12-17T09:41:45+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -9480,6 +9489,7 @@
       "platform": "parsec326",
       "transparency_url": "https://www.comune.celledisanvito.fg.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T09:42:37+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -10291,6 +10301,7 @@
       "platform": "traspare",
       "transparency_url": "https://comunedeliceto.traspare.com/transparency",
       "discovered_at": "2026-12-17T08:56:28+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -11278,6 +11289,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/faeto/amministrazione-trasparente",
       "discovered_at": "2026-12-17T09:42:49+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -11994,6 +12006,7 @@
       "platform": "apkappa-hypersic",
       "transparency_url": "https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
       "discovered_at": "2026-12-17T09:43:38+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -14452,6 +14465,7 @@
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
       "discovered_at": "2026-12-17T09:43:58+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -17187,6 +17201,7 @@
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://montesantangelo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T09:44:49+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -19171,6 +19186,7 @@
       "platform": "parsec326",
       "transparency_url": "https://www.comune.mottamontecorvino.fg.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T09:44:50+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -20438,6 +20454,7 @@
       "platform": "parsec326",
       "transparency_url": "https://www.comune.orsaradipuglia.fg.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T09:47:17+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -21742,6 +21759,7 @@
       "platform": "parsec326",
       "transparency_url": "https://www.comune.pietramontecorvino.fg.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T09:48:01+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -22881,6 +22899,7 @@
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://stornara.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T09:48:07+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -23036,6 +23055,7 @@
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativa.aspx",
       "discovered_at": "2026-12-17T09:49:32+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -24678,6 +24698,7 @@
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativa.aspx",
       "discovered_at": "2026-12-17T09:50:53+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -26425,6 +26446,7 @@
       "platform": "parsec326",
       "transparency_url": "https://www.comune.volturaraappula.fg.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T09:55:11+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -26915,6 +26937,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/ordona/amministrazione-trasparente",
       "discovered_at": "2026-12-17T09:55:50+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -27570,6 +27593,7 @@
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsaltamura/portale/trasparenza/trasparenzaamministrativa.aspx",
       "discovered_at": "2026-12-17T12:20:50+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -29334,6 +29358,7 @@
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://bitonto.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T12:20:50+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -31976,6 +32001,7 @@
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://corato.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T12:20:50+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -33768,6 +33794,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/amministrazione-trasparente",
       "discovered_at": "2026-12-17T13:47:46+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -35030,6 +35057,7 @@
       "transparency_url": "https://locorotondo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T12:20:50+00:00",
       "problem": "transparency root: HTTP 404",
+      "failures": 0,
       "datasets": []
     },
     {
@@ -35038,6 +35066,7 @@
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://monopoli.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T12:20:50+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -38316,6 +38345,7 @@
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://noicattaro.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T12:24:18+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -40363,6 +40393,7 @@
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
       "discovered_at": "2026-12-17T12:24:25+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -41672,6 +41703,7 @@
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://triggiano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T12:24:30+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -43145,6 +43177,7 @@
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://grottaglie.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T15:04:34+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -43814,6 +43847,7 @@
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://taranto.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T15:04:34+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -46003,6 +46037,7 @@
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://carovigno.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T15:04:34+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -48669,6 +48704,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/cellino-san-marco/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:04:34+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -49706,8 +49742,10 @@
       "name": "Cisternino",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://cisternino.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-17T15:05:28+00:00",
+      "discovered_at": "2026-12-17T16:14:10+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
+      "reason": "incomplete",
+      "failures": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -49825,6 +49863,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/mesagne/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:05:30+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -51617,6 +51656,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/oria/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:06:26+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -52792,6 +52832,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/san-pancrazio-salentino/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:06:59+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -53859,6 +53900,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/villa-castelli/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:07:45+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -54529,6 +54571,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/arnesano/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:08:19+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -55783,6 +55826,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/carmiano/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:08:20+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -56803,6 +56847,7 @@
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscarpignanosale/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
       "discovered_at": "2026-12-17T15:09:11+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -57448,6 +57493,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/cavallino/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:10:20+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -58387,6 +58433,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/cursitrasparenza/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:11:16+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -59314,6 +59361,7 @@
       "platform": "parsec326",
       "transparency_url": "https://www.comune.guagnano.le.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T15:11:18+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -60814,6 +60862,7 @@
       "platform": "siscom",
       "transparency_url": "https://www.comune.lequile.le.it/Menu?IDVoceMenu=276588",
       "discovered_at": "2026-12-17T15:12:27+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -61535,6 +61584,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/martano/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:12:28+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -63147,6 +63197,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/martignano/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:13:01+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -64063,6 +64114,7 @@
       "platform": "parsec326",
       "transparency_url": "https://www.comune.morcianodileuca.le.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T15:13:27+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -64892,6 +64944,7 @@
       "platform": "parsec326",
       "transparency_url": "https://www.comune.nardo.le.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T15:14:18+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -66707,6 +66760,7 @@
       "platform": "parsec326",
       "transparency_url": "https://www.comune.parabita.le.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T15:14:36+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -68170,6 +68224,7 @@
       "platform": "siscom",
       "transparency_url": "https://www.comune.racale.le.it/Menu?IDVoceMenu=242977",
       "discovered_at": "2026-12-17T15:14:55+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -68315,6 +68370,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/salice-salentino/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:15:43+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -69290,6 +69346,7 @@
       "platform": "siscom",
       "transparency_url": "https://www.comune.sandonatodilecce.le.it/Menu?IDVoceMenu=280066",
       "discovered_at": "2026-12-17T15:15:48+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -70410,6 +70467,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/san-pietro-in-lama/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:16:39+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -71427,6 +71485,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/squinzano/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:17:34+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -72543,6 +72602,7 @@
       "platform": "siscom",
       "transparency_url": "https://www.comune.sternatia.le.it/Menu?IDVoceMenu=222130",
       "discovered_at": "2026-12-17T15:17:39+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -73311,6 +73371,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/trepuzzi/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:18:15+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -73763,6 +73824,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/ugento/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:18:20+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -74858,6 +74920,7 @@
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/uggiano-la-chiesa/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:18:48+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -76034,6 +76097,7 @@
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://andria.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T14:25:01+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -77401,6 +77465,7 @@
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.bisceglie.bt.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T14:25:01+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -81237,6 +81302,7 @@
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscanosadipuglia/portale/trasparenza/trasparenzaamministrativa.aspx",
       "discovered_at": "2026-12-17T14:25:01+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",
@@ -83160,6 +83226,7 @@
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://trani.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T14:25:01+00:00",
+      "failures": 0,
       "datasets": [
         {
           "dataset": "A01",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T15:00:09+00:00",
+  "updated_at": "2026-12-17T16:07:36+00:00",
   "source": "IndicePA (AgID), dataset \u0022Enti\u0022, CC BY 4.0",
   "platforms_version": "0.3",
   "municipalities": [
@@ -17,7 +17,8 @@
       "transparency_url": "https://www.comune.accadia.fg.it/Menu?IDVoceMenu=282636",
       "transparency_http_status": 200,
       "transparency_platform": "siscom",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071002",
@@ -31,7 +32,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071003",
@@ -51,7 +53,8 @@
       ],
       "transparency_platform": "parsec326",
       "adapter": "available",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "failures": 0
     },
     {
       "istat_code": "071004",
@@ -65,7 +68,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071005",
@@ -79,7 +83,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071006",
@@ -97,13 +102,14 @@
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
       "transparency_generator": "WordPress 7.2",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071007",
       "name": "Bovino",
       "ipa_code": "c_b104",
-      "surveyed_at": "2026-12-17T09:37:57+00:00",
+      "surveyed_at": "2026-12-17T16:08:21+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.bovino.fg.it",
       "website": "https://comune.bovino.fg.it/",
@@ -114,7 +120,9 @@
       "transparency_url": "https://bovino.halleyweb.it/zf/index.php/trasparenza/index/index",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "071008",
@@ -130,7 +138,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/cagnano-varano/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071009",
@@ -145,7 +154,8 @@
       "transparency_url": "https://www.comune.candela.fg.it/Menu?IDVoceMenu=237091",
       "transparency_http_status": 200,
       "transparency_platform": "siscom",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071010",
@@ -162,7 +172,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/carapelle/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071011",
@@ -176,7 +187,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071012",
@@ -190,7 +202,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071013",
@@ -204,7 +217,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071014",
@@ -219,7 +233,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/casalvecchiodipuglia/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071015",
@@ -237,13 +252,14 @@
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
       "transparency_generator": "WordPress 7.2",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071016",
       "name": "Castelluccio Valmaggiore",
       "ipa_code": "c_c202",
-      "surveyed_at": "2026-12-17T09:38:06+00:00",
+      "surveyed_at": "2026-12-17T16:10:01+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.castellucciovalmaggiore.fg.it",
       "website": "https://www.comune.castellucciovalmaggiore.fg.it/",
@@ -257,7 +273,9 @@
       ],
       "transparency_platform": "parsec326",
       "adapter": "available",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "reason": "refused",
+      "failures": 1
     },
     {
       "istat_code": "071017",
@@ -275,7 +293,8 @@
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
       "transparency_generator": "WordPress 7.2",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071018",
@@ -290,7 +309,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/celenza-valfortore/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071019",
@@ -308,13 +328,14 @@
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
       "transparency_generator": "WordPress 7.2",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071020",
       "name": "Cerignola",
       "ipa_code": "C_C514",
-      "surveyed_at": "2026-12-17T09:38:10+00:00",
+      "surveyed_at": "2026-12-17T16:08:21+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.cerignola.fg.it",
       "website": "https://comune.cerignola.fg.it/",
@@ -325,13 +346,15 @@
       "transparency_url": "https://cerignola.halleyweb.it/zf/index.php/trasparenza",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "071021",
       "name": "Chieuti",
       "ipa_code": "c_c633",
-      "surveyed_at": "2026-12-17T09:38:12+00:00",
+      "surveyed_at": "2026-12-17T16:08:21+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.chieuti.fg.it",
       "website": "https://www.comune.chieuti.fg.it/",
@@ -343,13 +366,15 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)"
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "071022",
       "name": "Deliceto",
       "ipa_code": "c_d269",
-      "surveyed_at": "2026-12-17T09:38:13+00:00",
+      "surveyed_at": "2026-12-17T16:10:02+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.deliceto.fg.it",
       "website": "https://www.comune.deliceto.fg.it/",
@@ -357,11 +382,13 @@
       "website_server": "awselb/2.0",
       "website_dns": [
         "comune.deliceto.fg.it",
+        "16.22.28.238",
         "15.160.102.163",
-        "16.22.64.94",
-        "16.22.28.238"
+        "16.22.64.94"
       ],
-      "problem": "website: HTTP 403"
+      "problem": "website: HTTP 403",
+      "reason": "refused",
+      "failures": 1
     },
     {
       "istat_code": "071023",
@@ -376,7 +403,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/faeto/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071024",
@@ -392,7 +420,8 @@
       "transparency_url": "https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
       "transparency_http_status": 200,
       "transparency_platform": "apkappa-hypersic",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071025",
@@ -406,13 +435,14 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071026",
       "name": "Isole Tremiti",
       "ipa_code": "c_e363",
-      "surveyed_at": "2026-12-17T09:38:16+00:00",
+      "surveyed_at": "2026-12-17T16:08:21+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.isoletremiti.fg.it",
       "website": "https://www.comune.isoletremiti.fg.it/",
@@ -424,7 +454,9 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)"
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "071027",
@@ -441,7 +473,8 @@
       "transparency_url": "https://lesina.halleyegov.it/amministrazione/trasparenza/trasparenza.html",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: robots.txt forbids automated access"
+      "problem": "transparency page: robots.txt forbids automated access",
+      "failures": 0
     },
     {
       "istat_code": "071028",
@@ -455,7 +488,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071029",
@@ -471,13 +505,14 @@
       "transparency_url": "https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
       "transparency_http_status": 200,
       "transparency_platform": "apkappa-hypersic",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071031",
       "name": "Mattinata",
       "ipa_code": "c_f059",
-      "surveyed_at": "2026-12-17T09:38:23+00:00",
+      "surveyed_at": "2026-12-17T16:08:31+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.mattinata.fg.it",
       "website": "https://www.comune.mattinata.fg.it/",
@@ -488,13 +523,15 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)"
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "071032",
       "name": "Monteleone di Puglia",
       "ipa_code": "c_f538",
-      "surveyed_at": "2026-12-17T09:38:25+00:00",
+      "surveyed_at": "2026-12-17T16:08:31+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.monteleonedipuglia.fg.it",
       "website": "https://www.comune.monteleonedipuglia.fg.it/",
@@ -506,7 +543,9 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)"
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "071033",
@@ -522,7 +561,8 @@
       "transparency_url": "https://montesantangelo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "transparency_http_status": 200,
       "transparency_platform": "maggioli-jcitygov",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071034",
@@ -540,7 +580,8 @@
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
       "transparency_generator": "WordPress 7.2",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071035",
@@ -558,13 +599,14 @@
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
       "transparency_generator": "WordPress 7.2",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071036",
       "name": "Orta Nova",
       "ipa_code": "c_g131",
-      "surveyed_at": "2026-12-17T09:38:31+00:00",
+      "surveyed_at": "2026-12-17T16:08:33+00:00",
       "result": "website_unreachable",
       "website_listed": "www.cittaortanova.fg.it",
       "website": "https://www.cittaortanova.fg.it/",
@@ -575,7 +617,9 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)"
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "071037",
@@ -589,7 +633,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071038",
@@ -603,7 +648,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071039",
@@ -621,7 +667,8 @@
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
       "transparency_generator": "WordPress 7.2",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071040",
@@ -635,13 +682,14 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071041",
       "name": "Rignano Garganico",
       "ipa_code": "c_h287",
-      "surveyed_at": "2026-12-17T09:38:35+00:00",
+      "surveyed_at": "2026-12-17T16:08:34+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.rignanogarganico.fg.it",
       "website": "https://www.comune.rignanogarganico.fg.it/",
@@ -652,13 +700,15 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)"
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "071042",
       "name": "Rocchetta Sant\u0027Antonio",
       "ipa_code": "c_h467",
-      "surveyed_at": "2026-12-17T09:38:36+00:00",
+      "surveyed_at": "2026-12-17T16:08:40+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.rocchettasantantonio.fg.it",
       "website": "https://www.comune.rocchettasantantonio.fg.it/it",
@@ -668,7 +718,9 @@
       "transparency_url": "https://www.halleyweb.com/rocchettasa/index.php?servizio=312",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "071043",
@@ -682,7 +734,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071044",
@@ -696,13 +749,14 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071046",
       "name": "San Giovanni Rotondo",
       "ipa_code": "c_h926",
-      "surveyed_at": "2026-12-17T09:38:40+00:00",
+      "surveyed_at": "2026-12-17T16:08:40+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.sangiovannirotondo.fg.it",
       "website": "https://www.comune.sangiovannirotondo.fg.it/it",
@@ -712,7 +766,9 @@
       "transparency_url": "http://egov.hseweb.it/sgrotondo/zf/index.php/trasparenza/index/index",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "071047",
@@ -726,13 +782,14 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071048",
       "name": "San Marco La Catola",
       "ipa_code": "c_h986",
-      "surveyed_at": "2026-12-17T09:38:42+00:00",
+      "surveyed_at": "2026-12-17T16:10:03+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.sanmarcolacatola.fg.it",
       "website": "https://www.comune.sanmarcolacatola.fg.it/",
@@ -746,7 +803,9 @@
       ],
       "transparency_platform": "parsec326",
       "adapter": "available",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "reason": "refused",
+      "failures": 1
     },
     {
       "istat_code": "071049",
@@ -760,13 +819,14 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071050",
       "name": "San Paolo di Civitate",
       "ipa_code": "c_i072",
-      "surveyed_at": "2026-12-17T09:38:43+00:00",
+      "surveyed_at": "2026-12-17T16:08:43+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.sanpaolodicivitate.fg.it",
       "website": "https://www.comune.sanpaolodicivitate.fg.it/",
@@ -776,7 +836,9 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)"
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "071051",
@@ -790,7 +852,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071052",
@@ -804,13 +867,14 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071053",
       "name": "Serracapriola",
       "ipa_code": "c_i641",
-      "surveyed_at": "2026-12-17T09:38:50+00:00",
+      "surveyed_at": "2026-12-17T16:08:44+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.serracapriola.fg.it",
       "website": "https://www.comune.serracapriola.fg.it/",
@@ -820,7 +884,9 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)"
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "071054",
@@ -836,13 +902,14 @@
       "transparency_url": "https://stornara.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "transparency_http_status": 200,
       "transparency_platform": "maggioli-jcitygov",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071055",
       "name": "Stornarella",
       "ipa_code": "c_i963",
-      "surveyed_at": "2026-12-17T09:38:52+00:00",
+      "surveyed_at": "2026-12-17T16:08:52+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.stornarella.fg.it",
       "website": "https://comune.stornarella.fg.it/",
@@ -853,7 +920,9 @@
       "transparency_url": "https://www.halleyweb.com/stornarella/zf/index.php/trasparenza/index/index",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "071056",
@@ -869,7 +938,8 @@
       "transparency_url": "https://dgegovpa.it/Torremaggiore/AmministrazioneTrasparente/AmministrazioneTrasparente",
       "transparency_platform": "dg-egov",
       "adapter": "none",
-      "problem": "transparency page: robots.txt forbids automated access"
+      "problem": "transparency page: robots.txt forbids automated access",
+      "failures": 0
     },
     {
       "istat_code": "071058",
@@ -885,7 +955,8 @@
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativa.aspx",
       "transparency_http_status": 200,
       "transparency_platform": "apkappa-hypersic",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071059",
@@ -901,7 +972,8 @@
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativa.aspx",
       "transparency_http_status": 200,
       "transparency_platform": "apkappa-hypersic",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071060",
@@ -915,7 +987,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071061",
@@ -933,7 +1006,8 @@
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
       "transparency_generator": "WordPress 7.2",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071062",
@@ -947,7 +1021,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "071063",
@@ -962,13 +1037,14 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/ordona/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "071064",
       "name": "Zapponeta",
       "ipa_code": "c_m267",
-      "surveyed_at": "2026-12-17T09:39:00+00:00",
+      "surveyed_at": "2026-12-17T16:08:53+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.zapponeta.fg.it",
       "website": "https://comune.zapponeta.fg.it/",
@@ -979,7 +1055,9 @@
       "transparency_url": "https://www.halleyweb.com/c071064/zf/index.php/trasparenza/index/index",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "072001",
@@ -994,7 +1072,8 @@
       "website_dns": [
         "213.171.166.165"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "072002",
@@ -1008,20 +1087,23 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "072003",
       "name": "Alberobello",
       "ipa_code": "c_a149",
-      "surveyed_at": "2026-12-17T13:46:16+00:00",
+      "surveyed_at": "2026-12-17T16:08:53+00:00",
       "result": "website_unreachable",
       "website_listed": "https://www.comune.alberobello.ba.it",
       "website": "https://www.comune.alberobello.ba.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "072004",
@@ -1037,26 +1119,29 @@
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsaltamura/portale/trasparenza/trasparenzaamministrativa.aspx",
       "transparency_http_status": 200,
       "transparency_platform": "apkappa-hypersic",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "072006",
       "name": "Bari",
       "ipa_code": "c_a662",
-      "surveyed_at": "2026-12-17T13:46:17+00:00",
+      "surveyed_at": "2026-12-17T16:08:59+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.bari.it",
       "website": "https://www.comune.bari.it/",
       "website_dns": [
         "81.126.164.11"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "072008",
       "name": "Binetto",
       "ipa_code": "c_a874",
-      "surveyed_at": "2026-12-17T13:46:21+00:00",
+      "surveyed_at": "2026-12-17T16:09:02+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.binetto.ba.it",
       "website": "https://www.comune.binetto.ba.it/",
@@ -1067,13 +1152,15 @@
       "transparency_url": "https://binetto.halleyweb.it/binetto/zf/index.php/trasparenza/index/index",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "072010",
       "name": "Bitetto",
       "ipa_code": "c_a892",
-      "surveyed_at": "2026-12-17T13:46:22+00:00",
+      "surveyed_at": "2026-12-17T16:09:05+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.bitetto.ba.it",
       "website": "https://www.comune.bitetto.ba.it/",
@@ -1084,7 +1171,9 @@
       "transparency_url": "https://halleyweb.com/bitetto/zf/index.php/trasparenza/index/index",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "072011",
@@ -1100,13 +1189,14 @@
       "transparency_url": "https://bitonto.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "transparency_http_status": 200,
       "transparency_platform": "maggioli-jcitygov",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "072012",
       "name": "Bitritto",
       "ipa_code": "c_a894",
-      "surveyed_at": "2026-12-17T13:46:35+00:00",
+      "surveyed_at": "2026-12-17T16:09:13+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.bitritto.ba.it",
       "website": "https://comune.bitritto.ba.it/",
@@ -1117,7 +1207,9 @@
       "transparency_url": "http://www.halleyweb.com/bitritto/zf/index.php/trasparenza/index/index/categorie/63/",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "072014",
@@ -1134,7 +1226,8 @@
       "transparency_url": "https://trasparenza-capurso-ba.akropolis.cloud/fo/",
       "transparency_http_status": 200,
       "transparency_platform": "akropolis",
-      "adapter": "none"
+      "adapter": "none",
+      "failures": 0
     },
     {
       "istat_code": "072015",
@@ -1150,13 +1243,14 @@
         "opencity02a.b-cdn.net",
         "185.111.111.158"
       ],
-      "problem": "website: HTTP 403"
+      "problem": "website: HTTP 403",
+      "failures": 0
     },
     {
       "istat_code": "072016",
       "name": "Cassano delle Murge",
       "ipa_code": "c_b998",
-      "surveyed_at": "2026-12-17T13:46:43+00:00",
+      "surveyed_at": "2026-12-17T16:09:16+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.cassanodellemurge.ba.it",
       "website": "https://www.comune.cassanodellemurge.ba.it/",
@@ -1167,13 +1261,15 @@
       "transparency_url": "http://www.halleyweb.com/c072016/zf/index.php/trasparenza/index/index",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "072017",
       "name": "Castellana Grotte",
       "ipa_code": "c_c134",
-      "surveyed_at": "2026-12-17T13:46:46+00:00",
+      "surveyed_at": "2026-12-17T16:09:23+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.castellanagrotte.ba.it/",
       "website": "https://www.comune.castellanagrotte.ba.it/it",
@@ -1183,7 +1279,9 @@
       "transparency_url": "https://www.halleyweb.com/c072017/zf/index.php/trasparenza/index/index",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "072018",
@@ -1198,7 +1296,8 @@
       "website_dns": [
         "46.252.146.14"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "072019",
@@ -1213,7 +1312,8 @@
       "website_generator": "WordPress 7.2",
       "website_server": "aruba-proxy",
       "transparency_url": "https://servizi.comune.conversano.ba.it/sito/trasparenza",
-      "transparency_http_status": 200
+      "transparency_http_status": 200,
+      "failures": 0
     },
     {
       "istat_code": "072020",
@@ -1230,7 +1330,8 @@
       "transparency_url": "https://corato.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "transparency_http_status": 200,
       "transparency_platform": "maggioli-jcitygov",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "072021",
@@ -1245,7 +1346,8 @@
       "website_dns": [
         "213.171.166.165"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "072022",
@@ -1261,7 +1363,8 @@
       "website_server": "aruba-proxy",
       "transparency_url": "https://www.comune.giovinazzo.ba.it/amministrazione-trasparente/",
       "transparency_http_status": 200,
-      "transparency_generator": "WordPress 7.1.5"
+      "transparency_generator": "WordPress 7.1.5",
+      "failures": 0
     },
     {
       "istat_code": "072023",
@@ -1276,7 +1379,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/gravina-in-puglia/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "072024",
@@ -1290,7 +1394,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "072025",
@@ -1306,7 +1411,8 @@
       "transparency_url": "https://locorotondo.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza",
       "transparency_http_status": 200,
       "transparency_platform": "maggioli-jcitygov",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "072027",
@@ -1322,20 +1428,29 @@
         "azwafni.soluzionipa.it",
         "4.232.94.203"
       ],
-      "problem": "website: HTTP 403"
+      "problem": "website: HTTP 403",
+      "failures": 0
     },
     {
       "istat_code": "072028",
       "name": "Mola di Bari",
       "ipa_code": "c_f280",
-      "surveyed_at": "2026-12-17T13:47:03+00:00",
-      "result": "unknown_platform",
+      "surveyed_at": "2026-12-17T16:09:29+00:00",
+      "result": "known_platform",
       "website_listed": "www.comune.moladibari.ba.it",
       "website": "https://www.comune.moladibari.ba.it/",
       "website_http_status": 200,
       "website_server": "Apache/2.4.37 (rocky) mod_jk/1.2.48",
       "transparency_url": "https://servizionline.comune.moladibari.ba.it/ServiziOnLine/Istanze/landingIstanza?Id=17",
-      "problem": "transparency page: no answer within 25 s"
+      "transparency_dns": [
+        "moladibari.comuneweb.it",
+        "94.177.194.9"
+      ],
+      "transparency_platform": "comuneweb",
+      "adapter": "none",
+      "problem": "transparency page: no answer within 25 s (platform recognised from DNS)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "072029",
@@ -1352,7 +1467,8 @@
         "opencity02a.b-cdn.net",
         "185.111.111.156"
       ],
-      "problem": "website: HTTP 403"
+      "problem": "website: HTTP 403",
+      "failures": 0
     },
     {
       "istat_code": "072030",
@@ -1366,7 +1482,8 @@
       "transparency_url": "https://monopoli.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "transparency_http_status": 200,
       "transparency_platform": "maggioli-jcitygov",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "072031",
@@ -1382,7 +1499,8 @@
         "opencity02a.b-cdn.net",
         "185.111.111.158"
       ],
-      "problem": "website: HTTP 403"
+      "problem": "website: HTTP 403",
+      "failures": 0
     },
     {
       "istat_code": "072032",
@@ -1398,7 +1516,8 @@
       "transparency_url": "https://noicattaro.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "transparency_http_status": 200,
       "transparency_platform": "maggioli-jcitygov",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "072033",
@@ -1412,7 +1531,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "072034",
@@ -1426,21 +1546,25 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "072035",
       "name": "Polignano a Mare",
       "ipa_code": "c_g787",
-      "surveyed_at": "2026-12-17T13:47:12+00:00",
+      "surveyed_at": "2026-12-17T16:09:34+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.polignanoamare.ba.it",
       "website": "https://www.comune.polignanoamare.ba.it/",
       "website_http_status": 200,
+      "website_platform": "opencity",
       "transparency_url": "https://halleyweb.com/c072035/zf/index.php/trasparenza/index/index",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "072036",
@@ -1454,13 +1578,14 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "072037",
       "name": "Rutigliano",
       "ipa_code": "c_h643",
-      "surveyed_at": "2026-12-17T13:47:14+00:00",
+      "surveyed_at": "2026-12-17T16:09:39+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.rutigliano.ba.it",
       "website": "https://www.comune.rutigliano.ba.it/",
@@ -1471,25 +1596,32 @@
       "transparency_url": "https://halleyweb.com/rutigliano/zf/index.php/trasparenza/index/index",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "072038",
       "name": "Ruvo di Puglia",
       "ipa_code": "c_h645",
-      "surveyed_at": "2026-12-17T13:47:15+00:00",
-      "result": "unknown_platform",
+      "surveyed_at": "2026-12-17T16:09:41+00:00",
+      "result": "known_platform",
       "website_listed": "www.comune.ruvodipuglia.ba.it",
       "website": "https://www.comune.ruvodipuglia.ba.it/",
       "website_http_status": 200,
+      "website_platform": "opencity",
       "transparency_url": "https://servizi.comune.ruvodipuglia.ba.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente",
-      "problem": "transparency page: no answer within 25 s"
+      "transparency_platform": "comuneweb",
+      "adapter": "none",
+      "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "072039",
       "name": "Sammichele di Bari",
       "ipa_code": "c_fu3v",
-      "surveyed_at": "2026-12-17T13:47:18+00:00",
+      "surveyed_at": "2026-12-17T16:09:47+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.sammicheledibari.ba.it",
       "website": "https://comune.sammicheledibari.ba.it/",
@@ -1500,13 +1632,15 @@
       "transparency_url": "https://www.halleyweb.com/c072039/zf/index.php/trasparenza/index/index",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "072040",
       "name": "Sannicandro di Bari",
       "ipa_code": "c_i053",
-      "surveyed_at": "2026-12-17T13:47:24+00:00",
+      "surveyed_at": "2026-12-17T16:09:47+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.sannicandro.bari.it",
       "website": "https://comune.sannicandro.bari.it/",
@@ -1517,7 +1651,9 @@
       "transparency_url": "http://www.halleyweb.com/c072040/zf/index.php/trasparenza/index/index",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "072041",
@@ -1534,7 +1670,8 @@
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
       "transparency_http_status": 200,
       "transparency_platform": "apkappa-hypersic",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "072043",
@@ -1548,7 +1685,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "072044",
@@ -1562,7 +1700,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "072046",
@@ -1578,7 +1717,8 @@
       "transparency_url": "https://triggiano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "transparency_http_status": 200,
       "transparency_platform": "maggioli-jcitygov",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "072047",
@@ -1593,7 +1733,8 @@
       "website_dns": [
         "46.252.146.14"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "072048",
@@ -1607,7 +1748,8 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "073001",
@@ -1623,14 +1765,15 @@
       "transparency_http_status": 403,
       "transparency_platform": "soluzionipa-openweb",
       "adapter": "none",
-      "problem": "transparency page: HTTP 403 (platform recognised from its address)"
+      "problem": "transparency page: HTTP 403 (platform recognised from its address)",
+      "failures": 0
     },
     {
       "istat_code": "073002",
       "name": "Carosino",
       "ipa_code": "c_b808",
-      "surveyed_at": "2026-12-17T14:57:03+00:00",
-      "result": "known_platform",
+      "surveyed_at": "2026-12-17T16:10:03+00:00",
+      "result": "robots_blocked",
       "website_listed": "www.comune.carosino.ta.it",
       "website": "https://www.comune.carosino.ta.it/",
       "website_http_status": 200,
@@ -1640,7 +1783,9 @@
       "transparency_url": "https://dgegovpa.it/Carosino/AmministrazioneTrasparente/AmministrazioneTrasparente",
       "transparency_platform": "dg-egov",
       "adapter": "none",
-      "problem": "transparency page: no answer within 25 s (platform recognised from its address)"
+      "problem": "transparency page: robots.txt forbids automated access",
+      "reason": "robots_txt",
+      "failures": 1
     },
     {
       "istat_code": "073003",
@@ -1652,7 +1797,8 @@
       "website": "https://www.comune.castellaneta.ta.it/sito/",
       "website_http_status": 200,
       "website_server": "openresty/1.29.2.5",
-      "problem": "the home page is built by JavaScript: it has no link a program can follow"
+      "problem": "the home page is built by JavaScript: it has no link a program can follow",
+      "failures": 0
     },
     {
       "istat_code": "073004",
@@ -1672,14 +1818,15 @@
       ],
       "transparency_platform": "opencity",
       "adapter": "none",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "failures": 0
     },
     {
       "istat_code": "073005",
       "name": "Faggiano",
       "ipa_code": "c_d463",
-      "surveyed_at": "2026-12-17T14:57:05+00:00",
-      "result": "known_platform",
+      "surveyed_at": "2026-12-17T16:10:08+00:00",
+      "result": "robots_blocked",
       "website_listed": "www.comune.faggiano.ta.it",
       "website": "https://www.comune.faggiano.ta.it/",
       "website_http_status": 200,
@@ -1689,7 +1836,9 @@
       "transparency_url": "https://dgegovpa.it/faggiano/AmministrazioneTrasparente/AmministrazioneTrasparente",
       "transparency_platform": "dg-egov",
       "adapter": "none",
-      "problem": "transparency page: no answer within 25 s (platform recognised from its address)"
+      "problem": "transparency page: robots.txt forbids automated access",
+      "reason": "robots_txt",
+      "failures": 1
     },
     {
       "istat_code": "073006",
@@ -1704,7 +1853,8 @@
       "website_dns": [
         "213.171.166.165"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "073007",
@@ -1723,7 +1873,8 @@
       ],
       "transparency_platform": "opencity",
       "adapter": "none",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "failures": 0
     },
     {
       "istat_code": "073008",
@@ -1739,7 +1890,8 @@
       "transparency_url": "https://grottaglie.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "transparency_http_status": 200,
       "transparency_platform": "maggioli-jcitygov",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "073009",
@@ -1753,14 +1905,15 @@
       "website_server": "HGATE",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)"
+      "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+      "failures": 0
     },
     {
       "istat_code": "073010",
       "name": "Leporano",
       "ipa_code": "c_e537",
-      "surveyed_at": "2026-12-17T14:57:09+00:00",
-      "result": "known_platform",
+      "surveyed_at": "2026-12-17T16:10:08+00:00",
+      "result": "robots_blocked",
       "website_listed": "www.comuneleporano.it",
       "website": "https://www.comune.leporano.ta.it/",
       "website_http_status": 200,
@@ -1770,14 +1923,16 @@
       "transparency_url": "https://dgegovpa.it/Leporano/AmministrazioneTrasparente/AmministrazioneTrasparente",
       "transparency_platform": "dg-egov",
       "adapter": "none",
-      "problem": "transparency page: no answer within 25 s (platform recognised from its address)"
+      "problem": "transparency page: robots.txt forbids automated access",
+      "reason": "robots_txt",
+      "failures": 1
     },
     {
       "istat_code": "073011",
       "name": "Lizzano",
       "ipa_code": "c_e630",
-      "surveyed_at": "2026-12-17T14:57:12+00:00",
-      "result": "known_platform",
+      "surveyed_at": "2026-12-17T16:10:10+00:00",
+      "result": "robots_blocked",
       "website_listed": "www.comune.lizzano.ta.it",
       "website": "https://www.comune.lizzano.ta.it/",
       "website_http_status": 200,
@@ -1787,7 +1942,9 @@
       "transparency_url": "https://dgegovpa.it/lizzanota/AmministrazioneTrasparente/AmministrazioneTrasparente",
       "transparency_platform": "dg-egov",
       "adapter": "none",
-      "problem": "transparency page: no answer within 25 s (platform recognised from its address)"
+      "problem": "transparency page: robots.txt forbids automated access",
+      "reason": "robots_txt",
+      "failures": 1
     },
     {
       "istat_code": "073012",
@@ -1804,7 +1961,8 @@
       "transparency_http_status": 403,
       "transparency_platform": "soluzionipa-openweb",
       "adapter": "none",
-      "problem": "transparency page: HTTP 403 (platform recognised from its address)"
+      "problem": "transparency page: HTTP 403 (platform recognised from its address)",
+      "failures": 0
     },
     {
       "istat_code": "073013",
@@ -1821,13 +1979,14 @@
         "213.171.161.192"
       ],
       "transparency_http_status": 403,
-      "problem": "transparency page: HTTP 403"
+      "problem": "transparency page: HTTP 403",
+      "failures": 0
     },
     {
       "istat_code": "073014",
       "name": "Maruggio",
       "ipa_code": "c_e995",
-      "surveyed_at": "2026-12-17T14:57:38+00:00",
+      "surveyed_at": "2026-12-17T16:10:12+00:00",
       "result": "unknown_platform",
       "website_listed": "www.comune.maruggio.ta.it",
       "website": "https://comune.maruggio.ta.it/",
@@ -1840,13 +1999,15 @@
         "35.152.39.185"
       ],
       "transparency_http_status": 429,
-      "problem": "transparency page: HTTP 429"
+      "problem": "transparency page: HTTP 429",
+      "reason": "rate_limited",
+      "failures": 1
     },
     {
       "istat_code": "073015",
       "name": "Massafra",
       "ipa_code": "c_f027",
-      "surveyed_at": "2026-12-17T14:57:44+00:00",
+      "surveyed_at": "2026-12-17T16:10:13+00:00",
       "result": "unknown_platform",
       "website_listed": "https://www.comune.massafra.ta.it/",
       "website": "https://www.comune.massafra.ta.it/",
@@ -1859,14 +2020,16 @@
         "35.152.39.185"
       ],
       "transparency_http_status": 429,
-      "problem": "transparency page: HTTP 429"
+      "problem": "transparency page: HTTP 429",
+      "reason": "rate_limited",
+      "failures": 1
     },
     {
       "istat_code": "073016",
       "name": "Monteiasi",
       "ipa_code": "c_f531",
-      "surveyed_at": "2026-12-17T14:57:47+00:00",
-      "result": "known_platform",
+      "surveyed_at": "2026-12-17T16:10:13+00:00",
+      "result": "robots_blocked",
       "website_listed": "https://www.comune.monteiasi.ta.it/",
       "website": "https://www.comune.monteiasi.ta.it/",
       "website_http_status": 200,
@@ -1876,7 +2039,9 @@
       "transparency_url": "https://dgegovpa.it/monteiasi/AmministrazioneTrasparente/AmministrazioneTrasparente",
       "transparency_platform": "dg-egov",
       "adapter": "none",
-      "problem": "transparency page: no answer within 25 s (platform recognised from its address)"
+      "problem": "transparency page: robots.txt forbids automated access",
+      "reason": "robots_txt",
+      "failures": 1
     },
     {
       "istat_code": "073017",
@@ -1892,7 +2057,8 @@
       "transparency_http_status": 403,
       "transparency_platform": "soluzionipa-openweb",
       "adapter": "none",
-      "problem": "transparency page: HTTP 403 (platform recognised from its address)"
+      "problem": "transparency page: HTTP 403 (platform recognised from its address)",
+      "failures": 0
     },
     {
       "istat_code": "073018",
@@ -1907,13 +2073,14 @@
       "website_dns": [
         "185.221.174.105"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "073019",
       "name": "Mottola",
       "ipa_code": "c_f784",
-      "surveyed_at": "2026-12-17T14:57:57+00:00",
+      "surveyed_at": "2026-12-17T16:10:15+00:00",
       "result": "unknown_platform",
       "website_listed": "www.comune.mottola.ta.it",
       "website": "https://www.comune.mottola.ta.it/it",
@@ -1925,13 +2092,15 @@
         "35.152.39.185"
       ],
       "transparency_http_status": 429,
-      "problem": "transparency page: HTTP 429"
+      "problem": "transparency page: HTTP 429",
+      "reason": "rate_limited",
+      "failures": 1
     },
     {
       "istat_code": "073020",
       "name": "Palagianello",
       "ipa_code": "c_g251",
-      "surveyed_at": "2026-12-17T14:58:00+00:00",
+      "surveyed_at": "2026-12-17T16:10:15+00:00",
       "result": "known_platform",
       "website_listed": "comune.palagianello.ta.it",
       "website": "https://www.comune.palagianello.ta.it/",
@@ -1942,7 +2111,9 @@
       "transparency_url": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_puglia/_palagianello",
       "transparency_platform": "gazzetta-amministrativa",
       "adapter": "none",
-      "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "073021",
@@ -1957,14 +2128,15 @@
       "website_dns": [
         "46.252.155.190"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "073022",
       "name": "Pulsano",
       "ipa_code": "c_h090",
-      "surveyed_at": "2026-12-17T14:58:09+00:00",
-      "result": "known_platform",
+      "surveyed_at": "2026-12-17T16:10:18+00:00",
+      "result": "robots_blocked",
       "website_listed": "www.comune.pulsano.ta.it",
       "website": "https://www.comune.pulsano.ta.it/",
       "website_http_status": 200,
@@ -1974,7 +2146,9 @@
       "transparency_url": "https://dgegovpa.it/pulsano/AmministrazioneTrasparente/AmministrazioneTrasparente",
       "transparency_platform": "dg-egov",
       "adapter": "none",
-      "problem": "transparency page: no answer within 25 s (platform recognised from its address)"
+      "problem": "transparency page: robots.txt forbids automated access",
+      "reason": "robots_txt",
+      "failures": 1
     },
     {
       "istat_code": "073023",
@@ -1992,13 +2166,14 @@
       "transparency_http_status": 403,
       "transparency_platform": "soluzionipa-openweb",
       "adapter": "none",
-      "problem": "transparency page: HTTP 403 (platform recognised from its address)"
+      "problem": "transparency page: HTTP 403 (platform recognised from its address)",
+      "failures": 0
     },
     {
       "istat_code": "073024",
       "name": "San Giorgio Ionico",
       "ipa_code": "c_h882",
-      "surveyed_at": "2026-12-17T14:58:13+00:00",
+      "surveyed_at": "2026-12-17T16:10:19+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunesangiorgioionico.it",
       "website": "https://www.comunesangiorgioionico.it/",
@@ -2006,7 +2181,9 @@
         "hosting6.clio.it",
         "195.60.138.173"
       ],
-      "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid)"
+      "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "073025",
@@ -2022,14 +2199,15 @@
         "comune.sanmarzano.ta.it",
         "185.221.174.105"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "073026",
       "name": "Sava",
       "ipa_code": "c_i467",
-      "surveyed_at": "2026-12-17T14:58:18+00:00",
-      "result": "known_platform",
+      "surveyed_at": "2026-12-17T16:10:20+00:00",
+      "result": "robots_blocked",
       "website_listed": "www.comune.sava.ta.it",
       "website": "https://www.comune.sava.ta.it/",
       "website_http_status": 200,
@@ -2037,7 +2215,9 @@
       "transparency_url": "https://dgegovpa.it/sava/AmministrazioneTrasparente/AmministrazioneTrasparente",
       "transparency_platform": "dg-egov",
       "adapter": "none",
-      "problem": "transparency page: no answer within 25 s (platform recognised from its address)"
+      "problem": "transparency page: robots.txt forbids automated access",
+      "reason": "robots_txt",
+      "failures": 1
     },
     {
       "istat_code": "073027",
@@ -2053,7 +2233,8 @@
       "transparency_url": "https://taranto.trasparenza-valutazione-merito.it/",
       "transparency_http_status": 200,
       "transparency_platform": "maggioli-jcitygov",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "073028",
@@ -2069,20 +2250,27 @@
       "website_server": "BitNinja-WafPro",
       "transparency_url": "https://www.comune.torricella.ta.it/servizio/amministrazione-trasparente/",
       "transparency_http_status": 200,
-      "transparency_generator": "WordPress 7.1.5"
+      "transparency_generator": "WordPress 7.1.5",
+      "failures": 0
     },
     {
       "istat_code": "073029",
       "name": "Statte",
       "ipa_code": "c_m298",
-      "surveyed_at": "2026-12-17T14:58:37+00:00",
-      "result": "website_unreachable",
+      "surveyed_at": "2026-12-17T16:10:21+00:00",
+      "result": "known_platform",
       "website_listed": "www.comune.statte.ta.it",
       "website": "https://www.comune.statte.ta.it/",
-      "website_dns": [
-        "185.25.204.114"
-      ],
-      "problem": "website: connection refused or reset (Connection refused)"
+      "website_http_status": 200,
+      "website_platform": "drupal",
+      "website_generator": "Drupal 7 (http://drupal.org)",
+      "website_server": "nginx",
+      "transparency_url": "https://www.halleyweb.com/statte/zf/index.php/trasparenza/index/",
+      "transparency_platform": "halley",
+      "adapter": "planned",
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "074001",
@@ -2099,7 +2287,8 @@
       "transparency_url": "https://servizi.comune.brindisi.it/openweb/trasparenza/",
       "transparency_http_status": 200,
       "transparency_platform": "soluzionipa-openweb",
-      "adapter": "none"
+      "adapter": "none",
+      "failures": 0
     },
     {
       "istat_code": "074002",
@@ -2115,7 +2304,8 @@
       "transparency_url": "https://carovigno.trasparenza-valutazione-merito.it/it/web/trasparenza/",
       "transparency_http_status": 200,
       "transparency_platform": "maggioli-jcitygov",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "074003",
@@ -2135,7 +2325,8 @@
       ],
       "transparency_platform": "opencity",
       "adapter": "none",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "failures": 0
     },
     {
       "istat_code": "074004",
@@ -2151,7 +2342,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/cellino-san-marco/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "074005",
@@ -2166,13 +2358,14 @@
       "transparency_url": "https://cisternino.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza",
       "transparency_http_status": 200,
       "transparency_platform": "maggioli-jcitygov",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "074006",
       "name": "Erchie",
       "ipa_code": "c_d422",
-      "surveyed_at": "2026-12-17T14:59:24+00:00",
+      "surveyed_at": "2026-12-17T16:10:22+00:00",
       "result": "unknown_platform",
       "website_listed": "www.comune.erchie.br.it",
       "website": "https://www.comune.erchie.br.it/it",
@@ -2184,7 +2377,9 @@
         "35.152.39.185"
       ],
       "transparency_http_status": 429,
-      "problem": "transparency page: HTTP 429"
+      "problem": "transparency page: HTTP 429",
+      "reason": "rate_limited",
+      "failures": 1
     },
     {
       "istat_code": "074007",
@@ -2200,7 +2395,8 @@
         "comune.fasano.br.it",
         "213.171.166.165"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "074008",
@@ -2220,13 +2416,14 @@
       ],
       "transparency_platform": "opencity",
       "adapter": "none",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "failures": 0
     },
     {
       "istat_code": "074009",
       "name": "Latiano",
       "ipa_code": "c_e471",
-      "surveyed_at": "2026-12-17T14:59:27+00:00",
+      "surveyed_at": "2026-12-17T16:10:22+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.latiano.br.it",
       "website": "https://www.comune.latiano.br.it/",
@@ -2235,7 +2432,9 @@
       "transparency_url": "https://sportello.comune.latiano.br.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente",
       "transparency_platform": "comuneweb",
       "adapter": "none",
-      "problem": "transparency page: no answer within 25 s (platform recognised from its address)"
+      "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "074010",
@@ -2252,7 +2451,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/mesagne/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "074011",
@@ -2268,7 +2468,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/oria/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "074012",
@@ -2287,13 +2488,14 @@
         "213.171.161.193"
       ],
       "transparency_http_status": 200,
-      "problem": "transparency page: anti-bot challenge page instead of content (retry later)"
+      "problem": "transparency page: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "074013",
       "name": "San Donaci",
       "ipa_code": "c_h822",
-      "surveyed_at": "2026-12-17T14:59:29+00:00",
+      "surveyed_at": "2026-12-17T16:10:22+00:00",
       "result": "website_unreachable",
       "website_listed": "www.sandonaci.net",
       "website": "https://www.sandonaci.net/",
@@ -2301,7 +2503,9 @@
         "hosting5.clio.it",
         "195.60.138.171"
       ],
-      "problem": "website: connection refused or reset (No route to host)"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "074014",
@@ -2320,7 +2524,8 @@
       ],
       "transparency_platform": "opencity",
       "adapter": "none",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "failures": 0
     },
     {
       "istat_code": "074015",
@@ -2336,7 +2541,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/san-pancrazio-salentino/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "074016",
@@ -2352,7 +2558,8 @@
       "transparency_url": "https://www.spv.br.it/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "halley",
-      "adapter": "planned"
+      "adapter": "planned",
+      "failures": 0
     },
     {
       "istat_code": "074017",
@@ -2371,27 +2578,30 @@
       ],
       "transparency_platform": "opencity",
       "adapter": "none",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "failures": 0
     },
     {
       "istat_code": "074018",
       "name": "Torchiarolo",
       "ipa_code": "c_l213",
-      "surveyed_at": "2026-12-17T14:59:37+00:00",
+      "surveyed_at": "2026-12-17T16:10:26+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.torchiarolo.br.it",
       "website": "https://www.comune.torchiarolo.br.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "074019",
       "name": "Torre Santa Susanna",
       "ipa_code": "c_l280",
-      "surveyed_at": "2026-12-17T14:59:37+00:00",
-      "result": "known_platform",
+      "surveyed_at": "2026-12-17T16:10:27+00:00",
+      "result": "robots_blocked",
       "website_listed": "www.comune.torresantasusanna.br.it",
       "website": "https://www.comune.torresantasusanna.br.it/",
       "website_http_status": 200,
@@ -2401,7 +2611,9 @@
       "transparency_url": "https://dgegovpa.it/TorreSantaSusanna/AmministrazioneTrasparente/AmministrazioneTrasparente.aspx",
       "transparency_platform": "dg-egov",
       "adapter": "none",
-      "problem": "transparency page: no answer within 25 s (platform recognised from its address)"
+      "problem": "transparency page: robots.txt forbids automated access",
+      "reason": "robots_txt",
+      "failures": 1
     },
     {
       "istat_code": "074020",
@@ -2418,26 +2630,29 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/villa-castelli/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075002",
       "name": "Alessano",
       "ipa_code": "c_a184",
-      "surveyed_at": "2026-12-17T15:00:19+00:00",
+      "surveyed_at": "2026-12-17T16:10:28+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.alessano.le.it",
       "website": "https://www.comune.alessano.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075003",
       "name": "Alezio",
       "ipa_code": "c_a185",
-      "surveyed_at": "2026-12-17T15:00:19+00:00",
+      "surveyed_at": "2026-12-17T16:10:53+00:00",
       "result": "unknown_platform",
       "website_listed": "www.comune.alezio.le.it",
       "website": "https://www.comune.alezio.le.it/",
@@ -2448,7 +2663,9 @@
         "35.152.39.185"
       ],
       "transparency_http_status": 429,
-      "problem": "transparency page: HTTP 429"
+      "problem": "transparency page: HTTP 429",
+      "reason": "rate_limited",
+      "failures": 1
     },
     {
       "istat_code": "075004",
@@ -2464,7 +2681,8 @@
       "website_server": "aruba-proxy",
       "transparency_url": "https://www.comunedialliste.le.it/l-amministrazione/trasparenza/amministrazione-trasparente",
       "transparency_http_status": 200,
-      "transparency_generator": "Joomla! - Open Source Content Management"
+      "transparency_generator": "Joomla! - Open Source Content Management",
+      "failures": 0
     },
     {
       "istat_code": "075005",
@@ -2479,20 +2697,23 @@
       "website_dns": [
         "213.171.166.165"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "075006",
       "name": "Aradeo",
       "ipa_code": "c_a350",
-      "surveyed_at": "2026-12-17T15:00:21+00:00",
+      "surveyed_at": "2026-12-17T16:10:53+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.aradeo.le.it",
       "website": "https://www.comune.aradeo.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075007",
@@ -2508,13 +2729,14 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/arnesano/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075008",
       "name": "Bagnolo del Salento",
       "ipa_code": "c_a572",
-      "surveyed_at": "2026-12-17T15:00:24+00:00",
+      "surveyed_at": "2026-12-17T16:10:54+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.bagnolodelsalento.le.it",
       "website": "https://comune.bagnolodelsalento.le.it/",
@@ -2524,7 +2746,9 @@
       "transparency_url": "https://www.halleyweb.com/bagnolods/zf/index.php/trasparenza/index/index",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075009",
@@ -2539,20 +2763,23 @@
       "website_dns": [
         "213.171.166.165"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "075010",
       "name": "Calimera",
       "ipa_code": "c_b413",
-      "surveyed_at": "2026-12-17T15:00:28+00:00",
+      "surveyed_at": "2026-12-17T16:10:56+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.calimera.le.it",
       "website": "https://www.comune.calimera.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075011",
@@ -2571,20 +2798,23 @@
       ],
       "transparency_platform": "opencity",
       "adapter": "none",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "failures": 0
     },
     {
       "istat_code": "075012",
       "name": "Cannole",
       "ipa_code": "c_b616",
-      "surveyed_at": "2026-12-17T15:00:36+00:00",
+      "surveyed_at": "2026-12-17T16:10:58+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.cannole.le.it",
       "website": "https://www.comune.cannole.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075013",
@@ -2600,7 +2830,8 @@
       "website_server": "Apache/2.4.66 (Ubuntu)",
       "transparency_url": "https://comune.caprarica.lecce.it/amm_trasp/",
       "transparency_http_status": 200,
-      "transparency_generator": "All in One SEO (AIOSEO) 5.0.6.2"
+      "transparency_generator": "All in One SEO (AIOSEO) 5.0.6.2",
+      "failures": 0
     },
     {
       "istat_code": "075014",
@@ -2615,7 +2846,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/carmiano/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075015",
@@ -2630,26 +2862,29 @@
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscarpignanosale/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
       "transparency_http_status": 200,
       "transparency_platform": "apkappa-hypersic",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075016",
       "name": "Casarano",
       "ipa_code": "c_b936",
-      "surveyed_at": "2026-12-17T15:00:53+00:00",
+      "surveyed_at": "2026-12-17T16:11:02+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.casarano.le.it",
       "website": "https://www.comune.casarano.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075017",
       "name": "Castri di Lecce",
       "ipa_code": "c_c334",
-      "surveyed_at": "2026-12-17T15:00:59+00:00",
+      "surveyed_at": "2026-12-17T16:11:23+00:00",
       "result": "known_platform",
       "website_listed": "http://www.comune.castri.le.it",
       "website": "https://comune.castri.le.it/",
@@ -2660,7 +2895,9 @@
       "transparency_url": "https://www.halleyweb.com/c075017/zf/index.php/trasparenza/index/index",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075018",
@@ -2675,20 +2912,23 @@
       "website_generator": "Drupal 9 (https://www.drupal.org)",
       "website_server": "nginx",
       "transparency_url": "https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1240708\u0026w3cbt=S",
-      "problem": "transparency page: robots.txt forbids automated access"
+      "problem": "transparency page: robots.txt forbids automated access",
+      "failures": 0
     },
     {
       "istat_code": "075019",
       "name": "Castrignano Del Capo",
       "ipa_code": "c_c336",
-      "surveyed_at": "2026-12-17T15:01:02+00:00",
+      "surveyed_at": "2026-12-17T16:11:26+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.castrignanodelcapo.le.it/index.php",
       "website": "https://www.comune.castrignanodelcapo.le.it/index.php",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075020",
@@ -2703,7 +2943,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/cavallino/disposizioni-generali",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075021",
@@ -2718,33 +2959,38 @@
       "website_dns": [
         "80.88.84.85"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "075022",
       "name": "Copertino",
       "ipa_code": "c_c978",
-      "surveyed_at": "2026-12-17T15:01:07+00:00",
+      "surveyed_at": "2026-12-17T16:11:28+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.copertino.le.it",
       "website": "https://www.comune.copertino.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075023",
       "name": "Corigliano d\u0027otranto",
       "ipa_code": "c_d006",
-      "surveyed_at": "2026-12-17T15:01:07+00:00",
+      "surveyed_at": "2026-12-17T16:11:29+00:00",
       "result": "website_unreachable",
       "website_listed": "comune.corigliano.le.it",
       "website": "https://comune.corigliano.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075024",
@@ -2763,7 +3009,8 @@
       ],
       "transparency_platform": "opencity",
       "adapter": "none",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "failures": 0
     },
     {
       "istat_code": "075025",
@@ -2779,7 +3026,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/cursitrasparenza/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075026",
@@ -2797,20 +3045,23 @@
       "transparency_http_status": 200,
       "transparency_platform": "halley",
       "transparency_generator": "Joomla! - Open Source Content Management",
-      "adapter": "planned"
+      "adapter": "planned",
+      "failures": 0
     },
     {
       "istat_code": "075027",
       "name": "Diso",
       "ipa_code": "c_d305",
-      "surveyed_at": "2026-12-17T15:01:37+00:00",
+      "surveyed_at": "2026-12-17T16:11:32+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.diso.le.it",
       "website": "https://www.comune.diso.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075028",
@@ -2826,7 +3077,8 @@
       "website_server": "aruba-proxy",
       "transparency_url": "https://www.comune.gaglianodelcapo.le.it/categoria/amministrazione-trasparente/",
       "transparency_http_status": 200,
-      "transparency_generator": "WordPress 7.2"
+      "transparency_generator": "WordPress 7.2",
+      "failures": 0
     },
     {
       "istat_code": "075029",
@@ -2843,20 +3095,23 @@
       "transparency_http_status": 403,
       "transparency_platform": "soluzionipa-openweb",
       "adapter": "none",
-      "problem": "transparency page: HTTP 403 (platform recognised from its address)"
+      "problem": "transparency page: HTTP 403 (platform recognised from its address)",
+      "failures": 0
     },
     {
       "istat_code": "075030",
       "name": "Galatone",
       "ipa_code": "c_d863",
-      "surveyed_at": "2026-12-17T15:01:40+00:00",
+      "surveyed_at": "2026-12-17T16:11:58+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.galatone.le.it",
       "website": "https://www.comune.galatone.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075031",
@@ -2872,20 +3127,23 @@
       "website_server": "Apache/2.4.29 (Ubuntu)",
       "transparency_url": "https://www.comune.gallipoli.le.it/amministrazione/accesso-rapido/trasparenza-amministrativa",
       "transparency_http_status": 200,
-      "transparency_generator": "Joomla! - Open Source Content Management"
+      "transparency_generator": "Joomla! - Open Source Content Management",
+      "failures": 0
     },
     {
       "istat_code": "075032",
       "name": "Giuggianello",
       "ipa_code": "c_e053",
-      "surveyed_at": "2026-12-17T15:01:45+00:00",
+      "surveyed_at": "2026-12-17T16:11:59+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.giuggianello.le.it",
       "website": "https://www.comune.giuggianello.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075033",
@@ -2903,7 +3161,8 @@
       "transparency_http_status": 200,
       "transparency_platform": "gazzetta-amministrativa",
       "transparency_generator": "WordPress 7.1.5",
-      "adapter": "none"
+      "adapter": "none",
+      "failures": 0
     },
     {
       "istat_code": "075034",
@@ -2921,7 +3180,8 @@
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
       "transparency_generator": "WordPress 7.2",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075035",
@@ -2936,7 +3196,8 @@
       "website_server": "Microsoft-IIS/10.0",
       "transparency_url": "https://amministrazionetrasparente.comune.lecce.it/",
       "transparency_http_status": 200,
-      "transparency_generator": "Sitefinity 12.2.7230.0 PE"
+      "transparency_generator": "Sitefinity 12.2.7230.0 PE",
+      "failures": 0
     },
     {
       "istat_code": "075036",
@@ -2951,7 +3212,8 @@
       "transparency_url": "https://www.comune.lequile.le.it/Menu?IDVoceMenu=276588",
       "transparency_http_status": 200,
       "transparency_platform": "siscom",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075037",
@@ -2967,26 +3229,29 @@
       "website_server": "Apache/2.4.41 (Ubuntu)",
       "transparency_url": "https://www.comune.leverano.le.it/trasparenza/amministrazione-trasparente.html",
       "transparency_http_status": 200,
-      "transparency_generator": "Joomla! - Open Source Content Management"
+      "transparency_generator": "Joomla! - Open Source Content Management",
+      "failures": 0
     },
     {
       "istat_code": "075038",
       "name": "Lizzanello",
       "ipa_code": "c_e629",
-      "surveyed_at": "2026-12-17T15:02:10+00:00",
+      "surveyed_at": "2026-12-17T16:12:02+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.lizzanello.le.it",
       "website": "https://www.comune.lizzanello.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075039",
       "name": "Maglie",
       "ipa_code": "c_e815",
-      "surveyed_at": "2026-12-17T15:02:11+00:00",
+      "surveyed_at": "2026-12-17T16:12:13+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.maglie.le.it",
       "website": "https://www.comune.maglie.le.it/",
@@ -2994,7 +3259,9 @@
         "comune.maglie.le.it",
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075040",
@@ -3009,7 +3276,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/martano/amministrazione-trasparente;jsessionid=F0B75BABB795F5553E8AC107BD3148AF",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075041",
@@ -3026,26 +3294,29 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/martignano/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075042",
       "name": "Matino",
       "ipa_code": "c_f054",
-      "surveyed_at": "2026-12-17T15:02:15+00:00",
+      "surveyed_at": "2026-12-17T16:12:28+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.matino.le.it",
       "website": "https://www.comune.matino.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075043",
       "name": "Melendugno",
       "ipa_code": "c_f101",
-      "surveyed_at": "2026-12-17T15:02:20+00:00",
+      "surveyed_at": "2026-12-17T16:12:30+00:00",
       "result": "unknown_platform",
       "website_listed": "www.comune.melendugno.le.it",
       "website": "https://www.comune.melendugno.le.it/",
@@ -3057,7 +3328,9 @@
         "35.152.39.185"
       ],
       "transparency_http_status": 429,
-      "problem": "transparency page: HTTP 429"
+      "problem": "transparency page: HTTP 429",
+      "reason": "rate_limited",
+      "failures": 1
     },
     {
       "istat_code": "075044",
@@ -3076,33 +3349,38 @@
       ],
       "transparency_platform": "opencity",
       "adapter": "none",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "failures": 0
     },
     {
       "istat_code": "075045",
       "name": "Melpignano",
       "ipa_code": "c_f117",
-      "surveyed_at": "2026-12-17T15:02:23+00:00",
+      "surveyed_at": "2026-12-17T16:12:31+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.melpignano.le.it",
       "website": "https://www.comune.melpignano.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075046",
       "name": "Miggiano",
       "ipa_code": "C_F194",
-      "surveyed_at": "2026-12-17T15:02:41+00:00",
+      "surveyed_at": "2026-12-17T16:12:32+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.miggiano.le.it",
       "website": "https://www.comune.miggiano.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075047",
@@ -3117,7 +3395,8 @@
       "website_dns": [
         "185.221.174.137"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "075048",
@@ -3135,20 +3414,23 @@
       "transparency_http_status": 403,
       "transparency_platform": "soluzionipa-openweb",
       "adapter": "none",
-      "problem": "transparency page: HTTP 403 (platform recognised from its address)"
+      "problem": "transparency page: HTTP 403 (platform recognised from its address)",
+      "failures": 0
     },
     {
       "istat_code": "075049",
       "name": "Montesano Salentino",
       "ipa_code": "C_F623",
-      "surveyed_at": "2026-12-17T15:02:45+00:00",
+      "surveyed_at": "2026-12-17T16:12:43+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.montesanosalentino.le.it",
       "website": "https://www.comune.montesanosalentino.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075050",
@@ -3166,20 +3448,23 @@
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
       "transparency_generator": "WordPress 7.2",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075051",
       "name": "Muro Leccese",
       "ipa_code": "c_f816",
-      "surveyed_at": "2026-12-17T15:02:52+00:00",
+      "surveyed_at": "2026-12-17T16:12:59+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.muroleccese.le.it",
       "website": "https://www.comune.muroleccese.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075052",
@@ -3197,7 +3482,8 @@
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
       "transparency_generator": "WordPress 7.2",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075053",
@@ -3208,7 +3494,8 @@
       "website_listed": "www.comunenevianodilecce.it",
       "website": "https://www.comunenevianodilecce.it/",
       "website_http_status": 200,
-      "problem": "no link to \u0027Amministrazione trasparente\u0027 on the home page"
+      "problem": "no link to \u0027Amministrazione trasparente\u0027 on the home page",
+      "failures": 0
     },
     {
       "istat_code": "075054",
@@ -3225,7 +3512,8 @@
       "transparency_http_status": 403,
       "transparency_platform": "soluzionipa-openweb",
       "adapter": "none",
-      "problem": "transparency page: HTTP 403 (platform recognised from its address)"
+      "problem": "transparency page: HTTP 403 (platform recognised from its address)",
+      "failures": 0
     },
     {
       "istat_code": "075055",
@@ -3243,7 +3531,8 @@
       "transparency_http_status": 200,
       "transparency_platform": "halley",
       "transparency_generator": "WordPress 7.2",
-      "adapter": "planned"
+      "adapter": "planned",
+      "failures": 0
     },
     {
       "istat_code": "075056",
@@ -3255,7 +3544,8 @@
       "website": "https://www.comune.ortelle.le.it/",
       "website_http_status": 202,
       "website_server": "nginx",
-      "problem": "no link to \u0027Amministrazione trasparente\u0027 on the home page"
+      "problem": "no link to \u0027Amministrazione trasparente\u0027 on the home page",
+      "failures": 0
     },
     {
       "istat_code": "075057",
@@ -3272,7 +3562,8 @@
       "transparency_http_status": 403,
       "transparency_platform": "soluzionipa-openweb",
       "adapter": "none",
-      "problem": "transparency page: HTTP 403 (platform recognised from its address)"
+      "problem": "transparency page: HTTP 403 (platform recognised from its address)",
+      "failures": 0
     },
     {
       "istat_code": "075058",
@@ -3287,7 +3578,8 @@
       "website_dns": [
         "213.171.166.165"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "075059",
@@ -3305,7 +3597,8 @@
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
       "transparency_generator": "WordPress 7.2",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075060",
@@ -3321,20 +3614,23 @@
       "website_server": "Apache/2.4.29 (Ubuntu)",
       "transparency_url": "https://www.comune.patu.le.it/amministrazione/accesso-rapido/trasparenza-amministrativa",
       "transparency_http_status": 200,
-      "transparency_generator": "Joomla! - Open Source Content Management"
+      "transparency_generator": "Joomla! - Open Source Content Management",
+      "failures": 0
     },
     {
       "istat_code": "075061",
       "name": "Poggiardo",
       "ipa_code": "c_g751",
-      "surveyed_at": "2026-12-17T15:03:15+00:00",
+      "surveyed_at": "2026-12-17T16:13:01+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.poggiardo.le.it",
       "website": "https://www.comune.poggiardo.le.it/",
       "website_dns": [
         "85.235.133.235"
       ],
-      "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)"
+      "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075063",
@@ -3349,13 +3645,14 @@
       "transparency_url": "https://www.comune.racale.le.it/Menu?IDVoceMenu=242977",
       "transparency_http_status": 200,
       "transparency_platform": "siscom",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075064",
       "name": "Ruffano",
       "ipa_code": "c_h632",
-      "surveyed_at": "2026-12-17T15:03:17+00:00",
+      "surveyed_at": "2026-12-17T16:13:02+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.ruffano.le.it",
       "website": "https://www.comune.ruffano.le.it/it",
@@ -3365,7 +3662,9 @@
       "transparency_url": "https://www.halleyweb.com/ruffano/zf/index.php/trasparenza/index/index?x=088f1401f6e5cac6352d8142c2dac21e",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075065",
@@ -3381,33 +3680,42 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/salice-salentino/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075066",
       "name": "Salve",
       "ipa_code": "c_h729",
-      "surveyed_at": "2026-12-17T15:03:19+00:00",
-      "result": "website_unreachable",
+      "surveyed_at": "2026-12-17T16:13:03+00:00",
+      "result": "known_platform",
       "website_listed": "www.comune.salve.le.it",
-      "website": "https://www.comune.salve.le.it/",
-      "website_dns": [
-        "151.11.48.42"
-      ],
-      "problem": "website: no answer within 25 s"
+      "website": "https://comune.salve.le.it/",
+      "website_http_status": 200,
+      "website_platform": "wordpress-agid",
+      "website_generator": "WordPress 6.8.1",
+      "website_server": "Apache",
+      "transparency_url": "https://www.halleyweb.com/c075066/zf/index.php/trasparenza/index/index",
+      "transparency_platform": "halley",
+      "adapter": "planned",
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075067",
       "name": "Sanarica",
       "ipa_code": "c_h757",
-      "surveyed_at": "2026-12-17T15:03:20+00:00",
+      "surveyed_at": "2026-12-17T16:13:09+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.sanarica.le.it",
       "website": "https://www.comune.sanarica.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075068",
@@ -3424,7 +3732,8 @@
         "213.171.161.192"
       ],
       "transparency_http_status": 403,
-      "problem": "transparency page: HTTP 403"
+      "problem": "transparency page: HTTP 403",
+      "failures": 0
     },
     {
       "istat_code": "075069",
@@ -3439,20 +3748,23 @@
       "transparency_url": "https://www.comune.sandonatodilecce.le.it/Menu?IDVoceMenu=280066",
       "transparency_http_status": 200,
       "transparency_platform": "siscom",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075070",
       "name": "Sannicola",
       "ipa_code": "c_i059",
-      "surveyed_at": "2026-12-17T15:03:27+00:00",
+      "surveyed_at": "2026-12-17T16:13:14+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.sannicola.le.it",
       "website": "https://www.comune.sannicola.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075071",
@@ -3468,7 +3780,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/san-pietro-in-lama/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075072",
@@ -3480,13 +3793,14 @@
       "website": "https://www.comune.santacesareaterme.le.it/",
       "website_http_status": 202,
       "website_server": "nginx",
-      "problem": "no link to \u0027Amministrazione trasparente\u0027 on the home page"
+      "problem": "no link to \u0027Amministrazione trasparente\u0027 on the home page",
+      "failures": 0
     },
     {
       "istat_code": "075073",
       "name": "Scorrano",
       "ipa_code": "c_i549",
-      "surveyed_at": "2026-12-17T15:03:32+00:00",
+      "surveyed_at": "2026-12-17T16:13:16+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.scorrano.le.it",
       "website": "https://www.comune.scorrano.le.it/",
@@ -3497,20 +3811,24 @@
       "transparency_url": "https://www.halleyweb.com/scorrano/zf/index.php/trasparenza/index/index",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075074",
       "name": "Secli\u0027",
       "ipa_code": "c_i559",
-      "surveyed_at": "2026-12-17T15:03:43+00:00",
+      "surveyed_at": "2026-12-17T16:13:22+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.secli.le.it",
       "website": "https://www.comune.secli.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075075",
@@ -3526,7 +3844,8 @@
       "website_server": "aruba-proxy",
       "transparency_url": "https://www.comunedisoglianocavour.le.it/l-amministrazione/trasparenza/amministrazione-trasparente",
       "transparency_http_status": 200,
-      "transparency_generator": "Joomla! - Open Source Content Management"
+      "transparency_generator": "Joomla! - Open Source Content Management",
+      "failures": 0
     },
     {
       "istat_code": "075076",
@@ -3544,7 +3863,8 @@
       "transparency_http_status": 403,
       "transparency_platform": "soluzionipa-openweb",
       "adapter": "none",
-      "problem": "transparency page: HTTP 403 (platform recognised from its address)"
+      "problem": "transparency page: HTTP 403 (platform recognised from its address)",
+      "failures": 0
     },
     {
       "istat_code": "075077",
@@ -3563,20 +3883,23 @@
       ],
       "transparency_platform": "opencity",
       "adapter": "none",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "failures": 0
     },
     {
       "istat_code": "075078",
       "name": "Spongano",
       "ipa_code": "c_i923",
-      "surveyed_at": "2026-12-17T15:03:54+00:00",
+      "surveyed_at": "2026-12-17T16:13:29+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.spongano.le.it",
       "website": "https://www.comune.spongano.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075079",
@@ -3592,7 +3915,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/squinzano/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075080",
@@ -3607,20 +3931,23 @@
       "transparency_url": "https://www.comune.sternatia.le.it/Menu?IDVoceMenu=222130",
       "transparency_http_status": 200,
       "transparency_platform": "siscom",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075081",
       "name": "Supersano",
       "ipa_code": "c_l008",
-      "surveyed_at": "2026-12-17T15:03:58+00:00",
+      "surveyed_at": "2026-12-17T16:13:39+00:00",
       "result": "website_unreachable",
       "website_listed": "https://www.comune.supersano.le.it/",
       "website": "https://www.comune.supersano.le.it/",
       "website_dns": [
         "93.56.55.240"
       ],
-      "problem": "website: no answer within 25 s"
+      "problem": "website: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075082",
@@ -3638,7 +3965,8 @@
       "transparency_http_status": 200,
       "transparency_platform": "soluzionipa-openweb",
       "transparency_generator": "Joomla! - Open Source Content Management",
-      "adapter": "none"
+      "adapter": "none",
+      "failures": 0
     },
     {
       "istat_code": "075083",
@@ -3650,13 +3978,14 @@
       "website": "https://www.comune.surbo.le.it/",
       "website_http_status": 200,
       "transparency_url": "https://www.comune.surbo.le.it/amministrazione-trasparente",
-      "transparency_http_status": 200
+      "transparency_http_status": 200,
+      "failures": 0
     },
     {
       "istat_code": "075084",
       "name": "Taurisano",
       "ipa_code": "c_l064",
-      "surveyed_at": "2026-12-17T15:04:10+00:00",
+      "surveyed_at": "2026-12-17T16:13:44+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.taurisano.le.it",
       "website": "https://www.comune.taurisano.le.it/",
@@ -3671,7 +4000,9 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075085",
@@ -3690,13 +4021,14 @@
       ],
       "transparency_platform": "opencity",
       "adapter": "none",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "failures": 0
     },
     {
       "istat_code": "075086",
       "name": "Tiggiano",
       "ipa_code": "c_l166",
-      "surveyed_at": "2026-12-17T15:04:14+00:00",
+      "surveyed_at": "2026-12-17T16:13:52+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.tiggiano.le.it",
       "website": "https://comune.tiggiano.le.it/",
@@ -3706,7 +4038,9 @@
       "transparency_url": "https://www.halleyweb.com/tiggiano/zf/index.php/trasparenza",
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)"
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "075087",
@@ -3722,13 +4056,14 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/trepuzzi/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075088",
       "name": "Tricase",
       "ipa_code": "c_l419",
-      "surveyed_at": "2026-12-17T15:04:24+00:00",
+      "surveyed_at": "2026-12-17T16:13:59+00:00",
       "result": "unknown_platform",
       "website_listed": "www.comune.tricase.le.it",
       "website": "https://www.comune.tricase.le.it/it",
@@ -3740,7 +4075,9 @@
         "35.152.39.185"
       ],
       "transparency_http_status": 429,
-      "problem": "transparency page: HTTP 429"
+      "problem": "transparency page: HTTP 429",
+      "reason": "rate_limited",
+      "failures": 1
     },
     {
       "istat_code": "075089",
@@ -3760,7 +4097,8 @@
       ],
       "transparency_platform": "opencity",
       "adapter": "none",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "failures": 0
     },
     {
       "istat_code": "075090",
@@ -3775,7 +4113,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/ugento/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075091",
@@ -3791,7 +4130,8 @@
       "transparency_url": "https://trasparenza.parsec326.it/en/web/uggiano-la-chiesa/amministrazione-trasparente",
       "transparency_http_status": 200,
       "transparency_platform": "parsec326",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "075092",
@@ -3809,7 +4149,8 @@
       "transparency_http_status": 200,
       "transparency_platform": "halley",
       "transparency_generator": "Joomla! - Open Source Content Management",
-      "adapter": "planned"
+      "adapter": "planned",
+      "failures": 0
     },
     {
       "istat_code": "075093",
@@ -3822,7 +4163,8 @@
       "website_http_status": 200,
       "website_server": "Apache/2.4.68 (Debian)",
       "transparency_url": "https://www.comunedivernole.it/pagine.php?m0d=AmministrazioneTrasparente",
-      "transparency_http_status": 200
+      "transparency_http_status": 200,
+      "failures": 0
     },
     {
       "istat_code": "075094",
@@ -3838,7 +4180,8 @@
       "transparency_http_status": 403,
       "transparency_platform": "soluzionipa-openweb",
       "adapter": "none",
-      "problem": "transparency page: HTTP 403 (platform recognised from its address)"
+      "problem": "transparency page: HTTP 403 (platform recognised from its address)",
+      "failures": 0
     },
     {
       "istat_code": "075095",
@@ -3853,7 +4196,8 @@
       "website_dns": [
         "213.171.166.165"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "075096",
@@ -3865,7 +4209,8 @@
       "website": "https://www.comune.castro.le.it/",
       "website_http_status": 202,
       "website_server": "nginx",
-      "problem": "no link to \u0027Amministrazione trasparente\u0027 on the home page"
+      "problem": "no link to \u0027Amministrazione trasparente\u0027 on the home page",
+      "failures": 0
     },
     {
       "istat_code": "075097",
@@ -3884,7 +4229,8 @@
       ],
       "transparency_platform": "opencity",
       "adapter": "none",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "failures": 0
     },
     {
       "istat_code": "110001",
@@ -3900,7 +4246,8 @@
       "transparency_url": "https://andria.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "transparency_http_status": 200,
       "transparency_platform": "maggioli-jcitygov",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "110002",
@@ -3912,7 +4259,8 @@
       "website": "https://www.comune.barletta.bt.it/sito/",
       "website_http_status": 200,
       "website_server": "openresty/1.29.2.5",
-      "problem": "the home page is built by JavaScript: it has no link a program can follow"
+      "problem": "the home page is built by JavaScript: it has no link a program can follow",
+      "failures": 0
     },
     {
       "istat_code": "110003",
@@ -3930,7 +4278,8 @@
       "transparency_http_status": 200,
       "transparency_platform": "wordpress-agid",
       "transparency_generator": "WordPress 7.2",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "110004",
@@ -3946,7 +4295,8 @@
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscanosadipuglia/portale/trasparenza/trasparenzaamministrativa.aspx",
       "transparency_http_status": 200,
       "transparency_platform": "apkappa-hypersic",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "110005",
@@ -3961,13 +4311,14 @@
       "website_dns": [
         "81.31.158.4"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "110006",
       "name": "Minervino Murge",
       "ipa_code": "c_f220",
-      "surveyed_at": "2026-12-17T14:24:49+00:00",
+      "surveyed_at": "2026-12-17T16:10:01+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.minervinomurge.bt.it/",
       "website": "https://www.comune.minervinomurge.bt.it/",
@@ -3977,7 +4328,9 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)"
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
+      "reason": "unreachable",
+      "failures": 1
     },
     {
       "istat_code": "110007",
@@ -3992,7 +4345,8 @@
       "website_dns": [
         "46.252.146.14"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "110008",
@@ -4007,7 +4361,8 @@
       "website_dns": [
         "80.88.84.23"
       ],
-      "problem": "website: anti-bot challenge page instead of content (retry later)"
+      "problem": "website: anti-bot challenge page instead of content (retry later)",
+      "failures": 0
     },
     {
       "istat_code": "110009",
@@ -4023,7 +4378,8 @@
       "transparency_url": "https://trani.trasparenza-valutazione-merito.it/",
       "transparency_http_status": 200,
       "transparency_platform": "maggioli-jcitygov",
-      "adapter": "available"
+      "adapter": "available",
+      "failures": 0
     },
     {
       "istat_code": "110010",
@@ -4043,7 +4399,8 @@
       ],
       "transparency_platform": "opencity",
       "adapter": "none",
-      "problem": "website: HTTP 403 (platform recognised from DNS)"
+      "problem": "website: HTTP 403 (platform recognised from DNS)",
+      "failures": 0
     }
   ]
 }

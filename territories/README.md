@@ -2,7 +2,7 @@
 
 # Territories
 
-Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 15:22 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 16:14 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|
@@ -203,7 +203,7 @@ Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 15:22 UTC �
 | [Racale](16-puglia/075-lecce/075063-racale/) | Lecce | medium | 0 | 0 % | 40 % | 0 / 0 |
 | [Ruffano](16-puglia/075-lecce/075064-ruffano/) | Lecce | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Salice Salentino](16-puglia/075-lecce/075065-salice-salentino/) | Lecce | small | 63.5 | 100 % | 30 % | 33 / 33 |
-| [Salve](16-puglia/075-lecce/075066-salve/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Salve](16-puglia/075-lecce/075066-salve/) | Lecce | small | 0 | 0 % | 40 % | 0 / 0 |
 | [San Cassiano](16-puglia/075-lecce/075095-san-cassiano/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
 | [San Cesario di Lecce](16-puglia/075-lecce/075068-san-cesario-di-lecce/) | Lecce | small | 0 | 0 % | 40 % | 0 / 0 |
 | [San Donato di Lecce](16-puglia/075-lecce/075069-san-donato-di-lecce/) | Lecce | small | 4.4 | 8.3 % | 40 % | 1 / 41 |
@@ -259,7 +259,7 @@ Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 15:22 UTC �
 | [San Giorgio Ionico](16-puglia/073-taranto/073024-san-giorgio-ionico/) | Taranto | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [San Marzano di San Giuseppe](16-puglia/073-taranto/073025-san-marzano-di-san-giuseppe/) | Taranto | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Sava](16-puglia/073-taranto/073026-sava/) | Taranto | medium | 0 | 0 % | 40 % | 0 / 0 |
-| [Statte](16-puglia/073-taranto/073029-statte/) | Taranto | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Statte](16-puglia/073-taranto/073029-statte/) | Taranto | medium | 0 | 0 % | 40 % | 0 / 0 |
 | [Taranto](16-puglia/073-taranto/073027-taranto/) | Taranto | large | 64.6 | 100 % | 40 % | 57 / 57 |
 | [Torricella](16-puglia/073-taranto/073028-torricella/) | Taranto | small | – | – | 0 % | 0 / 0 |
 

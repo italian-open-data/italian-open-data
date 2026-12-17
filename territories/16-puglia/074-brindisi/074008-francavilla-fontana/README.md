@@ -8,7 +8,7 @@ ISTAT 074008 · Province of Brindisi · Puglia · medium municipality
 |---|---|---|---|
 | 0 | 0 % | 70 % | 0 / 0 |
 
-Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 15:22 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 16:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -17,67 +17,67 @@ Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 15:22 UTC �
 ## What is missing and how to fix it
 
 **A01 · Budget forecast** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **A02 · Annual financial statement** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **A03 · Payments data** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **A05 · Grants, subsidies and economic benefits** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **A09 · Public works programme** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **B01 · Urban public transport timetables and stops** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **B03 · Waste collection calendar and zones** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **A06 · Staff headcount and cost** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **A08 · Real estate and asset management** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **A10 · Town planning** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **A11 · Environmental information** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **B02 · Urban public transport real-time positions** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **B04 · Municipal facilities (offices, sports facilities, libraries)** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **B05 · Parking, limited traffic zones and disabled parking spaces** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **B06 · Public defibrillators (AED)** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **A07 · Staff absence rates** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **B07 · Events and culture** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **B08 · Public Wi-Fi hotspots** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 **B09 · Markets and fairs** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Let automated clients in: the server refuses them (HTTP 401 or 403).
 
 
 ## All datasets
