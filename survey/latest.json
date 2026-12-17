@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T21:21:36+00:00",
+  "updated_at": "2026-12-17T06:29:00+00:00",
   "source": "IndicePA (AgID), dataset \u0022Enti\u0022, CC BY 4.0",
   "platforms_version": "0.3",
   "municipalities": [
@@ -511,17 +511,17 @@
       "istat_code": "071033",
       "name": "Monte Sant\u0027Angelo",
       "ipa_code": "c_f631",
-      "surveyed_at": "2026-12-16T17:07:55+00:00",
+      "surveyed_at": "2026-12-17T06:29:01+00:00",
       "result": "known_platform",
       "website_listed": "www.montesantangelo.it",
       "website": "https://www.montesantangelo.it/it",
       "website_http_status": 200,
       "website_platform": "municipium",
       "website_server": "Web",
-      "transparency_url": "https://montesantangelo.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+      "transparency_url": "https://montesantangelo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "transparency_http_status": 200,
       "transparency_platform": "maggioli-jcitygov",
-      "adapter": "planned"
+      "adapter": "available"
     },
     {
       "istat_code": "071034",
@@ -825,17 +825,17 @@
       "istat_code": "071054",
       "name": "Stornara",
       "ipa_code": "c_i962",
-      "surveyed_at": "2026-12-16T17:08:41+00:00",
+      "surveyed_at": "2026-12-17T06:28:56+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.stornara.fg.it",
       "website": "https://www.comune.stornara.fg.it/it",
       "website_http_status": 200,
       "website_platform": "municipium",
       "website_server": "Web",
-      "transparency_url": "https://stornara.maggiolicloud.it/atti/menu.aspx",
+      "transparency_url": "https://stornara.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "transparency_http_status": 200,
-      "transparency_platform": "maggioli-sipal",
-      "adapter": "planned"
+      "transparency_platform": "maggioli-jcitygov",
+      "adapter": "available"
     },
     {
       "istat_code": "071055",

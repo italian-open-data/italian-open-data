@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Deliceto"
+landing_page: https://comunedeliceto.traspare.com/transparency?area=246&reset=true
+license: null
+documented: false
+editions:
+  - period: "2016"
+    distributions:
+      - url: https://comunedeliceto.traspare.com/transparency/download_upload/66
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform traspare); the latest 1 periods are listed. Adapter note: first page of 5 read (newest publications). Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

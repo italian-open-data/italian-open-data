@@ -2,21 +2,23 @@
 
 # Territories
 
-Method v0.1 · reference date 2026-12-16 · links checked 2026-12-16 21:02 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.1 · reference date 2026-12-17 · links checked 2026-12-17 07:14 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|
 | [Biccari](16-puglia/071-foggia/071006-biccari/) | Foggia | small | 57.5 | 91.7 % | 40 % | 64 / 64 |
-| [Carapelle](16-puglia/071-foggia/071010-carapelle/) | Foggia | small | 41.1 | 70 % | 33.3 % | 22 / 22 |
+| [Carapelle](16-puglia/071-foggia/071010-carapelle/) | Foggia | small | 40.1 | 66.7 % | 30 % | 21 / 21 |
 | [Casalvecchio di Puglia](16-puglia/071-foggia/071014-casalvecchio-di-puglia/) | Foggia | small | 66.5 | 100 % | 36.7 % | 44 / 44 |
 | [Castelluccio dei Sauri](16-puglia/071-foggia/071015-castelluccio-dei-sauri/) | Foggia | small | 44.2 | 54.5 % | 36.7 % | 32 / 32 |
 | [Castelnuovo della Daunia](16-puglia/071-foggia/071017-castelnuovo-della-daunia/) | Foggia | small | 53.9 | 91.7 % | 40 % | 50 / 51 |
 | [Celenza Valfortore](16-puglia/071-foggia/071018-celenza-valfortore/) | Foggia | small | 32.9 | 50 % | 33.3 % | 23 / 23 |
 | [Celle di San Vito](16-puglia/071-foggia/071019-celle-di-san-vito/) | Foggia | small | 36.6 | 54.5 % | 36.7 % | 38 / 38 |
 | [Cerignola](16-puglia/071-foggia/071020-cerignola/) | Foggia | medium | 33.8 | 37.5 % | 26.7 % | 6 / 6 |
+| [Deliceto](16-puglia/071-foggia/071022-deliceto/) | Foggia | small | 58 | 90 % | 33.3 % | 30 / 30 |
 | [Faeto](16-puglia/071-foggia/071023-faeto/) | Foggia | small | 44.8 | 63.6 % | 36.7 % | 30 / 30 |
 | [Foggia](16-puglia/071-foggia/071024-foggia/) | Foggia | large | 61.5 | 75 % | 66.7 % | 42 / 42 |
 | [Manfredonia](16-puglia/071-foggia/071029-manfredonia/) | Foggia | medium | 63.6 | 100 % | 36.7 % | 49 / 49 |
+| [Monte Sant'Angelo](16-puglia/071-foggia/071033-monte-sant-angelo/) | Foggia | medium | 63.6 | 91.7 % | 40 % | 63 / 63 |
 | [Motta Montecorvino](16-puglia/071-foggia/071034-motta-montecorvino/) | Foggia | small | 56.7 | 91.7 % | 40 % | 57 / 58 |
 | [Ordona](16-puglia/071-foggia/071063-ordona/) | Foggia | small | 47.9 | 63.6 % | 36.7 % | 29 / 29 |
 | [Orsara di Puglia](16-puglia/071-foggia/071035-orsara-di-puglia/) | Foggia | small | 57.9 | 90.9 % | 36.7 % | 51 / 51 |

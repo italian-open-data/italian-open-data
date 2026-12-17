@@ -22,29 +22,31 @@ and file fingerprints.
 <!-- iod:stats:start -->
 ## Latest figures
 
-*Updated automatically by the weekly run on 2026-12-16 · scoring method v0.1*
+*Updated automatically by the weekly run on 2026-12-17 · scoring method v0.1*
 
 | | |
 |---|---:|
-| Municipalities indexed | **19** |
-| Datasets researched | **228** of 570 (40 %) |
-| Published · Missing · Not applicable | 165 · 61 · 2 |
-| Links checked | 749, working **99.7 %** |
-| Machine-readable files | **0.9 %** of working links (CSV, JSON, XML, GTFS…) |
+| Municipalities indexed | **21** |
+| Datasets researched | **249** of 630 (39.5 %) |
+| Published · Missing · Not applicable | 184 · 63 · 2 |
+| Links checked | 835, working **99.8 %** |
+| Machine-readable files | **0.8 %** of working links (CSV, JSON, XML, GTFS…) |
 
 | Municipality | Publication index | Coverage index | Census |
 |---|---:|---:|---:|
 | Biccari | 57.5 | 91.7 | 40 % |
-| Carapelle | 41.1 | 70 | 33.3 % |
+| Carapelle | 40.1 | 66.7 | 30 % |
 | Casalvecchio di Puglia | 66.5 | 100 | 36.7 % |
 | Castelluccio dei Sauri | 44.2 | 54.5 | 36.7 % |
 | Castelnuovo della Daunia | 53.9 | 91.7 | 40 % |
 | Celenza Valfortore | 32.9 | 50 | 33.3 % |
 | Celle di San Vito | 36.6 | 54.5 | 36.7 % |
 | Cerignola | 33.8 | 37.5 | 26.7 % |
+| Deliceto | 58 | 90 | 33.3 % |
 | Faeto | 44.8 | 63.6 | 36.7 % |
 | Foggia | 61.5 | 75 | 66.7 % |
 | Manfredonia | 63.6 | 100 | 36.7 % |
+| Monte Sant'Angelo | 63.6 | 91.7 | 40 % |
 | Motta Montecorvino | 56.7 | 91.7 | 40 % |
 | Ordona | 47.9 | 63.6 | 36.7 % |
 | Orsara di Puglia | 57.9 | 90.9 | 36.7 % |

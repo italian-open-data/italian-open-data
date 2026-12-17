@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-16 21:21 UTC · 61 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-17 06:29 UTC · 61 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -23,11 +23,10 @@ Which software each municipality uses for its website and its *Amministrazione t
 | Halley Informatica (`halley`) | 34 | planned |
 | Parsec 3.26 (`parsec326`) | 16 | available |
 | APKAPPA Hypersic (`apkappa-hypersic`) | 4 | available |
+| Maggioli JCityGov (`maggioli-jcitygov`) | 2 | available |
 | Siscom (`siscom`) | 2 | planned |
 | *not recognised* | 1 | – |
 | DG eGov PA (`dg-egov`) | 1 | none |
-| Maggioli JCityGov (`maggioli-jcitygov`) | 1 | planned |
-| Maggioli (Sipal, older portal) (`maggioli-sipal`) | 1 | planned |
 | Traspare (`traspare`) | 1 | none |
 
 ## Institutional websites: platforms
@@ -114,7 +113,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 071029 | Manfredonia | [www.comune.manfredonia.fg.it](https://www.comune.manfredonia.fg.it/) | – | apkappa-hypersic | available |
 | 071031 | Mattinata | [www.comune.mattinata.fg.it](https://www.comune.mattinata.fg.it/) | halley | halley | planned |
 | 071032 | Monteleone di Puglia | [www.comune.monteleonedipuglia.fg.it](https://www.comune.monteleonedipuglia.fg.it/) | halley | halley | planned |
-| 071033 | Monte Sant'Angelo | [www.montesantangelo.it](https://www.montesantangelo.it/it) | municipium | maggioli-jcitygov | planned |
+| 071033 | Monte Sant'Angelo | [www.montesantangelo.it](https://www.montesantangelo.it/it) | municipium | maggioli-jcitygov | available |
 | 071034 | Motta Montecorvino | [www.comune.mottamontecorvino.fg.it](https://www.comune.mottamontecorvino.fg.it/) | wordpress-agid | parsec326 | available |
 | 071035 | Orsara di Puglia | [www.comune.orsaradipuglia.fg.it](https://www.comune.orsaradipuglia.fg.it/) | wordpress-agid | parsec326 | available |
 | 071036 | Orta Nova | [www.cittaortanova.fg.it](https://www.cittaortanova.fg.it/) | halley | halley | planned |
@@ -134,7 +133,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 071051 | San Severo | [www.comune.san-severo.fg.it](https://www.comune.san-severo.fg.it/) | halley | halley | planned |
 | 071052 | Sant'Agata di Puglia | [www.comune.santagatadipuglia.fg.it](https://www.comune.santagatadipuglia.fg.it/) | halley | halley | planned |
 | 071053 | Serracapriola | [www.comune.serracapriola.fg.it](https://www.comune.serracapriola.fg.it/) | halley | halley | planned |
-| 071054 | Stornara | [www.comune.stornara.fg.it](https://www.comune.stornara.fg.it/it) | municipium | maggioli-sipal | planned |
+| 071054 | Stornara | [www.comune.stornara.fg.it](https://www.comune.stornara.fg.it/it) | municipium | maggioli-jcitygov | available |
 | 071055 | Stornarella | [comune.stornarella.fg.it](https://comune.stornarella.fg.it/) | wordpress-agid | halley | planned |
 | 071056 | Torremaggiore | [www.comune.torremaggiore.fg.it](https://www.comune.torremaggiore.fg.it/it) | municipium | dg-egov | none |
 | 071058 | Troia | [www.comune.troia.fg.it](https://www.comune.troia.fg.it/it) | municipium | apkappa-hypersic | available |

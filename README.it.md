@@ -22,29 +22,31 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 <!-- iod:stats:start -->
 ## Gli ultimi numeri
 
-*Aggiornati automaticamente dal giro settimanale del 2026-12-16 · metodo di punteggio v0.1*
+*Aggiornati automaticamente dal giro settimanale del 2026-12-17 · metodo di punteggio v0.1*
 
 | | |
 |---|---:|
-| Comuni indicizzati | **19** |
-| Dataset censiti | **228** su 570 (40 %) |
-| Pubblicati · Mancanti · Non applicabili | 165 · 61 · 2 |
-| Link controllati | 749, funzionanti **99,7 %** |
-| File leggibili da una macchina | **0,9 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
+| Comuni indicizzati | **21** |
+| Dataset censiti | **249** su 630 (39,5 %) |
+| Pubblicati · Mancanti · Non applicabili | 184 · 63 · 2 |
+| Link controllati | 835, funzionanti **99,8 %** |
+| File leggibili da una macchina | **0,8 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
 
 | Comune | Indice di pubblicazione | Indice di copertura | Censimento |
 |---|---:|---:|---:|
 | Biccari | 57,5 | 91,7 | 40 % |
-| Carapelle | 41,1 | 70 | 33,3 % |
+| Carapelle | 40,1 | 66,7 | 30 % |
 | Casalvecchio di Puglia | 66,5 | 100 | 36,7 % |
 | Castelluccio dei Sauri | 44,2 | 54,5 | 36,7 % |
 | Castelnuovo della Daunia | 53,9 | 91,7 | 40 % |
 | Celenza Valfortore | 32,9 | 50 | 33,3 % |
 | Celle di San Vito | 36,6 | 54,5 | 36,7 % |
 | Cerignola | 33,8 | 37,5 | 26,7 % |
+| Deliceto | 58 | 90 | 33,3 % |
 | Faeto | 44,8 | 63,6 | 36,7 % |
 | Foggia | 61,5 | 75 | 66,7 % |
 | Manfredonia | 63,6 | 100 | 36,7 % |
+| Monte Sant'Angelo | 63,6 | 91,7 | 40 % |
 | Motta Montecorvino | 56,7 | 91,7 | 40 % |
 | Ordona | 47,9 | 63,6 | 36,7 % |
 | Orsara di Puglia | 57,9 | 90,9 | 36,7 % |
