@@ -2,10 +2,51 @@
 
 # Territories
 
-Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 12:08 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 12:30 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|
+| [Acquaviva delle Fonti](16-puglia/072-bari/072001-acquaviva-delle-fonti/) | Bari | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Adelfia](16-puglia/072-bari/072002-adelfia/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Alberobello](16-puglia/072-bari/072003-alberobello/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Altamura](16-puglia/072-bari/072004-altamura/) | Bari | medium | 64 | 100 % | 33.3 % | 66 / 66 |
+| [Bari](16-puglia/072-bari/072006-bari/) | Bari | large | 0 | 0 % | 70 % | 0 / 0 |
+| [Binetto](16-puglia/072-bari/072008-binetto/) | Bari | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Bitetto](16-puglia/072-bari/072010-bitetto/) | Bari | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Bitonto](16-puglia/072-bari/072011-bitonto/) | Bari | medium | 65.4 | 100 % | 40 % | 58 / 58 |
+| [Bitritto](16-puglia/072-bari/072012-bitritto/) | Bari | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Capurso](16-puglia/072-bari/072014-capurso/) | Bari | medium | – | – | 0 % | 0 / 0 |
+| [Casamassima](16-puglia/072-bari/072015-casamassima/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Cassano delle Murge](16-puglia/072-bari/072016-cassano-delle-murge/) | Bari | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Castellana Grotte](16-puglia/072-bari/072017-castellana-grotte/) | Bari | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Cellamare](16-puglia/072-bari/072018-cellamare/) | Bari | small | – | – | 0 % | 0 / 0 |
+| [Conversano](16-puglia/072-bari/072019-conversano/) | Bari | medium | – | – | 0 % | 0 / 0 |
+| [Corato](16-puglia/072-bari/072020-corato/) | Bari | medium | 65.1 | 100 % | 36.7 % | 43 / 43 |
+| [Gioia del Colle](16-puglia/072-bari/072021-gioia-del-colle/) | Bari | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Giovinazzo](16-puglia/072-bari/072022-giovinazzo/) | Bari | medium | – | – | 0 % | 0 / 0 |
+| [Gravina In Puglia](16-puglia/072-bari/072023-gravina-in-puglia/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Grumo Appula](16-puglia/072-bari/072024-grumo-appula/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Locorotondo](16-puglia/072-bari/072025-locorotondo/) | Bari | medium | – | – | 0 % | 0 / 0 |
+| [Modugno](16-puglia/072-bari/072027-modugno/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Mola di Bari](16-puglia/072-bari/072028-mola-di-bari/) | Bari | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Molfetta](16-puglia/072-bari/072029-molfetta/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Monopoli](16-puglia/072-bari/072030-monopoli/) | Bari | medium | 72 | 100 % | 40 % | 64 / 64 |
+| [Noci](16-puglia/072-bari/072031-noci/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Noicattaro](16-puglia/072-bari/072032-noicattaro/) | Bari | medium | 69.6 | 100 % | 40 % | 64 / 64 |
+| [Palo del Colle](16-puglia/072-bari/072033-palo-del-colle/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Poggiorsini](16-puglia/072-bari/072034-poggiorsini/) | Bari | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Polignano a Mare](16-puglia/072-bari/072035-polignano-a-mare/) | Bari | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Putignano](16-puglia/072-bari/072036-putignano/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Rutigliano](16-puglia/072-bari/072037-rutigliano/) | Bari | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Ruvo di Puglia](16-puglia/072-bari/072038-ruvo-di-puglia/) | Bari | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Sammichele di Bari](16-puglia/072-bari/072039-sammichele-di-bari/) | Bari | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Sannicandro di Bari](16-puglia/072-bari/072040-sannicandro-di-bari/) | Bari | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Santeramo in Colle](16-puglia/072-bari/072041-santeramo-in-colle/) | Bari | medium | 61.3 | 91.7 % | 40 % | 43 / 43 |
+| [Terlizzi](16-puglia/072-bari/072043-terlizzi/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Toritto](16-puglia/072-bari/072044-toritto/) | Bari | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Triggiano](16-puglia/072-bari/072046-triggiano/) | Bari | medium | 58.9 | 88.9 % | 30 % | 42 / 42 |
+| [Turi](16-puglia/072-bari/072047-turi/) | Bari | medium | – | – | 0 % | 0 / 0 |
+| [Valenzano](16-puglia/072-bari/072048-valenzano/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Accadia](16-puglia/071-foggia/071001-accadia/) | Foggia | small | 2.9 | 9.1 % | 36.7 % | 3 / 3 |
 | [Alberona](16-puglia/071-foggia/071002-alberona/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Anzano di Puglia](16-puglia/071-foggia/071003-anzano-di-puglia/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |

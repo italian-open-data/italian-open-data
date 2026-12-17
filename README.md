@@ -26,71 +26,112 @@ and file fingerprints.
 
 | | |
 |---|---:|
-| Municipalities indexed | **61** |
-| Datasets researched | **1019** of 1830 (55.7 %) |
-| Published · Missing · Not applicable · Closed to robots | 204 · 76 · 2 · 737 |
-| Links checked | 907, working **91.6 %** |
-| Machine-readable files | **0.8 %** of working links (CSV, JSON, XML, GTFS…) |
-| Closed to robots | **39** of 61: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
+| Municipalities indexed | **102** |
+| Datasets researched | **1568** of 3060 (51.2 %) |
+| Published · Missing · Not applicable · Closed to robots | 280 · 78 · 2 · 1208 |
+| Links checked | 1287, working **94.1 %** |
+| Machine-readable files | **1.6 %** of working links (CSV, JSON, XML, GTFS…) |
+| Closed to robots | **67** of 102: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
 
 | Municipality | Publication index | Coverage index | Census |
 |---|---:|---:|---:|
 | Accadia | 2.9 | 9.1 | 36.7 % |
+| Acquaviva delle Fonti 🔒 | 0 | 0 | 40 % |
+| Adelfia 🔒 | 0 | 0 | 70 % |
+| Alberobello 🔒 | 0 | 0 | 70 % |
 | Alberona 🔒 | 0 | 0 | 70 % |
+| Altamura | 64 | 100 | 33.3 % |
 | Anzano di Puglia 🔒 | 0 | 0 | 70 % |
 | Apricena 🔒 | 0 | 0 | 70 % |
 | Ascoli Satriano 🔒 | 0 | 0 | 70 % |
+| Bari 🔒 | 0 | 0 | 70 % |
 | Biccari | 57.5 | 91.7 | 40 % |
+| Binetto 🔒 | 0 | 0 | 40 % |
+| Bitetto 🔒 | 0 | 0 | 40 % |
+| Bitonto | 65.4 | 100 | 40 % |
+| Bitritto 🔒 | 0 | 0 | 40 % |
 | Bovino 🔒 | 0 | 0 | 40 % |
 | Cagnano Varano | 44.7 | 70 | 33.3 % |
 | Candela | 6.5 | 8.3 | 40 % |
+| Capurso | – | – | 0 % |
 | Carapelle | 40.1 | 66.7 | 30 % |
 | Carlantino 🔒 | 0 | 0 | 70 % |
 | Carpino 🔒 | 0 | 0 | 70 % |
 | Casalnuovo Monterotaro 🔒 | 0 | 0 | 70 % |
 | Casalvecchio di Puglia | 66.5 | 100 | 36.7 % |
+| Casamassima 🔒 | 0 | 0 | 70 % |
+| Cassano delle Murge 🔒 | 0 | 0 | 40 % |
+| Castellana Grotte 🔒 | 0 | 0 | 40 % |
 | Castelluccio Valmaggiore 🔒 | 0 | 0 | 70 % |
 | Castelluccio dei Sauri | 44.2 | 54.5 | 36.7 % |
 | Castelnuovo della Daunia | 53.9 | 91.7 | 40 % |
 | Celenza Valfortore | 32.9 | 50 | 33.3 % |
+| Cellamare | – | – | 0 % |
 | Celle di San Vito | 36.6 | 54.5 | 36.7 % |
 | Cerignola 🔒 | 11.6 | 15 | 66.7 % |
 | Chieuti 🔒 | 0 | 0 | 70 % |
+| Conversano | – | – | 0 % |
+| Corato | 65.1 | 100 | 36.7 % |
 | Deliceto 🔒 | 0 | 0 | 70 % |
 | Faeto | 44.8 | 63.6 | 36.7 % |
 | Foggia | 61.5 | 75 | 66.7 % |
+| Gioia del Colle 🔒 | 0 | 0 | 40 % |
+| Giovinazzo | – | – | 0 % |
+| Gravina In Puglia 🔒 | 0 | 0 | 70 % |
+| Grumo Appula 🔒 | 0 | 0 | 70 % |
 | Ischitella 🔒 | 0 | 0 | 70 % |
 | Isole Tremiti 🔒 | 0 | 0 | 70 % |
 | Lesina 🔒 | 0 | 0 | 40 % |
+| Locorotondo | – | – | 0 % |
 | Lucera 🔒 | 0 | 0 | 70 % |
 | Manfredonia | 63.6 | 100 | 36.7 % |
 | Mattinata 🔒 | 0 | 0 | 70 % |
+| Modugno 🔒 | 0 | 0 | 70 % |
+| Mola di Bari 🔒 | 0 | 0 | 40 % |
+| Molfetta 🔒 | 0 | 0 | 70 % |
+| Monopoli | 72 | 100 | 40 % |
 | Monte Sant'Angelo | 63.6 | 91.7 | 40 % |
 | Monteleone di Puglia 🔒 | 0 | 0 | 70 % |
 | Motta Montecorvino | 56.7 | 91.7 | 40 % |
+| Noci 🔒 | 0 | 0 | 70 % |
+| Noicattaro | 69.6 | 100 | 40 % |
 | Ordona | 47.9 | 63.6 | 36.7 % |
 | Orsara di Puglia | 57.9 | 90.9 | 36.7 % |
 | Orta Nova 🔒 | 0 | 0 | 70 % |
+| Palo del Colle 🔒 | 0 | 0 | 70 % |
 | Panni 🔒 | 0 | 0 | 70 % |
 | Peschici 🔒 | 0 | 0 | 70 % |
 | Pietramontecorvino | 47.3 | 75 | 40 % |
 | Poggio Imperiale 🔒 | 0 | 0 | 70 % |
+| Poggiorsini 🔒 | 0 | 0 | 70 % |
+| Polignano a Mare 🔒 | 0 | 0 | 40 % |
+| Putignano 🔒 | 0 | 0 | 70 % |
 | Rignano Garganico 🔒 | 0 | 0 | 70 % |
 | Rocchetta Sant'Antonio 🔒 | 0 | 0 | 40 % |
 | Rodi Garganico 🔒 | 0 | 0 | 70 % |
 | Roseto Valfortore 🔒 | 0 | 0 | 70 % |
+| Rutigliano 🔒 | 0 | 0 | 40 % |
+| Ruvo di Puglia 🔒 | 0 | 0 | 40 % |
+| Sammichele di Bari 🔒 | 0 | 0 | 40 % |
 | San Giovanni Rotondo 🔒 | 0 | 0 | 40 % |
 | San Marco In Lamis 🔒 | 0 | 0 | 70 % |
 | San Marco La Catola 🔒 | 0 | 0 | 70 % |
 | San Nicandro Garganico 🔒 | 0 | 0 | 70 % |
 | San Paolo di Civitate 🔒 | 0 | 0 | 70 % |
 | San Severo 🔒 | 0 | 0 | 70 % |
+| Sannicandro di Bari 🔒 | 0 | 0 | 40 % |
 | Sant'Agata di Puglia 🔒 | 0 | 0 | 70 % |
+| Santeramo in Colle | 61.3 | 91.7 | 40 % |
 | Serracapriola 🔒 | 0 | 0 | 70 % |
 | Stornara | 22.7 | 47.4 | 70 % |
 | Stornarella 🔒 | 0 | 0 | 40 % |
+| Terlizzi 🔒 | 0 | 0 | 70 % |
+| Toritto 🔒 | 0 | 0 | 70 % |
 | Torremaggiore 🔒 | 0 | 0 | 40 % |
+| Triggiano | 58.9 | 88.9 | 30 % |
 | Troia | 62.6 | 100 | 36.7 % |
+| Turi | – | – | 0 % |
+| Valenzano 🔒 | 0 | 0 | 70 % |
 | Vico del Gargano | 58 | 83.3 | 40 % |
 | Vieste 🔒 | 0 | 0 | 70 % |
 | Volturara Appula | 32.7 | 45.5 | 36.7 % |
@@ -101,7 +142,7 @@ and file fingerprints.
 
 In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings](https://italian-open-data.github.io/italian-open-data/rankings.html)**: category A only, same size, full research only.
 
-**Platform survey** (61 municipalities): platform recognised for 60, robots.txt forbids automated access for 21, website unreachable from the cloud for 12 → [details](survey/README.md)
+**Platform survey** (102 municipalities): platform recognised for 86, robots.txt forbids automated access for 30, website unreachable from the cloud for 19 → [details](survey/README.md)
 
 📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data.
 <!-- iod:stats:end -->
