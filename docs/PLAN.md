@@ -252,7 +252,7 @@ changes: the workflow caches the binary.
 
 | Workflow | When | What |
 |---|---|---|
-| `daily.yml` | every night at 01:43 UTC + manual start | a share of the index, the part refreshed longest ago: `iod survey --max-age 30 --budget 20`, `iod discover --max-age 30 --budget 90`, `iod apply`, `iod run --max-age 7 --budget 120` → commit → publish the site; keeps one issue, *Records to review*, with the records held or with a newer edition; opens an issue if it fails |
+| `daily.yml` | every night at 01:43 UTC + manual start (with "province": add a province, surveyed whole) | a share of the index, the part refreshed longest ago: `iod survey --max-age 30 --budget 20`, `iod discover --max-age 30 --budget 90`, `iod apply`, `iod run --max-age 7 --budget 120` → commit → publish the site; keeps one issue, *Records to review*, with the records held or with a newer edition; opens an issue if it fails |
 | `ci.yml` | every push and pull request | tests, AOT build, `iod validate` |
 | `site.yml` | every push to `main` that changes code or data + manual start | `iod site` → publish the site, from the data already in the repository (no request to municipal websites) |
 

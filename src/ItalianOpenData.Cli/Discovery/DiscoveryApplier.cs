@@ -49,6 +49,7 @@ public static partial class DiscoveryApplier
         SurveyFile survey,
         TransparencySections sections,
         Func<string, Task<PopulationFigure?>> population,
+        Func<string, Task<Areas?>> areas,
         DateOnly today)
     {
         var result = new Result([], [], [], [], [], []);
@@ -64,17 +65,16 @@ public static partial class DiscoveryApplier
             string directory;
             if (existing is null)
             {
-                var sibling = repository.Municipalities.FirstOrDefault(m => m.Info.Province.IstatCode == discovery.IstatCode[..3]);
-                if (sibling is null)
+                if (await PlaceAsync(repository, discovery.IstatCode, discovery.Name, areas) is not var (folder, place))
                 {
-                    result.Skipped.Add($"{discovery.IstatCode} {discovery.Name}: no municipality of its province yet, so its folder and province details are unknown");
+                    result.Skipped.Add($"{discovery.IstatCode} {discovery.Name}: its province is not in the ISTAT list, so its folder and province details are unknown");
                     continue;
                 }
 
-                directory = Path.Combine(Path.GetDirectoryName(sibling.Directory)!, $"{discovery.IstatCode}-{Scaffold.Slug(discovery.Name)}");
+                directory = folder;
                 Directory.CreateDirectory(Path.Combine(directory, RepoPaths.DatasetsDir));
                 var entry = survey.Municipalities.FirstOrDefault(e => e.IstatCode == discovery.IstatCode);
-                var yaml = MunicipalityYaml(discovery, entry, sibling.Info, await population(discovery.IstatCode), today);
+                var yaml = MunicipalityYaml(discovery, entry, place, await population(discovery.IstatCode), today);
                 File.WriteAllText(Path.Combine(directory, RepoPaths.MunicipalityFile), yaml, new UTF8Encoding(false));
                 result.CreatedMunicipalities.Add(RepoPaths.Relative(repository.Root, directory));
             }
@@ -138,6 +138,7 @@ public static partial class DiscoveryApplier
         Repository repository,
         IEnumerable<SurveyEntry> entries,
         Func<string, Task<PopulationFigure?>> population,
+        Func<string, Task<Areas?>> areas,
         DateOnly today)
     {
         var created = new List<string>();
@@ -148,13 +149,11 @@ public static partial class DiscoveryApplier
                 continue;
             }
 
-            var sibling = repository.Municipalities.FirstOrDefault(m => m.Info.Province.IstatCode == entry.IstatCode[..3]);
-            if (sibling is null)
+            if (await PlaceAsync(repository, entry.IstatCode, entry.Name, areas) is not var (directory, place))
             {
                 continue;
             }
 
-            var directory = Path.Combine(Path.GetDirectoryName(sibling.Directory)!, $"{entry.IstatCode}-{Scaffold.Slug(entry.Name)}");
             if (Directory.Exists(directory))
             {
                 continue;
@@ -162,7 +161,7 @@ public static partial class DiscoveryApplier
 
             Directory.CreateDirectory(Path.Combine(directory, RepoPaths.DatasetsDir));
             var stub = new MunicipalityDiscovery { IstatCode = entry.IstatCode, Name = entry.Name, Platform = entry.TransparencyPlatform ?? "unknown", TransparencyUrl = entry.TransparencyUrl };
-            var yaml = MunicipalityYaml(stub, entry, sibling.Info, await population(entry.IstatCode), today)
+            var yaml = MunicipalityYaml(stub, entry, place, await population(entry.IstatCode), today)
                 .Replace("# Created by `iod apply`", "# Created by `iod apply` from the survey", StringComparison.Ordinal);
             File.WriteAllText(Path.Combine(directory, RepoPaths.MunicipalityFile), yaml, new UTF8Encoding(false));
             created.Add(RepoPaths.Relative(repository.Root, directory));
@@ -237,7 +236,35 @@ public static partial class DiscoveryApplier
         record.Curation?.VerifiedBy == MachineCurator
         || (record.Curation?.VerifiedBy is null && record.Status == DatasetStatus.ToVerify);
 
-    internal static string MunicipalityYaml(MunicipalityDiscovery discovery, SurveyEntry? entry, Municipality sibling, PopulationFigure? population, DateOnly today)
+    /// <summary>
+    /// Where a new municipality's folder goes, and its province and region: copied from a municipality of the same
+    /// province when the index has one, otherwise from the ISTAT list (a province just added).
+    /// </summary>
+    internal static async Task<(string Directory, Areas Areas)?> PlaceAsync(Repository repository, string istatCode, string name, Func<string, Task<Areas?>> areas)
+    {
+        var folder = $"{istatCode}-{Scaffold.Slug(name)}";
+        var sibling = repository.Municipalities.FirstOrDefault(m => m.Info.Province.IstatCode == istatCode[..3]);
+        if (sibling is not null)
+        {
+            return (Path.Combine(Path.GetDirectoryName(sibling.Directory)!, folder), new Areas(sibling.Info.Province, sibling.Info.Region));
+        }
+
+        if (await areas(istatCode[..3]) is not { } found)
+        {
+            return null;
+        }
+
+        // The region's folder may exist already, for another of its provinces.
+        var territories = Path.Combine(repository.Root, RepoPaths.TerritoriesDir);
+        var region = repository.Municipalities
+            .Where(m => m.Info.Region.IstatCode == found.Region.IstatCode)
+            .Select(m => Path.GetDirectoryName(Path.GetDirectoryName(m.Directory))!)
+            .FirstOrDefault()
+            ?? Path.Combine(territories, $"{found.Region.IstatCode}-{Scaffold.Slug(found.Region.Name)}");
+        return (Path.Combine(region, $"{found.Province.IstatCode}-{Scaffold.Slug(found.Province.Name)}", folder), found);
+    }
+
+    internal static string MunicipalityYaml(MunicipalityDiscovery discovery, SurveyEntry? entry, Areas areas, PopulationFigure? population, DateOnly today)
     {
         var size = population is null ? "small" : population.Value > 100_000 ? "large" : population.Value >= 10_000 ? "medium" : "small";
         var b = new StringBuilder();
@@ -246,12 +273,12 @@ public static partial class DiscoveryApplier
         b.Append(CultureInfo.InvariantCulture, $"istat_code: \"{discovery.IstatCode}\"\n");
         b.Append(CultureInfo.InvariantCulture, $"name: {Quote(discovery.Name)}\n");
         b.Append("province:\n");
-        b.Append(CultureInfo.InvariantCulture, $"  istat_code: \"{sibling.Province.IstatCode}\"\n");
-        b.Append(CultureInfo.InvariantCulture, $"  name: {Quote(sibling.Province.Name)}\n");
-        b.Append(CultureInfo.InvariantCulture, $"  code: {(sibling.Province.Code is null ? "null" : Quote(sibling.Province.Code))}\n");
+        b.Append(CultureInfo.InvariantCulture, $"  istat_code: \"{areas.Province.IstatCode}\"\n");
+        b.Append(CultureInfo.InvariantCulture, $"  name: {Quote(areas.Province.Name)}\n");
+        b.Append(CultureInfo.InvariantCulture, $"  code: {(areas.Province.Code is null ? "null" : Quote(areas.Province.Code))}\n");
         b.Append("region:\n");
-        b.Append(CultureInfo.InvariantCulture, $"  istat_code: \"{sibling.Region.IstatCode}\"\n");
-        b.Append(CultureInfo.InvariantCulture, $"  name: {Quote(sibling.Region.Name)}\n");
+        b.Append(CultureInfo.InvariantCulture, $"  istat_code: \"{areas.Region.IstatCode}\"\n");
+        b.Append(CultureInfo.InvariantCulture, $"  name: {Quote(areas.Region.Name)}\n");
         b.Append(CultureInfo.InvariantCulture, $"size_class: {size}");
         b.Append(population is null ? "           # population unknown: check it\n" : "\n");
         b.Append(population is null

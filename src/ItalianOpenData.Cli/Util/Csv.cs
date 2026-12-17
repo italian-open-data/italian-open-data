@@ -39,7 +39,7 @@ public static class Csv
     }
 
     /// <summary>Parses CSV text into rows of fields (quoted fields may span lines).</summary>
-    public static List<string[]> Parse(string text)
+    public static List<string[]> Parse(string text, char separator = ',')
     {
         var rows = new List<string[]>();
         var fields = new List<string>();
@@ -75,7 +75,7 @@ public static class Csv
                 case '"':
                     quoted = true;
                     break;
-                case ',':
+                case var s when s == separator:
                     fields.Add(field.ToString());
                     field.Clear();
                     break;

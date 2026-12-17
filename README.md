@@ -141,8 +141,9 @@ Each step has a time budget: it starts nothing new once it is spent, and what is
 night. So no run gets near GitHub's time limit, however many municipalities there are; if the budgets do not
 suffice, the cycle gets longer, not the run.
 
-To add a province: `iod survey --province <code>`, then commit. From then on the nightly run reads its
-municipalities first, because they were never read.
+To add a province: on GitHub, *Actions → Daily update → Run workflow*, with its ISTAT code in "province"
+(e.g. `072` for Bari). That run surveys the whole province and creates its municipalities (province and region
+from the ISTAT list); from then on every night reads them first, because they were never read.
 
 - [Action plan](docs/PLAN.md)
 - [Scoring methodology](docs/METHODOLOGY.md)

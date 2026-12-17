@@ -142,8 +142,9 @@ Ogni passo ha un tempo massimo: finito quello non comincia niente di nuovo, e ci
 notte dopo. Così nessun giro si avvicina al limite di tempo di GitHub, per quanti comuni ci siano; se i tempi
 non bastano si allunga il ciclo, non il giro.
 
-Per aggiungere una provincia: `iod survey --province <codice>`, poi il commit. Da lì in poi il giro notturno
-legge per primi i suoi comuni, perché non sono mai stati letti.
+Per aggiungere una provincia: su GitHub, *Actions → Daily update → Run workflow*, con il suo codice ISTAT in
+"province" (ad esempio `072` per Bari). Quel giro censisce tutta la provincia e crea i suoi comuni (provincia e
+regione dall'elenco ISTAT); da lì in poi ogni notte li legge per primi, perché non sono mai stati letti.
 
 ## Perché in inglese?
 

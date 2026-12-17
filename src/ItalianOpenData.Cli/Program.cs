@@ -495,8 +495,17 @@ async Task<int> RunApply()
     discoveries.Municipalities = discoveries.Municipalities.Except(held).ToList();
     using var client = new HttpClient { Timeout = TimeSpan.FromSeconds(30) };
     client.DefaultRequestHeaders.TryAddWithoutValidation("User-Agent", $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})");
+
+    // Province and region of a province the index does not have yet: from the ISTAT list, read once and only if needed.
+    IReadOnlyDictionary<string, Areas>? istatAreas = null;
+    async Task<Areas?> AreasOf(string province)
+    {
+        istatAreas ??= await IstatAreas.FetchAsync(client, CancellationToken.None);
+        return istatAreas.GetValueOrDefault(province);
+    }
+
     var result = await DiscoveryApplier.ApplyAsync(
-        repository, discoveries, SurveyWriter.Load(root), sections, code => DiscoveryApplier.FetchPopulationAsync(client, code), today);
+        repository, discoveries, SurveyWriter.Load(root), sections, code => DiscoveryApplier.FetchPopulationAsync(client, code), AreasOf, today);
     foreach (var skipped in result.Skipped)
     {
         Console.WriteLine($"apply: skipped {skipped}");
@@ -506,7 +515,7 @@ async Task<int> RunApply()
     if (Validate(out var current))
     {
         result.CreatedMunicipalities.AddRange(await DiscoveryApplier.CreateSurveyedAsync(
-            current!, surveyed, code => DiscoveryApplier.FetchPopulationAsync(client, code), today));
+            current!, surveyed, code => DiscoveryApplier.FetchPopulationAsync(client, code), AreasOf, today));
     }
 
     // The datasets outside the transparency map (B, C) get 'to_verify' records, as `iod scaffold` would.
