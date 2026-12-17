@@ -45,7 +45,7 @@ When it finds the **website** closed (robots.txt forbids it, an anti-bot page, a
 drops the connection), every category A and B dataset nobody has researched is `unreadable`; when only
 the **transparency section** is closed, the category A ones are. Records a person researched keep
 their own score, link by link. The survey states what it saw and when; a municipality that opens its
-site is read, and scored, at the next survey: the monthly run (`discover.yml`, the 2nd of every month).
+site is read, and scored, at its next survey: the daily run surveys every municipality at least every 30 days (`daily.yml`).
 
 ## Score of a dataset (0–100)
 
@@ -106,5 +106,5 @@ fairness rules above:
 - A spreadsheet that is really a picture of a table counts as a spreadsheet.
 - Timeliness of `current`, `continuous` and `on_event` datasets is not judged.
 - `documented` is set by hand during the census.
-- A server that drops connections from data-centre addresses only (as the weekly check runs in the
+- A server that drops connections from data-centre addresses only (as the daily run runs in the
   cloud) is closed to automated clients for this method, even if it opens from a home connection.

@@ -91,7 +91,7 @@ italian-open-data/
 ├── scores/latest.json · scores/history.csv        GENERATI
 ├── src/ItalianOpenData.Cli/                       lo strumento `iod` (C#, Native AOT)
 ├── tests/ItalianOpenData.Tests/
-└── .github/workflows/ci.yml · check.yml · site.yml
+└── .github/workflows/ci.yml · daily.yml · site.yml
 ```
 
 I nomi delle cartelle contengono i codici ISTAT (`16-puglia/071-foggia/071020-cerignola`): sono
@@ -262,8 +262,7 @@ paga solo quando cambia il codice: il workflow tiene il binario in cache.
 
 | Workflow | Quando | Cosa fa |
 |---|---|---|
-| `check.yml` | il lunedì alle 03:17 UTC + avvio manuale | `iod run` → commit → pubblica il sito; apre una issue se fallisce |
-| `discover.yml` | il 2 di ogni mese alle 01:43 UTC + avvio manuale | `iod survey` e `iod discover` su ogni provincia già indicizzata, `iod apply`, poi `iod run` → commit → pubblica il sito; le schede fermate, o riviste da una persona con un'edizione più recente pubblicata, finiscono in una issue |
+| `daily.yml` | ogni notte alle 01:43 UTC + avvio manuale | una quota dell'indice, la parte aggiornata da più tempo: `iod survey --max-age 30 --budget 20`, `iod discover --max-age 30 --budget 90`, `iod apply`, `iod run --max-age 7 --budget 120` → commit → pubblica il sito; tiene aggiornata una sola issue, *Records to review*, con le schede fermate o con un'edizione più recente; apre una issue se fallisce |
 | `ci.yml` | a ogni push e pull request | test, compilazione AOT, `iod validate` |
 | `site.yml` | a ogni push su `main` che cambia codice o dati + avvio manuale | `iod site` → pubblica il sito, dai dati già nel repository (nessuna richiesta ai siti dei comuni) |
 
@@ -271,15 +270,26 @@ Cortesia verso i server della PA: `User-Agent` che nomina il progetto e il link 
 rispetto di `robots.txt`; al massimo **una richiesta ogni 2 secondi per sito**, al massimo 3 siti
 in parallelo; richieste condizionali; file tenuti in memoria solo per calcolare l'hash.
 
-Se un sito comunale blocca i server di GitHub, lo stesso binario si può lanciare in locale
-(`iod check --only 071054`) e i risultati si committano a mano.
+**Rotazione.** Nessun giro legge tutto l'indice. Ogni passo prende ciò che è stato aggiornato da più tempo (ciò
+che non è mai stato letto viene prima), lascia fuori ciò che è stato aggiornato entro il suo `--max-age` tranne una
+quota giornaliera (tutti gli elementi divisi per i giorni di `--max-age`, così che quelli letti nello stesso giorno
+si distanzino), e non comincia niente di nuovo quando il suo `--budget` è finito; ciò che resta viene per primo la
+notte dopo. Ogni comune viene censito e riletto almeno ogni 30 giorni, ogni link controllato almeno ogni 7, finché
+i budget bastano: se non bastano si allunga il ciclo, mai il giro. Il limite sono i server condivisi, non il numero
+dei comuni: una richiesta ogni 2 secondi per server, e molti comuni sulla stessa piattaforma condividono un server
+(in provincia di Foggia il 59 % dei link è su un solo server Parsec). Dividere il lavoro in giri paralleli per
+regione non aiuterebbe: colpirebbero gli stessi server nello stesso momento.
+
+Se un sito comunale blocca i server di GitHub, conta come chiuso agli accessi automatici (metodo v0.2): non lo
+leggiamo da un'altra rete. `iod check --only <istat>` serve a provare un comune in locale, non ad aggirare un
+blocco.
 
 ## 12. Fasi
 
 | Fase | Contenuto | Stato |
 |---|---|---|
 | **0 — Fondamenta** | repository, catalogo v0.1, schemi, metodologia, licenze | ✅ fatto in locale |
-| **2 — Verificatore** | `validate`, `check`, registro, stato, workflow settimanale | ✅ fatto in locale, testato |
+| **2 — Verificatore** | `validate`, `check`, registro, stato, workflow programmato | ✅ fatto in locale, testato |
 | **3 — Punteggio e report** | `score`, `report`, `site` | ✅ fatto in locale, testato |
 | **1 — Censimento manuale** | ricerca dei 30 dati attesi in ciascuno dei 3 comuni | ⏳ prossimo passo |
 | **4 — Scoperta automatica** | API CKAN, esplorazione dei siti, proposte via pull request | da fare |
@@ -299,7 +309,7 @@ automatico fin dalla prima scheda.
 ### Criteri di successo
 
 - I 3 comuni censiti al 100% rispetto al catalogo v0.1.
-- Almeno 8 giri settimanali consecutivi senza interventi manuali.
+- Almeno 8 settimane di giri giornalieri senza interventi manuali.
 - Il report di ogni comune comprensibile da una persona non tecnica.
 - Almeno una richiesta concreta inviata a un ente partendo dalla lista "cosa manca"
   (per esempio un'istanza di accesso civico generalizzato).

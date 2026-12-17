@@ -46,7 +46,7 @@ Quando trova chiuso il **sito** (lo vieta il robots.txt, una pagina anti-bot, un
 interrompe la connessione), ogni dato delle categorie A e B che nessuno ha censito è `unreadable`;
 quando è chiusa solo la **sezione trasparenza**, lo sono quelli della categoria A. Le schede censite
 da una persona mantengono il proprio punteggio, link per link. Il censimento registra cosa ha visto e
-quando; un comune che apre il proprio sito viene letto, e valutato, al censimento successivo: il giro mensile (`discover.yml`, il 2 di ogni mese).
+quando; un comune che apre il proprio sito viene letto, e valutato, al suo censimento successivo: il giro giornaliero censisce ogni comune almeno ogni 30 giorni (`daily.yml`).
 
 ## Punteggio di un dato (0–100)
 
@@ -108,5 +108,5 @@ applica le regole qui sopra:
 - Un foglio di calcolo che contiene solo l'immagine di una tabella conta come foglio di calcolo.
 - La tempestività dei dati `current`, `continuous` e `on_event` non viene valutata.
 - Il campo `documented` si compila a mano durante il censimento.
-- Un server che interrompe solo le connessioni dai data center (il controllo settimanale gira nel
+- Un server che interrompe solo le connessioni dai data center (il giro giornaliero gira nel
   cloud) è chiuso ai client automatici per questo metodo, anche se da una connessione di casa si apre.

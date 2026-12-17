@@ -239,7 +239,7 @@ public static class SiteGenerator
         var dates = a.PublicationIndexHistory.Select(p => p.Date).Distinct().Order().ToList();
         if (dates.Count < 2)
         {
-            b.Append($"<p class=\"empty\">{L.T("The trend appears after at least two weekly runs.", "L'andamento compare dopo almeno due controlli settimanali.")}</p>");
+            b.Append($"<p class=\"empty\">{L.T("The trend appears after at least two runs.", "L'andamento compare dopo almeno due giri.")}</p>");
             return;
         }
 

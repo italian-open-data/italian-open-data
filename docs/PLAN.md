@@ -89,7 +89,7 @@ italian-open-data/
 ├── scores/latest.json · scores/history.csv        GENERATED
 ├── src/ItalianOpenData.Cli/                       the `iod` tool (C#, Native AOT)
 ├── tests/ItalianOpenData.Tests/
-└── .github/workflows/ci.yml · check.yml · site.yml
+└── .github/workflows/ci.yml · daily.yml · site.yml
 ```
 
 Folder names carry the ISTAT codes (`16-puglia/071-foggia/071020-cerignola`), so they stay
@@ -252,8 +252,7 @@ changes: the workflow caches the binary.
 
 | Workflow | When | What |
 |---|---|---|
-| `check.yml` | Mondays 03:17 UTC + manual start | `iod run` → commit → publish the site; opens an issue if it fails |
-| `discover.yml` | the 2nd of every month, 01:43 UTC + manual start | `iod survey` and `iod discover` on every province in the index, `iod apply`, then `iod run` → commit → publish the site; records held, or reviewed by a person with a newer edition published, are listed in an issue |
+| `daily.yml` | every night at 01:43 UTC + manual start | a share of the index, the part refreshed longest ago: `iod survey --max-age 30 --budget 20`, `iod discover --max-age 30 --budget 90`, `iod apply`, `iod run --max-age 7 --budget 120` → commit → publish the site; keeps one issue, *Records to review*, with the records held or with a newer edition; opens an issue if it fails |
 | `ci.yml` | every push and pull request | tests, AOT build, `iod validate` |
 | `site.yml` | every push to `main` that changes code or data + manual start | `iod site` → publish the site, from the data already in the repository (no request to municipal websites) |
 
@@ -261,15 +260,26 @@ Politeness towards public servers: a `User-Agent` naming the project and linking
 `robots.txt` respected; at most **one request every 2 seconds per host**, at most 3 hosts in
 parallel; conditional requests; files held in memory only to compute the hash.
 
-If a municipal site blocks GitHub's servers, the same binary can run locally
-(`iod check --only 071054`) and the results are committed by hand.
+**Rotation.** No run reads the whole index. Each step takes what was refreshed longest ago (what was never read
+comes first), leaves out what was refreshed within its `--max-age` except a daily share (all items divided by the
+days of `--max-age`, so that items read on the same day drift apart), and starts nothing new once its `--budget`
+is spent; what is left comes first the next night. Every municipality is surveyed and rediscovered at least every
+30 days, every link checked at least every 7, as long as the budgets suffice: if they do not, the cycle gets
+longer, never the run. The limit is the shared hosts, not the number of municipalities: one request every
+2 seconds per host, and many municipalities on the same platform share a host (in the province of Foggia, 59 % of
+the links are on one Parsec host). Splitting the work into parallel jobs by region would not help: they would hit
+the same hosts at the same time.
+
+If a municipal site blocks GitHub's servers, it counts as closed to automated clients (method v0.2): we do
+not read it from another network. `iod check --only <istat>` is for trying a municipality locally, not for
+getting around a block.
 
 ## 12. Phases
 
 | Phase | Content | Status |
 |---|---|---|
 | **0 — Foundations** | repository, catalog v0.1, schemas, methodology, licenses | ✅ done locally |
-| **2 — Checker** | `validate`, `check`, log, state, weekly workflow | ✅ done locally, tested |
+| **2 — Checker** | `validate`, `check`, log, state, scheduled workflow | ✅ done locally, tested |
 | **3 — Score and reports** | `score`, `report`, `site` | ✅ done locally, tested |
 | **1 — Manual census** | research the 30 expected datasets in each of the 3 municipalities | ⏳ next step |
 | **4 — Automatic discovery** | CKAN APIs, exploring the websites, proposals via pull request | to do |
@@ -289,7 +299,7 @@ starts.
 ### Success criteria
 
 - The 3 municipalities 100% researched against catalog v0.1.
-- At least 8 consecutive weekly runs without manual intervention.
+- At least 8 weeks of daily runs without manual intervention.
 - Every municipality's report understandable by a non-technical reader.
 - At least one concrete request sent to a public body from the "what is missing" list
   (for example a FOIA request, *accesso civico generalizzato*).

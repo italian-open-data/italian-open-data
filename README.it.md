@@ -11,7 +11,7 @@ quella traccia, in modo aperto:
 
 - un **catalogo** dei dati che ogni comune dovrebbe pubblicare;
 - per ogni comune, **una scheda per ogni dato**: dove si trova, quali edizioni esistono, in che formato;
-- un **controllo automatico** settimanale di ogni link: funziona? il contenuto è cambiato? che
+- un **controllo automatico** di ogni link, almeno una volta a settimana: funziona? il contenuto è cambiato? che
   formato ha davvero il file? è un PDF scansionato, o una pagina web al posto del file?
 - un **punteggio trasparente** per ogni comune, con le azioni concrete per migliorarlo;
 - una **pagina pubblica di statistiche** con i dati aggregati, e tutti i dati grezzi come open data.
@@ -114,19 +114,19 @@ La provincia di Foggia, tutti i 61 comuni; **Foggia** (grande), **Cerignola** (m
 
 ## Come funziona
 
-Due giri automatici su GitHub Actions, più una persona dove un programma non arriva:
+Un giro automatico ogni notte su GitHub Actions, più una persona dove un programma non arriva:
 
 ```
-OGNI MESE (il 2)                      cosa è pubblicato, e dove
-  iod survey     ogni provincia già indicizzata: che piattaforma, un programma può leggere il sito?
-  iod discover   legge l'"Amministrazione trasparente" delle piattaforme con un adattatore
+OGNI NOTTE, una quota dell'indice: ciò che è aggiornato da più tempo (prima ciò che non è mai stato letto)
+  iod survey     ogni comune almeno ogni 30 giorni: che piattaforma, un programma può leggere il sito?
+  iod discover   ogni comune con un adattatore almeno ogni 30 giorni: la sua "Amministrazione trasparente"
   iod apply      le nuove edizioni nelle schede; una lettura che trova meno viene fermata per una persona
         │
         ▼
 territories/…/datasets/*.yaml         una scheda per dato (trovata da un programma o da una persona)
         │
-        ▼  OGNI SETTIMANA (lunedì) e dopo il giro mensile
-  iod check      apre ogni link: funziona? è cambiato? che formato ha davvero?
+        ▼
+  iod check      ogni link almeno ogni 7 giorni: funziona? è cambiato? che formato ha davvero?
   iod score · iod report · iod site
         │
         ▼
@@ -138,8 +138,12 @@ volta, legge tutti i comuni che la usano), un dato che l'adattatore non ha ricon
 revisione delle schede proposte dal programma. Le schede riviste da una persona non vengono mai
 riscritte da un programma.
 
-Per aggiungere una provincia: `iod survey --province <codice>`, `iod discover --province <codice>`,
-`iod apply --province <codice>`, `iod run`, poi il commit. Da lì in poi i due giri la includono.
+Ogni passo ha un tempo massimo: finito quello non comincia niente di nuovo, e ciò che resta viene per primo la
+notte dopo. Così nessun giro si avvicina al limite di tempo di GitHub, per quanti comuni ci siano; se i tempi
+non bastano si allunga il ciclo, non il giro.
+
+Per aggiungere una provincia: `iod survey --province <codice>`, poi il commit. Da lì in poi il giro notturno
+legge per primi i suoi comuni, perché non sono mai stati letti.
 
 ## Perché in inglese?
 

@@ -1,5 +1,5 @@
 # Rebuilds and publishes the statistics site when code or data change on main, from what is already
-# in the repository: no request to municipal websites (that is the weekly check's job).
+# in the repository: no request to municipal websites (that is the daily run's job).
 name: Publish site
 
 on:

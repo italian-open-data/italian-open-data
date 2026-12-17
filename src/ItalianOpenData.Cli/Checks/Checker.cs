@@ -2,6 +2,7 @@ using System.Net;
 using System.Net.Http.Headers;
 using System.Security.Cryptography;
 using ItalianOpenData.Loading;
+using ItalianOpenData.Util;
 using ItalianOpenData.Yaml;
 
 namespace ItalianOpenData.Checks;
@@ -24,6 +25,12 @@ public sealed class CheckOptions
 
     /// <summary>Check only this municipality (ISTAT code); the state of other URLs is kept as is.</summary>
     public string? OnlyIstatCode { get; init; }
+
+    /// <summary>Rotation: links checked more recently than this wait for a later run (null: check them all).</summary>
+    public TimeSpan? MaxAge { get; init; }
+
+    /// <summary>Time budget: no link is started after this moment; the rest wait for the next run.</summary>
+    public DateTimeOffset? Deadline { get; init; }
 
     public string UserAgent { get; init; } = $"{ProductToken}/0.1";
 }
@@ -117,7 +124,11 @@ public sealed class Checker
             .GroupBy(t => t.Url, StringComparer.Ordinal)
             .ToDictionary(g => g.Key, g => g.Select(t => t.DeclaredFormat).FirstOrDefault(f => f is not null), StringComparer.Ordinal);
 
-        var byHost = declared.Keys
+        // Rotation: the links checked longest ago first, within each host too.
+        var selected = _options.MaxAge is { } maxAge
+            ? Rotation.Select(declared.Keys, url => previous.Urls.GetValueOrDefault(url)?.LastCheckedAt, maxAge, startedAt)
+            : declared.Keys.Order(StringComparer.Ordinal).ToList();
+        var byHost = selected
             .GroupBy(url => new Uri(url).GetLeftPart(UriPartial.Authority), StringComparer.OrdinalIgnoreCase)
             .ToList();
 
@@ -144,7 +155,7 @@ public sealed class Checker
         });
         await Task.WhenAll(tasks).ConfigureAwait(false);
 
-        var state = BuildState(previous, results, startedAt, out var changed);
+        var state = BuildState(previous, results, declared.Keys.ToHashSet(StringComparer.Ordinal), startedAt, out var changed);
         var counts = results.Values
             .GroupBy(r => r.Fetch.Outcome)
             .ToDictionary(g => g.Key, g => g.Count());
@@ -177,8 +188,14 @@ public sealed class Checker
             first = false;
         }
 
-        foreach (var url in urls.Order(StringComparer.Ordinal))
+        var stop = Rotation.Stop(_options.Deadline, _clock);
+        foreach (var url in urls)
         {
+            if (stop())
+            {
+                break; // the time budget is spent: the rest of this host waits for the next run
+            }
+
             var uri = new Uri(url);
             if (!robots.IsAllowed(uri))
             {
@@ -336,16 +353,18 @@ public sealed class Checker
     private StateFile BuildState(
         StateFile previous,
         IReadOnlyDictionary<string, (FetchResult Fetch, Inspection? Inspection)> results,
+        HashSet<string> referenced,
         DateTimeOffset checkedAt,
         out int changed)
     {
         changed = 0;
         var state = new StateFile { UpdatedAt = checkedAt };
 
-        // When only one municipality was checked, keep everything else untouched.
-        if (_options.OnlyIstatCode is not null)
+        // Links not checked in this run keep their last state: all of them when only one municipality was checked,
+        // otherwise those the records still reference (the rotation reaches them in a later run).
+        foreach (var (url, entry) in previous.Urls)
         {
-            foreach (var (url, entry) in previous.Urls)
+            if (_options.OnlyIstatCode is not null || referenced.Contains(url))
             {
                 state.Urls[url] = entry;
             }

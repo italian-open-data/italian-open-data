@@ -59,7 +59,8 @@ public sealed class Surveyor
         _log = log;
     }
 
-    public async Task<IReadOnlyList<SurveyEntry>> RunAsync(IReadOnlyList<IpaMunicipality> municipalities, CancellationToken cancellationToken)
+    /// <param name="stop">Checked before each municipality: once true, the rest are left for the next run.</param>
+    public async Task<IReadOnlyList<SurveyEntry>> RunAsync(IReadOnlyList<IpaMunicipality> municipalities, CancellationToken cancellationToken, Func<bool>? stop = null)
     {
         using var gate = new SemaphoreSlim(_options.MaxParallel);
         var tasks = municipalities.Select(async m =>
@@ -67,6 +68,11 @@ public sealed class Surveyor
             await gate.WaitAsync(cancellationToken);
             try
             {
+                if (stop?.Invoke() == true)
+                {
+                    return null;
+                }
+
                 var entry = await SurveyAsync(m, cancellationToken);
                 lock (_logLock)
                 {
@@ -82,7 +88,7 @@ public sealed class Surveyor
         });
 
         var entries = await Task.WhenAll(tasks);
-        return entries.OrderBy(e => e.IstatCode, StringComparer.Ordinal).ToList();
+        return entries.OfType<SurveyEntry>().OrderBy(e => e.IstatCode, StringComparer.Ordinal).ToList();
     }
 
     public async Task<SurveyEntry> SurveyAsync(IpaMunicipality municipality, CancellationToken cancellationToken)

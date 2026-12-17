@@ -11,7 +11,7 @@ track, in the open:
 
 - a **catalog** of the datasets every municipality is expected to publish;
 - for each municipality, a **record per dataset**: where it is, which editions exist, in which format;
-- a weekly **automatic check** of every link: does it work, did the content change, what format
+- an **automatic check** of every link, at least once a week: does it work, did the content change, what format
   is the file really, is it a scanned PDF or a page served in place of the file;
 - a **transparent score** per municipality, with the concrete actions that would raise it;
 - a **public statistics page** with aggregate figures, and all the raw data as open data.
@@ -114,19 +114,19 @@ and **Stornara** (small) were researched by hand first.
 
 ## How it works
 
-Two automatic runs on GitHub Actions, plus a person when a program cannot do it:
+One automatic run every night on GitHub Actions, plus a person where a program cannot go:
 
 ```
-MONTHLY (2nd of the month)            what is published, and where
-  iod survey     every province in the index: which platform, may a program read the site?
-  iod discover   reads the "Amministrazione trasparente" of the platforms with an adapter
+EVERY NIGHT, a share of the index: what was refreshed longest ago (never read first)
+  iod survey     each municipality at least every 30 days: which platform, may a program read the site?
+  iod discover   each one with an adapter at least every 30 days: its "Amministrazione trasparente"
   iod apply      new editions into the records; a reading that finds less is held for a person
         │
         ▼
 territories/…/datasets/*.yaml         one record per dataset (found by a program or by a person)
         │
-        ▼  WEEKLY (Mondays) and after the monthly run
-  iod check      opens every link: does it work, did it change, what format is it really
+        ▼
+  iod check      each link at least every 7 days: does it work, did it change, what format is it really
   iod score · iod report · iod site
         │
         ▼
@@ -137,8 +137,12 @@ A person is needed only where the program stops: a platform with no adapter yet 
 reads every municipality on that platform), a dataset the adapter did not recognise, and the review of
 the records the program proposed. Records reviewed by a person are never rewritten by a program.
 
-To add a province: `iod survey --province <code>`, `iod discover --province <code>`,
-`iod apply --province <code>`, `iod run`, then commit. From then on the two runs include it.
+Each step has a time budget: it starts nothing new once it is spent, and what is left comes first the next
+night. So no run gets near GitHub's time limit, however many municipalities there are; if the budgets do not
+suffice, the cycle gets longer, not the run.
+
+To add a province: `iod survey --province <code>`, then commit. From then on the nightly run reads its
+municipalities first, because they were never read.
 
 - [Action plan](docs/PLAN.md)
 - [Scoring methodology](docs/METHODOLOGY.md)

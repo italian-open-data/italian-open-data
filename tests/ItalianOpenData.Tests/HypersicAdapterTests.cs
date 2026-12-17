@@ -86,7 +86,7 @@ public class HypersicAdapterTests
         Assert.Equal(2, documents.Count);
         Assert.Equal("https://servizionline.example.it/cmsx/portale/trasparenza/getfile.aspx?ref=14074", documents[0].Url);
         Assert.Equal("Pagamenti I trimestre 2026", documents[0].Name);
-        Assert.Null(documents[0].Format); // getfile.aspx says nothing: the weekly check finds the real format
+        Assert.Null(documents[0].Format); // getfile.aspx says nothing: the link check finds the real format
         Assert.Equal("XLSX", documents[1].Format);
     }
 

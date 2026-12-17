@@ -21,7 +21,6 @@ and the outcome.
 | 5 | **28 records of category A to research by hand** (December 2026) | The adapters did not find them (no matching section, or no period in titles and files). | A census session, municipality by municipality; the rankings page lists what is missing. |
 | 6 | **Foggia: A12 (PIAO) not found by the adapter** | Foggia publishes it under the performance plan section. | Teach the section locator that alternative, or leave it to the person-verified record. |
 | 7 | **Category C (C01–C09)** | Data published by other bodies; a source is known (Cruscotto Italia) but not wired. | A reader for Cruscotto Italia. |
-| 8 | **Weekly link check will outgrow 60 minutes** | Most links are on one Parsec host, 2 s apart; more municipalities mean more links. | Check the latest edition every week and rotate older editions. |
 | 14 | **Stornara between two portals** | The home page now links a new Maggioli JCityGov transparency portal, which is still empty ("0 risultati"); the publications are on the old one. The records researched by hand are kept; the discoverer finds nothing new. | Check again in a few months; when the new portal fills up, rediscover Stornara. |
 
 ## Project
@@ -42,3 +41,4 @@ and the outcome.
 | 2026-12-17 | 13 · Scoring links that robots.txt forbids | Decided: what a program cannot read counts as not published, 0 points (method v0.2). The same holds for whole sites closed to automated clients. Siscom records are now applied. |
 | 2026-12-17 | 15 · Reading closed municipalities again | Done: `discover.yml` runs survey, discover and apply every month on every province in the index; new editions enter on their own, and readings that find less are held for a person. |
 | 2026-12-17 | 3 · Cagnano Varano | The anti-bot page was gone at the survey of 2026-12-17: its Parsec portal was read (8 of 12 datasets found). |
+| 2026-12-17 | 8 · Link check outgrowing its time | Done: rotation. Every night checks the links checked longest ago, each at least every 7 days, within a 2-hour budget; survey and discovery rotate the same way (30 days). `daily.yml` replaces the weekly and monthly runs. |

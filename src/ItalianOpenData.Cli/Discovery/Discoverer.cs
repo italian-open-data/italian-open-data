@@ -60,7 +60,8 @@ public sealed partial class Discoverer
 
     public bool HasAdapter(string? platform) => platform is not null && _adapters.ContainsKey(platform);
 
-    public async Task<IReadOnlyList<MunicipalityDiscovery>> RunAsync(IEnumerable<SurveyEntry> entries, CancellationToken cancellationToken)
+    /// <param name="stop">Checked before each municipality: once true, the rest are left for the next run.</param>
+    public async Task<IReadOnlyList<MunicipalityDiscovery>> RunAsync(IEnumerable<SurveyEntry> entries, CancellationToken cancellationToken, Func<bool>? stop = null)
     {
         using var gate = new SemaphoreSlim(_options.MaxParallel);
         var tasks = entries.Select(async entry =>
@@ -68,6 +69,11 @@ public sealed partial class Discoverer
             await gate.WaitAsync(cancellationToken);
             try
             {
+                if (stop?.Invoke() == true)
+                {
+                    return null;
+                }
+
                 var result = await DiscoverAsync(entry, cancellationToken);
                 lock (_logLock)
                 {
@@ -84,7 +90,7 @@ public sealed partial class Discoverer
         });
 
         var results = await Task.WhenAll(tasks);
-        return results.OrderBy(r => r.IstatCode, StringComparer.Ordinal).ToList();
+        return results.OfType<MunicipalityDiscovery>().OrderBy(r => r.IstatCode, StringComparer.Ordinal).ToList();
     }
 
     public async Task<MunicipalityDiscovery> DiscoverAsync(SurveyEntry entry, CancellationToken cancellationToken)

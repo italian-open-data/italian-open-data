@@ -21,7 +21,6 @@ l'esito.
 | 5 | **28 schede di categoria A da censire a mano** (dicembre 2026) | Gli adattatori non le hanno trovate (nessuna sezione corrispondente, o nessun periodo nei titoli e nei file). | Una sessione di censimento, comune per comune; la pagina delle classifiche elenca cosa manca. |
 | 6 | **Foggia: A12 (PIAO) non trovato dall'adattatore** | Foggia lo pubblica nella sezione del piano della performance. | Insegnare quell'alternativa al localizzatore delle sezioni, o lasciarlo alla scheda verificata a mano. |
 | 7 | **Categoria C (C01–C09)** | Dati pubblicati da altri enti; la fonte è nota (Cruscotto Italia) ma non collegata. | Un lettore per Cruscotto Italia. |
-| 8 | **Il controllo settimanale dei link supererà i 60 minuti** | Quasi tutti i link stanno su un solo host Parsec, a 2 s l'uno dall'altro; più comuni significano più link. | Controllare ogni settimana l'ultima edizione e ruotare le edizioni più vecchie. |
 | 14 | **Stornara tra due portali** | La home page ora porta a un nuovo portale trasparenza Maggioli JCityGov, ancora vuoto ("0 risultati"); le pubblicazioni sono su quello vecchio. Le schede censite a mano restano; la ricerca automatica non trova nulla di nuovo. | Ricontrollare tra qualche mese; quando il nuovo portale si riempie, rifare la ricerca per Stornara. |
 
 ## Progetto
@@ -42,3 +41,4 @@ l'esito.
 | 2026-12-17 | 13 · Punteggio dei link vietati dal robots.txt | Deciso: ciò che un programma non può leggere conta come non pubblicato, 0 punti (metodo v0.2). Lo stesso vale per interi siti chiusi ai client automatici. Le schede Siscom ora vengono applicate. |
 | 2026-12-17 | 15 · Rileggere i comuni chiusi | Fatto: `discover.yml` lancia censimento, ricerca e applicazione ogni mese su ogni provincia indicizzata; le nuove edizioni entrano da sole, e le letture che trovano meno vengono fermate per una persona. |
 | 2026-12-17 | 3 · Cagnano Varano | Al censimento del 2026-12-17 la pagina anti-bot non c'era più: il suo portale Parsec è stato letto (8 dati su 12 trovati). |
+| 2026-12-17 | 8 · Il controllo dei link che supera il suo tempo | Fatto: rotazione. Ogni notte controlla i link controllati da più tempo, ognuno almeno ogni 7 giorni, entro un budget di 2 ore; censimento e ricerca ruotano allo stesso modo (30 giorni). `daily.yml` sostituisce i giri settimanale e mensile. |

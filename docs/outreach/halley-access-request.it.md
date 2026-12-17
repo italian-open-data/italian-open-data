@@ -38,8 +38,8 @@ Rispettiamo entrambe le scelte e non le aggiriamo. Per questo oggi quei comuni r
 | | |
 |---|---|
 | Identità | User-Agent `ItalianOpenDataBot/0.1 (+https://github.com/italian-open-data/italian-open-data)`; codice pubblico |
-| Frequenza | un controllo a settimana; al massimo una richiesta ogni 2 secondi per host |
-| Volume | la ricerca dei dataset legge al massimo circa 60 pagine per comune, e solo quando la avviamo a mano; il controllo settimanale verifica i link già indicizzati con richieste condizionali (ETag / Last-Modified) |
+| Frequenza | ogni link al massimo una volta a settimana, ogni comune riletto al massimo una volta al mese, distribuiti sulle notti; al massimo una richiesta ogni 2 secondi per host |
+| Volume | la ricerca dei dataset legge al massimo circa 60 pagine per comune, una volta al mese; il controllo dei link verifica i link già indicizzati con richieste condizionali (ETag / Last-Modified) |
 | Ambito | solo le sezioni di "Amministrazione Trasparente" elencate nell'Allegato 1 della delibera ANAC; mai l'albo pretorio, mai aree riservate |
 | Rispetto | seguiamo sempre `robots.txt`; ci fermiamo subito se ce lo chiedete |
 | Contatto | issue sul repository GitHub, o rispondendo a questa email |

@@ -9,6 +9,7 @@ using ItalianOpenData.Site;
 using ItalianOpenData.Discovery;
 using ItalianOpenData.Discovery.Adapters;
 using ItalianOpenData.Survey;
+using ItalianOpenData.Util;
 using ItalianOpenData.Web;
 using ItalianOpenData.Yaml;
 
@@ -41,6 +42,11 @@ const string Usage = """
       --delay <seconds>  check: pause between two requests to the same host (default 2)
       --timeout <secs>   check: per-request timeout (default 30)
       --max-mb <n>       check: largest file to download, in MB (default 100)
+      --max-age <days>   survey, discover, check: rotation. The items refreshed longest ago come first; those
+                         refreshed within <days> wait, except a daily share (all items / <days>) that keeps
+                         the work spread over the days
+      --budget <minutes> survey, discover, check: start nothing new after this many minutes; what is left
+                         comes first in the next run
       --province <code>  survey, discover, apply: the municipalities of this province (3-digit ISTAT code, e.g. 071)
       --istat <code>     survey, discover, apply: a single municipality (6-digit ISTAT code)
                          (discover and apply with neither: every surveyed municipality)
@@ -72,7 +78,7 @@ for (var i = 1; i < args.Length; i++)
     }
 }
 
-string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat"];
+string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat", "max-age", "budget"];
 foreach (var key in options.Keys.Where(k => !known.Contains(k)))
 {
     return UsageError($"unknown option --{key}");
@@ -228,6 +234,8 @@ async Task<bool> Check(Repository repository)
         Timeout = TimeSpan.FromSeconds(Number("timeout", 30)),
         MaxBytes = (long)(Number("max-mb", 100) * 1024 * 1024),
         OnlyIstatCode = options.GetValueOrDefault("only"),
+        MaxAge = options.ContainsKey("only") ? null : MaxAge(),
+        Deadline = Deadline(),
         UserAgent = $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})",
     };
 
@@ -243,7 +251,9 @@ async Task<bool> Check(Repository repository)
     var statePath = Path.Combine(root, RepoPaths.StateFile);
     var previous = StateFile.Load(statePath);
     var targets = Checker.CollectTargets(repository, checkOptions.OnlyIstatCode);
-    Console.WriteLine($"check: {targets.Select(t => t.Url).Distinct(StringComparer.Ordinal).Count()} links from {targets.Count} references");
+    Console.WriteLine($"check: {targets.Select(t => t.Url).Distinct(StringComparer.Ordinal).Count()} links from {targets.Count} references"
+        + (checkOptions.MaxAge is { } age ? $"; rotation: links checked in the last {age.TotalDays:0} days wait, unless needed for the daily share" : "")
+        + (checkOptions.Deadline is { } end ? $"; budget until {end:HH:mm} UTC" : ""));
 
     var checker = new Checker(handler, checkOptions, () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()), Console.Out);
     var result = await checker.RunAsync(repository, previous, CancellationToken.None);
@@ -309,8 +319,12 @@ async Task<int> RunSurvey()
     }
 
     var all = await IndicePa.FetchMunicipalitiesAsync(client, CancellationToken.None);
-    var selected = all.Where(m => istat is not null ? m.IstatCode == istat : provinces.Any(p => m.IstatCode.StartsWith(p, StringComparison.Ordinal))).ToList();
-    Console.WriteLine($"survey: {selected.Count} municipalities selected out of {all.Count} in IndicePA");
+    var candidates = all.Where(m => istat is not null ? m.IstatCode == istat : provinces.Any(p => m.IstatCode.StartsWith(p, StringComparison.Ordinal))).ToList();
+    var previousSurvey = SurveyWriter.Load(root).Municipalities.ToDictionary(e => e.IstatCode, StringComparer.Ordinal);
+    var selected = MaxAge() is { } maxAge && istat is null
+        ? Rotation.Select(candidates, m => previousSurvey.GetValueOrDefault(m.IstatCode)?.SurveyedAt, maxAge, now)
+        : candidates;
+    Console.WriteLine($"survey: {selected.Count} municipalities selected out of {all.Count} in IndicePA{Rotated(selected.Count, candidates.Count)}");
     if (selected.Count == 0)
     {
         return 2;
@@ -324,7 +338,11 @@ async Task<int> RunSurvey()
         KnownTransparency = KnownTransparency(),
     };
     var surveyor = new Surveyor(client, platforms, surveyOptions, () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()), Console.Out);
-    var entries = await surveyor.RunAsync(selected, CancellationToken.None);
+    var entries = await surveyor.RunAsync(selected, CancellationToken.None, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow));
+    if (entries.Count < selected.Count)
+    {
+        Console.WriteLine($"survey: time budget spent after {entries.Count} municipalities: the other {selected.Count - entries.Count} come first next time");
+    }
 
     var merged = SurveyWriter.Merge(SurveyWriter.Load(root), entries, platforms, now);
     SurveyWriter.Save(root, merged);
@@ -409,17 +427,25 @@ async Task<int> RunDiscover()
         () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()),
         Console.Out);
 
-    var selected = survey.Municipalities
+    var candidates = survey.Municipalities
         .Where(e => istat is not null ? e.IstatCode == istat : province is null || e.IstatCode.StartsWith(province, StringComparison.Ordinal))
         .Where(e => discoverer.HasAdapter(e.TransparencyPlatform) && e.TransparencyUrl is not null && e.Result != EnumText.ToSnake(SurveyClass.RobotsBlocked))
         .ToList();
-    Console.WriteLine($"discover: {selected.Count} municipalities on a platform with an adapter");
+    var previousDiscoveries = DiscoveryWriter.Load(root).Municipalities.ToDictionary(m => m.IstatCode, StringComparer.Ordinal);
+    var selected = MaxAge() is { } maxAge && istat is null
+        ? Rotation.Select(candidates, e => previousDiscoveries.GetValueOrDefault(e.IstatCode)?.DiscoveredAt, maxAge, now)
+        : candidates;
+    Console.WriteLine($"discover: {selected.Count} municipalities on a platform with an adapter{Rotated(selected.Count, candidates.Count)}");
     if (selected.Count == 0)
     {
         return 2;
     }
 
-    var results = await discoverer.RunAsync(selected, CancellationToken.None);
+    var results = await discoverer.RunAsync(selected, CancellationToken.None, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow));
+    if (results.Count < selected.Count)
+    {
+        Console.WriteLine($"discover: time budget spent after {results.Count} municipalities: the other {selected.Count - results.Count} come first next time");
+    }
     var merged = DiscoveryWriter.Merge(DiscoveryWriter.Load(root), results, sections.Version, now);
     DiscoveryWriter.Save(root, merged);
     DiscoveryWriter.WriteReport(root, merged, repository.Catalog);
@@ -564,6 +590,15 @@ bool Site()
     Console.WriteLine(readmes.Count == 0 ? "site: README figures unchanged" : $"site: figures updated in {string.Join(", ", readmes)}");
     return true;
 }
+
+// Rotation: --max-age <days> leaves out what was refreshed more recently (null: everything is refreshed).
+TimeSpan? MaxAge() => options.ContainsKey("max-age") ? TimeSpan.FromDays(Number("max-age", 0)) : null;
+
+// Time budget: --budget <minutes>, counted from the start of the command; nothing new is started after it.
+DateTimeOffset? Deadline() => options.ContainsKey("budget") ? now.AddMinutes(Number("budget", 0)) : null;
+
+string Rotated(int selected, int candidates) =>
+    selected == candidates ? "" : $" ({selected} of {candidates} by rotation: the ones refreshed longest ago)";
 
 double Number(string key, double fallback)
 {
