@@ -46,9 +46,29 @@ public class PlatformCatalogTests
     [InlineData("https://stornara.maggiolicloud.it/atti/menu.aspx", "maggioli-sipal")]
     [InlineData("https://comunedeliceto.traspare.com/transparency", "traspare")]
     [InlineData("https://dgegovpa.it/Torremaggiore/AmministrazioneTrasparente/", "dg-egov")]
+    [InlineData("https://acquaviva.soluzionipa.it/openweb/trasparenza/", "soluzionipa-openweb")]
     public void Recognises_transparency_portals_by_address(string url, string expected)
     {
         Assert.Equal(expected, RepositoryCatalog().DetectByHost(PlatformKind.Transparency, new Uri(url))?.Id);
+    }
+
+    [Theory]
+    [InlineData("azwafni.soluzionipa.it", "soluzionipa-openweb")]
+    [InlineData("ruvodipuglia.comuneweb.it", "comuneweb")]
+    [InlineData("opencity02a.b-cdn.net", "opencity")]
+    public void Recognises_closed_transparency_portals_by_dns(string cname, string expected)
+    {
+        Assert.Equal(expected, RepositoryCatalog().DetectByFingerprint(PlatformKind.Transparency, null, null, null, [cname, "192.0.2.1"])?.Id);
+    }
+
+    [Fact]
+    public void Recognises_wordpress_transparency_trees_by_template_and_not_a_page_that_links_elsewhere()
+    {
+        var catalog = RepositoryCatalog();
+        var at = new Uri("https://www.comune.x.ba.it/amministrazione-trasparente/");
+        Assert.Equal("wordpress-agid", catalog.Detect(PlatformKind.Transparency, at, """<body class="page-template page-template-amministrazione-trasparente page page-id-417">""")?.Id);
+        Assert.Equal("soluzionipa-openweb", catalog.Detect(PlatformKind.Transparency, at,
+            """<body class="page-template-pagina_standard page-id-2239"><a href="https://servizi.comune.x.ba.it/openweb/trasparenza/">Amministrazione Trasparente</a>""")?.Id);
     }
 
     [Fact]

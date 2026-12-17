@@ -182,6 +182,7 @@ public sealed class Surveyor
         }
 
         entry.TransparencyHttpStatus = page.Status;
+        var recognisedFromDns = false;
         if (page.Ok)
         {
             entry.TransparencyUrl = page.FinalUrl!.AbsoluteUri;
@@ -203,6 +204,16 @@ public sealed class Surveyor
         else
         {
             platform ??= _platforms.DetectByFingerprint(PlatformKind.Transparency, null, page.Server, null);
+            if (platform is null)
+            {
+                // As for websites: the DNS answer is public, and often names the vendor of a portal that refuses us.
+                entry.TransparencyDns = await ResolveAsync((page.FinalUrl ?? transparency).Host, cancellationToken);
+                if (entry.TransparencyDns is { Count: > 0 } dns)
+                {
+                    platform = _platforms.DetectByFingerprint(PlatformKind.Transparency, null, null, null, dns);
+                    recognisedFromDns = platform is not null;
+                }
+            }
         }
 
         SetTransparencyPlatform(entry, platform);
@@ -214,7 +225,7 @@ public sealed class Surveyor
         else if (platform is not null)
         {
             entry.Result = EnumText.ToSnake(SurveyClass.KnownPlatform);
-            entry.Problem = page.Ok ? null : $"transparency page: {page.Problem} (platform recognised from its address)";
+            entry.Problem = page.Ok ? null : $"transparency page: {page.Problem} (platform recognised from {(recognisedFromDns ? "DNS" : "its address")})";
         }
         else
         {

@@ -70,6 +70,9 @@ public sealed class SurveyEntry
 
     public string? TransparencyUrl { get; set; }
 
+    /// <summary>For transparency pages that cannot be opened: the DNS answer of their host, which often names the vendor.</summary>
+    public List<string>? TransparencyDns { get; set; }
+
     public int? TransparencyHttpStatus { get; set; }
 
     public string? TransparencyPlatform { get; set; }

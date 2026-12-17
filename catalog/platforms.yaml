@@ -96,6 +96,36 @@ platforms:
     match_host: ['(^|\.)akropolis\.cloud$']
     seen_in: Capurso
 
+  - id: soluzionipa-openweb
+    name: Soluzioni PA (OpenWeb)
+    kind: transparency
+    # servizi.comune.<nome>.ba.it/openweb/trasparenza/ or <comune>.soluzionipa.it, behind a firewall that answers 403
+    # ("The request is blocked") to automated clients, robots.txt included: closed, no adapter.
+    adapter: none
+    match_host: ['(^|\.)soluzionipa\.it$']
+    match_html: ['/openweb/trasparenza']
+    match_dns: ['\.soluzionipa\.it$']
+    seen_in: Giovinazzo, Modugno, Acquaviva delle Fonti
+
+  - id: comuneweb
+    name: ComuneWeb (comuneweb.it)
+    kind: transparency
+    # servizi.comune.<nome>.ba.it/ServiziOnLine/AmministrazioneTrasparente/, hosted on <comune>.comuneweb.it: the
+    # server drops connections from cloud networks, robots.txt included. Closed, no adapter.
+    adapter: none
+    match_html: ['/ServiziOnLine/AmministrazioneTrasparente/']
+    match_dns: ['\.comuneweb\.it$']
+    seen_in: Ruvo di Puglia, Mola di Bari
+
+  - id: opencity
+    name: OpenCity Italia (OpenContent)
+    kind: transparency
+    # The transparency section is part of the OpenCity site. Some are served through Bunny CDN with a JavaScript
+    # challenge (Bunny Shield) on every address, robots.txt included: closed to programs.
+    adapter: none
+    match_dns: ['^opencity[0-9a-z]*\.b-cdn\.net$']
+    seen_in: Molfetta, Noci, Casamassima
+
   - id: dg-egov
     name: DG eGov PA
     kind: transparency
@@ -159,6 +189,14 @@ platforms:
     match_host: ['\.municipiumapp\.it$']
     match_html: ['municipiumapp.it']
     seen_in: Foggia, Stornara
+
+  - id: opencity
+    name: OpenCity Italia (OpenContent)
+    kind: website
+    adapter: none
+    match_html: ['opencityitalia.it/', 'opencity.opencontent.it']
+    match_dns: ['^opencity[0-9a-z]*\.b-cdn\.net$', '(^|\.)prodopencontent\.biz$', '(^|\.)opencontent\.(it|io)$']
+    seen_in: Ruvo di Puglia, Molfetta, Noci, Casamassima
 
   - id: wordpress-agid
     name: WordPress with the AGID municipal theme (Design Comuni Italia)
