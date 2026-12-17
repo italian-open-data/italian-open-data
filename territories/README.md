@@ -2,7 +2,7 @@
 
 # Territories
 
-Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 07:53 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 09:12 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 07:53 UTC �
 | [Ascoli Satriano](16-puglia/071-foggia/071005-ascoli-satriano/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Biccari](16-puglia/071-foggia/071006-biccari/) | Foggia | small | 57.5 | 91.7 % | 40 % | 64 / 64 |
 | [Bovino](16-puglia/071-foggia/071007-bovino/) | Foggia | small | 0 | 0 % | 40 % | 0 / 0 |
-| [Cagnano Varano](16-puglia/071-foggia/071008-cagnano-varano/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cagnano Varano](16-puglia/071-foggia/071008-cagnano-varano/) | Foggia | small | 44.7 | 70 % | 33.3 % | 18 / 18 |
 | [Candela](16-puglia/071-foggia/071009-candela/) | Foggia | small | 6.5 | 8.3 % | 40 % | 1 / 51 |
 | [Carapelle](16-puglia/071-foggia/071010-carapelle/) | Foggia | small | 40.1 | 66.7 % | 30 % | 21 / 21 |
 | [Carlantino](16-puglia/071-foggia/071011-carlantino/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |

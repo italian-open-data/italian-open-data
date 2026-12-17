@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-17 06:29 UTC · 61 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-17 08:50 UTC · 61 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,33 +10,32 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 28 | 46 % |
+| Known transparency platform | 29 | 48 % |
 | Unknown platform: to study | 0 | 0 % |
 | No 'Amministrazione trasparente' link found | 0 | 0 % |
 | robots.txt forbids automated access | 21 | 34 % |
-| Website unreachable | 12 | 20 % |
+| Website unreachable | 11 | 18 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
 | Halley Informatica (`halley`) | 34 | planned |
-| Parsec 3.26 (`parsec326`) | 16 | available |
+| Parsec 3.26 (`parsec326`) | 17 | available |
 | APKAPPA Hypersic (`apkappa-hypersic`) | 4 | available |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 2 | available |
-| Siscom (`siscom`) | 2 | planned |
-| *not recognised* | 1 | – |
+| Siscom (`siscom`) | 2 | available |
 | DG eGov PA (`dg-egov`) | 1 | none |
-| Traspare (`traspare`) | 1 | none |
+| Traspare (`traspare`) | 1 | available |
 
 ## Institutional websites: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
 | Halley Informatica (hosted website) (`halley`) | 27 | planned |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 14 | planned |
-| *not recognised* | 8 | – |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 15 | planned |
 | Municipium (Maggioli) (`municipium`) | 8 | planned |
+| *not recognised* | 7 | – |
 | Parsec 3.26 (WordPress, AGID theme) (`parsec326`) | 3 | planned |
 | WordPress (other theme) (`wordpress`) | 1 | none |
 
@@ -48,7 +47,6 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 071003 | Anzano di Puglia | website unreachable | – | platform: parsec326 | website: HTTP 403 (platform recognised from DNS) |
 | 071004 | Apricena | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 071005 | Ascoli Satriano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 071008 | Cagnano Varano | website unreachable | – | server: openresty/1.31.1.1 | website: anti-bot challenge page instead of content (retry later) |
 | 071011 | Carlantino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 071012 | Carpino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 071013 | Casalnuovo Monterotaro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
@@ -82,28 +80,28 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | ISTAT | Municipality | Website | Website platform | Transparency platform | Adapter |
 |---|---|---|---|---|---|
-| 071001 | Accadia | [www.comune.accadia.fg.it](https://www.comune.accadia.fg.it/) | – | siscom | planned |
+| 071001 | Accadia | [www.comune.accadia.fg.it](https://www.comune.accadia.fg.it/) | – | siscom | available |
 | 071002 | Alberona | [www.comune.alberona.fg.it](https://www.comune.alberona.fg.it/) | halley | halley | planned |
-| 071003 | Anzano di Puglia | [www.comune.anzanodipuglia.fg.it](https://www.comune.anzanodipuglia.fg.it/) | parsec326 | parsec326 | planned |
+| 071003 | Anzano di Puglia | [www.comune.anzanodipuglia.fg.it](https://www.comune.anzanodipuglia.fg.it/) | parsec326 | parsec326 | available |
 | 071004 | Apricena | [www.comune.apricena.fg.it](https://www.comune.apricena.fg.it/) | halley | halley | planned |
 | 071005 | Ascoli Satriano | [www.comune.ascolisatriano.fg.it](https://www.comune.ascolisatriano.fg.it/) | halley | halley | planned |
 | 071006 | Biccari | [www.comune.biccari.fg.it](https://www.comune.biccari.fg.it/) | wordpress-agid | parsec326 | available |
 | 071007 | Bovino | [comune.bovino.fg.it](https://comune.bovino.fg.it/) | wordpress-agid | halley | planned |
-| 071008 | Cagnano Varano | [comune.cagnanovarano.fg.it](https://comune.cagnanovarano.fg.it/) | – | – | – |
-| 071009 | Candela | [www.comune.candela.fg.it](https://www.comune.candela.fg.it/) | – | siscom | planned |
+| 071008 | Cagnano Varano | [comune.cagnanovarano.fg.it](https://comune.cagnanovarano.fg.it/) | wordpress-agid | parsec326 | available |
+| 071009 | Candela | [www.comune.candela.fg.it](https://www.comune.candela.fg.it/) | – | siscom | available |
 | 071010 | Carapelle | [comune.carapelle.fg.it](https://comune.carapelle.fg.it/) | wordpress-agid | parsec326 | available |
 | 071011 | Carlantino | [www.comune.carlantino.fg.it](https://www.comune.carlantino.fg.it/) | halley | halley | planned |
 | 071012 | Carpino | [www.comune.carpino.fg.it](https://www.comune.carpino.fg.it/) | halley | halley | planned |
 | 071013 | Casalnuovo Monterotaro | [www.comune.casalnuovomonterotaro.fg.it](https://www.comune.casalnuovomonterotaro.fg.it/) | halley | halley | planned |
 | 071014 | Casalvecchio di Puglia | [comune.casalvecchiodipuglia.fg.it](https://comune.casalvecchiodipuglia.fg.it/) | – | parsec326 | available |
 | 071015 | Castelluccio Dei Sauri | [www.comune.castellucciodeisauri.fg.it](https://www.comune.castellucciodeisauri.fg.it/) | wordpress-agid | parsec326 | available |
-| 071016 | Castelluccio Valmaggiore | [www.comune.castellucciovalmaggiore.fg.it](https://www.comune.castellucciovalmaggiore.fg.it/) | parsec326 | parsec326 | planned |
+| 071016 | Castelluccio Valmaggiore | [www.comune.castellucciovalmaggiore.fg.it](https://www.comune.castellucciovalmaggiore.fg.it/) | parsec326 | parsec326 | available |
 | 071017 | Castelnuovo della Daunia | [www.comune.castelnuovodelladaunia.fg.it](https://www.comune.castelnuovodelladaunia.fg.it/) | wordpress-agid | parsec326 | available |
 | 071018 | Celenza Valfortore | [comune.celenzavalfortore.fg.it](https://comune.celenzavalfortore.fg.it/) | – | parsec326 | available |
 | 071019 | Celle di San Vito | [www.comune.celledisanvito.fg.it](https://www.comune.celledisanvito.fg.it/) | wordpress-agid | parsec326 | available |
 | 071020 | Cerignola | [comune.cerignola.fg.it](https://comune.cerignola.fg.it/) | wordpress-agid | halley | planned |
 | 071021 | Chieuti | [www.comune.chieuti.fg.it](https://www.comune.chieuti.fg.it/) | halley | halley | planned |
-| 071022 | Deliceto | [comune.deliceto.fg.it](https://comune.deliceto.fg.it/) | wordpress-agid | traspare | none |
+| 071022 | Deliceto | [comune.deliceto.fg.it](https://comune.deliceto.fg.it/) | wordpress-agid | traspare | available |
 | 071023 | Faeto | [comune.faeto.fg.it](https://comune.faeto.fg.it/) | – | parsec326 | available |
 | 071024 | Foggia | [www.comune.foggia.it](https://www.comune.foggia.it/it/privacy) | municipium | apkappa-hypersic | available |
 | 071025 | Ischitella | [www.comune.ischitella.fg.it](https://www.comune.ischitella.fg.it/) | halley | halley | planned |
@@ -127,7 +125,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 071044 | Roseto Valfortore | [www.comune.rosetovalfortore.fg.it](https://www.comune.rosetovalfortore.fg.it/) | halley | halley | planned |
 | 071046 | San Giovanni Rotondo | [www.comune.sangiovannirotondo.fg.it](https://www.comune.sangiovannirotondo.fg.it/it) | municipium | halley | planned |
 | 071047 | San Marco In Lamis | [www.comune.sanmarcoinlamis.fg.it](https://www.comune.sanmarcoinlamis.fg.it/) | halley | halley | planned |
-| 071048 | San Marco La Catola | [www.comune.sanmarcolacatola.fg.it](https://www.comune.sanmarcolacatola.fg.it/) | parsec326 | parsec326 | planned |
+| 071048 | San Marco La Catola | [www.comune.sanmarcolacatola.fg.it](https://www.comune.sanmarcolacatola.fg.it/) | parsec326 | parsec326 | available |
 | 071049 | San Nicandro Garganico | [www.comune.sannicandrogarganico.fg.it](https://www.comune.sannicandrogarganico.fg.it/) | halley | halley | planned |
 | 071050 | San Paolo di Civitate | [www.comune.sanpaolodicivitate.fg.it](https://www.comune.sanpaolodicivitate.fg.it/) | halley | halley | planned |
 | 071051 | San Severo | [www.comune.san-severo.fg.it](https://www.comune.san-severo.fg.it/) | halley | halley | planned |

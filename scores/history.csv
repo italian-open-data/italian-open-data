@@ -237,11 +237,11 @@ date,istat_code,method_version,metric,value
 2026-12-17,071007,0.2,coverage_index,0.0
 2026-12-17,071007,0.2,census_progress,40.0
 2026-12-17,071007,0.2,category_A,0.0
-2026-12-17,071008,0.2,publication_index,0.0
-2026-12-17,071008,0.2,coverage_index,0.0
-2026-12-17,071008,0.2,census_progress,70.0
-2026-12-17,071008,0.2,category_A,0.0
-2026-12-17,071008,0.2,category_B,0.0
+2026-12-17,071008,0.2,publication_index,44.7
+2026-12-17,071008,0.2,coverage_index,70.0
+2026-12-17,071008,0.2,census_progress,33.3
+2026-12-17,071008,0.2,links_working_pct,100.0
+2026-12-17,071008,0.2,category_A,44.7
 2026-12-17,071009,0.2,publication_index,6.5
 2026-12-17,071009,0.2,coverage_index,8.3
 2026-12-17,071009,0.2,census_progress,40.0

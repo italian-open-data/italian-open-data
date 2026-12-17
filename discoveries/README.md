@@ -2,7 +2,7 @@
 
 # Discoveries
 
-Updated 2026-12-17 07:10 UTC · 22 municipalities · sections map v0.1
+Updated 2026-12-17 08:52 UTC · 23 municipalities · sections map v0.1
 
 What the platform adapters found, without any human help, in each municipality's *Amministrazione trasparente*. These are **proposals**: a person checks them before they become records.
 
@@ -12,6 +12,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Accadia | ∅ | ∅ | ∅ | **2026-Q1** PNG | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ≠ |
 | Biccari | **2026** PDF | **2025** PDF | **2026-Q2** PDF | **2026-Q2** PDF | ∅ | **2026** PDF | **2025*** PDF | **2018** PDF | **2026** PDF | **current** PDF | **current** PDF+RAR | **2026** PDF |
+| Cagnano Varano | **2026** PDF | **2025** PDF | **2023-Q4** PDF | **2026-Q2** PDF | (no period) | **2026** PDF | **2026*** PDF | ∅ | **2025** PDF | ∅ | ∅ | ≠ |
 | Candela | **2025** RAR | **2025** ZIP | **2024*** PDF | **2025*** PDF | **2024** PDF | **2024** PDF | **2026*** PDF | **2024** PDF | **2025** PDF | **current** 7Z+PDF+RAR+ZIP | **current** DOCX+PDF | **2026** PDF |
 | Carapelle | **2026** PDF | **2025** PDF | **2026*** | **2026-Q1** | (no period) | **2024** PDF | **2024*** PDF | (no period) | ∅ | ∅ | ∅ | **2026** PDF |
 | Casalvecchio di Puglia | **2026** PDF | **2025** PDF | **2024-Q1** PDF | **2026-Q3** PDF | (no period) | **2026** PDF | **2026*** PDF | **2026** PDF | **2026** PDF | **current** PDF | **current** PDF | **2026** PDF |
@@ -33,7 +34,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Volturara Appula | **2026** XLSX | **2025** XLSX | **2026-Q1** PDF | **2026-Q1** PDF | ∅ | ∅ | ∅ | ∅ | ∅ | **current** JPEG+PDF | ∅ | ≠ |
 | Ordona | **2026** PDF | **2025** PDF | ∅ | **2026-Q3** PDF | (no period) | **2025** PDF | ∅ | ∅ | **2026** PDF | ∅ | **current** P7M | **2026** PDF |
 
-Found: **196** of 264 dataset searches.
+Found: **204** of 276 dataset searches.
 
 Datasets: A01 Bilancio di previsione · A02 Rendiconto di gestione (bilancio consuntivo) · A03 Dati sui pagamenti · A04 Indicatore di tempestività dei pagamenti · A05 Sovvenzioni, contributi, sussidi e vantaggi economici · A06 Dotazione organica e costo del personale · A07 Tassi di assenza del personale · A08 Beni immobili e gestione del patrimonio · A09 Opere pubbliche (programma triennale) · A10 Pianificazione e governo del territorio · A11 Informazioni ambientali · A12 Piano integrato di attività e organizzazione (PIAO)
 
@@ -92,6 +93,41 @@ Platform `parsec326` · [Amministrazione trasparente](https://www.comune.biccari
   - 2026: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE 2026/2028 — 16 files (PDF)
   - 2025: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE 2025/2027 — 10 files (PDF)
   - 2024: Piano Integrato di Attività e Organizzazione (PIAO) 2024-2026 - Modifica ed Integrazione Sezione 3.3 · Piano Integrato di Attività e Organizzazione (PIAO) 2024-2026 di cui all’art.6 del D.L. n. 80/2021, convertito con modificazioni in Legge n. 113/2021, approvato con deliberazione G.C. n. 6 del 25/01/2024 – Modifica ed Integrazione Sezione 3.3 e verifica sostenibilità della spesa di personale ad avvenuta approvazione del Rendiconto di Gestione 2023. · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) - ANNO 2024 - 2026 — 9 files (PDF); files of 2 publications not loaded (request budget)
+
+### Cagnano Varano (071008)
+
+Platform `parsec326` · [Amministrazione trasparente](https://trasparenza.parsec326.it/it/web/cagnano-varano/amministrazione-trasparente)
+
+- **A01** Bilancio di previsione ([section](https://trasparenza.parsec326.it/it/web/cagnano-varano/bilancio-preventivo-e-consuntivo))
+  - 2026: APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2026 - 2028 (ART. 151, D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 118/2011) · APPROVAZIONE DELLO SCHEMA DI BILANCIO DI PREVISIONE FINANZIARIO 2026 – 2028 (ART. 11 D.LGS. N. 118/2011. · DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) – PERIODO 2026-2028 - DISCUSSIONE E CONSEGUENTE DELIBERAZIONE (ART. 170, COMMA 1, DEL D.LGS. N. 267/2000) — 4 files (PDF)
+  - 2025: PIANO DEGLI INDICATORI BILANCIO DI PREVISIONE 2025-2027 — 1 files (PDF)
+  - note: first page of the listing only (25 most recent publications)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://trasparenza.parsec326.it/it/web/cagnano-varano/bilancio-preventivo-e-consuntivo))
+  - 2025: Approvazione del rendiconto della gestione per l’esercizio 2025 ai sensi dell’art. 227, D. Lgs.n. 267/2000. — 1 files (PDF)
+  - note: first page of the listing only (25 most recent publications)
+- **A03** Dati sui pagamenti ([section](https://trasparenza.parsec326.it/it/web/cagnano-varano/dati-sui-pagamenti))
+  - 2023-Q4: STAMPA DATI SUI PAGAMENTI 2023 - 4° TRIMESTRE — 1 files (PDF)
+  - 2023-Q3: STAMPA DATI SUI PAGAMENTI 2023 - 3° TRIM. — 1 files (PDF)
+  - 2023-Q2: Stampa dati sui pagamenti 2023 - 2° trim. — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://trasparenza.parsec326.it/it/web/cagnano-varano/indicatore-di-tempestivita-dei-pagamenti))
+  - 2026-Q2: Indicatore di ritardo annuale dei pagamenti (Legge n. 145 del 30/12/2018 art. 1 comma 859) Periodo di riferimento: II trimestre 2026 — 1 files (PDF)
+  - 2026 (whole year): INDICATORE TEMPESTIVITA' PAGAMENTI E AMMONTARE DEL DEBITO AL 30.09.2026 — 1 files (PDF)
+  - 2024-Q3: TEMPI MEDI DI PAGAMENTI 3° TRIMESTRE ANNO 2024 — 0 files
+  - note: first page of the listing only (25 most recent publications)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://trasparenza.parsec326.it/it/web/cagnano-varano/atti-di-concessione))
+  - 25 publications without a period in the title (titles withheld: they name people)
+  - note: first page of the listing only (25 most recent publications)
+- **A06** Dotazione organica e costo del personale ([section](https://trasparenza.parsec326.it/it/web/cagnano-varano/dotazione-organica))
+  - 2026: ORGANIGRAMMA CON ARTICOLAZIONE DEGLI UFFICI - Aggiornato al 14 agosto 2026 — 1 files (PDF)
+  - 2025: Relazione Allegata al Conto Annuale — 1 files (PDF)
+  - 2005: Conto Annuale del Personale — 1 files (PDF)
+  - without a period in the title: Ricognizione dell'assetto organizzativo e funzionale e dell'assegnazione delle risorse umane del Comune di Cagnano Varano – Approvazione dell'Organigramma e del Funzionigramma dell'Ente. · DECRETO NOMINA MESSO C.LE
+- **A07** Tassi di assenza del personale ([section](https://trasparenza.parsec326.it/it/web/cagnano-varano/tassi-di-assenza))
+  - 2026 (whole year): Tassi di assenza del personale distinti per uffici di livello dirigenziale - ANNO 2026 — 1 files (PDF)
+  - 2025 (whole year): Tassi di assenza del personale distinti per uffici di livello dirigenziale - ANNO 2025 — 1 files (PDF)
+  - 2021 (whole year): Tasso di presenze/assenze personale non dirigente luglio agosto settembre 2021 · Tasso di presenze/assenze personale non dirigente aprile maggio giugno 2021 — 2 files (PDF)
+- **A09** Opere pubbliche (programma triennale) ([section](https://trasparenza.parsec326.it/it/web/cagnano-varano/atti-di-programmazione-delle-opere-pubbliche))
+  - 2025: Adozione dello schema del programma triennale degli acquisti beni e servizi per il periodo 2025/2027 e del programma triennale dei lavori pubblici 2025/2027 e dell`elenco annuale dei lavori per l`anno 2025. — 1 files (PDF)
 
 ### Candela (071009)
 

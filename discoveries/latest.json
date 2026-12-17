@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:10:59+00:00",
+  "updated_at": "2026-12-17T08:52:39+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8,7 +8,7 @@
       "name": "Accadia",
       "platform": "siscom",
       "transparency_url": "https://www.comune.accadia.fg.it/Menu?IDVoceMenu=282636",
-      "discovered_at": "2026-12-17T07:09:27+00:00",
+      "discovered_at": "2026-12-17T08:52:39+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -212,7 +212,7 @@
       "name": "Biccari",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.biccari.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T06:42:26+00:00",
+      "discovered_at": "2026-12-17T08:52:39+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -1837,11 +1837,526 @@
       ]
     },
     {
+      "istat_code": "071008",
+      "name": "Cagnano Varano",
+      "platform": "parsec326",
+      "transparency_url": "https://trasparenza.parsec326.it/it/web/cagnano-varano/amministrazione-trasparente",
+      "discovered_at": "2026-12-17T08:52:39+00:00",
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/cagnano-varano/bilancio-preventivo-e-consuntivo"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2026 - 2028 (ART. 151, D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 118/2011)",
+                  "published_on": "2026-04-17",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/59/4016393_DELIBERAZIONE_C.C._N._8_APPROVAZIONE_BILANCIO_000038929.pdf",
+                      "name": "4016393_DELIBERAZIONE_C.C._N._8_APPROVAZIONE_BILANCIO_000038929.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE DELLO SCHEMA DI BILANCIO DI PREVISIONE FINANZIARIO 2026 \u2013 2028 (ART. 11 D.LGS. N. 118/2011.",
+                  "published_on": "2026-04-17",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/59/4016443_DELIBERA_DI_G.C._N._21_-2026_000038932.pdf",
+                      "name": "4016443_DELIBERA_DI_G.C._N._21_-2026_000038932.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) \u2013 PERIODO 2026-2028 - DISCUSSIONE E CONSEGUENTE DELIBERAZIONE (ART. 170, COMMA 1, DEL D.LGS. N. 267/2000)",
+                  "published_on": "2026-04-17",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/59/4016465_DELIBERA_C.C._7_000038936.pdf",
+                      "name": "4016465_DELIBERA_C.C._7_000038936.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera di Giunta Comunale N. 11 del 10/02/2026 Oggetto:170, COMMA 1, D.LGS. N. 267/2000).",
+                  "published_on": "2026-04-17",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/59/4016492_DELIBERA_DI_G.C._7-2026_000038938.pdf",
+                      "name": "4016492_DELIBERA_DI_G.C._7-2026_000038938.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO DEGLI INDICATORI BILANCIO DI PREVISIONE 2025-2027",
+                  "published_on": "2026-04-16",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/59/4015077_Stampa_bilancio_di_previsione_2025_37768841_000038917.pdf",
+                      "name": "4015077_Stampa_bilancio_di_previsione_2025_37768841_000038917.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of the listing only (25 most recent publications)"
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/cagnano-varano/bilancio-preventivo-e-consuntivo"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Approvazione del rendiconto della gestione per l\u2019esercizio 2025 ai sensi dell\u2019art. 227, D. Lgs.n. 267/2000.",
+                  "published_on": "2026-05-14",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/59/4054409_DELIBERA_DI_CC_N._N._11_000039386.pdf",
+                      "name": "4054409_DELIBERA_DI_CC_N._N._11_000039386.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of the listing only (25 most recent publications)"
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/cagnano-varano/dati-sui-pagamenti"
+          ],
+          "editions": [
+            {
+              "period": "2023-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "STAMPA DATI SUI PAGAMENTI 2023 - 4\u00B0 TRIMESTRE",
+                  "published_on": "2024-01-25",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/81/3132668_Stampa_dati_sui_pagamenti_2023_4trim_000033838.pdf",
+                      "name": "3132668_Stampa_dati_sui_pagamenti_2023_4trim_000033838.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "STAMPA DATI SUI PAGAMENTI 2023 - 3\u00B0 TRIM.",
+                  "published_on": "2024-01-25",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/81/3006952_ELENCO_PAGAMENTI_III_TRIM._2023_000033744.pdf",
+                      "name": "3006952_ELENCO_PAGAMENTI_III_TRIM._2023_000033744.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Stampa dati sui pagamenti 2023 - 2\u00B0 trim.",
+                  "published_on": "2023-07-13",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/81/2765361_Stampa_dati_sui_pagamenti_2023_-2%B0_tri._000032881.pdf",
+                      "name": "2765361_Stampa_dati_sui_pagamenti_2023_-2\u00B0_tri._000032881.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/cagnano-varano/indicatore-di-tempestivita-dei-pagamenti"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di ritardo annuale dei pagamenti (Legge n. 145 del 30/12/2018 art. 1 comma 859) Periodo di riferimento: II trimestre 2026",
+                  "published_on": "2026-07-14",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/67/4131509_importo_debito_commerciale_e_indicatore_di_ritardo_pagamenti_II_Trimestre_2026_000039805.pdf",
+                      "name": "4131509_importo_debito_commerciale_e_indicatore_di_ritardo_pagamenti_II_Trimestre_2026_000039805.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI E AMMONTARE DEL DEBITO AL 30.09.2026",
+                  "published_on": "2026-10-15",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/67/4251586_Stampa_ammontare_complessivo_dei_debiti_2026_40957657_000040664.pdf",
+                      "name": "4251586_Stampa_ammontare_complessivo_dei_debiti_2026_40957657_000040664.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TEMPI MEDI DI PAGAMENTI 3\u00B0 TRIMESTRE ANNO 2024",
+                  "published_on": "2025-02-04",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of the listing only (25 most recent publications)"
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/cagnano-varano/atti-di-concessione"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 25,
+          "withheld_formats": [],
+          "note": "first page of the listing only (25 most recent publications)"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/cagnano-varano/dotazione-organica"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ORGANIGRAMMA CON ARTICOLAZIONE DEGLI UFFICI - Aggiornato al 14 agosto 2026",
+                  "published_on": "2026-08-17",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/35/4172943_Organigramma_aggiornato_al_17.08.2026_000040269.pdf",
+                      "name": "4172943_Organigramma_aggiornato_al_17.08.2026_000040269.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Relazione Allegata al Conto Annuale",
+                  "published_on": "2026-08-17",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/35/4172938_relazione_allegata_al_conto_annuale_2025_000040266.pdf",
+                      "name": "4172938_relazione_allegata_al_conto_annuale_2025_000040266.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2005",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto Annuale del Personale",
+                  "published_on": "2026-06-26",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/35/4175226_modello_2005_C_1266_1_RALN_000039718.pdf",
+                      "name": "4175226_modello_2005_C_1266_1_RALN_000039718.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Ricognizione dell\u0027assetto organizzativo e funzionale e dell\u0027assegnazione delle risorse umane del Comune di Cagnano Varano \u2013 Approvazione dell\u0027Organigramma e del Funzionigramma dell\u0027Ente.",
+            "DECRETO NOMINA MESSO C.LE"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/cagnano-varano/tassi-di-assenza"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza del personale distinti per uffici di livello dirigenziale - ANNO 2026",
+                  "published_on": "2026-04-13",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/37/4172929_Tasso_assenza_presenza_-_2026_-_I_trim_000038835.pdf",
+                      "name": "4172929_Tasso_assenza_presenza_-_2026_-_I_trim_000038835.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza del personale distinti per uffici di livello dirigenziale - ANNO 2025",
+                  "published_on": "2026-04-13",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/37/4110073_Tasso_assenza_presenza_-_2025_-_I_trim_000038822.pdf",
+                      "name": "4110073_Tasso_assenza_presenza_-_2025_-_I_trim_000038822.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tasso di presenze/assenze personale non dirigente luglio agosto settembre 2021",
+                  "published_on": "2021-10-14",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/37/1682148_000026746_luglio%20agosto%20settembre.pdf",
+                      "name": "1682148_000026746_luglio agosto settembre.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tasso di presenze/assenze personale non dirigente aprile maggio giugno 2021",
+                  "published_on": "2021-10-14",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/37/1682149_000026745_aprile%20maggio%20giugno.pdf",
+                      "name": "1682149_000026745_aprile maggio giugno.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/cagnano-varano/patrimonio-immobiliare"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/cagnano-varano/atti-di-programmazione-delle-opere-pubbliche"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Adozione dello schema del programma triennale degli acquisti beni e servizi per il periodo 2025/2027 e del programma triennale dei lavori pubblici 2025/2027 e dell\u0060elenco annuale dei lavori per l\u0060anno 2025.",
+                  "published_on": "2025-02-13",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.parsec326.it/repo/docs/B357/84/3471679_d.g._n._8_del_2025_000036323.pdf",
+                      "name": "3471679_d.g._n._8_del_2025_000036323.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/cagnano-varano/pianificazione-e-governo-del-territorio"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/cagnano-varano/informazioni-ambientali"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://trasparenza.parsec326.it/it/web/cagnano-varano/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza",
+            "https://trasparenza.parsec326.it/it/web/cagnano-varano/prevenzione-della-corruzione",
+            "https://trasparenza.parsec326.it/it/web/cagnano-varano/piano-della-performance"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
       "istat_code": "071009",
       "name": "Candela",
       "platform": "siscom",
       "transparency_url": "https://www.comune.candela.fg.it/Menu?IDVoceMenu=237091",
-      "discovered_at": "2026-12-17T07:10:59+00:00",
+      "discovered_at": "2026-12-17T08:52:39+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -4705,7 +5220,7 @@
       "name": "Carapelle",
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/carapelle/amministrazione-trasparente",
-      "discovered_at": "2026-12-17T06:42:26+00:00",
+      "discovered_at": "2026-12-17T08:53:29+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -5290,7 +5805,7 @@
       "name": "Casalvecchio di Puglia",
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/casalvecchiodipuglia/amministrazione-trasparente",
-      "discovered_at": "2026-12-17T06:42:26+00:00",
+      "discovered_at": "2026-12-17T08:53:42+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -6361,7 +6876,7 @@
       "name": "Castelluccio Dei Sauri",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.castellucciodeisauri.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T06:42:26+00:00",
+      "discovered_at": "2026-12-17T08:54:10+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -7299,7 +7814,7 @@
       "name": "Castelnuovo della Daunia",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.castelnuovodelladaunia.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T06:44:05+00:00",
+      "discovered_at": "2026-12-17T08:54:55+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -8367,7 +8882,7 @@
       "name": "Celenza Valfortore",
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/celenza-valfortore/amministrazione-trasparente",
-      "discovered_at": "2026-12-17T06:44:07+00:00",
+      "discovered_at": "2026-12-17T08:55:10+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -8964,7 +9479,7 @@
       "name": "Celle di San Vito",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.celledisanvito.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T06:45:00+00:00",
+      "discovered_at": "2026-12-17T08:56:03+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -9775,7 +10290,7 @@
       "name": "Deliceto",
       "platform": "traspare",
       "transparency_url": "https://comunedeliceto.traspare.com/transparency",
-      "discovered_at": "2026-12-17T07:04:03+00:00",
+      "discovered_at": "2026-12-17T08:56:28+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -10762,7 +11277,7 @@
       "name": "Faeto",
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/faeto/amministrazione-trasparente",
-      "discovered_at": "2026-12-17T06:45:04+00:00",
+      "discovered_at": "2026-12-17T08:57:13+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -11478,7 +11993,7 @@
       "name": "Foggia",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
-      "discovered_at": "2026-12-17T06:58:58+00:00",
+      "discovered_at": "2026-12-17T08:57:41+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -13936,7 +14451,7 @@
       "name": "Manfredonia",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.comune.manfredonia.fg.it/cmsmanfredonia/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
-      "discovered_at": "2026-12-17T06:45:54+00:00",
+      "discovered_at": "2026-12-17T08:58:06+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -16671,7 +17186,7 @@
       "name": "Monte Sant\u0027Angelo",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://montesantangelo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-17T06:45:54+00:00",
+      "discovered_at": "2026-12-17T08:58:12+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -18655,7 +19170,7 @@
       "name": "Motta Montecorvino",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.mottamontecorvino.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T06:47:08+00:00",
+      "discovered_at": "2026-12-17T08:58:19+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -19922,7 +20437,7 @@
       "name": "Orsara di Puglia",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.orsaradipuglia.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T06:47:10+00:00",
+      "discovered_at": "2026-12-17T09:01:31+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -21226,7 +21741,7 @@
       "name": "Pietramontecorvino",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.pietramontecorvino.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T06:49:11+00:00",
+      "discovered_at": "2026-12-17T09:01:39+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -22365,7 +22880,7 @@
       "name": "Stornara",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://stornara.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-17T06:49:17+00:00",
+      "discovered_at": "2026-12-17T09:01:42+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -22520,7 +23035,7 @@
       "name": "Troia",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstroia/portale/trasparenza/trasparenzaamministrativa.aspx",
-      "discovered_at": "2026-12-17T06:50:36+00:00",
+      "discovered_at": "2026-12-17T09:02:18+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -24162,7 +24677,7 @@
       "name": "Vico del Gargano",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvicodelgargano/portale/trasparenza/trasparenzaamministrativa.aspx",
-      "discovered_at": "2026-12-17T06:50:41+00:00",
+      "discovered_at": "2026-12-17T09:03:08+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -25909,7 +26424,7 @@
       "name": "Volturara Appula",
       "platform": "parsec326",
       "transparency_url": "https://www.comune.volturaraappula.fg.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T06:50:58+00:00",
+      "discovered_at": "2026-12-17T09:04:43+00:00",
       "datasets": [
         {
           "dataset": "A01",
@@ -26399,7 +26914,7 @@
       "name": "Ordona",
       "platform": "parsec326",
       "transparency_url": "https://trasparenza.parsec326.it/it/web/ordona/amministrazione-trasparente",
-      "discovered_at": "2026-12-17T06:52:25+00:00",
+      "discovered_at": "2026-12-17T09:05:38+00:00",
       "datasets": [
         {
           "dataset": "A01",
