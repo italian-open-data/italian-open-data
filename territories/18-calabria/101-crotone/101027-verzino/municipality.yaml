@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-17; website from IndicePA (AgID), population from ISTAT.
+istat_code: "101027"
+name: "Verzino"
+province:
+  istat_code: "101"
+  name: "Crotone"
+  code: "KR"
+region:
+  istat_code: "18"
+  name: "Calabria"
+size_class: small
+population: { value: 1506, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.verzino.kr.it/
+transparency_section: https://servizi.comune.verzino.kr.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1233106
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

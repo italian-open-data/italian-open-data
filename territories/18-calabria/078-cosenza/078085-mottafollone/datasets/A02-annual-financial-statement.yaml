@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Mottafollone"
+landing_page: https://comune.mottafollone.cs.it/Menu?IDDettaglio=286987
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/RENDICONTO%202023.pdf
+        declared_format: PDF
+      - url: https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/PARERE%20REVISORE%20RENDICONTO%202023.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/DELIBERA%20RENDICONTO%202022.pdf
+        declared_format: PDF
+      - url: https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/PARERE%20REVISORE%20RENDICONTO%202022.PDF
+        declared_format: PDF
+      - url: https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/RELAZIONE%20RENDICONTO%202022.PDF
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/DELIBERA%20RENDICONTO%202021.pdf
+        declared_format: PDF
+      - url: https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/PARERE%20REVISORE%20RENDICONTO%202021.PDF
+        declared_format: PDF
+      - url: https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/RELAZIONE%20RENDICONTO%202021.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

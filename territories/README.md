@@ -2,10 +2,317 @@
 
 # Territories
 
-Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 16:14 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 19:31 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|
+| [Albi](18-calabria/079-catanzaro/079002-albi/) | Catanzaro | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Amaroni](18-calabria/079-catanzaro/079003-amaroni/) | Catanzaro | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Amato](18-calabria/079-catanzaro/079004-amato/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Andali](18-calabria/079-catanzaro/079005-andali/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Argusto](18-calabria/079-catanzaro/079007-argusto/) | Catanzaro | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Badolato](18-calabria/079-catanzaro/079008-badolato/) | Catanzaro | small | 63.9 | 100 % | 30 % | 40 / 40 |
+| [Belcastro](18-calabria/079-catanzaro/079009-belcastro/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Borgia](18-calabria/079-catanzaro/079011-borgia/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Botricello](18-calabria/079-catanzaro/079012-botricello/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Caraffa di Catanzaro](18-calabria/079-catanzaro/079017-caraffa-di-catanzaro/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Cardinale](18-calabria/079-catanzaro/079018-cardinale/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Carlopoli](18-calabria/079-catanzaro/079020-carlopoli/) | Catanzaro | small | 34.8 | 58.3 % | 40 % | 37 / 37 |
+| [Catanzaro](18-calabria/079-catanzaro/079023-catanzaro/) | Catanzaro | medium | – | – | 0 % | 0 / 0 |
+| [Cenadi](18-calabria/079-catanzaro/079024-cenadi/) | Catanzaro | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Centrache](18-calabria/079-catanzaro/079025-centrache/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Cerva](18-calabria/079-catanzaro/079027-cerva/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Chiaravalle Centrale](18-calabria/079-catanzaro/079029-chiaravalle-centrale/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Cicala](18-calabria/079-catanzaro/079030-cicala/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Conflenti](18-calabria/079-catanzaro/079033-conflenti/) | Catanzaro | small | 31.9 | 45.5 % | 36.7 % | 16 / 16 |
+| [Cortale](18-calabria/079-catanzaro/079034-cortale/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Cropani](18-calabria/079-catanzaro/079036-cropani/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Curinga](18-calabria/079-catanzaro/079039-curinga/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Davoli](18-calabria/079-catanzaro/079042-davoli/) | Catanzaro | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Decollatura](18-calabria/079-catanzaro/079043-decollatura/) | Catanzaro | small | 44.5 | 81.8 % | 36.7 % | 39 / 39 |
+| [Falerna](18-calabria/079-catanzaro/079047-falerna/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Feroleto Antico](18-calabria/079-catanzaro/079048-feroleto-antico/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Fossato Serralta](18-calabria/079-catanzaro/079052-fossato-serralta/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Gagliato](18-calabria/079-catanzaro/079055-gagliato/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Gasperina](18-calabria/079-catanzaro/079056-gasperina/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Gimigliano](18-calabria/079-catanzaro/079058-gimigliano/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Girifalco](18-calabria/079-catanzaro/079059-girifalco/) | Catanzaro | small | 59.5 | 100 % | 36.7 % | 39 / 39 |
+| [Gizzeria](18-calabria/079-catanzaro/079060-gizzeria/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Guardavalle](18-calabria/079-catanzaro/079061-guardavalle/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Isca sullo Ionio](18-calabria/079-catanzaro/079063-isca-sullo-ionio/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Jacurso](18-calabria/079-catanzaro/079065-jacurso/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Lamezia Terme](18-calabria/079-catanzaro/079160-lamezia-terme/) | Catanzaro | medium | 15.5 | 25 % | 26.7 % | 2 / 2 |
+| [Magisano](18-calabria/079-catanzaro/079068-magisano/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Maida](18-calabria/079-catanzaro/079069-maida/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Marcedusa](18-calabria/079-catanzaro/079071-marcedusa/) | Catanzaro | small | 19.5 | 27.3 % | 36.7 % | 11 / 11 |
+| [Marcellinara](18-calabria/079-catanzaro/079072-marcellinara/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Martirano](18-calabria/079-catanzaro/079073-martirano/) | Catanzaro | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Martirano Lombardo](18-calabria/079-catanzaro/079074-martirano-lombardo/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Miglierina](18-calabria/079-catanzaro/079077-miglierina/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Montauro](18-calabria/079-catanzaro/079080-montauro/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Montepaone](18-calabria/079-catanzaro/079081-montepaone/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Motta Santa Lucia](18-calabria/079-catanzaro/079083-motta-santa-lucia/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Nocera Terinese](18-calabria/079-catanzaro/079087-nocera-terinese/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Olivadi](18-calabria/079-catanzaro/079088-olivadi/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Palermiti](18-calabria/079-catanzaro/079089-palermiti/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pentone](18-calabria/079-catanzaro/079092-pentone/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Petrizzi](18-calabria/079-catanzaro/079094-petrizzi/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Petrona](18-calabria/079-catanzaro/079095-petrona/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pianopoli](18-calabria/079-catanzaro/079096-pianopoli/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Platania](18-calabria/079-catanzaro/079099-platania/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [San Floro](18-calabria/079-catanzaro/079108-san-floro/) | Catanzaro | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Mango D'Aquino](18-calabria/079-catanzaro/079110-san-mango-d-aquino/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [San Pietro Apostolo](18-calabria/079-catanzaro/079115-san-pietro-apostolo/) | Catanzaro | small | 49.2 | 81.8 % | 36.7 % | 29 / 29 |
+| [San Pietro a Maida](18-calabria/079-catanzaro/079114-san-pietro-a-maida/) | Catanzaro | small | 35 | 58.3 % | 40 % | 29 / 29 |
+| [San Sostene](18-calabria/079-catanzaro/079116-san-sostene/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [San Vito sullo Ionio](18-calabria/079-catanzaro/079122-san-vito-sullo-ionio/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant'Andrea Apostolo dello Jonio](18-calabria/079-catanzaro/079118-sant-andrea-apostolo-dello-jonio/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Santa Caterina dello Ionio](18-calabria/079-catanzaro/079117-santa-caterina-dello-ionio/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Satriano](18-calabria/079-catanzaro/079123-satriano/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Sellia](18-calabria/079-catanzaro/079126-sellia/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Sellia Marina](18-calabria/079-catanzaro/079127-sellia-marina/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Serrastretta](18-calabria/079-catanzaro/079129-serrastretta/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Sersale](18-calabria/079-catanzaro/079130-sersale/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Settingiano](18-calabria/079-catanzaro/079131-settingiano/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Simeri Crichi](18-calabria/079-catanzaro/079133-simeri-crichi/) | Catanzaro | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Sorbo San Basile](18-calabria/079-catanzaro/079134-sorbo-san-basile/) | Catanzaro | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Soverato](18-calabria/079-catanzaro/079137-soverato/) | Catanzaro | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Soveria Mannelli](18-calabria/079-catanzaro/079138-soveria-mannelli/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Soveria Simeri](18-calabria/079-catanzaro/079139-soveria-simeri/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Squillace](18-calabria/079-catanzaro/079142-squillace/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Staletti'](18-calabria/079-catanzaro/079143-staletti/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Taverna](18-calabria/079-catanzaro/079146-taverna/) | Catanzaro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Tiriolo](18-calabria/079-catanzaro/079147-tiriolo/) | Catanzaro | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Torre di Ruggiero](18-calabria/079-catanzaro/079148-torre-di-ruggiero/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Vallefiorita](18-calabria/079-catanzaro/079151-vallefiorita/) | Catanzaro | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Zagarise](18-calabria/079-catanzaro/079157-zagarise/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
+| [Acquaformosa](18-calabria/078-cosenza/078001-acquaformosa/) | Cosenza | small | 0 | 0 % | 36.7 % | 0 / 9 |
+| [Acquappesa](18-calabria/078-cosenza/078002-acquappesa/) | Cosenza | small | 21.1 | 45.5 % | 36.7 % | 38 / 38 |
+| [Acri](18-calabria/078-cosenza/078003-acri/) | Cosenza | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Aiello Calabro](18-calabria/078-cosenza/078004-aiello-calabro/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Aieta](18-calabria/078-cosenza/078005-aieta/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Albidona](18-calabria/078-cosenza/078006-albidona/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Alessandria del Carretto](18-calabria/078-cosenza/078007-alessandria-del-carretto/) | Cosenza | small | 0 | 0 % | 26.7 % | 0 / 16 |
+| [Altilia](18-calabria/078-cosenza/078008-altilia/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Altomonte](18-calabria/078-cosenza/078009-altomonte/) | Cosenza | small | 0 | 0 % | 30 % | 0 / 23 |
+| [Amantea](18-calabria/078-cosenza/078010-amantea/) | Cosenza | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Amendolara](18-calabria/078-cosenza/078011-amendolara/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Aprigliano](18-calabria/078-cosenza/078012-aprigliano/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Belmonte Calabro](18-calabria/078-cosenza/078013-belmonte-calabro/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Belsito](18-calabria/078-cosenza/078014-belsito/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Belvedere Marittimo](18-calabria/078-cosenza/078015-belvedere-marittimo/) | Cosenza | small | 50.7 | 90 % | 33.3 % | 41 / 42 |
+| [Bianchi](18-calabria/078-cosenza/078016-bianchi/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Bisignano](18-calabria/078-cosenza/078017-bisignano/) | Cosenza | small | 45.6 | 75 % | 40 % | 35 / 35 |
+| [Bocchigliero](18-calabria/078-cosenza/078018-bocchigliero/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Bonifati](18-calabria/078-cosenza/078019-bonifati/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Buonvicino](18-calabria/078-cosenza/078020-buonvicino/) | Cosenza | small | 61.9 | 100 % | 40 % | 54 / 54 |
+| [Calopezzati](18-calabria/078-cosenza/078021-calopezzati/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Caloveto](18-calabria/078-cosenza/078022-caloveto/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Campana](18-calabria/078-cosenza/078023-campana/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Canna](18-calabria/078-cosenza/078024-canna/) | Cosenza | small | 31 | 54.5 % | 36.7 % | 25 / 25 |
+| [Cariati](18-calabria/078-cosenza/078025-cariati/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Carolei](18-calabria/078-cosenza/078026-carolei/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Carpanzano](18-calabria/078-cosenza/078027-carpanzano/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Casali del Manco](18-calabria/078-cosenza/078156-casali-del-manco/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Cassano Allo Ionio](18-calabria/078-cosenza/078029-cassano-allo-ionio/) | Cosenza | medium | 62.6 | 100 % | 40 % | 64 / 64 |
+| [Castiglione Cosentino](18-calabria/078-cosenza/078030-castiglione-cosentino/) | Cosenza | small | 60.2 | 100 % | 33.3 % | 52 / 52 |
+| [Castrolibero](18-calabria/078-cosenza/078031-castrolibero/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castroregio](18-calabria/078-cosenza/078032-castroregio/) | Cosenza | small | 0 | 0 % | 33.3 % | 0 / 12 |
+| [Castrovillari](18-calabria/078-cosenza/078033-castrovillari/) | Cosenza | medium | – | – | 0 % | 0 / 0 |
+| [Celico](18-calabria/078-cosenza/078034-celico/) | Cosenza | small | 59.9 | 100 % | 36.7 % | 48 / 48 |
+| [Cellara](18-calabria/078-cosenza/078035-cellara/) | Cosenza | small | 19.2 | 45.5 % | 36.7 % | 13 / 13 |
+| [Cerchiara di Calabria](18-calabria/078-cosenza/078036-cerchiara-di-calabria/) | Cosenza | small | 0 | 0 % | 36.7 % | 0 / 24 |
+| [Cerisano](18-calabria/078-cosenza/078037-cerisano/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Cervicati](18-calabria/078-cosenza/078038-cervicati/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Cerzeto](18-calabria/078-cosenza/078039-cerzeto/) | Cosenza | small | 60.4 | 100 % | 40 % | 49 / 49 |
+| [Cetraro](18-calabria/078-cosenza/078040-cetraro/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Civita](18-calabria/078-cosenza/078041-civita/) | Cosenza | small | 0 | 0 % | 26.7 % | 0 / 12 |
+| [Cleto](18-calabria/078-cosenza/078042-cleto/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Colosimi](18-calabria/078-cosenza/078043-colosimi/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Corigliano-Rossano](18-calabria/078-cosenza/078157-corigliano-rossano/) | Cosenza | medium | – | – | 0 % | 0 / 0 |
+| [Cosenza](18-calabria/078-cosenza/078045-cosenza/) | Cosenza | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Cropalati](18-calabria/078-cosenza/078046-cropalati/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Crosia](18-calabria/078-cosenza/078047-crosia/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Diamante](18-calabria/078-cosenza/078048-diamante/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Dipignano](18-calabria/078-cosenza/078049-dipignano/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Domanico](18-calabria/078-cosenza/078050-domanico/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Fagnano Castello](18-calabria/078-cosenza/078051-fagnano-castello/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Falconara Albanese](18-calabria/078-cosenza/078052-falconara-albanese/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Figline Vegliaturo](18-calabria/078-cosenza/078053-figline-vegliaturo/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Firmo](18-calabria/078-cosenza/078054-firmo/) | Cosenza | small | 44.2 | 72.7 % | 36.7 % | 51 / 51 |
+| [Fiumefreddo Bruzio](18-calabria/078-cosenza/078055-fiumefreddo-bruzio/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Francavilla Marittima](18-calabria/078-cosenza/078056-francavilla-marittima/) | Cosenza | small | 0 | 0 % | 23.3 % | 0 / 12 |
+| [Frascineto](18-calabria/078-cosenza/078057-frascineto/) | Cosenza | small | 0 | 0 % | 30 % | 0 / 21 |
+| [Fuscaldo](18-calabria/078-cosenza/078058-fuscaldo/) | Cosenza | small | 60.9 | 100 % | 33.3 % | 37 / 37 |
+| [Grimaldi](18-calabria/078-cosenza/078059-grimaldi/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Grisolia](18-calabria/078-cosenza/078060-grisolia/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Guardia Piemontese](18-calabria/078-cosenza/078061-guardia-piemontese/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Lago](18-calabria/078-cosenza/078062-lago/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Laino Borgo](18-calabria/078-cosenza/078063-laino-borgo/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Laino Castello](18-calabria/078-cosenza/078064-laino-castello/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Lappano](18-calabria/078-cosenza/078065-lappano/) | Cosenza | small | 40 | 66.7 % | 30 % | 18 / 18 |
+| [Lattarico](18-calabria/078-cosenza/078066-lattarico/) | Cosenza | small | 35.8 | 63.6 % | 36.7 % | 27 / 27 |
+| [Longobardi](18-calabria/078-cosenza/078067-longobardi/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Longobucco](18-calabria/078-cosenza/078068-longobucco/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Lungro](18-calabria/078-cosenza/078069-lungro/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Luzzi](18-calabria/078-cosenza/078070-luzzi/) | Cosenza | small | 40 | 72.7 % | 36.7 % | 46 / 48 |
+| [Maiera'](18-calabria/078-cosenza/078071-maiera/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Malito](18-calabria/078-cosenza/078072-malito/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Malvito](18-calabria/078-cosenza/078073-malvito/) | Cosenza | small | 42.6 | 66.7 % | 40 % | 35 / 35 |
+| [Mandatoriccio](18-calabria/078-cosenza/078074-mandatoriccio/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Mangone](18-calabria/078-cosenza/078075-mangone/) | Cosenza | small | 23.3 | 50 % | 40 % | 30 / 30 |
+| [Marano Marchesato](18-calabria/078-cosenza/078076-marano-marchesato/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Marano Principato](18-calabria/078-cosenza/078077-marano-principato/) | Cosenza | small | 64.5 | 100 % | 33.3 % | 39 / 39 |
+| [Marzi](18-calabria/078-cosenza/078078-marzi/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Mendicino](18-calabria/078-cosenza/078079-mendicino/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Mongrassano](18-calabria/078-cosenza/078080-mongrassano/) | Cosenza | small | 56.8 | 83.3 % | 40 % | 43 / 43 |
+| [Montalto Uffugo](18-calabria/078-cosenza/078081-montalto-uffugo/) | Cosenza | medium | 58.8 | 100 % | 33.3 % | 41 / 41 |
+| [Montegiordano](18-calabria/078-cosenza/078082-montegiordano/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Morano Calabro](18-calabria/078-cosenza/078083-morano-calabro/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Mormanno](18-calabria/078-cosenza/078084-mormanno/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Mottafollone](18-calabria/078-cosenza/078085-mottafollone/) | Cosenza | small | 0 | 0 % | 33.3 % | 0 / 54 |
+| [Nocara](18-calabria/078-cosenza/078086-nocara/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Oriolo](18-calabria/078-cosenza/078087-oriolo/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Orsomarso](18-calabria/078-cosenza/078088-orsomarso/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Paludi](18-calabria/078-cosenza/078089-paludi/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Panettieri](18-calabria/078-cosenza/078090-panettieri/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Paola](18-calabria/078-cosenza/078091-paola/) | Cosenza | medium | – | – | 0 % | 0 / 0 |
+| [Papasidero](18-calabria/078-cosenza/078092-papasidero/) | Cosenza | small | 57.1 | 100 % | 36.7 % | 45 / 45 |
+| [Parenti](18-calabria/078-cosenza/078093-parenti/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Paterno Calabro](18-calabria/078-cosenza/078094-paterno-calabro/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pedivigliano](18-calabria/078-cosenza/078096-pedivigliano/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Piane Crati](18-calabria/078-cosenza/078097-piane-crati/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pietrafitta](18-calabria/078-cosenza/078098-pietrafitta/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Pietrapaola](18-calabria/078-cosenza/078099-pietrapaola/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Plataci](18-calabria/078-cosenza/078100-plataci/) | Cosenza | small | 0 | 0 % | 33.3 % | 0 / 18 |
+| [Praia a Mare](18-calabria/078-cosenza/078101-praia-a-mare/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Rende](18-calabria/078-cosenza/078102-rende/) | Cosenza | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Rocca Imperiale](18-calabria/078-cosenza/078103-rocca-imperiale/) | Cosenza | small | 9.2 | 16.7 % | 20 % | 1 / 2 |
+| [Roggiano Gravina](18-calabria/078-cosenza/078104-roggiano-gravina/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Rogliano](18-calabria/078-cosenza/078105-rogliano/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Rose](18-calabria/078-cosenza/078106-rose/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Roseto Capo Spulico](18-calabria/078-cosenza/078107-roseto-capo-spulico/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Rota Greca](18-calabria/078-cosenza/078109-rota-greca/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Rovito](18-calabria/078-cosenza/078110-rovito/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Basile](18-calabria/078-cosenza/078111-san-basile/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Benedetto Ullano](18-calabria/078-cosenza/078112-san-benedetto-ullano/) | Cosenza | small | 62.1 | 81.8 % | 36.7 % | 38 / 38 |
+| [San Cosmo Albanese](18-calabria/078-cosenza/078113-san-cosmo-albanese/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [San Demetrio Corone](18-calabria/078-cosenza/078114-san-demetrio-corone/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Donato di Ninea](18-calabria/078-cosenza/078115-san-donato-di-ninea/) | Cosenza | small | 0 | 0 % | 30 % | 0 / 36 |
+| [San Fili](18-calabria/078-cosenza/078116-san-fili/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Giorgio Albanese](18-calabria/078-cosenza/078118-san-giorgio-albanese/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [San Giovanni In Fiore](18-calabria/078-cosenza/078119-san-giovanni-in-fiore/) | Cosenza | medium | – | – | 0 % | 0 / 0 |
+| [San Lorenzo Bellizzi](18-calabria/078-cosenza/078120-san-lorenzo-bellizzi/) | Cosenza | small | 0 | 0 % | 26.7 % | 0 / 15 |
+| [San Lorenzo del Vallo](18-calabria/078-cosenza/078121-san-lorenzo-del-vallo/) | Cosenza | small | 0 | 0 % | 26.7 % | 0 / 37 |
+| [San Lucido](18-calabria/078-cosenza/078122-san-lucido/) | Cosenza | small | 47.6 | 81.8 % | 36.7 % | 43 / 43 |
+| [San Marco Argentano](18-calabria/078-cosenza/078123-san-marco-argentano/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Martino di Finita](18-calabria/078-cosenza/078124-san-martino-di-finita/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [San Nicola Arcella](18-calabria/078-cosenza/078125-san-nicola-arcella/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [San Pietro in Amantea](18-calabria/078-cosenza/078126-san-pietro-in-amantea/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [San Pietro in Guarano](18-calabria/078-cosenza/078127-san-pietro-in-guarano/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [San Sosti](18-calabria/078-cosenza/078128-san-sosti/) | Cosenza | small | 2 | 8.3 % | 40 % | 1 / 1 |
+| [San Vincenzo La Costa](18-calabria/078-cosenza/078135-san-vincenzo-la-costa/) | Cosenza | small | 26.5 | 50 % | 33.3 % | 25 / 25 |
+| [Sangineto](18-calabria/078-cosenza/078117-sangineto/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Sant'Agata di Esaro](18-calabria/078-cosenza/078131-sant-agata-di-esaro/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Santa Caterina Albanese](18-calabria/078-cosenza/078129-santa-caterina-albanese/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Santa Domenica di Talao](18-calabria/078-cosenza/078130-santa-domenica-di-talao/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Santa Maria del Cedro](18-calabria/078-cosenza/078132-santa-maria-del-cedro/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Santa Sofia D'Epiro](18-calabria/078-cosenza/078133-santa-sofia-d-epiro/) | Cosenza | small | 43.9 | 75 % | 40 % | 41 / 41 |
+| [Santo Stefano di Rogliano](18-calabria/078-cosenza/078134-santo-stefano-di-rogliano/) | Cosenza | small | 58.7 | 100 % | 40 % | 46 / 46 |
+| [Saracena](18-calabria/078-cosenza/078136-saracena/) | Cosenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Scala Coeli](18-calabria/078-cosenza/078137-scala-coeli/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Scalea](18-calabria/078-cosenza/078138-scalea/) | Cosenza | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Scigliano](18-calabria/078-cosenza/078139-scigliano/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Serra D'Aiello](18-calabria/078-cosenza/078140-serra-d-aiello/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Spezzano Albanese](18-calabria/078-cosenza/078142-spezzano-albanese/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Spezzano della Sila](18-calabria/078-cosenza/078143-spezzano-della-sila/) | Cosenza | small | 17.1 | 36.4 % | 36.7 % | 18 / 18 |
+| [Tarsia](18-calabria/078-cosenza/078145-tarsia/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Terranova Da Sibari](18-calabria/078-cosenza/078146-terranova-da-sibari/) | Cosenza | small | 0 | 0 % | 30 % | 0 / 31 |
+| [Terravecchia](18-calabria/078-cosenza/078147-terravecchia/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Torano Castello](18-calabria/078-cosenza/078148-torano-castello/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Tortora](18-calabria/078-cosenza/078149-tortora/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Trebisacce](18-calabria/078-cosenza/078150-trebisacce/) | Cosenza | small | 0 | 0 % | 26.7 % | 0 / 27 |
+| [Vaccarizzo Albanese](18-calabria/078-cosenza/078152-vaccarizzo-albanese/) | Cosenza | small | – | – | 0 % | 0 / 0 |
+| [Verbicaro](18-calabria/078-cosenza/078153-verbicaro/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Villapiana](18-calabria/078-cosenza/078154-villapiana/) | Cosenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Zumpano](18-calabria/078-cosenza/078155-zumpano/) | Cosenza | small | 43 | 55.6 % | 30 % | 17 / 17 |
+| [Belvedere di Spinello](18-calabria/101-crotone/101001-belvedere-di-spinello/) | Crotone | small | – | – | 0 % | 0 / 0 |
+| [Caccuri](18-calabria/101-crotone/101002-caccuri/) | Crotone | small | – | – | 0 % | 0 / 0 |
+| [Carfizzi](18-calabria/101-crotone/101003-carfizzi/) | Crotone | small | – | – | 0 % | 0 / 0 |
+| [Casabona](18-calabria/101-crotone/101004-casabona/) | Crotone | small | – | – | 0 % | 0 / 0 |
+| [Castelsilano](18-calabria/101-crotone/101005-castelsilano/) | Crotone | small | – | – | 0 % | 0 / 0 |
+| [Cerenzia](18-calabria/101-crotone/101006-cerenzia/) | Crotone | small | – | – | 0 % | 0 / 0 |
+| [Ciro'](18-calabria/101-crotone/101007-ciro/) | Crotone | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Ciro' Marina](18-calabria/101-crotone/101008-ciro-marina/) | Crotone | medium | – | – | 0 % | 0 / 0 |
+| [Cotronei](18-calabria/101-crotone/101009-cotronei/) | Crotone | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Crotone](18-calabria/101-crotone/101010-crotone/) | Crotone | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Crucoli](18-calabria/101-crotone/101011-crucoli/) | Crotone | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Cutro](18-calabria/101-crotone/101012-cutro/) | Crotone | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Isola di Capo Rizzuto](18-calabria/101-crotone/101013-isola-di-capo-rizzuto/) | Crotone | medium | – | – | 0 % | 0 / 0 |
+| [Melissa](18-calabria/101-crotone/101014-melissa/) | Crotone | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Mesoraca](18-calabria/101-crotone/101015-mesoraca/) | Crotone | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pallagorio](18-calabria/101-crotone/101016-pallagorio/) | Crotone | small | – | – | 0 % | 0 / 0 |
+| [Petilia Policastro](18-calabria/101-crotone/101017-petilia-policastro/) | Crotone | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Rocca di Neto](18-calabria/101-crotone/101019-rocca-di-neto/) | Crotone | small | – | – | 0 % | 0 / 0 |
+| [Roccabernarda](18-calabria/101-crotone/101018-roccabernarda/) | Crotone | small | 0 | 0 % | 70 % | 0 / 0 |
+| [SAN NICOLA DELL'ALTO](18-calabria/101-crotone/101021-san-nicola-dell-alto/) | Crotone | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Mauro Marchesato](18-calabria/101-crotone/101020-san-mauro-marchesato/) | Crotone | small | – | – | 0 % | 0 / 0 |
+| [Santa Severina](18-calabria/101-crotone/101022-santa-severina/) | Crotone | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Savelli](18-calabria/101-crotone/101023-savelli/) | Crotone | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Scandale](18-calabria/101-crotone/101024-scandale/) | Crotone | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Strongoli](18-calabria/101-crotone/101025-strongoli/) | Crotone | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Umbriatico](18-calabria/101-crotone/101026-umbriatico/) | Crotone | small | – | – | 0 % | 0 / 0 |
+| [Verzino](18-calabria/101-crotone/101027-verzino/) | Crotone | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Acquaro](18-calabria/102-vibo-valentia/102001-acquaro/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Arena](18-calabria/102-vibo-valentia/102002-arena/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Briatico](18-calabria/102-vibo-valentia/102003-briatico/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Brognaturo](18-calabria/102-vibo-valentia/102004-brognaturo/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Capistrano](18-calabria/102-vibo-valentia/102005-capistrano/) | Vibo Valentia | small | – | – | 0 % | 0 / 0 |
+| [Cessaniti](18-calabria/102-vibo-valentia/102006-cessaniti/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Dasa'](18-calabria/102-vibo-valentia/102007-dasa/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Dinami](18-calabria/102-vibo-valentia/102008-dinami/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Drapia](18-calabria/102-vibo-valentia/102009-drapia/) | Vibo Valentia | small | – | – | 0 % | 0 / 0 |
+| [Fabrizia](18-calabria/102-vibo-valentia/102010-fabrizia/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Filadelfia](18-calabria/102-vibo-valentia/102011-filadelfia/) | Vibo Valentia | small | – | – | 0 % | 0 / 0 |
+| [Filandari](18-calabria/102-vibo-valentia/102012-filandari/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Filogaso](18-calabria/102-vibo-valentia/102013-filogaso/) | Vibo Valentia | small | – | – | 0 % | 0 / 0 |
+| [Francavilla Angitola](18-calabria/102-vibo-valentia/102014-francavilla-angitola/) | Vibo Valentia | small | – | – | 0 % | 0 / 0 |
+| [Francica](18-calabria/102-vibo-valentia/102015-francica/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Gerocarne](18-calabria/102-vibo-valentia/102016-gerocarne/) | Vibo Valentia | small | – | – | 0 % | 0 / 0 |
+| [Jonadi](18-calabria/102-vibo-valentia/102017-jonadi/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Joppolo](18-calabria/102-vibo-valentia/102018-joppolo/) | Vibo Valentia | small | – | – | 0 % | 0 / 0 |
+| [Limbadi](18-calabria/102-vibo-valentia/102019-limbadi/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Maierato](18-calabria/102-vibo-valentia/102020-maierato/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Mileto](18-calabria/102-vibo-valentia/102021-mileto/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Mongiana](18-calabria/102-vibo-valentia/102022-mongiana/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Monterosso Calabro](18-calabria/102-vibo-valentia/102023-monterosso-calabro/) | Vibo Valentia | small | – | – | 0 % | 0 / 0 |
+| [Nardodipace](18-calabria/102-vibo-valentia/102024-nardodipace/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Nicotera](18-calabria/102-vibo-valentia/102025-nicotera/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Parghelia](18-calabria/102-vibo-valentia/102026-parghelia/) | Vibo Valentia | small | – | – | 0 % | 0 / 0 |
+| [Pizzo](18-calabria/102-vibo-valentia/102027-pizzo/) | Vibo Valentia | small | – | – | 0 % | 0 / 0 |
+| [Pizzoni](18-calabria/102-vibo-valentia/102028-pizzoni/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Polia](18-calabria/102-vibo-valentia/102029-polia/) | Vibo Valentia | small | – | – | 0 % | 0 / 0 |
+| [Ricadi](18-calabria/102-vibo-valentia/102030-ricadi/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Rombiolo](18-calabria/102-vibo-valentia/102031-rombiolo/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Calogero](18-calabria/102-vibo-valentia/102032-san-calogero/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Costantino Calabro](18-calabria/102-vibo-valentia/102033-san-costantino-calabro/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Gregorio D'Ippona](18-calabria/102-vibo-valentia/102034-san-gregorio-d-ippona/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Nicola Da Crissa](18-calabria/102-vibo-valentia/102035-san-nicola-da-crissa/) | Vibo Valentia | small | – | – | 0 % | 0 / 0 |
+| [Sant'Onofrio](18-calabria/102-vibo-valentia/102036-sant-onofrio/) | Vibo Valentia | small | – | – | 0 % | 0 / 0 |
+| [Serra San Bruno](18-calabria/102-vibo-valentia/102037-serra-san-bruno/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Simbario](18-calabria/102-vibo-valentia/102038-simbario/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sorianello](18-calabria/102-vibo-valentia/102039-sorianello/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Soriano Calabro](18-calabria/102-vibo-valentia/102040-soriano-calabro/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Spadola](18-calabria/102-vibo-valentia/102041-spadola/) | Vibo Valentia | small | – | – | 0 % | 0 / 0 |
+| [Spilinga](18-calabria/102-vibo-valentia/102042-spilinga/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Stefanaconi](18-calabria/102-vibo-valentia/102043-stefanaconi/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Tropea](18-calabria/102-vibo-valentia/102044-tropea/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Vallelonga](18-calabria/102-vibo-valentia/102045-vallelonga/) | Vibo Valentia | small | – | – | 0 % | 0 / 0 |
+| [Vazzano](18-calabria/102-vibo-valentia/102046-vazzano/) | Vibo Valentia | small | – | – | 0 % | 0 / 0 |
+| [Vibo Valentia](18-calabria/102-vibo-valentia/102047-vibo-valentia/) | Vibo Valentia | medium | – | – | 0 % | 0 / 0 |
+| [Zaccanopoli](18-calabria/102-vibo-valentia/102048-zaccanopoli/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Zambrone](18-calabria/102-vibo-valentia/102049-zambrone/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Zungri](18-calabria/102-vibo-valentia/102050-zungri/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Acquaviva delle Fonti](16-puglia/072-bari/072001-acquaviva-delle-fonti/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Adelfia](16-puglia/072-bari/072002-adelfia/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Alberobello](16-puglia/072-bari/072003-alberobello/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
@@ -262,5 +569,396 @@ Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 16:14 UTC �
 | [Statte](16-puglia/073-taranto/073029-statte/) | Taranto | medium | 0 | 0 % | 40 % | 0 / 0 |
 | [Taranto](16-puglia/073-taranto/073027-taranto/) | Taranto | large | 64.6 | 100 % | 40 % | 57 / 57 |
 | [Torricella](16-puglia/073-taranto/073028-torricella/) | Taranto | small | – | – | 0 % | 0 / 0 |
+| [Agrigento](19-sicilia/084-agrigento/084001-agrigento/) | Agrigento | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Alessandria della Rocca](19-sicilia/084-agrigento/084002-alessandria-della-rocca/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Aragona](19-sicilia/084-agrigento/084003-aragona/) | Agrigento | small | – | – | 0 % | 0 / 0 |
+| [Bivona](19-sicilia/084-agrigento/084004-bivona/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Burgio](19-sicilia/084-agrigento/084005-burgio/) | Agrigento | small | 43 | 66.7 % | 40 % | 34 / 34 |
+| [Calamonaci](19-sicilia/084-agrigento/084006-calamonaci/) | Agrigento | small | 47.8 | 91.7 % | 40 % | 46 / 46 |
+| [Caltabellotta](19-sicilia/084-agrigento/084007-caltabellotta/) | Agrigento | small | – | – | 0 % | 0 / 0 |
+| [Camastra](19-sicilia/084-agrigento/084008-camastra/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cammarata](19-sicilia/084-agrigento/084009-cammarata/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Campobello di Licata](19-sicilia/084-agrigento/084010-campobello-di-licata/) | Agrigento | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Canicatti'](19-sicilia/084-agrigento/084011-canicatti/) | Agrigento | medium | – | – | 0 % | 0 / 0 |
+| [Casteltermini](19-sicilia/084-agrigento/084012-casteltermini/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castrofilippo](19-sicilia/084-agrigento/084013-castrofilippo/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cattolica Eraclea](19-sicilia/084-agrigento/084014-cattolica-eraclea/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cianciana](19-sicilia/084-agrigento/084015-cianciana/) | Agrigento | small | – | – | 0 % | 0 / 0 |
+| [Comitini](19-sicilia/084-agrigento/084016-comitini/) | Agrigento | small | – | – | 0 % | 0 / 0 |
+| [Favara](19-sicilia/084-agrigento/084017-favara/) | Agrigento | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Grotte](19-sicilia/084-agrigento/084018-grotte/) | Agrigento | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Joppolo Giancaxio](19-sicilia/084-agrigento/084019-joppolo-giancaxio/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Lampedusa e Linosa](19-sicilia/084-agrigento/084020-lampedusa-e-linosa/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Licata](19-sicilia/084-agrigento/084021-licata/) | Agrigento | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Lucca Sicula](19-sicilia/084-agrigento/084022-lucca-sicula/) | Agrigento | small | – | – | 0 % | 0 / 0 |
+| [Menfi](19-sicilia/084-agrigento/084023-menfi/) | Agrigento | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Montallegro](19-sicilia/084-agrigento/084024-montallegro/) | Agrigento | small | – | – | 0 % | 0 / 0 |
+| [Montevago](19-sicilia/084-agrigento/084025-montevago/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Naro](19-sicilia/084-agrigento/084026-naro/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Palma di Montechiaro](19-sicilia/084-agrigento/084027-palma-di-montechiaro/) | Agrigento | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Porto Empedocle](19-sicilia/084-agrigento/084028-porto-empedocle/) | Agrigento | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Racalmuto](19-sicilia/084-agrigento/084029-racalmuto/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Raffadali](19-sicilia/084-agrigento/084030-raffadali/) | Agrigento | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Ravanusa](19-sicilia/084-agrigento/084031-ravanusa/) | Agrigento | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Realmonte](19-sicilia/084-agrigento/084032-realmonte/) | Agrigento | small | – | – | 0 % | 0 / 0 |
+| [Ribera](19-sicilia/084-agrigento/084033-ribera/) | Agrigento | medium | – | – | 0 % | 0 / 0 |
+| [Sambuca di Sicilia](19-sicilia/084-agrigento/084034-sambuca-di-sicilia/) | Agrigento | small | – | – | 0 % | 0 / 0 |
+| [San Biagio Platani](19-sicilia/084-agrigento/084035-san-biagio-platani/) | Agrigento | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Giovanni Gemini](19-sicilia/084-agrigento/084036-san-giovanni-gemini/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant'Angelo Muxaro](19-sicilia/084-agrigento/084039-sant-angelo-muxaro/) | Agrigento | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Santa Elisabetta](19-sicilia/084-agrigento/084037-santa-elisabetta/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Santa Margherita di Belice](19-sicilia/084-agrigento/084038-santa-margherita-di-belice/) | Agrigento | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Santo Stefano Quisquina](19-sicilia/084-agrigento/084040-santo-stefano-quisquina/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sciacca](19-sicilia/084-agrigento/084041-sciacca/) | Agrigento | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Siculiana](19-sicilia/084-agrigento/084042-siculiana/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Villafranca Sicula](19-sicilia/084-agrigento/084043-villafranca-sicula/) | Agrigento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Acquaviva Platani](19-sicilia/085-caltanissetta/085001-acquaviva-platani/) | Caltanissetta | small | – | – | 0 % | 0 / 0 |
+| [Bompensiere](19-sicilia/085-caltanissetta/085002-bompensiere/) | Caltanissetta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Butera](19-sicilia/085-caltanissetta/085003-butera/) | Caltanissetta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Caltanissetta](19-sicilia/085-caltanissetta/085004-caltanissetta/) | Caltanissetta | medium | – | – | 0 % | 0 / 0 |
+| [Campofranco](19-sicilia/085-caltanissetta/085005-campofranco/) | Caltanissetta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Delia](19-sicilia/085-caltanissetta/085006-delia/) | Caltanissetta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Gela](19-sicilia/085-caltanissetta/085007-gela/) | Caltanissetta | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Marianopoli](19-sicilia/085-caltanissetta/085008-marianopoli/) | Caltanissetta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Mazzarino](19-sicilia/085-caltanissetta/085009-mazzarino/) | Caltanissetta | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Milena](19-sicilia/085-caltanissetta/085010-milena/) | Caltanissetta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Montedoro](19-sicilia/085-caltanissetta/085011-montedoro/) | Caltanissetta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Mussomeli](19-sicilia/085-caltanissetta/085012-mussomeli/) | Caltanissetta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Niscemi](19-sicilia/085-caltanissetta/085013-niscemi/) | Caltanissetta | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Resuttano](19-sicilia/085-caltanissetta/085014-resuttano/) | Caltanissetta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Riesi](19-sicilia/085-caltanissetta/085015-riesi/) | Caltanissetta | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [San Cataldo](19-sicilia/085-caltanissetta/085016-san-cataldo/) | Caltanissetta | medium | – | – | 0 % | 0 / 0 |
+| [Santa Caterina Villarmosa](19-sicilia/085-caltanissetta/085017-santa-caterina-villarmosa/) | Caltanissetta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Serradifalco](19-sicilia/085-caltanissetta/085018-serradifalco/) | Caltanissetta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Sommatino](19-sicilia/085-caltanissetta/085019-sommatino/) | Caltanissetta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sutera](19-sicilia/085-caltanissetta/085020-sutera/) | Caltanissetta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Vallelunga Pratameno](19-sicilia/085-caltanissetta/085021-vallelunga-pratameno/) | Caltanissetta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Villalba](19-sicilia/085-caltanissetta/085022-villalba/) | Caltanissetta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Aci Bonaccorsi](19-sicilia/087-catania/087001-aci-bonaccorsi/) | Catania | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Aci Castello](19-sicilia/087-catania/087002-aci-castello/) | Catania | medium | – | – | 0 % | 0 / 0 |
+| [Aci Catena](19-sicilia/087-catania/087003-aci-catena/) | Catania | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Aci Sant'Antonio](19-sicilia/087-catania/087005-aci-sant-antonio/) | Catania | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Acireale](19-sicilia/087-catania/087004-acireale/) | Catania | medium | – | – | 0 % | 0 / 0 |
+| [Adrano](19-sicilia/087-catania/087006-adrano/) | Catania | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Belpasso](19-sicilia/087-catania/087007-belpasso/) | Catania | medium | – | – | 0 % | 0 / 0 |
+| [Biancavilla](19-sicilia/087-catania/087008-biancavilla/) | Catania | medium | – | – | 0 % | 0 / 0 |
+| [Bronte](19-sicilia/087-catania/087009-bronte/) | Catania | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Calatabiano](19-sicilia/087-catania/087010-calatabiano/) | Catania | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Caltagirone](19-sicilia/087-catania/087011-caltagirone/) | Catania | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Camporotondo Etneo](19-sicilia/087-catania/087012-camporotondo-etneo/) | Catania | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castel di Iudica](19-sicilia/087-catania/087013-castel-di-iudica/) | Catania | small | – | – | 0 % | 0 / 0 |
+| [Castiglione di Sicilia](19-sicilia/087-catania/087014-castiglione-di-sicilia/) | Catania | small | – | – | 0 % | 0 / 0 |
+| [Catania](19-sicilia/087-catania/087015-catania/) | Catania | large | 0 | 0 % | 70 % | 0 / 0 |
+| [Fiumefreddo di Sicilia](19-sicilia/087-catania/087016-fiumefreddo-di-sicilia/) | Catania | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Giarre](19-sicilia/087-catania/087017-giarre/) | Catania | medium | – | – | 0 % | 0 / 0 |
+| [Grammichele](19-sicilia/087-catania/087018-grammichele/) | Catania | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Gravina di Catania](19-sicilia/087-catania/087019-gravina-di-catania/) | Catania | medium | – | – | 0 % | 0 / 0 |
+| [Licodia Eubea](19-sicilia/087-catania/087020-licodia-eubea/) | Catania | small | – | – | 0 % | 0 / 0 |
+| [Linguaglossa](19-sicilia/087-catania/087021-linguaglossa/) | Catania | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Maletto](19-sicilia/087-catania/087022-maletto/) | Catania | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Maniace](19-sicilia/087-catania/087057-maniace/) | Catania | small | – | – | 0 % | 0 / 0 |
+| [Mascali](19-sicilia/087-catania/087023-mascali/) | Catania | medium | – | – | 0 % | 0 / 0 |
+| [Mascalucia](19-sicilia/087-catania/087024-mascalucia/) | Catania | medium | – | – | 0 % | 0 / 0 |
+| [Mazzarrone](19-sicilia/087-catania/087056-mazzarrone/) | Catania | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Militello in Val di Catania](19-sicilia/087-catania/087025-militello-in-val-di-catania/) | Catania | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Milo](19-sicilia/087-catania/087026-milo/) | Catania | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Mineo](19-sicilia/087-catania/087027-mineo/) | Catania | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Mirabella Imbaccari](19-sicilia/087-catania/087028-mirabella-imbaccari/) | Catania | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Misterbianco](19-sicilia/087-catania/087029-misterbianco/) | Catania | medium | – | – | 0 % | 0 / 0 |
+| [Motta Sant'Anastasia](19-sicilia/087-catania/087030-motta-sant-anastasia/) | Catania | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Nicolosi](19-sicilia/087-catania/087031-nicolosi/) | Catania | small | – | – | 0 % | 0 / 0 |
+| [Palagonia](19-sicilia/087-catania/087032-palagonia/) | Catania | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Paterno'](19-sicilia/087-catania/087033-paterno/) | Catania | medium | – | – | 0 % | 0 / 0 |
+| [Pedara](19-sicilia/087-catania/087034-pedara/) | Catania | medium | – | – | 0 % | 0 / 0 |
+| [Piedimonte Etneo](19-sicilia/087-catania/087035-piedimonte-etneo/) | Catania | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Raddusa](19-sicilia/087-catania/087036-raddusa/) | Catania | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ragalna](19-sicilia/087-catania/087058-ragalna/) | Catania | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Ramacca](19-sicilia/087-catania/087037-ramacca/) | Catania | medium | – | – | 0 % | 0 / 0 |
+| [Randazzo](19-sicilia/087-catania/087038-randazzo/) | Catania | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Riposto](19-sicilia/087-catania/087039-riposto/) | Catania | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [San Cono](19-sicilia/087-catania/087040-san-cono/) | Catania | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Giovanni La Punta](19-sicilia/087-catania/087041-san-giovanni-la-punta/) | Catania | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [San Gregorio di Catania](19-sicilia/087-catania/087042-san-gregorio-di-catania/) | Catania | medium | – | – | 0 % | 0 / 0 |
+| [San Michele di Ganzaria](19-sicilia/087-catania/087043-san-michele-di-ganzaria/) | Catania | small | – | – | 0 % | 0 / 0 |
+| [San Pietro Clarenza](19-sicilia/087-catania/087044-san-pietro-clarenza/) | Catania | small | – | – | 0 % | 0 / 0 |
+| [Sant'Agata Li Battiati](19-sicilia/087-catania/087045-sant-agata-li-battiati/) | Catania | small | – | – | 0 % | 0 / 0 |
+| [Sant'Alfio](19-sicilia/087-catania/087046-sant-alfio/) | Catania | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Santa Maria di Licodia](19-sicilia/087-catania/087047-santa-maria-di-licodia/) | Catania | small | – | – | 0 % | 0 / 0 |
+| [Santa Venerina](19-sicilia/087-catania/087048-santa-venerina/) | Catania | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Scordia](19-sicilia/087-catania/087049-scordia/) | Catania | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Trecastagni](19-sicilia/087-catania/087050-trecastagni/) | Catania | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Tremestieri Etneo](19-sicilia/087-catania/087051-tremestieri-etneo/) | Catania | medium | – | – | 0 % | 0 / 0 |
+| [Valverde CT](19-sicilia/087-catania/087052-valverde-ct/) | Catania | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Viagrande](19-sicilia/087-catania/087053-viagrande/) | Catania | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Vizzini](19-sicilia/087-catania/087054-vizzini/) | Catania | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Zafferana Etnea](19-sicilia/087-catania/087055-zafferana-etnea/) | Catania | small | – | – | 0 % | 0 / 0 |
+| [Agira](19-sicilia/086-enna/086001-agira/) | Enna | small | – | – | 0 % | 0 / 0 |
+| [Aidone](19-sicilia/086-enna/086002-aidone/) | Enna | small | – | – | 0 % | 0 / 0 |
+| [Assoro](19-sicilia/086-enna/086003-assoro/) | Enna | small | – | – | 0 % | 0 / 0 |
+| [Barrafranca](19-sicilia/086-enna/086004-barrafranca/) | Enna | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Calascibetta](19-sicilia/086-enna/086005-calascibetta/) | Enna | small | – | – | 0 % | 0 / 0 |
+| [Catenanuova](19-sicilia/086-enna/086006-catenanuova/) | Enna | small | – | – | 0 % | 0 / 0 |
+| [Centuripe](19-sicilia/086-enna/086007-centuripe/) | Enna | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cerami](19-sicilia/086-enna/086008-cerami/) | Enna | small | – | – | 0 % | 0 / 0 |
+| [Enna](19-sicilia/086-enna/086009-enna/) | Enna | medium | – | – | 0 % | 0 / 0 |
+| [Gagliano Castelferrato](19-sicilia/086-enna/086010-gagliano-castelferrato/) | Enna | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Leonforte](19-sicilia/086-enna/086011-leonforte/) | Enna | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Nicosia](19-sicilia/086-enna/086012-nicosia/) | Enna | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Nissoria](19-sicilia/086-enna/086013-nissoria/) | Enna | small | – | – | 0 % | 0 / 0 |
+| [Piazza Armerina](19-sicilia/086-enna/086014-piazza-armerina/) | Enna | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Pietraperzia](19-sicilia/086-enna/086015-pietraperzia/) | Enna | small | – | – | 0 % | 0 / 0 |
+| [Regalbuto](19-sicilia/086-enna/086016-regalbuto/) | Enna | small | – | – | 0 % | 0 / 0 |
+| [Sperlinga](19-sicilia/086-enna/086017-sperlinga/) | Enna | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Troina](19-sicilia/086-enna/086018-troina/) | Enna | small | – | – | 0 % | 0 / 0 |
+| [Valguarnera Caropepe](19-sicilia/086-enna/086019-valguarnera-caropepe/) | Enna | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Villarosa](19-sicilia/086-enna/086020-villarosa/) | Enna | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Acquedolci](19-sicilia/083-messina/083107-acquedolci/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Alcara Li Fusi](19-sicilia/083-messina/083001-alcara-li-fusi/) | Messina | small | 66.4 | 100 % | 40 % | 75 / 75 |
+| [Ali'](19-sicilia/083-messina/083002-ali/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Ali' Terme](19-sicilia/083-messina/083003-ali-terme/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Antillo](19-sicilia/083-messina/083004-antillo/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Barcellona Pozzo di Gotto](19-sicilia/083-messina/083005-barcellona-pozzo-di-gotto/) | Messina | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Basico'](19-sicilia/083-messina/083006-basico/) | Messina | small | 55.6 | 100 % | 36.7 % | 46 / 46 |
+| [Brolo](19-sicilia/083-messina/083007-brolo/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Capizzi](19-sicilia/083-messina/083008-capizzi/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Capo D'Orlando](19-sicilia/083-messina/083009-capo-d-orlando/) | Messina | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Capri Leone](19-sicilia/083-messina/083010-capri-leone/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Caronia](19-sicilia/083-messina/083011-caronia/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Casalvecchio Siculo](19-sicilia/083-messina/083012-casalvecchio-siculo/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Castel di Lucio](19-sicilia/083-messina/083013-castel-di-lucio/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Castell'Umberto](19-sicilia/083-messina/083014-castell-umberto/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Castelmola](19-sicilia/083-messina/083015-castelmola/) | Messina | small | 47.3 | 90 % | 33.3 % | 43 / 43 |
+| [Castroreale](19-sicilia/083-messina/083016-castroreale/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Cesaro'](19-sicilia/083-messina/083017-cesaro/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Condro'](19-sicilia/083-messina/083018-condro/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Falcone](19-sicilia/083-messina/083019-falcone/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Ficarra](19-sicilia/083-messina/083020-ficarra/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Fiumedinisi](19-sicilia/083-messina/083021-fiumedinisi/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Floresta](19-sicilia/083-messina/083022-floresta/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Fondachelli Fantina](19-sicilia/083-messina/083023-fondachelli-fantina/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Forza D'Agro'](19-sicilia/083-messina/083024-forza-d-agro/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Francavilla di Sicilia](19-sicilia/083-messina/083025-francavilla-di-sicilia/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Frazzano'](19-sicilia/083-messina/083026-frazzano/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Furci Siculo](19-sicilia/083-messina/083027-furci-siculo/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Furnari](19-sicilia/083-messina/083028-furnari/) | Messina | small | 0 | 0 % | 30 % | 0 / 30 |
+| [Gaggi](19-sicilia/083-messina/083029-gaggi/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Galati Mamertino](19-sicilia/083-messina/083030-galati-mamertino/) | Messina | small | 58.9 | 90.9 % | 36.7 % | 43 / 43 |
+| [Gallodoro](19-sicilia/083-messina/083031-gallodoro/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Giardini Naxos](19-sicilia/083-messina/083032-giardini-naxos/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Gioiosa Marea](19-sicilia/083-messina/083033-gioiosa-marea/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Graniti](19-sicilia/083-messina/083034-graniti/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Gualtieri Sicamino'](19-sicilia/083-messina/083035-gualtieri-sicamino/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Itala](19-sicilia/083-messina/083036-itala/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Leni](19-sicilia/083-messina/083037-leni/) | Messina | small | 0 | 0 % | 36.7 % | 0 / 8 |
+| [Letojanni](19-sicilia/083-messina/083038-letojanni/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Librizzi](19-sicilia/083-messina/083039-librizzi/) | Messina | small | 67 | 100 % | 40 % | 60 / 60 |
+| [Limina](19-sicilia/083-messina/083040-limina/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Lipari](19-sicilia/083-messina/083041-lipari/) | Messina | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Longi](19-sicilia/083-messina/083042-longi/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Malfa](19-sicilia/083-messina/083043-malfa/) | Messina | small | 45.2 | 80 % | 33.3 % | 22 / 22 |
+| [Malvagna](19-sicilia/083-messina/083044-malvagna/) | Messina | small | 30.6 | 72.7 % | 36.7 % | 37 / 37 |
+| [Mandanici](19-sicilia/083-messina/083045-mandanici/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Mazzarra' Sant'Andrea](19-sicilia/083-messina/083046-mazzarra-sant-andrea/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Meri'](19-sicilia/083-messina/083047-meri/) | Messina | small | 56.9 | 100 % | 36.7 % | 56 / 56 |
+| [Messina](19-sicilia/083-messina/083048-messina/) | Messina | large | 71.1 | 100 % | 30 % | 35 / 35 |
+| [Milazzo](19-sicilia/083-messina/083049-milazzo/) | Messina | medium | – | – | 0 % | 0 / 0 |
+| [Militello Rosmarino](19-sicilia/083-messina/083050-militello-rosmarino/) | Messina | small | 58.7 | 100 % | 40 % | 45 / 45 |
+| [Mirto](19-sicilia/083-messina/083051-mirto/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Mistretta](19-sicilia/083-messina/083052-mistretta/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Moio Alcantara](19-sicilia/083-messina/083053-moio-alcantara/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Monforte San Giorgio](19-sicilia/083-messina/083054-monforte-san-giorgio/) | Messina | small | 45.7 | 100 % | 33.3 % | 54 / 54 |
+| [Mongiuffi Melia](19-sicilia/083-messina/083055-mongiuffi-melia/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Montagnareale](19-sicilia/083-messina/083056-montagnareale/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Montalbano Elicona](19-sicilia/083-messina/083057-montalbano-elicona/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Motta Camastra](19-sicilia/083-messina/083058-motta-camastra/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Motta d'Affermo](19-sicilia/083-messina/083059-motta-d-affermo/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Naso](19-sicilia/083-messina/083060-naso/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Nizza di Sicilia](19-sicilia/083-messina/083061-nizza-di-sicilia/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Novara di Sicilia](19-sicilia/083-messina/083062-novara-di-sicilia/) | Messina | small | 44.3 | 88.9 % | 30 % | 41 / 41 |
+| [Oliveri](19-sicilia/083-messina/083063-oliveri/) | Messina | small | 62.8 | 100 % | 33.3 % | 46 / 46 |
+| [Pace del Mela](19-sicilia/083-messina/083064-pace-del-mela/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pagliara](19-sicilia/083-messina/083065-pagliara/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Patti](19-sicilia/083-messina/083066-patti/) | Messina | medium | – | – | 0 % | 0 / 0 |
+| [Pettineo](19-sicilia/083-messina/083067-pettineo/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Piraino](19-sicilia/083-messina/083068-piraino/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Raccuja](19-sicilia/083-messina/083069-raccuja/) | Messina | small | 62.8 | 100 % | 30 % | 47 / 47 |
+| [Reitano](19-sicilia/083-messina/083070-reitano/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Roccafiorita](19-sicilia/083-messina/083071-roccafiorita/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Roccalumera](19-sicilia/083-messina/083072-roccalumera/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Roccavaldina](19-sicilia/083-messina/083073-roccavaldina/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Roccella Valdemone](19-sicilia/083-messina/083074-roccella-valdemone/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Rodi' Milici](19-sicilia/083-messina/083075-rodi-milici/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Rometta](19-sicilia/083-messina/083076-rometta/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [San Filippo del Mela](19-sicilia/083-messina/083077-san-filippo-del-mela/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Fratello](19-sicilia/083-messina/083078-san-fratello/) | Messina | small | 54.9 | 100 % | 33.3 % | 29 / 29 |
+| [San Marco d'Alunzio](19-sicilia/083-messina/083079-san-marco-d-alunzio/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Pier Niceto](19-sicilia/083-messina/083080-san-pier-niceto/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Piero Patti](19-sicilia/083-messina/083081-san-piero-patti/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Salvatore di Fitalia](19-sicilia/083-messina/083082-san-salvatore-di-fitalia/) | Messina | small | 66.1 | 100 % | 36.7 % | 42 / 42 |
+| [San Teodoro - Sicilia](19-sicilia/083-messina/083090-san-teodoro-sicilia/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant'Agata di Militello](19-sicilia/083-messina/083084-sant-agata-di-militello/) | Messina | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant'Alessio Siculo](19-sicilia/083-messina/083085-sant-alessio-siculo/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant'Angelo di Brolo](19-sicilia/083-messina/083088-sant-angelo-di-brolo/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Santa Domenica Vittoria](19-sicilia/083-messina/083083-santa-domenica-vittoria/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Santa Lucia del Mela](19-sicilia/083-messina/083086-santa-lucia-del-mela/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Santa Marina Salina](19-sicilia/083-messina/083087-santa-marina-salina/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Santa Teresa di Riva](19-sicilia/083-messina/083089-santa-teresa-di-riva/) | Messina | small | 66.8 | 100 % | 40 % | 51 / 52 |
+| [Santo Stefano di Camastra](19-sicilia/083-messina/083091-santo-stefano-di-camastra/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Saponara](19-sicilia/083-messina/083092-saponara/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Savoca](19-sicilia/083-messina/083093-savoca/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Scaletta Zanclea](19-sicilia/083-messina/083094-scaletta-zanclea/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Sinagra](19-sicilia/083-messina/083095-sinagra/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Spadafora](19-sicilia/083-messina/083096-spadafora/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Taormina](19-sicilia/083-messina/083097-taormina/) | Messina | medium | 71.4 | 100 % | 40 % | 47 / 48 |
+| [Terme Vigliatore](19-sicilia/083-messina/083106-terme-vigliatore/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Torregrotta](19-sicilia/083-messina/083098-torregrotta/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Torrenova](19-sicilia/083-messina/083108-torrenova/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Tortorici](19-sicilia/083-messina/083099-tortorici/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Tripi](19-sicilia/083-messina/083100-tripi/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Tusa](19-sicilia/083-messina/083101-tusa/) | Messina | small | 71.8 | 100 % | 36.7 % | 59 / 59 |
+| [Ucria](19-sicilia/083-messina/083102-ucria/) | Messina | small | 58.9 | 100 % | 36.7 % | 40 / 40 |
+| [Valdina](19-sicilia/083-messina/083103-valdina/) | Messina | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Venetico](19-sicilia/083-messina/083104-venetico/) | Messina | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Villafranca Tirrena](19-sicilia/083-messina/083105-villafranca-tirrena/) | Messina | small | – | – | 0 % | 0 / 0 |
+| [Alia](19-sicilia/082-palermo/082001-alia/) | Palermo | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Alimena](19-sicilia/082-palermo/082002-alimena/) | Palermo | small | – | – | 0 % | 0 / 0 |
+| [Aliminusa](19-sicilia/082-palermo/082003-aliminusa/) | Palermo | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Altavilla Milicia](19-sicilia/082-palermo/082004-altavilla-milicia/) | Palermo | small | 66.1 | 100 % | 36.7 % | 57 / 57 |
+| [Altofonte](19-sicilia/082-palermo/082005-altofonte/) | Palermo | small | – | – | 0 % | 0 / 0 |
+| [Bagheria](19-sicilia/082-palermo/082006-bagheria/) | Palermo | medium | 58 | 100 % | 40 % | 47 / 47 |
+| [Balestrate](19-sicilia/082-palermo/082007-balestrate/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Baucina](19-sicilia/082-palermo/082008-baucina/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Belmonte Mezzagno](19-sicilia/082-palermo/082009-belmonte-mezzagno/) | Palermo | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Bisacquino](19-sicilia/082-palermo/082010-bisacquino/) | Palermo | small | – | – | 0 % | 0 / 0 |
+| [Blufi](19-sicilia/082-palermo/082082-blufi/) | Palermo | small | 64.8 | 100 % | 33.3 % | 52 / 52 |
+| [Bolognetta](19-sicilia/082-palermo/082011-bolognetta/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Bompietro](19-sicilia/082-palermo/082012-bompietro/) | Palermo | small | 60.6 | 90.9 % | 36.7 % | 44 / 44 |
+| [Borgetto](19-sicilia/082-palermo/082013-borgetto/) | Palermo | small | – | – | 0 % | 0 / 0 |
+| [Caccamo](19-sicilia/082-palermo/082014-caccamo/) | Palermo | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Caltavuturo](19-sicilia/082-palermo/082015-caltavuturo/) | Palermo | small | – | – | 0 % | 0 / 0 |
+| [Campofelice di Fitalia](19-sicilia/082-palermo/082016-campofelice-di-fitalia/) | Palermo | small | 50.9 | 91.7 % | 40 % | 40 / 40 |
+| [Campofelice di Roccella](19-sicilia/082-palermo/082017-campofelice-di-roccella/) | Palermo | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Campofiorito](19-sicilia/082-palermo/082018-campofiorito/) | Palermo | small | 62.1 | 100 % | 33.3 % | 44 / 44 |
+| [Camporeale](19-sicilia/082-palermo/082019-camporeale/) | Palermo | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Capaci](19-sicilia/082-palermo/082020-capaci/) | Palermo | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Carini](19-sicilia/082-palermo/082021-carini/) | Palermo | medium | 59.7 | 100 % | 40 % | 56 / 56 |
+| [Castelbuono](19-sicilia/082-palermo/082022-castelbuono/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Casteldaccia](19-sicilia/082-palermo/082023-casteldaccia/) | Palermo | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Castellana Sicula](19-sicilia/082-palermo/082024-castellana-sicula/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castronovo di Sicilia](19-sicilia/082-palermo/082025-castronovo-di-sicilia/) | Palermo | small | – | – | 0 % | 0 / 0 |
+| [Cefala' Diana](19-sicilia/082-palermo/082026-cefala-diana/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cefalu'](19-sicilia/082-palermo/082027-cefalu/) | Palermo | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Cerda](19-sicilia/082-palermo/082028-cerda/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Chiusa Sclafani](19-sicilia/082-palermo/082029-chiusa-sclafani/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ciminna](19-sicilia/082-palermo/082030-ciminna/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cinisi](19-sicilia/082-palermo/082031-cinisi/) | Palermo | medium | – | – | 0 % | 0 / 0 |
+| [Collesano](19-sicilia/082-palermo/082032-collesano/) | Palermo | small | – | – | 0 % | 0 / 0 |
+| [Contessa Entellina](19-sicilia/082-palermo/082033-contessa-entellina/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Corleone](19-sicilia/082-palermo/082034-corleone/) | Palermo | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Ficarazzi](19-sicilia/082-palermo/082035-ficarazzi/) | Palermo | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Gangi](19-sicilia/082-palermo/082036-gangi/) | Palermo | small | 69.3 | 100 % | 30 % | 40 / 41 |
+| [Geraci Siculo](19-sicilia/082-palermo/082037-geraci-siculo/) | Palermo | small | 64.1 | 100 % | 30 % | 44 / 44 |
+| [Giardinello](19-sicilia/082-palermo/082038-giardinello/) | Palermo | small | 62.6 | 100 % | 40 % | 47 / 47 |
+| [Giuliana](19-sicilia/082-palermo/082039-giuliana/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Godrano](19-sicilia/082-palermo/082040-godrano/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Gratteri](19-sicilia/082-palermo/082041-gratteri/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Isnello](19-sicilia/082-palermo/082042-isnello/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Isola delle Femmine](19-sicilia/082-palermo/082043-isola-delle-femmine/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Lascari](19-sicilia/082-palermo/082044-lascari/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Lercara Friddi](19-sicilia/082-palermo/082045-lercara-friddi/) | Palermo | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Marineo](19-sicilia/082-palermo/082046-marineo/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Mezzojuso](19-sicilia/082-palermo/082047-mezzojuso/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Misilmeri](19-sicilia/082-palermo/082048-misilmeri/) | Palermo | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Monreale](19-sicilia/082-palermo/082049-monreale/) | Palermo | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Montelepre](19-sicilia/082-palermo/082050-montelepre/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Montemaggiore Belsito](19-sicilia/082-palermo/082051-montemaggiore-belsito/) | Palermo | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Palazzo Adriano](19-sicilia/082-palermo/082052-palazzo-adriano/) | Palermo | small | 46.7 | 80 % | 33.3 % | 32 / 32 |
+| [Palermo](19-sicilia/082-palermo/082053-palermo/) | Palermo | large | – | – | 0 % | 0 / 0 |
+| [Partinico](19-sicilia/082-palermo/082054-partinico/) | Palermo | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Petralia Soprana](19-sicilia/082-palermo/082055-petralia-soprana/) | Palermo | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Petralia Sottana](19-sicilia/082-palermo/082056-petralia-sottana/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Piana Degli Albanesi](19-sicilia/082-palermo/082057-piana-degli-albanesi/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Polizzi Generosa](19-sicilia/082-palermo/082058-polizzi-generosa/) | Palermo | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pollina](19-sicilia/082-palermo/082059-pollina/) | Palermo | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Prizzi](19-sicilia/082-palermo/082060-prizzi/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Roccamena](19-sicilia/082-palermo/082061-roccamena/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Roccapalumba](19-sicilia/082-palermo/082062-roccapalumba/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Cipirello](19-sicilia/082-palermo/082063-san-cipirello/) | Palermo | small | – | – | 0 % | 0 / 0 |
+| [San Giuseppe Jato](19-sicilia/082-palermo/082064-san-giuseppe-jato/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Mauro Castelverde](19-sicilia/082-palermo/082065-san-mauro-castelverde/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Santa Cristina Gela](19-sicilia/082-palermo/082066-santa-cristina-gela/) | Palermo | small | – | – | 0 % | 0 / 0 |
+| [Santa Flavia](19-sicilia/082-palermo/082067-santa-flavia/) | Palermo | medium | – | – | 0 % | 0 / 0 |
+| [Sciara](19-sicilia/082-palermo/082068-sciara/) | Palermo | small | – | – | 0 % | 0 / 0 |
+| [Scillato](19-sicilia/082-palermo/082081-scillato/) | Palermo | small | – | – | 0 % | 0 / 0 |
+| [Sclafani Bagni](19-sicilia/082-palermo/082069-sclafani-bagni/) | Palermo | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Termini Imerese](19-sicilia/082-palermo/082070-termini-imerese/) | Palermo | medium | 67.6 | 100 % | 40 % | 62 / 62 |
+| [Terrasini](19-sicilia/082-palermo/082071-terrasini/) | Palermo | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Torretta](19-sicilia/082-palermo/082072-torretta/) | Palermo | small | – | – | 0 % | 0 / 0 |
+| [Trabia](19-sicilia/082-palermo/082073-trabia/) | Palermo | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Trappeto](19-sicilia/082-palermo/082074-trappeto/) | Palermo | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Ustica](19-sicilia/082-palermo/082075-ustica/) | Palermo | small | 56 | 75 % | 40 % | 44 / 44 |
+| [Valledolmo](19-sicilia/082-palermo/082076-valledolmo/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ventimiglia di Sicilia](19-sicilia/082-palermo/082077-ventimiglia-di-sicilia/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Vicari](19-sicilia/082-palermo/082078-vicari/) | Palermo | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Villabate](19-sicilia/082-palermo/082079-villabate/) | Palermo | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Villafrati](19-sicilia/082-palermo/082080-villafrati/) | Palermo | small | – | – | 0 % | 0 / 0 |
+| [Acate](19-sicilia/088-ragusa/088001-acate/) | Ragusa | medium | – | – | 0 % | 0 / 0 |
+| [Chiaramonte Gulfi](19-sicilia/088-ragusa/088002-chiaramonte-gulfi/) | Ragusa | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Comiso](19-sicilia/088-ragusa/088003-comiso/) | Ragusa | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Giarratana](19-sicilia/088-ragusa/088004-giarratana/) | Ragusa | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ispica](19-sicilia/088-ragusa/088005-ispica/) | Ragusa | medium | – | – | 0 % | 0 / 0 |
+| [Modica](19-sicilia/088-ragusa/088006-modica/) | Ragusa | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Monterosso Almo](19-sicilia/088-ragusa/088007-monterosso-almo/) | Ragusa | small | – | – | 0 % | 0 / 0 |
+| [Pozzallo](19-sicilia/088-ragusa/088008-pozzallo/) | Ragusa | medium | – | – | 0 % | 0 / 0 |
+| [Ragusa](19-sicilia/088-ragusa/088009-ragusa/) | Ragusa | medium | – | – | 0 % | 0 / 0 |
+| [Santa Croce Camerina](19-sicilia/088-ragusa/088010-santa-croce-camerina/) | Ragusa | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Scicli](19-sicilia/088-ragusa/088011-scicli/) | Ragusa | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Vittoria](19-sicilia/088-ragusa/088012-vittoria/) | Ragusa | medium | – | – | 0 % | 0 / 0 |
+| [Augusta](19-sicilia/089-siracusa/089001-augusta/) | Siracusa | medium | – | – | 0 % | 0 / 0 |
+| [Avola](19-sicilia/089-siracusa/089002-avola/) | Siracusa | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Buccheri](19-sicilia/089-siracusa/089003-buccheri/) | Siracusa | small | – | – | 0 % | 0 / 0 |
+| [Buscemi](19-sicilia/089-siracusa/089004-buscemi/) | Siracusa | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Canicattini Bagni](19-sicilia/089-siracusa/089005-canicattini-bagni/) | Siracusa | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Carlentini](19-sicilia/089-siracusa/089006-carlentini/) | Siracusa | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Cassaro](19-sicilia/089-siracusa/089007-cassaro/) | Siracusa | small | – | – | 0 % | 0 / 0 |
+| [Ferla](19-sicilia/089-siracusa/089008-ferla/) | Siracusa | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Floridia](19-sicilia/089-siracusa/089009-floridia/) | Siracusa | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Francofonte](19-sicilia/089-siracusa/089010-francofonte/) | Siracusa | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Lentini](19-sicilia/089-siracusa/089011-lentini/) | Siracusa | medium | – | – | 0 % | 0 / 0 |
+| [Melilli](19-sicilia/089-siracusa/089012-melilli/) | Siracusa | medium | – | – | 0 % | 0 / 0 |
+| [Noto](19-sicilia/089-siracusa/089013-noto/) | Siracusa | medium | – | – | 0 % | 0 / 0 |
+| [Pachino](19-sicilia/089-siracusa/089014-pachino/) | Siracusa | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Palazzolo Acreide](19-sicilia/089-siracusa/089015-palazzolo-acreide/) | Siracusa | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Portopalo di Capo Passero](19-sicilia/089-siracusa/089020-portopalo-di-capo-passero/) | Siracusa | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Priolo Gargallo](19-sicilia/089-siracusa/089021-priolo-gargallo/) | Siracusa | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Rosolini](19-sicilia/089-siracusa/089016-rosolini/) | Siracusa | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Siracusa](19-sicilia/089-siracusa/089017-siracusa/) | Siracusa | large | 0 | 0 % | 70 % | 0 / 0 |
+| [Solarino](19-sicilia/089-siracusa/089018-solarino/) | Siracusa | small | – | – | 0 % | 0 / 0 |
+| [Sortino](19-sicilia/089-siracusa/089019-sortino/) | Siracusa | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Alcamo](19-sicilia/081-trapani/081001-alcamo/) | Trapani | medium | 67.1 | 100 % | 40 % | 53 / 53 |
+| [Buseto Palizzolo](19-sicilia/081-trapani/081002-buseto-palizzolo/) | Trapani | small | 63.9 | 100 % | 40 % | 65 / 65 |
+| [Calatafimi Segesta](19-sicilia/081-trapani/081003-calatafimi-segesta/) | Trapani | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Campobello di Mazara](19-sicilia/081-trapani/081004-campobello-di-mazara/) | Trapani | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Castellammare del Golfo](19-sicilia/081-trapani/081005-castellammare-del-golfo/) | Trapani | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Castelvetrano](19-sicilia/081-trapani/081006-castelvetrano/) | Trapani | medium | 42.9 | 66.7 % | 40 % | 19 / 19 |
+| [Custonaci](19-sicilia/081-trapani/081007-custonaci/) | Trapani | small | – | – | 0 % | 0 / 0 |
+| [Erice](19-sicilia/081-trapani/081008-erice/) | Trapani | medium | – | – | 0 % | 0 / 0 |
+| [Favignana](19-sicilia/081-trapani/081009-favignana/) | Trapani | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Gibellina](19-sicilia/081-trapani/081010-gibellina/) | Trapani | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Marsala](19-sicilia/081-trapani/081011-marsala/) | Trapani | medium | 67.9 | 100 % | 36.7 % | 59 / 59 |
+| [Mazara del Vallo](19-sicilia/081-trapani/081012-mazara-del-vallo/) | Trapani | medium | 62.8 | 100 % | 40 % | 46 / 46 |
+| [Paceco](19-sicilia/081-trapani/081013-paceco/) | Trapani | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Pantelleria](19-sicilia/081-trapani/081014-pantelleria/) | Trapani | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Partanna](19-sicilia/081-trapani/081015-partanna/) | Trapani | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Petrosino](19-sicilia/081-trapani/081024-petrosino/) | Trapani | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Poggioreale](19-sicilia/081-trapani/081016-poggioreale/) | Trapani | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Salaparuta](19-sicilia/081-trapani/081017-salaparuta/) | Trapani | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Salemi](19-sicilia/081-trapani/081018-salemi/) | Trapani | small | 58.5 | 100 % | 40 % | 64 / 64 |
+| [San Vito Lo Capo](19-sicilia/081-trapani/081020-san-vito-lo-capo/) | Trapani | small | 62.9 | 100 % | 33.3 % | 45 / 45 |
+| [Santa Ninfa](19-sicilia/081-trapani/081019-santa-ninfa/) | Trapani | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Trapani](19-sicilia/081-trapani/081021-trapani/) | Trapani | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Valderice](19-sicilia/081-trapani/081022-valderice/) | Trapani | medium | 58.9 | 100 % | 40 % | 46 / 46 |
+| [Vita](19-sicilia/081-trapani/081023-vita/) | Trapani | small | – | – | 0 % | 0 / 0 |
+| [misiliscemi](19-sicilia/081-trapani/081025-misiliscemi/) | Trapani | small | 0 | 0 % | 40 % | 0 / 0 |
 
 Municipalities of different size are not directly comparable: compare each one with itself over time, or with municipalities of the same size.

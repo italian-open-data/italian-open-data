@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-17; website from IndicePA (AgID), population from ISTAT.
+istat_code: "088010"
+name: "Santa Croce Camerina"
+province:
+  istat_code: "088"
+  name: "Ragusa"
+  code: "RG"
+region:
+  istat_code: "19"
+  name: "Sicilia"
+size_class: medium
+population: { value: 11649, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.santa-croce-camerina.rg.it/
+transparency_section: https://santacrocecamerina.comuneweb.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

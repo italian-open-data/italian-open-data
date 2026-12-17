@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: missing
+holder: "Comune di San Sosti"
+landing_page: https://sansosti.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24485&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24487
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "The section exists in 'Amministrazione trasparente' (platform maggioli-jcitygov) but lists no publication. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

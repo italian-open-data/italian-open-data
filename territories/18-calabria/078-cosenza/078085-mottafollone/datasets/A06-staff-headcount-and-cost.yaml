@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Mottafollone"
+landing_page: https://comune.mottafollone.cs.it/Menu?IDDettaglio=286970
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/delibera%2090%20del%2014-09-2026%20approv%20PIAO%202026-2028_001.pdf
+        declared_format: PDF
+      - url: https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/PIAO%202026-2028_001.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/_GC-2025-00050-A4_001.pdf
+        declared_format: PDF
+      - url: https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/delibera%20giunta%20PIAO_001.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/PIAO%202023-2025_001.pdf
+        declared_format: PDF
+      - url: https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/APPROVAZIONEPIAO2023-2025_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

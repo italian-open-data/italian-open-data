@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` on 2026-12-17; website from IndicePA (AgID), population from ISTAT.
+istat_code: "078030"
+name: "Castiglione Cosentino"
+province:
+  istat_code: "078"
+  name: "Cosenza"
+  code: "CS"
+region:
+  istat_code: "18"
+  name: "Calabria"
+size_class: small
+population: { value: 2731, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.castiglionecosentino.cs.it/it
+transparency_section: https://castiglionecosentino.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

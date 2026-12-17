@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: published
+holder: "Comune di Burgio"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsburgio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=44
+license: null
+documented: false
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsburgio/portale/trasparenza/getfile.aspx?ref=901
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsburgio/portale/trasparenza/getfile.aspx?ref=676
+        declared_format: null
+  - period: "2025-Q4"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsburgio/portale/trasparenza/getfile.aspx?ref=416
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 3 more publications whose title gives no period, e.g. 'III TRIMESTRE · Fascicolo documentale'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

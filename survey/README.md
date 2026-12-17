@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-17 16:07 UTC · 256 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-17 17:11 UTC · 954 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,43 +10,46 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 110 | 43 % |
-| Unknown platform: to study | 23 | 9 % |
-| No 'Amministrazione trasparente' link found | 6 | 2 % |
-| robots.txt forbids automated access | 39 | 15 % |
-| Website unreachable | 78 | 30 % |
+| Known transparency platform | 379 | 40 % |
+| Unknown platform: to study | 206 | 22 % |
+| No 'Amministrazione trasparente' link found | 14 | 1 % |
+| robots.txt forbids automated access | 160 | 17 % |
+| Website unreachable | 195 | 20 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 82 | – |
-| Halley Informatica (`halley`) | 65 | planned |
+| *not recognised* | 415 | – |
+| Halley Informatica (`halley`) | 170 | planned |
+| Maggioli JCityGov (`maggioli-jcitygov`) | 106 | available |
+| APKAPPA Hypersic (`apkappa-hypersic`) | 52 | available |
+| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 49 | none |
 | Parsec 3.26 (`parsec326`) | 39 | available |
-| Maggioli JCityGov (`maggioli-jcitygov`) | 14 | available |
+| Siscom (`siscom`) | 37 | available |
+| ComuneWeb (comuneweb.it) (`comuneweb`) | 34 | none |
 | OpenCity Italia (OpenContent) (`opencity`) | 14 | none |
-| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 12 | none |
-| DG eGov PA (`dg-egov`) | 9 | none |
-| APKAPPA Hypersic (`apkappa-hypersic`) | 8 | available |
-| Siscom (`siscom`) | 6 | available |
-| ComuneWeb (comuneweb.it) (`comuneweb`) | 3 | none |
-| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 2 | none |
+| DG eGov PA (`dg-egov`) | 12 | none |
+| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 11 | none |
+| WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 10 | available |
+| WordPress with the "Amministrazione Trasparente" plugin (WPGov) (`wordpress-wpgov-trasparenza`) | 3 | none |
 | Akropolis (`akropolis`) | 1 | none |
-| WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 1 | available |
+| Maggioli (Sipal, older portal) (`maggioli-sipal`) | 1 | planned |
 
 ## Institutional websites: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 84 | – |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 65 | planned |
-| Halley Informatica (hosted website) (`halley`) | 37 | planned |
-| Municipium (Maggioli) (`municipium`) | 25 | planned |
-| OpenCity Italia (OpenContent) (`opencity`) | 24 | none |
-| Joomla (`joomla`) | 10 | none |
-| WordPress (other theme) (`wordpress`) | 5 | none |
-| Drupal (`drupal`) | 3 | none |
+| *not recognised* | 344 | – |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 184 | planned |
+| Municipium (Maggioli) (`municipium`) | 136 | planned |
+| Halley Informatica (hosted website) (`halley`) | 127 | planned |
+| WordPress (other theme) (`wordpress`) | 94 | none |
+| OpenCity Italia (OpenContent) (`opencity`) | 48 | none |
+| Joomla (`joomla`) | 13 | none |
+| Drupal (`drupal`) | 4 | none |
 | Parsec 3.26 (WordPress, AGID theme) (`parsec326`) | 3 | planned |
+| Siscom (`siscom`) | 1 | planned |
 
 ## To study (unknown platform or problems)
 
@@ -192,6 +195,435 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 075095 | San Cassiano | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
 | 075096 | Castro | no transparency link | – | server: nginx | no link to 'Amministrazione trasparente' on the home page |
 | 075097 | Porto Cesareo | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
+| 078004 | Aiello Calabro | unknown platform | [aiellocalabro.nuvolapalitalsoft.it](https://aiellocalabro.nuvolapalitalsoft.it/?page_id=753) | aiellocalabro.nuvolapalitalsoft.it | transparency page: no answer within 25 s |
+| 078006 | Albidona | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 078010 | Amantea | website unreachable | – | – | website: no answer within 25 s |
+| 078011 | Amendolara | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 078012 | Aprigliano | unknown platform | [trasparenzaaprigliano.asmenet.it](https://trasparenzaaprigliano.asmenet.it/) | AV2 Framework | – |
+| 078013 | Belmonte Calabro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 078014 | Belsito | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
+| 078016 | Bianchi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 078019 | Bonifati | unknown platform | [trasparenzabonifati.asmenet.it](http://trasparenzabonifati.asmenet.it/) | AV2 Framework | – |
+| 078021 | Calopezzati | unknown platform | [trasparenzacalopezzati.asmenet.it](https://trasparenzacalopezzati.asmenet.it/) | AV2 Framework | – |
+| 078022 | Caloveto | unknown platform | [trasparenzacaloveto.asmenet.it](http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=368) | AV2 Framework | – |
+| 078023 | Campana | unknown platform | [trasparenzacampana.asmenet.it](https://trasparenzacampana.asmenet.it/) | AV2 Framework | – |
+| 078025 | Cariati | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 078026 | Carolei | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
+| 078027 | Carpanzano | unknown platform | [trasparenzacarpanzano.asmenet.it](http://trasparenzacarpanzano.asmenet.it/index.php?action=index&p=282) | AV2 Framework | – |
+| 078031 | Castrolibero | website unreachable | – | – | website: no answer within 25 s |
+| 078037 | Cerisano | unknown platform | [trasparenzacerisano.asmenet.it](http://trasparenzacerisano.asmenet.it/) | AV2 Framework | – |
+| 078040 | Cetraro | unknown platform | [trasparenzacetraro.asmenet.it](https://trasparenzacetraro.asmenet.it/) | AV2 Framework | – |
+| 078042 | Cleto | website unreachable | – | – | no usable website address in IndicePA |
+| 078043 | Colosimi | unknown platform | [colosimi.contrasparenza.it](https://colosimi.contrasparenza.it/trasparenza/) | colosimi.contrasparenza.it | – |
+| 078046 | Cropalati | robots blocked | [cropalati.halleyegov.it](https://cropalati.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 078047 | Crosia | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) |
+| 078048 | Diamante | unknown platform | [www.comune.diamante.cs.it](https://www.comune.diamante.cs.it/home.html) | www.comune.diamante.cs.it | – |
+| 078049 | Dipignano | unknown platform | [trasparenzadipignano.asmenet.it](http://trasparenzadipignano.asmenet.it/) | AV2 Framework | – |
+| 078050 | Domanico | unknown platform | [trasparenzadomanico.asmenet.it](http://trasparenzadomanico.asmenet.it/) | AV2 Framework | – |
+| 078051 | Fagnano Castello | unknown platform | [www.comune.fagnanocastello.cs.it](https://www.comune.fagnanocastello.cs.it/it/page/amministrazione-trasparente) | www.comune.fagnanocastello.cs.it | – |
+| 078052 | Falconara Albanese | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 078053 | Figline Vegliaturo | unknown platform | [trasparenzafiglinevegliaturo.asmenet.it](http://trasparenzafiglinevegliaturo.asmenet.it/) | AV2 Framework | – |
+| 078055 | Fiumefreddo Bruzio | unknown platform | [trasparenzafiumefreddobruzio.asmenet.it](http://trasparenzafiumefreddobruzio.asmenet.it/) | AV2 Framework | – |
+| 078059 | Grimaldi | unknown platform | [trasparenzagrimaldi.asmenet.it](http://trasparenzagrimaldi.asmenet.it/) | AV2 Framework | – |
+| 078060 | Grisolia | robots blocked | – | – | website: robots.txt forbids automated access |
+| 078061 | Guardia Piemontese | unknown platform | [trasparenzaguardiapiemontese.asmenet.it](https://trasparenzaguardiapiemontese.asmenet.it/index.php?action=index&p=1) | AV2 Framework | – |
+| 078062 | Lago | website unreachable | – | – | website: no answer within 25 s |
+| 078063 | Laino Borgo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 078064 | Laino Castello | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 078068 | Longobucco | unknown platform | [trasparenza.mit.gov.it](https://trasparenza.mit.gov.it/archivio38_sovvenzioni-e-vantaggi-economici_0_93492_48_1.html) | trasparenza.mit.gov.it | transparency page: no answer within 25 s |
+| 078071 | Maiera' | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
+| 078072 | Malito | robots blocked | – | – | website: robots.txt forbids automated access |
+| 078076 | Marano Marchesato | unknown platform | [www.comune.maranomarchesato.cs.it](https://www.comune.maranomarchesato.cs.it/amministrazione-trasparente) | www.comune.maranomarchesato.cs.it | – |
+| 078078 | Marzi | unknown platform | [trasparenzamarzi.asmenet.it](http://trasparenzamarzi.asmenet.it/) | AV2 Framework | – |
+| 078082 | Montegiordano | unknown platform | [www.enti33.it](https://www.enti33.it/COMUNEMONTEGIORDANO) | www.enti33.it | – |
+| 078083 | Morano Calabro | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 078084 | Mormanno | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 078086 | Nocara | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 078087 | Oriolo | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 078088 | Orsomarso | unknown platform | [www.trasparenza.tinnservice.com](http://www.trasparenza.tinnservice.com:8010/traspamm/home/00404880783/?idperiodosezioni=2) | www.trasparenza.tinnservice.com | transparency page: TLS/certificate error (Cannot determine the frame size or a corrupted frame was received.) |
+| 078090 | Panettieri | unknown platform | [trasparenza.golemmed.com](https://trasparenza.golemmed.com/panettieri/) | trasparenza.golemmed.com | transparency page: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 078091 | Paola | unknown platform | [www.pa33.it](https://www.pa33.it/COMUNEPAOLA) | www.pa33.it | – |
+| 078093 | Parenti | unknown platform | [www.comune.parenti.cs.it](https://www.comune.parenti.cs.it/trasparenza-parenti/index.php) | www.comune.parenti.cs.it | – |
+| 078094 | Paterno Calabro | unknown platform | [paternocalabro.nuvolapalitalsoft.it](https://paternocalabro.nuvolapalitalsoft.it/?page_id=753) | paternocalabro.nuvolapalitalsoft.it | transparency page: no answer within 25 s |
+| 078096 | Pedivigliano | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
+| 078098 | Pietrafitta | unknown platform | [www.amministrazionetrasparentepietrafitta.it](https://www.amministrazionetrasparentepietrafitta.it/) | WordPress 7.1.5 | – |
+| 078101 | Praia a Mare | unknown platform | [trasparenza.tinnvision.cloud](https://trasparenza.tinnvision.cloud/traspamm/00392090783/2/home.html) | trasparenza.tinnvision.cloud | transparency page: HTTP 429 |
+| 078104 | Roggiano Gravina | unknown platform | [trasparenzaroggianogravina.asmenet.it](http://trasparenzaroggianogravina.asmenet.it/) | AV2 Framework | – |
+| 078105 | Rogliano | unknown platform | [trasparenzarogliano.asmenet.it](http://trasparenzarogliano.asmenet.it/) | AV2 Framework | – |
+| 078106 | Rose | unknown platform | [servizionline.asmecal.it](https://servizionline.asmecal.it/rose/) | WordPress 6.7.12 | – |
+| 078107 | Roseto Capo Spulico | unknown platform | [trasparenzarosetocapospulico.asmenet.it](https://trasparenzarosetocapospulico.asmenet.it/) | AV2 Framework | – |
+| 078109 | Rota Greca | unknown platform | [trasparenzarotagreca.asmenet.it](http://trasparenzarotagreca.asmenet.it/) | AV2 Framework | – |
+| 078110 | Rovito | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 078113 | San Cosmo Albanese | unknown platform | [trasparenzasancosmoalbanese.asmenet.it](http://trasparenzasancosmoalbanese.asmenet.it/) | AV2 Framework | – |
+| 078116 | San Fili | robots blocked | [sanfili.halleyegov.it](https://sanfili.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 078117 | Sangineto | unknown platform | [trasparenzasangineto.asmenet.it](http://trasparenzasangineto.asmenet.it/) | AV2 Framework | – |
+| 078118 | San Giorgio Albanese | unknown platform | [servizionline.asmecal.it](https://servizionline.asmecal.it/sangiorgioalbanese/?page_id=36287) | WordPress 6.7.12 | – |
+| 078119 | San Giovanni In Fiore | unknown platform | [trasparenzasangiovanniinfiore.asmenet.it](http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index&p=1dex.php?action=index&p=1) | AV2 Framework | – |
+| 078124 | San Martino di Finita | unknown platform | [trasparenzasanmartinodifinita.asmenet.it](http://trasparenzasanmartinodifinita.asmenet.it/) | AV2 Framework | – |
+| 078125 | San Nicola Arcella | unknown platform | [trasparenzasannicolaarcella.asmenet.it](http://trasparenzasannicolaarcella.asmenet.it/) | AV2 Framework | – |
+| 078126 | San Pietro in Amantea | unknown platform | [trasparenzasanpietroinamantea.asmenet.it](http://trasparenzasanpietroinamantea.asmenet.it/) | AV2 Framework | – |
+| 078127 | San Pietro in Guarano | no transparency link | – | server: aruba-proxy | no link to 'Amministrazione trasparente' on the home page |
+| 078129 | Santa Caterina Albanese | website unreachable | – | – | website: the address does not exist (DNS) |
+| 078131 | Sant'Agata di Esaro | unknown platform | [www.trasparentesantagatadiesaro.asmenet.it](https://www.trasparentesantagatadiesaro.asmenet.it/) | CityPal CMS | – |
+| 078132 | Santa Maria del Cedro | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
+| 078137 | Scala Coeli | unknown platform | [trasparenzascalacoeli.asmenet.it](http://trasparenzascalacoeli.asmenet.it/) | AV2 Framework | – |
+| 078138 | Scalea | robots blocked | [scaleaegov.halleyas.com](https://scaleaegov.halleyas.com/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 078139 | Scigliano | unknown platform | [trasparenzascigliano.asmenet.it](http://trasparenzascigliano.asmenet.it/) | AV2 Framework | – |
+| 078140 | Serra D'Aiello | unknown platform | [trasparenzaserradaiello.asmenet.it](http://trasparenzaserradaiello.asmenet.it/) | AV2 Framework | – |
+| 078142 | Spezzano Albanese | unknown platform | [www.google.com](https://www.google.com/) | www.google.com | – |
+| 078147 | Terravecchia | unknown platform | [trasparenzaterravecchia.asmenet.it](https://trasparenzaterravecchia.asmenet.it/) | AV2 Framework | – |
+| 078148 | Torano Castello | unknown platform | [trasparenzatoranocastello.asmenet.it](http://trasparenzatoranocastello.asmenet.it/) | AV2 Framework | – |
+| 078149 | Tortora | website unreachable | – | server: BitNinja-WafPro | website: HTTP 403 |
+| 078152 | Vaccarizzo Albanese | unknown platform | [www.enti33.it](https://www.enti33.it/VACCARIZZOALBANESE) | www.enti33.it | – |
+| 078153 | Verbicaro | website unreachable | – | – | website: the address does not exist (DNS) |
+| 078154 | Villapiana | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 078157 | Corigliano-Rossano | no transparency link | – | server: openresty/1.29.2.5 | the home page is built by JavaScript: it has no link a program can follow |
+| 079003 | Amaroni | unknown platform | [79.6.247.42](http://79.6.247.42:81/cityportal/publicArea/AmministrazioneTrasparente.jsf) | 79.6.247.42 | transparency page: no answer within 25 s |
+| 079004 | Amato | unknown platform | [trasparenzaamato.asmenet.it](http://trasparenzaamato.asmenet.it/) | AV2 Framework | – |
+| 079007 | Argusto | unknown platform | [argusto.nuvolapalitalsoft.it](https://argusto.nuvolapalitalsoft.it/?page_id=753) | argusto.nuvolapalitalsoft.it | transparency page: no answer within 25 s |
+| 079009 | Belcastro | unknown platform | [trasparenzabelcastro.asmenet.it](https://trasparenzabelcastro.asmenet.it/) | AV2 Framework | – |
+| 079011 | Borgia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 079012 | Botricello | website unreachable | – | – | website: no answer within 25 s |
+| 079017 | Caraffa di Catanzaro | unknown platform | [trasparenzacaraffadicatanzaro.asmenet.it](https://trasparenzacaraffadicatanzaro.asmenet.it/) | AV2 Framework | – |
+| 079018 | Cardinale | unknown platform | [www.comune.cardinale.cz.it](https://www.comune.cardinale.cz.it/cardinale/zf/index.php/trasparenza/index/index) | www.comune.cardinale.cz.it | – |
+| 079024 | Cenadi | unknown platform | [cenadi.nuvolapalitalsoft.it](https://cenadi.nuvolapalitalsoft.it/?page_id=753) | cenadi.nuvolapalitalsoft.it | transparency page: no answer within 25 s |
+| 079025 | Centrache | unknown platform | [comune.centrache.cz.it](https://comune.centrache.cz.it/amministrazione-trasparente) | comune.centrache.cz.it | – |
+| 079029 | Chiaravalle Centrale | unknown platform | [portale5.halleysud.it](https://portale5.halleysud.it/chiarava/zf/index.php/trasparenza/index/index) | portale5.halleysud.it | – |
+| 079030 | Cicala | unknown platform | [trasparenzacicala.asmenet.it](https://trasparenzacicala.asmenet.it/) | AV2 Framework | – |
+| 079034 | Cortale | unknown platform | [trasparenzafiumefreddobruzio.asmenet.it](http://trasparenzafiumefreddobruzio.asmenet.it/) | AV2 Framework | – |
+| 079036 | Cropani | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
+| 079039 | Curinga | unknown platform | [curinga.contrasparenza.it](https://curinga.contrasparenza.it/trasparenza/) | curinga.contrasparenza.it | – |
+| 079047 | Falerna | unknown platform | [trasparenzafalerna.asmenet.it](http://trasparenzafalerna.asmenet.it/) | AV2 Framework | – |
+| 079048 | Feroleto Antico | unknown platform | [www.pa33.it](https://www.pa33.it/(S(vbmbns0pbvue5z10kmtz32gd%29%29/FEROLETOANTICOCZ/#1_0_0) | www.pa33.it | – |
+| 079052 | Fossato Serralta | website unreachable | – | – | no usable website address in IndicePA |
+| 079055 | Gagliato | unknown platform | [www.comune.gagliato.cz.it](https://www.comune.gagliato.cz.it/index.php?action=index&p=10160) | CityPal CMS | – |
+| 079056 | Gasperina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 079058 | Gimigliano | unknown platform | [trasparenzagimigliano.asmenet.it](http://trasparenzagimigliano.asmenet.it/) | AV2 Framework | – |
+| 079060 | Gizzeria | unknown platform | [trasparenzagizzeria.asmenet.it](https://trasparenzagizzeria.asmenet.it/) | AV2 Framework | – |
+| 079061 | Guardavalle | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 079068 | Magisano | website unreachable | – | – | website: the address does not exist (DNS) |
+| 079074 | Martirano Lombardo | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 079077 | Miglierina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 079080 | Montauro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 079081 | Montepaone | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 079083 | Motta Santa Lucia | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
+| 079087 | Nocera Terinese | unknown platform | [www.comune.noceraterinese.cz.it](https://www.comune.noceraterinese.cz.it/nocerater/zf/index.php/trasparenza/index/index) | www.comune.noceraterinese.cz.it | – |
+| 079088 | Olivadi | unknown platform | [olivadi.contrasparenza.it](https://olivadi.contrasparenza.it/trasparenza/) | olivadi.contrasparenza.it | – |
+| 079089 | Palermiti | website unreachable | – | – | website: TLS/certificate error (Received an unexpected EOF or 0 bytes from the transport stream.) |
+| 079092 | Pentone | unknown platform | [trasparenzapentone.asmenet.it](http://trasparenzapentone.asmenet.it/index.php?action=index&p=1) | AV2 Framework | – |
+| 079094 | Petrizzi | unknown platform | [petrizzi.contrasparenza.it](https://petrizzi.contrasparenza.it/trasparenza/) | petrizzi.contrasparenza.it | – |
+| 079095 | Petrona | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 079096 | Pianopoli | unknown platform | [www.pa33.it](https://www.pa33.it/(S(cg55wfxqumclealqytabgn01%29%29/pianopolicz/#1_0_0.) | www.pa33.it | – |
+| 079099 | Platania | unknown platform | [trasparenzaplatania.asmenet.it](http://trasparenzaplatania.asmenet.it/) | AV2 Framework | – |
+| 079110 | San Mango D'Aquino | unknown platform | [trasparenzasanmangodaquino.asmenet.it](http://trasparenzasanmangodaquino.asmenet.it/index.php?action=index&p=1) | AV2 Framework | – |
+| 079116 | San Sostene | unknown platform | [www.comune.sansostene.cz.it](https://www.comune.sansostene.cz.it/home.html) | www.comune.sansostene.cz.it | – |
+| 079117 | Santa Caterina dello Ionio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 079118 | Sant'Andrea Apostolo dello Jonio | unknown platform | [trasparenza.comunesantandrea.it](http://trasparenza.comunesantandrea.it/) | AV2 Framework | – |
+| 079122 | San Vito sullo Ionio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 079123 | Satriano | unknown platform | [trasparenzasatriano.asmenet.it](http://trasparenzasatriano.asmenet.it/) | AV2 Framework | – |
+| 079126 | Sellia | unknown platform | [servizionline.asmecal.it](https://servizionline.asmecal.it/sellia/?page_id=753) | WordPress 6.7.12 | – |
+| 079127 | Sellia Marina | unknown platform | [trasparenzaselliamarina.asmenet.it](http://trasparenzaselliamarina.asmenet.it/) | AV2 Framework | – |
+| 079129 | Serrastretta | unknown platform | [www.pa33.it](https://www.pa33.it/SERRASTRETTACZ#1_0_0) | www.pa33.it | – |
+| 079130 | Sersale | unknown platform | [trasparenzasersale.asmenet.it](http://trasparenzasersale.asmenet.it/index.php?action=index&p=1) | AV2 Framework | – |
+| 079138 | Soveria Mannelli | unknown platform | [comune.soveriamannelli.cz.it](https://comune.soveriamannelli.cz.it/amministrazione/amministrazione-trasparente/) | WordPress 7.2 | – |
+| 079139 | Soveria Simeri | unknown platform | [trasparenzasoveriasimeri.asmenet.it](http://trasparenzasoveriasimeri.asmenet.it/) | AV2 Framework | – |
+| 079142 | Squillace | no transparency link | – | server: Apache | no link to 'Amministrazione trasparente' on the home page |
+| 079143 | Staletti' | website unreachable | – | – | website: TLS/certificate error (Received an unexpected EOF or 0 bytes from the transport stream.) |
+| 079146 | Taverna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 079148 | Torre di Ruggiero | unknown platform | [comune.torrediruggiero.cz.it](https://comune.torrediruggiero.cz.it/documenti/2439765/amministrazione-trasparente) | comune.torrediruggiero.cz.it | – |
+| 079151 | Vallefiorita | unknown platform | [vallefiorita.nuvolapalitalsoft.it](https://vallefiorita.nuvolapalitalsoft.it/?page_id=753) | vallefiorita.nuvolapalitalsoft.it | transparency page: no answer within 25 s |
+| 081003 | Calatafimi Segesta | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 081005 | Castellammare del Golfo | website unreachable | – | – | website: no answer within 25 s |
+| 081009 | Favignana | unknown platform | [trasparenza.comune.favignana.tp.it](http://trasparenza.comune.favignana.tp.it/zf/index.php/trasparenza/index/index) | trasparenza.comune.favignana.tp.it | transparency page: no answer within 25 s |
+| 081013 | Paceco | robots blocked | – | – | website: robots.txt forbids automated access |
+| 081014 | Pantelleria | unknown platform | [egov.comune.pantelleria.tp.it](https://egov.comune.pantelleria.tp.it/zf/index.php/trasparenza/index/index) | egov.comune.pantelleria.tp.it | transparency page: no answer within 25 s |
+| 081015 | Partanna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 081016 | Poggioreale | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 081017 | Salaparuta | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 081019 | Santa Ninfa | website unreachable | – | – | website: no answer within 25 s |
+| 081021 | Trapani | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 081024 | Petrosino | unknown platform | [servizionline.comune.petrosino.tp.it](http://servizionline.comune.petrosino.tp.it/petrosino/zf/index.php/trasparenza/index/index) | servizionline.comune.petrosino.tp.it | transparency page: no answer within 25 s |
+| 082001 | Alia | robots blocked | [asp.urbi.it](https://asp.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n200046) | asp.urbi.it | transparency page: robots.txt forbids automated access |
+| 082002 | Alimena | no transparency link | – | server: openresty/1.29.2.5 | the home page is built by JavaScript: it has no link a program can follow |
+| 082005 | Altofonte | unknown platform | [www.comune.altofonte.pa.it](https://www.comune.altofonte.pa.it/amministrazione-trasparente/) | WordPress 6.2.2 | – |
+| 082007 | Balestrate | website unreachable | – | – | website: no answer within 25 s |
+| 082008 | Baucina | website unreachable | – | – | website: no answer within 25 s |
+| 082009 | Belmonte Mezzagno | unknown platform | [trasparenza.comune.belmonte.pa.it](https://trasparenza.comune.belmonte.pa.it/belmonte/zf/index.php/trasparenza/index/index) | trasparenza.comune.belmonte.pa.it | transparency page: no answer within 25 s |
+| 082010 | Bisacquino | unknown platform | [www.comune.bisacquino.pa.it](https://www.comune.bisacquino.pa.it/zf/index.php/trasparenza/index/index) | www.comune.bisacquino.pa.it | – |
+| 082011 | Bolognetta | website unreachable | – | – | website: no answer within 25 s |
+| 082013 | Borgetto | unknown platform | [www.comune.borgetto.pa.it](https://www.comune.borgetto.pa.it/servizio/amministrazione-trasparente/) | WordPress 7.0.2 | – |
+| 082014 | Caccamo | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n201838&w3cbt=S) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 082015 | Caltavuturo | unknown platform | [comune.caltavuturo.pa.it](https://comune.caltavuturo.pa.it/amministrazione-trasparente/) | WP Rocket 3.19.0.1 | – |
+| 082017 | Campofelice di Roccella | unknown platform | [servizi.comune.campofelicediroccella.pa.it](https://servizi.comune.campofelicediroccella.pa.it/zf/index.php/trasparenza/index/index) | servizi.comune.campofelicediroccella.pa.it | transparency page: no answer within 25 s |
+| 082019 | Camporeale | unknown platform | [web14.immediaspa.com](https://web14.immediaspa.com/camporeale/zf/index.php/trasparenza/index/index) | web14.immediaspa.com | transparency page: no answer within 25 s |
+| 082022 | Castelbuono | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 082023 | Casteldaccia | website unreachable | – | – | website: no answer within 25 s |
+| 082024 | Castellana Sicula | website unreachable | – | – | website: no answer within 25 s |
+| 082025 | Castronovo di Sicilia | unknown platform | [trasparenza.comune.castronovodisicilia.pa.it](https://trasparenza.comune.castronovodisicilia.pa.it/) | WordPress 6.9.12 | – |
+| 082026 | Cefala' Diana | website unreachable | – | – | website: no answer within 25 s |
+| 082027 | Cefalu' | unknown platform | [egov.comune.cefalu.pa.it](https://egov.comune.cefalu.pa.it/cefalu/zf/index.php/trasparenza?menu=416) | egov.comune.cefalu.pa.it | transparency page: no answer within 25 s |
+| 082028 | Cerda | website unreachable | – | – | website: no answer within 25 s |
+| 082029 | Chiusa Sclafani | website unreachable | – | – | website: no answer within 25 s |
+| 082030 | Ciminna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 082032 | Collesano | unknown platform | [cloudpa.golemnet.it](https://cloudpa.golemnet.it/collesano/at-pa) | cloudpa.golemnet.it | – |
+| 082033 | Contessa Entellina | website unreachable | – | – | website: no answer within 25 s |
+| 082034 | Corleone | website unreachable | – | – | website: no answer within 25 s |
+| 082035 | Ficarazzi | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 082039 | Giuliana | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 082040 | Godrano | website unreachable | – | – | website: no answer within 25 s |
+| 082041 | Gratteri | website unreachable | – | – | website: no answer within 25 s |
+| 082042 | Isnello | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 082043 | Isola delle Femmine | website unreachable | – | – | website: no answer within 25 s |
+| 082044 | Lascari | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 082046 | Marineo | website unreachable | – | – | website: no answer within 25 s |
+| 082047 | Mezzojuso | website unreachable | – | – | website: no answer within 25 s |
+| 082048 | Misilmeri | website unreachable | – | – | website: the address does not exist (DNS) |
+| 082049 | Monreale | website unreachable | – | – | website: the address does not exist (DNS) |
+| 082050 | Montelepre | website unreachable | – | – | website: the address does not exist (DNS) |
+| 082051 | Montemaggiore Belsito | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=wt00041349&w3cbt=S) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 082053 | Palermo | unknown platform | [trasparenza.comune.palermo.it](https://trasparenza.comune.palermo.it/) | trasparenza.comune.palermo.it | – |
+| 082056 | Petralia Sottana | website unreachable | – | – | website: the address does not exist (DNS) |
+| 082057 | Piana Degli Albanesi | website unreachable | – | – | website: the address does not exist (DNS) |
+| 082059 | Pollina | unknown platform | [sitotematico.comune.pollina.pa.it](https://sitotematico.comune.pollina.pa.it/pollina/zf/index.php/trasparenza) | sitotematico.comune.pollina.pa.it | transparency page: no answer within 25 s |
+| 082060 | Prizzi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 082061 | Roccamena | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 082062 | Roccapalumba | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 082063 | San Cipirello | unknown platform | [servizi.comune.sancipirello.pa.it](https://servizi.comune.sancipirello.pa.it/zf/index.php/trasparenza) | servizi.comune.sancipirello.pa.it | – |
+| 082064 | San Giuseppe Jato | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 082065 | San Mauro Castelverde | website unreachable | – | – | website: no answer within 25 s |
+| 082066 | Santa Cristina Gela | unknown platform | [portale1.halleysud.it](https://portale1.halleysud.it/santacristi/zf/index.php/trasparenza/index/index) | portale1.halleysud.it | – |
+| 082067 | Santa Flavia | unknown platform | [trasparenza.comune.santaflavia.pa.it](https://trasparenza.comune.santaflavia.pa.it/zf/index.php/trasparenza/index/index) | trasparenza.comune.santaflavia.pa.it | – |
+| 082068 | Sciara | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 082072 | Torretta | unknown platform | [www.operapiamangione1811.com](https://www.operapiamangione1811.com/trasparenza) | Wix.com Website Builder | – |
+| 082076 | Valledolmo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 082077 | Ventimiglia di Sicilia | website unreachable | – | – | website: no answer within 25 s |
+| 082080 | Villafrati | unknown platform | [portale6.halleysud.it](https://portale6.halleysud.it/villafra/zf/index.php/trasparenza/index/index) | portale6.halleysud.it | – |
+| 082081 | Scillato | unknown platform | [www.comunescillato.pa.it](https://www.comunescillato.pa.it/zf/index.php/trasparenza/index/index) | www.comunescillato.pa.it | – |
+| 083005 | Barcellona Pozzo di Gotto | unknown platform | [servizi.comune.barcellonapozzodigotto.me.it](https://servizi.comune.barcellonapozzodigotto.me.it/barcellona/zf/index.php/trasparenza/index/index) | servizi.comune.barcellonapozzodigotto.me.it | transparency page: no answer within 25 s |
+| 083007 | Brolo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 083008 | Capizzi | unknown platform | [www.onlinepa.info](https://www.onlinepa.info/index.php?page=moduli&mod=6&ente=89) | www.onlinepa.info | – |
+| 083009 | Capo D'Orlando | unknown platform | [albo.comune.capodorlando.me.it](https://albo.comune.capodorlando.me.it/zf/index.php/trasparenza/index/index) | albo.comune.capodorlando.me.it | transparency page: no answer within 25 s |
+| 083013 | Castel di Lucio | unknown platform | [casteldilucio.intradata.it](http://casteldilucio.intradata.it/dlvo33_foia/) | casteldilucio.intradata.it | transparency page: no answer within 25 s |
+| 083014 | Castell'Umberto | unknown platform | [servizi.comune.castellumberto.me.it](https://servizi.comune.castellumberto.me.it/zf/index.php/trasparenza/index/index) | servizi.comune.castellumberto.me.it | transparency page: no answer within 25 s |
+| 083016 | Castroreale | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/castroreale/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 083017 | Cesaro' | website unreachable | – | – | website: no answer within 25 s |
+| 083018 | Condro' | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 083020 | Ficarra | website unreachable | – | – | website: no answer within 25 s |
+| 083021 | Fiumedinisi | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=wt00039540&w3cbt=S&fbclid=IwY2xjawPSBi1leHRuA2FlbQIxMABicmlkETFQZFM3bU1xSk91QkdUU0RJc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHj-t2wyrtnCu97ber8Fi1epVQ66x8wBS1BaJh5k5R04ulJOvDwdkrt_nJhzf_aem_7K88uNXHl99PnXZKm-K7KA) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 083022 | Floresta | unknown platform | [www.comune.floresta.me.it](https://www.comune.floresta.me.it/trasparenza/default.aspx) | www.comune.floresta.me.it | – |
+| 083023 | Fondachelli Fantina | unknown platform | [fondachelli.intradata.it](http://fondachelli.intradata.it/dlvo33_foia/index.htm) | fondachelli.intradata.it | transparency page: no answer within 25 s |
+| 083025 | Francavilla di Sicilia | website unreachable | – | – | website: no answer within 25 s |
+| 083029 | Gaggi | website unreachable | – | – | website: the address does not exist (DNS) |
+| 083032 | Giardini Naxos | unknown platform | [web13.immediaspa.com](https://web13.immediaspa.com/giardini/zf/index.php/trasparenza/index/index) | web13.immediaspa.com | transparency page: no answer within 25 s |
+| 083033 | Gioiosa Marea | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 083035 | Gualtieri Sicamino' | unknown platform | [comune.gualtieri.me.it](https://comune.gualtieri.me.it/amministrazione-trasparente) | comune.gualtieri.me.it | – |
+| 083038 | Letojanni | unknown platform | [www.comune.letojanni.me.it](https://www.comune.letojanni.me.it/amministraz-trasp/) | WordPress 7.1.5 | – |
+| 083041 | Lipari | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 083042 | Longi | unknown platform | [www.comune.longi.me.it](https://www.comune.longi.me.it/amministrazione-trasparente/) | Città Digitale CMS | – |
+| 083049 | Milazzo | unknown platform | [ex.comune.milazzo.me.it](https://ex.comune.milazzo.me.it/) | WordPress 7.1.3 | – |
+| 083051 | Mirto | unknown platform | [www.comune.mirto.me.it](https://www.comune.mirto.me.it/amministrazione-trasparente/) | Città Digitale CMS | – |
+| 083052 | Mistretta | unknown platform | [www.comune.mistretta.me.it](https://www.comune.mistretta.me.it/Dettaglioargomenti?IDCategoria=25150) | www.comune.mistretta.me.it | – |
+| 083053 | Moio Alcantara | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 083055 | Mongiuffi Melia | unknown platform | [comune.mongiuffimelia.me.it](https://comune.mongiuffimelia.me.it/amministrazione-trasparente/) | comune.mongiuffimelia.me.it | – |
+| 083056 | Montagnareale | website unreachable | – | – | website: no answer within 25 s |
+| 083057 | Montalbano Elicona | robots blocked | [www.servizipa.cloud](https://www.servizipa.cloud/comuni/montalbano/ammin_trasp.asp?com=183&ct=) | www.servizipa.cloud | transparency page: robots.txt forbids automated access |
+| 083059 | Motta d'Affermo | unknown platform | [mottadaffermo.intradata.it](http://mottadaffermo.intradata.it/dlvo33_foia/index.htm) | mottadaffermo.intradata.it | – |
+| 083060 | Naso | unknown platform | [comunenaso.amministrazioneaperta.it](https://comunenaso.amministrazioneaperta.it/) | comunenaso.amministrazioneaperta.it | – |
+| 083064 | Pace del Mela | unknown platform | [web13.immediaspa.com](https://web13.immediaspa.com/pacedmela/zf/index.php/trasparenza/index/index) | web13.immediaspa.com | transparency page: no answer within 25 s |
+| 083065 | Pagliara | unknown platform | [comune.pagliara.me.it](https://comune.pagliara.me.it/amministrazione/amministrazione-trasparente/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 083066 | Patti | unknown platform | [portale5.halleysud.it](https://portale5.halleysud.it/patti/zf/index.php/trasparenza/index/index) | portale5.halleysud.it | – |
+| 083067 | Pettineo | robots blocked | [dgegovpa.it](https://dgegovpa.it/Pettineo/AmministrazioneTrasparente/AmministrazioneTrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
+| 083068 | Piraino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 083070 | Reitano | robots blocked | [dgegovpa.it](https://dgegovpa.it/Reitano/amministrazionetrasparente/amministrazionetrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
+| 083074 | Roccella Valdemone | website unreachable | – | – | website: no answer within 25 s |
+| 083075 | Rodi' Milici | unknown platform | [www.comune.rodimilici.me.it](https://www.comune.rodimilici.me.it/amministraz-trasp/) | WordPress 7.1.5 | – |
+| 083077 | San Filippo del Mela | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 083079 | San Marco d'Alunzio | website unreachable | – | – | website: no answer within 25 s |
+| 083080 | San Pier Niceto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 083081 | San Piero Patti | unknown platform | [servizi.comune.sanpieropatti.me.it](https://servizi.comune.sanpieropatti.me.it/sppatti/zf/index.php/trasparenza/index/index) | servizi.comune.sanpieropatti.me.it | transparency page: no answer within 25 s |
+| 083083 | Santa Domenica Vittoria | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 083084 | Sant'Agata di Militello | website unreachable | – | – | website: no answer within 25 s |
+| 083085 | Sant'Alessio Siculo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 083086 | Santa Lucia del Mela | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 083090 | San Teodoro - Sicilia | website unreachable | – | – | website: no answer within 25 s |
+| 083091 | Santo Stefano di Camastra | robots blocked | [dgegovpa.it](https://dgegovpa.it/santostefano/amministrazionetrasparente/amministrazionetrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
+| 083095 | Sinagra | website unreachable | – | server: Web | website: HTTP 504 |
+| 083098 | Torregrotta | unknown platform | [servizi.comune.torregrotta.me.it](https://servizi.comune.torregrotta.me.it/torregrotta/po/il-comune-informa.php?x=) | servizi.comune.torregrotta.me.it | transparency page: no answer within 25 s |
+| 083099 | Tortorici | website unreachable | – | – | website: no answer within 25 s |
+| 083100 | Tripi | unknown platform | [www.comune.tripi.me.it](https://www.comune.tripi.me.it/Amministrazione-Trasparente) | www.comune.tripi.me.it | – |
+| 083103 | Valdina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 083104 | Venetico | unknown platform | [trasparenza.comune.venetico.me.it](https://trasparenza.comune.venetico.me.it/venetico/zf/index.php/trasparenza/index/index) | trasparenza.comune.venetico.me.it | transparency page: no answer within 25 s |
+| 083105 | Villafranca Tirrena | unknown platform | [www.onlinepa.info](https://www.onlinepa.info/index.php?page=moduli&mod=6&ente=15) | www.onlinepa.info | – |
+| 083107 | Acquedolci | no transparency link | – | server: Microsoft-IIS/10.0 | the home page is built by JavaScript: it has no link a program can follow |
+| 083108 | Torrenova | robots blocked | [www.servizipa.cloud](https://www.servizipa.cloud/comuni/torrenova_n/ammin_trasp.asp?com=205&ct=) | www.servizipa.cloud | transparency page: robots.txt forbids automated access |
+| 084002 | Alessandria della Rocca | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 084003 | Aragona | unknown platform | [www.enti33.it](https://www.enti33.it/COMUNEARAGONA) | www.enti33.it | – |
+| 084004 | Bivona | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 084008 | Camastra | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 084009 | Cammarata | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 084010 | Campobello di Licata | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n200119) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 084012 | Casteltermini | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 084013 | Castrofilippo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 084014 | Cattolica Eraclea | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 084015 | Cianciana | unknown platform | [trasparenza.comune.cianciana.ag.it](https://trasparenza.comune.cianciana.ag.it/index.php?page=moduli&mod=6&ente=62) | trasparenza.comune.cianciana.ag.it | – |
+| 084017 | Favara | website unreachable | – | – | website: no answer within 25 s |
+| 084019 | Joppolo Giancaxio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 084020 | Lampedusa e Linosa | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 084021 | Licata | website unreachable | – | – | website: no answer within 25 s |
+| 084023 | Menfi | unknown platform | [servizi.comune.menfi.ag.it](https://servizi.comune.menfi.ag.it/menfi/zf/index.php/trasparenza/index/index) | servizi.comune.menfi.ag.it | transparency page: no answer within 25 s |
+| 084025 | Montevago | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 084026 | Naro | website unreachable | – | – | website: no answer within 25 s |
+| 084027 | Palma di Montechiaro | website unreachable | – | server: CloudFront | website: HTTP 403 |
+| 084028 | Porto Empedocle | unknown platform | [servizi.comune.portoempedocle.ag.it](https://servizi.comune.portoempedocle.ag.it/zf/index.php/trasparenza) | servizi.comune.portoempedocle.ag.it | transparency page: no answer within 25 s |
+| 084029 | Racalmuto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 084030 | Raffadali | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1201794) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 084031 | Ravanusa | robots blocked | [servizi.comune.ravanusa.ag.it](https://servizi.comune.ravanusa.ag.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200698&w3cbt=S) | servizi.comune.ravanusa.ag.it | transparency page: robots.txt forbids automated access |
+| 084032 | Realmonte | unknown platform | [80.88.89.218](http://80.88.89.218/realmonte/zf/index.php/trasparenza/index/index) | 80.88.89.218 | – |
+| 084033 | Ribera | no transparency link | – | server: Apache/2.4.66 (Ubuntu) | no link to 'Amministrazione trasparente' on the home page |
+| 084035 | San Biagio Platani | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=wt00035339) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 084036 | San Giovanni Gemini | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 084037 | Santa Elisabetta | website unreachable | – | – | website: no answer within 25 s |
+| 084038 | Santa Margherita di Belice | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=wt00033773&w3cbt=S) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 084039 | Sant'Angelo Muxaro | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/solhome.sto?DB_NAME=wt00027410) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 084040 | Santo Stefano Quisquina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 084041 | Sciacca | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) |
+| 084042 | Siculiana | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 084043 | Villafranca Sicula | website unreachable | – | – | website: no answer within 25 s |
+| 085001 | Acquaviva Platani | unknown platform | [w49.comune.acquavivaplatani.cl.it](https://w49.comune.acquavivaplatani.cl.it/amministrazione-trasparente/) | WordPress 5.5.3 | – |
+| 085002 | Bompensiere | website unreachable | – | – | website: no answer within 25 s |
+| 085003 | Butera | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
+| 085005 | Campofranco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 085006 | Delia | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 085008 | Marianopoli | website unreachable | – | – | website: no answer within 25 s |
+| 085009 | Mazzarino | robots blocked | – | – | website: robots.txt forbids automated access |
+| 085010 | Milena | website unreachable | – | – | website: no answer within 25 s |
+| 085011 | Montedoro | website unreachable | – | – | website: no answer within 25 s |
+| 085012 | Mussomeli | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 085013 | Niscemi | robots blocked | – | – | website: robots.txt forbids automated access |
+| 085014 | Resuttano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 085015 | Riesi | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 085016 | San Cataldo | unknown platform | [egov.comune.san-cataldo.cl.it](https://egov.comune.san-cataldo.cl.it/sancat/zf/index.php/trasparenza/index/index) | egov.comune.san-cataldo.cl.it | – |
+| 085017 | Santa Caterina Villarmosa | website unreachable | – | – | website: no answer within 25 s |
+| 085018 | Serradifalco | unknown platform | [servizi.comune.serradifalco.cl.it](http://servizi.comune.serradifalco.cl.it/zf/index.php/trasparenza) | servizi.comune.serradifalco.cl.it | transparency page: no answer within 25 s |
+| 085019 | Sommatino | website unreachable | – | – | website: no answer within 25 s |
+| 085020 | Sutera | website unreachable | – | – | website: no answer within 25 s |
+| 085021 | Vallelunga Pratameno | website unreachable | – | – | website: no answer within 25 s |
+| 085022 | Villalba | website unreachable | – | – | website: no answer within 25 s |
+| 086002 | Aidone | unknown platform | [halley-web.aidone.comunein.cloud](https://halley-web.aidone.comunein.cloud/zf/index.php/trasparenza/index/index) | halley-web.aidone.comunein.cloud | – |
+| 086003 | Assoro | unknown platform | [www.comune.assoro.en.it](https://www.comune.assoro.en.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 086005 | Calascibetta | unknown platform | [www.comune.calascibetta.en.it](https://www.comune.calascibetta.en.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 086006 | Catenanuova | unknown platform | [www.comune.catenanuova.en.it](https://www.comune.catenanuova.en.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 086007 | Centuripe | robots blocked | – | – | website: robots.txt forbids automated access |
+| 086010 | Gagliano Castelferrato | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
+| 086011 | Leonforte | robots blocked | – | – | website: robots.txt forbids automated access |
+| 086012 | Nicosia | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n201401&w3cbt=S) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 086014 | Piazza Armerina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 086015 | Pietraperzia | unknown platform | [cloudpa.golemnet.it](https://cloudpa.golemnet.it/pietraperzia/at-pa/) | cloudpa.golemnet.it | – |
+| 086016 | Regalbuto | unknown platform | [www.comune.regalbuto.en.it](https://www.comune.regalbuto.en.it/it/sezione/page/amministrazione-trasparente) | www.comune.regalbuto.en.it | – |
+| 086019 | Valguarnera Caropepe | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 086020 | Villarosa | website unreachable | – | – | website: no answer within 25 s |
+| 087001 | Aci Bonaccorsi | unknown platform | [servizi.comune.acibonaccorsi.ct.it](https://servizi.comune.acibonaccorsi.ct.it/zf/index.php/trasparenza/index/index) | servizi.comune.acibonaccorsi.ct.it | transparency page: no answer within 25 s |
+| 087003 | Aci Catena | unknown platform | [trasparenza.comune.acicatena.ct.it](https://trasparenza.comune.acicatena.ct.it/) | trasparenza.comune.acicatena.ct.it | transparency page: HTTP 500 |
+| 087005 | Aci Sant'Antonio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 087006 | Adrano | website unreachable | – | – | website: no answer within 25 s |
+| 087009 | Bronte | website unreachable | – | – | website: no answer within 25 s |
+| 087012 | Camporotondo Etneo | website unreachable | – | – | website: no answer within 25 s |
+| 087014 | Castiglione di Sicilia | unknown platform | [trasparenza.comune.castiglionedisicilia.ct.it](http://trasparenza.comune.castiglionedisicilia.ct.it/cms_trasparenza/default.aspx?0*0*0*1) | trasparenza.comune.castiglionedisicilia.ct.it | – |
+| 087015 | Catania | website unreachable | – | – | website: no answer within 25 s |
+| 087016 | Fiumefreddo di Sicilia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 087018 | Grammichele | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 087020 | Licodia Eubea | unknown platform | [portale3.halleysud.it](https://portale3.halleysud.it/leubea/zf/index.php/trasparenza/index/index) | portale3.halleysud.it | – |
+| 087021 | Linguaglossa | website unreachable | – | – | website: no answer within 25 s |
+| 087022 | Maletto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 087025 | Militello in Val di Catania | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 087026 | Milo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 087027 | Mineo | unknown platform | [web13.immediaspa.com](https://web13.immediaspa.com/mineo/zf/index.php/trasparenza/index/index) | web13.immediaspa.com | transparency page: no answer within 25 s |
+| 087028 | Mirabella Imbaccari | robots blocked | – | – | website: robots.txt forbids automated access |
+| 087030 | Motta Sant'Anastasia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 087036 | Raddusa | website unreachable | – | – | website: no answer within 25 s |
+| 087038 | Randazzo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 087039 | Riposto | website unreachable | – | – | website: no answer within 25 s |
+| 087040 | San Cono | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 087041 | San Giovanni La Punta | unknown platform | [servizi.comune.sangiovannilapunta.ct.it](https://servizi.comune.sangiovannilapunta.ct.it/zf/index.php/trasparenza/index/index) | servizi.comune.sangiovannilapunta.ct.it | transparency page: no answer within 25 s |
+| 087043 | San Michele di Ganzaria | unknown platform | [trasparenza.comune.sanmichelediganzaria.ct.it](https://trasparenza.comune.sanmichelediganzaria.ct.it/) | trasparenza.comune.sanmichelediganzaria.ct.it | – |
+| 087044 | San Pietro Clarenza | unknown platform | [www.comunesanpietroclarenza.it](https://www.comunesanpietroclarenza.it/spclarenza/zf/index.php/trasparenza/index/index) | www.comunesanpietroclarenza.it | – |
+| 087046 | Sant'Alfio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 087048 | Santa Venerina | website unreachable | – | – | website: no answer within 25 s |
+| 087049 | Scordia | unknown platform | [servizionline.comune.scordia.ct.it](https://servizionline.comune.scordia.ct.it/zf/index.php/trasparenza/) | servizionline.comune.scordia.ct.it | transparency page: no answer within 25 s |
+| 087050 | Trecastagni | robots blocked | [trecastagni.halleyegov.it](https://trecastagni.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 087052 | Valverde CT | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 087053 | Viagrande | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 087056 | Mazzarrone | unknown platform | [mazzarrone.comuneweb.it](https://mazzarrone.comuneweb.it/Content/landingContent/?AmministrazioneTrasparente) | mazzarrone.comuneweb.it | transparency page: no answer within 25 s |
+| 087058 | Ragalna | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n90508) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 088003 | Comiso | unknown platform | [comiso-documentale.palgpi.it](https://comiso-documentale.palgpi.it/traspa/trasparenzaonline/avviotrasparenza.jsf) | comiso-documentale.palgpi.it | transparency page: HTTP 403 |
+| 088004 | Giarratana | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) |
+| 088006 | Modica | website unreachable | – | – | website: no answer within 25 s |
+| 088008 | Pozzallo | unknown platform | [www.comune.pozzallo.rg.it](https://www.comune.pozzallo.rg.it/pozzallo/zf/index.php/trasparenza/index/index) | www.comune.pozzallo.rg.it | – |
+| 088011 | Scicli | website unreachable | – | server: CloudFront | website: HTTP 403 |
+| 088012 | Vittoria | unknown platform | [trasparenza.comune.vittoria.rg.it](https://trasparenza.comune.vittoria.rg.it/zf/index.php/trasparenza/index/index) | trasparenza.comune.vittoria.rg.it | – |
+| 089002 | Avola | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 089003 | Buccheri | unknown platform | [portale8.halleysud.it](https://portale8.halleysud.it/buccheri/zf/index.php/trasparenza/index/index) | portale8.halleysud.it | – |
+| 089005 | Canicattini Bagni | unknown platform | [web14.immediaspa.com](https://web14.immediaspa.com/canicattini/hh/index.php) | web14.immediaspa.com | transparency page: no answer within 25 s |
+| 089006 | Carlentini | website unreachable | – | – | website: no answer within 25 s |
+| 089007 | Cassaro | unknown platform | [www.comune.cassaro.sr.it](https://www.comune.cassaro.sr.it/amministrazione-trasparente/) | WordPress 6.7.2 | – |
+| 089008 | Ferla | website unreachable | – | – | website: no answer within 25 s |
+| 089009 | Floridia | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=floridia) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 089010 | Francofonte | robots blocked | – | – | website: robots.txt forbids automated access |
+| 089012 | Melilli | no transparency link | – | server: openresty/1.29.2.5 | the home page is built by JavaScript: it has no link a program can follow |
+| 089013 | Noto | unknown platform | [noto.epublic.it](https://noto.epublic.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 089016 | Rosolini | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 089017 | Siracusa | website unreachable | – | server: CloudFront | website: HTTP 403 |
+| 089019 | Sortino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 089020 | Portopalo di Capo Passero | unknown platform | [web9.immediaspa.com](https://web9.immediaspa.com/portopalo/zf/index.php/trasparenza/index/index) | web9.immediaspa.com | transparency page: no answer within 25 s |
+| 089021 | Priolo Gargallo | website unreachable | – | – | website: no answer within 25 s |
+| 101003 | Carfizzi | unknown platform | [servizionline.asmecal.it](https://servizionline.asmecal.it/carfizzi/) | WordPress 6.7.12 | – |
+| 101004 | Casabona | unknown platform | [trasparenzacasabona.asmenet.it](https://trasparenzacasabona.asmenet.it/) | AV2 Framework | – |
+| 101005 | Castelsilano | unknown platform | [trasparenzacastelsilano.asmenet.it](https://trasparenzacastelsilano.asmenet.it/) | AV2 Framework | – |
+| 101007 | Ciro' | unknown platform | [ciro.nuvolapalitalsoft.it](https://ciro.nuvolapalitalsoft.it/?page_id=753) | ciro.nuvolapalitalsoft.it | transparency page: no answer within 25 s |
+| 101008 | Ciro' Marina | unknown platform | [servizi.comune.ciromarina.kr.it](https://servizi.comune.ciromarina.kr.it/zf/index.php/trasparenza/index/index) | servizi.comune.ciromarina.kr.it | – |
+| 101011 | Crucoli | robots blocked | [servizi.comune.crucoli.kr.it](https://servizi.comune.crucoli.kr.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1201841&w3cbt=S) | servizi.comune.crucoli.kr.it | transparency page: robots.txt forbids automated access |
+| 101014 | Melissa | website unreachable | – | – | website: no answer within 25 s |
+| 101015 | Mesoraca | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 101017 | Petilia Policastro | website unreachable | – | – | website: no answer within 25 s |
+| 101018 | Roccabernarda | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 101019 | Rocca di Neto | unknown platform | [trasparenzaroccadineto.asmenet.it](http://trasparenzaroccadineto.asmenet.it/) | AV2 Framework | – |
+| 101021 | SAN NICOLA DELL'ALTO | website unreachable | – | – | website: no answer within 25 s |
+| 101022 | Santa Severina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 101023 | Savelli | website unreachable | – | – | website: no answer within 25 s |
+| 101024 | Scandale | website unreachable | – | – | website: no answer within 25 s |
+| 101025 | Strongoli | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 101026 | Umbriatico | unknown platform | [trasparenzaumbriatico.asmenet.it](http://trasparenzaumbriatico.asmenet.it/) | AV2 Framework | – |
+| 101027 | Verzino | robots blocked | [servizi.comune.verzino.kr.it](https://servizi.comune.verzino.kr.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1233106) | servizi.comune.verzino.kr.it | transparency page: robots.txt forbids automated access |
+| 102003 | Briatico | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 102004 | Brognaturo | website unreachable | – | – | website: no answer within 25 s |
+| 102006 | Cessaniti | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 102009 | Drapia | unknown platform | [www.comune.drapia.vv.it](https://www.comune.drapia.vv.it/amministrazione-trasparente.php) | www.comune.drapia.vv.it | – |
+| 102011 | Filadelfia | unknown platform | [www.comune.filadelfia.vv.it](https://www.comune.filadelfia.vv.it/index.php?action=index&p=10160) | CityPal CMS | – |
+| 102012 | Filandari | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 102013 | Filogaso | unknown platform | [trasparenzafilogaso.asmenet.it](http://trasparenzafilogaso.asmenet.it/) | AV2 Framework | – |
+| 102014 | Francavilla Angitola | unknown platform | [servizionline.asmecal.it](https://servizionline.asmecal.it/francavillaangitola/) | WordPress 6.7.12 | – |
+| 102015 | Francica | website unreachable | – | – | website: no answer within 25 s |
+| 102016 | Gerocarne | unknown platform | [trasparenzagerocarne.asmenet.it](http://trasparenzagerocarne.asmenet.it/) | AV2 Framework | – |
+| 102017 | Jonadi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 102018 | Joppolo | unknown platform | [www.comune.joppolo.vv.it](https://www.comune.joppolo.vv.it/home.html) | www.comune.joppolo.vv.it | – |
+| 102020 | Maierato | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 102023 | Monterosso Calabro | unknown platform | [trasparenzamonterossocalabro.asmenet.it](http://trasparenzamonterossocalabro.asmenet.it/) | AV2 Framework | – |
+| 102024 | Nardodipace | website unreachable | – | – | website: no answer within 25 s |
+| 102025 | Nicotera | website unreachable | – | – | website: no answer within 25 s |
+| 102027 | Pizzo | unknown platform | [trasparenzapizzo.asmenet.it](http://trasparenzapizzo.asmenet.it/) | AV2 Framework | – |
+| 102030 | Ricadi | website unreachable | – | – | website: the address does not exist (DNS) |
+| 102031 | Rombiolo | website unreachable | – | – | website: no answer within 25 s |
+| 102033 | San Costantino Calabro | website unreachable | – | – | website: the address does not exist (DNS) |
+| 102036 | Sant'Onofrio | unknown platform | [trasparenzasantonofrio.asmenet.it](http://trasparenzasantonofrio.asmenet.it/) | AV2 Framework | – |
+| 102037 | Serra San Bruno | website unreachable | – | – | website: no answer within 25 s |
+| 102038 | Simbario | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 102041 | Spadola | unknown platform | [spadola.contrasparenza.it](https://spadola.contrasparenza.it/trasparenza/) | spadola.contrasparenza.it | – |
+| 102042 | Spilinga | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 102046 | Vazzano | unknown platform | [www.enti33.it](https://www.enti33.it/VAZZANO) | www.enti33.it | – |
+| 102047 | Vibo Valentia | unknown platform | [amministrazione-trasparente.comune.vibovalentia.vv.it](https://amministrazione-trasparente.comune.vibovalentia.vv.it/) | Drupal 7 (http://drupal.org) | – |
+| 102048 | Zaccanopoli | website unreachable | – | – | website: the address does not exist (DNS) |
+| 102049 | Zambrone | website unreachable | – | – | website: no answer within 25 s |
+| 102050 | Zungri | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
 | 110002 | Barletta | no transparency link | – | server: openresty/1.29.2.5 | the home page is built by JavaScript: it has no link a program can follow |
 | 110005 | Margherita di Savoia | website unreachable | – | server: Apache/2 | website: anti-bot challenge page instead of content (retry later) |
 | 110006 | Minervino Murge | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
@@ -449,6 +881,704 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 075095 | San Cassiano | [www.comune.sancassiano.le.it](https://www.comune.sancassiano.le.it/) | – | – | – |
 | 075096 | Castro | [www.comune.castro.le.it](https://www.comune.castro.le.it/) | – | – | – |
 | 075097 | Porto Cesareo | [www.comune.portocesareo.le.it](https://www.comune.portocesareo.le.it/) | opencity | opencity | none |
+| 078001 | Acquaformosa | [www.comune.acquaformosa.cs.it](https://www.comune.acquaformosa.cs.it/) | – | siscom | available |
+| 078002 | Acquappesa | [comune.acquappesa.cs.it](https://comune.acquappesa.cs.it/) | wordpress | maggioli-jcitygov | available |
+| 078003 | Acri | [www.comune.acri.cs.it](https://www.comune.acri.cs.it/) | – | soluzionipa-openweb | none |
+| 078004 | Aiello Calabro | [comune.aiellocalabro.cs.it](https://comune.aiellocalabro.cs.it/) | wordpress | – | – |
+| 078005 | Aieta | [www.comune.aieta.cs.it](https://www.comune.aieta.cs.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 078006 | Albidona | [www.comune.albidona.cs.it](https://www.comune.albidona.cs.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 078007 | Alessandria del Carretto | [www.comune.alessandriadelcarretto.cs.it](https://www.comune.alessandriadelcarretto.cs.it/) | – | siscom | available |
+| 078008 | Altilia | [www.comune.altilia.cs.it](https://www.comune.altilia.cs.it/) | wordpress-agid | wordpress-wpgov-trasparenza | none |
+| 078009 | Altomonte | [www.comune.altomonte.cs.it](https://www.comune.altomonte.cs.it/) | siscom | siscom | available |
+| 078010 | Amantea | [www.comune.amantea.cs.it](https://www.comune.amantea.cs.it/) | – | – | – |
+| 078011 | Amendolara | [www.comune.amendolara.cs.it](https://www.comune.amendolara.cs.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 078012 | Aprigliano | [www.comune.aprigliano.cs.it](https://www.comune.aprigliano.cs.it/it) | municipium | – | – |
+| 078013 | Belmonte Calabro | [www.comune.belmontecalabro.cs.it](https://www.comune.belmontecalabro.cs.it/) | halley | halley | planned |
+| 078014 | Belsito | [belsito.asmenet.it](https://belsito.asmenet.it/) | – | – | – |
+| 078015 | Belvedere Marittimo | [comune.belvedere-marittimo.cs.it](https://comune.belvedere-marittimo.cs.it/it) | municipium | maggioli-jcitygov | available |
+| 078016 | Bianchi | [www.comune.bianchi.cs.it](https://www.comune.bianchi.cs.it/) | halley | halley | planned |
+| 078017 | Bisignano | [www.comune.bisignano.cs.it](https://www.comune.bisignano.cs.it/it) | municipium | maggioli-jcitygov | available |
+| 078018 | Bocchigliero | [comune.bocchigliero.cs.it](https://comune.bocchigliero.cs.it/) | wordpress | halley | planned |
+| 078019 | Bonifati | [comune.bonifati.cs.it](https://comune.bonifati.cs.it/it) | municipium | – | – |
+| 078020 | Buonvicino | [comune.buonvicino.cs.it](https://comune.buonvicino.cs.it/) | wordpress | maggioli-jcitygov | available |
+| 078021 | Calopezzati | [comune.calopezzati.cs.it](https://comune.calopezzati.cs.it/) | wordpress | – | – |
+| 078022 | Caloveto | [www.comune.caloveto.cs.it](https://www.comune.caloveto.cs.it/) | – | – | – |
+| 078023 | Campana | [comune.campana.cs.it](https://comune.campana.cs.it/) | wordpress | – | – |
+| 078024 | Canna | [www.comune.canna.cs.it](https://www.comune.canna.cs.it/) | – | siscom | available |
+| 078025 | Cariati | [www.comune.cariati.cs.it](https://www.comune.cariati.cs.it/) | halley | halley | planned |
+| 078026 | Carolei | [www.comune.carolei.cs.it](https://www.comune.carolei.cs.it/) | – | – | – |
+| 078027 | Carpanzano | [comune.carpanzano.cs.it](https://comune.carpanzano.cs.it/) | wordpress | – | – |
+| 078029 | Cassano Allo Ionio | [www.comune.cassanoalloionio.cs.it](https://www.comune.cassanoalloionio.cs.it/it) | municipium | maggioli-jcitygov | available |
+| 078030 | Castiglione Cosentino | [www.comune.castiglionecosentino.cs.it](https://www.comune.castiglionecosentino.cs.it/it) | municipium | maggioli-jcitygov | available |
+| 078031 | Castrolibero | [www.comune.castrolibero.cs.it](https://www.comune.castrolibero.cs.it/) | – | – | – |
+| 078032 | Castroregio | [www.comune.castroregio.cs.it](https://www.comune.castroregio.cs.it/) | – | siscom | available |
+| 078033 | Castrovillari | [comune.castrovillari.cs.it](https://comune.castrovillari.cs.it/) | – | soluzionipa-openweb | none |
+| 078034 | Celico | [www.comune.celico.cs.it](https://www.comune.celico.cs.it/it) | municipium | maggioli-jcitygov | available |
+| 078035 | Cellara | [www.comune.cellara.cs.it](https://www.comune.cellara.cs.it/) | opencity | maggioli-jcitygov | available |
+| 078036 | Cerchiara di Calabria | [www.comune.cerchiaradicalabria.cs.it](https://www.comune.cerchiaradicalabria.cs.it/) | – | siscom | available |
+| 078037 | Cerisano | [comune.cerisano.cs.it](https://comune.cerisano.cs.it/) | wordpress | – | – |
+| 078038 | Cervicati | [www.comune.cervicati.cs.it](https://www.comune.cervicati.cs.it/) | wordpress-agid | halley | planned |
+| 078039 | Cerzeto | [www.comune.cerzeto.cs.it](https://www.comune.cerzeto.cs.it/it) | municipium | maggioli-jcitygov | available |
+| 078040 | Cetraro | [comune.cetraro.cs.it](https://comune.cetraro.cs.it/) | wordpress | – | – |
+| 078041 | Civita | [www.comune.civita.cs.it](https://www.comune.civita.cs.it/) | – | siscom | available |
+| 078042 | Cleto | – | – | – | – |
+| 078043 | Colosimi | [www.comune.colosimi.cs.it](https://www.comune.colosimi.cs.it/) | wordpress | – | – |
+| 078045 | Cosenza | [www.comune.cosenza.it](https://www.comune.cosenza.it/) | – | soluzionipa-openweb | none |
+| 078046 | Cropalati | [comune.cropalati.cs.it](https://comune.cropalati.cs.it/) | wordpress | halley | planned |
+| 078047 | Crosia | [www.comunedicrosia.it](https://www.comunedicrosia.it/) | – | – | – |
+| 078048 | Diamante | [www.comune.diamante.cs.it](https://www.comune.diamante.cs.it/) | – | – | – |
+| 078049 | Dipignano | [comune.dipignano.cs.it](https://comune.dipignano.cs.it/) | wordpress | – | – |
+| 078050 | Domanico | [comune.domanico.cs.it](https://comune.domanico.cs.it/) | wordpress | – | – |
+| 078051 | Fagnano Castello | [www.comune.fagnanocastello.cs.it](https://www.comune.fagnanocastello.cs.it/it) | municipium | – | – |
+| 078052 | Falconara Albanese | [www.comune.falconaraalbanese.cs.it](https://www.comune.falconaraalbanese.cs.it/) | halley | halley | planned |
+| 078053 | Figline Vegliaturo | [comune.figlinevegliaturo.cs.it](https://comune.figlinevegliaturo.cs.it/) | wordpress | – | – |
+| 078054 | Firmo | [www.comune.firmo.cs.it](https://www.comune.firmo.cs.it/) | wordpress | maggioli-jcitygov | available |
+| 078055 | Fiumefreddo Bruzio | [www.comune.fiumefreddobruzio.cs.it](https://www.comune.fiumefreddobruzio.cs.it/) | wordpress | – | – |
+| 078056 | Francavilla Marittima | [comune.francavillamarittima.cs.it](https://comune.francavillamarittima.cs.it/) | – | siscom | available |
+| 078057 | Frascineto | [www.comune.frascineto.cs.it](https://www.comune.frascineto.cs.it/) | – | siscom | available |
+| 078058 | Fuscaldo | [www.comune.fuscaldo.cs.it](https://www.comune.fuscaldo.cs.it/) | wordpress | maggioli-jcitygov | available |
+| 078059 | Grimaldi | [www.comune.grimaldi.cs.it](https://www.comune.grimaldi.cs.it/) | opencity | – | – |
+| 078060 | Grisolia | [comune.grisolia.cs.it](https://comune.grisolia.cs.it/) | – | – | – |
+| 078061 | Guardia Piemontese | [www.comune.guardiapiemontese.cs.it](https://www.comune.guardiapiemontese.cs.it/it) | municipium | – | – |
+| 078062 | Lago | [www.comune.lago.cs.it](https://www.comune.lago.cs.it/) | – | – | – |
+| 078063 | Laino Borgo | [www.comune.lainoborgo.cs.it](https://www.comune.lainoborgo.cs.it/) | halley | halley | planned |
+| 078064 | Laino Castello | [www.comune.lainocastello.cs.it](https://www.comune.lainocastello.cs.it/) | halley | halley | planned |
+| 078065 | Lappano | [www.comune.lappano.cs.it](https://www.comune.lappano.cs.it/) | halley | maggioli-jcitygov | available |
+| 078066 | Lattarico | [comune.lattarico.cs.it](https://comune.lattarico.cs.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 078067 | Longobardi | [comune.longobardi.cs.it](https://comune.longobardi.cs.it/) | wordpress | gazzetta-amministrativa | none |
+| 078068 | Longobucco | [comune.longobucco.cs.it](https://comune.longobucco.cs.it/) | wordpress | – | – |
+| 078069 | Lungro | [comune.lungro.cs.it](https://comune.lungro.cs.it/) | – | halley | planned |
+| 078070 | Luzzi | [www.comunediluzzi.it](https://www.comunediluzzi.it/it) | municipium | maggioli-jcitygov | available |
+| 078071 | Maiera' | [www.comune.maiera.cs.it](https://www.comune.maiera.cs.it/) | – | – | – |
+| 078072 | Malito | [www.comune.malito.cs.it](https://www.comune.malito.cs.it/) | – | – | – |
+| 078073 | Malvito | [comune.malvito.cs.it](https://comune.malvito.cs.it/it) | municipium | maggioli-jcitygov | available |
+| 078074 | Mandatoriccio | [comune.mandatoriccio.cs.it](https://comune.mandatoriccio.cs.it/) | wordpress | halley | planned |
+| 078075 | Mangone | [www.comune.mangone.cs.it](https://www.comune.mangone.cs.it/) | opencity | maggioli-jcitygov | available |
+| 078076 | Marano Marchesato | [www.comune.maranomarchesato.cs.it](https://www.comune.maranomarchesato.cs.it/) | – | – | – |
+| 078077 | Marano Principato | [comune.maranoprincipato.cs.it](https://comune.maranoprincipato.cs.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 078078 | Marzi | [www.comune.marzi.cs.it](https://www.comune.marzi.cs.it/) | opencity | – | – |
+| 078079 | Mendicino | [www.comune.mendicino.cs.it](https://www.comune.mendicino.cs.it/) | wordpress-agid | wordpress-wpgov-trasparenza | none |
+| 078080 | Mongrassano | [comune.mongrassano.cs.it](https://comune.mongrassano.cs.it/) | wordpress | maggioli-jcitygov | available |
+| 078081 | Montalto Uffugo | [comune.montaltouffugo.cs.it](https://comune.montaltouffugo.cs.it/) | wordpress | maggioli-jcitygov | available |
+| 078082 | Montegiordano | [www.comune.montegiordano.cs.it](https://www.comune.montegiordano.cs.it/) | – | – | – |
+| 078083 | Morano Calabro | [www.comune.moranocalabro.cs.it](https://www.comune.moranocalabro.cs.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 078084 | Mormanno | [www.comune.mormanno.cs.it](https://www.comune.mormanno.cs.it/) | halley | halley | planned |
+| 078085 | Mottafollone | [comune.mottafollone.cs.it](https://comune.mottafollone.cs.it/) | – | siscom | available |
+| 078086 | Nocara | [www.comune.nocara.cs.it](https://www.comune.nocara.cs.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 078087 | Oriolo | [www.comune.oriolo.cs.it](https://www.comune.oriolo.cs.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 078088 | Orsomarso | [comune.orsomarso.cs.it](https://comune.orsomarso.cs.it/) | wordpress | – | – |
+| 078089 | Paludi | [comune.paludi.cs.it](https://comune.paludi.cs.it/) | wordpress | halley | planned |
+| 078090 | Panettieri | [www.comune.panettieri.cs.it](https://www.comune.panettieri.cs.it/) | – | – | – |
+| 078091 | Paola | [www.comune.paola.cs.it](https://www.comune.paola.cs.it/it) | municipium | – | – |
+| 078092 | Papasidero | [comune.papasidero.cs.it](https://comune.papasidero.cs.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 078093 | Parenti | [www.comune.parenti.cs.it](https://www.comune.parenti.cs.it/) | wordpress-agid | – | – |
+| 078094 | Paterno Calabro | [www.comune.paternocalabro.cs.it](https://www.comune.paternocalabro.cs.it/) | opencity | – | – |
+| 078096 | Pedivigliano | [www.comune.pedivigliano.cs.it](https://www.comune.pedivigliano.cs.it/) | – | – | – |
+| 078097 | Piane Crati | [comune.pianecrati.cs.it](https://comune.pianecrati.cs.it/) | wordpress | halley | planned |
+| 078098 | Pietrafitta | [comune.pietrafitta.cs.it](https://comune.pietrafitta.cs.it/) | wordpress | – | – |
+| 078099 | Pietrapaola | [comune.pietrapaola.cs.it](https://comune.pietrapaola.cs.it/) | wordpress | halley | planned |
+| 078100 | Plataci | [www.comune.plataci.cs.it](https://www.comune.plataci.cs.it/) | – | siscom | available |
+| 078101 | Praia a Mare | [www.comune.praiaamare.cs.it](https://www.comune.praiaamare.cs.it/) | wordpress-agid | – | – |
+| 078102 | Rende | [www.comune.rende.cs.it](https://www.comune.rende.cs.it/) | wordpress | soluzionipa-openweb | none |
+| 078103 | Rocca Imperiale | [www.comune.roccaimperiale.cs.it](https://www.comune.roccaimperiale.cs.it/) | – | siscom | available |
+| 078104 | Roggiano Gravina | [comune.roggianogravina.cs.it](https://comune.roggianogravina.cs.it/) | wordpress | – | – |
+| 078105 | Rogliano | [www.comune.rogliano.cs.it](https://www.comune.rogliano.cs.it/) | opencity | – | – |
+| 078106 | Rose | [comune.rose.cs.it](https://comune.rose.cs.it/) | wordpress | – | – |
+| 078107 | Roseto Capo Spulico | [www.comune.rosetocapospulico.cs.it](https://www.comune.rosetocapospulico.cs.it/) | wordpress-agid | – | – |
+| 078109 | Rota Greca | [comune.rotagreca.cs.it](https://comune.rotagreca.cs.it/) | wordpress | – | – |
+| 078110 | Rovito | [www.comune.rovito.cs.it](https://www.comune.rovito.cs.it/) | – | – | – |
+| 078111 | San Basile | [www.comune.sanbasile.cs.it](https://www.comune.sanbasile.cs.it/) | wordpress-agid | halley | planned |
+| 078112 | San Benedetto Ullano | [comune.sanbenedettoullano.cs.it](https://comune.sanbenedettoullano.cs.it/) | – | maggioli-jcitygov | available |
+| 078113 | San Cosmo Albanese | [comune.sancosmoalbanese.cs.it](https://comune.sancosmoalbanese.cs.it/) | wordpress | – | – |
+| 078114 | San Demetrio Corone | [comune.sandemetriocorone.cs.it](https://comune.sandemetriocorone.cs.it/) | – | halley | planned |
+| 078115 | San Donato di Ninea | [www.comune.sandonatodininea.cs.it](https://www.comune.sandonatodininea.cs.it/) | – | siscom | available |
+| 078116 | San Fili | [www.comune.sanfili.cs.it](https://www.comune.sanfili.cs.it/) | wordpress | halley | planned |
+| 078117 | Sangineto | [www.comune.sangineto.cs.it](https://www.comune.sangineto.cs.it/) | – | – | – |
+| 078118 | San Giorgio Albanese | [comune.sangiorgioalbanese.cs.it](https://comune.sangiorgioalbanese.cs.it/) | wordpress | – | – |
+| 078119 | San Giovanni In Fiore | [comune.sangiovanniinfiore.cs.it](https://comune.sangiovanniinfiore.cs.it/) | wordpress | – | – |
+| 078120 | San Lorenzo Bellizzi | [www.comune.sanlorenzobellizzi.cs.it](https://www.comune.sanlorenzobellizzi.cs.it/) | – | siscom | available |
+| 078121 | San Lorenzo del Vallo | [www.comune.sanlorenzodelvallo.cs.it](https://www.comune.sanlorenzodelvallo.cs.it/) | – | siscom | available |
+| 078122 | San Lucido | [comune.sanlucido.cs.it](https://comune.sanlucido.cs.it/) | wordpress | maggioli-jcitygov | available |
+| 078123 | San Marco Argentano | [comune.sanmarcoargentano.cs.it](https://comune.sanmarcoargentano.cs.it/) | wordpress | soluzionipa-openweb | none |
+| 078124 | San Martino di Finita | [comune.sanmartinodifinita.cs.it](https://comune.sanmartinodifinita.cs.it/) | – | – | – |
+| 078125 | San Nicola Arcella | [www.comune.sannicolaarcella.cs.it](https://www.comune.sannicolaarcella.cs.it/) | opencity | – | – |
+| 078126 | San Pietro in Amantea | [comune.sanpietroinamantea.cs.it](https://comune.sanpietroinamantea.cs.it/) | wordpress | – | – |
+| 078127 | San Pietro in Guarano | [www.comune.sanpietroinguarano.cs.it](https://www.comune.sanpietroinguarano.cs.it/) | – | – | – |
+| 078128 | San Sosti | [www.comune.sansosti.cs.it](https://www.comune.sansosti.cs.it/) | wordpress | maggioli-jcitygov | available |
+| 078129 | Santa Caterina Albanese | [santacaterinaalbanese.asmenet.it](https://santacaterinaalbanese.asmenet.it/) | – | – | – |
+| 078130 | Santa Domenica di Talao | [www.comune.santadomenicatalao.cs.it](https://www.comune.santadomenicatalao.cs.it/) | opencity | halley | planned |
+| 078131 | Sant'Agata di Esaro | [comune.santagatadiesaro.cs.it](https://comune.santagatadiesaro.cs.it/) | wordpress | – | – |
+| 078132 | Santa Maria del Cedro | [santamariadelcedro.asmenet.it](https://santamariadelcedro.asmenet.it/) | – | – | – |
+| 078133 | Santa Sofia D'Epiro | [comune.santasofiadepiro.cs.it](https://comune.santasofiadepiro.cs.it/) | wordpress | maggioli-jcitygov | available |
+| 078134 | Santo Stefano di Rogliano | [www.comune.santostefanodirogliano.cs.it](https://www.comune.santostefanodirogliano.cs.it/) | opencity | maggioli-jcitygov | available |
+| 078135 | San Vincenzo La Costa | [www.comune.sanvincenzolacosta.cs.it](https://www.comune.sanvincenzolacosta.cs.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 078136 | Saracena | [www.comune.saracena.cs.it](https://www.comune.saracena.cs.it/it) | municipium | halley | planned |
+| 078137 | Scala Coeli | [comune.scalacoeli.cs.it](https://comune.scalacoeli.cs.it/) | wordpress | – | – |
+| 078138 | Scalea | [www.comune.scalea.cs.it](https://www.comune.scalea.cs.it/) | wordpress-agid | halley | planned |
+| 078139 | Scigliano | [comune.scigliano.cs.it](https://comune.scigliano.cs.it/) | wordpress | – | – |
+| 078140 | Serra D'Aiello | [www.comune.serradaiello.cs.it](https://www.comune.serradaiello.cs.it/it) | municipium | – | – |
+| 078142 | Spezzano Albanese | [www.comune.spezzano-albanese.cs.it](https://www.comune.spezzano-albanese.cs.it/) | wordpress-agid | – | – |
+| 078143 | Spezzano della Sila | [www.comune.spezzanodellasila.cs.it](https://www.comune.spezzanodellasila.cs.it/it) | municipium | maggioli-jcitygov | available |
+| 078145 | Tarsia | [www.comune.tarsia.cs.it](https://www.comune.tarsia.cs.it/) | – | soluzionipa-openweb | none |
+| 078146 | Terranova Da Sibari | [www.comune.terranova-da-sibari.cs.it](https://www.comune.terranova-da-sibari.cs.it/it) | municipium | siscom | available |
+| 078147 | Terravecchia | [comune.terravecchia.cs.it](https://comune.terravecchia.cs.it/) | wordpress | – | – |
+| 078148 | Torano Castello | [www.comune.toranocastello.cs.it](https://www.comune.toranocastello.cs.it/it) | municipium | – | – |
+| 078149 | Tortora | [www.comuneditortora.it](https://www.comuneditortora.it/) | – | – | – |
+| 078150 | Trebisacce | [www.comune.trebisacce.cs.it](https://www.comune.trebisacce.cs.it/) | – | siscom | available |
+| 078152 | Vaccarizzo Albanese | [www.comune.vaccarizzoalbanese.cs.it](https://www.comune.vaccarizzoalbanese.cs.it/) | wordpress | – | – |
+| 078153 | Verbicaro | [www.comune.verbicaro.it](https://www.comune.verbicaro.it/) | – | – | – |
+| 078154 | Villapiana | [www.comune.villapiana.cs.it](https://www.comune.villapiana.cs.it/) | halley | halley | planned |
+| 078155 | Zumpano | [www.comune.zumpano.cs.it](https://www.comune.zumpano.cs.it/it) | municipium | maggioli-jcitygov | available |
+| 078156 | Casali del Manco | [www.comune.casalidelmanco.cs.it](https://www.comune.casalidelmanco.cs.it/it) | municipium | soluzionipa-openweb | none |
+| 078157 | Corigliano-Rossano | [www.comune.corigliano-rossano.cs.it](https://www.comune.corigliano-rossano.cs.it/sito/) | – | – | – |
+| 079002 | Albi | [comune.albi.cz.it](https://comune.albi.cz.it/) | wordpress | soluzionipa-openweb | none |
+| 079003 | Amaroni | [comune.amaroni.cz.it](https://comune.amaroni.cz.it/) | – | – | – |
+| 079004 | Amato | [www.comune.amato.cz.it](https://www.comune.amato.cz.it/it) | municipium | – | – |
+| 079005 | Andali | [www.comunediandali.it](https://www.comunediandali.it/) | joomla | soluzionipa-openweb | none |
+| 079007 | Argusto | [www.comuneargusto.it](https://www.comuneargusto.it/) | – | – | – |
+| 079008 | Badolato | [www.comune.badolato.cz.it](https://www.comune.badolato.cz.it/it) | municipium | apkappa-hypersic | available |
+| 079009 | Belcastro | [comune.belcastro.cz.it](https://comune.belcastro.cz.it/) | wordpress | – | – |
+| 079011 | Borgia | [www.comune.borgia.cz.it](https://www.comune.borgia.cz.it/) | halley | halley | planned |
+| 079012 | Botricello | [www.comune.botricello.cz.it](https://www.comune.botricello.cz.it/) | – | – | – |
+| 079017 | Caraffa di Catanzaro | [comune.caraffadicatanzaro.cz.it](https://comune.caraffadicatanzaro.cz.it/) | wordpress | – | – |
+| 079018 | Cardinale | [www.comune.cardinale.cz.it](https://www.comune.cardinale.cz.it/hh/index.php) | – | – | – |
+| 079020 | Carlopoli | [comune.carlopoli.cz.it](https://comune.carlopoli.cz.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 079023 | Catanzaro | [www.comune.catanzaro.it](https://www.comune.catanzaro.it/) | wordpress-agid | maggioli-sipal | planned |
+| 079024 | Cenadi | [comune.cenadi.cz.it](https://comune.cenadi.cz.it/) | wordpress | – | – |
+| 079025 | Centrache | [comune.centrache.cz.it](https://comune.centrache.cz.it/) | – | – | – |
+| 079027 | Cerva | [www.comune.cerva.cz.it](https://www.comune.cerva.cz.it/) | – | soluzionipa-openweb | none |
+| 079029 | Chiaravalle Centrale | [comune.chiaravallecentrale.cz.it](https://comune.chiaravallecentrale.cz.it/) | – | – | – |
+| 079030 | Cicala | [comune.cicala.cz.it](https://comune.cicala.cz.it/) | wordpress | – | – |
+| 079033 | Conflenti | [www.comune.conflenti.cz.it](https://www.comune.conflenti.cz.it/) | opencity | maggioli-jcitygov | available |
+| 079034 | Cortale | [comune.cortale.cz.it](https://comune.cortale.cz.it/) | wordpress | – | – |
+| 079036 | Cropani | [cropani.asmenet.it](https://cropani.asmenet.it/) | – | – | – |
+| 079039 | Curinga | [www.comune.curinga.cz.it](https://www.comune.curinga.cz.it/) | wordpress-agid | – | – |
+| 079042 | Davoli | [www.comune.davoli.cz.it](https://www.comune.davoli.cz.it/) | – | comuneweb | none |
+| 079043 | Decollatura | [comune.decollatura.cz.it](https://comune.decollatura.cz.it/) | wordpress | maggioli-jcitygov | available |
+| 079047 | Falerna | [comune.falerna.cz.it](https://comune.falerna.cz.it/) | wordpress | – | – |
+| 079048 | Feroleto Antico | [www.comune.feroletoantico.cz.it](https://www.comune.feroletoantico.cz.it/it) | municipium | – | – |
+| 079052 | Fossato Serralta | – | – | – | – |
+| 079055 | Gagliato | [www.comune.gagliato.cz.it](https://www.comune.gagliato.cz.it/) | – | – | – |
+| 079056 | Gasperina | [www.comune.gasperina.cz.it](https://www.comune.gasperina.cz.it/) | halley | halley | planned |
+| 079058 | Gimigliano | [www.comune.gimigliano.cz.it](https://www.comune.gimigliano.cz.it/it) | municipium | – | – |
+| 079059 | Girifalco | [comune.girifalco.cz.it](https://comune.girifalco.cz.it/it) | municipium | maggioli-jcitygov | available |
+| 079060 | Gizzeria | [www.comune.gizzeria.cz.it](https://www.comune.gizzeria.cz.it/it) | municipium | – | – |
+| 079061 | Guardavalle | [comune.guardavalle.cz.it](https://comune.guardavalle.cz.it/) | halley | halley | planned |
+| 079063 | Isca sullo Ionio | [www.comune.iscasulloionio.cz.it](https://www.comune.iscasulloionio.cz.it/) | opencity | apkappa-hypersic | available |
+| 079065 | Jacurso | [www.comune.jacurso.cz.it](https://www.comune.jacurso.cz.it/) | – | soluzionipa-openweb | none |
+| 079068 | Magisano | [htt](https://htt/www.comune.magisano.cz.it) | – | – | – |
+| 079069 | Maida | [www.comune.maida.cz.it](https://www.comune.maida.cz.it/it) | municipium | soluzionipa-openweb | none |
+| 079071 | Marcedusa | [www.comune.marcedusa.cz.it](https://www.comune.marcedusa.cz.it/it) | municipium | apkappa-hypersic | available |
+| 079072 | Marcellinara | [www.comune.marcellinara.cz.it](https://www.comune.marcellinara.cz.it/) | drupal | comuneweb | none |
+| 079073 | Martirano | [www.comune.martirano.cz.it](https://www.comune.martirano.cz.it/it) | municipium | maggioli-jcitygov | available |
+| 079074 | Martirano Lombardo | [www.comune.martiranolombardo.cz.it](https://www.comune.martiranolombardo.cz.it/) | – | – | – |
+| 079077 | Miglierina | [www.comune.miglierina.cz.it](https://www.comune.miglierina.cz.it/) | halley | halley | planned |
+| 079080 | Montauro | [www.comune.montauro.cz.it](https://www.comune.montauro.cz.it/) | halley | halley | planned |
+| 079081 | Montepaone | [www.comune.montepaone.cz.it](https://www.comune.montepaone.cz.it/) | halley | halley | planned |
+| 079083 | Motta Santa Lucia | [www.comune.mottasantalucia.cz.it](https://www.comune.mottasantalucia.cz.it/) | – | – | – |
+| 079087 | Nocera Terinese | [www.comune.noceraterinese.cz.it](https://www.comune.noceraterinese.cz.it/hh/index.php) | – | – | – |
+| 079088 | Olivadi | [comune.olivadi.cz.it](https://comune.olivadi.cz.it/) | – | – | – |
+| 079089 | Palermiti | [www.comune.palermiti.cz.it](https://www.comune.palermiti.cz.it/) | – | – | – |
+| 079092 | Pentone | [www.comune.pentone.cz.it](https://www.comune.pentone.cz.it/) | wordpress-agid | – | – |
+| 079094 | Petrizzi | [comune.petrizzi.cz.it](https://comune.petrizzi.cz.it/) | wordpress-agid | – | – |
+| 079095 | Petrona | [www.comune.petrona.cz.it](https://www.comune.petrona.cz.it/) | halley | halley | planned |
+| 079096 | Pianopoli | [www.comune.pianopoli.cz.it](https://www.comune.pianopoli.cz.it/it) | municipium | – | – |
+| 079099 | Platania | [www.comune.platania.cz.it](https://www.comune.platania.cz.it/it) | municipium | – | – |
+| 079108 | San Floro | [comune.sanfloro.cz.it](https://comune.sanfloro.cz.it/) | wordpress | soluzionipa-openweb | none |
+| 079110 | San Mango D'Aquino | [www.comune.sanmangodaquino.cz.it](https://www.comune.sanmangodaquino.cz.it/) | opencity | – | – |
+| 079114 | San Pietro a Maida | [www.comune.sanpietroamaida.cz.it](https://www.comune.sanpietroamaida.cz.it/it) | municipium | maggioli-jcitygov | available |
+| 079115 | San Pietro Apostolo | [www.comune.sanpietroapostolo.cz.it](https://www.comune.sanpietroapostolo.cz.it/it) | municipium | maggioli-jcitygov | available |
+| 079116 | San Sostene | [www.comune.sansostene.cz.it](https://www.comune.sansostene.cz.it/) | – | – | – |
+| 079117 | Santa Caterina dello Ionio | [www.comune.santacaterinadelloionio.cz.it](https://www.comune.santacaterinadelloionio.cz.it/) | halley | halley | planned |
+| 079118 | Sant'Andrea Apostolo dello Jonio | [comune.santandrea.cz.it](https://comune.santandrea.cz.it/) | wordpress-agid | – | – |
+| 079122 | San Vito sullo Ionio | [www.comune.sanvitosulloionio.cz.it](https://www.comune.sanvitosulloionio.cz.it/) | halley | halley | planned |
+| 079123 | Satriano | [www.comune.satriano.cz.it](https://www.comune.satriano.cz.it/) | – | – | – |
+| 079126 | Sellia | [comune.sellia.cz.it](https://comune.sellia.cz.it/) | wordpress | – | – |
+| 079127 | Sellia Marina | [comune.selliamarina.cz.it](https://comune.selliamarina.cz.it/) | – | – | – |
+| 079129 | Serrastretta | [www.comune.serrastretta.cz.it](https://www.comune.serrastretta.cz.it/it) | municipium | – | – |
+| 079130 | Sersale | [comune.sersale.cz.it](https://comune.sersale.cz.it/) | wordpress | – | – |
+| 079131 | Settingiano | [www.comune.settingiano.cz.it](https://www.comune.settingiano.cz.it/) | – | comuneweb | none |
+| 079133 | Simeri Crichi | [comune.simericrichi.cz.it](https://comune.simericrichi.cz.it/) | municipium | soluzionipa-openweb | none |
+| 079134 | Sorbo San Basile | [www.comune.sorbosanbasile.cz.it](https://www.comune.sorbosanbasile.cz.it/) | – | soluzionipa-openweb | none |
+| 079137 | Soverato | [www.comune.soverato.cz.it](https://www.comune.soverato.cz.it/) | – | comuneweb | none |
+| 079138 | Soveria Mannelli | [comune.soveriamannelli.cz.it](https://comune.soveriamannelli.cz.it/) | wordpress-agid | – | – |
+| 079139 | Soveria Simeri | [comune.soveriasimeri.cz.it](https://comune.soveriasimeri.cz.it/) | wordpress | – | – |
+| 079142 | Squillace | [www.libero.it](https://www.libero.it/?refresh_ce) | – | – | – |
+| 079143 | Staletti' | [www.comune.staletti.cz.it](https://www.comune.staletti.cz.it/) | – | – | – |
+| 079146 | Taverna | [www.comune.taverna.cz.it](https://www.comune.taverna.cz.it/) | halley | halley | planned |
+| 079147 | Tiriolo | [www.comune.tiriolo.cz.it](https://www.comune.tiriolo.cz.it/) | – | comuneweb | none |
+| 079148 | Torre di Ruggiero | [comune.torrediruggiero.cz.it](https://comune.torrediruggiero.cz.it/) | – | – | – |
+| 079151 | Vallefiorita | [comune.vallefiorita.cz.it](https://comune.vallefiorita.cz.it/) | – | – | – |
+| 079157 | Zagarise | [www.comune.zagarise.cz.it](https://www.comune.zagarise.cz.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 079160 | Lamezia Terme | [www.comune.lamezia-terme.cz.it](https://www.comune.lamezia-terme.cz.it/it) | municipium | maggioli-jcitygov | available |
+| 081001 | Alcamo | [www.comune.alcamo.tp.it](https://www.comune.alcamo.tp.it/it) | municipium | maggioli-jcitygov | available |
+| 081002 | Buseto Palizzolo | [www.comune.busetopalizzolo.tp.it](https://www.comune.busetopalizzolo.tp.it/it) | municipium | maggioli-jcitygov | available |
+| 081003 | Calatafimi Segesta | [www.comune.calatafimisegesta.tp.it](https://www.comune.calatafimisegesta.tp.it/) | halley | halley | planned |
+| 081004 | Campobello di Mazara | [www.comune.campobellodimazara.tp.it](https://www.comune.campobellodimazara.tp.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 081005 | Castellammare del Golfo | [www.comune.castellammare.tp.it](https://www.comune.castellammare.tp.it/) | – | – | – |
+| 081006 | Castelvetrano | [www.comune.castelvetrano.tp.it](https://www.comune.castelvetrano.tp.it/it) | municipium | maggioli-jcitygov | available |
+| 081007 | Custonaci | [www.comune.custonaci.trapani.it](https://www.comune.custonaci.trapani.it/it) | municipium | maggioli-jcitygov | available |
+| 081008 | Erice | [www.comune.erice.tp.it](https://www.comune.erice.tp.it/it) | municipium | maggioli-jcitygov | available |
+| 081009 | Favignana | [www.comune.favignana.tp.it](https://www.comune.favignana.tp.it/it) | municipium | – | – |
+| 081010 | Gibellina | [www.comune.gibellina.tp.it](https://www.comune.gibellina.tp.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 081011 | Marsala | [www.comune.marsala.tp.it](https://www.comune.marsala.tp.it/it) | municipium | maggioli-jcitygov | available |
+| 081012 | Mazara del Vallo | [www.comune.mazaradelvallo.tp.it](https://www.comune.mazaradelvallo.tp.it/it) | municipium | maggioli-jcitygov | available |
+| 081013 | Paceco | [www.comune.paceco.tp.it](https://www.comune.paceco.tp.it/) | – | – | – |
+| 081014 | Pantelleria | [www.comune.pantelleria.tp.it](https://www.comune.pantelleria.tp.it/) | opencity | – | – |
+| 081015 | Partanna | [www.comune.partanna.tp.it](https://www.comune.partanna.tp.it/) | halley | halley | planned |
+| 081016 | Poggioreale | [www.comune.poggioreale.tp.it](https://www.comune.poggioreale.tp.it/) | halley | halley | planned |
+| 081017 | Salaparuta | [www.comune.salaparuta.tp.it](https://www.comune.salaparuta.tp.it/) | halley | halley | planned |
+| 081018 | Salemi | [www.comune.salemi.trapani.it](https://www.comune.salemi.trapani.it/it) | municipium | maggioli-jcitygov | available |
+| 081019 | Santa Ninfa | [www.comune.santaninfa.tp.it](https://www.comune.santaninfa.tp.it/) | – | – | – |
+| 081020 | San Vito Lo Capo | [www.comune.sanvitolocapo.tp.it](https://www.comune.sanvitolocapo.tp.it/it) | municipium | maggioli-jcitygov | available |
+| 081021 | Trapani | [www.comune.trapani.it](https://www.comune.trapani.it/) | – | – | – |
+| 081022 | Valderice | [www.comune.valderice.tp.it](https://www.comune.valderice.tp.it/it) | municipium | maggioli-jcitygov | available |
+| 081023 | Vita | [www.comune.vita.tp.it](https://www.comune.vita.tp.it/it) | municipium | maggioli-jcitygov | available |
+| 081024 | Petrosino | [comune.petrosino.tp.it](https://comune.petrosino.tp.it/) | wordpress | – | – |
+| 081025 | misiliscemi | [www.comune.misiliscemi.tp.it](https://www.comune.misiliscemi.tp.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 082001 | Alia | [www.comune.alia.pa.it](https://www.comune.alia.pa.it/) | opencity | – | – |
+| 082002 | Alimena | [www.comune.alimena.pa.it](https://www.comune.alimena.pa.it/sito/) | – | – | – |
+| 082003 | Aliminusa | [www.comune.aliminusa.pa.it](https://www.comune.aliminusa.pa.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 082004 | Altavilla Milicia | [www.comune.altavillamilicia.pa.it](https://www.comune.altavillamilicia.pa.it/it) | municipium | apkappa-hypersic | available |
+| 082005 | Altofonte | [www.comune.altofonte.pa.it](https://www.comune.altofonte.pa.it/) | wordpress | – | – |
+| 082006 | Bagheria | [www.comune.bagheria.pa.it](https://www.comune.bagheria.pa.it/it) | municipium | maggioli-jcitygov | available |
+| 082007 | Balestrate | [www.comune.balestrate.pa.it](https://www.comune.balestrate.pa.it/) | – | – | – |
+| 082008 | Baucina | [egov.comune.baucina.pa.it](https://egov.comune.baucina.pa.it/) | – | – | – |
+| 082009 | Belmonte Mezzagno | [comune.belmonte.pa.it](https://comune.belmonte.pa.it/) | wordpress-agid | – | – |
+| 082010 | Bisacquino | [www.comune.bisacquino.pa.it](https://www.comune.bisacquino.pa.it/hh/index.php) | wordpress | – | – |
+| 082011 | Bolognetta | [www.comune.bolognetta.pa.it](https://www.comune.bolognetta.pa.it/) | – | – | – |
+| 082012 | Bompietro | [www.comune.bompietro.pa.it](https://www.comune.bompietro.pa.it/it) | municipium | maggioli-jcitygov | available |
+| 082013 | Borgetto | [www.comune.borgetto.pa.it](https://www.comune.borgetto.pa.it/) | wordpress-agid | – | – |
+| 082014 | Caccamo | [comune.caccamo.pa.it](https://comune.caccamo.pa.it/) | wordpress-agid | – | – |
+| 082015 | Caltavuturo | [comune.caltavuturo.pa.it](https://comune.caltavuturo.pa.it/) | wordpress-agid | – | – |
+| 082016 | Campofelice di Fitalia | [comune.campofelicedifitalia.pa.it](https://comune.campofelicedifitalia.pa.it/) | wordpress-agid | apkappa-hypersic | available |
+| 082017 | Campofelice di Roccella | [comune.campofelicediroccella.pa.it](https://comune.campofelicediroccella.pa.it/) | wordpress-agid | – | – |
+| 082018 | Campofiorito | [www.comune.campofiorito.pa.it](https://www.comune.campofiorito.pa.it/) | wordpress-agid | apkappa-hypersic | available |
+| 082019 | Camporeale | [www.comune.camporeale.pa.it](https://www.comune.camporeale.pa.it/) | wordpress-agid | – | – |
+| 082020 | Capaci | [www.comune.capaci.pa.it](https://www.comune.capaci.pa.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 082021 | Carini | [www.comune.carini.pa.it](https://www.comune.carini.pa.it/it) | municipium | maggioli-jcitygov | available |
+| 082022 | Castelbuono | [www.comune.castelbuono.pa.it](https://www.comune.castelbuono.pa.it/) | halley | halley | planned |
+| 082023 | Casteldaccia | [www.comune.casteldaccia.pa.it](https://www.comune.casteldaccia.pa.it/) | – | – | – |
+| 082024 | Castellana Sicula | [www.comune.castellana-sicula.pa.it](https://www.comune.castellana-sicula.pa.it/) | – | – | – |
+| 082025 | Castronovo di Sicilia | [www.comune.castronovodisicilia.pa.it](https://www.comune.castronovodisicilia.pa.it/) | wordpress-agid | – | – |
+| 082026 | Cefala' Diana | [www.comune.cefaladiana.pa.it](https://www.comune.cefaladiana.pa.it/) | – | – | – |
+| 082027 | Cefalu' | [comune.cefalu.pa.it](https://comune.cefalu.pa.it/) | wordpress-agid | – | – |
+| 082028 | Cerda | [www.comune.cerda.pa.it](https://www.comune.cerda.pa.it/) | – | – | – |
+| 082029 | Chiusa Sclafani | [www.comune.chiusasclafani.pa.it](https://www.comune.chiusasclafani.pa.it/) | – | – | – |
+| 082030 | Ciminna | [www.comune.ciminna.pa.it](https://www.comune.ciminna.pa.it/) | halley | halley | planned |
+| 082031 | Cinisi | [comune.cinisi.pa.it](https://comune.cinisi.pa.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 082032 | Collesano | [comune.collesano.pa.it](https://comune.collesano.pa.it/) | wordpress | – | – |
+| 082033 | Contessa Entellina | [www.comune.contessaentellina.pa.it](https://www.comune.contessaentellina.pa.it/) | – | – | – |
+| 082034 | Corleone | [www.comune.corleone.pa.it](https://www.comune.corleone.pa.it/) | – | – | – |
+| 082035 | Ficarazzi | [www.comune.ficarazzi.pa.it](https://www.comune.ficarazzi.pa.it/) | – | – | – |
+| 082036 | Gangi | [www.comune.gangi.pa.it](https://www.comune.gangi.pa.it/it) | municipium | maggioli-jcitygov | available |
+| 082037 | Geraci Siculo | [www.comune.geracisiculo.pa.it](https://www.comune.geracisiculo.pa.it/it) | municipium | apkappa-hypersic | available |
+| 082038 | Giardinello | [www.comune.giardinello.pa.it](https://www.comune.giardinello.pa.it/it) | municipium | apkappa-hypersic | available |
+| 082039 | Giuliana | [www.comune.giuliana.pa.it](https://www.comune.giuliana.pa.it/) | halley | halley | planned |
+| 082040 | Godrano | [www.comune.godrano.pa.it](https://www.comune.godrano.pa.it/) | – | – | – |
+| 082041 | Gratteri | [www.comune.gratteri.pa.it](https://www.comune.gratteri.pa.it/hh/index.php?jvs=0&acc=1) | – | – | – |
+| 082042 | Isnello | [www.comune.isnello.pa.it](https://www.comune.isnello.pa.it/) | halley | halley | planned |
+| 082043 | Isola delle Femmine | [www.comune.isoladellefemmine.pa.it](https://www.comune.isoladellefemmine.pa.it/) | – | – | – |
+| 082044 | Lascari | [www.comune.lascari.pa.it](https://www.comune.lascari.pa.it/) | halley | halley | planned |
+| 082045 | Lercara Friddi | [www.comune.lercarafriddi.pa.it](https://www.comune.lercarafriddi.pa.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 082046 | Marineo | [www.comune.marineo.pa.it](https://www.comune.marineo.pa.it/) | – | – | – |
+| 082047 | Mezzojuso | [www.comune.mezzojuso.pa.it](https://www.comune.mezzojuso.pa.it/) | – | – | – |
+| 082048 | Misilmeri | [www.comune.misilmeri.pa.it](https://www.comune.misilmeri.pa.it/) | – | – | – |
+| 082049 | Monreale | [www.comune.monreale.pa.it](https://www.comune.monreale.pa.it/) | – | – | – |
+| 082050 | Montelepre | [www.comune.montelepre.pa.it](https://www.comune.montelepre.pa.it/) | – | – | – |
+| 082051 | Montemaggiore Belsito | [www.comune.montemaggiorebelsito.pa.it](https://www.comune.montemaggiorebelsito.pa.it/) | joomla | – | – |
+| 082052 | Palazzo Adriano | [www.comune.palazzoadriano.pa.it](https://www.comune.palazzoadriano.pa.it/it) | municipium | apkappa-hypersic | available |
+| 082053 | Palermo | [www.comune.palermo.it](https://www.comune.palermo.it/) | wordpress-agid | – | – |
+| 082054 | Partinico | [www.comune.partinico.pa.it](https://www.comune.partinico.pa.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 082055 | Petralia Soprana | [comune.petraliasoprana.pa.it](https://comune.petraliasoprana.pa.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 082056 | Petralia Sottana | [www.comune.petraliasottana.pa.it](https://www.comune.petraliasottana.pa.it/) | – | – | – |
+| 082057 | Piana Degli Albanesi | [www.comune.pianadeglialbanesi.pa.it](https://www.comune.pianadeglialbanesi.pa.it/) | – | – | – |
+| 082058 | Polizzi Generosa | [www.comune.polizzi.pa.it](https://www.comune.polizzi.pa.it/) | wordpress | gazzetta-amministrativa | none |
+| 082059 | Pollina | [comune.pollina.pa.it](https://comune.pollina.pa.it/) | wordpress | – | – |
+| 082060 | Prizzi | [www.comune.prizzi.pa.it](https://www.comune.prizzi.pa.it/) | halley | halley | planned |
+| 082061 | Roccamena | [www.comune.roccamena.pa.it](https://www.comune.roccamena.pa.it/) | halley | halley | planned |
+| 082062 | Roccapalumba | [www.comune.roccapalumba.pa.it](https://www.comune.roccapalumba.pa.it/) | halley | halley | planned |
+| 082063 | San Cipirello | [www.comune.sancipirello.pa.it](https://www.comune.sancipirello.pa.it/) | wordpress-agid | – | – |
+| 082064 | San Giuseppe Jato | [www.comune.sangiuseppejato.pa.it](https://www.comune.sangiuseppejato.pa.it/) | halley | halley | planned |
+| 082065 | San Mauro Castelverde | [www.comune.sanmaurocastelverde.pa.it](https://www.comune.sanmaurocastelverde.pa.it/) | – | – | – |
+| 082066 | Santa Cristina Gela | [www.comune.santacristinagela.pa.it](https://www.comune.santacristinagela.pa.it/) | wordpress-agid | – | – |
+| 082067 | Santa Flavia | [www.comune.santaflavia.pa.it](https://www.comune.santaflavia.pa.it/) | wordpress-agid | – | – |
+| 082068 | Sciara | [www.comune.sciara.pa.it](https://www.comune.sciara.pa.it/) | – | – | – |
+| 082069 | Sclafani Bagni | [comune.sclafanibagni.pa.it](https://comune.sclafanibagni.pa.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 082070 | Termini Imerese | [www.comune.termini-imerese.pa.it](https://www.comune.termini-imerese.pa.it/it) | municipium | maggioli-jcitygov | available |
+| 082071 | Terrasini | [www.comune.terrasini.pa.it](https://www.comune.terrasini.pa.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 082072 | Torretta | [www.operapiamangione1811.com](https://www.operapiamangione1811.com/) | – | – | – |
+| 082073 | Trabia | [www.comune.trabia.pa.it](https://www.comune.trabia.pa.it/) | wordpress-agid | comuneweb | none |
+| 082074 | Trappeto | [www.comune.trappeto.pa.it](https://www.comune.trappeto.pa.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 082075 | Ustica | [comune.ustica.pa.it](https://comune.ustica.pa.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 082076 | Valledolmo | [www.comune.valledolmo.pa.it](https://www.comune.valledolmo.pa.it/) | halley | halley | planned |
+| 082077 | Ventimiglia di Sicilia | [www.comune.ventimigliadisicilia.pa.it](https://www.comune.ventimigliadisicilia.pa.it/) | – | – | – |
+| 082078 | Vicari | [www.comune.vicari.pa.it](https://www.comune.vicari.pa.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 082079 | Villabate | [comune.villabate.pa.it](https://comune.villabate.pa.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 082080 | Villafrati | [portale6.halleysud.it](https://portale6.halleysud.it/villafra/po/il-comune-informa.php?x=) | – | – | – |
+| 082081 | Scillato | [www.comunescillato.pa.it](https://www.comunescillato.pa.it/hh/index.php) | – | – | – |
+| 082082 | Blufi | [www.comune.blufi.pa.it](https://www.comune.blufi.pa.it/it) | municipium | maggioli-jcitygov | available |
+| 083001 | Alcara Li Fusi | [www.comune.alcaralifusi.me.it](https://www.comune.alcaralifusi.me.it/it) | municipium | apkappa-hypersic | available |
+| 083002 | Ali' | [www.comune.ali.me.it](https://www.comune.ali.me.it/) | wordpress-agid | wordpress-agid | available |
+| 083003 | Ali' Terme | [www.comune.aliterme.me.it](https://www.comune.aliterme.me.it/) | – | siscom | available |
+| 083004 | Antillo | [comune.antillo.me.it](https://comune.antillo.me.it/) | wordpress | wordpress-agid | available |
+| 083005 | Barcellona Pozzo di Gotto | [www.comune.barcellona-pozzo-di-gotto.me.it](https://www.comune.barcellona-pozzo-di-gotto.me.it/) | wordpress-agid | – | – |
+| 083006 | Basico' | [www.comune.basico.me.it](https://www.comune.basico.me.it/it) | municipium | apkappa-hypersic | available |
+| 083007 | Brolo | [www.comune.brolo.me.it](https://www.comune.brolo.me.it/) | halley | halley | planned |
+| 083008 | Capizzi | [comune.capizzi.me.it](https://comune.capizzi.me.it/) | wordpress-agid | – | – |
+| 083009 | Capo D'Orlando | [www.comune.capodorlando.me.it](https://www.comune.capodorlando.me.it/) | – | – | – |
+| 083010 | Capri Leone | [comune.caprileone.me.it](https://comune.caprileone.me.it/) | wordpress-agid | apkappa-hypersic | available |
+| 083011 | Caronia | [comune.caronia.me.it](https://comune.caronia.me.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 083012 | Casalvecchio Siculo | [comune.casalvecchiosiculo.me.it](https://comune.casalvecchiosiculo.me.it/) | wordpress-agid | siscom | available |
+| 083013 | Castel di Lucio | [comune.casteldilucio.me.it](https://comune.casteldilucio.me.it/) | – | – | – |
+| 083014 | Castell'Umberto | [comune.castellumberto.me.it](https://comune.castellumberto.me.it/) | wordpress-agid | – | – |
+| 083015 | Castelmola | [www.comune.castelmola.me.it](https://www.comune.castelmola.me.it/) | wordpress-agid | apkappa-hypersic | available |
+| 083016 | Castroreale | [www.comune.castroreale.me.it](https://www.comune.castroreale.me.it/) | wordpress-agid | – | – |
+| 083017 | Cesaro' | [www.comune.cesaro.me.it](https://www.comune.cesaro.me.it/) | – | – | – |
+| 083018 | Condro' | [www.comune.condro.me.it](https://www.comune.condro.me.it/) | halley | halley | planned |
+| 083019 | Falcone | [comune.falcone.me.it](https://comune.falcone.me.it/) | wordpress | wordpress-agid | available |
+| 083020 | Ficarra | [www.comune.ficarra.me.it](https://www.comune.ficarra.me.it/) | – | – | – |
+| 083021 | Fiumedinisi | [comune.fiumedinisi.me.it](https://comune.fiumedinisi.me.it/) | wordpress | – | – |
+| 083022 | Floresta | [www.comune.floresta.me.it](https://www.comune.floresta.me.it/) | – | – | – |
+| 083023 | Fondachelli Fantina | [comune.fondachellifantina.me.it](https://comune.fondachellifantina.me.it/) | wordpress-agid | – | – |
+| 083024 | Forza D'Agro' | [comune.forzadagro.me.it](https://comune.forzadagro.me.it/) | wordpress | siscom | available |
+| 083025 | Francavilla di Sicilia | [www.comune.francavilladisicilia.me.it](https://www.comune.francavilladisicilia.me.it/) | – | – | – |
+| 083026 | Frazzano' | [www.comune.frazzano.me.it](https://www.comune.frazzano.me.it/) | – | gazzetta-amministrativa | none |
+| 083027 | Furci Siculo | [comune.furcisiculo.me.it](https://comune.furcisiculo.me.it/) | wordpress-agid | wordpress-agid | available |
+| 083028 | Furnari | [www.comune.furnari.me.it](https://www.comune.furnari.me.it/) | – | siscom | available |
+| 083029 | Gaggi | [www.comunegaggi.me.it](https://www.comunegaggi.me.it/) | – | – | – |
+| 083030 | Galati Mamertino | [www.comune.galatimamertino.me.it](https://www.comune.galatimamertino.me.it/it) | municipium | apkappa-hypersic | available |
+| 083031 | Gallodoro | [comune.gallodoro.me.it](https://comune.gallodoro.me.it/) | – | siscom | available |
+| 083032 | Giardini Naxos | [comune.giardini-naxos.me.it](https://comune.giardini-naxos.me.it/) | wordpress-agid | – | – |
+| 083033 | Gioiosa Marea | [www.comune.gioiosamarea.me.it](https://www.comune.gioiosamarea.me.it/) | halley | halley | planned |
+| 083034 | Graniti | [www.comune.graniti.me.it](https://www.comune.graniti.me.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 083035 | Gualtieri Sicamino' | [comune.gualtieri.me.it](https://comune.gualtieri.me.it/) | – | – | – |
+| 083036 | Itala | [comune.itala.me.it](https://comune.itala.me.it/) | wordpress-agid | siscom | available |
+| 083037 | Leni | [www.comune.leni.me.it](https://www.comune.leni.me.it/) | – | siscom | available |
+| 083038 | Letojanni | [www.comune.letojanni.me.it](https://www.comune.letojanni.me.it/) | wordpress-agid | – | – |
+| 083039 | Librizzi | [www.comune.librizzi.me.it](https://www.comune.librizzi.me.it/it) | municipium | apkappa-hypersic | available |
+| 083040 | Limina | [comune.limina.me.it](https://comune.limina.me.it/) | wordpress-agid | siscom | available |
+| 083041 | Lipari | [www.comune.lipari.me.it](https://www.comune.lipari.me.it/) | halley | halley | planned |
+| 083042 | Longi | [www.comune.longi.me.it](https://www.comune.longi.me.it/) | – | – | – |
+| 083043 | Malfa | [www.comune.malfa.me.it](https://www.comune.malfa.me.it/) | – | apkappa-hypersic | available |
+| 083044 | Malvagna | [www.comune.malvagna.me.it](https://www.comune.malvagna.me.it/) | wordpress-agid | apkappa-hypersic | available |
+| 083045 | Mandanici | [comune.mandanici.me.it](https://comune.mandanici.me.it/) | wordpress-agid | wordpress-agid | available |
+| 083046 | Mazzarra' Sant'Andrea | [comune.mazzarrasantandrea.me.it](https://comune.mazzarrasantandrea.me.it/) | wordpress-agid | wordpress-agid | available |
+| 083047 | Meri' | [www.comune.meri.me.it](https://www.comune.meri.me.it/it) | municipium | apkappa-hypersic | available |
+| 083048 | Messina | [www.comune.messina.it](https://www.comune.messina.it/) | opencity | maggioli-jcitygov | available |
+| 083049 | Milazzo | [www.comune.milazzo.me.it](https://www.comune.milazzo.me.it/) | – | – | – |
+| 083050 | Militello Rosmarino | [comune.militellorosmarino.me.it](https://comune.militellorosmarino.me.it/) | wordpress-agid | apkappa-hypersic | available |
+| 083051 | Mirto | [www.comune.mirto.me.it](https://www.comune.mirto.me.it/) | – | – | – |
+| 083052 | Mistretta | [www.comune.mistretta.me.it](https://www.comune.mistretta.me.it/) | – | – | – |
+| 083053 | Moio Alcantara | [www.comune.moioalcantara.me.it](https://www.comune.moioalcantara.me.it/) | – | – | – |
+| 083054 | Monforte San Giorgio | [www.comune.monfortesangiorgio.me.it](https://www.comune.monfortesangiorgio.me.it/it) | municipium | apkappa-hypersic | available |
+| 083055 | Mongiuffi Melia | [comune.mongiuffimelia.me.it](https://comune.mongiuffimelia.me.it/) | – | – | – |
+| 083056 | Montagnareale | [www.comune.montagnareale.me.it](https://www.comune.montagnareale.me.it/) | – | – | – |
+| 083057 | Montalbano Elicona | [www.comune.montalbanoelicona.me.it](https://www.comune.montalbanoelicona.me.it/) | opencity | – | – |
+| 083058 | Motta Camastra | [comune.mottacamastra.me.it](https://comune.mottacamastra.me.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 083059 | Motta d'Affermo | [comune.mottadaffermo.me.it](https://comune.mottadaffermo.me.it/) | wordpress-agid | – | – |
+| 083060 | Naso | [www.comune.naso.me.it](https://www.comune.naso.me.it/) | – | – | – |
+| 083061 | Nizza di Sicilia | [www.comune.nizzadisicilia.me.it](https://www.comune.nizzadisicilia.me.it/) | – | siscom | available |
+| 083062 | Novara di Sicilia | [www.comune.novaradisicilia.me.it](https://www.comune.novaradisicilia.me.it/it) | municipium | apkappa-hypersic | available |
+| 083063 | Oliveri | [www.comune.oliveri.me.it](https://www.comune.oliveri.me.it/it) | municipium | apkappa-hypersic | available |
+| 083064 | Pace del Mela | [comune.pacedelmela.me.it](https://comune.pacedelmela.me.it/) | wordpress | – | – |
+| 083065 | Pagliara | [comune.pagliara.me.it](https://comune.pagliara.me.it/) | wordpress-agid | – | – |
+| 083066 | Patti | [www.comune.patti.me.it](https://www.comune.patti.me.it/) | opencity | – | – |
+| 083067 | Pettineo | [www.comune.pettineo.me.it](https://www.comune.pettineo.me.it/) | wordpress-agid | dg-egov | none |
+| 083068 | Piraino | [www.comune.piraino.me.it](https://www.comune.piraino.me.it/) | halley | halley | planned |
+| 083069 | Raccuja | [www.comune.raccuja.me.it](https://www.comune.raccuja.me.it/it) | municipium | apkappa-hypersic | available |
+| 083070 | Reitano | [comune.reitano.me.it](https://comune.reitano.me.it/) | wordpress-agid | dg-egov | none |
+| 083071 | Roccafiorita | [comune.roccafiorita.me.it](https://comune.roccafiorita.me.it/) | wordpress-agid | siscom | available |
+| 083072 | Roccalumera | [comune.roccalumera.me.it](https://comune.roccalumera.me.it/) | wordpress-agid | wordpress-agid | available |
+| 083073 | Roccavaldina | [www.comune.roccavaldina.me.it](https://www.comune.roccavaldina.me.it/) | – | soluzionipa-openweb | none |
+| 083074 | Roccella Valdemone | [www.comune.roccellavaldemone.me.it](https://www.comune.roccellavaldemone.me.it/) | – | – | – |
+| 083075 | Rodi' Milici | [www.comune.rodimilici.me.it](https://www.comune.rodimilici.me.it/) | wordpress-agid | – | – |
+| 083076 | Rometta | [www.comune.rometta.me.it](https://www.comune.rometta.me.it/) | opencity | siscom | available |
+| 083077 | San Filippo del Mela | [www.comune.sanfilippodelmela.me.it](https://www.comune.sanfilippodelmela.me.it/) | halley | halley | planned |
+| 083078 | San Fratello | [www.comune.sanfratello.me.it](https://www.comune.sanfratello.me.it/) | – | apkappa-hypersic | available |
+| 083079 | San Marco d'Alunzio | [www.comune.sanmarcodalunzio.me.it](https://www.comune.sanmarcodalunzio.me.it/) | – | – | – |
+| 083080 | San Pier Niceto | [www.comune.sanpierniceto.me.it](https://www.comune.sanpierniceto.me.it/) | halley | halley | planned |
+| 083081 | San Piero Patti | [comune.sanpieropatti.me.it](https://comune.sanpieropatti.me.it/) | wordpress-agid | – | – |
+| 083082 | San Salvatore di Fitalia | [comune.sansalvatoredifitalia.me.it](https://comune.sansalvatoredifitalia.me.it/) | wordpress-agid | apkappa-hypersic | available |
+| 083083 | Santa Domenica Vittoria | [www.comune.santadomenicavittoria.me.it](https://www.comune.santadomenicavittoria.me.it/) | halley | halley | planned |
+| 083084 | Sant'Agata di Militello | [www.comune.santagatadimilitello.me.it](https://www.comune.santagatadimilitello.me.it/) | – | – | – |
+| 083085 | Sant'Alessio Siculo | [www.comune.santalessiosiculo.me.it](https://www.comune.santalessiosiculo.me.it/) | halley | halley | planned |
+| 083086 | Santa Lucia del Mela | [www.comune.santaluciadelmela.me.it](https://www.comune.santaluciadelmela.me.it/) | halley | halley | planned |
+| 083087 | Santa Marina Salina | [www.comune.santa-marina-salina.me.it](https://www.comune.santa-marina-salina.me.it/it) | municipium | apkappa-hypersic | available |
+| 083088 | Sant'Angelo di Brolo | [www.comune.santangelodibrolo.me.it](https://www.comune.santangelodibrolo.me.it/) | – | soluzionipa-openweb | none |
+| 083089 | Santa Teresa di Riva | [www.comune.santateresadiriva.me.it](https://www.comune.santateresadiriva.me.it/it) | municipium | maggioli-jcitygov | available |
+| 083090 | San Teodoro - Sicilia | [www.comune.santeodoro.me.it](https://www.comune.santeodoro.me.it/) | – | – | – |
+| 083091 | Santo Stefano di Camastra | [comune.santostefanodicamastra.me.it](https://comune.santostefanodicamastra.me.it/) | wordpress | dg-egov | none |
+| 083092 | Saponara | [www.comune.saponara.me.it](https://www.comune.saponara.me.it/) | – | wordpress-agid | available |
+| 083093 | Savoca | [www.comune.savoca.me.it](https://www.comune.savoca.me.it/hh/index.php) | – | gazzetta-amministrativa | none |
+| 083094 | Scaletta Zanclea | [comune.scalettazanclea.me.it](https://comune.scalettazanclea.me.it/) | wordpress-agid | siscom | available |
+| 083095 | Sinagra | [www.comune.sinagra.me.it](https://www.comune.sinagra.me.it/it) | – | – | – |
+| 083096 | Spadafora | [comune.spadafora.me.it](https://comune.spadafora.me.it/) | wordpress-agid | siscom | available |
+| 083097 | Taormina | [www.comune.taormina.me.it](https://www.comune.taormina.me.it/) | – | maggioli-jcitygov | available |
+| 083098 | Torregrotta | [www.comune.torregrotta.me.it](https://www.comune.torregrotta.me.it/) | wordpress | – | – |
+| 083099 | Tortorici | [comune.tortorici.me.it](https://comune.tortorici.me.it/) | – | – | – |
+| 083100 | Tripi | [www.comune.tripi.me.it](https://www.comune.tripi.me.it/) | opencity | – | – |
+| 083101 | Tusa | [www.comune.tusa.me.it](https://www.comune.tusa.me.it/it) | municipium | apkappa-hypersic | available |
+| 083102 | Ucria | [www.comune.ucria.me.it](https://www.comune.ucria.me.it/it) | municipium | apkappa-hypersic | available |
+| 083103 | Valdina | [comune.valdina.me.it](https://comune.valdina.me.it/) | halley | halley | planned |
+| 083104 | Venetico | [comune.venetico.me.it](https://comune.venetico.me.it/) | wordpress-agid | – | – |
+| 083105 | Villafranca Tirrena | [www.comune.villafrancatirrena.me.it](https://www.comune.villafrancatirrena.me.it/) | – | – | – |
+| 083106 | Terme Vigliatore | [comune.termevigliatore.me.it](https://comune.termevigliatore.me.it/) | wordpress-agid | wordpress-agid | available |
+| 083107 | Acquedolci | [www.comunediacquedolci.it](https://www.comunediacquedolci.it/) | – | – | – |
+| 083108 | Torrenova | [www.comune.torrenova.me.it](https://www.comune.torrenova.me.it/) | – | – | – |
+| 084001 | Agrigento | [comune.agrigento.it](https://comune.agrigento.it/) | wordpress-agid | comuneweb | none |
+| 084002 | Alessandria della Rocca | [www.comune.alessandriadellarocca.ag.it](https://www.comune.alessandriadellarocca.ag.it/) | halley | halley | planned |
+| 084003 | Aragona | [www.comune.aragona.ag.it](https://www.comune.aragona.ag.it/) | wordpress | – | – |
+| 084004 | Bivona | [www.comune.bivona.ag.it](https://www.comune.bivona.ag.it/) | halley | halley | planned |
+| 084005 | Burgio | [www.comune.burgio.ag.it](https://www.comune.burgio.ag.it/it) | municipium | apkappa-hypersic | available |
+| 084006 | Calamonaci | [www.comune.calamonaci.ag.it](https://www.comune.calamonaci.ag.it/it) | municipium | apkappa-hypersic | available |
+| 084007 | Caltabellotta | [www.comune.caltabellotta.ag.it](https://www.comune.caltabellotta.ag.it/it) | municipium | apkappa-hypersic | available |
+| 084008 | Camastra | [www.comune.camastra.ag.it](https://www.comune.camastra.ag.it/) | halley | halley | planned |
+| 084009 | Cammarata | [www.comune.cammarata.ag.it](https://www.comune.cammarata.ag.it/) | halley | halley | planned |
+| 084010 | Campobello di Licata | [www.comune.campobellodilicata.ag.it](https://www.comune.campobellodilicata.ag.it/it) | municipium | – | – |
+| 084011 | Canicatti' | [www.comune.canicatti.ag.it](https://www.comune.canicatti.ag.it/it) | municipium | maggioli-jcitygov | available |
+| 084012 | Casteltermini | [www.comune.casteltermini.ag.it](https://www.comune.casteltermini.ag.it/) | halley | halley | planned |
+| 084013 | Castrofilippo | [www.comune.castrofilippo.ag.it](https://www.comune.castrofilippo.ag.it/) | halley | halley | planned |
+| 084014 | Cattolica Eraclea | [www.comune.cattolicaeraclea.ag.it](https://www.comune.cattolicaeraclea.ag.it/) | halley | halley | planned |
+| 084015 | Cianciana | [comune.cianciana.ag.it](https://comune.cianciana.ag.it/) | wordpress | – | – |
+| 084016 | Comitini | [www.comune.comitini.ag.it](https://www.comune.comitini.ag.it/) | wordpress | maggioli-jcitygov | available |
+| 084017 | Favara | [www.comune.favara.ag.it](https://www.comune.favara.ag.it/) | – | – | – |
+| 084018 | Grotte | [www.comune.grotte.ag.it](https://www.comune.grotte.ag.it/) | – | soluzionipa-openweb | none |
+| 084019 | Joppolo Giancaxio | [www.comune.joppologiancaxio.ag.it](https://www.comune.joppologiancaxio.ag.it/) | halley | halley | planned |
+| 084020 | Lampedusa e Linosa | [www.comune.lampedusaelinosa.ag.it](https://www.comune.lampedusaelinosa.ag.it/) | halley | halley | planned |
+| 084021 | Licata | [www.comune.licata.ag.it](https://www.comune.licata.ag.it/) | – | – | – |
+| 084022 | Lucca Sicula | [www.comune.luccasicula.ag.it](https://www.comune.luccasicula.ag.it/it) | municipium | apkappa-hypersic | available |
+| 084023 | Menfi | [www.comune.menfi.ag.it](https://www.comune.menfi.ag.it/) | wordpress-agid | – | – |
+| 084024 | Montallegro | [www.comune.montallegro.ag.it](https://www.comune.montallegro.ag.it/it) | municipium | apkappa-hypersic | available |
+| 084025 | Montevago | [www.comune.montevago.ag.it](https://www.comune.montevago.ag.it/) | halley | halley | planned |
+| 084026 | Naro | [www.comune.naro.ag.it](https://www.comune.naro.ag.it/) | – | – | – |
+| 084027 | Palma di Montechiaro | [www.comune.palmadimontechiaro.ag.it](https://www.comune.palmadimontechiaro.ag.it/) | – | – | – |
+| 084028 | Porto Empedocle | [comune.portoempedocle.ag.it](https://comune.portoempedocle.ag.it/) | wordpress-agid | – | – |
+| 084029 | Racalmuto | [www.comune.racalmuto.ag.it](https://www.comune.racalmuto.ag.it/) | halley | halley | planned |
+| 084030 | Raffadali | [comune.raffadali.ag.it](https://comune.raffadali.ag.it/home.php) | – | – | – |
+| 084031 | Ravanusa | [www.comune.ravanusa.ag.it](https://www.comune.ravanusa.ag.it/) | wordpress | – | – |
+| 084032 | Realmonte | [www.comune.realmonte.ag.it](https://www.comune.realmonte.ag.it/it) | municipium | – | – |
+| 084033 | Ribera | [www.comune.ribera.ag.it](https://www.comune.ribera.ag.it/) | – | – | – |
+| 084034 | Sambuca di Sicilia | [comune.sambucadisicilia.ag.it](https://comune.sambucadisicilia.ag.it/) | wordpress-agid | apkappa-hypersic | available |
+| 084035 | San Biagio Platani | [www.comune.sanbiagioplatani.ag.it](https://www.comune.sanbiagioplatani.ag.it/) | wordpress | – | – |
+| 084036 | San Giovanni Gemini | [www.comune.sangiovannigemini.ag.it](https://www.comune.sangiovannigemini.ag.it/) | halley | halley | planned |
+| 084037 | Santa Elisabetta | [www.comune.santaelisabetta.ag.it](https://www.comune.santaelisabetta.ag.it/) | – | – | – |
+| 084038 | Santa Margherita di Belice | [www.comune.santamargheritadibelice.ag.it](https://www.comune.santamargheritadibelice.ag.it/) | wordpress-agid | – | – |
+| 084039 | Sant'Angelo Muxaro | [www.comune.santangelomuxaro.ag.it](https://www.comune.santangelomuxaro.ag.it/it-it/home) | – | – | – |
+| 084040 | Santo Stefano Quisquina | [www.comune.santostefanoquisquina.ag.it](https://www.comune.santostefanoquisquina.ag.it/) | halley | halley | planned |
+| 084041 | Sciacca | [www.comune.sciacca.ag.it](https://www.comune.sciacca.ag.it/) | – | – | – |
+| 084042 | Siculiana | [www.comune.siculiana.ag.it](https://www.comune.siculiana.ag.it/) | halley | halley | planned |
+| 084043 | Villafranca Sicula | [comune.villafrancasicula.ag.it](https://comune.villafrancasicula.ag.it/) | – | – | – |
+| 085001 | Acquaviva Platani | [www.comune.acquavivaplatani.cl.it](https://www.comune.acquavivaplatani.cl.it/) | wordpress | – | – |
+| 085002 | Bompensiere | [www.comune.bompensiere.cl.it](https://www.comune.bompensiere.cl.it/) | – | – | – |
+| 085003 | Butera | [www.comunedibutera.it](https://www.comunedibutera.it/) | – | – | – |
+| 085004 | Caltanissetta | [www.comune.caltanissetta.it](https://www.comune.caltanissetta.it/it) | municipium | maggioli-jcitygov | available |
+| 085005 | Campofranco | [www.comune.campofranco.cl.it](https://www.comune.campofranco.cl.it/) | halley | halley | planned |
+| 085006 | Delia | [www.comune.delia.cl.it](https://www.comune.delia.cl.it/) | – | – | – |
+| 085007 | Gela | [comune.gela.cl.it](https://comune.gela.cl.it/) | – | soluzionipa-openweb | none |
+| 085008 | Marianopoli | [www.comune.marianopoli.cl.it](https://www.comune.marianopoli.cl.it/) | – | – | – |
+| 085009 | Mazzarino | [www.comune.mazzarino.cl.it](https://www.comune.mazzarino.cl.it/) | – | – | – |
+| 085010 | Milena | [www.comune.milena.cl.it](https://www.comune.milena.cl.it/) | – | – | – |
+| 085011 | Montedoro | [www.comune.montedoro.cl.it](https://www.comune.montedoro.cl.it/) | – | – | – |
+| 085012 | Mussomeli | [www.comune.mussomeli.cl.it](https://www.comune.mussomeli.cl.it/) | halley | halley | planned |
+| 085013 | Niscemi | [www.comune.niscemi.cl.it](https://www.comune.niscemi.cl.it/) | – | – | – |
+| 085014 | Resuttano | [www.comune.resuttano.cl.it](https://www.comune.resuttano.cl.it/) | halley | halley | planned |
+| 085015 | Riesi | [www.comune.riesi.cl.it](https://www.comune.riesi.cl.it/) | – | – | – |
+| 085016 | San Cataldo | [comune.san-cataldo.cl.it](https://comune.san-cataldo.cl.it/it-it/home) | – | – | – |
+| 085017 | Santa Caterina Villarmosa | [www.comune.santacaterinavillarmosa.cl.it](https://www.comune.santacaterinavillarmosa.cl.it/) | – | – | – |
+| 085018 | Serradifalco | [comune.serradifalco.cl.it](https://comune.serradifalco.cl.it/) | wordpress-agid | – | – |
+| 085019 | Sommatino | [www.comune.sommatino.cl.it](https://www.comune.sommatino.cl.it/) | – | – | – |
+| 085020 | Sutera | [www.comune.sutera.cl.it](https://www.comune.sutera.cl.it/) | – | – | – |
+| 085021 | Vallelunga Pratameno | [www.comune.vallelunga.cl.it](https://www.comune.vallelunga.cl.it/) | – | – | – |
+| 085022 | Villalba | [www.comune.villalba.cl.it](https://www.comune.villalba.cl.it/) | – | – | – |
+| 086001 | Agira | [www.comune.agira.en.it](https://www.comune.agira.en.it/it) | municipium | maggioli-jcitygov | available |
+| 086002 | Aidone | [www.comune.aidone.en.it](https://www.comune.aidone.en.it/) | joomla | – | – |
+| 086003 | Assoro | [www.comune.assoro.en.it](https://www.comune.assoro.en.it/it-it/home) | – | – | – |
+| 086004 | Barrafranca | [www.comune.barrafranca.en.it](https://www.comune.barrafranca.en.it/) | – | comuneweb | none |
+| 086005 | Calascibetta | [www.comune.calascibetta.en.it](https://www.comune.calascibetta.en.it/it-it/home) | – | – | – |
+| 086006 | Catenanuova | [www.comune.catenanuova.en.it](https://www.comune.catenanuova.en.it/it-it/home) | – | – | – |
+| 086007 | Centuripe | [www.comune.centuripe.en.it](https://www.comune.centuripe.en.it/) | – | – | – |
+| 086008 | Cerami | [www.comune.cerami.en.it](https://www.comune.cerami.en.it/it) | municipium | apkappa-hypersic | available |
+| 086009 | Enna | [www.comune.enna.it](https://www.comune.enna.it/) | – | maggioli-jcitygov | available |
+| 086010 | Gagliano Castelferrato | [www.comunegaglianocastelferrato.en.it](https://www.comunegaglianocastelferrato.en.it/) | halley | halley | planned |
+| 086011 | Leonforte | [www.comune.leonforte.en.it](https://www.comune.leonforte.en.it/) | – | – | – |
+| 086012 | Nicosia | [comune.nicosia.en.it](https://comune.nicosia.en.it/) | wordpress | – | – |
+| 086013 | Nissoria | [www.comune.nissoria.en.it](https://www.comune.nissoria.en.it/it-it/home) | – | maggioli-jcitygov | available |
+| 086014 | Piazza Armerina | [www.comune.piazzaarmerina.en.it](https://www.comune.piazzaarmerina.en.it/) | halley | halley | planned |
+| 086015 | Pietraperzia | [comune.pietraperzia.en.it](https://comune.pietraperzia.en.it/) | wordpress | – | – |
+| 086016 | Regalbuto | [www.comune.regalbuto.en.it](https://www.comune.regalbuto.en.it/) | – | – | – |
+| 086017 | Sperlinga | [comune.sperlinga.en.it](https://comune.sperlinga.en.it/) | wordpress-agid | halley | planned |
+| 086018 | Troina | [www.comune.troina.en.it](https://www.comune.troina.en.it/it) | municipium | maggioli-jcitygov | available |
+| 086019 | Valguarnera Caropepe | [www.comune.valguarnera.en.it](https://www.comune.valguarnera.en.it/) | halley | halley | planned |
+| 086020 | Villarosa | [www.comune.villarosa.en.it](https://www.comune.villarosa.en.it/) | – | – | – |
+| 087001 | Aci Bonaccorsi | [www.comune.acibonaccorsi.ct.it](https://www.comune.acibonaccorsi.ct.it/) | – | – | – |
+| 087002 | Aci Castello | [www.comune.acicastello.ct.it](https://www.comune.acicastello.ct.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 087003 | Aci Catena | [www.comune.acicatena.ct.it](https://www.comune.acicatena.ct.it/) | wordpress-agid | – | – |
+| 087004 | Acireale | [www.comune.acireale.ct.it](https://www.comune.acireale.ct.it/it) | municipium | maggioli-jcitygov | available |
+| 087005 | Aci Sant'Antonio | [www.comune.acisantantonio.ct.it](https://www.comune.acisantantonio.ct.it/) | halley | halley | planned |
+| 087006 | Adrano | [www.comune.adrano.ct.it](https://www.comune.adrano.ct.it/) | – | – | – |
+| 087007 | Belpasso | [www.comune.belpasso.ct.it](https://www.comune.belpasso.ct.it/it) | municipium | maggioli-jcitygov | available |
+| 087008 | Biancavilla | [www.comune.biancavilla.ct.it](https://www.comune.biancavilla.ct.it/it) | municipium | maggioli-jcitygov | available |
+| 087009 | Bronte | [www.comune.bronte.ct.it](https://www.comune.bronte.ct.it/) | – | – | – |
+| 087010 | Calatabiano | [www.comune.calatabiano.ct.it](https://www.comune.calatabiano.ct.it/it) | municipium | maggioli-jcitygov | available |
+| 087011 | Caltagirone | [www.comune.caltagirone.ct.it](https://www.comune.caltagirone.ct.it/) | – | soluzionipa-openweb | none |
+| 087012 | Camporotondo Etneo | [comune.camporotondoetneo.ct.it](https://comune.camporotondoetneo.ct.it/) | – | – | – |
+| 087013 | Castel di Iudica | [www.comune.casteldiiudica.ct.it](https://www.comune.casteldiiudica.ct.it/it) | municipium | maggioli-jcitygov | available |
+| 087014 | Castiglione di Sicilia | [www.comune.castiglionedisicilia.ct.it](https://www.comune.castiglionedisicilia.ct.it/) | wordpress-agid | – | – |
+| 087015 | Catania | [www.comune.catania.it](https://www.comune.catania.it/) | – | – | – |
+| 087016 | Fiumefreddo di Sicilia | [www.comune.fiumefreddo-di-sicilia.ct.it](https://www.comune.fiumefreddo-di-sicilia.ct.it/) | halley | halley | planned |
+| 087017 | Giarre | [comune.giarre.ct.it](https://comune.giarre.ct.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 087018 | Grammichele | [www.comune.grammichele.ct.it](https://www.comune.grammichele.ct.it/) | halley | halley | planned |
+| 087019 | Gravina di Catania | [www.comune.gravina-di-catania.ct.it](https://www.comune.gravina-di-catania.ct.it/it) | municipium | gazzetta-amministrativa | none |
+| 087020 | Licodia Eubea | [comune.licodiaeubea.ct.it](https://comune.licodiaeubea.ct.it/) | wordpress-agid | – | – |
+| 087021 | Linguaglossa | [www.comune.linguaglossa.ct.it](https://www.comune.linguaglossa.ct.it/) | – | – | – |
+| 087022 | Maletto | [www.comune.maletto.ct.it](https://www.comune.maletto.ct.it/) | halley | halley | planned |
+| 087023 | Mascali | [comune.mascali.ct.it](https://comune.mascali.ct.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 087024 | Mascalucia | [www.comune.mascalucia.ct.it](https://www.comune.mascalucia.ct.it/it) | municipium | maggioli-jcitygov | available |
+| 087025 | Militello in Val di Catania | [comune.militello.ct.it](https://comune.militello.ct.it/) | halley | halley | planned |
+| 087026 | Milo | [www.comune.milo.ct.it](https://www.comune.milo.ct.it/) | halley | halley | planned |
+| 087027 | Mineo | [www.comune.mineo.ct.it](https://www.comune.mineo.ct.it/) | opencity | – | – |
+| 087028 | Mirabella Imbaccari | [www.comune.mirabellaimbaccari.ct.it](https://www.comune.mirabellaimbaccari.ct.it/) | – | – | – |
+| 087029 | Misterbianco | [www.comune.misterbianco.ct.it](https://www.comune.misterbianco.ct.it/) | – | maggioli-jcitygov | available |
+| 087030 | Motta Sant'Anastasia | [www.comune.mottasantanastasia.ct.it](https://www.comune.mottasantanastasia.ct.it/) | halley | halley | planned |
+| 087031 | Nicolosi | [www.comune.nicolosi.ct.it](https://www.comune.nicolosi.ct.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 087032 | Palagonia | [www.comune.palagonia.ct.it](https://www.comune.palagonia.ct.it/) | – | comuneweb | none |
+| 087033 | Paterno' | [www.comune.paterno.ct.it](https://www.comune.paterno.ct.it/it) | municipium | maggioli-jcitygov | available |
+| 087034 | Pedara | [www.comune.pedara.ct.it](https://www.comune.pedara.ct.it/it) | municipium | maggioli-jcitygov | available |
+| 087035 | Piedimonte Etneo | [www.comune.piedimonte-etneo.ct.it](https://www.comune.piedimonte-etneo.ct.it/) | – | soluzionipa-openweb | none |
+| 087036 | Raddusa | [www.comune.raddusa.ct.it](https://www.comune.raddusa.ct.it/) | – | – | – |
+| 087037 | Ramacca | [www.comune.ramacca.ct.it](https://www.comune.ramacca.ct.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 087038 | Randazzo | [www.comune.randazzo.ct.it](https://www.comune.randazzo.ct.it/) | halley | halley | planned |
+| 087039 | Riposto | [www.comune.riposto.ct.it](https://www.comune.riposto.ct.it/) | – | – | – |
+| 087040 | San Cono | [www.comune.sancono.ct.it](https://www.comune.sancono.ct.it/) | halley | halley | planned |
+| 087041 | San Giovanni La Punta | [comune.sangiovannilapunta.ct.it](https://comune.sangiovannilapunta.ct.it/) | wordpress-agid | – | – |
+| 087042 | San Gregorio di Catania | [www.comune.sangregoriodicatania.ct.it](https://www.comune.sangregoriodicatania.ct.it/it) | municipium | maggioli-jcitygov | available |
+| 087043 | San Michele di Ganzaria | [comune.sanmichelediganzaria.ct.it](https://comune.sanmichelediganzaria.ct.it/) | wordpress | – | – |
+| 087044 | San Pietro Clarenza | [www.comunesanpietroclarenza.it](https://www.comunesanpietroclarenza.it/hh/index.php) | – | – | – |
+| 087045 | Sant'Agata Li Battiati | [www.comune.sant-agata-li-battiati.ct.it](https://www.comune.sant-agata-li-battiati.ct.it/it) | municipium | maggioli-jcitygov | available |
+| 087046 | Sant'Alfio | [www.comune.santalfio.ct.it](https://www.comune.santalfio.ct.it/) | halley | halley | planned |
+| 087047 | Santa Maria di Licodia | [www.comune.santamariadilicodia.ct.it](https://www.comune.santamariadilicodia.ct.it/it) | municipium | maggioli-jcitygov | available |
+| 087048 | Santa Venerina | [www.comune.santavenerina.ct.it](https://www.comune.santavenerina.ct.it/) | – | – | – |
+| 087049 | Scordia | [www.comune.scordia.ct.it](https://www.comune.scordia.ct.it/) | wordpress | – | – |
+| 087050 | Trecastagni | [comune.trecastagni.ct.it](https://comune.trecastagni.ct.it/) | wordpress-agid | halley | planned |
+| 087051 | Tremestieri Etneo | [www.comune.tremestieri.ct.it](https://www.comune.tremestieri.ct.it/it) | municipium | maggioli-jcitygov | available |
+| 087052 | Valverde CT | [www.comune.valverde.ct.it](https://www.comune.valverde.ct.it/) | halley | halley | planned |
+| 087053 | Viagrande | [www.comune.viagrande.ct.it](https://www.comune.viagrande.ct.it/) | halley | halley | planned |
+| 087054 | Vizzini | [www.comune.vizzini.ct.it](https://www.comune.vizzini.ct.it/) | – | comuneweb | none |
+| 087055 | Zafferana Etnea | [www.comune.zafferana-etnea.ct.it](https://www.comune.zafferana-etnea.ct.it/it) | municipium | maggioli-jcitygov | available |
+| 087056 | Mazzarrone | [www.comune.mazzarrone.ct.it](https://www.comune.mazzarrone.ct.it/) | wordpress-agid | – | – |
+| 087057 | Maniace | [www.comune.maniace.ct.it](https://www.comune.maniace.ct.it/it) | municipium | apkappa-hypersic | available |
+| 087058 | Ragalna | [www.comune.ragalna.ct.it](https://www.comune.ragalna.ct.it/) | wordpress-agid | – | – |
+| 088001 | Acate | [www.comune.acate.rg.it](https://www.comune.acate.rg.it/it) | municipium | maggioli-jcitygov | available |
+| 088002 | Chiaramonte Gulfi | [www.comune.chiaramonte.rg.it](https://www.comune.chiaramonte.rg.it/) | – | comuneweb | none |
+| 088003 | Comiso | [www.comune.comiso.rg.it](https://www.comune.comiso.rg.it/) | wordpress-agid | – | – |
+| 088004 | Giarratana | [www.comunegiarratana.it](https://www.comunegiarratana.it/) | – | – | – |
+| 088005 | Ispica | [www.comune.ispica.rg.it](https://www.comune.ispica.rg.it/) | – | maggioli-jcitygov | available |
+| 088006 | Modica | [www.comunemodica.rg.it](https://www.comunemodica.rg.it/) | – | – | – |
+| 088007 | Monterosso Almo | [comune.monterossoalmo.rg.it](https://comune.monterossoalmo.rg.it/) | wordpress-agid | wordpress-wpgov-trasparenza | none |
+| 088008 | Pozzallo | [www.comune.pozzallo.rg.it](https://www.comune.pozzallo.rg.it/hh/index.php) | – | – | – |
+| 088009 | Ragusa | [www.comune.ragusa.it](https://www.comune.ragusa.it/it) | municipium | maggioli-jcitygov | available |
+| 088010 | Santa Croce Camerina | [comune.santa-croce-camerina.rg.it](https://comune.santa-croce-camerina.rg.it/) | wordpress-agid | comuneweb | none |
+| 088011 | Scicli | [www.comune.scicli.rg.it](https://www.comune.scicli.rg.it/) | – | – | – |
+| 088012 | Vittoria | [www.comune.vittoria.rg.it](https://www.comune.vittoria.rg.it/) | opencity | – | – |
+| 089001 | Augusta | [www.comune.augusta.sr.it](https://www.comune.augusta.sr.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 089002 | Avola | [www.comune.avola.sr.it](https://www.comune.avola.sr.it/) | halley | halley | planned |
+| 089003 | Buccheri | [comune.buccheri.sr.it](https://comune.buccheri.sr.it/) | wordpress-agid | – | – |
+| 089004 | Buscemi | [www.comune.buscemi.sr.it](https://www.comune.buscemi.sr.it/) | – | comuneweb | none |
+| 089005 | Canicattini Bagni | [www.comune.canicattinibagni.sr.it](https://www.comune.canicattinibagni.sr.it/) | opencity | – | – |
+| 089006 | Carlentini | [comune.carlentini.sr.it](https://comune.carlentini.sr.it/) | – | – | – |
+| 089007 | Cassaro | [www.comune.cassaro.sr.it](https://www.comune.cassaro.sr.it/) | wordpress-agid | – | – |
+| 089008 | Ferla | [www.comune.ferla.sr.it](https://www.comune.ferla.sr.it/portal) | – | – | – |
+| 089009 | Floridia | [www.comune.floridia.sr.it](https://www.comune.floridia.sr.it/) | wordpress | – | – |
+| 089010 | Francofonte | [www.comune.francofonte.sr.it](https://www.comune.francofonte.sr.it/) | – | – | – |
+| 089011 | Lentini | [www.comune.lentini.sr.it](https://www.comune.lentini.sr.it/) | – | maggioli-jcitygov | available |
+| 089012 | Melilli | [www.comune.melilli.sr.it](https://www.comune.melilli.sr.it/sito/) | – | – | – |
+| 089013 | Noto | [www.comune.noto.sr.it](https://www.comune.noto.sr.it/it) | municipium | – | – |
+| 089014 | Pachino | [www.comune.pachino.sr.it](https://www.comune.pachino.sr.it/) | – | comuneweb | none |
+| 089015 | Palazzolo Acreide | [www.comune.palazzoloacreide.sr.it](https://www.comune.palazzoloacreide.sr.it/) | – | comuneweb | none |
+| 089016 | Rosolini | [www.comune.rosolini.sr.it](https://www.comune.rosolini.sr.it/) | halley | halley | planned |
+| 089017 | Siracusa | [www.comune.siracusa.it](https://www.comune.siracusa.it/) | – | – | – |
+| 089018 | Solarino | [comune.solarino.sr.it](https://comune.solarino.sr.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 089019 | Sortino | [www.comune.sortino.sr.it](https://www.comune.sortino.sr.it/) | halley | halley | planned |
+| 089020 | Portopalo di Capo Passero | [www.comune.portopalo.sr.it](https://www.comune.portopalo.sr.it/) | opencity | – | – |
+| 089021 | Priolo Gargallo | [www.comune.priologargallo.sr.it](https://www.comune.priologargallo.sr.it/) | – | – | – |
+| 101001 | Belvedere di Spinello | [www.comune.belvederedispinello.kr.it](https://www.comune.belvederedispinello.kr.it/it) | municipium | apkappa-hypersic | available |
+| 101002 | Caccuri | [www.comune.caccuri.kr.it](https://www.comune.caccuri.kr.it/it) | municipium | apkappa-hypersic | available |
+| 101003 | Carfizzi | [comune.carfizzi.kr.it](https://comune.carfizzi.kr.it/) | wordpress | – | – |
+| 101004 | Casabona | [comune.casabona.kr.it](https://comune.casabona.kr.it/) | wordpress | – | – |
+| 101005 | Castelsilano | [comune.castelsilano.kr.it](https://comune.castelsilano.kr.it/) | wordpress | – | – |
+| 101006 | Cerenzia | [www.comune.cerenzia.kr.it](https://www.comune.cerenzia.kr.it/it) | municipium | apkappa-hypersic | available |
+| 101007 | Ciro' | [comune.ciro.kr.it](https://comune.ciro.kr.it/) | wordpress | – | – |
+| 101008 | Ciro' Marina | [www.comune.ciromarina.kr.it](https://www.comune.ciromarina.kr.it/) | wordpress-agid | – | – |
+| 101009 | Cotronei | [www.comune.cotronei.kr.it](https://www.comune.cotronei.kr.it/) | – | comuneweb | none |
+| 101010 | Crotone | [www.comune.crotone.it](https://www.comune.crotone.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 101011 | Crucoli | [comune.crucoli.kr.it](https://comune.crucoli.kr.it/) | wordpress-agid | – | – |
+| 101012 | Cutro | [www.comune.cutro.kr.it](https://www.comune.cutro.kr.it/) | – | soluzionipa-openweb | none |
+| 101013 | Isola di Capo Rizzuto | [comune.isoladicaporizzuto.kr.it](https://comune.isoladicaporizzuto.kr.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 101014 | Melissa | [www.comune.melissa.kr.it](https://www.comune.melissa.kr.it/) | – | – | – |
+| 101015 | Mesoraca | [www.comune.mesoraca.kr.it](https://www.comune.mesoraca.kr.it/) | halley | halley | planned |
+| 101016 | Pallagorio | [www.comune.pallagorio.kr.it](https://www.comune.pallagorio.kr.it/it) | municipium | apkappa-hypersic | available |
+| 101017 | Petilia Policastro | [www.comune.petiliapolicastro.kr.it](https://www.comune.petiliapolicastro.kr.it/) | – | – | – |
+| 101018 | Roccabernarda | [www.comune.roccabernarda.kr.it](https://www.comune.roccabernarda.kr.it/) | halley | halley | planned |
+| 101019 | Rocca di Neto | [www.comune.roccadineto.kr.it](https://www.comune.roccadineto.kr.it/) | – | – | – |
+| 101020 | San Mauro Marchesato | [www.comune.sanmauromarchesato.kr.it](https://www.comune.sanmauromarchesato.kr.it/it) | municipium | apkappa-hypersic | available |
+| 101021 | SAN NICOLA DELL'ALTO | [www.comune.sannicoladellalto.kr.it](https://www.comune.sannicoladellalto.kr.it/) | – | – | – |
+| 101022 | Santa Severina | [www.comune.santaseverina.kr.it](https://www.comune.santaseverina.kr.it/) | halley | halley | planned |
+| 101023 | Savelli | [www.comune.savelli.kr.it](https://www.comune.savelli.kr.it/) | – | – | – |
+| 101024 | Scandale | [www.comune.scandale.kr.it](https://www.comune.scandale.kr.it/) | – | – | – |
+| 101025 | Strongoli | [www.comune.strongoli.kr.it](https://www.comune.strongoli.kr.it/) | halley | halley | planned |
+| 101026 | Umbriatico | [comune.umbriatico.kr.it](https://comune.umbriatico.kr.it/) | wordpress-agid | – | – |
+| 101027 | Verzino | [comune.verzino.kr.it](https://comune.verzino.kr.it/) | wordpress-agid | – | – |
+| 102001 | Acquaro | [www.comune.acquaro.vv.it](https://www.comune.acquaro.vv.it/) | – | comuneweb | none |
+| 102002 | Arena | [www.comune.arena.vv.it](https://www.comune.arena.vv.it/) | – | comuneweb | none |
+| 102003 | Briatico | [www.comune.briatico.vv.it](https://www.comune.briatico.vv.it/) | halley | halley | planned |
+| 102004 | Brognaturo | [www.comune.brognaturo.vv.it](https://www.comune.brognaturo.vv.it/) | – | – | – |
+| 102005 | Capistrano | [www.comune.capistrano.vv.it](https://www.comune.capistrano.vv.it/it) | municipium | maggioli-jcitygov | available |
+| 102006 | Cessaniti | [www.comune.cessaniti.vv.it](https://www.comune.cessaniti.vv.it/) | halley | halley | planned |
+| 102007 | Dasa' | [www.comune.dasa.vv.it](https://www.comune.dasa.vv.it/) | – | comuneweb | none |
+| 102008 | Dinami | [www.comune.dinami.vv.it](https://www.comune.dinami.vv.it/) | – | comuneweb | none |
+| 102009 | Drapia | [www.comune.drapia.vv.it](https://www.comune.drapia.vv.it/) | wordpress | – | – |
+| 102010 | Fabrizia | [www.comune.fabrizia.vv.it](https://www.comune.fabrizia.vv.it/) | – | comuneweb | none |
+| 102011 | Filadelfia | [www.comune.filadelfia.vv.it](https://www.comune.filadelfia.vv.it/) | – | – | – |
+| 102012 | Filandari | [www.comune.filandari.vv.it](https://www.comune.filandari.vv.it/) | halley | halley | planned |
+| 102013 | Filogaso | [comune.filogaso.vv.it](https://comune.filogaso.vv.it/) | wordpress | – | – |
+| 102014 | Francavilla Angitola | [www.comune.francavillaangitola.vv.it](https://www.comune.francavillaangitola.vv.it/) | wordpress-agid | – | – |
+| 102015 | Francica | [comune.francica.vv.it](https://comune.francica.vv.it/) | – | – | – |
+| 102016 | Gerocarne | [www.comune.gerocarne.vv.it](https://www.comune.gerocarne.vv.it/) | – | – | – |
+| 102017 | Jonadi | [www.comune.jonadi.vv.it](https://www.comune.jonadi.vv.it/) | halley | halley | planned |
+| 102018 | Joppolo | [www.comune.joppolo.vv.it](https://www.comune.joppolo.vv.it/) | – | – | – |
+| 102019 | Limbadi | [www.comune.limbadi.vv.it](https://www.comune.limbadi.vv.it/) | opencity | comuneweb | none |
+| 102020 | Maierato | [www.comune.maierato.vv.it](https://www.comune.maierato.vv.it/) | halley | halley | planned |
+| 102021 | Mileto | [www.comune.mileto.vv.it](https://www.comune.mileto.vv.it/) | – | comuneweb | none |
+| 102022 | Mongiana | [www.comune.mongiana.vv.it](https://www.comune.mongiana.vv.it/) | – | comuneweb | none |
+| 102023 | Monterosso Calabro | [comune.monterossocalabro.vv.it](https://comune.monterossocalabro.vv.it/it) | municipium | – | – |
+| 102024 | Nardodipace | [www.comune.nardodipace.vv.it](https://www.comune.nardodipace.vv.it/) | – | – | – |
+| 102025 | Nicotera | [www.comune.nicotera.vv.it](https://www.comune.nicotera.vv.it/) | – | – | – |
+| 102026 | Parghelia | [www.comune.parghelia.vv.it](https://www.comune.parghelia.vv.it/) | wordpress | apkappa-hypersic | available |
+| 102027 | Pizzo | [www.comune.pizzo.vv.it](https://www.comune.pizzo.vv.it/) | – | – | – |
+| 102028 | Pizzoni | [www.comune.pizzoni.vv.it](https://www.comune.pizzoni.vv.it/) | – | comuneweb | none |
+| 102029 | Polia | [www.comune.polia.vv.it](https://www.comune.polia.vv.it/it) | municipium | apkappa-hypersic | available |
+| 102030 | Ricadi | [www.comunericadi.vv.it](https://www.comunericadi.vv.it/) | – | – | – |
+| 102031 | Rombiolo | [www.comune.rombiolo.vv.it](https://www.comune.rombiolo.vv.it/) | – | – | – |
+| 102032 | San Calogero | [www.comune.sancalogero.vv.it](https://www.comune.sancalogero.vv.it/) | – | comuneweb | none |
+| 102033 | San Costantino Calabro | [www.comune.sancostantino.vv.it](https://www.comune.sancostantino.vv.it/) | – | – | – |
+| 102034 | San Gregorio D'Ippona | [www.comune.sangregoriodippona.vv.it](https://www.comune.sangregoriodippona.vv.it/) | – | comuneweb | none |
+| 102035 | San Nicola Da Crissa | [www.comune.sannicoladacrissa.vv.it](https://www.comune.sannicoladacrissa.vv.it/it) | municipium | apkappa-hypersic | available |
+| 102036 | Sant'Onofrio | [www.comune.santonofrio.vv.it](https://www.comune.santonofrio.vv.it/it) | municipium | – | – |
+| 102037 | Serra San Bruno | [www.comune.serrasanbruno.vv.it](https://www.comune.serrasanbruno.vv.it/) | – | – | – |
+| 102038 | Simbario | [www.comune.simbario.vv.it](https://www.comune.simbario.vv.it/) | halley | halley | planned |
+| 102039 | Sorianello | [www.comune.sorianello.vv.it](https://www.comune.sorianello.vv.it/) | – | comuneweb | none |
+| 102040 | Soriano Calabro | [www.comune.sorianocalabro.vv.it](https://www.comune.sorianocalabro.vv.it/) | – | comuneweb | none |
+| 102041 | Spadola | [www.comune.spadola.vv.it](https://www.comune.spadola.vv.it/) | wordpress | – | – |
+| 102042 | Spilinga | [www.comune.spilinga.vv.it](https://www.comune.spilinga.vv.it/) | halley | halley | planned |
+| 102043 | Stefanaconi | [www.comune.stefanaconi.vv.it](https://www.comune.stefanaconi.vv.it/) | – | comuneweb | none |
+| 102044 | Tropea | [www.comune.tropea.vv.it](https://www.comune.tropea.vv.it/) | – | comuneweb | none |
+| 102045 | Vallelonga | [www.comune.vallelonga.vv.it](https://www.comune.vallelonga.vv.it/) | – | siscom | available |
+| 102046 | Vazzano | [comune.vazzano.vv.it](https://comune.vazzano.vv.it/) | – | – | – |
+| 102047 | Vibo Valentia | [www.comune.vibovalentia.vv.it](https://www.comune.vibovalentia.vv.it/) | – | – | – |
+| 102048 | Zaccanopoli | [www.zaccanopolicomune.it](https://www.zaccanopolicomune.it/) | – | – | – |
+| 102049 | Zambrone | [www.comune.zambrone.vv.it](https://www.comune.zambrone.vv.it/) | – | – | – |
+| 102050 | Zungri | [zungri.asmenet.it](https://zungri.asmenet.it/) | – | – | – |
 | 110001 | Andria | [www.comune.andria.bt.it](https://www.comune.andria.bt.it/it) | municipium | maggioli-jcitygov | available |
 | 110002 | Barletta | [www.comune.barletta.bt.it](https://www.comune.barletta.bt.it/sito/) | – | – | – |
 | 110003 | Bisceglie | [www.comune.bisceglie.bt.it](https://www.comune.bisceglie.bt.it/) | wordpress-agid | wordpress-agid | available |

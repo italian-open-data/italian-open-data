@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-17; website from IndicePA (AgID), population from ISTAT.
+istat_code: "078098"
+name: "Pietrafitta"
+province:
+  istat_code: "078"
+  name: "Cosenza"
+  code: "CS"
+region:
+  istat_code: "18"
+  name: "Calabria"
+size_class: small
+population: { value: 1118, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.pietrafitta.cs.it/
+transparency_section: https://www.amministrazionetrasparentepietrafitta.it/
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-17; website from IndicePA (AgID), population from ISTAT.
+istat_code: "102044"
+name: "Tropea"
+province:
+  istat_code: "102"
+  name: "Vibo Valentia"
+  code: "VV"
+region:
+  istat_code: "18"
+  name: "Calabria"
+size_class: small
+population: { value: 5668, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.tropea.vv.it/
+transparency_section: https://servizi.comune.tropea.vv.it/ServiziOnLine/Istanze/landingIstanza?Id=11
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

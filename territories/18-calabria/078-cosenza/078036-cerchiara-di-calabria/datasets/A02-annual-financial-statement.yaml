@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Cerchiara di Calabria"
+landing_page: https://www.comune.cerchiaradicalabria.cs.it/Menu?IDDettaglio=228306
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cerchiaradicalabria.cs.it/portals/1870/SiscomArchivio/8/Rendiconto%20Gestione%202024.zip
+        declared_format: ZIP
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cerchiaradicalabria.cs.it/portals/1870/SiscomArchivio/8/Rendiconto%20Gestione%202023.zip
+        declared_format: ZIP
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.cerchiaradicalabria.cs.it/portals/1870/SiscomArchivio/8/Rendiconto%20Gestione%202022.zip
+        declared_format: ZIP
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

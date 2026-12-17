@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Castelmola"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelmola/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=110
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelmola/portale/trasparenza/getfile.aspx?ref=448
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelmola/portale/trasparenza/getfile.aspx?ref=449
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelmola/portale/trasparenza/getfile.aspx?ref=450
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelmola/portale/trasparenza/getfile.aspx?ref=422
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelmola/portale/trasparenza/getfile.aspx?ref=423
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelmola/portale/trasparenza/getfile.aspx?ref=424
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 2 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

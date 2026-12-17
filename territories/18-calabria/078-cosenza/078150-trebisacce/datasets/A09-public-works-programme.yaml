@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Trebisacce"
+landing_page: https://www.comune.trebisacce.cs.it/Menu?IDDettaglio=287297
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.trebisacce.cs.it/portals/2156/SiscomArchivio/8/Adozione%20del%20programma%20triennale%20dei%20lavori%20pubblici%202026-2028%20e%20dellelenco%20annuale%20dei%20lavori%20per%20lanno%202026%20e%20del%20programma%20triennale%20di%20beni%20e%20servizi%202026-2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.trebisacce.cs.it/portals/2156/SiscomArchivio/8/APPROVAZIONE%20PROGRAMMA%20TRIENNALE%20ACQUISTO%20BENI%20E%20SERVIZI%202026-2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.trebisacce.cs.it/portals/2156/SiscomArchivio/8/Delibera%20di%20Consiglio%20Approvazione%20Programma%20Triennale%20Lavori%20Pubblici%202026_2028.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.trebisacce.cs.it/portals/2156/SiscomArchivio/8/_2025-000101-1.pdf
+        declared_format: PDF
+      - url: https://www.comune.trebisacce.cs.it/portals/2156/SiscomArchivio/8/_2025-000101-1_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.trebisacce.cs.it/portals/2156/SiscomArchivio/8/DUP%202025-2027_001.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.trebisacce.cs.it/portals/2156/SiscomArchivio/8/DUPDOCUMENTOUNICODIPROGRAMMAZIONE2024_2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.trebisacce.cs.it/portals/2156/SiscomArchivio/8/DELIBERADICONSIGLIO.pdf
+        declared_format: PDF
+      - url: https://www.comune.trebisacce.cs.it/portals/2156/SiscomArchivio/8/ADOZIONE%20MODIFICHE%20PIANO%20TRIENNALE%20OPERE%20PUBBLICHE%202024_2026%20ED%20ELENCO%20DEI%20LAVORI.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Deliberazione del Commissario Straordinario con i Poteri della Giunta N° 37 del 22-03-2024 D.U.P.'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

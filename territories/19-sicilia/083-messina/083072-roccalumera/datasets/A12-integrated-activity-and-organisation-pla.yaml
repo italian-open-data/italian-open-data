@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: to_verify
+holder: null
+landing_page: https://comune.roccalumera.me.it/tipi_cat_amm_trasp/altri-contenuti-altri-contenuti-prevenzione-della-corruzione-piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

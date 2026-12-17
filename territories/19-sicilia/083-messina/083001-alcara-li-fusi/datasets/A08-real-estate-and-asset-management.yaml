@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Alcara Li Fusi"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsalcaralifusi/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=110
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsalcaralifusi/portale/trasparenza/getfile.aspx?ref=10978
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsalcaralifusi/portale/trasparenza/getfile.aspx?ref=10979
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsalcaralifusi/portale/trasparenza/getfile.aspx?ref=10980
+        declared_format: null
+  - period: "2017"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsalcaralifusi/portale/trasparenza/getfile.aspx?ref=5446
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsalcaralifusi/portale/trasparenza/getfile.aspx?ref=5447
+        declared_format: null
+  - period: "2016"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsalcaralifusi/portale/trasparenza/getfile.aspx?ref=5449
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsalcaralifusi/portale/trasparenza/getfile.aspx?ref=5450
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsalcaralifusi/portale/trasparenza/getfile.aspx?ref=5451
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 11 more publications whose title gives no period, e.g. 'DELIBERA DI GIUNTA COMUNALE N. 44 del 13.03.2024'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

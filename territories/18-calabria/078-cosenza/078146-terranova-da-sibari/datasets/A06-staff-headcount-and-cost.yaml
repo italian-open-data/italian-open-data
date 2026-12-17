@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Terranova Da Sibari"
+landing_page: https://amministrazionetrasparente.comune.terranova-da-sibari.cs.it/Menu?IDDettaglio=330244
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.terranova-da-sibari.cs.it/portals/20035/SiscomArchivio/8/_2026-000411-1_001.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.terranova-da-sibari.cs.it/portals/20035/SiscomArchivio/8/DOC_2025_192_AttoPubblicato_2025_1_26.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.terranova-da-sibari.cs.it/portals/20035/SiscomArchivio/8/DOC_2025_193_PIAO_2025_2027_ED_ALLEGATO_1.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.terranova-da-sibari.cs.it/portals/20035/SiscomArchivio/8/DOC_2025_663_attestazione_personale.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.terranova-da-sibari.cs.it/portals/20035/SiscomArchivio/8/DOC_2023_953_PIAO_2023_2025.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.terranova-da-sibari.cs.it/portals/20035/SiscomArchivio/8/DOC_2023_179_RISORSE_UMANE_AL_1_APRILE_2023.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.terranova-da-sibari.cs.it/portals/20035/SiscomArchivio/8/DOC_2023_647_AttoPubblicato_2023_1_31.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'PIAO 20262028_001'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

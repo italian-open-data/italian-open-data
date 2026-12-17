@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Campofiorito"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmscampofiorito/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscampofiorito/portale/trasparenza/getfile.aspx?ref=828
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscampofiorito/portale/trasparenza/getfile.aspx?ref=829
+        declared_format: null
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscampofiorito/portale/trasparenza/getfile.aspx?ref=1319
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscampofiorito/portale/trasparenza/getfile.aspx?ref=1317
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscampofiorito/portale/trasparenza/getfile.aspx?ref=1318
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscampofiorito/portale/trasparenza/getfile.aspx?ref=1314
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

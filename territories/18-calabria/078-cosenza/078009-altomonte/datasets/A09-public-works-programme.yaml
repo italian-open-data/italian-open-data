@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Altomonte"
+landing_page: https://www.comune.altomonte.cs.it/Menu.aspx?IDDettaglio=130929
+license: null
+documented: false
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2021-00036.pdf
+        declared_format: PDF
+      - url: https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/allegato_100320211350.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2019-00077_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2019-00077_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2020-00004_001.pdf
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2019-00077_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2019-00077_002.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Allegato Programma Triennale e Annuale OO.PP.'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

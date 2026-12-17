@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Alessandria del Carretto"
+landing_page: https://www.comune.alessandriadelcarretto.cs.it/Menu?IDDettaglio=299607
+license: null
+documented: false
+editions:
+  - period: "2016-Q4"
+    distributions:
+      - url: https://www.comune.alessandriadelcarretto.cs.it/portals/2192/SiscomArchivio/8/indicatoretempestivit%C3%A0pagamenti.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

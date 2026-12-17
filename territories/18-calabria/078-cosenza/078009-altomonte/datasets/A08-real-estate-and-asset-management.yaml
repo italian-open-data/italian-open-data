@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Altomonte"
+landing_page: https://www.comune.altomonte.cs.it/Menu.aspx?IDDettaglio=130919
+license: null
+documented: false
+editions:
+  - period: "2016"
+    distributions:
+      - url: https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/IMMOBILI_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. 3 more publications whose title gives no period, e.g. 'Pubblicato il 02/01/2017(13,66 KB)'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

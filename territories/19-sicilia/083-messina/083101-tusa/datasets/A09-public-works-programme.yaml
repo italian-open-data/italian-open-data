@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Tusa"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmstusa/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=139
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstusa/portale/trasparenza/getfile.aspx?ref=9078
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstusa/portale/trasparenza/getfile.aspx?ref=9079
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstusa/portale/trasparenza/getfile.aspx?ref=8702
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstusa/portale/trasparenza/getfile.aspx?ref=8703
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstusa/portale/trasparenza/getfile.aspx?ref=4970
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstusa/portale/trasparenza/getfile.aspx?ref=4971
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

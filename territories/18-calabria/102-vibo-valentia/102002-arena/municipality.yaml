@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-17; website from IndicePA (AgID), population from ISTAT.
+istat_code: "102002"
+name: "Arena"
+province:
+  istat_code: "102"
+  name: "Vibo Valentia"
+  code: "VV"
+region:
+  istat_code: "18"
+  name: "Calabria"
+size_class: small
+population: { value: 1144, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.arena.vv.it/
+transparency_section: https://servizi.comune.arena.vv.it/ServiziOnLine/Istanze/landingIstanza?Id=2
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

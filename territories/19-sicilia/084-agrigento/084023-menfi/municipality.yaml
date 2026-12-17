@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-17; website from IndicePA (AgID), population from ISTAT.
+istat_code: "084023"
+name: "Menfi"
+province:
+  istat_code: "084"
+  name: "Agrigento"
+  code: "AG"
+region:
+  istat_code: "19"
+  name: "Sicilia"
+size_class: medium
+population: { value: 11727, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.menfi.ag.it/
+transparency_section: https://servizi.comune.menfi.ag.it/menfi/zf/index.php/trasparenza/index/index
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

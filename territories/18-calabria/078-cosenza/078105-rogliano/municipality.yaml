@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-17; website from IndicePA (AgID), population from ISTAT.
+istat_code: "078105"
+name: "Rogliano"
+province:
+  istat_code: "078"
+  name: "Cosenza"
+  code: "CS"
+region:
+  istat_code: "18"
+  name: "Calabria"
+size_class: small
+population: { value: 5150, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.rogliano.cs.it/
+transparency_section: http://trasparenzarogliano.asmenet.it/
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

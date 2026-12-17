@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Monforte San Giorgio"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsmonfortesgiorgio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=116
+license: null
+documented: false
+editions:
+  - period: "2020"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmonfortesgiorgio/portale/trasparenza/getfile.aspx?ref=1501
+        declared_format: null
+  - period: "2019"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmonfortesgiorgio/portale/trasparenza/getfile.aspx?ref=1500
+        declared_format: null
+  - period: "2018"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmonfortesgiorgio/portale/trasparenza/getfile.aspx?ref=1499
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

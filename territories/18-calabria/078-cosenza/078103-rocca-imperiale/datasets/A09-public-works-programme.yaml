@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: to_verify
+holder: null
+landing_page: https://www.comune.roccaimperiale.cs.it/Menu?IDDettaglio=265776
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Publications found, but their titles give no period (e.g. 'Avviso Contributo per Interventi Efficientamento Energetico e Sviluppo Territoriale Sostenibile'): set the periods by hand. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

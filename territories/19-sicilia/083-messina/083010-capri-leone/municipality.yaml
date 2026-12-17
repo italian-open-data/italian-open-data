@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-17; website from IndicePA (AgID), population from ISTAT.
+istat_code: "083010"
+name: "Capri Leone"
+province:
+  istat_code: "083"
+  name: "Messina"
+  code: "ME"
+region:
+  istat_code: "19"
+  name: "Sicilia"
+size_class: small
+population: { value: 4401, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.caprileone.me.it/
+transparency_section: https://servizionline.hspromilaprod.hypersicapp.net/cmscaprileone/listaservizi.aspx?U=1&S=1200
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

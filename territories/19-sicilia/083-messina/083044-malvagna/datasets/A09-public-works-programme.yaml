@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Malvagna"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsmalvagna/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=136
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmalvagna/portale/trasparenza/getfile.aspx?ref=596
+        declared_format: null
+  - period: "2021"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmalvagna/portale/trasparenza/getfile.aspx?ref=595
+        declared_format: null
+  - period: "2020"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmalvagna/portale/trasparenza/getfile.aspx?ref=597
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmalvagna/portale/trasparenza/getfile.aspx?ref=598
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

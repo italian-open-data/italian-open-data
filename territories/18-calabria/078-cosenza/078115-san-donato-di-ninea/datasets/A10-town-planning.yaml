@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di San Donato di Ninea"
+landing_page: https://www.comune.sandonatodininea.cs.it/Menu?IDDettaglio=265902
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/Del_CC_nAo_32_16_PSC_consumo_suolo_zero_COPIA.pdf
+        declared_format: PDF
+      - url: https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/delibera_cc_39_07_perimetrazione_urbana.pdf
+        declared_format: PDF
+      - url: https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/delibera%20CC%2006-17%20approv%20def%20microzonaz%20sismica.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Militello Rosmarino"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsmilitellorosma/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=130
+license: null
+documented: false
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmilitellorosma/portale/trasparenza/getfile.aspx?ref=3295
+        declared_format: null
+  - period: "2025-Q3"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmilitellorosma/portale/trasparenza/getfile.aspx?ref=3294
+        declared_format: null
+  - period: "2025-Q2"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmilitellorosma/portale/trasparenza/getfile.aspx?ref=3293
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

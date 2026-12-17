@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Cerchiara di Calabria"
+landing_page: https://www.comune.cerchiaradicalabria.cs.it/Menu?IDDettaglio=228281
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cerchiaradicalabria.cs.it/portals/1870/SiscomArchivio/8/Conto%20annuale%202024%20CERTIFICATO%20definitivamente.pdf.p7m
+        declared_format: null
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.cerchiaradicalabria.cs.it/portals/1870/SiscomArchivio/8/C%20annuale%202022%20certificato%20definitivamente%20dopo%20aggiornamento.pdf.p7m
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

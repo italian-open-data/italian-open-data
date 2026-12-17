@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A03 · Payments data (Dati sui pagamenti)
+# Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
+# Field reference: CONTRIBUTING.md
+expected: A03
+status: published
+holder: "Comune di Giardinello"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsgiardinello/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=130
+license: null
+documented: false
+editions:
+  - period: "2023-Q4"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgiardinello/portale/trasparenza/getfile.aspx?ref=1940
+        declared_format: null
+  - period: "2023-Q3"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgiardinello/portale/trasparenza/getfile.aspx?ref=1939
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 1 more publications whose title gives no period, e.g. 'Piano dei pagamenti e certificazione dei crediti'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."
