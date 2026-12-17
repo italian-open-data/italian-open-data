@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A03 · Payments data (Dati sui pagamenti)
+# Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
+# Field reference: CONTRIBUTING.md
+expected: A03
+status: published
+holder: "Comune di Mesagne"
+landing_page: https://trasparenza.parsec326.it/it/web/mesagne/dati-sui-pagamenti
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/81/4277409_Pagamenti_2026_Terzo_Trimestre_000059054.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/81/4277408_Pagamenti_2026_Secondo_Trimestre_000059053.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/81/4036228_Pagamenti_2026_Primo_Trimestre_000054986.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

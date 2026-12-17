@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Oria"
+landing_page: https://trasparenza.parsec326.it/it/web/oria/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G098/59/3921532_SCHEMA_DI_BILANCIO_000039241.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G098/59/3442768_delibera_di_approvazione_bilancio_2025-2027_000034482.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 2 periods are listed. Adapter note: first page of the listing only (25 most recent publications). Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

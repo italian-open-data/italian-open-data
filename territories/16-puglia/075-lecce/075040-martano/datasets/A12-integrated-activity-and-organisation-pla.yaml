@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Martano"
+landing_page: https://trasparenza.parsec326.it/it/web/martano/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/86/3994951_Delibere_di_Giunta_N._95_del_30032026_000045824.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/42/3994943_Delibere_di_Giunta_N._95_del_30032026_000045821.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/86/3763802_DelGC_2025_275_v2_000043374.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/86/3524582_Delibere_di_Giunta_N._77_del_27032025_000040678.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/42/3763801_DelGC_2025_275_v2_000043373.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/42/3174960_Delibere_di_Giunta_N._146_del_14062024_000037295.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Adapter note: first page of the listing only (25 most recent publications). Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

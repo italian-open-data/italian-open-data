@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: published
+holder: "Comune di Cellino San Marco"
+landing_page: https://trasparenza.parsec326.it/it/web/cellino-san-marco/tassi-di-assenza
+license: null
+documented: false
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C448/37/4197002_Statistiche_giorni_lavorativi_pres_assenza_2026_-_2_Trim_000041290.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C448/37/4197010_Statistiche_giorni_lavorativi_pres_assenza_2026_-_1_Trim_000041291.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C448/37/4197015_Statistiche_giorni_lavorativi_pres_assenza_2025_-4_Trim_000041292.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

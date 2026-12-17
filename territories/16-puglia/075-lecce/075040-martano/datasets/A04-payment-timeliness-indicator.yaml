@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Martano"
+landing_page: https://trasparenza.parsec326.it/it/web/martano/indicatore-di-tempestivita-dei-pagamenti
+license: null
+documented: false
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/67/3940216_Indicatore_di_tempestivita_dei_pagamenti_ANNO_2025_000045336.pdf
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/67/3491489_Indicatore_tempestivita_pagamenti_2024_000040327.pdf
+        declared_format: PDF
+  - period: "2024-Q1"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/67/3122369_Indicatore_di_tempestivita_dei_pagamenti_I_trimestre_anno_2024_000036603.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

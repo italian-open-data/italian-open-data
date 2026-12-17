@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Ugento"
+landing_page: https://trasparenza.parsec326.it/it/web/ugento/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/59/4080950_DELIBERA_CC_N_12_DEL_23-05-2026_000020558.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/59/3601888_RENDICONTO_2024_-_ENTRATE_000016779.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/59/3153983_RENDICONTO_2023_-_ENTRATE_000012841.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

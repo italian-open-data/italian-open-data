@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Cellino San Marco"
+landing_page: https://trasparenza.parsec326.it/it/web/cellino-san-marco/indicatore-di-tempestivita-dei-pagamenti
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C448/67/4235449_Indicatore_di_tempestivit%E0_dei_pagamenti_3%B0trim2026_000041756.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C448/67/4235447_Indicatore_di_tempestivit%E0_dei_pagamenti_2%B0trim2026_000041755.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C448/67/4015773_Indicatore_di_tempestivit%E0_dei_pagamenti_1%B0trim2026_000039721.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Adapter note: first page of the listing only (25 most recent publications). Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

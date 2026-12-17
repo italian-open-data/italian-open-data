@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: published
+holder: "Comune di Uggiano la Chiesa"
+landing_page: https://trasparenza.parsec326.it/it/web/uggiano-la-chiesa/tassi-di-assenza
+license: null
+documented: false
+editions:
+  - period: "2026-Q4"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L485/37/4298637_ottobre_2026_000016251.pdf
+        declared_format: PDF
+  - period: "2026-Q3"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L485/37/4256440_settembre_2026_000015998.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L485/37/4206686_agosto_2026_000015733.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L485/37/4168082_luglio_2026_000015590.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L485/37/4131195_giugno_2026_000015428.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L485/37/4046190_Aprile_2026_000015024.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Adapter note: first page of the listing only (25 most recent publications). Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

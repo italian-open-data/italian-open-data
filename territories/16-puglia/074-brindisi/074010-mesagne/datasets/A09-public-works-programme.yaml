@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Mesagne"
+landing_page: https://trasparenza.parsec326.it/it/web/mesagne/atti-di-programmazione-delle-opere-pubbliche
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/84/4332951_DelGC_n._182_del_07-12-2026_000060212.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/84/4332976_DelGC_n._181_del_07-12-2026_000060216.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/84/4242427_DelGC_n._85_del_23-09-2026_000058491.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/84/4053025_Delibera_COMM_PREF-Consiglio_Comunale_n._25_del_31-12-2025-ll.pp-Approvazione._000055211.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/84/4053054_DelCMGC_n._101_del_07-05-2026-SERV-2_variazione-Adozione_000055212.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/84/3766019_Delibera_di_Consiglio_Comunale_n._57_del_24-09-2025_000050618.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/84/3766037_Delibera_di_Giunta_Comunale_n._239_del_08-08-2025_000050619.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/84/3766060_Delibera_di_Giunta_Comunale_n._253_del_11-09-2025_000050620.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Adapter note: first page of the listing only (25 most recent publications). Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

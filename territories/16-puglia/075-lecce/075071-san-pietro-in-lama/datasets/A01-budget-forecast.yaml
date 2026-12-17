@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di San Pietro In Lama"
+landing_page: https://trasparenza.parsec326.it/it/web/san-pietro-in-lama/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I115/59/3875263_Stampa_bilancio_di_previsione_entrate_2026_35608774_000033974.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I115/59/3436788_DelCC_2024_53_DEL_16.12.2024__BILANCIO_2025_000028881.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I115/59/3126501_DELIBERA_CC_53_DEL_28.12.2023_BILANCIO_2024_000023951.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Ugento"
+landing_page: https://trasparenza.parsec326.it/it/web/ugento/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/59/3947993_BILANCIO_DI_PREVISIONE_2026-2028_-_ENTRATE_000019428.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/59/3493259_BILANCIO_DI_PREVISIONE_2025-2027_-_ENTRATE_000015919.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/59/3068921_000012062_BILANCIO_DI_PREVISIONE_2024-2026_-_ENTRATE.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Martano"
+landing_page: https://trasparenza.parsec326.it/it/web/martano/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/59/4068986_Delibere_di_Consiglio_N._20_2026_APPROVAZIONE_RENDICONTO_DELLA_GESTIONE,_CONTO_DEL_BILANCIO,_STATO_PATRMONIALE_E_CONTO_ECONOMICO_DELL%E2%80%99ESERCIZIO_FINANZIARIO_2025._000046977.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/59/4058364_Delibere_di_Giunta_N._121_del_23042026_000046768.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/59/3601828_Delibere_di_Consiglio_N._11_del_15052025_000041727.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Adapter note: first page of the listing only (25 most recent publications). Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Ugento"
+landing_page: https://trasparenza.parsec326.it/it/web/ugento/dotazione-organica
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/35/3653051_PIAO_2025_2027_000017181.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/35/4262467_modello_2025_C_7696_1_RALN_000022275.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/35/2247133_000008058_DelGC_2023_79_v1.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/35/2049267_000005455_DelGC_2022_114_v12.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/35/1886159_000003765_Det_2022_285_v1_v.m._.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'INTEGRAZIONE ORARIA DIPENDENTI PART-TIME SETTORE POLIZIA LOCALE– MODIFICACONTRATTO DI LAVORO INDIVIDUALE - IMPEGNO DI SPESA'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

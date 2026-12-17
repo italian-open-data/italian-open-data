@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Morciano di Leuca"
+landing_page: https://www.comune.morcianodileuca.le.it/amministrazione-trasparente/bandi-di-gara-e-contratti/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F716/84/3107199_000027261_DelGC_2024_39_v2.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F716/84/3107200_000027262_LP810038707552024001.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F716/84/2179343_000024534_1766305_DelGC_2021_190_v4.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F716/84/2179344_000024535_1842136_DelGC_2022_45_v2.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F716/84/2179345_000024536_2045820_DelGC_2022_173_v5.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F716/84/1622555_000020342_DelGC_2021_89_v2.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F716/84/1622556_000020343_allegato_290720211340.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F716/84/1497671_000019685_DELIBERAZIONE%20DI%20ADOZIONE%20PROGRAMMA%20TRIENNALE%20OO.PP.%202021-2023%20ED%20ELENCO%20ANNUALE%202021.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

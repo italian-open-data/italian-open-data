@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Squinzano"
+landing_page: https://trasparenza.parsec326.it/it/web/squinzano/dotazione-organica
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/35/3544944_DELIBERA_GC_90_2025_000050538.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/35/3129407_All000201709_000045765.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/35/3129419_PIAO_24_26_000045835.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 2 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

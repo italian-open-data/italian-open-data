@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Nardo'"
+landing_page: https://www.comune.nardo.le.it/amministrazione-trasparente/bandi-di-gara-e-contratti/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/84/4020452_Programma_triennale_opere_pubbliche_2026-2028_000379623.zip
+        declared_format: ZIP
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/84/4021187_Delibera_C.C._n.9_del_16.03.2026_000379629.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/75/3072204_Programma_Triennale_Forniture_e_Servizi_2024-2026_-_SCHEDA_G_signed_000354799.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/75/3072205_Programma_Triennale_Forniture_e_Servizi_2024-2026_-_SCHEDA_H_signed_000354800.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/75/3072206_Programma_Triennale_Forniture_e_Servizi_2024-2026_-_SCHEDA_I_signed_000354801.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 2 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

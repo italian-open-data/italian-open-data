@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Martano"
+landing_page: https://trasparenza.parsec326.it/it/web/martano/atti-di-programmazione-delle-opere-pubbliche
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/84/3127409_Delibere_di_Consiglio_N._3_del_18032024_000036644.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/84/3127447_Delibere_di_Consiglio_N._4_del_18032024_000036652.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/84/3004757_Delibere_di_Giunta_N._7_del_19012024_000035297.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/84/3035225_Delibere_di_Consiglio_N._37_del_23112023_000035586.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/84/3035269_Delibere_di_Consiglio_N._38_del_23112023_000035594.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/84/2313961_Delibere_di_Consiglio_N._12_del_27042023_000032387.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/84/2027829_000029357_Delibere_di_Giunta_N._184_del_12092022.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/84/2027833_000029360_Delibere_di_Giunta_N._185_del_12092022.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/84/1939493_000027796_Delibere_di_Consiglio_N._19_del_25052022.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Adapter note: first page of the listing only (25 most recent publications). Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Squinzano"
+landing_page: https://trasparenza.parsec326.it/it/web/squinzano/atti-di-programmazione-delle-opere-pubbliche
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/84/4313210_AVVISO_ADOZIONE_PROGRAMMA_TRIENNALE_OO.PP._2027-2029_signed_000061695.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/84/4052093_4051720_ATT_000168871_50886.pdf_000058896.p7m
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/84/3571241_PROGRAMMA_TRIENNALE_ACQUISTI_DI_BENI_E_SERVIZI_2025-2027_000051403.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/84/3378690_DELIBERA_272_000048220.p7m
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'PARCO \"DE GIORGI\" DI VIA DUCA D'AOSTA*VIA DUCA D'AOSTA*MANUTENZIONE STRAORDINARIA E RIFUNZIONALIZZAZIONE PARCO DE GIORGI CUP E78E22000220001'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

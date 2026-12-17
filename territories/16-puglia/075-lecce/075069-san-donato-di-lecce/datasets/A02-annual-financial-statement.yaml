@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di San Donato di Lecce"
+landing_page: https://www.comune.sandonatodilecce.le.it/Menu?IDDettaglio=280128
+license: null
+documented: false
+editions:
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.sandonatodilecce.le.it/portals/1853/SiscomArchivio/8/CONTO%20DEL%20BILANCIO%202019.pdf
+        declared_format: PDF
+      - url: https://www.comune.sandonatodilecce.le.it/portals/1853/SiscomArchivio/8/Relazione%20bilancio%20consuntivo%202019.pdf
+        declared_format: PDF
+      - url: https://www.comune.sandonatodilecce.le.it/portals/1853/SiscomArchivio/8/CONTO%20ECONOMICO%20PATRIMONIALE%202019.pdf
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.sandonatodilecce.le.it/portals/1853/SiscomArchivio/8/RELAZIONE%20AL%20CONTO%20DEL%20BILANCIO%202018.pdf
+        declared_format: PDF
+      - url: https://www.comune.sandonatodilecce.le.it/portals/1853/SiscomArchivio/8/CONTO%20DEL%20BILANCIO%202018.pdf
+        declared_format: PDF
+      - url: https://www.comune.sandonatodilecce.le.it/portals/1853/SiscomArchivio/8/CONTO%20ECONOMICO%20PATRIMONIALE%202018.pdf
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.sandonatodilecce.le.it/portals/1853/SiscomArchivio/8/RELAZIONE_LA_CONTO_DEL_BILANCIO_2017.pdf
+        declared_format: PDF
+      - url: https://www.comune.sandonatodilecce.le.it/portals/1853/SiscomArchivio/8/CONTO_DEL_BILANCIO_2017.pdf
+        declared_format: PDF
+      - url: https://www.comune.sandonatodilecce.le.it/portals/1853/SiscomArchivio/8/CONTO_ECONOMICO_PATRIMONIALE_2017.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di San Pietro In Lama"
+landing_page: https://trasparenza.parsec326.it/it/web/san-pietro-in-lama/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I115/86/3470940_3470683_DelGC_2025_15_v3_000031100.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/I115/42/3470920_3470683_DelGC_2025_15_v3_000031092.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I115/86/3026064_DelGC_2024_14_v2_000023384.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/I115/42/3026047_DelGC_2024_14_v2_000023376.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I115/86/2971583_2959954_DelGC_2023_185_v3_000022963.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

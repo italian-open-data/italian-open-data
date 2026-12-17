@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Sternatia"
+landing_page: https://www.comune.sternatia.le.it/Menu?IDDettaglio=222227
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sternatia.le.it/portals/1835/SiscomArchivio/8/Programma%20triennale%20opere%20pubbliche%202026-2028%20Elenco%20annuale%202026.rar
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sternatia.le.it/portals/1835/SiscomArchivio/8/Programma%20triennale%20opere%20pubbliche%202024-2026%20%20Elenco%20annuale%202024.rar
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.sternatia.le.it/portals/1835/SiscomArchivio/8/Programma%20triennale%20opere%20pubbliche%202023-2025%20%20Elenco%20annuale%202023.rar
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

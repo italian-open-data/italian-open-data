@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Oria"
+landing_page: https://trasparenza.parsec326.it/it/web/oria/patrimonio-immobiliare
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G098/61/4204086_MonitoraggioCensimento_CF-80001550740_Anno-2025_000041659.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G098/61/3541004_Elenco_immobili_comunali_000033445.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'ELENCO DEI BENI CONFISCATI ACQUISITI AL PATRIMONIO INDISPONIBILE DEL COMUNE DI ORIA AI SENSI DELL’ART. 48 COMMA 3 LETT. c del D.Lgs. 159/2011'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Lequile"
+landing_page: https://www.comune.lequile.le.it/Menu?IDDettaglio=276625
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.lequile.le.it/portals/2129/SiscomArchivio/8/Adozione%20del%20Piano%20triennale%20dei%20fabbisogni%20del%20personale%202025-2027.zip
+        declared_format: ZIP
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.lequile.le.it/portals/2129/SiscomArchivio/8/modello_2022_C_3790_1_RALN-1.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.lequile.le.it/portals/2129/SiscomArchivio/8/modello_2020_C_3790_1_RALN.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Determina R.G. n. 109 del 23/06/2016'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

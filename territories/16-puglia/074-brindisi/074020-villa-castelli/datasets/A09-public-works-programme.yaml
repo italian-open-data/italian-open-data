@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Villa Castelli"
+landing_page: https://trasparenza.parsec326.it/it/web/villa-castelli/atti-di-programmazione-delle-opere-pubbliche
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L920/84/3808973_LP002057807452026001_(3)_000028962.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L920/84/3723749_LP002057807452025002_000028358.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L920/84/3369409_LP002057807452025001_(2)_000025203.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 2 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Salice Salentino"
+landing_page: https://trasparenza.parsec326.it/it/web/salice-salentino/atti-di-programmazione-delle-opere-pubbliche
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/H708/84/4048883_4015136_DelCC_2026_15_v5_000023031.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/H708/84/3880074_DelGC_2025_194_v1_000020744.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/H708/84/3880065_DelCC_2025_65_v5_000020743.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/H708/84/3835287_3751903_DelCC_2025_46_v6_000020278.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/H708/84/3525936_DelCC_2025_14_v4_000017644.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/H708/84/3437004_Deliberazione_di_C.C._n.11_del_04.03.2024_000016349.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/H708/84/3437014_Deliberazione_di_C.C._n._170_del_27.11.2023_000016353.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'AVVISO ESPLORATIVO PER LA RICERCA DI OPERATORI ECONOMICI INTERESSATI ALLA SUCCESSIVA PRESENTAZIONE DI PROPOSTE PROGETTUALI MEDIANTE FINANZA DI PROGETTO EX ART. 193 E SEGUENTI DEL D.LGS 36/2023 MEDIANTE IL RICORSO ALLE FORME DEL PPP (PARTENARIATO PUBBLICO-PRIVATO), FINALIZZATE ALLA CONCESSIONE IN GESTIONE DEL PARCO GIOCHI COMUNALE “GIOVANNI PAOLO II”'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

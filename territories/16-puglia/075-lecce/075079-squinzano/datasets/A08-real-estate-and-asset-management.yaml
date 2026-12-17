@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Squinzano"
+landing_page: https://trasparenza.parsec326.it/it/web/squinzano/patrimonio-immobiliare
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/61/3533807_Monitoraggio_Utilizzo_Beni_Confiscati_2024_000050412.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/61/3663427_BeniImmobili-Fabbricati_CF-80001050758_Anno-2024_000054254.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/61/3663439_BeniImmobili-Terreni_CF-80001050758_Anno-2024_000054256.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/61/3130085_Patrimonio_immobiliare_000045938.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/61/3093649_MONITORAGGIO_CONFISCATI_2023_000045357.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/61/3280986_BeniImmobili-Terreni_CF-80001050758_Anno-2023_(1)_000047334.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/61/3130082_Patrimonio_immobiliare_000045937.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/61/2025106_000039347_MONITORAGGIO_UTILIZZO_BENI_CONFISCATI_ANNO_2022.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. 4 more publications whose title gives no period, e.g. 'Patrimonio Immobiliare'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

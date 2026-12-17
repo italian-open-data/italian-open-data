@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di San Pietro In Lama"
+landing_page: https://trasparenza.parsec326.it/it/web/san-pietro-in-lama/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I115/59/4037348_DELIBERA_CC_25_DEL_29.04.2026_RENDICONTO_2025_000034988.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I115/59/3677401_Stampa_conto_del_bilancio_entrate_tabellare_2024_32532924_000032398.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/I115/59/3567287_Stampa_conto_del_bilancio_2024_000031746.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I115/59/3126477_DelCC_2024_15_v3_RENDICONTO_2023_000023947.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

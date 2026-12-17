@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A11 · Environmental information (Informazioni ambientali)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
+# Field reference: CONTRIBUTING.md
+expected: A11
+status: published
+holder: "Comune di Uggiano la Chiesa"
+landing_page: https://trasparenza.parsec326.it/it/web/uggiano-la-chiesa/informazioni-ambientali
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L485/20/3589300_Informazioni_ambientali_000012949.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L485/20/3589327_Regolamento_ispettore_ambientale_comunale_volontario_000012950.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L485/20/3589355_Delibera_C.C._n.20_19.07.2024_000012951.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A11 · Environmental information (Informazioni ambientali)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
+# Field reference: CONTRIBUTING.md
+expected: A11
+status: published
+holder: "Comune di Carmiano"
+landing_page: https://trasparenza.parsec326.it/it/web/carmiano/informazioni-ambientali
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/B792/20/4268138_01-stato_dell
+        declared_format: null
+      - url: https://trasparenza.parsec326.it/repo/docs/B792/20/3225904_Prot_19228_22_AUA_1_2022_Ditta_Carrozzo_Giuseppe_autolavaggio.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

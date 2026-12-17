@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-17 14:24 UTC · 112 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-17 15:00 UTC · 256 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,39 +10,43 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 51 | 46 % |
-| Unknown platform: to study | 4 | 4 % |
-| No 'Amministrazione trasparente' link found | 1 | 1 % |
-| robots.txt forbids automated access | 29 | 26 % |
-| Website unreachable | 27 | 24 % |
+| Known transparency platform | 114 | 45 % |
+| Unknown platform: to study | 25 | 10 % |
+| No 'Amministrazione trasparente' link found | 6 | 2 % |
+| robots.txt forbids automated access | 31 | 12 % |
+| Website unreachable | 80 | 31 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| Halley Informatica (`halley`) | 52 | planned |
-| *not recognised* | 19 | – |
-| Parsec 3.26 (`parsec326`) | 18 | available |
-| Maggioli JCityGov (`maggioli-jcitygov`) | 10 | available |
-| APKAPPA Hypersic (`apkappa-hypersic`) | 7 | available |
-| Siscom (`siscom`) | 2 | available |
+| *not recognised* | 86 | – |
+| Halley Informatica (`halley`) | 63 | planned |
+| Parsec 3.26 (`parsec326`) | 39 | available |
+| Maggioli JCityGov (`maggioli-jcitygov`) | 14 | available |
+| OpenCity Italia (OpenContent) (`opencity`) | 14 | none |
+| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 12 | none |
+| DG eGov PA (`dg-egov`) | 9 | none |
+| APKAPPA Hypersic (`apkappa-hypersic`) | 8 | available |
+| Siscom (`siscom`) | 6 | available |
+| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 2 | none |
 | Akropolis (`akropolis`) | 1 | none |
-| DG eGov PA (`dg-egov`) | 1 | none |
-| OpenCity Italia (OpenContent) (`opencity`) | 1 | none |
+| ComuneWeb (comuneweb.it) (`comuneweb`) | 1 | none |
 | WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 1 | available |
 
 ## Institutional websites: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| Halley Informatica (hosted website) (`halley`) | 36 | planned |
-| *not recognised* | 27 | – |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 24 | planned |
-| Municipium (Maggioli) (`municipium`) | 17 | planned |
+| *not recognised* | 88 | – |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 64 | planned |
+| Halley Informatica (hosted website) (`halley`) | 37 | planned |
+| Municipium (Maggioli) (`municipium`) | 25 | planned |
+| OpenCity Italia (OpenContent) (`opencity`) | 22 | none |
+| Joomla (`joomla`) | 10 | none |
+| WordPress (other theme) (`wordpress`) | 5 | none |
 | Parsec 3.26 (WordPress, AGID theme) (`parsec326`) | 3 | planned |
-| WordPress (other theme) (`wordpress`) | 3 | none |
-| Drupal (`drupal`) | 1 | none |
-| OpenCity Italia (OpenContent) (`opencity`) | 1 | none |
+| Drupal (`drupal`) | 2 | none |
 
 ## To study (unknown platform or problems)
 
@@ -103,6 +107,87 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 072044 | Toritto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 072047 | Turi | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
 | 072048 | Valenzano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 073003 | Castellaneta | no transparency link | – | server: openresty/1.29.2.5 | the home page is built by JavaScript: it has no link a program can follow |
+| 073004 | Crispiano | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
+| 073006 | Fragagnano | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 073007 | Ginosa | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
+| 073009 | Laterza | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 073013 | Martina Franca | unknown platform | [martinafranca.etrasparenza.it](https://martinafranca.etrasparenza.it/) | martinafranca.etrasparenza.it | transparency page: HTTP 403 |
+| 073014 | Maruggio | unknown platform | [trasparenza.tinnvision.cloud](https://trasparenza.tinnvision.cloud/traspamm/80008990733/2/home.html) | trasparenza.tinnvision.cloud | transparency page: HTTP 429 |
+| 073015 | Massafra | unknown platform | [trasparenza.tinnvision.cloud](https://trasparenza.tinnvision.cloud/traspamm/80009410731/2/home.html) | trasparenza.tinnvision.cloud | transparency page: HTTP 429 |
+| 073018 | Monteparano | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
+| 073019 | Mottola | unknown platform | [trasparenza.tinnvision.cloud](https://trasparenza.tinnvision.cloud/traspamm/00243880739/2/home.html) | trasparenza.tinnvision.cloud | transparency page: HTTP 429 |
+| 073021 | Palagiano | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
+| 073024 | San Giorgio Ionico | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) |
+| 073025 | San Marzano di San Giuseppe | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
+| 073028 | Torricella | unknown platform | [www.comune.torricella.ta.it](https://www.comune.torricella.ta.it/servizio/amministrazione-trasparente/) | WordPress 7.1.5 | – |
+| 073029 | Statte | website unreachable | – | – | website: connection refused or reset (Connection refused) |
+| 074003 | Ceglie Messapica | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
+| 074006 | Erchie | unknown platform | [trasparenza.tinnvision.cloud](https://trasparenza.tinnvision.cloud/traspamm/80000960742/2/home.html) | trasparenza.tinnvision.cloud | transparency page: HTTP 429 |
+| 074007 | Fasano | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 074008 | Francavilla Fontana | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
+| 074012 | Ostuni | unknown platform | [ostuni.portaleamministrazionetrasparente.it](https://ostuni.portaleamministrazionetrasparente.it/) | ostuni.portaleamministrazionetrasparente.it | transparency page: anti-bot challenge page instead of content (retry later) |
+| 074013 | San Donaci | website unreachable | – | – | website: connection refused or reset (No route to host) |
+| 074014 | San Michele Salentino | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
+| 074017 | San Vito dei Normanni | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
+| 074018 | Torchiarolo | website unreachable | – | – | website: no answer within 25 s |
+| 075002 | Alessano | website unreachable | – | – | website: no answer within 25 s |
+| 075003 | Alezio | unknown platform | [trasparenza.tinnvision.cloud](https://trasparenza.tinnvision.cloud/traspamm/82001170750/2/home.html) | trasparenza.tinnvision.cloud | transparency page: HTTP 429 |
+| 075004 | Alliste | unknown platform | [www.comunedialliste.le.it](https://www.comunedialliste.le.it/l-amministrazione/trasparenza/amministrazione-trasparente) | Joomla! - Open Source Content Management | – |
+| 075005 | Andrano | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 075006 | Aradeo | website unreachable | – | – | website: no answer within 25 s |
+| 075009 | Botrugno | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 075010 | Calimera | website unreachable | – | – | website: no answer within 25 s |
+| 075011 | Campi Salentina | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
+| 075012 | Cannole | website unreachable | – | – | website: no answer within 25 s |
+| 075013 | Caprarica di Lecce | unknown platform | [comune.caprarica.lecce.it](https://comune.caprarica.lecce.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 075016 | Casarano | website unreachable | – | – | website: no answer within 25 s |
+| 075018 | Castrignano de' Greci | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1240708&w3cbt=S) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 075019 | Castrignano Del Capo | website unreachable | – | – | website: no answer within 25 s |
+| 075021 | Collepasso | website unreachable | – | server: nginx | website: anti-bot challenge page instead of content (retry later) |
+| 075022 | Copertino | website unreachable | – | – | website: no answer within 25 s |
+| 075023 | Corigliano d'otranto | website unreachable | – | – | website: no answer within 25 s |
+| 075024 | Corsano | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
+| 075027 | Diso | website unreachable | – | – | website: no answer within 25 s |
+| 075028 | Gagliano del Capo | unknown platform | [www.comune.gaglianodelcapo.le.it](https://www.comune.gaglianodelcapo.le.it/categoria/amministrazione-trasparente/) | WordPress 7.2 | – |
+| 075030 | Galatone | website unreachable | – | – | website: no answer within 25 s |
+| 075031 | Gallipoli | unknown platform | [www.comune.gallipoli.le.it](https://www.comune.gallipoli.le.it/amministrazione/accesso-rapido/trasparenza-amministrativa) | Joomla! - Open Source Content Management | – |
+| 075032 | Giuggianello | website unreachable | – | – | website: no answer within 25 s |
+| 075035 | Lecce | unknown platform | [amministrazionetrasparente.comune.lecce.it](https://amministrazionetrasparente.comune.lecce.it/) | Sitefinity 12.2.7230.0 PE | – |
+| 075037 | Leverano | unknown platform | [www.comune.leverano.le.it](https://www.comune.leverano.le.it/trasparenza/amministrazione-trasparente.html) | Joomla! - Open Source Content Management | – |
+| 075038 | Lizzanello | website unreachable | – | – | website: no answer within 25 s |
+| 075039 | Maglie | website unreachable | – | – | website: no answer within 25 s |
+| 075042 | Matino | website unreachable | – | – | website: no answer within 25 s |
+| 075043 | Melendugno | unknown platform | [trasparenza.tinnvision.cloud](https://trasparenza.tinnvision.cloud/traspamm/80010060756/2/home.html) | trasparenza.tinnvision.cloud | transparency page: HTTP 429 |
+| 075044 | Melissano | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
+| 075045 | Melpignano | website unreachable | – | – | website: no answer within 25 s |
+| 075046 | Miggiano | website unreachable | – | – | website: no answer within 25 s |
+| 075047 | Minervino di Lecce | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
+| 075049 | Montesano Salentino | website unreachable | – | – | website: no answer within 25 s |
+| 075051 | Muro Leccese | website unreachable | – | – | website: no answer within 25 s |
+| 075053 | Neviano | no transparency link | – | – | no link to 'Amministrazione trasparente' on the home page |
+| 075056 | Ortelle | no transparency link | – | server: nginx | no link to 'Amministrazione trasparente' on the home page |
+| 075058 | Palmariggi | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 075060 | Patu' | unknown platform | [www.comune.patu.le.it](https://www.comune.patu.le.it/amministrazione/accesso-rapido/trasparenza-amministrativa) | Joomla! - Open Source Content Management | – |
+| 075061 | Poggiardo | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 075066 | Salve | website unreachable | – | – | website: no answer within 25 s |
+| 075067 | Sanarica | website unreachable | – | – | website: no answer within 25 s |
+| 075068 | San Cesario di Lecce | unknown platform | [www.comune.sancesariodilecce.le.it](https://www.comune.sancesariodilecce.le.it/Menu?IDVoceMenu=276499) | www.comune.sancesariodilecce.le.it | transparency page: HTTP 403 |
+| 075070 | Sannicola | website unreachable | – | – | website: no answer within 25 s |
+| 075072 | Santa Cesarea Terme | no transparency link | – | server: nginx | no link to 'Amministrazione trasparente' on the home page |
+| 075074 | Secli' | website unreachable | – | – | website: no answer within 25 s |
+| 075075 | Sogliano Cavour | unknown platform | [www.comunedisoglianocavour.le.it](https://www.comunedisoglianocavour.le.it/l-amministrazione/trasparenza/amministrazione-trasparente) | Joomla! - Open Source Content Management | – |
+| 075077 | Specchia | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
+| 075078 | Spongano | website unreachable | – | – | website: no answer within 25 s |
+| 075081 | Supersano | website unreachable | – | – | website: no answer within 25 s |
+| 075083 | Surbo | unknown platform | [www.comune.surbo.le.it](https://www.comune.surbo.le.it/amministrazione-trasparente) | www.comune.surbo.le.it | – |
+| 075085 | Taviano | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
+| 075088 | Tricase | unknown platform | [trasparenza.tinnvision.cloud](https://trasparenza.tinnvision.cloud/traspamm/81000410753/2/home.html) | trasparenza.tinnvision.cloud | transparency page: HTTP 429 |
+| 075089 | Tuglie | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
+| 075093 | Vernole | unknown platform | [www.comunedivernole.it](https://www.comunedivernole.it/pagine.php?m0d=AmministrazioneTrasparente) | www.comunedivernole.it | – |
+| 075095 | San Cassiano | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 075096 | Castro | no transparency link | – | server: nginx | no link to 'Amministrazione trasparente' on the home page |
+| 075097 | Porto Cesareo | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
 | 110002 | Barletta | no transparency link | – | server: openresty/1.29.2.5 | the home page is built by JavaScript: it has no link a program can follow |
 | 110005 | Margherita di Savoia | website unreachable | – | server: Apache/2 | website: anti-bot challenge page instead of content (retry later) |
 | 110006 | Minervino Murge | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
@@ -216,6 +301,150 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 072046 | Triggiano | [www.comune.triggiano.ba.it](https://www.comune.triggiano.ba.it/) | municipium | maggioli-jcitygov | available |
 | 072047 | Turi | [www.comune.turi.ba.it](https://www.comune.turi.ba.it/) | – | – | – |
 | 072048 | Valenzano | [www.comune.valenzano.ba.it](https://www.comune.valenzano.ba.it/) | halley | halley | planned |
+| 073001 | Avetrana | [www.comune.avetrana.ta.it](https://www.comune.avetrana.ta.it/) | – | soluzionipa-openweb | none |
+| 073002 | Carosino | [www.comune.carosino.ta.it](https://www.comune.carosino.ta.it/) | wordpress-agid | dg-egov | none |
+| 073003 | Castellaneta | [www.comune.castellaneta.ta.it](https://www.comune.castellaneta.ta.it/sito/) | – | – | – |
+| 073004 | Crispiano | [www.comune.crispiano.ta.it](https://www.comune.crispiano.ta.it/) | opencity | opencity | none |
+| 073005 | Faggiano | [www.comune.faggiano.ta.it](https://www.comune.faggiano.ta.it/) | municipium | dg-egov | none |
+| 073006 | Fragagnano | [www.comune.fragagnano.ta.it](https://www.comune.fragagnano.ta.it/) | – | – | – |
+| 073007 | Ginosa | [www.comune.ginosa.ta.it](https://www.comune.ginosa.ta.it/) | opencity | opencity | none |
+| 073008 | Grottaglie | [www.comune.grottaglie.ta.it](https://www.comune.grottaglie.ta.it/it) | municipium | maggioli-jcitygov | available |
+| 073009 | Laterza | [www.comune.laterza.ta.it](https://www.comune.laterza.ta.it/) | halley | halley | planned |
+| 073010 | Leporano | [www.comune.leporano.ta.it](https://www.comune.leporano.ta.it/) | wordpress-agid | dg-egov | none |
+| 073011 | Lizzano | [www.comune.lizzano.ta.it](https://www.comune.lizzano.ta.it/) | wordpress-agid | dg-egov | none |
+| 073012 | Manduria | [www.comune.manduria.ta.it](https://www.comune.manduria.ta.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 073013 | Martina Franca | [www.comune.martinafranca.ta.it](https://www.comune.martinafranca.ta.it/) | opencity | – | – |
+| 073014 | Maruggio | [comune.maruggio.ta.it](https://comune.maruggio.ta.it/) | wordpress-agid | – | – |
+| 073015 | Massafra | [www.comune.massafra.ta.it](https://www.comune.massafra.ta.it/) | wordpress-agid | – | – |
+| 073016 | Monteiasi | [www.comune.monteiasi.ta.it](https://www.comune.monteiasi.ta.it/) | wordpress-agid | dg-egov | none |
+| 073017 | Montemesola | [www.comune.montemesola.ta.it](https://www.comune.montemesola.ta.it/) | – | soluzionipa-openweb | none |
+| 073018 | Monteparano | [www.comune.monteparano.ta.it](https://www.comune.monteparano.ta.it/) | – | – | – |
+| 073019 | Mottola | [www.comune.mottola.ta.it](https://www.comune.mottola.ta.it/it) | municipium | – | – |
+| 073020 | Palagianello | [www.comune.palagianello.ta.it](https://www.comune.palagianello.ta.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 073021 | Palagiano | [www.comune.palagiano.ta.it](https://www.comune.palagiano.ta.it/) | – | – | – |
+| 073022 | Pulsano | [www.comune.pulsano.ta.it](https://www.comune.pulsano.ta.it/) | wordpress-agid | dg-egov | none |
+| 073023 | Roccaforzata | [www.comune.roccaforzata.ta.it](https://www.comune.roccaforzata.ta.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 073024 | San Giorgio Ionico | [www.comunesangiorgioionico.it](https://www.comunesangiorgioionico.it/) | – | – | – |
+| 073025 | San Marzano di San Giuseppe | [www.comune.sanmarzano.ta.it](https://www.comune.sanmarzano.ta.it/) | – | – | – |
+| 073026 | Sava | [www.comune.sava.ta.it](https://www.comune.sava.ta.it/) | – | dg-egov | none |
+| 073027 | Taranto | [www.comune.taranto.it](https://www.comune.taranto.it/it) | municipium | maggioli-jcitygov | available |
+| 073028 | Torricella | [www.comune.torricella.ta.it](https://www.comune.torricella.ta.it/) | wordpress-agid | – | – |
+| 073029 | Statte | [www.comune.statte.ta.it](https://www.comune.statte.ta.it/) | – | – | – |
+| 074001 | Brindisi | [www.comune.brindisi.it](https://www.comune.brindisi.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 074002 | Carovigno | [www.comune.carovigno.br.it](https://www.comune.carovigno.br.it/it) | municipium | maggioli-jcitygov | available |
+| 074003 | Ceglie Messapica | [www.comune.ceglie-messapica.br.it](https://www.comune.ceglie-messapica.br.it/) | opencity | opencity | none |
+| 074004 | Cellino San Marco | [www.comune.cellinosanmarco.br.it](https://www.comune.cellinosanmarco.br.it/) | wordpress-agid | parsec326 | available |
+| 074005 | Cisternino | [comune.cisternino.br.it](https://comune.cisternino.br.it/) | – | maggioli-jcitygov | available |
+| 074006 | Erchie | [www.comune.erchie.br.it](https://www.comune.erchie.br.it/it) | municipium | – | – |
+| 074007 | Fasano | [www.comune.fasano.br.it](https://www.comune.fasano.br.it/) | – | – | – |
+| 074008 | Francavilla Fontana | [www.comune.francavillafontana.br.it](https://www.comune.francavillafontana.br.it/) | opencity | opencity | none |
+| 074009 | Latiano | [www.comune.latiano.br.it](https://www.comune.latiano.br.it/) | – | comuneweb | none |
+| 074010 | Mesagne | [www.comune.mesagne.br.it](https://www.comune.mesagne.br.it/) | wordpress-agid | parsec326 | available |
+| 074011 | Oria | [comune.oria.br.it](https://comune.oria.br.it/) | wordpress-agid | parsec326 | available |
+| 074012 | Ostuni | [www.comune.ostuni.br.it](https://www.comune.ostuni.br.it/) | wordpress-agid | – | – |
+| 074013 | San Donaci | [www.sandonaci.net](https://www.sandonaci.net/) | – | – | – |
+| 074014 | San Michele Salentino | [www.comune.sanmichelesalentino.br.it](https://www.comune.sanmichelesalentino.br.it/) | opencity | opencity | none |
+| 074015 | San Pancrazio Salentino | [comune.sanpancraziosalentino.br.it](https://comune.sanpancraziosalentino.br.it/) | wordpress-agid | parsec326 | available |
+| 074016 | San Pietro Vernotico | [www.spv.br.it](https://www.spv.br.it/) | wordpress | halley | planned |
+| 074017 | San Vito dei Normanni | [www.comune.sanvitodeinormanni.br.it](https://www.comune.sanvitodeinormanni.br.it/) | opencity | opencity | none |
+| 074018 | Torchiarolo | [www.comune.torchiarolo.br.it](https://www.comune.torchiarolo.br.it/) | – | – | – |
+| 074019 | Torre Santa Susanna | [www.comune.torresantasusanna.br.it](https://www.comune.torresantasusanna.br.it/) | wordpress-agid | dg-egov | none |
+| 074020 | Villa Castelli | [comune.villacastelli.br.it](https://comune.villacastelli.br.it/) | wordpress-agid | parsec326 | available |
+| 075002 | Alessano | [www.comune.alessano.le.it](https://www.comune.alessano.le.it/) | – | – | – |
+| 075003 | Alezio | [www.comune.alezio.le.it](https://www.comune.alezio.le.it/) | opencity | – | – |
+| 075004 | Alliste | [www.comunedialliste.le.it](https://www.comunedialliste.le.it/) | joomla | – | – |
+| 075005 | Andrano | [www.comune.andrano.le.it](https://www.comune.andrano.le.it/) | – | – | – |
+| 075006 | Aradeo | [www.comune.aradeo.le.it](https://www.comune.aradeo.le.it/) | – | – | – |
+| 075007 | Arnesano | [comune.arnesano.le.it](https://comune.arnesano.le.it/) | wordpress-agid | parsec326 | available |
+| 075008 | Bagnolo del Salento | [comune.bagnolodelsalento.le.it](https://comune.bagnolodelsalento.le.it/) | wordpress-agid | halley | planned |
+| 075009 | Botrugno | [www.comune.botrugno.le.it](https://www.comune.botrugno.le.it/) | – | – | – |
+| 075010 | Calimera | [www.comune.calimera.le.it](https://www.comune.calimera.le.it/) | – | – | – |
+| 075011 | Campi Salentina | [www.comune.campi-salentina.le.it](https://www.comune.campi-salentina.le.it/) | opencity | opencity | none |
+| 075012 | Cannole | [www.comune.cannole.le.it](https://www.comune.cannole.le.it/) | – | – | – |
+| 075013 | Caprarica di Lecce | [comune.caprarica.lecce.it](https://comune.caprarica.lecce.it/) | wordpress-agid | – | – |
+| 075014 | Carmiano | [www.comune.carmiano.le.it](https://www.comune.carmiano.le.it/) | – | parsec326 | available |
+| 075015 | Carpignano Salentino | [www.comune.carpignanosalentino.le.it](https://www.comune.carpignanosalentino.le.it/) | opencity | apkappa-hypersic | available |
+| 075016 | Casarano | [www.comune.casarano.le.it](https://www.comune.casarano.le.it/) | – | – | – |
+| 075017 | Castri di Lecce | [comune.castri.le.it](https://comune.castri.le.it/) | wordpress-agid | halley | planned |
+| 075018 | Castrignano de' Greci | [www.comune.castrignanodeigreci.le.it](https://www.comune.castrignanodeigreci.le.it/) | drupal | – | – |
+| 075019 | Castrignano Del Capo | [www.comune.castrignanodelcapo.le.it](https://www.comune.castrignanodelcapo.le.it/index.php) | – | – | – |
+| 075020 | Cavallino | [www.comune.cavallino.le.it](https://www.comune.cavallino.le.it/) | opencity | parsec326 | available |
+| 075021 | Collepasso | [www.comune.collepasso.le.it](https://www.comune.collepasso.le.it/) | – | – | – |
+| 075022 | Copertino | [www.comune.copertino.le.it](https://www.comune.copertino.le.it/) | – | – | – |
+| 075023 | Corigliano d'otranto | [comune.corigliano.le.it](https://comune.corigliano.le.it/) | – | – | – |
+| 075024 | Corsano | [www.comune.corsano.le.it](https://www.comune.corsano.le.it/) | opencity | opencity | none |
+| 075025 | Cursi | [comune.cursi.le.it](https://comune.cursi.le.it/) | wordpress-agid | parsec326 | available |
+| 075026 | Cutrofiano | [www.comune.cutrofiano.le.it](https://www.comune.cutrofiano.le.it/) | joomla | halley | planned |
+| 075027 | Diso | [www.comune.diso.le.it](https://www.comune.diso.le.it/) | – | – | – |
+| 075028 | Gagliano del Capo | [www.comune.gaglianodelcapo.le.it](https://www.comune.gaglianodelcapo.le.it/) | wordpress-agid | – | – |
+| 075029 | Galatina | [www.comune.galatina.le.it](https://www.comune.galatina.le.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 075030 | Galatone | [www.comune.galatone.le.it](https://www.comune.galatone.le.it/) | – | – | – |
+| 075031 | Gallipoli | [www.comune.gallipoli.le.it](https://www.comune.gallipoli.le.it/) | joomla | – | – |
+| 075032 | Giuggianello | [www.comune.giuggianello.le.it](https://www.comune.giuggianello.le.it/) | – | – | – |
+| 075033 | Giurdignano | [www.comune.giurdignano.le.it](https://www.comune.giurdignano.le.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 075034 | Guagnano | [www.comune.guagnano.le.it](https://www.comune.guagnano.le.it/) | wordpress-agid | parsec326 | available |
+| 075035 | Lecce | [www.comune.lecce.it](https://www.comune.lecce.it/) | – | – | – |
+| 075036 | Lequile | [www.comune.lequile.le.it](https://www.comune.lequile.le.it/) | – | siscom | available |
+| 075037 | Leverano | [www.comune.leverano.le.it](https://www.comune.leverano.le.it/) | joomla | – | – |
+| 075038 | Lizzanello | [www.comune.lizzanello.le.it](https://www.comune.lizzanello.le.it/) | – | – | – |
+| 075039 | Maglie | [www.comune.maglie.le.it](https://www.comune.maglie.le.it/) | – | – | – |
+| 075040 | Martano | [www.comune.martano.le.it](https://www.comune.martano.le.it/) | opencity | parsec326 | available |
+| 075041 | Martignano | [www.comune.martignano.le.it](https://www.comune.martignano.le.it/) | joomla | parsec326 | available |
+| 075042 | Matino | [www.comune.matino.le.it](https://www.comune.matino.le.it/) | – | – | – |
+| 075043 | Melendugno | [www.comune.melendugno.le.it](https://www.comune.melendugno.le.it/) | opencity | – | – |
+| 075044 | Melissano | [www.comune.melissano.le.it](https://www.comune.melissano.le.it/) | opencity | opencity | none |
+| 075045 | Melpignano | [www.comune.melpignano.le.it](https://www.comune.melpignano.le.it/) | – | – | – |
+| 075046 | Miggiano | [www.comune.miggiano.le.it](https://www.comune.miggiano.le.it/) | – | – | – |
+| 075047 | Minervino di Lecce | [www.comune.minervino.le.it](https://www.comune.minervino.le.it/) | – | – | – |
+| 075048 | Monteroni di Lecce | [www.comune.monteroni.le.it](https://www.comune.monteroni.le.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 075049 | Montesano Salentino | [www.comune.montesanosalentino.le.it](https://www.comune.montesanosalentino.le.it/) | – | – | – |
+| 075050 | Morciano di Leuca | [www.comune.morcianodileuca.le.it](https://www.comune.morcianodileuca.le.it/) | wordpress-agid | parsec326 | available |
+| 075051 | Muro Leccese | [www.comune.muroleccese.le.it](https://www.comune.muroleccese.le.it/) | – | – | – |
+| 075052 | Nardo' | [www.comune.nardo.le.it](https://www.comune.nardo.le.it/) | wordpress-agid | parsec326 | available |
+| 075053 | Neviano | [www.comunenevianodilecce.it](https://www.comunenevianodilecce.it/) | – | – | – |
+| 075054 | Nociglia | [www.comune.nociglia.le.it](https://www.comune.nociglia.le.it/) | opencity | soluzionipa-openweb | none |
+| 075055 | Novoli | [www.comune.novoli.le.it](https://www.comune.novoli.le.it/) | wordpress-agid | halley | planned |
+| 075056 | Ortelle | [www.comune.ortelle.le.it](https://www.comune.ortelle.le.it/) | – | – | – |
+| 075057 | Otranto | [comune.otranto.le.it](https://comune.otranto.le.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 075058 | Palmariggi | [www.comune.palmariggi.le.it](https://www.comune.palmariggi.le.it/) | – | – | – |
+| 075059 | Parabita | [www.comune.parabita.le.it](https://www.comune.parabita.le.it/) | wordpress-agid | parsec326 | available |
+| 075060 | Patu' | [www.comune.patu.le.it](https://www.comune.patu.le.it/) | joomla | – | – |
+| 075061 | Poggiardo | [www.comune.poggiardo.le.it](https://www.comune.poggiardo.le.it/) | – | – | – |
+| 075063 | Racale | [www.comune.racale.le.it](https://www.comune.racale.le.it/) | – | siscom | available |
+| 075064 | Ruffano | [www.comune.ruffano.le.it](https://www.comune.ruffano.le.it/it) | municipium | halley | planned |
+| 075065 | Salice Salentino | [www.comune.salicesalentino.le.it](https://www.comune.salicesalentino.le.it/) | opencity | parsec326 | available |
+| 075066 | Salve | [www.comune.salve.le.it](https://www.comune.salve.le.it/) | – | – | – |
+| 075067 | Sanarica | [www.comune.sanarica.le.it](https://www.comune.sanarica.le.it/) | – | – | – |
+| 075068 | San Cesario di Lecce | [www.comune.sancesariodilecce.le.it](https://www.comune.sancesariodilecce.le.it/) | – | – | – |
+| 075069 | San Donato di Lecce | [www.comune.sandonatodilecce.le.it](https://www.comune.sandonatodilecce.le.it/) | – | siscom | available |
+| 075070 | Sannicola | [www.comune.sannicola.le.it](https://www.comune.sannicola.le.it/) | – | – | – |
+| 075071 | San Pietro In Lama | [comune.sanpietroinlama.le.it](https://comune.sanpietroinlama.le.it/) | wordpress-agid | parsec326 | available |
+| 075072 | Santa Cesarea Terme | [www.comune.santacesareaterme.le.it](https://www.comune.santacesareaterme.le.it/) | – | – | – |
+| 075073 | Scorrano | [www.comune.scorrano.le.it](https://www.comune.scorrano.le.it/) | wordpress-agid | halley | planned |
+| 075074 | Secli' | [www.comune.secli.le.it](https://www.comune.secli.le.it/) | – | – | – |
+| 075075 | Sogliano Cavour | [www.comunedisoglianocavour.le.it](https://www.comunedisoglianocavour.le.it/) | joomla | – | – |
+| 075076 | Soleto | [www.comune.soleto.le.it](https://www.comune.soleto.le.it/) | joomla | soluzionipa-openweb | none |
+| 075077 | Specchia | [www.comune.specchia.le.it](https://www.comune.specchia.le.it/) | opencity | opencity | none |
+| 075078 | Spongano | [www.comune.spongano.le.it](https://www.comune.spongano.le.it/) | – | – | – |
+| 075079 | Squinzano | [comune.squinzano.le.it](https://comune.squinzano.le.it/) | wordpress-agid | parsec326 | available |
+| 075080 | Sternatia | [www.comune.sternatia.le.it](https://www.comune.sternatia.le.it/) | – | siscom | available |
+| 075081 | Supersano | [www.comune.supersano.le.it](https://www.comune.supersano.le.it/) | – | – | – |
+| 075082 | Surano | [www.comune.surano.le.it](https://www.comune.surano.le.it/) | joomla | soluzionipa-openweb | none |
+| 075083 | Surbo | [www.comune.surbo.le.it](https://www.comune.surbo.le.it/) | – | – | – |
+| 075084 | Taurisano | [www.comune.taurisano.le.it](https://www.comune.taurisano.le.it/) | wordpress | halley | planned |
+| 075085 | Taviano | [www.comune.taviano.le.it](https://www.comune.taviano.le.it/) | opencity | opencity | none |
+| 075086 | Tiggiano | [comune.tiggiano.le.it](https://comune.tiggiano.le.it/) | wordpress-agid | halley | planned |
+| 075087 | Trepuzzi | [comune.trepuzzi.le.it](https://comune.trepuzzi.le.it/) | wordpress-agid | parsec326 | available |
+| 075088 | Tricase | [www.comune.tricase.le.it](https://www.comune.tricase.le.it/it) | municipium | – | – |
+| 075089 | Tuglie | [www.comune.tuglie.le.it](https://www.comune.tuglie.le.it/) | opencity | opencity | none |
+| 075090 | Ugento | [www.comune.ugento.le.it](https://www.comune.ugento.le.it/) | – | parsec326 | available |
+| 075091 | Uggiano la Chiesa | [comune.uggianolachiesa.le.it](https://comune.uggianolachiesa.le.it/) | wordpress-agid | parsec326 | available |
+| 075092 | Veglie | [www.comune.veglie.le.it](https://www.comune.veglie.le.it/) | joomla | halley | planned |
+| 075093 | Vernole | [www.comunedivernole.it](https://www.comunedivernole.it/) | – | – | – |
+| 075094 | Zollino | [www.comune.zollino.le.it](https://www.comune.zollino.le.it/) | – | soluzionipa-openweb | none |
+| 075095 | San Cassiano | [www.comune.sancassiano.le.it](https://www.comune.sancassiano.le.it/) | – | – | – |
+| 075096 | Castro | [www.comune.castro.le.it](https://www.comune.castro.le.it/) | – | – | – |
+| 075097 | Porto Cesareo | [www.comune.portocesareo.le.it](https://www.comune.portocesareo.le.it/) | opencity | opencity | none |
 | 110001 | Andria | [www.comune.andria.bt.it](https://www.comune.andria.bt.it/it) | municipium | maggioli-jcitygov | available |
 | 110002 | Barletta | [www.comune.barletta.bt.it](https://www.comune.barletta.bt.it/sito/) | – | – | – |
 | 110003 | Bisceglie | [www.comune.bisceglie.bt.it](https://www.comune.bisceglie.bt.it/) | wordpress-agid | wordpress-agid | available |

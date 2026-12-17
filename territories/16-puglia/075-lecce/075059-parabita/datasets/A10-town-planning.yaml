@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Parabita"
+landing_page: https://www.comune.parabita.le.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/19/3768375_DGC_134.2025_PARABITA_000070468.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/19/3768376_DGC_140.2025_MATINO_000070469.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/19/3768377_DGC_72.2025_ALEZIO_000070470.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di San Pancrazio Salentino"
+landing_page: https://trasparenza.parsec326.it/it/web/san-pancrazio-salentino/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I066/59/4113828_DelCC_2025_51_v3_000043152.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/I066/59/4113835_DelCC_2025_30_v3_000043155.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/I066/59/4113847_DelCC_2025_50_v3_000043157.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I066/59/3585986_Delibera_CC_nota_aggiornamento_DUP_2025-2027_000037205.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/I066/59/3585994_DelCC_2024_53_v3_000037208.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/I066/59/3585981_DelCC_2024_30_v3_000037202.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I066/59/3136097_DelCC_2023_55_v5_000032397.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/I066/59/3136116_DelCC_2023_54_v4_000032401.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/I066/59/2842601_ALL._A_000029319.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Adapter note: first page of the listing only (25 most recent publications). Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

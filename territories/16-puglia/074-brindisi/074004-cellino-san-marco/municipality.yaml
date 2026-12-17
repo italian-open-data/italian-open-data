@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` on 2026-12-17; website from IndicePA (AgID), population from ISTAT.
+istat_code: "074004"
+name: "Cellino San Marco"
+province:
+  istat_code: "074"
+  name: "Brindisi"
+  code: "BR"
+region:
+  istat_code: "16"
+  name: "Puglia"
+size_class: small
+population: { value: 5889, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.cellinosanmarco.br.it/
+transparency_section: https://trasparenza.parsec326.it/it/web/cellino-san-marco/amministrazione-trasparente
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

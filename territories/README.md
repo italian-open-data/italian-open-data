@@ -2,7 +2,7 @@
 
 # Territories
 
-Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 14:29 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 15:22 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|
@@ -57,6 +57,26 @@ Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 14:29 UTC �
 | [Spinazzola](16-puglia/110-barletta-andria-trani/110008-spinazzola/) | Barletta-Andria-Trani | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Trani](16-puglia/110-barletta-andria-trani/110009-trani/) | Barletta-Andria-Trani | medium | 70.9 | 100 % | 40 % | 65 / 65 |
 | [Trinitapoli](16-puglia/110-barletta-andria-trani/110010-trinitapoli/) | Barletta-Andria-Trani | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Brindisi](16-puglia/074-brindisi/074001-brindisi/) | Brindisi | medium | – | – | 0 % | 0 / 0 |
+| [Carovigno](16-puglia/074-brindisi/074002-carovigno/) | Brindisi | medium | 65.6 | 100 % | 33.3 % | 58 / 58 |
+| [Ceglie Messapica](16-puglia/074-brindisi/074003-ceglie-messapica/) | Brindisi | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Cellino San Marco](16-puglia/074-brindisi/074004-cellino-san-marco/) | Brindisi | small | 65.2 | 100 % | 36.7 % | 37 / 37 |
+| [Cisternino](16-puglia/074-brindisi/074005-cisternino/) | Brindisi | medium | – | – | 0 % | 0 / 0 |
+| [Erchie](16-puglia/074-brindisi/074006-erchie/) | Brindisi | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Fasano](16-puglia/074-brindisi/074007-fasano/) | Brindisi | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Francavilla Fontana](16-puglia/074-brindisi/074008-francavilla-fontana/) | Brindisi | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Latiano](16-puglia/074-brindisi/074009-latiano/) | Brindisi | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Mesagne](16-puglia/074-brindisi/074010-mesagne/) | Brindisi | medium | 70.2 | 100 % | 30 % | 45 / 47 |
+| [Oria](16-puglia/074-brindisi/074011-oria/) | Brindisi | medium | 63.8 | 100 % | 36.7 % | 43 / 43 |
+| [Ostuni](16-puglia/074-brindisi/074012-ostuni/) | Brindisi | medium | – | – | 0 % | 0 / 0 |
+| [San Donaci](16-puglia/074-brindisi/074013-san-donaci/) | Brindisi | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Michele Salentino](16-puglia/074-brindisi/074014-san-michele-salentino/) | Brindisi | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Pancrazio Salentino](16-puglia/074-brindisi/074015-san-pancrazio-salentino/) | Brindisi | small | 69.9 | 100 % | 33.3 % | 42 / 42 |
+| [San Pietro Vernotico](16-puglia/074-brindisi/074016-san-pietro-vernotico/) | Brindisi | medium | – | – | 0 % | 0 / 0 |
+| [San Vito dei Normanni](16-puglia/074-brindisi/074017-san-vito-dei-normanni/) | Brindisi | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Torchiarolo](16-puglia/074-brindisi/074018-torchiarolo/) | Brindisi | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Torre Santa Susanna](16-puglia/074-brindisi/074019-torre-santa-susanna/) | Brindisi | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Villa Castelli](16-puglia/074-brindisi/074020-villa-castelli/) | Brindisi | small | 48.9 | 72.7 % | 36.7 % | 24 / 24 |
 | [Accadia](16-puglia/071-foggia/071001-accadia/) | Foggia | small | 2.9 | 9.1 % | 36.7 % | 3 / 3 |
 | [Alberona](16-puglia/071-foggia/071002-alberona/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Anzano di Puglia](16-puglia/071-foggia/071003-anzano-di-puglia/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
@@ -118,5 +138,129 @@ Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 14:29 UTC �
 | [Volturara Appula](16-puglia/071-foggia/071061-volturara-appula/) | Foggia | small | 32.7 | 45.5 % | 36.7 % | 21 / 21 |
 | [Volturino](16-puglia/071-foggia/071062-volturino/) | Foggia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Zapponeta](16-puglia/071-foggia/071064-zapponeta/) | Foggia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Alessano](16-puglia/075-lecce/075002-alessano/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Alezio](16-puglia/075-lecce/075003-alezio/) | Lecce | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Alliste](16-puglia/075-lecce/075004-alliste/) | Lecce | small | – | – | 0 % | 0 / 0 |
+| [Andrano](16-puglia/075-lecce/075005-andrano/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Aradeo](16-puglia/075-lecce/075006-aradeo/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Arnesano](16-puglia/075-lecce/075007-arnesano/) | Lecce | small | 68.3 | 100 % | 30 % | 35 / 35 |
+| [Bagnolo del Salento](16-puglia/075-lecce/075008-bagnolo-del-salento/) | Lecce | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Botrugno](16-puglia/075-lecce/075009-botrugno/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Calimera](16-puglia/075-lecce/075010-calimera/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Campi Salentina](16-puglia/075-lecce/075011-campi-salentina/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cannole](16-puglia/075-lecce/075012-cannole/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Caprarica di Lecce](16-puglia/075-lecce/075013-caprarica-di-lecce/) | Lecce | small | – | – | 0 % | 0 / 0 |
+| [Carmiano](16-puglia/075-lecce/075014-carmiano/) | Lecce | medium | 69 | 100 % | 33.3 % | 38 / 39 |
+| [Carpignano Salentino](16-puglia/075-lecce/075015-carpignano-salentino/) | Lecce | small | 45.5 | 81.8 % | 36.7 % | 27 / 27 |
+| [Casarano](16-puglia/075-lecce/075016-casarano/) | Lecce | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Castri di Lecce](16-puglia/075-lecce/075017-castri-di-lecce/) | Lecce | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Castrignano Del Capo](16-puglia/075-lecce/075019-castrignano-del-capo/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castrignano de' Greci](16-puglia/075-lecce/075018-castrignano-de-greci/) | Lecce | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Castro](16-puglia/075-lecce/075096-castro/) | Lecce | small | – | – | 0 % | 0 / 0 |
+| [Cavallino](16-puglia/075-lecce/075020-cavallino/) | Lecce | medium | 61.6 | 90 % | 33.3 % | 43 / 43 |
+| [Collepasso](16-puglia/075-lecce/075021-collepasso/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Copertino](16-puglia/075-lecce/075022-copertino/) | Lecce | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Corigliano d'otranto](16-puglia/075-lecce/075023-corigliano-d-otranto/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Corsano](16-puglia/075-lecce/075024-corsano/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cursi](16-puglia/075-lecce/075025-cursi/) | Lecce | small | 42.3 | 72.7 % | 36.7 % | 29 / 29 |
+| [Cutrofiano](16-puglia/075-lecce/075026-cutrofiano/) | Lecce | small | – | – | 0 % | 0 / 0 |
+| [Diso](16-puglia/075-lecce/075027-diso/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Gagliano del Capo](16-puglia/075-lecce/075028-gagliano-del-capo/) | Lecce | small | – | – | 0 % | 0 / 0 |
+| [Galatina](16-puglia/075-lecce/075029-galatina/) | Lecce | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Galatone](16-puglia/075-lecce/075030-galatone/) | Lecce | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Gallipoli](16-puglia/075-lecce/075031-gallipoli/) | Lecce | medium | – | – | 0 % | 0 / 0 |
+| [Giuggianello](16-puglia/075-lecce/075032-giuggianello/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Giurdignano](16-puglia/075-lecce/075033-giurdignano/) | Lecce | small | – | – | 0 % | 0 / 0 |
+| [Guagnano](16-puglia/075-lecce/075034-guagnano/) | Lecce | small | 66 | 91.7 % | 40 % | 61 / 61 |
+| [Lecce](16-puglia/075-lecce/075035-lecce/) | Lecce | medium | – | – | 0 % | 0 / 0 |
+| [Lequile](16-puglia/075-lecce/075036-lequile/) | Lecce | small | 4.6 | 9.1 % | 36.7 % | 1 / 26 |
+| [Leverano](16-puglia/075-lecce/075037-leverano/) | Lecce | medium | – | – | 0 % | 0 / 0 |
+| [Lizzanello](16-puglia/075-lecce/075038-lizzanello/) | Lecce | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Maglie](16-puglia/075-lecce/075039-maglie/) | Lecce | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Martano](16-puglia/075-lecce/075040-martano/) | Lecce | small | 59.6 | 100 % | 36.7 % | 46 / 47 |
+| [Martignano](16-puglia/075-lecce/075041-martignano/) | Lecce | small | 56 | 81.8 % | 36.7 % | 27 / 28 |
+| [Matino](16-puglia/075-lecce/075042-matino/) | Lecce | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Melendugno](16-puglia/075-lecce/075043-melendugno/) | Lecce | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Melissano](16-puglia/075-lecce/075044-melissano/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Melpignano](16-puglia/075-lecce/075045-melpignano/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Miggiano](16-puglia/075-lecce/075046-miggiano/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Minervino di Lecce](16-puglia/075-lecce/075047-minervino-di-lecce/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Monteroni di Lecce](16-puglia/075-lecce/075048-monteroni-di-lecce/) | Lecce | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Montesano Salentino](16-puglia/075-lecce/075049-montesano-salentino/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Morciano di Leuca](16-puglia/075-lecce/075050-morciano-di-leuca/) | Lecce | small | 37.6 | 60 % | 33.3 % | 31 / 31 |
+| [Muro Leccese](16-puglia/075-lecce/075051-muro-leccese/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Nardo'](16-puglia/075-lecce/075052-nardo/) | Lecce | medium | 56.3 | 91.7 % | 40 % | 58 / 59 |
+| [Neviano](16-puglia/075-lecce/075053-neviano/) | Lecce | small | – | – | 0 % | 0 / 0 |
+| [Nociglia](16-puglia/075-lecce/075054-nociglia/) | Lecce | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Novoli](16-puglia/075-lecce/075055-novoli/) | Lecce | small | – | – | 0 % | 0 / 0 |
+| [Ortelle](16-puglia/075-lecce/075056-ortelle/) | Lecce | small | – | – | 0 % | 0 / 0 |
+| [Otranto](16-puglia/075-lecce/075057-otranto/) | Lecce | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Palmariggi](16-puglia/075-lecce/075058-palmariggi/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Parabita](16-puglia/075-lecce/075059-parabita/) | Lecce | small | 55.6 | 90.9 % | 36.7 % | 59 / 59 |
+| [Patu'](16-puglia/075-lecce/075060-patu/) | Lecce | small | – | – | 0 % | 0 / 0 |
+| [Poggiardo](16-puglia/075-lecce/075061-poggiardo/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Porto Cesareo](16-puglia/075-lecce/075097-porto-cesareo/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Racale](16-puglia/075-lecce/075063-racale/) | Lecce | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Ruffano](16-puglia/075-lecce/075064-ruffano/) | Lecce | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Salice Salentino](16-puglia/075-lecce/075065-salice-salentino/) | Lecce | small | 63.5 | 100 % | 30 % | 33 / 33 |
+| [Salve](16-puglia/075-lecce/075066-salve/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Cassiano](16-puglia/075-lecce/075095-san-cassiano/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Cesario di Lecce](16-puglia/075-lecce/075068-san-cesario-di-lecce/) | Lecce | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Donato di Lecce](16-puglia/075-lecce/075069-san-donato-di-lecce/) | Lecce | small | 4.4 | 8.3 % | 40 % | 1 / 41 |
+| [San Pietro In Lama](16-puglia/075-lecce/075071-san-pietro-in-lama/) | Lecce | small | 62.6 | 100 % | 36.7 % | 36 / 36 |
+| [Sanarica](16-puglia/075-lecce/075067-sanarica/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sannicola](16-puglia/075-lecce/075070-sannicola/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Santa Cesarea Terme](16-puglia/075-lecce/075072-santa-cesarea-terme/) | Lecce | small | – | – | 0 % | 0 / 0 |
+| [Scorrano](16-puglia/075-lecce/075073-scorrano/) | Lecce | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Secli'](16-puglia/075-lecce/075074-secli/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sogliano Cavour](16-puglia/075-lecce/075075-sogliano-cavour/) | Lecce | small | – | – | 0 % | 0 / 0 |
+| [Soleto](16-puglia/075-lecce/075076-soleto/) | Lecce | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Specchia](16-puglia/075-lecce/075077-specchia/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Spongano](16-puglia/075-lecce/075078-spongano/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Squinzano](16-puglia/075-lecce/075079-squinzano/) | Lecce | medium | 53.8 | 100 % | 36.7 % | 44 / 44 |
+| [Sternatia](16-puglia/075-lecce/075080-sternatia/) | Lecce | small | 0 | 0 % | 33.3 % | 0 / 30 |
+| [Supersano](16-puglia/075-lecce/075081-supersano/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Surano](16-puglia/075-lecce/075082-surano/) | Lecce | small | – | – | 0 % | 0 / 0 |
+| [Surbo](16-puglia/075-lecce/075083-surbo/) | Lecce | medium | – | – | 0 % | 0 / 0 |
+| [Taurisano](16-puglia/075-lecce/075084-taurisano/) | Lecce | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Taviano](16-puglia/075-lecce/075085-taviano/) | Lecce | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Tiggiano](16-puglia/075-lecce/075086-tiggiano/) | Lecce | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Trepuzzi](16-puglia/075-lecce/075087-trepuzzi/) | Lecce | medium | 33.8 | 50 % | 33.3 % | 14 / 14 |
+| [Tricase](16-puglia/075-lecce/075088-tricase/) | Lecce | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Tuglie](16-puglia/075-lecce/075089-tuglie/) | Lecce | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ugento](16-puglia/075-lecce/075090-ugento/) | Lecce | medium | 68.3 | 100 % | 36.7 % | 38 / 38 |
+| [Uggiano la Chiesa](16-puglia/075-lecce/075091-uggiano-la-chiesa/) | Lecce | small | 69.9 | 100 % | 36.7 % | 46 / 46 |
+| [Veglie](16-puglia/075-lecce/075092-veglie/) | Lecce | medium | – | – | 0 % | 0 / 0 |
+| [Vernole](16-puglia/075-lecce/075093-vernole/) | Lecce | small | – | – | 0 % | 0 / 0 |
+| [Zollino](16-puglia/075-lecce/075094-zollino/) | Lecce | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Avetrana](16-puglia/073-taranto/073001-avetrana/) | Taranto | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Carosino](16-puglia/073-taranto/073002-carosino/) | Taranto | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Castellaneta](16-puglia/073-taranto/073003-castellaneta/) | Taranto | medium | – | – | 0 % | 0 / 0 |
+| [Crispiano](16-puglia/073-taranto/073004-crispiano/) | Taranto | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Faggiano](16-puglia/073-taranto/073005-faggiano/) | Taranto | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Fragagnano](16-puglia/073-taranto/073006-fragagnano/) | Taranto | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ginosa](16-puglia/073-taranto/073007-ginosa/) | Taranto | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Grottaglie](16-puglia/073-taranto/073008-grottaglie/) | Taranto | medium | 70.1 | 100 % | 23.3 % | 29 / 29 |
+| [Laterza](16-puglia/073-taranto/073009-laterza/) | Taranto | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Leporano](16-puglia/073-taranto/073010-leporano/) | Taranto | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Lizzano](16-puglia/073-taranto/073011-lizzano/) | Taranto | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Manduria](16-puglia/073-taranto/073012-manduria/) | Taranto | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Martina Franca](16-puglia/073-taranto/073013-martina-franca/) | Taranto | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Maruggio](16-puglia/073-taranto/073014-maruggio/) | Taranto | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Massafra](16-puglia/073-taranto/073015-massafra/) | Taranto | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Monteiasi](16-puglia/073-taranto/073016-monteiasi/) | Taranto | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Montemesola](16-puglia/073-taranto/073017-montemesola/) | Taranto | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Monteparano](16-puglia/073-taranto/073018-monteparano/) | Taranto | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Mottola](16-puglia/073-taranto/073019-mottola/) | Taranto | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Palagianello](16-puglia/073-taranto/073020-palagianello/) | Taranto | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Palagiano](16-puglia/073-taranto/073021-palagiano/) | Taranto | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Pulsano](16-puglia/073-taranto/073022-pulsano/) | Taranto | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Roccaforzata](16-puglia/073-taranto/073023-roccaforzata/) | Taranto | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Giorgio Ionico](16-puglia/073-taranto/073024-san-giorgio-ionico/) | Taranto | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [San Marzano di San Giuseppe](16-puglia/073-taranto/073025-san-marzano-di-san-giuseppe/) | Taranto | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sava](16-puglia/073-taranto/073026-sava/) | Taranto | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Statte](16-puglia/073-taranto/073029-statte/) | Taranto | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Taranto](16-puglia/073-taranto/073027-taranto/) | Taranto | large | 64.6 | 100 % | 40 % | 57 / 57 |
+| [Torricella](16-puglia/073-taranto/073028-torricella/) | Taranto | small | – | – | 0 % | 0 / 0 |
 
 Municipalities of different size are not directly comparable: compare each one with itself over time, or with municipalities of the same size.

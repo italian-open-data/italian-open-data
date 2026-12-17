@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Nardo'"
+landing_page: https://www.comune.nardo.le.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/59/4087117_DelCC_2026_9_v7.pdfAPPROVAZIONE_BILANCIO_DI_PREVSIONE_2026_-_2028_000381462.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/59/4087118_DelCC_2026_8_v7_APPROVAZIONE_DUP2026_2028_000381463.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/59/4087119_BILANCIO_DI_PREVISIONE_2026_2028_000381464.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/59/3603835_delibera_giunta_000365596.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/59/3603836_delibera_dup_000365597.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/59/3603837_quadro_riassuntivo_000365598.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/59/3104971_DOCUMENTO_UNICO_DI_PROGRAMMAZIONE_(DUP)_-_PERIODO_2024_%E2%80%93_2026_COORDINATO_CON_LA_NOTA_DI_AGGIORNAMENTO__000355376.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/59/3104972_Relazione_Dup_2024-2026_DEFINITIVA_000355377.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/59/3104973_resoconto_stenotipistico_000355378.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

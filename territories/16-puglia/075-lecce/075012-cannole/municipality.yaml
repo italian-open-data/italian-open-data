@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-17; website from IndicePA (AgID), population from ISTAT.
+istat_code: "075012"
+name: "Cannole"
+province:
+  istat_code: "075"
+  name: "Lecce"
+  code: "LE"
+region:
+  istat_code: "16"
+  name: "Puglia"
+size_class: small
+population: { value: 1568, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.cannole.le.it/
+transparency_section: null
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

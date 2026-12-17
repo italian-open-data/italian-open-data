@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Cellino San Marco"
+landing_page: https://trasparenza.parsec326.it/it/web/cellino-san-marco/dotazione-organica
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C448/35/4261938_DELIBERAZIONE_GC_N_29_DEL_20-10-2026_000041956.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C448/35/3965862_DELIBERAZIONE_GC_N_19_DEL_12-02-2026_000039512.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C448/35/3960040_DELIBERA_GC_N_15_DEL_09-02-2026_000039475.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C448/35/4319083_modello_2025_C_2145_1_RALN_(3)_000042803.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C448/35/4215138_COSTO_PERSONALE_TEMPO_INDETERMINATO_-_ANNO_2025_000041463.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C448/35/4319080_manageModelliRelca_(19)_000042802.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C448/35/4215140_COSTO_PERSONALE_TEMPO_INDETERMINATO_-_ANNO_2024_000041464.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C448/35/3838039_modello_2024_C_2145_1_RALN_(1)_signed-signed_000038498.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C448/35/3838042_manageModelliRelca_(9)_signed-signed_000038499.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'CCNL 16/11/2022'. Adapter note: first page of the listing only (25 most recent publications). Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

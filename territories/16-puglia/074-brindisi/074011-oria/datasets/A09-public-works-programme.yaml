@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Oria"
+landing_page: https://trasparenza.parsec326.it/it/web/oria/atti-di-programmazione-delle-opere-pubbliche
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G098/84/2927658_2884995_DelGC_2023_151_v5_000029062.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G098/84/2927642_2765998_DelGC_2023_76_v5_000029056.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G098/84/1722907_000023369_1722004_ATT_000050406_16378.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G098/84/2927631_1353893_DelGC_2020_197_v3_000029048.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G098/84/2927612_1353883_DelGCI_2020_185_v4_000029036.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G098/84/2927589_1305217_DelCC_2020_29_v3_000029021.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Nardo'"
+landing_page: https://www.comune.nardo.le.it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/86/3833382_PIAO_2025-2027_000375478.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/86/3833383_DelGC_2025_129_v3_000375479.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/86/3833384_DelGC_2025_142_v3_000375480.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/86/3833401_PIAO_2024-_2026_000375493.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/86/3833402_DelGC_2024_541_v4_000375494.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/86/3833403_DelGC_2024_451_v4_000375495.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/90/2745481_Delibera_di_Giunta_Comunale_N_112_000346485.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/90/2745482_mappa_processi_000346486.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/90/2745483_analisi_rischio_000346487.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

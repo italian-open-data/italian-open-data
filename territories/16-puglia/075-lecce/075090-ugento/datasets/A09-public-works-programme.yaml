@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Ugento"
+landing_page: https://trasparenza.parsec326.it/it/web/ugento/atti-di-programmazione-delle-opere-pubbliche
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/84/4294952_DelCC_2026_29_v13_000022524.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/84/4294509_DelGC_2026_171_v3_000022519.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/84/3968219_Del_C.C._n._5_del_27.02.2026_APPROVAZ_000019601.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/84/3685912_DelGC_2025_188_v2_000017410.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/84/3525884_DelCC_2025_4_v4_000016177.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/84/3479940_DelGC_2025_35_v4_000015835.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/84/3313574_Del_GC_n._191_del_28.09.2024_000014279.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L484/84/3077344_000012186_Del_GC_n._50_del_22.02.2024_ADOZIONE.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

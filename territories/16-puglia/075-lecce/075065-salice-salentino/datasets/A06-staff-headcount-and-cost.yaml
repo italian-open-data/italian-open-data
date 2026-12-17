@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Salice Salentino"
+landing_page: https://trasparenza.parsec326.it/it/web/salice-salentino/dotazione-organica
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/H708/35/4235171_DecS_2026_12_v3_000024477.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/H708/35/4097543_Tab._1_-_Conto_Annuale_2024_000023474.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/H708/35/4097542_Tab._1_-_Conto_Annuale_2023_000023472.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/H708/35/3431488_Det_2023_307_Riclassificazione_personale_000016122.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. 4 more publications whose title gives no period, e.g. 'Dott. Innocente Renato - III e IV SETTORE'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A03 · Payments data (Dati sui pagamenti)
+# Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
+# Field reference: CONTRIBUTING.md
+expected: A03
+status: published
+holder: "Comune di Martano"
+landing_page: https://trasparenza.parsec326.it/it/web/martano/dati-sui-pagamenti
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/81/4250416_DATI_SUI_PAGAMENTI_Anno_2026_Trimestre_III_000048746.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/81/4156433_DATI_SUI_PAGAMENTI_Anno_2026_Trimestre_2_000047915.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E979/81/4037918_DATI_SUI_PAGAMENTI_Anno_2026_Trimestre_1_000046438.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

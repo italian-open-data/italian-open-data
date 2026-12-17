@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Parabita"
+landing_page: https://www.comune.parabita.le.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/4061362_DelCC_2026_14_v5_000077803.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/4061363_DelGC_2026_91_v0_000077804.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/4061364_Rendiconto_della_Gestione_2025_000077805.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/3571007_Delibera_Consiglio_Comunale_n.17_del_29_04_2025__Rendiconto_2024_000065650.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/3571006_Delibera_Giunta_Comunale_n_67_del_04_04_2025_000065649.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/3571008_Rendiconto_della_Gestione_2024_000065651.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/3572020_del_cc_20_del_10-04-2023_rendiconto_2023_000065794.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/3572021_del_gc_53_del_19-03-2024_schema_rendiconto_2023_000065795.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/3572022_Rendiconto_della_Gestione_2023_000065796.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

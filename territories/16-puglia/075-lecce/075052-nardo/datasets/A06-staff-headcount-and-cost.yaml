@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Nardo'"
+landing_page: https://www.comune.nardo.le.it/amministrazione-trasparente/personale/dotazione-organica
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/35/4114280_CONTO_ANNUALE_2024_000382528.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/35/4272782_PIAO_2024_2026_e_allegati_000386877.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/35/2275005_Deliberazione_di_G.C._134-2023_000344599.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/35/2275006_Allegato_1.1_Fabbisogno_2023-2025_-_Piani_assunzionali_TI_e_TD_000344600.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/35/2316356_Det_2023_169_-_PEO_2022_approvazione_graduatorie_000345330.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/35/2316357_All.det.169_2023_-_Graduatorie_PEO_2022_000345331.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/35/2116814_PIAO_2022-2024_000340796.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Nomina Messo notificatore'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

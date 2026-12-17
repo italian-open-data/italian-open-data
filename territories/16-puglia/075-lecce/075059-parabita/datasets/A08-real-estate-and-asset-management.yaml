@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Parabita"
+landing_page: https://www.comune.parabita.le.it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/61/3512575_scheda_monitoraggio_beni_confiscati_2025_000064177.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/61/3513496_Patrimonio_Immobiliare_-_Comune_di_Parabita_-_2021_000064187.xlsx
+        declared_format: XLSX
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 2 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

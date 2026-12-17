@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Mesagne"
+landing_page: https://trasparenza.parsec326.it/it/web/mesagne/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/42/3890801_DelCMGC_2026_8_v1_000052834.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/90/3590107_DelGC_2025_18_v1_000044003_000046759.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/86/3590090_DelGC_2025_18_v1_000044003_000046749.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/42/3726775_DelGC_2025_258_aggiornamento_schede_obiettivi_000049819.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/42/3375551_DelGC_2024_302_000042512.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/42/3292259_DelGC_2024_223_v1_000039375.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F152/42/3235984_DelGC_2024_195_v1_000038174.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Adapter note: first page of the listing only (25 most recent publications). Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

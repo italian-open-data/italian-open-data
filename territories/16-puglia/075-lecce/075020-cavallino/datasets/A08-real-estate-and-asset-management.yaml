@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Cavallino"
+landing_page: https://trasparenza.parsec326.it/it/web/cavallino/patrimonio-immobiliare
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C377/61/3814256_TABELLA_MONITORAGGIO_2025_000044311.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C377/61/3537967_TABELLA_MONITORAGGIO_2025_000040567.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C377/61/2901498_TABELLA_MONITORAGGIO_2023_000030544.xls
+        declared_format: XLS
+  - period: "2022"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C377/61/1976200_000021582_TABELLA_MonitoraggioutilizzobenidaparteANBSC2022.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'ELENCO PATRIMONIO IMMOBILIARE DELL'ENTE'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

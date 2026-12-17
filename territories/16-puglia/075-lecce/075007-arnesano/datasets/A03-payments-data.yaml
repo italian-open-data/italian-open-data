@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A03 · Payments data (Dati sui pagamenti)
+# Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
+# Field reference: CONTRIBUTING.md
+expected: A03
+status: to_verify
+holder: null
+landing_page: https://trasparenza.parsec326.it/it/web/arnesano/dati-sui-pagamenti
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Publications found, but their titles give no period (e.g. 'Dati sui pagamenti'): set the periods by hand. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

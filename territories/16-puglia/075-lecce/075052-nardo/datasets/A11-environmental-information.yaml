@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A11 · Environmental information (Informazioni ambientali)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
+# Field reference: CONTRIBUTING.md
+expected: A11
+status: published
+holder: "Comune di Nardo'"
+landing_page: https://www.comune.nardo.le.it/amministrazione-trasparente/informazioni-ambientali
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/20/3594912_action_plan_comune_nard%F2_000368875.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/20/3594913_Certificate_D7074242-309_it_web_000368876.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F842/20/3594923_COMUNE_NARDO_Analisi_Ambientale_000368877.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Parabita"
+landing_page: https://www.comune.parabita.le.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/4061306_DelCC_2025_109_v5_000077797.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/4061307_Bilancio_di_previsione_2026-2028_000077798.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/4061308_Relazione_nota_integrativa_2026_000077799.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/3572093_del_cc_107_2024_approvaz-_bilancio_000065802.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/3572094_bilancio-di-previsione-2025-2027_000065803.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/3572095_nota_integrativa_2025-27_000065804.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/3572173_del_cc_107_2023_approvaz-_bilancio_000065823.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/3572174_bilancio-di-previsione-2024-2026_000065824.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/G325/59/3572175_nota_integrativa_2024-26_000065825.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

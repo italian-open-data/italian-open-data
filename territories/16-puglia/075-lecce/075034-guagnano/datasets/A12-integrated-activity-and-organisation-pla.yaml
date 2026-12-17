@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Guagnano"
+landing_page: https://www.comune.guagnano.le.it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E227/86/4154987_PIAO_2026-2028_Guagnano_000029482.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E227/86/4154988_All_A_Mappatura_dei_processi_000029483.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.parsec326.it/repo/docs/E227/86/4154989_All_B_Analisi_rischi_000029484.xlsx
+        declared_format: XLSX
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E227/86/3873582_PIAO_2025-27_GUAGNANO_aggiornam_dic_2025_000026015.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E227/86/3563309_PIAO_2025-2027_GUAGNANO_000021987.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E227/86/3563310_DGC_86-2025_APPROVAZ_PIAO_2025-2027_000021988.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E227/86/3419593_PIAO_2024-2026_I_AGGIORNAM_000020497.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E227/86/3419594_DelGC_2024_200_000020498.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E227/86/3419595_VERBALE_REVISORE_000020499.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Uggiano la Chiesa"
+landing_page: https://trasparenza.parsec326.it/it/web/uggiano-la-chiesa/patrimonio-immobiliare
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L485/61/3347225_000140057-0001-bando-erp-2024_(6)_000011859.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. 3 more publications whose title gives no period, e.g. 'PATRIMONIO IMMOBILIARE'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

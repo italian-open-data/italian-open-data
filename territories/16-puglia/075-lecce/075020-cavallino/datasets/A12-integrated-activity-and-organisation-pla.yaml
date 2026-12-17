@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Cavallino"
+landing_page: https://trasparenza.parsec326.it/it/web/cavallino/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C377/86/4055721_PIAO_2026_2028_000046602.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C377/42/4055709_PIAO_2026_2028_000046612.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C377/86/3614498_3556003_DelGC_2025_80_v4_000041323.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C377/86/3602210_3465315_DelGC_2025_13_v4_000041319.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/C377/86/3602230_3432553_All000408371_000041321.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C377/86/3602225_3273322_PIAO_2024_2026_PUBBLICATO_000037061_000041320.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/C377/86/3273287_PIAO_2024_2026_000036211.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Morciano di Leuca"
+landing_page: https://www.comune.morcianodileuca.le.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F716/59/4094915_Stampa_conto_del_bilancio_entrate_2025_000031257.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F716/59/4094921_Stampa_conto_del_bilancio_uscite_2025_000031258.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F716/59/3562307_DelCC_2025_10_v2_000029174.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F716/59/3562308_All000247894_000029175.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F716/59/3562309_All000247895_000029176.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/F716/59/3373851_Rendiconto2023_000028436.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F716/59/3373831_All000230736_000028380.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/F716/59/3373832_All000230737_000028381.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

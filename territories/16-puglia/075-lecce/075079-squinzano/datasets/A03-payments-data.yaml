@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A03 · Payments data (Dati sui pagamenti)
+# Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
+# Field reference: CONTRIBUTING.md
+expected: A03
+status: published
+holder: "Comune di Squinzano"
+landing_page: https://trasparenza.parsec326.it/it/web/squinzano/dati-sui-pagamenti
+license: null
+documented: false
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/81/4086813_Dati_sui_pagamenti_1%B0_Trim_2026_000059250.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/81/4086842_Dati_sui_pagamenti_4%B0_Trim_2025_000059251.pdf
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/I930/81/4086847_Dati_sui_pagamenti_3%B0_Trim_2025_000059252.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-17
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Adapter note: first page of the listing only (25 most recent publications). Proposed by iod discover on 2026-12-17: not reviewed by a person yet."
