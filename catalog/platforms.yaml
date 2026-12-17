@@ -86,6 +86,16 @@ platforms:
     match_html: ['SiscomVociMenu', '/SiscomArchivio/']
     seen_in: Accadia, Candela
 
+  - id: akropolis
+    name: Akropolis
+    kind: transparency
+    # An Angular page (/fo/) that reads everything from an API (/bo/api/v1/…); the API answers 401 to a plain
+    # request. The public page sends a fixed header the API asks for: whether a program may send it too is an open
+    # point (OPEN-POINTS #16), so no adapter until it is settled.
+    adapter: none
+    match_host: ['(^|\.)akropolis\.cloud$']
+    seen_in: Capurso
+
   - id: dg-egov
     name: DG eGov PA
     kind: transparency
