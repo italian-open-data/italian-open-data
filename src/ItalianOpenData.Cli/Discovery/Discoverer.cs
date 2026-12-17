@@ -131,6 +131,14 @@ public sealed partial class Discoverer
             result.Datasets.Add(await DiscoverDatasetAsync(run, rootPage, target, dataset, cancellationToken));
         }
 
+        // A portal always has some of these sections: when not one is recognised, the page was most
+        // likely served incomplete (a server hiccup, a maintenance page). Reporting it as a problem
+        // keeps `iod apply` from turning a bad night into a dozen "missing" records.
+        if (result.Datasets.Count > 0 && result.Datasets.All(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.SectionNotFound)))
+        {
+            result.Problem = "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later";
+        }
+
         return result;
     }
 
@@ -154,6 +162,8 @@ public sealed partial class Discoverer
             }
         }
 
+        // Two addresses of the same section lead to the same listing: read its publications once.
+        listings = listings.DistinctBy(l => l.Url.AbsoluteUri).ToList();
         if (listings.Count == 0 || listings.All(l => !l.Recognised))
         {
             discovery.Outcome = EnumText.ToSnake(DiscoveryOutcome.SectionUnreadable);
@@ -369,7 +379,9 @@ public sealed partial class Discoverer
                 found.AddRange(here);
             }
 
-            return found.DistinctBy(u => u.AbsoluteUri).Take(4).ToList();
+            // A link back to the index is not a section (portals repeat the index under every menu entry).
+            var rootUrl = Clean(rootPage.FinalUrl!).AbsoluteUri;
+            return found.DistinctBy(u => u.AbsoluteUri).Where(u => u.AbsoluteUri != rootUrl).Take(4).ToList();
         }
 
         private static List<(string Text, Uri Url)> Links(WebPage page) =>

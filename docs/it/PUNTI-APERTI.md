@@ -19,10 +19,12 @@ l'esito.
 
 | # | Punto | Perché è aperto | Cosa lo chiuderebbe |
 |---|---|---|---|
-| 5 | **54 schede da censire a mano** | Gli adattatori non le hanno trovate (nessuna sezione corrispondente, o nessun periodo nei titoli e nei file). | Una sessione di censimento, comune per comune; la pagina delle classifiche elenca cosa manca. |
+| 5 | **28 schede di categoria A da censire a mano** (dicembre 2026) | Gli adattatori non le hanno trovate (nessuna sezione corrispondente, o nessun periodo nei titoli e nei file). | Una sessione di censimento, comune per comune; la pagina delle classifiche elenca cosa manca. |
 | 6 | **Foggia: A12 (PIAO) non trovato dall'adattatore** | Foggia lo pubblica nella sezione del piano della performance. | Insegnare quell'alternativa al localizzatore delle sezioni, o lasciarlo alla scheda verificata a mano. |
 | 7 | **Categoria C (C01–C09)** | Dati pubblicati da altri enti; la fonte è nota (Cruscotto Italia) ma non collegata. | Un lettore per Cruscotto Italia. |
 | 8 | **Il controllo settimanale dei link supererà i 60 minuti** | Quasi tutti i link stanno su un solo host Parsec, a 2 s l'uno dall'altro; più comuni significano più link. | Controllare ogni settimana l'ultima edizione e ruotare le edizioni più vecchie. |
+| 13 | **Punteggio dei link vietati dal robots.txt** | Siscom (Accadia, Candela) elenca i file in pagine pubbliche, ma il robots.txt vieta la cartella che li contiene, quindi `iod check` non può verificarli. Oggi il punteggio li conterebbe come non funzionanti, in contrasto con il principio 3 della metodologia ("non punire ciò che non si può misurare"). L'adattatore Siscom è scritto; le sue scoperte restano proposte. | Decidere nella metodologia (v0.2) come conta un file elencato ma non verificabile; poi segnare l'adattatore Siscom `available`. |
+| 14 | **Stornara tra due portali** | La home page ora porta a un nuovo portale trasparenza Maggioli JCityGov, ancora vuoto ("0 risultati"); le pubblicazioni sono su quello vecchio. Le schede censite a mano restano; la ricerca automatica non trova nulla di nuovo. | Ricontrollare tra qualche mese; quando il nuovo portale si riempie, rifare la ricerca per Stornara. |
 
 ## Progetto
 

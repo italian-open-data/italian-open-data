@@ -96,7 +96,8 @@ public static partial class HtmlLinks
     /// </summary>
     public static Uri? FindTransparencyLink(IReadOnlyList<HtmlLink> links, Uri page)
     {
-        bool NotSelf(HtmlLink l) => !SamePage(l.Url, page);
+        // Never the albo pretorio, even when it lives on the same portal ("…/trasparenza/albo-pretorio").
+        bool NotSelf(HtmlLink l) => !SamePage(l.Url, page) && !IsAlboPretorio(l);
         var byText = links.Where(l => TransparencyTextRegex().IsMatch(l.Text) && NotSelf(l)).ToList();
         if (byText.Count > 0)
         {
@@ -106,6 +107,13 @@ public static partial class HtmlLinks
 
         return links.FirstOrDefault(l => TransparencyHrefRegex().IsMatch(l.Url.AbsoluteUri) && NotSelf(l)).Url;
     }
+
+    /// <summary>A link to the albo pretorio (by its address or its text): the project never reads it.</summary>
+    public static bool IsAlboPretorio(HtmlLink link) =>
+        AlboRegex().IsMatch(Uri.UnescapeDataString(link.Url.AbsolutePath)) || AlboRegex().IsMatch(link.Text);
+
+    [GeneratedRegex(@"albo[\s_-]*(?:pretorio|on[\s_-]*line)|\balbo\b|/albo", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex AlboRegex();
 
     /// <summary>
     /// The address written in IndicePA, as a URL: adds https:// when missing, drops a trailing dot in the host

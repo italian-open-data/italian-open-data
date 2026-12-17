@@ -41,10 +41,10 @@ platforms:
   - id: maggioli-jcitygov
     name: Maggioli JCityGov
     kind: transparency
-    adapter: planned
+    adapter: available
     match_host: ['\.trasparenza-valutazione-merito\.it$']
     match_html: ['jcitygov-albi-theme', 'jcitygovalbiportlet']
-    seen_in: Stornara
+    seen_in: Monte Sant'Angelo, Stornara
 
   - id: apkappa-hypersic
     name: APKAPPA Hypersic
@@ -73,13 +73,15 @@ platforms:
   - id: traspare
     name: Traspare
     kind: transparency
-    adapter: none
+    adapter: available
     match_host: ['(^|\.)traspare\.com$']
     seen_in: Deliceto
 
   - id: siscom
     name: Siscom
     kind: transparency
+    # The adapter exists, but robots.txt forbids the folder of the files (/portals/<n>/SiscomArchivio/): their links
+    # cannot be checked, so the discoveries stay proposals until the method says how to score them (OPEN-POINTS #13).
     adapter: planned
     match_html: ['SiscomVociMenu', '/SiscomArchivio/']
     seen_in: Accadia, Candela

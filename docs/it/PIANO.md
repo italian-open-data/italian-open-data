@@ -134,10 +134,18 @@ personali; il file pulito pesa meno di 50 MB. Nella sperimentazione puntiamo a *
    `catalog/transparency-sections.yaml`, con regole che distinguono le pubblicazioni (bilancio di
    previsione o rendiconto) e ne leggono il periodo dal titolo, o dai nomi dei file quando il titolo
    non lo dice ("Dati sui pagamenti" → "pagamenti I trimestre 2026.pdf"). Un adattatore deve solo
-   elencare le pubblicazioni di una sezione e i loro file. Gli adattatori sono due: **Parsec 3.26**
-   (16 comuni in provincia di Foggia, 13 raggiungibili) e **APKAPPA Hypersic** (4: Foggia,
+   elencare le pubblicazioni di una sezione e i loro file. Gli adattatori sono cinque: **Parsec 3.26**
+   (16 comuni in provincia di Foggia, 13 raggiungibili), **APKAPPA Hypersic** (4: Foggia,
    Manfredonia, Troia, Vico del Gargano; legge anche le sottosezioni che i comuni aggiungono sotto una
-   sezione). Insieme hanno trovato un'edizione per 161 ricerche su 204 senza alcun aiuto umano; su
+   sezione), **Maggioli JCityGov** (Monte Sant'Angelo, Stornara; legge la griglia dietro ogni sezione e
+   mai l'albo pretorio, e per i contributi legge solo l'anno e la data di ogni atto), **Traspare**
+   (Deliceto) e **Siscom** (Accadia, Candela). Il robots.txt di Siscom vieta la cartella che contiene
+   i file, quindi le sue proposte restano fuori dalle schede finché la metodologia non decide come
+   conta un file elencato ma non verificabile ([punto aperto 13](PUNTI-APERTI.md)): `iod apply` scrive
+   solo le proposte degli adattatori segnati `available` in `catalog/platforms.yaml`. Il censimento
+   preferisce l'indirizzo della trasparenza già presente in una scheda e non scambia mai l'albo
+   pretorio per la sezione trasparenza. Insieme hanno trovato un'edizione per 183 ricerche su 240 (20 comuni)
+   senza alcun aiuto umano; su
    Foggia, censita a mano nella sperimentazione, trovano 11 dei 12 dataset trovati dal censimento.
    Il risultato è un elenco di proposte (`discoveries/`); **`iod apply`** le scrive come schede
    firmate `verified_by: iod-discover`, così chiunque distingue una proposta della macchina da una

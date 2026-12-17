@@ -131,11 +131,18 @@ clean file is under 50 MB. The pilot aims for **zero or one** copy.
    rules that tell publications apart (forecast vs final budget) and read their period from the title,
    or from the names of the files when the title gives none ("Dati sui pagamenti" →
    "pagamenti I trimestre 2026.pdf"). An adapter only has to list a section's publications and their
-   files. Two adapters exist: **Parsec 3.26** (16 municipalities in the province of Foggia, 13
-   reachable) and **APKAPPA Hypersic** (4: Foggia, Manfredonia, Troia, Vico del Gargano; it also reads
-   the subsections municipalities add under a section). Together they found an edition for 161 of
-   204 dataset searches with no human help; on Foggia, where the pilot was researched by hand, they
-   find 11 of the 12 datasets the pilot found. Their output is a list of proposals (`discoveries/`);
+   files. Five adapters exist: **Parsec 3.26** (16 municipalities in the province of Foggia, 13
+   reachable), **APKAPPA Hypersic** (4: Foggia, Manfredonia, Troia, Vico del Gargano; it also reads
+   the subsections municipalities add under a section), **Maggioli JCityGov** (Monte Sant'Angelo,
+   Stornara; it reads the grid behind each section and never the albo pretorio, and for grants it
+   reads only the year and the date of each act), **Traspare** (Deliceto) and **Siscom** (Accadia,
+   Candela). Siscom's robots.txt forbids the folder that holds the files, so its proposals stay out
+   of the records until the method decides how a listed but unverifiable file counts
+   ([open point 13](OPEN-POINTS.md)): `iod apply` only writes proposals from adapters marked
+   `available` in `catalog/platforms.yaml`. The survey prefers the transparency address a record
+   already holds, and never takes the albo pretorio for the transparency section. Together they found
+   an edition for 183 of 240 dataset searches (20 municipalities) with no human help; on Foggia, where the pilot was
+   researched by hand, they find 11 of the 12 datasets the pilot found. Their output is a list of proposals (`discoveries/`);
    **`iod apply`** writes them as records signed `verified_by: iod-discover`, so that anyone can tell
    a machine proposal from a record a person has checked. A person reviews them and puts their own
    name there; `iod apply` never overwrites a record a person has verified. For datasets whose publications name people (grants, A05) only

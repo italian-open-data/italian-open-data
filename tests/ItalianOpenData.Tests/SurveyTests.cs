@@ -203,6 +203,18 @@ public class HtmlLinksTests
     }
 
     [Fact]
+    public void Never_takes_the_albo_pretorio_for_the_transparency_section()
+    {
+        // Monte Sant'Angelo: three "Leggi di più" links on the vendor's portal, the albo pretorio first.
+        var links = HtmlLinks.Anchors("""
+            <a href="https://x.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio">Leggi di più</a>
+            <a href="https://x.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza">Leggi di più</a>
+            """, Home);
+        Assert.Equal("https://x.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza", HtmlLinks.FindTransparencyLink(links, Home)?.AbsoluteUri);
+        Assert.Null(HtmlLinks.FindTransparencyLink(HtmlLinks.Anchors("""<a href="/albo_online/trasparenza">Albo e trasparenza</a>""", Home), Home));
+    }
+
+    [Fact]
     public void Reads_generator_and_iframes()
     {
         const string html = """

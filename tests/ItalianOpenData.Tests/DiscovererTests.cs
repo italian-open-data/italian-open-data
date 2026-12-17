@@ -66,9 +66,9 @@ public class DiscovererTests
         return TransparencySections.Parse(map!, Fixtures.Catalog())!;
     }
 
-    private static async Task<(MunicipalityDiscovery Result, FakePortal Server)> Discover(DiscoveryOptions? options = null)
+    private static async Task<(MunicipalityDiscovery Result, FakePortal Server)> Discover(DiscoveryOptions? options = null, Dictionary<string, string>? pages = null)
     {
-        var server = new FakePortal(Portal());
+        var server = new FakePortal(pages ?? Portal());
         using var client = new HttpClient(server);
         var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
         var discoverer = new Discoverer(web, [new HypersicAdapter()], Sections(), Fixtures.Catalog(), options ?? new DiscoveryOptions(),
@@ -104,5 +104,15 @@ public class DiscovererTests
         Assert.Empty(a07.Editions);
         Assert.Equal(["Tassi di assenza del personale"], a07.WithoutPeriod);
         Assert.DoesNotContain(server.Requested, u => u.Contains("dettaglio", StringComparison.Ordinal));
+    }
+
+    [Fact]
+    public async Task A_root_page_without_any_section_is_a_problem_not_a_dozen_missing_datasets()
+    {
+        var pages = Portal();
+        pages[Base + "trasparenzaamministrativa.aspx"] = "<html><body><p>Servizio momentaneamente non disponibile</p></body></html>";
+        var (result, _) = await Discover(pages: pages);
+        Assert.NotNull(result.Problem);
+        Assert.Contains("none of the sections", result.Problem, StringComparison.Ordinal);
     }
 }

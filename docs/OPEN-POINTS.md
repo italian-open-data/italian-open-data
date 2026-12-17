@@ -19,10 +19,12 @@ and the outcome.
 
 | # | Point | Why it is open | What would close it |
 |---|---|---|---|
-| 5 | **54 records to research by hand** | The adapters did not find them (no matching section, or no period in titles and files). | A census session, municipality by municipality; the rankings page lists what is missing. |
+| 5 | **28 records of category A to research by hand** (December 2026) | The adapters did not find them (no matching section, or no period in titles and files). | A census session, municipality by municipality; the rankings page lists what is missing. |
 | 6 | **Foggia: A12 (PIAO) not found by the adapter** | Foggia publishes it under the performance plan section. | Teach the section locator that alternative, or leave it to the person-verified record. |
 | 7 | **Category C (C01–C09)** | Data published by other bodies; a source is known (Cruscotto Italia) but not wired. | A reader for Cruscotto Italia. |
 | 8 | **Weekly link check will outgrow 60 minutes** | Most links are on one Parsec host, 2 s apart; more municipalities mean more links. | Check the latest edition every week and rotate older editions. |
+| 13 | **Scoring links that robots.txt forbids** | Siscom (Accadia, Candela) lists its files on public pages, but robots.txt forbids the folder that holds them, so `iod check` cannot verify them. Today the score would count them as not working, which contradicts principle 3 of the methodology ("never punish what cannot be measured"). The Siscom adapter is written; its discoveries stay proposals. | Decide in the methodology (v0.2) how a listed but unverifiable file counts; then mark the Siscom adapter `available`. |
+| 14 | **Stornara between two portals** | The home page now links a new Maggioli JCityGov transparency portal, which is still empty ("0 risultati"); the publications are on the old one. The records researched by hand are kept; the discoverer finds nothing new. | Check again in a few months; when the new portal fills up, rediscover Stornara. |
 
 ## Project
 

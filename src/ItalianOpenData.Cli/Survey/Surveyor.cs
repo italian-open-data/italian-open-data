@@ -17,6 +17,13 @@ public sealed class SurveyOptions
     public required string UserAgent { get; init; }
 
     /// <summary>
+    /// Transparency addresses already written in the municipalities' records (ISTAT code → address). They win over
+    /// the link on the home page, which can lag behind a change of portal; if one no longer answers, the home page
+    /// link is used.
+    /// </summary>
+    public IReadOnlyDictionary<string, Uri> KnownTransparency { get; init; } = new Dictionary<string, Uri>();
+
+    /// <summary>
     /// DNS-over-HTTPS endpoint (JSON API) used to see where an unreachable website is hosted; null to skip.
     /// </summary>
     public Uri? DnsOverHttps { get; init; } = new("https://dns.google/resolve");
@@ -143,7 +150,9 @@ public sealed class Surveyor
 
         // 2. The link to "Amministrazione trasparente"; failing that, any link to a known vendor's portal.
         var links = HtmlLinks.Anchors(home.Html!, home.FinalUrl!);
-        var transparency = HtmlLinks.FindTransparencyLink(links, home.FinalUrl!) ?? KnownPortalLinks(links).FirstOrDefault().Url;
+        var fromHome = HtmlLinks.FindTransparencyLink(links, home.FinalUrl!) ?? KnownPortalLinks(links).FirstOrDefault().Url;
+        var known = _options.KnownTransparency.GetValueOrDefault(municipality.IstatCode);
+        var transparency = known ?? fromHome;
         if (transparency is null)
         {
             entry.Result = EnumText.ToSnake(SurveyClass.NoTransparencyLink);
@@ -157,6 +166,15 @@ public sealed class Surveyor
         //    (sites often have their own page that links or embeds the vendor's portal).
         var platform = _platforms.DetectByHost(PlatformKind.Transparency, transparency);
         var page = await _web.GetBestAsync(transparency, tryRoot: false, cancellationToken);
+        if (!page.Ok && !page.RobotsBlocked && known is not null && fromHome is not null && fromHome.AbsoluteUri != known.AbsoluteUri)
+        {
+            // The address in the record no longer answers: the home page may know the new one.
+            transparency = fromHome;
+            entry.TransparencyUrl = transparency.AbsoluteUri;
+            platform = _platforms.DetectByHost(PlatformKind.Transparency, transparency);
+            page = await _web.GetBestAsync(transparency, tryRoot: false, cancellationToken);
+        }
+
         entry.TransparencyHttpStatus = page.Status;
         if (page.Ok)
         {
@@ -210,6 +228,7 @@ public sealed class Surveyor
     /// <summary>Links that point to the host of a known transparency platform, those that mention it first.</summary>
     private IEnumerable<(Uri Url, Platform Platform)> KnownPortalLinks(IEnumerable<HtmlLink> links) =>
         links
+            .Where(l => !HtmlLinks.IsAlboPretorio(l))
             .Select(l => (Link: l, Platform: _platforms.DetectByHost(PlatformKind.Transparency, l.Url)))
             .Where(x => x.Platform is not null)
             .OrderByDescending(x => (x.Link.Text + " " + x.Link.Url.AbsoluteUri).Contains("traspar", StringComparison.OrdinalIgnoreCase))

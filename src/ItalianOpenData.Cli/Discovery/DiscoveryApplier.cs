@@ -1,6 +1,7 @@
 using System.Globalization;
 using System.Text;
 using System.Text.Json;
+using System.Text.RegularExpressions;
 using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
 using ItalianOpenData.Survey;
@@ -17,7 +18,7 @@ public sealed record PopulationFigure(int Value, int Year, string Source);
 /// (in a pull request) and then puts their own name there. A record a person has already verified is never
 /// overwritten.
 /// </summary>
-public static class DiscoveryApplier
+public static partial class DiscoveryApplier
 {
     /// <summary>The curator name of records proposed by the machine and not yet reviewed.</summary>
     public const string MachineCurator = "iod-discover";
@@ -93,13 +94,29 @@ public static class DiscoveryApplier
                 var path = current is not null
                     ? Path.Combine(repository.Root, current.File)
                     : Path.Combine(directory, RepoPaths.DatasetsDir, $"{expected.Id}-{Scaffold.Slug(expected.Title)}.yaml");
-                File.WriteAllText(path, RecordYaml(expected, target, discovery, found, today), new UTF8Encoding(false));
+                var yaml = RecordYaml(expected, target, discovery, found, today);
+                if (File.Exists(path) && SameButForDates(File.ReadAllText(path), yaml))
+                {
+                    continue; // the same proposal found again: keep the date it was first made
+                }
+
+                File.WriteAllText(path, yaml, new UTF8Encoding(false));
                 result.WrittenRecords.Add(RepoPaths.Relative(repository.Root, path));
             }
         }
 
         return result;
     }
+
+    /// <summary>
+    /// True when two records differ only in the date of the proposal (<c>verified_on</c> and "Proposed by iod discover
+    /// on …"), so that finding the same thing again changes no file. Any other date, such as a publication's, counts.
+    /// </summary>
+    internal static bool SameButForDates(string a, string b) =>
+        ProposalDateRegex().Replace(a.ReplaceLineEndings("\n"), "$1DATE") == ProposalDateRegex().Replace(b.ReplaceLineEndings("\n"), "$1DATE");
+
+    [GeneratedRegex(@"(verified_on: |Proposed by iod discover on )\d{4}-\d{2}-\d{2}")]
+    private static partial Regex ProposalDateRegex();
 
     /// <summary>Only empty records and records the machine itself proposed may be rewritten.</summary>
     internal static bool MayReplace(DatasetRecord record) =>
@@ -137,6 +154,8 @@ public static class DiscoveryApplier
 
     internal static string RecordYaml(ExpectedDataset expected, SectionTarget target, MunicipalityDiscovery municipality, DatasetDiscovery found, DateOnly today)
     {
+        // The date of the discovery, not of this run: applying the same discoveries again changes nothing.
+        today = DateOnly.FromDateTime(municipality.DiscoveredAt.UtcDateTime);
         var kind = expected.Frequency.ExpectedPeriodKind() ?? PeriodKind.Current;
         var editions = Editions(found, kind, target.PersonalData).ToList();
         var outcome = found.Outcome;

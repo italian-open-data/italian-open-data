@@ -37,6 +37,9 @@ public class TitleParserTests
     [InlineData("Tassi Assenza art.16, comma 3 del D.Lgs. 33/2013")]
     [InlineData("Delibera C.C. n. 9/2022")]
     [InlineData("Obblighi ex l. 190/2012")]
+    [InlineData("Misure ex art. 9 decreto legge 1° luglio 2009, n. 78, convertito dalla legge 3 agosto 2009, n. 102")]
+    [InlineData("Certificazione ai sensi del DPCM 22 settembre 2014")]
+    [InlineData("D.Lgs. 14 marzo 2013")]
     public void Law_and_act_numbers_are_not_periods(string title)
     {
         Assert.Null(TitleParser.Period(title, PeriodKind.Year));
@@ -47,6 +50,8 @@ public class TitleParserTests
     {
         Assert.Equal("2026-Q1", TitleParser.Period("Tassi di assenza gennaio-marzo 2026 (art. 16 d.lgs. 33/2013)", PeriodKind.Quarter)?.ToString());
         Assert.Equal("2025", TitleParser.Period("Programma triennale 2025-2027 - delibera n. 12/2024", PeriodKind.Year)?.ToString());
+        Assert.Equal("2026-Q3", TitleParser.Period("Tempestività dei pagamenti (D.L. 1° luglio 2009, n. 78) III° trimestre 2026", PeriodKind.Quarter)?.ToString());
+        Assert.Equal("2025-Q2", TitleParser.Period("Delibera del 3 luglio 2025: dati di aprile-giugno 2025", PeriodKind.Quarter)?.ToString());
     }
 
     [Fact]
@@ -363,5 +368,13 @@ public class ParsecFileUrlTests
     public void Writes_file_names_as_the_repository_expects(string raw, string expected)
     {
         Assert.Equal(expected, ParsecAdapter.FileUrl(raw));
+    }
+
+    [Fact]
+    public void Finding_the_same_thing_again_changes_no_record_but_a_new_publication_date_does()
+    {
+        const string before = "curation:\n  verified_on: 2026-12-16\n  notes: \"Proposed by iod discover on 2026-12-16: not reviewed\"\nissued: 2026-10-22\n";
+        Assert.True(DiscoveryApplier.SameButForDates(before, before.Replace("2026-12-16", "2026-12-17")));
+        Assert.False(DiscoveryApplier.SameButForDates(before, before.Replace("2026-10-22", "2026-11-30")));
     }
 }

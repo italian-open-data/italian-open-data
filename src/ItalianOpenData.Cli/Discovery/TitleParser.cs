@@ -40,7 +40,7 @@ public static partial class TitleParser
             return Model.Period.Current;
         }
 
-        var clean = ActNumberRegex().Replace(DateRegex().Replace(text.Replace('_', ' ').ToLowerInvariant(), " "), " ");
+        var clean = ActNumberRegex().Replace(LawDateRegex().Replace(DateRegex().Replace(text.Replace('_', ' ').ToLowerInvariant(), " "), " "), " ");
         var yearMatch = YearRegex().Match(clean);
         if (!yearMatch.Success)
         {
@@ -162,6 +162,13 @@ public static partial class TitleParser
     /// </summary>
     [GeneratedRegex(@"\b(?:d\.?\s*lgs|d\.?\s*p\.?\s*r|legge|l|n|nr|num)\.?\s*(?:n\.?\s*)?\d{1,4}\s*/\s*(?:19|20)\d{2}(?!\d)|(?<!\d)33\s*/\s*2013(?!\d)")]
     private static partial Regex ActNumberRegex();
+
+    /// <summary>
+    /// Laws and decrees cited by their date, which is not the period of the publication: "decreto legge 1° luglio
+    /// 2009, n. 78", "legge 3 agosto 2009", "d.lgs. 14 marzo 2013", "dpcm 22 settembre 2014".
+    /// </summary>
+    [GeneratedRegex(@"\b(?:decreto(?:\s+legge|\s+legislativo|\s+ministeriale|\s+del\s+presidente\s+del(?:la)?\s+(?:repubblica|consiglio\s+dei\s+ministri))?|legge|d\.?\s*l(?:gs)?\.?|d\.?\s*m\.?|d\.?\s*p\.?\s*r\.?|d\.?\s*p\.?\s*c\.?\s*m\.?)\s+(?:del\s+|n\.?\s*\d+\s+del\s+)?\d{1,2}\s*[°º]?\s*(?:gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)\s+(?:19|20)\d{2}(?:\s*,?\s*n\.?\s*\d+)?")]
+    private static partial Regex LawDateRegex();
 
     [GeneratedRegex(@"(?<!\d)(20\d{2})(?!\d)")]
     private static partial Regex YearRegex();

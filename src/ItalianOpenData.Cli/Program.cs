@@ -309,6 +309,7 @@ async Task<int> RunSurvey()
         DelayPerHost = TimeSpan.FromSeconds(Number("delay", 2)),
         Timeout = TimeSpan.FromSeconds(Number("timeout", 25)),
         UserAgent = userAgent,
+        KnownTransparency = KnownTransparency(),
     };
     var surveyor = new Surveyor(client, platforms, surveyOptions, () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()), Console.Out);
     var entries = await surveyor.RunAsync(selected, CancellationToken.None);
@@ -320,6 +321,21 @@ async Task<int> RunSurvey()
     Console.WriteLine($"survey: {string.Join(", ", counts)}");
     Console.WriteLine($"survey: written {SurveyWriter.LatestFile} and {SurveyWriter.ReportFile}");
     return 0;
+}
+
+// The transparency addresses written in the municipalities' records.
+Dictionary<string, Uri> KnownTransparency()
+{
+    var known = new Dictionary<string, Uri>(StringComparer.Ordinal);
+    foreach (var m in RepositoryLoader.Load(root, new Diagnostics())?.Municipalities ?? [])
+    {
+        if (Uri.TryCreate(m.Info.TransparencySection, UriKind.Absolute, out var url) && url.Scheme is "http" or "https")
+        {
+            known[m.Info.IstatCode] = url;
+        }
+    }
+
+    return known;
 }
 
 async Task<int> RunDiscover()
@@ -374,7 +390,7 @@ async Task<int> RunDiscover()
     });
     var discoverer = new Discoverer(
         web,
-        [new ParsecAdapter(), new HypersicAdapter()],
+        [new ParsecAdapter(), new HypersicAdapter(), new JCityGovAdapter(), new TraspareAdapter(), new SiscomAdapter()],
         sections,
         repository.Catalog,
         new DiscoveryOptions(),
@@ -425,6 +441,17 @@ async Task<int> RunApply()
         return 3;
     }
 
+    // Only platforms whose adapter the catalog marks 'available' become records; others stay proposals to look at.
+    var platforms = PlatformCatalog.Load(root, diagnostics);
+    var held = discoveries.Municipalities
+        .Where(m => platforms?.Platforms.FirstOrDefault(p => p.Kind == PlatformKind.Transparency && p.Id == m.Platform)?.Adapter != AdapterStatus.Available)
+        .ToList();
+    foreach (var m in held)
+    {
+        Console.WriteLine($"apply: held {m.IstatCode} {m.Name}: the adapter for '{m.Platform}' is not marked 'available' in {PlatformCatalog.FileName}");
+    }
+
+    discoveries.Municipalities = discoveries.Municipalities.Except(held).ToList();
     using var client = new HttpClient { Timeout = TimeSpan.FromSeconds(30) };
     client.DefaultRequestHeaders.TryAddWithoutValidation("User-Agent", $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})");
     var result = await DiscoveryApplier.ApplyAsync(
