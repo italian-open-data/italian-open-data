@@ -134,14 +134,18 @@ personali; il file pulito pesa meno di 50 MB. Nella sperimentazione puntiamo a *
    `catalog/transparency-sections.yaml`, con regole che distinguono le pubblicazioni (bilancio di
    previsione o rendiconto) e ne leggono il periodo dal titolo, o dai nomi dei file quando il titolo
    non lo dice ("Dati sui pagamenti" → "pagamenti I trimestre 2026.pdf"). Un adattatore deve solo
-   elencare le pubblicazioni di una sezione e i loro file. Gli adattatori sono cinque: **Parsec 3.26**
+   elencare le pubblicazioni di una sezione e i loro file. Gli adattatori sono sei: **Parsec 3.26**
    (16 comuni in provincia di Foggia, 13 raggiungibili), **APKAPPA Hypersic** (4: Foggia,
    Manfredonia, Troia, Vico del Gargano; legge anche le sottosezioni che i comuni aggiungono sotto una
    sezione), **Maggioli JCityGov** (Monte Sant'Angelo, Stornara; legge la griglia dietro ogni sezione e
    mai l'albo pretorio, e per i contributi legge solo l'anno e la data di ogni atto), **Traspare**
    (Deliceto) e **Siscom** (Accadia, Candela). Il robots.txt di Siscom vieta la cartella che contiene
    i file: l'adattatore li elenca dalle pagine delle sezioni e il metodo li valuta 0, perché nessun
-   programma può leggerli. `iod apply` scrive
+   programma può leggerli. Il sesto legge le sezioni trasparenza costruite come albero di **pagine
+   WordPress** con il tema AGID dei comuni (Turi, Cellamare): invece di aprire ogni pagina chiede
+   all'API REST pubblica di WordPress (`/wp-json/wp/v2/pages` e `/media`, l'API che ogni pagina
+   WordPress annuncia) le pagine sotto una sezione, una richiesta per livello, e i file delle edizioni
+   che tiene. `iod apply` scrive
    solo le proposte degli adattatori segnati `available` in `catalog/platforms.yaml`. Il censimento
    preferisce l'indirizzo della trasparenza già presente in una scheda e non scambia mai l'albo
    pretorio per la sezione trasparenza. Insieme hanno trovato un'edizione per 183 ricerche su 240 (20 comuni)

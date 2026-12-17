@@ -131,13 +131,17 @@ clean file is under 50 MB. The pilot aims for **zero or one** copy.
    rules that tell publications apart (forecast vs final budget) and read their period from the title,
    or from the names of the files when the title gives none ("Dati sui pagamenti" →
    "pagamenti I trimestre 2026.pdf"). An adapter only has to list a section's publications and their
-   files. Five adapters exist: **Parsec 3.26** (16 municipalities in the province of Foggia, 13
+   files. Six adapters exist: **Parsec 3.26** (16 municipalities in the province of Foggia, 13
    reachable), **APKAPPA Hypersic** (4: Foggia, Manfredonia, Troia, Vico del Gargano; it also reads
    the subsections municipalities add under a section), **Maggioli JCityGov** (Monte Sant'Angelo,
    Stornara; it reads the grid behind each section and never the albo pretorio, and for grants it
    reads only the year and the date of each act), **Traspare** (Deliceto) and **Siscom** (Accadia,
    Candela). Siscom's robots.txt forbids the folder that holds the files: the adapter lists them from the
-   section pages, and the method scores them 0, since no program may read them. `iod apply` only writes proposals from adapters marked
+   section pages, and the method scores them 0, since no program may read them. The sixth reads
+   transparency sections built as a tree of **WordPress pages** with the AGID municipal theme (Turi,
+   Cellamare): instead of opening every page it asks WordPress's public REST API (`/wp-json/wp/v2/pages`
+   and `/media`, the API every WordPress page announces) for the pages below a section, one request per
+   level, and for the files of the editions it keeps. `iod apply` only writes proposals from adapters marked
    `available` in `catalog/platforms.yaml`. The survey prefers the transparency address a record
    already holds, and never takes the albo pretorio for the transparency section. Together they found
    an edition for 183 of 240 dataset searches (20 municipalities) with no human help; on Foggia, where the pilot was

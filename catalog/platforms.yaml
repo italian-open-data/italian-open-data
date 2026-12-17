@@ -110,6 +110,16 @@ platforms:
     match_host: ['(^|\.)gazzettaamministrativa\.it$']
     match_html: ['gazzettaamministrativa.it/']
 
+  - id: wordpress-agid
+    name: WordPress with the AGID municipal theme (transparency as a tree of pages)
+    kind: transparency
+    # The theme's "Amministrazione trasparente" template marks the page's <body>; each section, year and part is a
+    # page below it, with its files attached. The adapter walks the tree through WordPress's public REST API
+    # (/wp-json/wp/v2/pages and /media). Matched after Parsec, which builds some of these sites too.
+    adapter: available
+    match_html: ['page-template-amministrazione-trasparente', 'page-template-amministrazione_trasparente']
+    seen_in: Turi, Cellamare
+
   - id: wordpress-wpgov-trasparenza
     name: WordPress with the "Amministrazione Trasparente" plugin (WPGov)
     kind: transparency
