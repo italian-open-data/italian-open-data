@@ -32,6 +32,7 @@ public static class SurveyWriter
             var reason = SurveyReasons.Of(entry);
             entry.Reason = Reasons.ToText(reason);
             entry.Failures = Reasons.IsFailure(reason) ? (byCode.GetValueOrDefault(entry.IstatCode)?.Failures ?? 0) + 1 : 0;
+            entry.PlatformsVersion = reason == Reason.UnknownPlatform ? platforms.Version : null;
             byCode[entry.IstatCode] = entry;
         }
 

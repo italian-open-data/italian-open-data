@@ -93,6 +93,12 @@ public sealed class SurveyEntry
 
     /// <summary>Surveys in a row that ended with a reason other than "ok": the wait before the next one grows with it.</summary>
     public int Failures { get; set; }
+
+    /// <summary>
+    /// For an unknown platform only: the version of the platforms catalog that did not recognise it. A newer catalog
+    /// may, so the municipality is surveyed again as soon as the catalog changes, not when its entry gets old.
+    /// </summary>
+    public string? PlatformsVersion { get; set; }
 }
 
 public static class SurveyReasons
@@ -134,4 +140,8 @@ public static class SurveyReasons
 
     /// <summary>The entry as the last attempt of the rotation.</summary>
     public static Util.Attempt Attempt(this SurveyEntry entry) => new(entry.SurveyedAt, entry.ReasonOf(), entry.Failures);
+
+    /// <summary>The last attempt as the rotation sees it: none (due at once) for an unknown platform the catalog has changed since.</summary>
+    public static Util.Attempt? Attempt(this SurveyEntry entry, string platformsVersion) =>
+        entry.ReasonOf() == Util.Reason.UnknownPlatform && entry.PlatformsVersion != platformsVersion ? null : entry.Attempt();
 }

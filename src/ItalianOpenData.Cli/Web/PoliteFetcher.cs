@@ -116,7 +116,7 @@ public sealed class PoliteFetcher
         }
         finally
         {
-            _ = ReleaseLaterAsync(gate);
+            _ = ReleaseLaterAsync(gate, robots.Rules.DelayAtLeast(_options.DelayPerHost));
         }
     }
 
@@ -135,11 +135,11 @@ public sealed class PoliteFetcher
     private static string? ServerHeader(HttpResponseMessage response) =>
         response.Headers.TryGetValues("Server", out var values) ? string.Join(' ', values) : null;
 
-    private async Task ReleaseLaterAsync(SemaphoreSlim gate)
+    private static async Task ReleaseLaterAsync(SemaphoreSlim gate, TimeSpan delay)
     {
         try
         {
-            await Task.Delay(_options.DelayPerHost);
+            await Task.Delay(delay);
         }
         finally
         {

@@ -210,7 +210,7 @@ public sealed class Checker
 
             if (!first)
             {
-                await Task.Delay(_options.DelayPerHost, cancellationToken).ConfigureAwait(false);
+                await Task.Delay(robots.DelayAtLeast(_options.DelayPerHost), cancellationToken).ConfigureAwait(false);
             }
 
             first = false;

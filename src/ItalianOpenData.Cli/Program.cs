@@ -327,7 +327,7 @@ async Task<int> RunSurvey()
     var candidates = all.Where(m => istat is not null ? m.IstatCode == istat : provinces.Any(p => m.IstatCode.StartsWith(p, StringComparison.Ordinal))).ToList();
     var previousSurvey = SurveyWriter.Load(root).Municipalities.ToDictionary(e => e.IstatCode, StringComparer.Ordinal);
     var selected = MaxAge() is { } maxAge && istat is null
-        ? Rotation.Select(candidates, m => previousSurvey.GetValueOrDefault(m.IstatCode)?.Attempt(), m => m.IstatCode, maxAge, now)
+        ? Rotation.Select(candidates, m => previousSurvey.GetValueOrDefault(m.IstatCode)?.Attempt(platforms.Version), m => m.IstatCode, maxAge, now)
         : candidates;
     Console.WriteLine($"survey: {selected.Count} municipalities selected out of {all.Count} in IndicePA{Rotated(selected.Count, candidates.Count)}");
     if (selected.Count == 0)

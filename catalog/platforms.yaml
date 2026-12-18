@@ -18,20 +18,23 @@
 # whose robots.txt forbids everything else: robots.txt itself is public by definition.
 # The same id may appear once per kind (a vendor that makes both the website and the transparency section).
 # Add a platform when the survey reports an unknown one: that is the job that needs a person or the AI.
-version: "0.3"
+version: "0.4"
 platforms:
   # --- Amministrazione Trasparente ---
   - id: halley
     name: Halley Informatica
     kind: transparency
     adapter: planned
-    # halleyegov.it and hseweb.it are Halley too (same /zf/index.php/trasparenza paths, same Server header).
-    match_host: ['(^|\.)halleyweb\.(it|com)$', '(^|\.)halleyegov\.it$', '(^|\.)hseweb\.it$']
+    # halleyegov.it and hseweb.it are Halley too (same /zf/index.php/trasparenza paths, same Server header); so are
+    # the farms of Halley Sud (portaleN.halleysud.it) and of its Sicilian partner Immedia (webN.immediaspa.com), and
+    # the many copies served from the municipality's own server (www.comune.<nome>.it/<nome>/zf/index.php/trasparenza).
+    match_host: ['(^|\.)halleyweb\.(it|com)$', '(^|\.)halleyegov\.it$', '(^|\.)hseweb\.it$', '(^|\.)halleysud\.it$', '(^|\.)immediaspa\.com$']
+    match_link: ['/zf/index.php/trasparenza']
     match_html: ['halleyweb.com/', 'halleyweb.it/']
     match_server: ['^HGATE$']
     # Halley's older farm (www.halleyweb.com, 195.78.210.236) resets connections from cloud addresses.
     match_dns: ['^(www\.)?halleyweb\.com$', '^egov\.hseweb\.it$', '^195\.78\.210\.236$']
-    seen_in: Cerignola, Bovino, Lesina, Zapponeta, San Giovanni Rotondo
+    seen_in: Cerignola, Bovino, Lesina, Zapponeta, San Giovanni Rotondo, Chieuti, Cardinale, Camporeale, Giardini Naxos
 
   - id: maggioli-sipal
     name: Maggioli (Sipal, older portal)
@@ -143,6 +146,88 @@ platforms:
     adapter: none
     match_host: ['(^|\.)gazzettaamministrativa\.it$']
     match_html: ['gazzettaamministrativa.it/']
+
+  - id: asmenet-av2
+    name: Asmenet (ASMEL consortium), AV2 Framework
+    kind: transparency
+    # trasparenza<nome>.asmenet.it (asmecal.it in Calabria), the same portal for every member: a tree of section
+    # pages (index.php?action=index&p=N) whose leaves list rows with dates, a description and attached files
+    # (event=vediallegato). robots.txt forbids only /cache/. Some members run a copy on their own domain.
+    adapter: planned
+    match_host: ['(^|\.)asmenet\.it$', '(^|\.)asmecal\.it$']
+    match_html: ['AV2 Framework']
+    seen_in: Aprigliano, Bonifati, Calopezzati, Campana, Sant'Andrea Apostolo
+
+  - id: tinnvision-traspamm
+    name: Tinn Vision TraspAmm
+    kind: transparency
+    # trasparenza.tinnvision.cloud/traspamm/<codice fiscale>/2/home.html. Its robots.txt asks for 30 seconds between
+    # requests and forbids every download (/*/download/): the pages may be read, the files may not.
+    adapter: none
+    match_host: ['^trasparenza\.tinnvision\.cloud$']
+    match_link: ['/traspamm/']
+    seen_in: Maruggio, Massafra, Mottola, Erchie, Alezio, Melendugno
+
+  - id: italsoft-nuvolapa
+    name: Italsoft Nuvola PA
+    kind: transparency
+    # <comune>.nuvolapalitalsoft.it/?page_id=753: the server resets connections from cloud networks.
+    adapter: none
+    match_host: ['(^|\.)nuvolapalitalsoft\.it$']
+    match_dns: ['\.nuvolapalitalsoft\.it$']
+    seen_in: Aiello Calabro, Paterno Calabro, Argusto
+
+  - id: contrasparenza
+    name: ConTrasparenza
+    kind: transparency
+    adapter: none
+    match_host: ['(^|\.)contrasparenza\.it$']
+    seen_in: Colosimi, Curinga, Olivadi
+
+  - id: pa33
+    name: PA33 / Enti33
+    kind: transparency
+    # www.pa33.it/<COMUNE> and www.enti33.it/<COMUNE>, one ASP.NET portal for every member; robots.txt allows all.
+    adapter: none
+    match_host: ['^(www\.)?(pa33|enti33)\.it$']
+    seen_in: Paola, Feroleto Antico, Pianopoli, Montegiordano, Aragona
+
+  - id: isweb
+    name: ISWEB (PAT, Portale Amministrazione Trasparente)
+    kind: transparency
+    # <comune>.portaleamministrazionetrasparente.it and <comune>.patisweb.it; robots.txt allows the section and
+    # document addresses (?id_sezione=, ?id_doc=).
+    adapter: none
+    match_host: ['(^|\.)portaleamministrazionetrasparente\.it$', '(^|\.)patisweb\.it$']
+    match_html: ['IsWeb, il cms per siti accessibili']
+    seen_in: Fragagnano, Ostuni, Palmariggi, Botrugno
+
+  - id: onlinepa
+    name: OnlinePA
+    kind: transparency
+    adapter: none
+    match_host: ['^(www\.)?onlinepa\.info$']
+    seen_in: Petralia Sottana, Capizzi, Villafranca Tirrena
+
+  - id: intradata
+    name: Intradata
+    kind: transparency
+    # <comune>.intradata.it/dlvo33_foia/: the server resets connections from cloud networks.
+    adapter: none
+    match_host: ['(^|\.)intradata\.it$']
+    match_link: ['/dlvo33_foia/']
+    match_dns: ['\.intradata\.it$']
+    seen_in: Castel di Lucio, Fondachelli Fantina, Motta d'Affermo
+
+  - id: etrasparenza
+    name: eTrasparenza
+    kind: transparency
+    # <comune>.etrasparenza.it answers 403 "Forbidden by geolocation" outside Italy, robots.txt included: closed to
+    # the servers the update runs on.
+    adapter: none
+    match_host: ['(^|\.)etrasparenza\.it$']
+    match_dns: ['\.etrasparenza\.it$']
+    seen_in: Martina Franca
 
   - id: wordpress-agid
     name: WordPress with the AGID municipal theme (transparency as a tree of pages)

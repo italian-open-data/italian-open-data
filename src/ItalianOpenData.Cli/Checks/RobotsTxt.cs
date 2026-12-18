@@ -3,20 +3,36 @@ namespace ItalianOpenData.Checks;
 /// <summary>
 /// A small robots.txt parser (RFC 9309): picks the group for our user agent (or "*"), then the
 /// longest matching Allow/Disallow rule wins, Allow winning ties. Supports the '*' and '$' wildcards.
+/// Also reads Crawl-delay (not in RFC 9309, but a site that asks for it is asking politely): the seconds to wait
+/// between two requests, honoured up to <see cref="MaxCrawlDelay"/>.
 /// </summary>
 public sealed class RobotsTxt
 {
-    public static readonly RobotsTxt AllowAll = new([]);
+    public static readonly RobotsTxt AllowAll = new([], null);
+
+    /// <summary>A longer Crawl-delay is cut to this: the time budget of each run stops a very slow host anyway.</summary>
+    public static readonly TimeSpan MaxCrawlDelay = TimeSpan.FromSeconds(120);
 
     private readonly List<(bool Allow, string Pattern)> _rules;
 
-    private RobotsTxt(List<(bool Allow, string Pattern)> rules) => _rules = rules;
+    private RobotsTxt(List<(bool Allow, string Pattern)> rules, TimeSpan? crawlDelay)
+    {
+        _rules = rules;
+        CrawlDelay = crawlDelay;
+    }
+
+    /// <summary>The wait between two requests that the site asks for, if any.</summary>
+    public TimeSpan? CrawlDelay { get; }
+
+    /// <summary>The wait before the next request to this host: ours, or the site's if longer.</summary>
+    public TimeSpan DelayAtLeast(TimeSpan ours) => CrawlDelay is { } asked && asked > ours ? asked : ours;
 
     public static RobotsTxt Parse(string content, string productToken)
     {
-        var groups = new List<(List<string> Agents, List<(bool, string)> Rules)>();
+        var groups = new List<(List<string> Agents, List<(bool, string)> Rules, List<double> Delays)>();
         List<string>? agents = null;
         List<(bool, string)>? rules = null;
+        List<double>? delays = null;
         var lastWasAgent = false;
 
         foreach (var rawLine in content.Split('\n'))
@@ -43,7 +59,8 @@ public sealed class RobotsTxt
                 {
                     agents = [];
                     rules = [];
-                    groups.Add((agents, rules));
+                    delays = [];
+                    groups.Add((agents, rules, delays));
                 }
 
                 agents.Add(value.ToLowerInvariant());
@@ -65,12 +82,20 @@ public sealed class RobotsTxt
             {
                 rules.Add((false, value));
             }
+            else if (key == "crawl-delay"
+                && double.TryParse(value, System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var seconds)
+                && seconds > 0)
+            {
+                delays!.Add(seconds);
+            }
         }
 
         var token = productToken.ToLowerInvariant();
         var specific = groups.Where(g => g.Agents.Any(a => a != "*" && token.Contains(a, StringComparison.Ordinal))).ToList();
         var chosen = specific.Count > 0 ? specific : groups.Where(g => g.Agents.Contains("*")).ToList();
-        return new RobotsTxt(chosen.SelectMany(g => g.Rules).ToList());
+        var delay = chosen.SelectMany(g => g.Delays).DefaultIfEmpty(0).Max();
+        TimeSpan? crawlDelay = delay > 0 ? TimeSpan.FromSeconds(Math.Min(delay, MaxCrawlDelay.TotalSeconds)) : null;
+        return new RobotsTxt(chosen.SelectMany(g => g.Rules).ToList(), crawlDelay);
     }
 
     public bool IsAllowed(Uri uri)
