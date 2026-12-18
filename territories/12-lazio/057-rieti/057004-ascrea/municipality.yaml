@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "057004"
+name: "Ascrea"
+province:
+  istat_code: "057"
+  name: "Rieti"
+  code: "RI"
+region:
+  istat_code: "12"
+  name: "Lazio"
+size_class: small
+population: { value: 195, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.ascrea.ri.it/it
+transparency_section: https://servizionline.hspromilaprod.hypersicapp.net/cmsascrea/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

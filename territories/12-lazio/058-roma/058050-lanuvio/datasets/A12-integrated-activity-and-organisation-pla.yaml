@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Lanuvio"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmslanuvio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmslanuvio/portale/trasparenza/getfile.aspx?ref=8932
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmslanuvio/portale/trasparenza/getfile.aspx?ref=8920
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmslanuvio/portale/trasparenza/getfile.aspx?ref=8921
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmslanuvio/portale/trasparenza/getfile.aspx?ref=8599
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmslanuvio/portale/trasparenza/getfile.aspx?ref=9091
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmslanuvio/portale/trasparenza/getfile.aspx?ref=8130
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmslanuvio/portale/trasparenza/getfile.aspx?ref=8131
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

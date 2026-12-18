@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "119020"
+name: "Sant'Antioco"
+province:
+  istat_code: "119"
+  name: "Sulcis Iglesiente"
+  code: null
+region:
+  istat_code: "20"
+  name: "Sardegna"
+size_class: medium
+population: { value: 10404, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.santantioco.su.it/portal
+transparency_section: https://trasparenza.comune.santantioco.su.it/L190/
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

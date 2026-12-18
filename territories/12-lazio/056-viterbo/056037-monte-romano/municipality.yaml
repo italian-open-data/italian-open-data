@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "056037"
+name: "Monte Romano"
+province:
+  istat_code: "056"
+  name: "Viterbo"
+  code: "VT"
+region:
+  istat_code: "12"
+  name: "Lazio"
+size_class: small
+population: { value: 1847, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.monteromano.vt.it/
+transparency_section: https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200866
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "057033"
+name: "Leonessa"
+province:
+  istat_code: "057"
+  name: "Rieti"
+  code: "RI"
+region:
+  istat_code: "12"
+  name: "Lazio"
+size_class: small
+population: { value: 2019, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.leonessa.ri.it/it
+transparency_section: https://trasparenza.tinnvision.cloud/traspamm/00111040572/2/home.html
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

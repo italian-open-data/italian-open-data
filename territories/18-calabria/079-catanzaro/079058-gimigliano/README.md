@@ -6,9 +6,9 @@ ISTAT 079058 · Province of Catanzaro · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 30 % | 0 / 44 |
+| 41.2 | 88.9 % | 30 % | 44 / 44 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,123 +16,72 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 0, high priority
-- None of the links works: fix or replace them.
+**A03 · Payments data** — score 40, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A01 · Budget forecast** — score 43.3, high priority
+- Also publish it in a machine-readable format (CSV).
 - Publish the 2026 edition (due since 2026-05).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A02 · Annual financial statement** — score 0, high priority
-- None of the links works: fix or replace them.
+**A02 · Annual financial statement** — score 43.3, high priority
+- Also publish it in a machine-readable format (CSV).
 - Publish the 2025 edition (due since 2026-06).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
-**A03 · Payments data** — score 0, high priority
-- None of the links works: fix or replace them.
-- Publish the 2026-Q3 edition (due since 2026-11).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
-**A04 · Payment timeliness indicator** — score 0, medium priority
-- None of the links works: fix or replace them.
-- Publish the 2026-Q3 edition (due since 2026-11).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
-**A06 · Staff headcount and cost** — score 0, medium priority
-- None of the links works: fix or replace them.
-- Publish the 2025 edition (due since 2026-07).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
-**A10 · Town planning** — score 0, medium priority
-- None of the links works: fix or replace them.
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
 **A11 · Environmental information** — score 0, medium priority
 - Publish "Environmental information" as CSV.
 
-**A07 · Staff absence rates** — score 0, low priority
-- None of the links works: fix or replace them.
+**A04 · Payment timeliness indicator** — score 40, medium priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A06 · Staff headcount and cost** — score 58.7, medium priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2025 edition (due since 2026-07).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A10 · Town planning** — score 61.5, medium priority
+- Also publish it in a machine-readable format (SHP or GEOJSON).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A07 · Staff absence rates** — score 40, low priority
+- Also publish it in a machine-readable format (CSV).
 - Publish the 2026-Q3 edition (due since 2026-12).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
-- None of the links works: fix or replace them.
+**A12 · Integrated activity and organisation plan (PIAO)** — score 43.3, low priority
 - Publish the 2026 edition (due since 2026-05).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
-
-
-## Links that do not work
-
-| Dataset | Link | Problem | Since |
-|---|---|---|---|
-| A01 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=598&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=598&seq=fileupload_1&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=709&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=709&seq=fileupload_1&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=709&seq=fileupload_2&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=824&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=824&seq=fileupload_1&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=824&seq=fileupload_2&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=599&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=599&seq=fileupload_1&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=599&seq=fileupload_2&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=727&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=727&seq=fileupload_1&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=727&seq=fileupload_2&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=864&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=864&seq=fileupload_1&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=864&seq=fileupload_2&allegato=fileupload&bid=619> | not_checked | – |
-| A03 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=456&event=vediallegato&id=513&seq=fileupload&allegato=fileupload&bid=706> | not_checked | – |
-| A03 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=456&event=vediallegato&id=510&seq=fileupload&allegato=fileupload&bid=706> | not_checked | – |
-| A03 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=456&event=vediallegato&id=861&seq=fileupload&allegato=fileupload&bid=706> | not_checked | – |
-| A03 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=456&event=vediallegato&id=862&seq=fileupload&allegato=fileupload&bid=706> | not_checked | – |
-| A04 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=475&event=vediallegato&id=860&seq=fileupload_1&allegato=fileupload&bid=700> | not_checked | – |
-| A04 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=475&event=vediallegato&id=860&seq=fileupload_2&allegato=fileupload&bid=700> | not_checked | – |
-| A04 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=475&event=vediallegato&id=860&seq=fileupload_3&allegato=fileupload&bid=700> | not_checked | – |
-| A04 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=474&event=vediallegato&id=855&seq=fileupload&allegato=fileupload&bid=699> | not_checked | – |
-| A06 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=549&seq=fileupload&allegato=fileupload&bid=588> | not_checked | – |
-| A06 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=657&seq=fileupload&allegato=fileupload&bid=588> | not_checked | – |
-| A06 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=657&seq=fileupload_1&allegato=fileupload&bid=588> | not_checked | – |
-| A06 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=821&seq=fileupload&allegato=fileupload&bid=588> | not_checked | – |
-| A06 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=821&seq=fileupload_1&allegato=fileupload&bid=588> | not_checked | – |
-| A07 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=215&seq=fileupload&allegato=fileupload&bid=590> | not_checked | – |
-| A07 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=213&seq=fileupload&allegato=fileupload&bid=590> | not_checked | – |
-| A07 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=216&seq=fileupload&allegato=fileupload&bid=590> | not_checked | – |
-| A07 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=232&seq=fileupload&allegato=fileupload&bid=590> | not_checked | – |
-| A07 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=233&seq=fileupload&allegato=fileupload&bid=590> | not_checked | – |
-| A10 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=295&event=vediallegato&id=840&seq=fileupload&allegato=fileupload&bid=632> | not_checked | – |
-| A10 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=295&event=vediallegato&id=840&seq=fileupload_1&allegato=fileupload&bid=632> | not_checked | – |
-| A10 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=295&event=vediallegato&id=840&seq=fileupload_2&allegato=fileupload&bid=632> | not_checked | – |
-| A12 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=558&event=vediallegato&id=551&seq=fileupload&allegato=fileupload&bid=738> | not_checked | – |
-| A12 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=558&event=vediallegato&id=707&seq=fileupload&allegato=fileupload&bid=738> | not_checked | – |
-| A12 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=558&event=vediallegato&id=656&seq=fileupload&allegato=fileupload&bid=738> | not_checked | – |
-| A12 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=558&event=vediallegato&id=656&seq=fileupload_1&allegato=fileupload&bid=738> | not_checked | – |
-| A12 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=558&event=vediallegato&id=822&seq=fileupload&allegato=fileupload&bid=738> | not_checked | – |
-| A12 | <http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=558&event=vediallegato&id=822&seq=fileupload_1&allegato=fileupload&bid=738> | not_checked | – |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 4 | 0 |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 4 | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2024 | 2026 | PDF-TEXT | 8 / 8 | 43.3 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2023 | 2025 | PDF-TEXT | 9 / 9 | 43.3 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2023-Q4 | 2026-Q3 | PDF-TEXT | 4 / 4 | 40 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2023-Q4 | 2026-Q3 | PDF-TEXT | 4 / 4 | 40 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 5 | 0 |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 5 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2024 | 2025 | PDF-TEXT | 5 / 5 | 58.7 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2017-Q3 | 2026-Q3 | PDF-TEXT | 5 / 5 | 40 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2024 | 2026 | PDF-TEXT | 6 / 6 | 43.3 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |

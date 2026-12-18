@@ -6,9 +6,9 @@ ISTAT 078059 · Province of Cosenza · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 36.5 | 77.8 % | 30 % | 25 / 31 |
+| 41.5 | 88.9 % | 30 % | 31 / 31 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,16 +16,15 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 25, high priority
-- The 2024 edition is listed but its links do not work.
-- Also publish it in a machine-readable format (CSV).
-- Publish the 2026 edition (due since 2026-05).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
 **A03 · Payments data** — score 40, high priority
 - Also publish it in a machine-readable format (CSV).
 - Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A01 · Budget forecast** — score 43.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026 edition (due since 2026-05).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
@@ -55,37 +54,24 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
-- None of the links works: fix or replace them.
-- Publish the 2026 edition (due since 2026-05).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
 **A07 · Staff absence rates** — score 40, low priority
 - Also publish it in a machine-readable format (CSV).
 - Publish the 2026-Q3 edition (due since 2026-12).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-
-## Links that do not work
-
-| Dataset | Link | Problem | Since |
-|---|---|---|---|
-| A01 | <http://trasparenzagrimaldi.asmenet.it/index.php?action=index&p=414&event=vediallegato&id=518&seq=fileupload&allegato=fileupload&bid=747> | timeout | 2026-12-18 |
-| A01 | <http://trasparenzagrimaldi.asmenet.it/index.php?action=index&p=414&event=vediallegato&id=700&seq=fileupload&allegato=fileupload&bid=747> | timeout | 2026-12-18 |
-| A02 | <http://trasparenzagrimaldi.asmenet.it/index.php?action=index&p=415&event=vediallegato&id=587&seq=fileupload_4&allegato=fileupload&bid=746> | timeout | 2026-12-18 |
-| A02 | <http://trasparenzagrimaldi.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=811&seq=fileupload&allegato=fileupload&bid=619> | timeout | 2026-12-18 |
-| A10 | <http://trasparenzagrimaldi.asmenet.it/index.php?action=index&p=295&event=vediallegato&id=335&seq=fileupload&allegato=fileupload&bid=632> | timeout | 2026-12-18 |
-| A12 | <http://trasparenzagrimaldi.asmenet.it/index.php?action=index&p=355&event=vediallegato&id=593&seq=fileupload&allegato=fileupload&bid=658> | not_checked | – |
+**A12 · Integrated activity and organisation plan (PIAO)** — score 40, low priority
+- Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2023 | 2026 | PDF-TEXT | 3 / 5 | 25 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2024 | 2025 | PDF-TEXT | 5 / 7 | 58.7 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2024 | 2026 | PDF-TEXT | 5 / 5 | 43.3 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2024 | 2025 | PDF-TEXT | 7 / 7 | 58.7 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2022-Q4 | 2026-Q3 | PDF-TEXT | 3 / 3 | 40 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2022-Q4 | 2026-Q3 | PDF-TEXT | 3 / 3 | 40 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
@@ -93,9 +79,9 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2015-Q2 | 2026-Q3 | PDF-TEXT | 7 / 7 | 40 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2012 | 2025 | PDF-TEXT | 2 / 2 | 40 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-TEXT | 2 / 3 | 61.5 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 1 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2023 | 2026 | PDF-TEXT | 1 / 1 | 40 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |

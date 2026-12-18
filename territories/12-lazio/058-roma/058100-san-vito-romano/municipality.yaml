@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "058100"
+name: "San Vito Romano"
+province:
+  istat_code: "058"
+  name: "Roma"
+  code: "RM"
+region:
+  istat_code: "12"
+  name: "Lazio"
+size_class: small
+population: { value: 3012, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.sanvitoromano.rm.it/
+transparency_section: https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n200438
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

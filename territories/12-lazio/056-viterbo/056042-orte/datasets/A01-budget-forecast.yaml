@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Orte"
+landing_page: https://www.comune.orte.vt.it/Menu?IDDettaglio=259161
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.orte.vt.it/portals/2032/SiscomArchivio/8/bilancio%20previsione%202025%202027%20entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.orte.vt.it/portals/2032/SiscomArchivio/8/bilancio%20previsione%202025%202027%20spese.pdf
+        declared_format: PDF
+      - url: https://www.comune.orte.vt.it/portals/2032/SiscomArchivio/8/quadro%20generale%20riassuntivo%20bilancio%20previsione%202025%202027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.orte.vt.it/portals/2032/SiscomArchivio/8/StampaBilancioPrevisione118%20-%20Entrate24052024-124947.PDF
+        declared_format: PDF
+      - url: https://www.comune.orte.vt.it/portals/2032/SiscomArchivio/8/StampaBilancioPrevisione118%20-%20Spese24052024-125036.PDF
+        declared_format: PDF
+      - url: https://www.comune.orte.vt.it/portals/2032/SiscomArchivio/8/BILANCIO%20DI%20PREVISIONE.PDF
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.orte.vt.it/portals/2032/SiscomArchivio/8/Entrate2022.pdf
+        declared_format: PDF
+      - url: https://www.comune.orte.vt.it/portals/2032/SiscomArchivio/8/Spese2022.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

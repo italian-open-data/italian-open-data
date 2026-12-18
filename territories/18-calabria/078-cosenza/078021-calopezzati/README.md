@@ -6,9 +6,9 @@ ISTAT 078021 · Province of Cosenza · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 19.3 | 55.6 % | 30 % | 7 / 15 |
+| 29 | 66.7 % | 30 % | 15 / 15 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,19 +16,18 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 0, high priority
-- None of the links works: fix or replace them.
-- Publish the 2026 edition (due since 2026-05).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
 **A03 · Payments data** — score 0, high priority
 - Publish "Payments data" as CSV.
 
-**A02 · Annual financial statement** — score 19, high priority
-- The 2022 edition is listed but its links do not work.
+**A02 · Annual financial statement** — score 40, high priority
 - Also publish it in a machine-readable format (CSV).
 - Publish the 2025 edition (due since 2026-06).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A01 · Budget forecast** — score 43.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026 edition (due since 2026-05).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
@@ -62,30 +61,16 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 - Describe the content and the date of the last update on the landing page.
 
 
-## Links that do not work
-
-| Dataset | Link | Problem | Since |
-|---|---|---|---|
-| A01 | <https://trasparenzacalopezzati.asmenet.it/index.php?action=index&p=536&event=vediallegato&id=406&seq=fileupload&allegato=fileupload&bid=867> | timeout | 2026-12-18 |
-| A01 | <https://trasparenzacalopezzati.asmenet.it/index.php?action=index&p=536&event=vediallegato&id=465&seq=fileupload&allegato=fileupload&bid=867> | timeout | 2026-12-18 |
-| A01 | <https://trasparenzacalopezzati.asmenet.it/index.php?action=index&p=536&event=vediallegato&id=493&seq=fileupload&allegato=fileupload&bid=867> | timeout | 2026-12-18 |
-| A02 | <https://trasparenzacalopezzati.asmenet.it/index.php?action=index&p=537&event=vediallegato&id=378&seq=fileupload&allegato=fileupload&bid=866> | timeout | 2026-12-18 |
-| A02 | <https://trasparenzacalopezzati.asmenet.it/index.php?action=index&p=537&event=vediallegato&id=402&seq=fileupload&allegato=fileupload&bid=866> | timeout | 2026-12-18 |
-| A02 | <https://trasparenzacalopezzati.asmenet.it/index.php?action=index&p=537&event=vediallegato&id=447&seq=fileupload&allegato=fileupload&bid=866> | timeout | 2026-12-18 |
-| A06 | <https://trasparenzacalopezzati.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=385&seq=fileupload&allegato=fileupload&bid=588> | timeout | 2026-12-18 |
-| A06 | <https://trasparenzacalopezzati.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=433&seq=fileupload&allegato=fileupload&bid=588> | timeout | 2026-12-18 |
-
-
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 3 | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2021 | 2025 | PDF-IMAGE | 1 / 4 | 19 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2024 | 2026 | PDF-TEXT | 3 / 3 | 43.3 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2022 | 2025 | PDF-TEXT | 4 / 4 | 40 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2021-Q1 | 2026-Q3 | PDF-TEXT | 2 / 2 | 40 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2023 | 2025 | PDF-TEXT | 1 / 3 | 43.3 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2023 | 2025 | PDF-TEXT | 3 / 3 | 43.3 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2022-Q4 | 2026-Q3 | PDF-TEXT | 2 / 2 | 40 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | missing | – | 2025 | – | – | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |

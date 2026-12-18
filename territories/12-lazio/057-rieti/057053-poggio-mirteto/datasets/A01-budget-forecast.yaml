@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Poggio Mirteto"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmspoggiomirteto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=258
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspoggiomirteto/portale/trasparenza/getfile.aspx?ref=4936
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspoggiomirteto/portale/trasparenza/getfile.aspx?ref=4937
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspoggiomirteto/portale/trasparenza/getfile.aspx?ref=4938
+        declared_format: null
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspoggiomirteto/portale/trasparenza/getfile.aspx?ref=3136
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspoggiomirteto/portale/trasparenza/getfile.aspx?ref=3137
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspoggiomirteto/portale/trasparenza/getfile.aspx?ref=3138
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspoggiomirteto/portale/trasparenza/getfile.aspx?ref=899
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspoggiomirteto/portale/trasparenza/getfile.aspx?ref=900
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspoggiomirteto/portale/trasparenza/getfile.aspx?ref=1733
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

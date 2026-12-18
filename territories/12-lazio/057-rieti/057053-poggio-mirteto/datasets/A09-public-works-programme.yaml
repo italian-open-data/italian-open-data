@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Poggio Mirteto"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmspoggiomirteto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=284
+license: null
+documented: false
+editions:
+  - period: "2019"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspoggiomirteto/portale/trasparenza/getfile.aspx?ref=2968
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspoggiomirteto/portale/trasparenza/getfile.aspx?ref=2970
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 1 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

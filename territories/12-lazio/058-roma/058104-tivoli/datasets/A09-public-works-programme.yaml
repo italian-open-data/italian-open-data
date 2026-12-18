@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Tivoli"
+landing_page: https://www.comune.tivoli.rm.it/amministrazione-trasparente/bandi-di-gara-e-contratti/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L182/84/3908394_2025_11_11_281_DGC_Adozione_Triennale_000057339.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L182/84/3908395_SCHEDA_A_Prog_26_28_000057340.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L182/84/3908396_SCHEDA_B_Prog_26_28_000057341.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L182/75/3481808_Det_2025_488_v4.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 2 periods are listed. 24 more publications whose title gives no period, e.g. 'Pippi 13 FNPS. FPV'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

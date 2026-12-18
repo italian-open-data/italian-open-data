@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Orte"
+landing_page: https://www.comune.orte.vt.it/Menu?IDDettaglio=259122
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.orte.vt.it/portals/2032/SiscomArchivio/8/Allegato%201%20-%20All%20A%20Piano%20corruzione%20Mappature%20processi_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.orte.vt.it/portals/2032/SiscomArchivio/8/Allegato%202%20-%20All%20B%20piano%20corruzione%20Analisi%20rischio_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.orte.vt.it/portals/2032/SiscomArchivio/8/Allegato%203%20-%20Allegato%20C%20Piano%20corruzione%20Misure%20prevenzione_001.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.orte.vt.it/portals/2032/SiscomArchivio/8/PIAO%202024%202026_004.pdf
+        declared_format: PDF
+      - url: https://www.comune.orte.vt.it/portals/2032/SiscomArchivio/8/PIAO%202024%202026_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

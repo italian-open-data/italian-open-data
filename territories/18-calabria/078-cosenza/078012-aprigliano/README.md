@@ -6,9 +6,9 @@ ISTAT 078012 · Province of Cosenza · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 36.7 | 63.6 % | 36.7 % | 29 / 46 |
+| 36.7 | 63.6 % | 36.7 % | 46 / 46 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -69,45 +69,22 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 - Describe the content and the date of the last update on the landing page.
 
 
-## Links that do not work
-
-| Dataset | Link | Problem | Since |
-|---|---|---|---|
-| A01 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=417&event=vediallegato&id=447&seq=fileupload&allegato=fileupload&bid=769> | timeout | 2026-12-18 |
-| A01 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=417&event=vediallegato&id=455&seq=fileupload_1&allegato=fileupload&bid=769> | timeout | 2026-12-18 |
-| A02 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=418&event=vediallegato&id=376&seq=fileupload_2&allegato=fileupload&bid=768> | timeout | 2026-12-18 |
-| A02 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=418&event=vediallegato&id=503&seq=fileupload_1&allegato=fileupload&bid=768> | timeout | 2026-12-18 |
-| A06 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=335&seq=fileupload_1&allegato=fileupload&bid=588> | timeout | 2026-12-18 |
-| A06 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=392&seq=fileupload_1&allegato=fileupload&bid=588> | timeout | 2026-12-18 |
-| A06 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=392&seq=fileupload_2&allegato=fileupload&bid=588> | timeout | 2026-12-18 |
-| A06 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=541&seq=fileupload_1&allegato=fileupload&bid=588> | timeout | 2026-12-18 |
-| A09 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=257&seq=fileupload&allegato=fileupload&bid=1123> | timeout | 2026-12-18 |
-| A09 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=418&seq=fileupload&allegato=fileupload&bid=1123> | timeout | 2026-12-18 |
-| A09 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=486&seq=fileupload_1&allegato=fileupload&bid=1123> | timeout | 2026-12-18 |
-| A12 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=411&event=vediallegato&id=394&seq=fileupload_1&allegato=fileupload&bid=1102> | timeout | 2026-12-18 |
-| A12 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=411&event=vediallegato&id=394&seq=fileupload_2&allegato=fileupload&bid=1102> | timeout | 2026-12-18 |
-| A12 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=301&event=vediallegato&id=443&seq=fileupload_1&allegato=fileupload&bid=1130> | timeout | 2026-12-18 |
-| A12 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=301&event=vediallegato&id=443&seq=fileupload_2&allegato=fileupload&bid=1130> | timeout | 2026-12-18 |
-| A12 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=411&event=vediallegato&id=452&seq=fileupload_1&allegato=fileupload&bid=1102> | timeout | 2026-12-18 |
-| A12 | <https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=411&event=vediallegato&id=452&seq=fileupload_2&allegato=fileupload&bid=1102> | timeout | 2026-12-18 |
-
-
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2025 | 2026 | PDF-TEXT | 7 / 9 | 58.7 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2024 | 2025 | PDF-TEXT | 7 / 9 | 58.7 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2025 | 2026 | PDF-TEXT | 9 / 9 | 58.7 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2024 | 2025 | PDF-TEXT | 9 / 9 | 58.7 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2025-Q3 | 2026-Q3 | PDF-IMAGE | 3 / 3 | 34 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2000 | 2025 | HTML | 1 / 1 | 40 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2025 | 2025 | PDF-TEXT | 5 / 9 | 71.7 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2025 | 2025 | PDF-TEXT | 9 / 9 | 71.7 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | missing | – | 2025 | – | – | 0 |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2025 | 2026 | PDF-TEXT | 3 / 6 | 58.7 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2025 | 2026 | PDF-TEXT | 6 / 6 | 58.7 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2025 | 2026 | PDF-TEXT | 3 / 9 | 58.7 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2025 | 2026 | PDF-TEXT | 9 / 9 | 58.7 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |

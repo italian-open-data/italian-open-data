@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "068037"
+name: "Sant'Eufemia a Maiella"
+province:
+  istat_code: "068"
+  name: "Pescara"
+  code: "PE"
+region:
+  istat_code: "13"
+  name: "Abruzzo"
+size_class: small
+population: { value: 233, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.santeufemiaamaiella.pe.it/it
+transparency_section: https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_abruzzo/_sant__eufemia_a_maiella/
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

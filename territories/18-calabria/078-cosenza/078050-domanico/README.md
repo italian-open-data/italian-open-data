@@ -6,21 +6,15 @@ ISTAT 078050 · Province of Cosenza · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 18.2 | 40 % | 33.3 % | 11 / 27 |
+| 27.7 | 60 % | 33.3 % | 27 / 27 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
 - **Census progress**: share of the catalog that has been researched so far.
 
 ## What is missing and how to fix it
-
-**A02 · Annual financial statement** — score 0, high priority
-- None of the links works: fix or replace them.
-- Publish the 2025 edition (due since 2026-06).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
 
 **A09 · Public works programme** — score 0, high priority
 - Publish "Public works programme" as CSV.
@@ -31,15 +25,15 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A03 · Payments data** — score 50, high priority
+**A02 · Annual financial statement** — score 43.3, high priority
 - Also publish it in a machine-readable format (CSV).
-- Publish the 2026-Q3 edition (due since 2026-11).
+- Publish the 2025 edition (due since 2026-06).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A06 · Staff headcount and cost** — score 0, medium priority
-- None of the links works: fix or replace them.
-- Publish the 2025 edition (due since 2026-07).
+**A03 · Payments data** — score 50, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026-Q3 edition (due since 2026-11).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
@@ -55,6 +49,12 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
+**A06 · Staff headcount and cost** — score 40, medium priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2025 edition (due since 2026-07).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
 **A07 · Staff absence rates** — score 0, low priority
 - Publish "Staff absence rates" as CSV.
 
@@ -64,44 +64,22 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 - Describe the content and the date of the last update on the landing page.
 
 
-## Links that do not work
-
-| Dataset | Link | Problem | Since |
-|---|---|---|---|
-| A01 | <http://trasparenzadomanico.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=328&seq=fileupload&allegato=fileupload&bid=619> | timeout | 2026-12-18 |
-| A01 | <http://trasparenzadomanico.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=328&seq=fileupload_1&allegato=fileupload&bid=619> | timeout | 2026-12-18 |
-| A01 | <http://trasparenzadomanico.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=362&seq=fileupload&allegato=fileupload&bid=619> | timeout | 2026-12-18 |
-| A01 | <http://trasparenzadomanico.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=362&seq=fileupload_1&allegato=fileupload&bid=619> | timeout | 2026-12-18 |
-| A01 | <http://trasparenzadomanico.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=385&seq=fileupload_1&allegato=fileupload&bid=619> | timeout | 2026-12-18 |
-| A01 | <http://trasparenzadomanico.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=381&seq=fileupload&allegato=fileupload&bid=619> | timeout | 2026-12-18 |
-| A02 | <http://trasparenzadomanico.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=314&seq=fileupload&allegato=fileupload&bid=619> | timeout | 2026-12-18 |
-| A02 | <http://trasparenzadomanico.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=314&seq=fileupload_1&allegato=fileupload&bid=619> | timeout | 2026-12-18 |
-| A02 | <http://trasparenzadomanico.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=356&seq=fileupload&allegato=fileupload&bid=619> | timeout | 2026-12-18 |
-| A02 | <http://trasparenzadomanico.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=356&seq=fileupload_1&allegato=fileupload&bid=619> | timeout | 2026-12-18 |
-| A02 | <http://trasparenzadomanico.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=380&seq=fileupload&allegato=fileupload&bid=619> | timeout | 2026-12-18 |
-| A02 | <http://trasparenzadomanico.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=380&seq=fileupload_1&allegato=fileupload&bid=619> | timeout | 2026-12-18 |
-| A06 | <http://trasparenzadomanico.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=336&seq=fileupload&allegato=fileupload&bid=588> | timeout | 2026-12-18 |
-| A06 | <http://trasparenzadomanico.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=336&seq=fileupload_1&allegato=fileupload&bid=588> | timeout | 2026-12-18 |
-| A06 | <http://trasparenzadomanico.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=336&seq=fileupload_2&allegato=fileupload&bid=588> | timeout | 2026-12-18 |
-| A12 | <http://trasparenzadomanico.asmenet.it/index.php?action=index&p=360&event=vediallegato&id=338&seq=fileupload&allegato=fileupload&bid=687> | timeout | 2026-12-18 |
-
-
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2024 | 2026 | PDF-TEXT | 1 / 7 | 43.3 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 6 | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2024 | 2026 | PDF-TEXT | 7 / 7 | 43.3 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2023 | 2025 | PDF-TEXT | 6 / 6 | 43.3 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2024-Q4 | 2026-Q3 | XLSX | 2 / 2 | 50 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2024-Q4 | 2026-Q3 | DOCX | 6 / 6 | 40 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2022 | 2025 | PDF-TEXT | 3 / 3 | 40 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | missing | – | 2026 | – | – | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2022 | 2026 | PDF-TEXT | 2 / 3 | 40 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2022 | 2026 | PDF-TEXT | 3 / 3 | 40 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Tivoli"
+landing_page: https://www.comune.tivoli.rm.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L182/19/4232945_Elenco_PdC_rilasciati_anno_2026_3_trimestre_000066690.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L182/19/4232968_Elenco_PdC_in_sanatoria_(condoni)_rilasciati_anno_2026_3_trimestre_000066691.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L182/19/4230694_Elenco_autorizzazioni_vincolo_idrogeologico_rilasciate_anno_2026_3_trimestre_000066590.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

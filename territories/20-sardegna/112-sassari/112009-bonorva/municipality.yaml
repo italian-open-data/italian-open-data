@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "112009"
+name: "Bonorva"
+province:
+  istat_code: "112"
+  name: "Sassari"
+  code: null
+region:
+  istat_code: "20"
+  name: "Sardegna"
+size_class: small
+population: { value: 3030, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.bonorva.ss.it/
+transparency_section: https://nziweb.comune.it/bonorva/AmministrazioneTrasparente/AmministrazioneTrasparente
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

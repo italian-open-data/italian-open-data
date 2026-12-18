@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "060037"
+name: "Fontechiari"
+province:
+  istat_code: "060"
+  name: "Frosinone"
+  code: "FR"
+region:
+  istat_code: "12"
+  name: "Lazio"
+size_class: small
+population: { value: 1191, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.fontechiari.fr.it/hh/index.php
+transparency_section: https://www.comune.fontechiari.fr.it/c060037/zf/index.php/trasparenza/index/index
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "058122"
+name: "Fonte Nuova"
+province:
+  istat_code: "058"
+  name: "Roma"
+  code: "RM"
+region:
+  istat_code: "12"
+  name: "Lazio"
+size_class: medium
+population: { value: 32787, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.fontenuova.rm.it/
+transparency_section: https://fontenuova.nuvolapalitalsoft.it/?page_id=753
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

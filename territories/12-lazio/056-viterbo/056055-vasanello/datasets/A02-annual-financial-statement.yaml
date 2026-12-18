@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Vasanello"
+landing_page: https://www.comune.vasanello.vt.it/Menu?IDDettaglio=313769
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.vasanello.vt.it/portals/2233/SiscomArchivio/8/rendiconto2023.zip
+        declared_format: ZIP
+      - url: https://www.comune.vasanello.vt.it/portals/2233/SiscomArchivio/8/Conto%20consuntivo%202023%20formato%20tabellare.zip
+        declared_format: ZIP
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.vasanello.vt.it/portals/2233/SiscomArchivio/8/CC-2023-00004.pdf
+        declared_format: PDF
+      - url: https://www.comune.vasanello.vt.it/portals/2233/SiscomArchivio/8/ALLEGATIRENDICONTO2022ALLADELCONSIGLIO.zip
+        declared_format: ZIP
+      - url: https://www.comune.vasanello.vt.it/portals/2233/SiscomArchivio/8/Conto%20consuntivo%202022%20formato%20tabellare.zip
+        declared_format: ZIP
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.vasanello.vt.it/portals/2233/SiscomArchivio/8/consuntivo2021CompressPdf.pdf
+        declared_format: PDF
+      - url: https://www.comune.vasanello.vt.it/portals/2233/SiscomArchivio/8/Conto%20consuntivo%202021%20formato%20tabellare.zip
+        declared_format: ZIP
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

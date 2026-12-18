@@ -6,9 +6,9 @@ ISTAT 078055 · Province of Cosenza · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 48.7 | 90 % | 33.3 % | 35 / 48 |
+| 48.7 | 90 % | 33.3 % | 48 / 48 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -71,41 +71,22 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 - Describe the content and the date of the last update on the landing page.
 
 
-## Links that do not work
-
-| Dataset | Link | Problem | Since |
-|---|---|---|---|
-| A01 | <http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=1122&seq=fileupload_1&allegato=fileupload&bid=619> | timeout | 2026-12-18 |
-| A01 | <http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=1313&seq=fileupload_1&allegato=fileupload&bid=619> | timeout | 2026-12-18 |
-| A02 | <http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=378&event=vediallegato&id=480&seq=fileupload&allegato=fileupload&bid=701> | timeout | 2026-12-18 |
-| A06 | <http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=1043&seq=fileupload_2&allegato=fileupload&bid=588> | timeout | 2026-12-18 |
-| A10 | <http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=295&event=vediallegato&id=609&seq=fileupload_2&allegato=fileupload&bid=632> | timeout | 2026-12-18 |
-| A11 | <http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=296&event=vediallegato&id=606&seq=fileupload_1&allegato=fileupload&bid=633> | timeout | 2026-12-18 |
-| A11 | <http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=296&event=vediallegato&id=606&seq=fileupload_2&allegato=fileupload&bid=633> | timeout | 2026-12-18 |
-| A12 | <http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=389&event=vediallegato&id=639&seq=fileupload&allegato=fileupload&bid=719> | not_checked | – |
-| A12 | <http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=389&event=vediallegato&id=639&seq=fileupload_1&allegato=fileupload&bid=719> | not_checked | – |
-| A12 | <http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=389&event=vediallegato&id=1045&seq=fileupload&allegato=fileupload&bid=719> | not_checked | – |
-| A12 | <http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=389&event=vediallegato&id=1045&seq=fileupload_1&allegato=fileupload&bid=719> | not_checked | – |
-| A12 | <http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=389&event=vediallegato&id=1045&seq=fileupload_2&allegato=fileupload&bid=719> | not_checked | – |
-| A12 | <http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=389&event=vediallegato&id=1222&seq=fileupload_2&allegato=fileupload&bid=719> | not_checked | – |
-
-
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2025 | 2026 | PDF-TEXT | 7 / 9 | 58.7 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2023 | 2025 | PDF-TEXT | 8 / 9 | 43.3 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2025 | 2026 | PDF-TEXT | 9 / 9 | 58.7 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2023 | 2025 | PDF-TEXT | 9 / 9 | 43.3 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2023-Q4 | 2026-Q3 | PDF-TEXT | 1 / 1 | 40 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2025-Q1 | 2026-Q3 | PDF-TEXT | 4 / 4 | 40 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2024 | 2025 | PDF-TEXT | 8 / 9 | 58.7 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2024 | 2025 | PDF-TEXT | 9 / 9 | 58.7 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2024 | 2025 | PDF-TEXT | 2 / 2 | 55.3 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-TEXT | 2 / 3 | 61.5 |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | current | – | PDF-TEXT | 1 / 3 | 61.5 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2024 | 2026 | PDF-TEXT | 2 / 8 | 43.3 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2024 | 2026 | PDF-TEXT | 8 / 8 | 43.3 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "066071"
+name: "Pettorano sul Gizio"
+province:
+  istat_code: "066"
+  name: "L'Aquila"
+  code: "AQ"
+region:
+  istat_code: "13"
+  name: "Abruzzo"
+size_class: small
+population: { value: 1259, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.pettorano.aq.it/
+transparency_section: https://www.halleyweb.com/c066071/zf/index.php/trasparenza/index/index
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

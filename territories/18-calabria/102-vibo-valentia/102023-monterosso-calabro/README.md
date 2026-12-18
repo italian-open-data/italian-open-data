@@ -6,9 +6,9 @@ ISTAT 102023 · Province of Vibo Valentia · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 33.3 % | 0 / 7 |
+| 6.7 | 20 % | 33.3 % | 7 / 7 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -25,14 +25,14 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 **A03 · Payments data** — score 0, high priority
 - Publish "Payments data" as CSV.
 
-**A05 · Grants, subsidies and economic benefits** — score 0, high priority
-- None of the links works: fix or replace them.
+**A09 · Public works programme** — score 0, high priority
+- Publish "Public works programme" as CSV.
+
+**A05 · Grants, subsidies and economic benefits** — score 40, high priority
+- Also publish it in a machine-readable format (CSV).
 - Publish the 2025 edition (due since 2026-03).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
-
-**A09 · Public works programme** — score 0, high priority
-- Publish "Public works programme" as CSV.
 
 **A06 · Staff headcount and cost** — score 0, medium priority
 - Publish "Staff headcount and cost" as CSV.
@@ -46,24 +46,11 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 **A11 · Environmental information** — score 0, medium priority
 - Publish "Environmental information" as CSV.
 
-**A07 · Staff absence rates** — score 0, low priority
-- None of the links works: fix or replace them.
+**A07 · Staff absence rates** — score 40, low priority
+- Also publish it in a machine-readable format (CSV).
 - Publish the 2026-Q3 edition (due since 2026-12).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
-
-
-## Links that do not work
-
-| Dataset | Link | Problem | Since |
-|---|---|---|---|
-| A05 | <http://trasparenzamonterossocalabro.asmenet.it/index.php?action=index&p=334> | not_checked | – |
-| A07 | <http://trasparenzamonterossocalabro.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=40&seq=fileupload&allegato=fileupload&bid=590> | not_checked | – |
-| A07 | <http://trasparenzamonterossocalabro.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=45&seq=fileupload&allegato=fileupload&bid=590> | not_checked | – |
-| A07 | <http://trasparenzamonterossocalabro.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=44&seq=fileupload&allegato=fileupload&bid=590> | not_checked | – |
-| A07 | <http://trasparenzamonterossocalabro.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=53&seq=fileupload&allegato=fileupload&bid=590> | not_checked | – |
-| A07 | <http://trasparenzamonterossocalabro.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=52&seq=fileupload&allegato=fileupload&bid=590> | not_checked | – |
-| A07 | <http://trasparenzamonterossocalabro.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=51&seq=fileupload&allegato=fileupload&bid=590> | not_checked | – |
 
 
 ## All datasets
@@ -74,9 +61,9 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | missing | – | 2025 | – | – | 0 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2014 | 2025 | HTML | 1 / 1 | 40 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | missing | – | 2025 | – | – | 0 |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 6 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2014-Q1 | 2026-Q3 | PDF-TEXT | 6 / 6 | 40 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | missing | – | 2025 | – | – | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | missing | – | 2026 | – | – | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |

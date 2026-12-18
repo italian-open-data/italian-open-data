@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "069099"
+name: "Vasto"
+province:
+  istat_code: "069"
+  name: "Chieti"
+  code: "CH"
+region:
+  istat_code: "13"
+  name: "Abruzzo"
+size_class: medium
+population: { value: 40920, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.vasto.ch.it/it
+transparency_section: https://servizionline.hspromilaprod.hypersicapp.net/cmsvasto/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-18 15:06 UTC · 1868 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-18 19:50 UTC · 2928 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,38 +10,38 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 871 | 47 % |
-| Unknown platform: to study | 109 | 6 % |
-| No 'Amministrazione trasparente' link found | 85 | 5 % |
-| robots.txt forbids automated access | 495 | 26 % |
-| Website unreachable | 308 | 16 % |
+| Known transparency platform | 1382 | 47 % |
+| Unknown platform: to study | 277 | 9 % |
+| No 'Amministrazione trasparente' link found | 112 | 4 % |
+| robots.txt forbids automated access | 681 | 23 % |
+| Website unreachable | 476 | 16 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| Halley Informatica (`halley`) | 611 | planned |
-| *not recognised* | 529 | – |
-| Maggioli JCityGov (`maggioli-jcitygov`) | 152 | available |
-| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 142 | none |
+| Halley Informatica (`halley`) | 993 | planned |
+| *not recognised* | 932 | – |
+| Maggioli JCityGov (`maggioli-jcitygov`) | 193 | available |
+| APKAPPA Hypersic (`apkappa-hypersic`) | 181 | available |
+| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 154 | none |
 | Asmenet (ASMEL consortium), AV2 Framework (`asmenet-av2`) | 94 | available |
-| APKAPPA Hypersic (`apkappa-hypersic`) | 85 | available |
-| ComuneWeb (comuneweb.it) (`comuneweb`) | 48 | none |
-| Siscom (`siscom`) | 47 | available |
-| Parsec 3.26 (`parsec326`) | 40 | available |
+| Siscom (`siscom`) | 64 | available |
+| Tinn Vision TraspAmm (`tinnvision-traspamm`) | 59 | none |
+| ComuneWeb (comuneweb.it) (`comuneweb`) | 58 | none |
+| Parsec 3.26 (`parsec326`) | 42 | available |
+| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 32 | none |
+| DG eGov PA (`dg-egov`) | 20 | none |
+| WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 19 | available |
 | OpenCity Italia (OpenContent) (`opencity`) | 17 | none |
-| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 16 | none |
-| DG eGov PA (`dg-egov`) | 15 | none |
-| Tinn Vision TraspAmm (`tinnvision-traspamm`) | 12 | none |
-| PA33 / Enti33 (`pa33`) | 11 | none |
-| WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 11 | available |
+| PA33 / Enti33 (`pa33`) | 14 | none |
+| Italsoft Nuvola PA (`italsoft-nuvolapa`) | 11 | none |
+| ISWEB (PAT, Portale Amministrazione Trasparente) (`isweb`) | 10 | none |
+| OnlinePA (`onlinepa`) | 8 | none |
 | ConTrasparenza (`contrasparenza`) | 7 | none |
-| Italsoft Nuvola PA (`italsoft-nuvolapa`) | 7 | none |
-| OnlinePA (`onlinepa`) | 6 | none |
+| eTrasparenza (`etrasparenza`) | 7 | none |
+| WordPress with the "Amministrazione Trasparente" plugin (WPGov) (`wordpress-wpgov-trasparenza`) | 5 | none |
 | Intradata (`intradata`) | 4 | none |
-| ISWEB (PAT, Portale Amministrazione Trasparente) (`isweb`) | 4 | none |
-| WordPress with the "Amministrazione Trasparente" plugin (WPGov) (`wordpress-wpgov-trasparenza`) | 4 | none |
-| eTrasparenza (`etrasparenza`) | 2 | none |
 | Maggioli (Sipal, older portal) (`maggioli-sipal`) | 2 | planned |
 | Akropolis (`akropolis`) | 1 | none |
 | Traspare (`traspare`) | 1 | available |
@@ -50,21 +50,212 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 655 | – |
-| Halley Informatica (hosted website) (`halley`) | 420 | planned |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 313 | planned |
-| Municipium (Maggioli) (`municipium`) | 234 | planned |
-| WordPress (other theme) (`wordpress`) | 143 | none |
-| OpenCity Italia (OpenContent) (`opencity`) | 72 | none |
-| Joomla (`joomla`) | 15 | none |
-| Drupal (`drupal`) | 7 | none |
-| Siscom (`siscom`) | 6 | planned |
+| *not recognised* | 1227 | – |
+| Halley Informatica (hosted website) (`halley`) | 550 | planned |
+| Municipium (Maggioli) (`municipium`) | 382 | planned |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 381 | planned |
+| WordPress (other theme) (`wordpress`) | 219 | none |
+| OpenCity Italia (OpenContent) (`opencity`) | 100 | none |
+| Joomla (`joomla`) | 30 | none |
+| Drupal (`drupal`) | 28 | none |
+| Siscom (`siscom`) | 8 | planned |
 | Parsec 3.26 (WordPress, AGID theme) (`parsec326`) | 3 | planned |
 
 ## To study (unknown platform or problems)
 
 | ISTAT | Municipality | Result | Transparency page | Hint | Problem |
 |---|---|---|---|---|---|
+| 056002 | Arlena di Castro | website unreachable | – | – | no usable website address in IndicePA |
+| 056004 | Barbarano Romano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 056007 | Blera | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 056009 | Bomarzo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 056012 | Canino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 056015 | Caprarola | website unreachable | – | – | website: no answer within 25 s |
+| 056017 | Castel Sant'Elia | website unreachable | – | – | website: no answer within 25 s |
+| 056018 | Castiglione in Teverina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 056021 | Civita Castellana | website unreachable | – | – | website: no answer within 25 s |
+| 056022 | Civitella D'Agliano | website unreachable | – | – | website: no answer within 25 s |
+| 056023 | Corchiano | website unreachable | – | – | website: no answer within 25 s |
+| 056024 | Fabrica di Roma | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1201630) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 056027 | Gallese | website unreachable | – | – | website: no answer within 25 s |
+| 056031 | Ischia di Castro | website unreachable | – | – | website: the address does not exist (DNS) |
+| 056032 | Latera | unknown platform | [www.comune.latera.vt.it](https://www.comune.latera.vt.it/index.php?T1=800) | www.comune.latera.vt.it | – |
+| 056033 | Lubriano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 056034 | Marta | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/marta/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 056035 | Montalto di Castro | website unreachable | – | – | website: no answer within 25 s |
+| 056036 | Montefiascone | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 056037 | Monte Romano | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200866) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 056038 | Monterosi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 056040 | Onano | unknown platform | [www.comune.onano.vt.it](https://www.comune.onano.vt.it/index.php?T1=800) | www.comune.onano.vt.it | – |
+| 056043 | Piansano | unknown platform | [www.comune.piansano.vt.it](https://www.comune.piansano.vt.it/index.php?T1=800) | www.comune.piansano.vt.it | – |
+| 056046 | Villa San Giovanni In Tuscia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 056048 | Soriano nel Cimino | website unreachable | – | – | website: no answer within 25 s |
+| 056049 | Sutri | website unreachable | – | – | website: no answer within 25 s |
+| 056051 | Tessennano | robots blocked | [asp.urbi.it](https://asp.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1201789) | asp.urbi.it | transparency page: robots.txt forbids automated access |
+| 056053 | Valentano | unknown platform | [trasparenza.comune.valentano.vt.it](https://trasparenza.comune.valentano.vt.it/index.php?T1=800) | trasparenza.comune.valentano.vt.it | – |
+| 056056 | Vejano | website unreachable | – | – | website: no answer within 25 s |
+| 056059 | Viterbo | website unreachable | – | – | website: no answer within 25 s |
+| 056060 | Vitorchiano | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 057005 | Belmonte in Sabina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 057007 | Borgorose | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 057008 | Borgo Velino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 057009 | Cantalice | unknown platform | [www.comune.cantalice.ri.it](https://www.comune.cantalice.ri.it/amministrazione-trasparente) | www.comune.cantalice.ri.it | – |
+| 057010 | Cantalupo in Sabina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 057017 | Cittareale | website unreachable | – | – | website: the address does not exist (DNS) |
+| 057024 | Configni | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 057025 | Contigliano | website unreachable | – | – | website: no answer within 25 s |
+| 057026 | Cottanello | website unreachable | – | – | website: the address does not exist (DNS) |
+| 057027 | Fara In Sabina | unknown platform | [www.trasparenzatari.it](https://www.trasparenzatari.it/trasparenzatari/?COMUNE=D493) | www.trasparenzatari.it | transparency page: HTTP 403 |
+| 057030 | Frasso Sabino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 057031 | Greccio | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/greccio/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 057034 | Longone Sabino | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/longonesabino/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 057037 | Micigliano | robots blocked | [micigliano.halleyegov.it](https://micigliano.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 057038 | Mompeo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 057042 | Montenero Sabino | no transparency link | – | server: aruba-proxy | no link to 'Amministrazione trasparente' on the home page |
+| 057043 | Monte San Giovanni in Sabina | unknown platform | [www.comune.montesangiovanniinsabina.ri.it](https://www.comune.montesangiovanniinsabina.ri.it/amministrazione-trasparente/) | WordPress 7.2 | – |
+| 057045 | MORRO REATINO | website unreachable | – | – | website: no answer within 25 s |
+| 057046 | Nespolo | website unreachable | – | – | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) |
+| 057047 | Orvinio | website unreachable | – | – | website: no answer within 25 s |
+| 057048 | Paganico Sabino | website unreachable | – | server: Web | website: HTTP 307 |
+| 057050 | Petrella Salto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 057051 | Poggio Bustone | unknown platform | [www.comune.poggiobustone.ri.it](https://www.comune.poggiobustone.ri.it/amministrazione-trasparente) | www.comune.poggiobustone.ri.it | – |
+| 057052 | Poggio Catino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 057054 | Poggio Moiano | website unreachable | – | – | website: no answer within 25 s |
+| 057058 | Pozzaglia Sabina | website unreachable | – | – | website: no answer within 25 s |
+| 057059 | Rieti | website unreachable | – | – | website: no answer within 25 s |
+| 057060 | Rivodutri | unknown platform | [www.comune.rivodutri.ri.it](https://www.comune.rivodutri.ri.it/amministrazione-trasparente) | www.comune.rivodutri.ri.it | – |
+| 057061 | Roccantica | unknown platform | [comune.roccantica.ri.it](https://comune.roccantica.ri.it/amministrazione-trasparente) | comune.roccantica.ri.it | – |
+| 057063 | Salisano | unknown platform | [www.comune.salisano.ri.it](https://www.comune.salisano.ri.it/amministrazione-trasparente) | www.comune.salisano.ri.it | – |
+| 057065 | Selci | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 057068 | Toffia | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 057069 | Torricella in Sabina | website unreachable | – | – | website: the address does not exist (DNS) |
+| 057070 | Torri in Sabina | unknown platform | [comune.torriinsabina.ri.it](https://comune.torriinsabina.ri.it/amministrazione-trasparente) | comune.torriinsabina.ri.it | – |
+| 057071 | Turania | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 057072 | Vacone | unknown platform | [www.comune.vacone.ri.it](https://www.comune.vacone.ri.it/amministrazione-trasparente) | www.comune.vacone.ri.it | – |
+| 058001 | Affile | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058003 | Albano Laziale | robots blocked | [servizionline.comune.albanolaziale.rm.it](https://servizionline.comune.albanolaziale.rm.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=wt00034460) | servizionline.comune.albanolaziale.rm.it | transparency page: robots.txt forbids automated access |
+| 058005 | Anguillara Sabazia | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200704) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 058006 | Anticoli Corrado | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058008 | Arcinazzo Romano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058010 | Arsoli | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058011 | Artena | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058012 | Bellegra | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) |
+| 058014 | Camerata Nuova | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058015 | Campagnano di Roma | website unreachable | – | – | website: no answer within 25 s |
+| 058016 | Canale Monterano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058017 | Canterano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058018 | Capena | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058019 | Capranica Prenestina | website unreachable | – | – | website: no answer within 25 s |
+| 058021 | Casape | website unreachable | – | – | website: no answer within 25 s |
+| 058023 | Castel Madama | no transparency link | – | server: Apache | no link to 'Amministrazione trasparente' on the home page |
+| 058025 | Castel San Pietro Romano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058026 | Cave | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1201258&w3cbt=S) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 058028 | Cervara di Roma | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058029 | Cerveteri | robots blocked | [servizionline.comune.cerveteri.rm.it](https://servizionline.comune.cerveteri.rm.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=wt00035231) | servizionline.comune.cerveteri.rm.it | transparency page: robots.txt forbids automated access |
+| 058030 | Ciciliano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058031 | Cineto Romano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058036 | Fiano Romano | unknown platform | [www.comune.fianoromano.rm.it](https://www.comune.fianoromano.rm.it/Amministrazione-Trasparente) | www.comune.fianoromano.rm.it | – |
+| 058037 | Filacciano | website unreachable | – | – | website: the address does not exist (DNS) |
+| 058039 | Frascati | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058040 | Gallicano nel Lazio | website unreachable | – | – | website: the address does not exist (DNS) |
+| 058045 | Gorga | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058046 | Grottaferrata | unknown platform | [comune.grottaferrata.roma.it](https://comune.grottaferrata.roma.it/it/amministrazione-trasparente/adempimenti) | comune.grottaferrata.roma.it | – |
+| 058048 | Jenne | unknown platform | [comune.jenne.rm.it](https://comune.jenne.rm.it/) | comune.jenne.rm.it | – |
+| 058051 | Licenza | website unreachable | – | – | website: no answer within 25 s |
+| 058052 | Magliano Romano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058053 | Mandela | website unreachable | – | – | website: no answer within 25 s |
+| 058055 | Marano Equo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058056 | Marcellina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058057 | Marino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058058 | Mazzano Romano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058060 | Monte Compatri | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058063 | Montelibretti | website unreachable | – | – | website: no answer within 25 s |
+| 058064 | Monte Porzio Catone | unknown platform | [cloudpa.golemnet.it](https://cloudpa.golemnet.it/monte-porzio-catone/at-pa/) | cloudpa.golemnet.it | – |
+| 058066 | Montorio Romano | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 058068 | Morlupo | website unreachable | – | – | website: no answer within 25 s |
+| 058071 | Nerola | website unreachable | – | – | website: no answer within 25 s |
+| 058073 | Olevano Romano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058075 | Palombara Sabina | website unreachable | – | – | website: no answer within 25 s |
+| 058076 | Percile | website unreachable | – | – | website: the address does not exist (DNS) |
+| 058077 | Pisoniano | website unreachable | – | – | website: the address does not exist (DNS) |
+| 058084 | Rocca Canterano | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 058085 | Rocca di Cave | website unreachable | – | – | website: no answer within 25 s |
+| 058087 | Roccagiovine | no transparency link | – | server: aruba-proxy | no link to 'Amministrazione trasparente' on the home page |
+| 058090 | Roiate | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 058091 | Roma | unknown platform | [www.comune.roma.it](https://www.comune.roma.it/web/it/amministrazione-trasparente.page) | www.comune.roma.it | – |
+| 058093 | Sacrofano | unknown platform | [www.comune.sacrofano.rm.it](https://www.comune.sacrofano.rm.it/documenti/2829385/amministrazione-trasparente) | www.comune.sacrofano.rm.it | – |
+| 058095 | San Gregorio da Sassola | website unreachable | – | – | website: no answer within 25 s |
+| 058096 | San Polo Dei Cavalieri | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058097 | Santa Marinella | website unreachable | – | – | website: no answer within 25 s |
+| 058099 | Sant'Oreste | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
+| 058100 | San Vito Romano | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n200438) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 058101 | Saracinesco | website unreachable | – | – | website: the address does not exist (DNS) |
+| 058102 | Segni | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058107 | Trevignano Romano | robots blocked | [trevignanoromano.halleyegov.it](https://trevignanoromano.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 058110 | Valmontone | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 058114 | Zagarolo | website unreachable | – | – | website: no answer within 25 s |
+| 058115 | Lariano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058116 | Ladispoli | website unreachable | – | server: aruba-proxy | website: HTTP 301 |
+| 058117 | Ardea | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=wt00031416) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 058119 | San Cesareo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 058120 | Fiumicino | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=fiumil) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 059001 | Aprilia | robots blocked | [dgegovpa.it](https://dgegovpa.it/Aprilia/amministrazionetrasparente/amministrazionetrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
+| 059002 | Bassiano | website unreachable | – | – | website: no answer within 25 s |
+| 059004 | Castelforte | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=castelfo) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 059006 | Cori | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1233954) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 059007 | Fondi | website unreachable | – | – | website: no answer within 25 s |
+| 059015 | Monte San Biagio | website unreachable | – | – | website: the address does not exist (DNS) |
+| 059017 | Pontinia | website unreachable | – | – | website: no answer within 25 s |
+| 059018 | Ponza | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=wt00036133) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 059020 | Prossedi | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) (platform recognised from DNS) |
+| 059021 | Roccagorga | website unreachable | – | – | website: the address does not exist (DNS) |
+| 059022 | Rocca Massima | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) (platform recognised from DNS) |
+| 059023 | Roccasecca Dei Volsci | website unreachable | – | – | website: the address does not exist (DNS) |
+| 059026 | Santi Cosma e Damiano | unknown platform | [www.comune.santicosmaedamiano.lt.it](https://www.comune.santicosmaedamiano.lt.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 059029 | Sonnino | website unreachable | – | – | website: no answer within 25 s |
+| 059030 | Sperlonga | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 059031 | Spigno Saturnia | no transparency link | – | server: openresty/1.29.2.5 | the home page is built by JavaScript: it has no link a program can follow |
+| 059032 | Terracina | unknown platform | [comune.terracina.lt.it](https://comune.terracina.lt.it/amministrazione-trasparente) | comune.terracina.lt.it | – |
+| 059033 | Ventotene | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 060003 | Alatri | unknown platform | [www.comune.alatri.fr.it](https://www.comune.alatri.fr.it/it/amministrazione-trasparente/adempimenti) | www.comune.alatri.fr.it | – |
+| 060004 | Alvito | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 060007 | Aquino | robots blocked | [aquino.halleyegov.it](https://aquino.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 060012 | Ausonia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 060014 | Boville Ernica | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 060019 | Cassino | unknown platform | [www.comune.cassino.fr.it](https://www.comune.cassino.fr.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 060021 | Castelnuovo Parano | website unreachable | – | – | website: no answer within 25 s |
+| 060024 | Ceccano | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n201597) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 060025 | Ceprano | robots blocked | [ceprano.halleyegov.it](https://ceprano.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 060027 | Colfelice | unknown platform | [albopretoriostorico.comune.colfelice.fr.it](https://albopretoriostorico.comune.colfelice.fr.it/trasparenza/amministrazione-trasparente.html) | Joomla! - Open Source Content Management | – |
+| 060028 | Collepardo | website unreachable | – | – | website: TLS/certificate error (Cannot determine the frame size or a corrupted frame was received.) |
+| 060029 | Colle San Magno | website unreachable | – | – | website: no answer within 25 s |
+| 060031 | Esperia | unknown platform | [comune.esperia.fr.it](https://comune.esperia.fr.it/amministrazione-trasparente/) | comune.esperia.fr.it | – |
+| 060032 | Falvaterra | website unreachable | – | – | website: the address does not exist (DNS) |
+| 060034 | Filettino | website unreachable | – | – | website: no answer within 25 s |
+| 060040 | Gallinaro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 060042 | Guarcino | unknown platform | [www.old-comune.guarcino.fr.it](https://www.old-comune.guarcino.fr.it/amministrazione-trasparente/) | www.old-comune.guarcino.fr.it | transparency page: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: UntrustedRoot) |
+| 060046 | Paliano | website unreachable | – | server: Apache/2.4.6 (CentOS) mod_jk/1.2.46 | website: HTTP 302 |
+| 060048 | Patrica | unknown platform | [www.comune.patrica.fr.it](https://www.comune.patrica.fr.it/news/181/Link%20Esterni/La-Bussola-della-Trasparenza) | www.comune.patrica.fr.it | – |
+| 060050 | Picinisco | robots blocked | [servizionline.comune.picinisco.fr.it](https://servizionline.comune.picinisco.fr.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1201888) | servizionline.comune.picinisco.fr.it | transparency page: robots.txt forbids automated access |
+| 060053 | Piglio | unknown platform | [comune.piglio.fr.it](https://comune.piglio.fr.it/amministrazione-trasparente) | comune.piglio.fr.it | – |
+| 060054 | Pignataro Interamna | unknown platform | [comune.pignatarointeramna.fr.it](https://comune.pignatarointeramna.fr.it/?p=amministrazione-trasparente) | comune.pignatarointeramna.fr.it | – |
+| 060057 | Posta Fibreno | unknown platform | [www.comune.postafibreno.fr.it](https://www.comune.postafibreno.fr.it/amministrazione-trasparente) | www.comune.postafibreno.fr.it | – |
+| 060058 | Ripi | website unreachable | – | – | website: no answer within 25 s |
+| 060059 | Rocca D'Arce | website unreachable | – | platform: halley | website: HTTP 500 (platform recognised from DNS) |
+| 060060 | Roccasecca | robots blocked | [roccasecca.halleyegov.it](https://roccasecca.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 060061 | San Biagio Saracinisco | unknown platform | [comune.sanbiagiosaracinisco.fr.it](https://comune.sanbiagiosaracinisco.fr.it/servizio/amministrazione-trasparente/) | WordPress 7.1.2 | – |
+| 060063 | San Giorgio a Liri | robots blocked | [sangiorgioaliri.halleyegov.it](https://sangiorgioaliri.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 060067 | Sant'Apollinare | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 060071 | Serrone | website unreachable | – | – | website: no answer within 25 s |
+| 060073 | Sgurgola | robots blocked | [sgurgola.halleyegov.it](https://sgurgola.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 060076 | Supino | website unreachable | – | – | website: the address does not exist (DNS) |
+| 060077 | Terelle | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=wt00034972) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 060080 | Trevi nel Lazio | website unreachable | – | – | no usable website address in IndicePA |
+| 060082 | Vallecorsa | robots blocked | [vallecorsa.halleyegov.it](https://vallecorsa.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 060083 | Vallemaio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 060084 | Vallerotonda | website unreachable | – | server: aruba-proxy | website: HTTP 500 |
+| 060087 | Vico nel Lazio | website unreachable | – | – | website: no answer within 25 s |
+| 060088 | Villa Latina | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/villalatina/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
 | 061001 | Ailano | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
 | 061002 | Alife | no transparency link | – | server: aruba-proxy | no link to 'Amministrazione trasparente' on the home page |
 | 061004 | Arienzo | no transparency link | – | server: openresty/1.29.2.5 | the home page is built by JavaScript: it has no link a program can follow |
@@ -433,6 +624,145 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 065154 | Vallo della Lucania | unknown platform | [old.comune.vallodellalucania.sa.it](https://old.comune.vallodellalucania.sa.it/Amministrazione-Trasparente) | DotNetNuke | – |
 | 065155 | Valva | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 065157 | Vietri Sul Mare | no transparency link | – | server: openresty/1.29.2.5 | the home page is built by JavaScript: it has no link a program can follow |
+| 066003 | Alfedena | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/alfedena/?jjj=1707725444311) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 066005 | Ateleta | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 066009 | Barisciano | robots blocked | [www.comune.barisciano.aq.it](https://www.comune.barisciano.aq.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 066010 | Barrea | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 066017 | Canistro | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: UntrustedRoot) |
+| 066021 | Capitignano | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 066022 | Caporciano | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 066023 | Cappadocia | robots blocked | – | – | website: robots.txt forbids automated access |
+| 066026 | Castel del Monte | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 066028 | Castel di Sangro | robots blocked | [dgegovpa.it](https://dgegovpa.it/CasteldiSangro/AmministrazioneTrasparente/AmministrazioneTrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
+| 066031 | Castelvecchio Subequo | no transparency link | – | server: cloudflare | no link to 'Amministrazione trasparente' on the home page |
+| 066032 | Celano | robots blocked | [dgegovpa.it](https://dgegovpa.it/Celano/AmministrazioneTrasparente/AmministrazioneTrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
+| 066033 | Cerchio | no transparency link | – | server: nginx | no link to 'Amministrazione trasparente' on the home page |
+| 066035 | Civitella Alfedena | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n101176) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 066036 | Civitella Roveto | robots blocked | [civitellaroveto.halleyegov.it](https://civitellaroveto.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 066040 | Collepietro | unknown platform | [www.halley.it](http://www.halley.it/home/egov/st_comune.php?ent=COMUNE+DI+COLLEPIETRO) | www.halley.it | transparency page: no answer within 25 s |
+| 066044 | Fossa | website unreachable | – | – | website: the address does not exist (DNS) |
+| 066049 | L'Aquila | no transparency link | – | server: nginx/1.18.0 (Ubuntu) | the home page is built by JavaScript: it has no link a program can follow |
+| 066055 | Molina Aterno | unknown platform | [comune.molinaaterno.aq.it](https://comune.molinaaterno.aq.it/amministrazione-trasparente) | comune.molinaaterno.aq.it | – |
+| 066056 | Montereale | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 066058 | Navelli | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/navelli/index.php?option=com_content&view=frontpage) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 066060 | Ofena | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 066061 | Opi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 066064 | Ortucchio | robots blocked | [ortucchio.halleyegov.it](https://ortucchio.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 066066 | Pacentro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 066068 | Pescasseroli | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=wt00038021&w3cbt=S) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 066070 | Pescocostanzo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 066072 | Pizzoli | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 066074 | Prata D'Ansidonia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 066075 | Pratola Peligna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 066080 | Rocca di Botte | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 066083 | Rocca Pia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 066084 | Roccaraso | robots blocked | [www.comune.roccaraso.aq.it](https://www.comune.roccaraso.aq.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 066091 | Santo Stefano di Sessanio | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) (platform recognised from DNS) |
+| 066093 | Scanno | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 066096 | Scurcola Marsicana | unknown platform | [comune.scurcolamarsicana.aq.it](https://comune.scurcolamarsicana.aq.it/amministrazione-trasparente) | comune.scurcolamarsicana.aq.it | – |
+| 066097 | Secinaro | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
+| 066104 | Villa Santa Lucia Degli Abruzzi | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) |
+| 067001 | Alba Adriatica | unknown platform | [www.comune.alba-adriatica.te.it](https://www.comune.alba-adriatica.te.it/Amministrazione-Trasparente) | www.comune.alba-adriatica.te.it | – |
+| 067002 | Ancarano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 067003 | Arsita | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 067005 | Basciano | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 067006 | Bellante | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 067007 | Bisenti | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 067010 | Castel Castagna | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 067012 | Castelli | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 067013 | Castiglione Messer Raimondo | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 067014 | Castilenti | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 067015 | Cellino Attanasio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 067016 | Cermignano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 067017 | Civitella Del Tronto | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 067018 | Colledara | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 067020 | Controguerra | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 067022 | Cortino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 067024 | Fano Adriano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 067026 | Isola del Gran Sasso | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 067027 | Montefino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 067030 | Mosciano Sant'Angelo | unknown platform | [comune.mosciano.accessocivico.it](https://comune.mosciano.accessocivico.it/) | ActaGov | – |
+| 067031 | Nereto | robots blocked | [nereto.halleyegov.it](https://nereto.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 067032 | Notaresco | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 067033 | Penna Sant'Andrea | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 067036 | Rocca Santa Maria | website unreachable | – | server: aruba-proxy | website: HTTP 301 |
+| 067037 | Roseto Degli Abruzzi | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 067038 | Sant' Egidio alla Vibrata | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 067042 | Torano Nuovo | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 067043 | Torricella Sicura | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 067044 | Tortoreto | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 067045 | Tossicia | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 067046 | Valle Castellana | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 068003 | Bolognano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 068004 | Brittoli | robots blocked | [brittoli.halleyegov.it](https://brittoli.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 068008 | Carpineto della Nora | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 068011 | Cepagatti | unknown platform | [comune.cepagatti.accessocivico.it](https://comune.cepagatti.accessocivico.it/amministrazione_trasparente.php) | ActaGov | – |
+| 068013 | Civitaquana | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 068014 | Civitella Casanova | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 068018 | Elice | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
+| 068019 | Farindola | robots blocked | [farindola.halleyegov.it](https://farindola.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 068021 | Loreto Aprutino | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 068026 | Nocciano | unknown platform | [comune.nocciano.accessocivico.it](https://comune.nocciano.accessocivico.it/amministrazione_trasparente.php) | ActaGov | – |
+| 068027 | Penne | robots blocked | [lnx.comune.penne.pe.it](https://lnx.comune.penne.pe.it/index.php?option=com_content&view=article&id=587:amministrazione-trasparente-tree&catid=2:non-categorizzato&Itemid=346) | lnx.comune.penne.pe.it | transparency page: robots.txt forbids automated access |
+| 068029 | Pescosansonesco | website unreachable | – | – | website: the address does not exist (DNS) |
+| 068030 | Pianella | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 068031 | Picciano | website unreachable | – | – | website: the address does not exist (DNS) |
+| 068032 | Pietranico | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 068034 | Roccamorice | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 068035 | Rosciano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 068036 | Salle | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 068040 | Serramonacesca | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 068041 | Spoltore | robots blocked | – | – | website: robots.txt forbids automated access |
+| 068042 | Tocco da Casauria | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 068044 | Turrivalignani | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 068045 | Vicoli | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 068046 | Villa Celiera | website unreachable | – | – | website: the address does not exist (DNS) |
+| 069002 | Archi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069003 | Ari | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069009 | Montebello sul Sangro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069010 | Canosa Sannita | robots blocked | [www.comune.canosasannita.ch.it](https://www.comune.canosasannita.ch.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 069012 | Carunchio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069016 | Casalincontrada | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069019 | Castelguidone | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069020 | Castiglione Messer Marino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069025 | Colledimacine | unknown platform | [www.unionemova.it](https://www.unionemova.it/colledimacine/) | WordPress 7.0.9 | – |
+| 069027 | Crecchio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069028 | Cupello | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069029 | Dogliola | website unreachable | – | server: awselb/2.0 | website: HTTP 403 |
+| 069032 | Filetto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069034 | Fraine | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069036 | Fresagrandinaria | website unreachable | – | – | website: the address does not exist (DNS) |
+| 069041 | Gissi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069042 | Giuliano Teatino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069043 | Guardiagrele | unknown platform | [comune.guardiagrele.ch.it](https://comune.guardiagrele.ch.it/amministrazione-trasparente) | comune.guardiagrele.ch.it | – |
+| 069047 | Lentella | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069048 | Lettopalena | website unreachable | – | – | website: the address does not exist (DNS) |
+| 069049 | Liscia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069050 | Miglianico | robots blocked | [miglianico.halleyegov.it](https://miglianico.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 069052 | Monteferrante | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069053 | Montelapiano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069058 | Ortona | unknown platform | [www.comune.ortona.ch.it](https://www.comune.ortona.ch.it/it/amministrazione-trasparente/adempimenti) | www.comune.ortona.ch.it | – |
+| 069060 | Palena | unknown platform | [www.unionemova.it](https://www.unionemova.it/palena/) | WordPress 7.0.9 | – |
+| 069062 | Palombaro | website unreachable | – | – | website: the address does not exist (DNS) |
+| 069066 | Pizzoferrato | website unreachable | – | – | website: the address does not exist (DNS) |
+| 069067 | Poggiofiorito | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069069 | Pretoro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069071 | Rapino | unknown platform | [www.trasparenzapa.it](https://www.trasparenzapa.it/ente/ammintrasparente.aspx?comune=H184) | www.trasparenzapa.it | – |
+| 069072 | Ripa Teatina | website unreachable | – | – | website: the address does not exist (DNS) |
+| 069076 | Roccaspinalveti | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069077 | Roio del Sangro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069078 | Rosello | website unreachable | – | – | website: the address does not exist (DNS) |
+| 069081 | San Giovanni Teatino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069085 | Sant'Eusanio del Sangro | website unreachable | – | server: Microsoft-IIS/10.0 | website: HTTP 302 |
+| 069089 | Taranta Peligna | unknown platform | [amministrazione-trasparente.comune.tarantapeligna.ch.it](https://amministrazione-trasparente.comune.tarantapeligna.ch.it/) | WordPress 7.2 | – |
+| 069092 | Tornareccio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069093 | Torrebruna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069094 | Torrevecchia Teatina | unknown platform | [www.trasparenzapa.it](https://www.trasparenzapa.it/ente/ammintrasparente.aspx?comune=L284) | www.trasparenzapa.it | – |
+| 069096 | Treglio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069098 | Vacri | robots blocked | [vacri.halleyegov.it](https://vacri.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 069101 | Villamagna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 069102 | VILLA SANTA MARIA | no transparency link | – | server: Apache | no link to 'Amministrazione trasparente' on the home page |
+| 069103 | Pietraferrazzana | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/pietraferrazzana/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
 | 070002 | Baranello | robots blocked | [baranello.halleyegov.it](https://baranello.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
 | 070003 | Bojano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 070004 | Bonefro | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
@@ -1062,11 +1392,608 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 110002 | Barletta | no transparency link | – | server: openresty/1.29.2.5 | the home page is built by JavaScript: it has no link a program can follow |
 | 110008 | Spinazzola | robots blocked | [servizionline.comune.spinazzola.bt.it](https://servizionline.comune.spinazzola.bt.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200227) | servizionline.comune.spinazzola.bt.it | transparency page: robots.txt forbids automated access |
 | 110010 | Trinitapoli | website unreachable | – | platform: opencity | website: HTTP 403 (platform recognised from DNS) |
+| 112002 | Anela | unknown platform | [comune.anela.ss.it](https://comune.anela.ss.it/documenti/2271483/amministrazione-trasparente) | comune.anela.ss.it | – |
+| 112006 | Bessude | unknown platform | [comune.bessude.ss.it](https://comune.bessude.ss.it/documenti/2562785/amministrazione-trasparente) | comune.bessude.ss.it | – |
+| 112008 | Bono | website unreachable | – | – | website: no answer within 25 s |
+| 112009 | Bonorva | robots blocked | [nziweb.comune.it](https://nziweb.comune.it/bonorva/AmministrazioneTrasparente/AmministrazioneTrasparente) | nziweb.comune.it | transparency page: robots.txt forbids automated access |
+| 112012 | Bultei | unknown platform | [comune.bultei.ss.it](https://comune.bultei.ss.it/documenti/2275203/trasparenza-amministrativa) | comune.bultei.ss.it | – |
+| 112013 | Bulzi | website unreachable | – | – | website: no answer within 25 s |
+| 112014 | Burgos | website unreachable | – | – | website: the address does not exist (DNS) |
+| 112017 | Cheremule | website unreachable | – | – | website: no answer within 25 s |
+| 112019 | Codrongianos | website unreachable | – | – | website: no answer within 25 s |
+| 112021 | Erula | unknown platform | [comune.erula.ss.it](https://comune.erula.ss.it/amministrazione-trasparente) | comune.erula.ss.it | – |
+| 112022 | Esporlatu | unknown platform | [comune.esporlatu.ss.it](https://comune.esporlatu.ss.it/it/amministrazione-trasparente/adempimenti) | comune.esporlatu.ss.it | – |
+| 112025 | Illorai | unknown platform | [www.comune.illorai.ss.it](https://www.comune.illorai.ss.it/it/amministrazione-trasparente/adempimenti) | www.comune.illorai.ss.it | – |
+| 112030 | Martis | unknown platform | [www.comune.martis.ss.it](https://www.comune.martis.ss.it/it/amministrazione-trasparente/adempimenti) | www.comune.martis.ss.it | – |
+| 112031 | Monteleone Rocca Doria | unknown platform | [comune.monteleoneroccadoria.ss.it](https://comune.monteleoneroccadoria.ss.it/amministrazione-trasparente) | comune.monteleoneroccadoria.ss.it | – |
+| 112032 | Mores | robots blocked | [nziweb.comune.it](https://nziweb.comune.it/mores/AmministrazioneTrasparente/AmministrazioneTrasparente) | nziweb.comune.it | transparency page: robots.txt forbids automated access |
+| 112034 | Nughedu San Nicolo' | website unreachable | – | – | website: no answer within 25 s |
+| 112036 | Nulvi | website unreachable | – | – | website: no answer within 25 s |
+| 112037 | Olmedo | unknown platform | [www.comune.olmedo.ss.it](https://www.comune.olmedo.ss.it/doc/amministrazione-trasparente/) | www.comune.olmedo.ss.it | – |
+| 112041 | Padria | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) |
+| 112043 | Perfugas | robots blocked | [nziweb.comune.it](https://nziweb.comune.it/Perfugas/AmministrazioneTrasparente/AmministrazioneTrasparente) | nziweb.comune.it | transparency page: robots.txt forbids automated access |
+| 112045 | Porto Torres | unknown platform | [comune.porto-torres.ss.it](https://comune.porto-torres.ss.it/it/service/amministrazione-trasparente/) | comune.porto-torres.ss.it | – |
+| 112047 | Putifigari | website unreachable | – | – | website: no answer within 25 s |
+| 112050 | Sassari | unknown platform | [www.comune.sassari.it](https://www.comune.sassari.it/it/service/amministrazione-trasparente/) | www.comune.sassari.it | – |
+| 112052 | Semestene | unknown platform | [www.comune.semestene.ss.it](https://www.comune.semestene.ss.it/amministrazione-trasparente) | www.comune.semestene.ss.it | – |
+| 112053 | Sennori | robots blocked | [albo.comune.it](https://albo.comune.it/sennori/AmministrazioneTrasparente/AmministrazioneTrasparente) | albo.comune.it | transparency page: robots.txt forbids automated access |
+| 112054 | Siligo | unknown platform | [comune.siligo.ss.it](https://comune.siligo.ss.it/documenti/2425597/amministrazione-trasparente) | comune.siligo.ss.it | – |
+| 112055 | Sorso | unknown platform | [www.comune.sorso.ss.it](https://www.comune.sorso.ss.it/Amministrazione-Trasparente) | www.comune.sorso.ss.it | – |
+| 112056 | Stintino | robots blocked | [albo.comune.it](https://albo.comune.it/Stintino/AmministrazioneTrasparente/AmministrazioneTrasparente) | albo.comune.it | transparency page: robots.txt forbids automated access |
+| 112057 | Tergu | website unreachable | – | – | website: no answer within 25 s |
+| 112061 | Tula | website unreachable | – | – | website: no answer within 25 s |
+| 112062 | Uri | unknown platform | [egov.halleysardegna.com](http://egov.halleysardegna.com/uri/index.php?servizio=312) | egov.halleysardegna.com | transparency page: no answer within 25 s |
+| 112064 | Valledoria | unknown platform | [comune.valledoria.ss.it](https://comune.valledoria.ss.it/amministrazione-trasparente) | comune.valledoria.ss.it | – |
+| 112066 | Villanova Monteleone | website unreachable | – | – | website: no answer within 25 s |
+| 113001 | Aggius | website unreachable | – | – | website: no answer within 25 s |
+| 113002 | Aglientu | unknown platform | [www.comune.aglientu.ot.it](https://www.comune.aglientu.ot.it/ente/trasparenza) | www.comune.aglientu.ot.it | – |
+| 113005 | Badesi | website unreachable | – | – | website: no answer within 25 s |
+| 113007 | Bortigiadas | unknown platform | [www.comunebortigiadas.it](https://www.comunebortigiadas.it/it/amministrazione-trasparente/adempimenti) | www.comunebortigiadas.it | – |
+| 113008 | Budduso' | unknown platform | [comune.budduso.ss.it](https://comune.budduso.ss.it/amministrazione-trasparente) | comune.budduso.ss.it | – |
+| 113010 | Calangianus | unknown platform | [comune.calangianus.ss.it](https://comune.calangianus.ss.it/amministrazione-trasparente) | comune.calangianus.ss.it | – |
+| 113011 | Golfo Aranci | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 113012 | La Maddalena | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) |
+| 113015 | Luras | unknown platform | [www.comune.luras.ss.it](https://www.comune.luras.ss.it/amministrazione-trasparente) | www.comune.luras.ss.it | – |
+| 113016 | Monti | unknown platform | [www.comune.monti.ss.it](https://www.comune.monti.ss.it/it/amministrazione-trasparente/adempimenti) | www.comune.monti.ss.it | – |
+| 113017 | Olbia | unknown platform | [servizi.comune.olbia.ot.it](https://servizi.comune.olbia.ot.it/L190/) | servizi.comune.olbia.ot.it | – |
+| 113018 | Oschiri | unknown platform | [amministrazionetrasparente.comune.oschiri.ss.it](https://amministrazionetrasparente.comune.oschiri.ss.it/) | amministrazionetrasparente.comune.oschiri.ss.it | transparency page: HTTP 302 |
+| 113020 | Palau | unknown platform | [trasparenza.palau.it](https://trasparenza.palau.it/) | trasparenza.palau.it | transparency page: HTTP 302 |
+| 113024 | Telti | unknown platform | [comune.telti.ss.it](https://comune.telti.ss.it/amministrazione-trasparente) | comune.telti.ss.it | – |
+| 113026 | Trinita' D'Agultu e Vignola | robots blocked | [nziweb.comune.it](https://nziweb.comune.it/Trinita/AmministrazioneTrasparente/AmministrazioneTrasparente) | nziweb.comune.it | transparency page: robots.txt forbids automated access |
+| 114001 | Aritzo | unknown platform | [comune.aritzo.nu.it](https://comune.aritzo.nu.it/amministrazione-trasparente) | comune.aritzo.nu.it | – |
+| 114004 | Belvi' | unknown platform | [www.comune.belvi.nu.it](https://www.comune.belvi.nu.it/ente/trasparenza) | www.comune.belvi.nu.it | – |
+| 114006 | Bitti | unknown platform | [www.comune.bitti.nu.it](https://www.comune.bitti.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.bitti.nu.it | – |
+| 114009 | Bortigali | unknown platform | [comune.bortigali.nu.it](https://comune.bortigali.nu.it/amministrazione-trasparente) | comune.bortigali.nu.it | – |
+| 114010 | Desulo | unknown platform | [trasparenza.comune.desulo.nu.it](https://trasparenza.comune.desulo.nu.it/) | trasparenza.comune.desulo.nu.it | – |
+| 114013 | Fonni | unknown platform | [fonni.portaleservizipa.it](https://fonni.portaleservizipa.it/ente/trasparenza) | fonni.portaleservizipa.it | – |
+| 114014 | Gadoni | unknown platform | [www.comune.gadoni.nu.it](https://www.comune.gadoni.nu.it/ente/trasparenza) | www.comune.gadoni.nu.it | – |
+| 114015 | Galtelli | unknown platform | [www.comune.galtelli.nu.it](https://www.comune.galtelli.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.galtelli.nu.it | – |
+| 114016 | Gavoi | unknown platform | [www.comune.gavoi.nu.it](https://www.comune.gavoi.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.gavoi.nu.it | – |
+| 114018 | Lei | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 114020 | Lode' | unknown platform | [www.comune.lode.nu.it](https://www.comune.lode.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.lode.nu.it | – |
+| 114021 | Lodine | unknown platform | [comune.lodine.nu.it](https://comune.lodine.nu.it/it/amministrazione-trasparente/adempimenti) | comune.lodine.nu.it | – |
+| 114022 | Lula | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=wt00038385&w3cbt=S) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 114024 | Mamoiada | unknown platform | [www.comune.mamoiada.nu.it](https://www.comune.mamoiada.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.mamoiada.nu.it | – |
+| 114025 | Meana Sardo | unknown platform | [www.comune.meanasardo.nu.it](https://www.comune.meanasardo.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.meanasardo.nu.it | – |
+| 114026 | Noragugume | unknown platform | [cloudpa.golemnet.it](https://cloudpa.golemnet.it/noragugume/at-pa/) | cloudpa.golemnet.it | – |
+| 114027 | Nuoro | unknown platform | [www.comune.nuoro.it](https://www.comune.nuoro.it/it/amministrazione-trasparente/adempimenti) | www.comune.nuoro.it | – |
+| 114028 | Oliena | unknown platform | [amministrazionetrasparente.comune.oliena.nu.it](https://amministrazionetrasparente.comune.oliena.nu.it/) | amministrazionetrasparente.comune.oliena.nu.it | transparency page: HTTP 302 |
+| 114032 | Onifai | unknown platform | [www.comune.onifai.nu.it](https://www.comune.onifai.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.onifai.nu.it | – |
+| 114035 | Orgosolo | unknown platform | [www.comune.orgosolo.nu.it](https://www.comune.orgosolo.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.orgosolo.nu.it | – |
+| 114036 | Orosei | unknown platform | [www.comune.orosei.nu.it](https://www.comune.orosei.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.orosei.nu.it | – |
+| 114037 | Orotelli | unknown platform | [orotelli.portaleservizipa.it](https://orotelli.portaleservizipa.it/it/amministrazione-trasparente/adempimenti) | orotelli.portaleservizipa.it | – |
+| 114038 | Ortueri | unknown platform | [egov.halleysardegna.com](https://egov.halleysardegna.com/ortueri/index.php?servizio=312) | egov.halleysardegna.com | transparency page: no answer within 25 s |
+| 114039 | Orune | unknown platform | [www.comune.orune.nu.it](https://www.comune.orune.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.orune.nu.it | – |
+| 114040 | Osidda | unknown platform | [www.comune.osidda.nu.it](https://www.comune.osidda.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.osidda.nu.it | – |
+| 114041 | Ottana | website unreachable | – | – | website: no answer within 25 s |
+| 114042 | Ovodda | unknown platform | [www.comune.ovodda.nu.it](https://www.comune.ovodda.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.ovodda.nu.it | – |
+| 114044 | Sarule | unknown platform | [www.comune.sarule.nu.it](https://www.comune.sarule.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.sarule.nu.it | – |
+| 114045 | Seulo | unknown platform | [comune.seulo.nu.it](https://comune.seulo.nu.it/it/amministrazione-trasparente/adempimenti) | comune.seulo.nu.it | – |
+| 114048 | Siniscola | unknown platform | [www.comune.siniscola.nu.it](https://www.comune.siniscola.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.siniscola.nu.it | – |
+| 114051 | Tiana | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
+| 114053 | Torpe' | unknown platform | [www.comune.torpe.nu.it](https://www.comune.torpe.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.torpe.nu.it | – |
+| 115001 | Abbasanta | unknown platform | [www.comune.abbasanta.or.it](https://www.comune.abbasanta.or.it/it/amministrazione-trasparente/adempimenti) | www.comune.abbasanta.or.it | – |
+| 115003 | Albagiara | unknown platform | [comune.albagiara.or.it](https://comune.albagiara.or.it/amministrazione-trasparente) | comune.albagiara.or.it | – |
+| 115004 | Ales | website unreachable | – | – | website: no answer within 25 s |
+| 115005 | Allai | unknown platform | [www.comune.allai.or.it](https://www.comune.allai.or.it/ente/trasparenza) | www.comune.allai.or.it | – |
+| 115006 | Arborea | robots blocked | [albo.comune.it](https://albo.comune.it/Arborea/AmministrazioneTrasparente/AmministrazioneTrasparente) | albo.comune.it | transparency page: robots.txt forbids automated access |
+| 115007 | Ardauli | unknown platform | [www.comune.ardauli.or.it](https://www.comune.ardauli.or.it/it/amministrazione-trasparente/adempimenti) | www.comune.ardauli.or.it | – |
+| 115009 | Asuni | website unreachable | – | – | website: no answer within 25 s |
+| 115015 | Bonarcado | unknown platform | [comune.bonarcado.or.it](https://comune.bonarcado.or.it/amministrazione-trasparente) | comune.bonarcado.or.it | – |
+| 115016 | Boroneddu | unknown platform | [www.comune.boroneddu.or.it](https://www.comune.boroneddu.or.it/it/amministrazione-trasparente/adempimenti) | www.comune.boroneddu.or.it | – |
+| 115017 | Bosa | unknown platform | [cloudpa.golemnet.it](https://cloudpa.golemnet.it/bosa/at-pa/) | cloudpa.golemnet.it | – |
+| 115018 | Busachi | unknown platform | [www.comune.busachi.or.it](https://www.comune.busachi.or.it/it/amministrazione-trasparente/adempimenti) | www.comune.busachi.or.it | – |
+| 115020 | Cuglieri | unknown platform | [www.comune.cuglieri.or.it](https://www.comune.cuglieri.or.it/amministrazione-trasparente) | www.comune.cuglieri.or.it | – |
+| 115022 | Flussio | robots blocked | [albo.comune.it](http://albo.comune.it/flussio/AmministrazioneTrasparente/AmministrazioneTrasparente.aspx) | albo.comune.it | transparency page: robots.txt forbids automated access |
+| 115023 | Fordongianus | unknown platform | [www.comune.fordongianus.or.it](https://www.comune.fordongianus.or.it/it/amministrazione-trasparente/adempimenti) | www.comune.fordongianus.or.it | – |
+| 115024 | Ghilarza | unknown platform | [www.comune.ghilarza.or.it](https://www.comune.ghilarza.or.it/it/amministrazione-trasparente/adempimenti) | www.comune.ghilarza.or.it | – |
+| 115026 | Gonnosno' | unknown platform | [comune.gonnosno.or.it](https://comune.gonnosno.or.it/amministrazione-trasparente/) | comune.gonnosno.or.it | – |
+| 115027 | Gonnostramatza | unknown platform | [goo.gl](https://goo.gl/uRcyez) | goo.gl | transparency page: HTTP 302 |
+| 115032 | Milis | unknown platform | [www.comune.milis.or.it](https://www.comune.milis.or.it/it/amministrazione-trasparente/adempimenti) | www.comune.milis.or.it | – |
+| 115033 | Modolo | robots blocked | [nziweb.comune.it](https://nziweb.comune.it/Modolo/AmministrazioneTrasparente/AmministrazioneTrasparente) | nziweb.comune.it | transparency page: robots.txt forbids automated access |
+| 115034 | Mogorella | unknown platform | [comune.mogorella.or.it](https://comune.mogorella.or.it/amministrazione-trasparente) | comune.mogorella.or.it | – |
+| 115036 | Montresta | robots blocked | [albopretorio.comune.it](https://albopretorio.comune.it/montresta/AmministrazioneTrasparente/AmministrazioneTrasparente) | albopretorio.comune.it | transparency page: robots.txt forbids automated access |
+| 115037 | Morgongiori | website unreachable | – | – | website: no answer within 25 s |
+| 115038 | Narbolia | website unreachable | – | – | website: no answer within 25 s |
+| 115040 | Norbello | website unreachable | – | – | website: no answer within 25 s |
+| 115041 | Nughedu Santa Vittoria | unknown platform | [amministrazionetrasparente.comune.nughedusantavittoria.or.it](https://amministrazionetrasparente.comune.nughedusantavittoria.or.it/) | amministrazionetrasparente.comune.nughedusantavittoria.or.it | transparency page: HTTP 302 |
+| 115042 | Nurachi | website unreachable | – | – | website: no answer within 25 s |
+| 115043 | Nureci | unknown platform | [comune.nureci.or.it](https://comune.nureci.or.it/amministrazione-trasparente) | comune.nureci.or.it | – |
+| 115044 | Ollastra | unknown platform | [comune.ollastra.or.it](https://comune.ollastra.or.it/amministrazione-trasparente) | comune.ollastra.or.it | – |
+| 115046 | Palmas Arborea | unknown platform | [www.comune.palmasarborea.or.it](https://www.comune.palmasarborea.or.it/amministrazione-trasparente) | www.comune.palmasarborea.or.it | – |
+| 115048 | Paulilatino | website unreachable | – | – | website: no answer within 25 s |
+| 115058 | Scano di Montiferro | unknown platform | [amministrazionetrasparente.comune.scanodimontiferro.or.it](https://amministrazionetrasparente.comune.scanodimontiferro.or.it/) | amministrazionetrasparente.comune.scanodimontiferro.or.it | transparency page: HTTP 302 |
+| 115059 | Sedilo | unknown platform | [www.comune.sedilo.or.it](https://www.comune.sedilo.or.it/it/amministrazione-trasparente/adempimenti) | www.comune.sedilo.or.it | – |
+| 115060 | Seneghe | website unreachable | – | – | website: no answer within 25 s |
+| 115061 | Senis | unknown platform | [comune.senis.or.it](https://comune.senis.or.it/amministrazione-trasparente) | comune.senis.or.it | – |
+| 115062 | Sennariolo | unknown platform | [www.comune.sennariolo.or.it](https://www.comune.sennariolo.or.it/servizi/amministrazione-trasparente) | www.comune.sennariolo.or.it | – |
+| 115064 | Siamanna | unknown platform | [www.comune.siamanna.or.it](https://www.comune.siamanna.or.it/it/amministrazione-trasparente/adempimenti) | www.comune.siamanna.or.it | – |
+| 115065 | Siapiccia | unknown platform | [comune.siapiccia.or.it](https://comune.siapiccia.or.it/ita/trasparenza_amministrativa.asp) | http://www.leonardoweb.eu | – |
+| 115066 | Simala | unknown platform | [www.comune.simala.or.it](https://www.comune.simala.or.it/servizi/amministrazione-trasparente) | www.comune.simala.or.it | – |
+| 115067 | Simaxis | unknown platform | [comune.simaxis.or.it](https://comune.simaxis.or.it/amministrazione-trasparente) | comune.simaxis.or.it | – |
+| 115072 | Sorradile | unknown platform | [comune.sorradile.or.it](https://comune.sorradile.or.it/amministrazione-trasparente) | comune.sorradile.or.it | – |
+| 115073 | Suni | robots blocked | [nziweb.comune.it](https://nziweb.comune.it/suni/AmministrazioneTrasparente/AmministrazioneTrasparente) | nziweb.comune.it | transparency page: robots.txt forbids automated access |
+| 115076 | Tinnura | robots blocked | [albopretorio.comune.it](https://albopretorio.comune.it/Tinnura/AmministrazioneTrasparente/AmministrazioneTrasparente) | albopretorio.comune.it | transparency page: robots.txt forbids automated access |
+| 115077 | Tramatza | unknown platform | [egov.halleysardegna.com](http://egov.halleysardegna.com/tramatza/index.php?servizio=312) | egov.halleysardegna.com | transparency page: no answer within 25 s |
+| 115078 | Tresnuraghes | robots blocked | [albopretorio.comune.it](https://albopretorio.comune.it/tresnuraghes/AmministrazioneTrasparente/AmministrazioneTrasparente) | albopretorio.comune.it | transparency page: robots.txt forbids automated access |
+| 115084 | Villanova Truschedu | unknown platform | [comune.villanovatruschedu.or.it](https://comune.villanovatruschedu.or.it/amministrazione-trasparente) | comune.villanovatruschedu.or.it | – |
+| 115085 | Villaurbana | unknown platform | [comune.villaurbana.or.it](https://comune.villaurbana.or.it/amministrazione-trasparente) | comune.villaurbana.or.it | – |
+| 115087 | Zerfaliu | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 116001 | Arzana | unknown platform | [comune.arzana.og.it](https://comune.arzana.og.it/it/sezione/page/amministrazione-trasparente) | comune.arzana.og.it | – |
+| 116002 | Barisardo | robots blocked | [albo.comune.it](https://albo.comune.it/Barisardo/AmministrazioneTrasparente/AmministrazioneTrasparente) | albo.comune.it | transparency page: robots.txt forbids automated access |
+| 116003 | Baunei | unknown platform | [www.comunedibaunei.it](https://www.comunedibaunei.it/it/amministrazione-trasparente/adempimenti) | www.comunedibaunei.it | – |
+| 116004 | Cardedu | unknown platform | [www.comune.cardedu.nu.it](https://www.comune.cardedu.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.cardedu.nu.it | – |
+| 116005 | Elini | robots blocked | [albopretorio.comune.it](https://albopretorio.comune.it/Elini/amministrazionetrasparente/AmministrazioneTrasparente.aspx) | albopretorio.comune.it | transparency page: robots.txt forbids automated access |
+| 116006 | Gairo | website unreachable | – | server: Microsoft-IIS/10.0 | website: HTTP 500 |
+| 116007 | Girasole | unknown platform | [www.comune.girasole.og.it](https://www.comune.girasole.og.it/it/amministrazione-trasparente/adempimenti) | www.comune.girasole.og.it | – |
+| 116008 | Ilbono | website unreachable | – | – | website: no answer within 25 s |
+| 116009 | Jerzu | robots blocked | [albopretorio.comune.it](http://albopretorio.comune.it/jerzu/AmministrazioneTrasparente/AmministrazioneTrasparente.aspx) | albopretorio.comune.it | transparency page: robots.txt forbids automated access |
+| 116010 | Lanusei | unknown platform | [comune.lanusei.og.it](https://comune.lanusei.og.it/it/amministrazione-trasparente/adempimenti) | comune.lanusei.og.it | – |
+| 116011 | Loceri | unknown platform | [www.comuneloceri.it](https://www.comuneloceri.it/it/amministrazione-trasparente/adempimenti) | www.comuneloceri.it | – |
+| 116013 | Osini | website unreachable | – | – | website: no answer within 25 s |
+| 116014 | Perdasdefogu | robots blocked | [albo.comune.it](https://albo.comune.it/perdasdefogu/AmministrazioneTrasparente/AmministrazioneTrasparente) | albo.comune.it | transparency page: robots.txt forbids automated access |
+| 116015 | Talana | unknown platform | [www.comune.talana.nu.it](https://www.comune.talana.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.talana.nu.it | – |
+| 116016 | Tertenia | unknown platform | [comune.tertenia.og.it](https://comune.tertenia.og.it/it/amministrazione-trasparente/adempimenti) | comune.tertenia.og.it | – |
+| 116017 | Tortoli | robots blocked | [albopretorio.comune.it](https://albopretorio.comune.it/tortoli/AmministrazioneTrasparente/AmministrazioneTrasparente) | albopretorio.comune.it | transparency page: robots.txt forbids automated access |
+| 116018 | Triei | unknown platform | [www.comune.triei.nu.it](https://www.comune.triei.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.triei.nu.it | – |
+| 116019 | Ulassai | unknown platform | [www.comune.ulassai.nu.it](https://www.comune.ulassai.nu.it/it/amministrazione-trasparente/adempimenti) | www.comune.ulassai.nu.it | – |
+| 116021 | Ussassai | unknown platform | [ussassai.portaleservizipa.it](https://ussassai.portaleservizipa.it/it/amministrazione-trasparente/adempimenti) | ussassai.portaleservizipa.it | – |
+| 116022 | Villagrande Strisaili | robots blocked | [albo.comune.it](https://albo.comune.it/villagrandestrisaili/AmministrazioneTrasparente/AmministrazioneTrasparente) | albo.comune.it | transparency page: robots.txt forbids automated access |
+| 116023 | Seui | unknown platform | [comune.seui.su.it](https://comune.seui.su.it/it/amministrazione-trasparente/) | comune.seui.su.it | – |
+| 117002 | Barumini | website unreachable | – | – | website: no answer within 25 s |
+| 117003 | Collinas | website unreachable | – | – | website: no answer within 25 s |
+| 117006 | Gesturi | website unreachable | – | – | website: no answer within 25 s |
+| 117008 | Guspini | unknown platform | [www.comune.guspini.su.it](https://www.comune.guspini.su.it/it/menu/amministrazione-trasparente-375741) | www.comune.guspini.su.it | – |
+| 117011 | Pabillonis | unknown platform | [nziweb.comune.it](https://nziweb.comune.it/Pabillonis/AmministrazioneTrasparente/AmministrazioneTrasparente) | nziweb.comune.it | – |
+| 117012 | Pauli Arbarei | website unreachable | – | – | website: HTTP 301 |
+| 117013 | Samassi | website unreachable | – | – | website: no answer within 25 s |
+| 117014 | San Gavino Monreale | website unreachable | – | – | website: no answer within 25 s |
+| 117016 | Sardara | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) |
+| 117017 | Segariu | website unreachable | – | – | website: no answer within 25 s |
+| 117019 | Serrenti | no transparency link | – | server: Apache | no link to 'Amministrazione trasparente' on the home page |
+| 117021 | Siddi | website unreachable | – | – | website: no answer within 25 s |
+| 117024 | Ussaramanna | unknown platform | [comune.ussaramanna.su.it](https://comune.ussaramanna.su.it/it/amministrazione-trasparente/adempimenti) | comune.ussaramanna.su.it | – |
+| 117026 | Villamar | unknown platform | [www.comunevillamar.it](https://www.comunevillamar.it/ente/trasparenza) | www.comunevillamar.it | – |
+| 117027 | Villanovaforru | website unreachable | – | – | website: no answer within 25 s |
+| 117028 | Villanovafranca | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 118001 | Armungia | website unreachable | – | – | website: no answer within 25 s |
+| 118003 | Ballao | robots blocked | [albo.comune.it](https://albo.comune.it/Ballao/AmministrazioneTrasparente/AmministrazioneTrasparente) | albo.comune.it | transparency page: robots.txt forbids automated access |
+| 118004 | Barrali | website unreachable | – | – | website: no answer within 25 s |
+| 118006 | Cagliari | unknown platform | [www.comune.cagliari.it](https://www.comune.cagliari.it/portale/it/amministrazione_trasparente.page) | www.comune.cagliari.it | – |
+| 118009 | Decimomannu | unknown platform | [comune.decimomannu.ca.it](https://comune.decimomannu.ca.it/it/service/amministrazione-trasparente/) | comune.decimomannu.ca.it | – |
+| 118010 | Decimoputzu | website unreachable | – | – | website: no answer within 25 s |
+| 118014 | Elmas | website unreachable | – | – | website: no answer within 25 s |
+| 118015 | Escalaplano | robots blocked | [albo.comune.it](https://albo.comune.it/Escalaplano/AmministrazioneTrasparente/AmministrazioneTrasparente) | albo.comune.it | transparency page: robots.txt forbids automated access |
+| 118016 | Escolca | robots blocked | [albo.comune.it](https://albo.comune.it/escolca/AmministrazioneTrasparente/AmministrazioneTrasparente) | albo.comune.it | transparency page: robots.txt forbids automated access |
+| 118020 | Gesico | website unreachable | – | – | website: no answer within 25 s |
+| 118021 | Goni | website unreachable | – | – | website: no answer within 25 s |
+| 118023 | Guasila | unknown platform | [www.comune.guasila.su.it](https://www.comune.guasila.su.it/it/amministrazione-trasparente/adempimenti) | www.comune.guasila.su.it | – |
+| 118027 | Monastir | website unreachable | – | – | website: no answer within 25 s |
+| 118030 | Nuragus | robots blocked | [albo.comune.it](https://albo.comune.it/Nuragus/AmministrazioneTrasparente/AmministrazioneTrasparente) | albo.comune.it | transparency page: robots.txt forbids automated access |
+| 118032 | Nuraminis | website unreachable | – | – | website: no answer within 25 s |
+| 118037 | Pula | robots blocked | – | – | website: robots.txt forbids automated access |
+| 118039 | Quartucciu | unknown platform | [www.comune.quartucciu.ca.it](https://www.comune.quartucciu.ca.it/ente/trasparenza) | www.comune.quartucciu.ca.it | – |
+| 118040 | Sadali | website unreachable | – | – | website: no answer within 25 s |
+| 118041 | Samatzai | website unreachable | – | – | website: no answer within 25 s |
+| 118042 | San Basilio | unknown platform | [comune.sanbasilio.su.it](https://comune.sanbasilio.su.it/it/amministrazione-trasparente/adempimenti) | comune.sanbasilio.su.it | – |
+| 118043 | San Nicolo' Gerrei | robots blocked | [albo.comune.it](https://albo.comune.it/sannicoloGerrei/AmministrazioneTrasparente/AmministrazioneTrasparente.aspx) | albo.comune.it | transparency page: robots.txt forbids automated access |
+| 118044 | San Sperate | unknown platform | [sansperate.portaletrasparenza.net](https://sansperate.portaletrasparenza.net/) | sansperate.portaletrasparenza.net | – |
+| 118046 | Sant'Andrea Frius | website unreachable | – | – | website: no answer within 25 s |
+| 118049 | Selegas | website unreachable | – | – | website: no answer within 25 s |
+| 118050 | Senorbi' | website unreachable | – | – | website: no answer within 25 s |
+| 118051 | Serdiana | website unreachable | – | – | website: no answer within 25 s |
+| 118052 | Serri | website unreachable | – | – | website: no answer within 25 s |
+| 118054 | Settimo San Pietro | unknown platform | [www.comune.settimosanpietro.ca.it](https://www.comune.settimosanpietro.ca.it/it/amministrazione-trasparente/adempimenti) | www.comune.settimosanpietro.ca.it | – |
+| 118056 | Siliqua | unknown platform | [www.comune.siliqua.ca.it](https://www.comune.siliqua.ca.it/it/amministrazione-trasparente/adempimenti) | www.comune.siliqua.ca.it | – |
+| 118057 | Silius | website unreachable | – | – | website: no answer within 25 s |
+| 118059 | Siurgus Donigala | website unreachable | – | – | website: no answer within 25 s |
+| 118061 | Suelli | website unreachable | – | – | website: no answer within 25 s |
+| 118063 | Ussana | robots blocked | [albo.comune.it](https://albo.comune.it/ussana/AmministrazioneTrasparente/AmministrazioneTrasparente.aspx) | albo.comune.it | transparency page: robots.txt forbids automated access |
+| 118066 | Villa San Pietro | website unreachable | – | – | website: no answer within 25 s |
+| 118067 | Villanova Tulo | robots blocked | [dgegovpa.it](https://dgegovpa.it/) | platform: dg-egov | transparency page: robots.txt forbids automated access |
+| 118068 | Villaputzu | unknown platform | [comune.villaputzu.su.it](https://comune.villaputzu.su.it/it/amministrazione-trasparente/adempimenti) | comune.villaputzu.su.it | – |
+| 118070 | Villasimius | website unreachable | – | – | website: no answer within 25 s |
+| 118071 | Villasor | unknown platform | [comune.villasor.su.it](https://comune.villasor.su.it/amministrazione-trasparente) | comune.villasor.su.it | – |
+| 119002 | Calasetta | robots blocked | [nziweb.comune.it](https://nziweb.comune.it/calasetta/AmministrazioneTrasparente/AmministrazioneTrasparente) | nziweb.comune.it | transparency page: robots.txt forbids automated access |
+| 119003 | Carbonia | unknown platform | [www.comune.carbonia.su.it](https://www.comune.carbonia.su.it/amministrazione-trasparente/) | WordPress 7.2 | – |
+| 119004 | Carloforte | unknown platform | [servizi-carloforte.e-pal.it](https://servizi-carloforte.e-pal.it/L190/) | servizi-carloforte.e-pal.it | – |
+| 119005 | Domusnovas | website unreachable | – | – | website: no answer within 25 s |
+| 119006 | Fluminimaggiore | robots blocked | [albo.comune.it](https://albo.comune.it/fluminimaggiore/AmministrazioneTrasparente/AmministrazioneTrasparente) | albo.comune.it | transparency page: robots.txt forbids automated access |
+| 119008 | Gonnesa | unknown platform | [www.comune.gonnesa.ca.it](https://www.comune.gonnesa.ca.it/it/89/amministrazione-trasparente/) | www.comune.gonnesa.ca.it | – |
+| 119009 | Iglesias | unknown platform | [www.comune.iglesias.ca.it](https://www.comune.iglesias.ca.it/it/amministrazione/voci-correlate/amministrazione-trasparente-00001/) | www.comune.iglesias.ca.it | – |
+| 119010 | Masainas | website unreachable | – | server: aruba-proxy | website: HTTP 301 |
+| 119011 | Musei | website unreachable | – | – | website: no answer within 25 s |
+| 119012 | Narcao | robots blocked | [albo.comune.it](https://albo.comune.it/Narcao/AmministrazioneTrasparente/AmministrazioneTrasparente) | albo.comune.it | transparency page: robots.txt forbids automated access |
+| 119013 | Nuxis | website unreachable | – | – | website: no answer within 25 s |
+| 119014 | Perdaxius | website unreachable | – | – | website: no answer within 25 s |
+| 119015 | Piscinas | website unreachable | – | – | website: no answer within 25 s |
+| 119019 | Sant'Anna Arresi | website unreachable | – | – | website: no answer within 25 s |
+| 119020 | Sant'Antioco | unknown platform | [trasparenza.comune.santantioco.su.it](https://trasparenza.comune.santantioco.su.it/L190/) | trasparenza.comune.santantioco.su.it | – |
+| 119022 | Villamassargia | website unreachable | – | – | website: no answer within 25 s |
+| 119023 | Villaperuccio | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
 
 ## All municipalities
 
 | ISTAT | Municipality | Website | Website platform | Transparency platform | Adapter |
 |---|---|---|---|---|---|
+| 056001 | Acquapendente | [www.comune.acquapendente.vt.it](https://www.comune.acquapendente.vt.it/it) | municipium | maggioli-jcitygov | available |
+| 056002 | Arlena di Castro | – | – | – | – |
+| 056003 | Bagnoregio | [www.comune.bagnoregio.vt.it](https://www.comune.bagnoregio.vt.it/it) | municipium | halley | planned |
+| 056004 | Barbarano Romano | [www.comune.barbaranoromano.vt.it](https://www.comune.barbaranoromano.vt.it/) | halley | halley | planned |
+| 056005 | Bassano Romano | [www.comune.bassanoromano.vt.it](https://www.comune.bassanoromano.vt.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 056006 | Bassano in Teverina | [www.comune.bassanointeverina.vt.it](https://www.comune.bassanointeverina.vt.it/) | – | halley | planned |
+| 056007 | Blera | [www.comune.blera.vt.it](https://www.comune.blera.vt.it/) | halley | halley | planned |
+| 056008 | Bolsena | [www.comune.bolsena.vt.it](https://www.comune.bolsena.vt.it/) | – | halley | planned |
+| 056009 | Bomarzo | [www.comune.bomarzo.vt.it](https://www.comune.bomarzo.vt.it/) | halley | halley | planned |
+| 056010 | Calcata | [www.comune.calcata.vt.it](https://www.comune.calcata.vt.it/) | – | comuneweb | none |
+| 056011 | Canepina | [www.comune.canepina.vt.it](https://www.comune.canepina.vt.it/) | – | halley | planned |
+| 056012 | Canino | [www.comune.canino.vt.it](https://www.comune.canino.vt.it/) | halley | halley | planned |
+| 056013 | Capodimonte | [comune.capodimonte.vt.it](https://comune.capodimonte.vt.it/) | – | halley | planned |
+| 056014 | Capranica | [comune.capranica.vt.it](https://comune.capranica.vt.it/) | wordpress | maggioli-jcitygov | available |
+| 056015 | Caprarola | [www.comune.caprarola.vt.it](https://www.comune.caprarola.vt.it/) | – | – | – |
+| 056016 | Carbognano | [www.comune.carbognano.vt.it](https://www.comune.carbognano.vt.it/it) | municipium | maggioli-jcitygov | available |
+| 056017 | Castel Sant'Elia | [www.comune.castelsantelia.vt.it](https://www.comune.castelsantelia.vt.it/) | – | – | – |
+| 056018 | Castiglione in Teverina | [www.comune.castiglioneinteverina.vt.it](https://www.comune.castiglioneinteverina.vt.it/) | halley | halley | planned |
+| 056019 | Celleno | [www.comune.celleno.vt.it](https://www.comune.celleno.vt.it/) | – | halley | planned |
+| 056020 | Cellere | [comune.cellere.vt.it](https://comune.cellere.vt.it/) | – | halley | planned |
+| 056021 | Civita Castellana | [www.comune.civitacastellana.vt.it](https://www.comune.civitacastellana.vt.it/) | – | – | – |
+| 056022 | Civitella D'Agliano | [www.comune.civitelladagliano.vt.it](https://www.comune.civitelladagliano.vt.it/) | – | – | – |
+| 056023 | Corchiano | [www.comune.corchiano.vt.it](https://www.comune.corchiano.vt.it/) | – | – | – |
+| 056024 | Fabrica di Roma | [www.comune.fabricadiroma.vt.it](https://www.comune.fabricadiroma.vt.it/) | – | – | – |
+| 056025 | Faleria | [www.comune.faleria.vt.it](https://www.comune.faleria.vt.it/it) | municipium | halley | planned |
+| 056026 | Farnese | [comune.farnese.vt.it](https://comune.farnese.vt.it/) | – | halley | planned |
+| 056027 | Gallese | [www.comune.gallese.vt.it](https://www.comune.gallese.vt.it/) | – | – | – |
+| 056028 | Gradoli | [www.comune.gradoli.vt.it](https://www.comune.gradoli.vt.it/it) | municipium | apkappa-hypersic | available |
+| 056029 | Graffignano | [comune.graffignano.vt.it](https://comune.graffignano.vt.it/) | wordpress | halley | planned |
+| 056030 | Grotte di Castro | [www.comune.grottedicastro.viterbo.it](https://www.comune.grottedicastro.viterbo.it/it) | municipium | maggioli-jcitygov | available |
+| 056031 | Ischia di Castro | [comune.ischiadicastro.it](https://comune.ischiadicastro.it/) | – | – | – |
+| 056032 | Latera | [www.comune.latera.vt.it](https://www.comune.latera.vt.it/index.php) | – | – | – |
+| 056033 | Lubriano | [www.comune.lubriano.vt.it](https://www.comune.lubriano.vt.it/) | halley | halley | planned |
+| 056034 | Marta | [comune.marta.vt.it](https://comune.marta.vt.it/) | – | – | – |
+| 056035 | Montalto di Castro | [www.comune.montaltodicastro.vt.it](https://www.comune.montaltodicastro.vt.it/) | – | – | – |
+| 056036 | Montefiascone | [www.comune.montefiascone.vt.it](https://www.comune.montefiascone.vt.it/) | halley | halley | planned |
+| 056037 | Monte Romano | [comune.monteromano.vt.it](https://comune.monteromano.vt.it/) | wordpress-agid | – | – |
+| 056038 | Monterosi | [www.comune.monterosi.vt.it](https://www.comune.monterosi.vt.it/) | halley | halley | planned |
+| 056039 | Nepi | [www.comune.nepi.vt.it](https://www.comune.nepi.vt.it/) | – | maggioli-jcitygov | available |
+| 056040 | Onano | [www.comune.onano.vt.it](https://www.comune.onano.vt.it/) | – | – | – |
+| 056041 | Oriolo Romano | [www.comune.orioloromano.vt.it](https://www.comune.orioloromano.vt.it/) | – | halley | planned |
+| 056042 | Orte | [www.comune.orte.vt.it](https://www.comune.orte.vt.it/) | – | siscom | available |
+| 056043 | Piansano | [www.comune.piansano.vt.it](https://www.comune.piansano.vt.it/) | – | – | – |
+| 056044 | Proceno | [www.comune.proceno.vt.it](https://www.comune.proceno.vt.it/) | – | apkappa-hypersic | available |
+| 056045 | Ronciglione | [www.comune.ronciglione.vt.it](https://www.comune.ronciglione.vt.it/) | – | maggioli-jcitygov | available |
+| 056046 | Villa San Giovanni In Tuscia | [www.comune.villasangiovanniintuscia.vt.it](https://www.comune.villasangiovanniintuscia.vt.it/) | halley | halley | planned |
+| 056047 | San Lorenzo Nuovo | [www.comune.sanlorenzonuovo.vt.it](https://www.comune.sanlorenzonuovo.vt.it/index.php) | – | apkappa-hypersic | available |
+| 056048 | Soriano nel Cimino | [www.comune.sorianonelcimino.vt.it](https://www.comune.sorianonelcimino.vt.it/) | – | – | – |
+| 056049 | Sutri | [www.comune.sutri.vt.it](https://www.comune.sutri.vt.it/) | – | – | – |
+| 056050 | Tarquinia | [www.comune.tarquinia.vt.it](https://www.comune.tarquinia.vt.it/) | opencity | apkappa-hypersic | available |
+| 056051 | Tessennano | [comune.tessennano.vt.it](https://comune.tessennano.vt.it/) | wordpress | – | – |
+| 056052 | Tuscania | [www.comune.tuscania.vt.it](https://www.comune.tuscania.vt.it/) | – | maggioli-jcitygov | available |
+| 056053 | Valentano | [comune.valentano.vt.it](https://comune.valentano.vt.it/) | – | – | – |
+| 056054 | Vallerano | [comune.vallerano.vt.it](https://comune.vallerano.vt.it/) | – | halley | planned |
+| 056055 | Vasanello | [www.comune.vasanello.vt.it](https://www.comune.vasanello.vt.it/) | – | siscom | available |
+| 056056 | Vejano | [www.comune.vejano.vt.it](https://www.comune.vejano.vt.it/) | – | – | – |
+| 056057 | Vetralla | [www.comune.vetralla.vt.it](https://www.comune.vetralla.vt.it/) | wordpress | maggioli-jcitygov | available |
+| 056058 | Vignanello | [www.comune.vignanello.vt.it](https://www.comune.vignanello.vt.it/) | – | siscom | available |
+| 056059 | Viterbo | [www.comune.viterbo.it](https://www.comune.viterbo.it/) | – | – | – |
+| 056060 | Vitorchiano | [www.comune.vitorchiano.vt.it](https://www.comune.vitorchiano.vt.it/) | – | – | – |
+| 057001 | Accumoli | [www.comune.accumoli.ri.it](https://www.comune.accumoli.ri.it/) | wordpress-agid | halley | planned |
+| 057002 | Amatrice | [www.comune.amatrice.rieti.it](https://www.comune.amatrice.rieti.it/) | wordpress-agid | halley | planned |
+| 057003 | Antrodoco | [www.comune.antrodoco.ri.it](https://www.comune.antrodoco.ri.it/it) | municipium | halley | planned |
+| 057004 | Ascrea | [comune.ascrea.ri.it](https://comune.ascrea.ri.it/it) | municipium | apkappa-hypersic | available |
+| 057005 | Belmonte in Sabina | [www.comune.belmonteinsabina.ri.it](https://www.comune.belmonteinsabina.ri.it/) | halley | halley | planned |
+| 057006 | Borbona | [www.comune.borbona.rieti.it](https://www.comune.borbona.rieti.it/it) | municipium | halley | planned |
+| 057007 | Borgorose | [www.comuneborgorose.ri.it](https://www.comuneborgorose.ri.it/) | halley | halley | planned |
+| 057008 | Borgo Velino | [www.comune.borgovelino.ri.it](https://www.comune.borgovelino.ri.it/) | halley | halley | planned |
+| 057009 | Cantalice | [www.comune.cantalice.ri.it](https://www.comune.cantalice.ri.it/) | – | – | – |
+| 057010 | Cantalupo in Sabina | [www.comune.cantalupoinsabina.ri.it](https://www.comune.cantalupoinsabina.ri.it/) | halley | halley | planned |
+| 057011 | Casaprota | [www.comune.casaprota.ri.it](https://www.comune.casaprota.ri.it/it) | municipium | apkappa-hypersic | available |
+| 057012 | Casperia | [www.comune.casperia.ri.it](https://www.comune.casperia.ri.it/it) | municipium | apkappa-hypersic | available |
+| 057013 | Castel di Tora | [www.comune.castelditora.ri.it](https://www.comune.castelditora.ri.it/it) | municipium | apkappa-hypersic | available |
+| 057014 | Castelnuovo di Farfa | [www.comune.castelnuovodifarfa.ri.it](https://www.comune.castelnuovodifarfa.ri.it/hh/index.php) | – | halley | planned |
+| 057015 | Castel Sant'Angelo | [www.comune.castelsantangelo.ri.it](https://www.comune.castelsantangelo.ri.it/it) | municipium | halley | planned |
+| 057016 | Cittaducale | [www.comune.cittaducale.ri.it](https://www.comune.cittaducale.ri.it/) | – | maggioli-jcitygov | available |
+| 057017 | Cittareale | [www.comune.cittareale.ri.it](https://www.comune.cittareale.ri.it/) | – | – | – |
+| 057018 | Collalto Sabino | [www.comune.collaltosabino.rieti.it](https://www.comune.collaltosabino.rieti.it/it) | municipium | apkappa-hypersic | available |
+| 057019 | Colle di Tora | [www.comune.colleditora.ri.it](https://www.comune.colleditora.ri.it/it) | municipium | apkappa-hypersic | available |
+| 057020 | Collegiove | [www.comune.collegiove.ri.it](https://www.comune.collegiove.ri.it/it) | municipium | apkappa-hypersic | available |
+| 057021 | Collevecchio | [www.comune.collevecchio.ri.it](https://www.comune.collevecchio.ri.it/it) | municipium | apkappa-hypersic | available |
+| 057022 | Colli sul Velino | [www.comune.collisulvelino.ri.it](https://www.comune.collisulvelino.ri.it/) | – | gazzetta-amministrativa | none |
+| 057023 | Concerviano | [www.comune.concerviano.ri.it](https://www.comune.concerviano.ri.it/) | – | apkappa-hypersic | available |
+| 057024 | Configni | [comune.configni.ri.it](https://comune.configni.ri.it/) | halley | halley | planned |
+| 057025 | Contigliano | [www.comune.contigliano.ri.it](https://www.comune.contigliano.ri.it/) | – | – | – |
+| 057026 | Cottanello | [comune.cottanello.it](https://comune.cottanello.it/) | – | – | – |
+| 057027 | Fara In Sabina | [www.comunefarainsabina.rieti.it](https://www.comunefarainsabina.rieti.it/) | wordpress | – | – |
+| 057028 | Fiamignano | [www.comune.fiamignano.ri.it](https://www.comune.fiamignano.ri.it/it) | municipium | apkappa-hypersic | available |
+| 057029 | Forano | [www.comune.forano.ri.it](https://www.comune.forano.ri.it/it) | municipium | apkappa-hypersic | available |
+| 057030 | Frasso Sabino | [www.comune.frassosabino.ri.it](https://www.comune.frassosabino.ri.it/) | halley | halley | planned |
+| 057031 | Greccio | [www.comune.greccio.ri.it](https://www.comune.greccio.ri.it/) | – | – | – |
+| 057032 | Labro | [comune.labro.ri.it](https://comune.labro.ri.it/) | – | halley | planned |
+| 057033 | Leonessa | [www.comune.leonessa.ri.it](https://www.comune.leonessa.ri.it/it) | municipium | tinnvision-traspamm | none |
+| 057034 | Longone Sabino | [www.comune.longonesabino.ri.it](https://www.comune.longonesabino.ri.it/) | wordpress-agid | – | – |
+| 057035 | Magliano Sabina | [www.comune.maglianosabina.ri.it](https://www.comune.maglianosabina.ri.it/it) | municipium | halley | planned |
+| 057036 | Marcetelli | [www.comune.marcetelli.ri.it](https://www.comune.marcetelli.ri.it/it) | municipium | apkappa-hypersic | available |
+| 057037 | Micigliano | [www.comune.micigliano.ri.it](https://www.comune.micigliano.ri.it/it) | municipium | halley | planned |
+| 057038 | Mompeo | [www.comune.mompeo.ri.it](https://www.comune.mompeo.ri.it/) | halley | halley | planned |
+| 057039 | Montasola | [comune.montasola.ri.it](https://comune.montasola.ri.it/) | wordpress-agid | apkappa-hypersic | available |
+| 057040 | Montebuono | [www.comune.montebuono.ri.it](https://www.comune.montebuono.ri.it/it) | municipium | apkappa-hypersic | available |
+| 057041 | Monteleone Sabino | [www.comune.monteleonesabino.ri.it](https://www.comune.monteleonesabino.ri.it/hh/index.php) | wordpress | halley | planned |
+| 057042 | Montenero Sabino | [www.montenerosabino.com](https://www.montenerosabino.com/) | – | – | – |
+| 057043 | Monte San Giovanni in Sabina | [www.comune.montesangiovanniinsabina.ri.it](https://www.comune.montesangiovanniinsabina.ri.it/) | wordpress | – | – |
+| 057044 | Montopoli di Sabina | [www.comune.montopolidisabina.ri.it](https://www.comune.montopolidisabina.ri.it/it) | municipium | apkappa-hypersic | available |
+| 057045 | MORRO REATINO | [www.comune.morroreatino.ri.it](https://www.comune.morroreatino.ri.it/) | – | – | – |
+| 057046 | Nespolo | [www.comunedinespolo.it](https://www.comunedinespolo.it/) | – | – | – |
+| 057047 | Orvinio | [www.comune.orvinio.ri.it](https://www.comune.orvinio.ri.it/) | – | – | – |
+| 057048 | Paganico Sabino | [comune.paganicosabino.ri.it](https://comune.paganicosabino.ri.it/) | – | – | – |
+| 057049 | Pescorocchiano | [www.comune.pescorocchiano.rieti.it](https://www.comune.pescorocchiano.rieti.it/it) | municipium | apkappa-hypersic | available |
+| 057050 | Petrella Salto | [www.comune.petrellasalto.ri.it](https://www.comune.petrellasalto.ri.it/) | halley | halley | planned |
+| 057051 | Poggio Bustone | [www.comune.poggiobustone.ri.it](https://www.comune.poggiobustone.ri.it/) | – | – | – |
+| 057052 | Poggio Catino | [www.comune.poggiocatino.ri.it](https://www.comune.poggiocatino.ri.it/) | halley | halley | planned |
+| 057053 | Poggio Mirteto | [comune.poggiomirteto.ri.it](https://comune.poggiomirteto.ri.it/) | wordpress-agid | apkappa-hypersic | available |
+| 057054 | Poggio Moiano | [www.comune.poggiomoiano.ri.it](https://www.comune.poggiomoiano.ri.it/) | – | – | – |
+| 057055 | Poggio Nativo | [www.comune.poggionativo.ri.it](https://www.comune.poggionativo.ri.it/it) | municipium | apkappa-hypersic | available |
+| 057056 | Poggio San Lorenzo | [www.comune.poggiosanlorenzo.ri.it](https://www.comune.poggiosanlorenzo.ri.it/hh/index.php) | – | halley | planned |
+| 057057 | Posta | [www.comune.posta.rieti.it](https://www.comune.posta.rieti.it/it) | municipium | halley | planned |
+| 057058 | Pozzaglia Sabina | [www.comune.pozzagliasabina.ri.it](https://www.comune.pozzagliasabina.ri.it/) | – | – | – |
+| 057059 | Rieti | [www.comune.rieti.it](https://www.comune.rieti.it/) | – | – | – |
+| 057060 | Rivodutri | [www.comune.rivodutri.ri.it](https://www.comune.rivodutri.ri.it/) | – | – | – |
+| 057061 | Roccantica | [comune.roccantica.ri.it](https://comune.roccantica.ri.it/) | – | – | – |
+| 057062 | Rocca Sinibalda | [www.comune.roccasinibalda.ri.it](https://www.comune.roccasinibalda.ri.it/it) | municipium | apkappa-hypersic | available |
+| 057063 | Salisano | [www.comune.salisano.ri.it](https://www.comune.salisano.ri.it/) | – | – | – |
+| 057064 | Scandriglia | [comune.scandriglia.ri.it](https://comune.scandriglia.ri.it/) | wordpress | apkappa-hypersic | available |
+| 057065 | Selci | [www.comune.selci.ri.it](https://www.comune.selci.ri.it/) | halley | halley | planned |
+| 057066 | Stimigliano | [comune.stimigliano.ri.it](https://comune.stimigliano.ri.it/it) | municipium | halley | planned |
+| 057067 | Tarano | [comune.tarano.ri.it](https://comune.tarano.ri.it/it) | municipium | halley | planned |
+| 057068 | Toffia | [www.comune.toffia.ri.it](https://www.comune.toffia.ri.it/) | – | – | – |
+| 057069 | Torricella in Sabina | [www.comune.torricellainsabina.ti.it](https://www.comune.torricellainsabina.ti.it/) | – | – | – |
+| 057070 | Torri in Sabina | [comune.torriinsabina.ri.it](https://comune.torriinsabina.ri.it/) | – | – | – |
+| 057071 | Turania | [www.comune.turania.ri.it](https://www.comune.turania.ri.it/) | halley | halley | planned |
+| 057072 | Vacone | [www.comune.vacone.ri.it](https://www.comune.vacone.ri.it/) | – | – | – |
+| 057073 | Varco Sabino | [www.comune.varcosabino.ri.it](https://www.comune.varcosabino.ri.it/it) | municipium | apkappa-hypersic | available |
+| 058001 | Affile | [www.comune.affile.rm.it](https://www.comune.affile.rm.it/) | halley | halley | planned |
+| 058002 | Agosta | [www.comunediagosta.it](https://www.comunediagosta.it/hh/index.php) | – | halley | planned |
+| 058003 | Albano Laziale | [www.comune.albanolaziale.rm.it](https://www.comune.albanolaziale.rm.it/) | wordpress-agid | – | – |
+| 058004 | Allumiere | [www.comune.allumiere.rm.it](https://www.comune.allumiere.rm.it/it) | municipium | apkappa-hypersic | available |
+| 058005 | Anguillara Sabazia | [www.comune.anguillara-sabazia.roma.it](https://www.comune.anguillara-sabazia.roma.it/) | wordpress-agid | – | – |
+| 058006 | Anticoli Corrado | [www.comune.anticolicorrado.rm.it](https://www.comune.anticolicorrado.rm.it/) | halley | halley | planned |
+| 058007 | Anzio | [www.comune.anzio.roma.it](https://www.comune.anzio.roma.it/) | drupal | etrasparenza | none |
+| 058008 | Arcinazzo Romano | [www.comune.arcinazzoromano.rm.it](https://www.comune.arcinazzoromano.rm.it/) | halley | halley | planned |
+| 058009 | Ariccia | [www.comune.ariccia.rm.it](https://www.comune.ariccia.rm.it/it) | municipium | maggioli-jcitygov | available |
+| 058010 | Arsoli | [www.comune.arsoli.rm.it](https://www.comune.arsoli.rm.it/) | halley | halley | planned |
+| 058011 | Artena | [www.comune.artena.rm.it](https://www.comune.artena.rm.it/) | halley | halley | planned |
+| 058012 | Bellegra | [www.comune.bellegra.roma.it](https://www.comune.bellegra.roma.it/) | – | – | – |
+| 058013 | Bracciano | [www.comune.bracciano.rm.it](https://www.comune.bracciano.rm.it/) | wordpress-agid | halley | planned |
+| 058014 | Camerata Nuova | [comune.cameratanuova.rm.it](https://comune.cameratanuova.rm.it/) | halley | halley | planned |
+| 058015 | Campagnano di Roma | [comune.campagnanodiroma.rm.it](https://comune.campagnanodiroma.rm.it/) | – | – | – |
+| 058016 | Canale Monterano | [www.comune.canalemonterano.rm.it](https://www.comune.canalemonterano.rm.it/) | halley | halley | planned |
+| 058017 | Canterano | [www.comune.canterano.rm.it](https://www.comune.canterano.rm.it/) | halley | halley | planned |
+| 058018 | Capena | [www.comune.capena.rm.it](https://www.comune.capena.rm.it/) | halley | halley | planned |
+| 058019 | Capranica Prenestina | [www.comune.capranicaprenestina.rm.it](https://www.comune.capranicaprenestina.rm.it/) | – | – | – |
+| 058020 | Carpineto Romano | [comune.carpinetoromano.rm.it](https://comune.carpinetoromano.rm.it/) | halley | maggioli-jcitygov | available |
+| 058021 | Casape | [www.comune.casape.rm.it](https://www.comune.casape.rm.it/) | – | – | – |
+| 058022 | Castel Gandolfo | [www.comune.castelgandolfo.rm.it](https://www.comune.castelgandolfo.rm.it/it) | municipium | maggioli-jcitygov | available |
+| 058023 | Castel Madama | [www.halleyweb.com](https://www.halleyweb.com/c058023/hh/index.php?jvs=0&acc=1) | halley | – | – |
+| 058024 | Castelnuovo di Porto | [www.comune.castelnuovodiporto.rm.it](https://www.comune.castelnuovodiporto.rm.it/) | wordpress-agid | halley | planned |
+| 058025 | Castel San Pietro Romano | [www.comune.castelsanpietroromano.rm.it](https://www.comune.castelsanpietroromano.rm.it/) | halley | halley | planned |
+| 058026 | Cave | [www.comune.cave.rm.it](https://www.comune.cave.rm.it/it-it/home) | – | – | – |
+| 058027 | Cerreto Laziale | [www.comunecerretolaziale.rm.it](https://www.comunecerretolaziale.rm.it/hh/index.php) | – | halley | planned |
+| 058028 | Cervara di Roma | [comune.cervaradiroma.rm.it](https://comune.cervaradiroma.rm.it/) | halley | halley | planned |
+| 058029 | Cerveteri | [www.comune.cerveteri.rm.it](https://www.comune.cerveteri.rm.it/) | drupal | – | – |
+| 058030 | Ciciliano | [www.comune.ciciliano.rm.it](https://www.comune.ciciliano.rm.it/) | halley | halley | planned |
+| 058031 | Cineto Romano | [www.comune.cinetoromano.rm.it](https://www.comune.cinetoromano.rm.it/) | halley | halley | planned |
+| 058032 | Civitavecchia | [www.comune.civitavecchia.rm.it](https://www.comune.civitavecchia.rm.it/it) | municipium | isweb | none |
+| 058033 | Civitella San Paolo | [www.comune.civitellasanpaolo.rm.it](https://www.comune.civitellasanpaolo.rm.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 058034 | Colleferro | [www.comune.colleferro.rm.it](https://www.comune.colleferro.rm.it/) | drupal | soluzionipa-openweb | none |
+| 058035 | Colonna | [www.comune.colonna.roma.it](https://www.comune.colonna.roma.it/it) | municipium | maggioli-jcitygov | available |
+| 058036 | Fiano Romano | [www.comune.fianoromano.rm.it](https://www.comune.fianoromano.rm.it/) | opencity | – | – |
+| 058037 | Filacciano | [www.comunefilaccianorm.it](https://www.comunefilaccianorm.it/) | – | – | – |
+| 058038 | Formello | [www.comune.formello.rm.it](https://www.comune.formello.rm.it/) | drupal | apkappa-hypersic | available |
+| 058039 | Frascati | [www.comune.frascati.rm.it](https://www.comune.frascati.rm.it/) | halley | halley | planned |
+| 058040 | Gallicano nel Lazio | [www.gallicanonellazio.rm.gov.it](https://www.gallicanonellazio.rm.gov.it/) | – | – | – |
+| 058041 | Gavignano | [www.comune.gavignano.rm.it](https://www.comune.gavignano.rm.it/it) | municipium | halley | planned |
+| 058042 | Genazzano | [www.comune.genazzano.roma.it](https://www.comune.genazzano.roma.it/it) | municipium | gazzetta-amministrativa | none |
+| 058043 | Genzano di Roma | [www.comune.genzanodiroma.rm.it](https://www.comune.genzanodiroma.rm.it/) | drupal | maggioli-jcitygov | available |
+| 058044 | Gerano | [www.comune.gerano.rm.it](https://www.comune.gerano.rm.it/) | wordpress | halley | planned |
+| 058045 | Gorga | [www.comune.gorga.rm.it](https://www.comune.gorga.rm.it/) | halley | halley | planned |
+| 058046 | Grottaferrata | [comune.grottaferrata.roma.it](https://comune.grottaferrata.roma.it/) | – | – | – |
+| 058047 | Guidonia Montecelio | [www.comune.guidoniamontecelio.rm.it](https://www.comune.guidoniamontecelio.rm.it/) | drupal | halley | planned |
+| 058048 | Jenne | [comune.jenne.rm.it](https://comune.jenne.rm.it/) | – | – | – |
+| 058049 | Labico | [www.comune.labico.rm.it](https://www.comune.labico.rm.it/it) | municipium | maggioli-jcitygov | available |
+| 058050 | Lanuvio | [www.comune.lanuvio.rm.it](https://www.comune.lanuvio.rm.it/) | drupal | apkappa-hypersic | available |
+| 058051 | Licenza | [comune.licenza.rm.it](https://comune.licenza.rm.it/) | – | – | – |
+| 058052 | Magliano Romano | [www.comune.maglianoromano.roma.it](https://www.comune.maglianoromano.roma.it/) | halley | halley | planned |
+| 058053 | Mandela | [www.comune.mandela.roma.it](https://www.comune.mandela.roma.it/) | – | – | – |
+| 058054 | Manziana | [www.comune.manziana.rm.it](https://www.comune.manziana.rm.it/) | drupal | maggioli-jcitygov | available |
+| 058055 | Marano Equo | [www.comune.maranoequo.rm.it](https://www.comune.maranoequo.rm.it/) | halley | halley | planned |
+| 058056 | Marcellina | [www.comune.marcellina.rm.it](https://www.comune.marcellina.rm.it/) | halley | halley | planned |
+| 058057 | Marino | [www.comune.marino.rm.it](https://www.comune.marino.rm.it/) | halley | halley | planned |
+| 058058 | Mazzano Romano | [comune.mazzanoromano.rm.it](https://comune.mazzanoromano.rm.it/) | halley | halley | planned |
+| 058059 | Mentana | [www.comune.mentana.rm.it](https://www.comune.mentana.rm.it/) | drupal | maggioli-jcitygov | available |
+| 058060 | Monte Compatri | [www.comune.montecompatri.roma.it](https://www.comune.montecompatri.roma.it/) | halley | halley | planned |
+| 058061 | Monteflavio | [www.comune.monteflavio.rm.it](https://www.comune.monteflavio.rm.it/) | drupal | halley | planned |
+| 058062 | Montelanico | [www.comune.montelanico.roma.it](https://www.comune.montelanico.roma.it/) | wordpress | halley | planned |
+| 058063 | Montelibretti | [www.comune.montelibretti.roma.it](https://www.comune.montelibretti.roma.it/) | – | – | – |
+| 058064 | Monte Porzio Catone | [comune.monteporziocatone.rm.it](https://comune.monteporziocatone.rm.it/) | wordpress | – | – |
+| 058065 | Monterotondo | [www.comune.monterotondo.rm.it](https://www.comune.monterotondo.rm.it/) | – | apkappa-hypersic | available |
+| 058066 | Montorio Romano | [www.comunemontorioromano.it](https://www.comunemontorioromano.it/) | halley | halley | planned |
+| 058067 | Moricone | [www.comune.moricone.rm.it](https://www.comune.moricone.rm.it/) | – | comuneweb | none |
+| 058068 | Morlupo | [comune.morlupo.roma.it](https://comune.morlupo.roma.it/) | – | – | – |
+| 058069 | Nazzano | [comune.nazzano.rm.it](https://comune.nazzano.rm.it/) | wordpress-agid | apkappa-hypersic | available |
+| 058070 | Nemi | [comune.nemi.rm.it](https://comune.nemi.rm.it/) | – | halley | planned |
+| 058071 | Nerola | [comune.nerola.rm.it](https://comune.nerola.rm.it/) | – | – | – |
+| 058072 | Nettuno | [www.comune.nettuno.roma.it](https://www.comune.nettuno.roma.it/) | drupal | apkappa-hypersic | available |
+| 058073 | Olevano Romano | [www.comune.olevanoromano.rm.it](https://www.comune.olevanoromano.rm.it/) | halley | halley | planned |
+| 058074 | Palestrina | [www.comune.palestrina.rm.it](https://www.comune.palestrina.rm.it/it) | municipium | isweb | none |
+| 058075 | Palombara Sabina | [www.comune.palombarasabina.rm.it](https://www.comune.palombarasabina.rm.it/) | – | – | – |
+| 058076 | Percile | [www.comunepercile.it](https://www.comunepercile.it/) | – | – | – |
+| 058077 | Pisoniano | [www.pisoniano.rm.gov.it](https://www.pisoniano.rm.gov.it/) | – | – | – |
+| 058078 | Poli | [www.comune.poli.rm.it](https://www.comune.poli.rm.it/hh/index.php) | – | halley | planned |
+| 058079 | Pomezia | [www.comune.pomezia.rm.it](https://www.comune.pomezia.rm.it/it) | municipium | maggioli-jcitygov | available |
+| 058080 | Ponzano Romano | [www.comune.ponzanoromano.rm.it](https://www.comune.ponzanoromano.rm.it/) | wordpress-agid | apkappa-hypersic | available |
+| 058081 | Riano | [www.comune.riano.rm.it](https://www.comune.riano.rm.it/) | – | soluzionipa-openweb | none |
+| 058082 | Rignano Flaminio | [www.comune.rignanoflaminio.rm.it](https://www.comune.rignanoflaminio.rm.it/) | drupal | apkappa-hypersic | available |
+| 058083 | Riofreddo | [www.comune.riofreddo.rm.it](https://www.comune.riofreddo.rm.it/) | drupal | halley | planned |
+| 058084 | Rocca Canterano | [www.comune.roccacanterano.rm.it](https://www.comune.roccacanterano.rm.it/) | halley | halley | planned |
+| 058085 | Rocca di Cave | [www.comune.roccadicave.rm.it](https://www.comune.roccadicave.rm.it/) | – | – | – |
+| 058086 | Rocca di Papa | [www.comune.roccadipapa.rm.it](https://www.comune.roccadipapa.rm.it/) | drupal | isweb | none |
+| 058087 | Roccagiovine | [www.comunediroccagiovine.it](https://www.comunediroccagiovine.it/) | – | – | – |
+| 058088 | Rocca Priora | [www.comune.roccapriora.rm.it](https://www.comune.roccapriora.rm.it/) | drupal | halley | planned |
+| 058089 | Rocca Santo Stefano | [comune.roccasantostefano.rm.it](https://comune.roccasantostefano.rm.it/hh/index.php) | – | halley | planned |
+| 058090 | Roiate | [www.comune.roiate.rm.it](https://www.comune.roiate.rm.it/) | halley | halley | planned |
+| 058091 | Roma | [www.comune.roma.it](https://www.comune.roma.it/web/it/home.page) | – | – | – |
+| 058092 | Roviano | [www.comuneroviano.rm.it](https://www.comuneroviano.rm.it/) | drupal | halley | planned |
+| 058093 | Sacrofano | [www.comune.sacrofano.rm.it](https://www.comune.sacrofano.rm.it/) | – | – | – |
+| 058094 | Sambuci | [www.comune.sambuci.rm.it](https://www.comune.sambuci.rm.it/) | drupal | halley | planned |
+| 058095 | San Gregorio da Sassola | [www.comune.sangregoriodasassola.rm.it](https://www.comune.sangregoriodasassola.rm.it/) | – | – | – |
+| 058096 | San Polo Dei Cavalieri | [www.comune.sanpolodeicavalieri.rm.it](https://www.comune.sanpolodeicavalieri.rm.it/) | halley | halley | planned |
+| 058097 | Santa Marinella | [www.comune.santamarinella.rm.it](https://www.comune.santamarinella.rm.it/) | – | – | – |
+| 058098 | Sant'Angelo Romano | [www.comune.santangeloromano.rm.it](https://www.comune.santangeloromano.rm.it/hh/index.php) | – | halley | planned |
+| 058099 | Sant'Oreste | [www.santoreste.it](https://www.santoreste.it/) | – | – | – |
+| 058100 | San Vito Romano | [comune.sanvitoromano.rm.it](https://comune.sanvitoromano.rm.it/) | – | – | – |
+| 058101 | Saracinesco | [http](https://http//:www.comune.saracinesco.rm.it) | – | – | – |
+| 058102 | Segni | [www.comune.segni.rm.it](https://www.comune.segni.rm.it/) | halley | halley | planned |
+| 058103 | Subiaco | [comune.subiaco.rm.it](https://comune.subiaco.rm.it/) | – | italsoft-nuvolapa | none |
+| 058104 | Tivoli | [www.comune.tivoli.rm.it](https://www.comune.tivoli.rm.it/) | wordpress-agid | parsec326 | available |
+| 058105 | Tolfa | [www.comune.tolfa.rm.it](https://www.comune.tolfa.rm.it/) | wordpress-agid | parsec326 | available |
+| 058106 | Torrita Tiberina | [www.comune.torritatiberina.rm.it](https://www.comune.torritatiberina.rm.it/it) | municipium | apkappa-hypersic | available |
+| 058107 | Trevignano Romano | [www.comune.trevignanoromano.rm.it](https://www.comune.trevignanoromano.rm.it/) | drupal | halley | planned |
+| 058108 | Vallepietra | [www.comunevallepietra.it](https://www.comunevallepietra.it/hh/index.php) | – | halley | planned |
+| 058109 | Vallinfreda | [www.comune.vallinfreda.rm.it](https://www.comune.vallinfreda.rm.it/it) | municipium | apkappa-hypersic | available |
+| 058110 | Valmontone | [www.comune.valmontone.rm.it](https://www.comune.valmontone.rm.it/) | – | – | – |
+| 058111 | Velletri | [www.comune.velletri.rm.it](https://www.comune.velletri.rm.it/) | – | apkappa-hypersic | available |
+| 058112 | Vicovaro | [www.comunedivicovaro.it](https://www.comunedivicovaro.it/hh/index.php) | – | halley | planned |
+| 058113 | Vivaro Romano | [www.comunevivaroromano.it](https://www.comunevivaroromano.it/) | wordpress | halley | planned |
+| 058114 | Zagarolo | [comune.zagarolo.rm.it](https://comune.zagarolo.rm.it/) | – | – | – |
+| 058115 | Lariano | [www.comune.lariano.rm.it](https://www.comune.lariano.rm.it/) | halley | halley | planned |
+| 058116 | Ladispoli | [www.comunediladispoli.it](https://www.comunediladispoli.it/) | – | – | – |
+| 058117 | Ardea | [www.comune.ardea.rm.it](https://www.comune.ardea.rm.it/) | drupal | – | – |
+| 058118 | Ciampino | [www.comune.ciampino.roma.it](https://www.comune.ciampino.roma.it/it) | municipium | halley | planned |
+| 058119 | San Cesareo | [www.comune.sancesareo.rm.it](https://www.comune.sancesareo.rm.it/) | halley | halley | planned |
+| 058120 | Fiumicino | [www.comune.fiumicino.rm.it](https://www.comune.fiumicino.rm.it/it) | municipium | – | – |
+| 058122 | Fonte Nuova | [comune.fontenuova.rm.it](https://comune.fontenuova.rm.it/) | wordpress | italsoft-nuvolapa | none |
+| 059001 | Aprilia | [www.comune.aprilia.lt.it](https://www.comune.aprilia.lt.it/) | drupal | dg-egov | none |
+| 059002 | Bassiano | [www.comune.bassiano.lt.it](https://www.comune.bassiano.lt.it/) | – | – | – |
+| 059003 | Campodimele | [www.comune.campodimele.lt.it](https://www.comune.campodimele.lt.it/) | wordpress | halley | planned |
+| 059004 | Castelforte | [www.comune.castelforte.lt.it](https://www.comune.castelforte.lt.it/) | wordpress | – | – |
+| 059005 | Cisterna di Latina | [www.comune.cisterna.latina.it](https://www.comune.cisterna.latina.it/it) | municipium | halley | planned |
+| 059006 | Cori | [www.comune.cori.lt.it](https://www.comune.cori.lt.it/it-it/home) | – | – | – |
+| 059007 | Fondi | [www.comunedifondi.it](https://www.comunedifondi.it/) | – | – | – |
+| 059008 | Formia | [www.comune.formia.lt.it](https://www.comune.formia.lt.it/) | – | soluzionipa-openweb | none |
+| 059009 | Gaeta | [www.comune.gaeta.lt.it](https://www.comune.gaeta.lt.it/it) | municipium | italsoft-nuvolapa | none |
+| 059010 | Itri | [comune.itri.lt.it](https://comune.itri.lt.it/) | wordpress | italsoft-nuvolapa | none |
+| 059011 | Latina | [www.comune.latina.it](https://www.comune.latina.it/) | – | comuneweb | none |
+| 059012 | Lenola | [comune.lenola.lt.it](https://comune.lenola.lt.it/) | – | apkappa-hypersic | available |
+| 059013 | Maenza | [www.comune.maenza.latina.it](https://www.comune.maenza.latina.it/) | – | halley | planned |
+| 059014 | Minturno | [comune.minturno.lt.it](https://comune.minturno.lt.it/) | wordpress | maggioli-jcitygov | available |
+| 059015 | Monte San Biagio | [www.comunedimontesanbiagio.it](https://www.comunedimontesanbiagio.it/) | – | – | – |
+| 059016 | Norma | [comune.norma.lt.it](https://comune.norma.lt.it/) | – | halley | planned |
+| 059017 | Pontinia | [www.comune.pontinia.lt.it](https://www.comune.pontinia.lt.it/) | – | – | – |
+| 059018 | Ponza | [www.comune.ponza.lt.it](https://www.comune.ponza.lt.it/) | wordpress | – | – |
+| 059019 | Priverno | [www.comune.priverno.latina.it](https://www.comune.priverno.latina.it/) | – | halley | planned |
+| 059020 | Prossedi | [www.comune.prossedi.lt.it](https://www.comune.prossedi.lt.it/) | halley | halley | planned |
+| 059021 | Roccagorga | [www.comuneroccagorga.it](https://www.comuneroccagorga.it/) | – | – | – |
+| 059022 | Rocca Massima | [www.comune.roccamassima.latina.it](https://www.comune.roccamassima.latina.it/hh/index.php) | halley | halley | planned |
+| 059023 | Roccasecca Dei Volsci | [www.comune.roccaseccadeivolsci.lt.it](https://www.comune.roccaseccadeivolsci.lt.it/) | – | – | – |
+| 059024 | Sabaudia | [comune.sabaudia.lt.it](https://comune.sabaudia.lt.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 059025 | San Felice Circeo | [www.comune.sanfelicecirceo.lt.it](https://www.comune.sanfelicecirceo.lt.it/hh/index.php) | – | halley | planned |
+| 059026 | Santi Cosma e Damiano | [www.comune.santicosmaedamiano.lt.it](https://www.comune.santicosmaedamiano.lt.it/it-it/home) | – | – | – |
+| 059027 | Sermoneta | [www.comunedisermoneta.it](https://www.comunedisermoneta.it/hh/index.php) | – | halley | planned |
+| 059028 | Sezze | [www.comune.sezze.lt.it](https://www.comune.sezze.lt.it/) | – | comuneweb | none |
+| 059029 | Sonnino | [www.comune.sonnino.latina.it](https://www.comune.sonnino.latina.it/) | – | – | – |
+| 059030 | Sperlonga | [www.comune.sperlonga.lt.it](https://www.comune.sperlonga.lt.it/) | halley | halley | planned |
+| 059031 | Spigno Saturnia | [www.comune.spignosaturnia.lt.it](https://www.comune.spignosaturnia.lt.it/sito/) | – | – | – |
+| 059032 | Terracina | [comune.terracina.lt.it](https://comune.terracina.lt.it/) | – | – | – |
+| 059033 | Ventotene | [www.comune.ventotene.lt.it](https://www.comune.ventotene.lt.it/) | halley | halley | planned |
+| 060001 | Acquafondata | [comune.acquafondata.fr.it](https://comune.acquafondata.fr.it/) | wordpress | gazzetta-amministrativa | none |
+| 060002 | Acuto | [comune.acuto.fr.it](https://comune.acuto.fr.it/) | – | apkappa-hypersic | available |
+| 060003 | Alatri | [www.comune.alatri.fr.it](https://www.comune.alatri.fr.it/) | – | – | – |
+| 060004 | Alvito | [www.comune.alvito.fr.it](https://www.comune.alvito.fr.it/) | halley | halley | planned |
+| 060005 | Amaseno | [www.comune.amaseno.fr.it](https://www.comune.amaseno.fr.it/it) | municipium | apkappa-hypersic | available |
+| 060006 | Anagni | [comune.anagni.fr.it](https://comune.anagni.fr.it/) | wordpress | etrasparenza | none |
+| 060007 | Aquino | [comune.aquino.fr.it](https://comune.aquino.fr.it/) | wordpress | halley | planned |
+| 060008 | Arce | [www.comune.arce.fr.it](https://www.comune.arce.fr.it/) | wordpress-agid | halley | planned |
+| 060009 | Arnara | [comune.arnara.fr.it](https://comune.arnara.fr.it/) | – | halley | planned |
+| 060010 | Arpino | [www.comune.arpino.fr.it](https://www.comune.arpino.fr.it/it) | municipium | maggioli-jcitygov | available |
+| 060011 | Atina | [www.comune.atina.fr.it](https://www.comune.atina.fr.it/) | wordpress-agid | tinnvision-traspamm | none |
+| 060012 | Ausonia | [www.comune.ausonia.fr.it](https://www.comune.ausonia.fr.it/) | halley | halley | planned |
+| 060013 | Belmonte Castello | [comune.belmontecastello.fr.it](https://comune.belmontecastello.fr.it/) | wordpress | gazzetta-amministrativa | none |
+| 060014 | Boville Ernica | [comune.boville-ernica.fr.it](https://comune.boville-ernica.fr.it/) | halley | halley | planned |
+| 060015 | Broccostella | [comune.broccostella.fr.it](https://comune.broccostella.fr.it/) | wordpress | apkappa-hypersic | available |
+| 060016 | Campoli Appennino | [www.comune.campoliappennino.fr.it](https://www.comune.campoliappennino.fr.it/) | – | halley | planned |
+| 060017 | Casalattico | [www.comune.casalattico.fr.it](https://www.comune.casalattico.fr.it/) | – | halley | planned |
+| 060018 | Casalvieri | [www.comune.casalvieri.fr.it](https://www.comune.casalvieri.fr.it/) | wordpress | halley | planned |
+| 060019 | Cassino | [www.comune.cassino.fr.it](https://www.comune.cassino.fr.it/it-it/home) | – | – | – |
+| 060020 | Castelliri | [www.comune.castelliri.fr.it](https://www.comune.castelliri.fr.it/) | – | halley | planned |
+| 060021 | Castelnuovo Parano | [www.comune.castelnuovoparano.fr.it](https://www.comune.castelnuovoparano.fr.it/) | – | – | – |
+| 060022 | Castrocielo | [comune.castrocielo.fr.it](https://comune.castrocielo.fr.it/) | wordpress | wordpress-wpgov-trasparenza | none |
+| 060023 | Castro Dei Volsci | [www.comune.castrodeivolsci.fr.it](https://www.comune.castrodeivolsci.fr.it/hh/index.php) | – | halley | planned |
+| 060024 | Ceccano | [comune.ceccano.fr.it](https://comune.ceccano.fr.it/) | – | – | – |
+| 060025 | Ceprano | [comune.ceprano.fr.it](https://comune.ceprano.fr.it/) | – | halley | planned |
+| 060026 | Cervaro | [comune.cervaro.fr.it](https://comune.cervaro.fr.it/) | – | maggioli-jcitygov | available |
+| 060027 | Colfelice | [comune.colfelice.fr.it](https://comune.colfelice.fr.it/) | wordpress | – | – |
+| 060028 | Collepardo | [www.collepardo.it](https://www.collepardo.it/) | – | – | – |
+| 060029 | Colle San Magno | [www.comune.collesanmagno.fr.it](https://www.comune.collesanmagno.fr.it/) | – | – | – |
+| 060030 | Coreno Ausonio | [comune.corenoausonio.fr.it](https://comune.corenoausonio.fr.it/) | wordpress | halley | planned |
+| 060031 | Esperia | [comune.esperia.fr.it](https://comune.esperia.fr.it/) | wordpress | – | – |
+| 060032 | Falvaterra | [www.falvaterra.workmm.com](https://www.falvaterra.workmm.com/) | – | – | – |
+| 060033 | Ferentino | [www.comune.ferentino.fr.it](https://www.comune.ferentino.fr.it/it) | municipium | maggioli-jcitygov | available |
+| 060034 | Filettino | [www.comune.filettino.fr.it](https://www.comune.filettino.fr.it/) | – | – | – |
+| 060035 | Fiuggi | [comune.fiuggi.fr.it](https://comune.fiuggi.fr.it/) | – | comuneweb | none |
+| 060036 | Fontana Liri | [comune.fontanaliri.fr.it](https://comune.fontanaliri.fr.it/) | – | halley | planned |
+| 060037 | Fontechiari | [www.comune.fontechiari.fr.it](https://www.comune.fontechiari.fr.it/hh/index.php) | – | halley | planned |
+| 060038 | Frosinone | [comune.frosinone.it](https://comune.frosinone.it/) | wordpress | soluzionipa-openweb | none |
+| 060039 | Fumone | [www.comune.fumone.fr.it](https://www.comune.fumone.fr.it/) | – | apkappa-hypersic | available |
+| 060040 | Gallinaro | [www.comune.gallinaro.fr.it](https://www.comune.gallinaro.fr.it/) | halley | halley | planned |
+| 060041 | Giuliano di Roma | [comune.giulianodiroma.fr.it](https://comune.giulianodiroma.fr.it/) | wordpress | halley | planned |
+| 060042 | Guarcino | [www.comune.guarcino.fr.it](https://www.comune.guarcino.fr.it/it) | municipium | – | – |
+| 060043 | Isola del Liri | [www.comune.isoladelliri.fr.it](https://www.comune.isoladelliri.fr.it/) | wordpress-agid | comuneweb | none |
+| 060044 | Monte San Giovanni Campano | [www.comune.montesangiovannicampano.fr.it](https://www.comune.montesangiovannicampano.fr.it/) | – | comuneweb | none |
+| 060045 | Morolo | [comune.morolo.fr.it](https://comune.morolo.fr.it/) | – | halley | planned |
+| 060046 | Paliano | [www.comune.paliano.fr.it](https://www.comune.paliano.fr.it/) | – | – | – |
+| 060047 | Pastena | [comune.pastena.fr.it](https://comune.pastena.fr.it/) | wordpress | halley | planned |
+| 060048 | Patrica | [www.comune.patrica.fr.it](https://www.comune.patrica.fr.it/) | – | – | – |
+| 060049 | Pescosolido | [halleyweb.com](https://halleyweb.com/c060049/hh/index.php) | halley | halley | planned |
+| 060050 | Picinisco | [www.comune.picinisco.fr.it](https://www.comune.picinisco.fr.it/) | wordpress-agid | – | – |
+| 060051 | Pico | [comune.pico.fr.it](https://comune.pico.fr.it/) | – | apkappa-hypersic | available |
+| 060052 | Piedimonte San Germano | [www.comune.piedimontesangermano.fr.it](https://www.comune.piedimontesangermano.fr.it/it) | municipium | apkappa-hypersic | available |
+| 060053 | Piglio | [www.comune.piglio.fr.it](https://www.comune.piglio.fr.it/) | wordpress | – | – |
+| 060054 | Pignataro Interamna | [comune.pignatarointeramna.fr.it](https://comune.pignatarointeramna.fr.it/) | – | – | – |
+| 060055 | Pofi | [comune.pofi.fr.it](https://comune.pofi.fr.it/) | – | halley | planned |
+| 060056 | Pontecorvo | [comune.pontecorvo.fr.it](https://comune.pontecorvo.fr.it/) | wordpress | halley | planned |
+| 060057 | Posta Fibreno | [www.comune.postafibreno.fr.it](https://www.comune.postafibreno.fr.it/) | – | – | – |
+| 060058 | Ripi | [www.comune.ripi.fr.it](https://www.comune.ripi.fr.it/) | – | – | – |
+| 060059 | Rocca D'Arce | [www.halleyweb.com](https://www.halleyweb.com/hh/?multiente=c060059) | halley | halley | planned |
+| 060060 | Roccasecca | [comune.roccasecca.fr.it](https://comune.roccasecca.fr.it/) | wordpress | halley | planned |
+| 060061 | San Biagio Saracinisco | [comune.sanbiagiosaracinisco.fr.it](https://comune.sanbiagiosaracinisco.fr.it/) | wordpress-agid | – | – |
+| 060062 | San Donato Val di Comino | [www.comune.sandonatovaldicomino.fr.it](https://www.comune.sandonatovaldicomino.fr.it/it) | municipium | apkappa-hypersic | available |
+| 060063 | San Giorgio a Liri | [comune.sangiorgioaliri.fr.it](https://comune.sangiorgioaliri.fr.it/) | wordpress | halley | planned |
+| 060064 | San Giovanni Incarico | [comunesangiovanniincarico.fr.it](https://comunesangiovanniincarico.fr.it/) | wordpress | halley | planned |
+| 060065 | Sant'Ambrogio sul Garigliano | [www.comune.santambrogiosulgarigliano.fr.it](https://www.comune.santambrogiosulgarigliano.fr.it/it) | municipium | apkappa-hypersic | available |
+| 060066 | Sant'Andrea del Garigliano | [www.comune.santandreadelgarigliano.fr.it](https://www.comune.santandreadelgarigliano.fr.it/) | opencity | halley | planned |
+| 060067 | Sant'Apollinare | [www.comune.santapollinare.fr.it](https://www.comune.santapollinare.fr.it/) | halley | halley | planned |
+| 060068 | Sant'Elia Fiumerapido | [www.comune.santeliafiumerapido.fr.it](https://www.comune.santeliafiumerapido.fr.it/it) | municipium | apkappa-hypersic | available |
+| 060069 | Santopadre | [comune.santopadre.fr.it](https://comune.santopadre.fr.it/) | – | halley | planned |
+| 060070 | San Vittore del Lazio | [comune.sanvittoredellazio.fr.it](https://comune.sanvittoredellazio.fr.it/) | wordpress | apkappa-hypersic | available |
+| 060071 | Serrone | [www.comune.serrone.fr.it](https://www.comune.serrone.fr.it/) | – | – | – |
+| 060072 | Settefrati | [www.comune.settefrati.fr.it](https://www.comune.settefrati.fr.it/it) | municipium | apkappa-hypersic | available |
+| 060073 | Sgurgola | [www.comune.sgurgola.fr.it](https://www.comune.sgurgola.fr.it/it) | municipium | halley | planned |
+| 060074 | Sora | [comune.sora.fr.it](https://comune.sora.fr.it/) | – | apkappa-hypersic | available |
+| 060075 | Strangolagalli | [www.comune.strangolagalli.fr.it](https://www.comune.strangolagalli.fr.it/it) | municipium | maggioli-jcitygov | available |
+| 060076 | Supino | [www.comunesupino.it](https://www.comunesupino.it/) | – | – | – |
+| 060077 | Terelle | [comune.terelle.fr.it](https://comune.terelle.fr.it/) | wordpress | – | – |
+| 060078 | Torre Cajetani | [www.comune.torrecajetani.fr.it](https://www.comune.torrecajetani.fr.it/it) | municipium | gazzetta-amministrativa | none |
+| 060079 | Torrice | [www.comune.torrice.fr.it](https://www.comune.torrice.fr.it/) | – | halley | planned |
+| 060080 | Trevi nel Lazio | – | – | – | – |
+| 060081 | Trivigliano | [www.comune.trivigliano.fr.it](https://www.comune.trivigliano.fr.it/it) | municipium | apkappa-hypersic | available |
+| 060082 | Vallecorsa | [www.comune.vallecorsa.fr.it](https://www.comune.vallecorsa.fr.it/) | wordpress-agid | halley | planned |
+| 060083 | Vallemaio | [www.comune.vallemaio.fr.it](https://www.comune.vallemaio.fr.it/) | halley | halley | planned |
+| 060084 | Vallerotonda | [www.comune.vallerotonda.fr.it](https://www.comune.vallerotonda.fr.it/) | – | – | – |
+| 060085 | Veroli | [www.comune.veroli.fr.it](https://www.comune.veroli.fr.it/) | – | comuneweb | none |
+| 060086 | Vicalvi | [www.comune.vicalvi.fr.it](https://www.comune.vicalvi.fr.it/) | – | apkappa-hypersic | available |
+| 060087 | Vico nel Lazio | [www.comune.viconellazio.fr.it](https://www.comune.viconellazio.fr.it/) | – | – | – |
+| 060088 | Villa Latina | [www.comune.villalatina.fr.it](https://www.comune.villalatina.fr.it/) | wordpress | – | – |
+| 060089 | Villa Santa Lucia | [www.comune.villasantalucia.fr.it](https://www.comune.villasantalucia.fr.it/it) | municipium | apkappa-hypersic | available |
+| 060090 | Villa Santo Stefano | [www.comune.villasantostefano.fr.it](https://www.comune.villasantostefano.fr.it/it) | municipium | halley | planned |
+| 060091 | Viticuso | [comune.viticuso.fr.it](https://comune.viticuso.fr.it/) | wordpress | gazzetta-amministrativa | none |
 | 061001 | Ailano | [www.comune.ailano.ce.it](https://www.comune.ailano.ce.it/) | halley | halley | planned |
 | 061002 | Alife | [www.comune.alife.ce.it](https://www.comune.alife.ce.it/) | – | – | – |
 | 061003 | Alvignano | [www.comune.alvignano.ce.it](https://www.comune.alvignano.ce.it/) | wordpress-agid | halley | planned |
@@ -1617,6 +2544,311 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 065156 | Vibonati | [www.comune.vibonati.sa.it](https://www.comune.vibonati.sa.it/) | – | halley | planned |
 | 065157 | Vietri Sul Mare | [www.comune.vietri-sul-mare.sa.it](https://www.comune.vietri-sul-mare.sa.it/sito/) | – | – | – |
 | 065158 | Bellizzi | [www.comune.bellizzi.sa.it](https://www.comune.bellizzi.sa.it/) | drupal | maggioli-jcitygov | available |
+| 066001 | Acciano | [www.comune.acciano.aq.it](https://www.comune.acciano.aq.it/) | wordpress-agid | halley | planned |
+| 066002 | Aielli | [comunediaielli.it](https://comunediaielli.it/) | wordpress | halley | planned |
+| 066003 | Alfedena | [www.comune.alfedena.aq.it](https://www.comune.alfedena.aq.it/it) | municipium | – | – |
+| 066004 | Anversa Degli Abruzzi | [www.comune.anversadegliabruzzi.aq.it](https://www.comune.anversadegliabruzzi.aq.it/) | wordpress-agid | halley | planned |
+| 066005 | Ateleta | [www.comune.ateleta.aq.it](https://www.comune.ateleta.aq.it/) | halley | halley | planned |
+| 066006 | Avezzano | [comune.avezzano.aq.it](https://comune.avezzano.aq.it/) | wordpress-agid | isweb | none |
+| 066007 | Balsorano | [www.comune.balsorano.aq.it](https://www.comune.balsorano.aq.it/) | – | halley | planned |
+| 066008 | Barete | [www.comune.barete.aq.it](https://www.comune.barete.aq.it/) | wordpress-agid | tinnvision-traspamm | none |
+| 066009 | Barisciano | [www.comune.barisciano.aq.it](https://www.comune.barisciano.aq.it/) | halley | halley | planned |
+| 066010 | Barrea | [www.comune.barrea.aq.it](https://www.comune.barrea.aq.it/) | – | – | – |
+| 066011 | Bisegna | [www.comune.bisegna.aq.it](https://www.comune.bisegna.aq.it/) | wordpress-agid | halley | planned |
+| 066012 | Bugnara | [comune.bugnara.aq.it](https://comune.bugnara.aq.it/) | – | halley | planned |
+| 066013 | Cagnano Amiterno | [comune.cagnanoamiterno.aq.it](https://comune.cagnanoamiterno.aq.it/) | – | tinnvision-traspamm | none |
+| 066014 | Calascio | [www.comune.calascio.aq.it](https://www.comune.calascio.aq.it/hh/index.php) | – | halley | planned |
+| 066015 | Campo di Giove | [comune.campodigiove.aq.it](https://comune.campodigiove.aq.it/it) | municipium | halley | planned |
+| 066016 | Campotosto | [www.comune.campotosto.aq.it](https://www.comune.campotosto.aq.it/) | wordpress | halley | planned |
+| 066017 | Canistro | [www.comunecanistro.it](https://www.comunecanistro.it/) | – | – | – |
+| 066018 | Cansano | [comune.cansano.aq.it](https://comune.cansano.aq.it/) | – | halley | planned |
+| 066019 | Capestrano | [comune.capestrano.aq.it](https://comune.capestrano.aq.it/) | – | halley | planned |
+| 066020 | Capistrello | [www.comune.capistrello.aq.it](https://www.comune.capistrello.aq.it/) | wordpress | tinnvision-traspamm | none |
+| 066021 | Capitignano | [www.comune.capitignano.aq.it](https://www.comune.capitignano.aq.it/) | – | – | – |
+| 066022 | Caporciano | [www.comunecaporciano.aq.it](https://www.comunecaporciano.aq.it/) | halley | halley | planned |
+| 066023 | Cappadocia | [www.comune.cappadocia.aq.it](https://www.comune.cappadocia.aq.it/) | – | – | – |
+| 066024 | Carapelle Calvisio | [www.comune.carapellecalvisio.aq.it](https://www.comune.carapellecalvisio.aq.it/) | wordpress-agid | halley | planned |
+| 066025 | Carsoli | [www.comune.carsoli.aq.it](https://www.comune.carsoli.aq.it/) | – | halley | planned |
+| 066026 | Castel del Monte | [www.comune.casteldelmonte.aq.it](https://www.comune.casteldelmonte.aq.it/) | halley | halley | planned |
+| 066027 | Castel di Ieri | [comune.casteldiieri.aq.it](https://comune.casteldiieri.aq.it/) | wordpress | halley | planned |
+| 066028 | Castel di Sangro | [www.comune.casteldisangro.aq.it](https://www.comune.casteldisangro.aq.it/) | wordpress-agid | dg-egov | none |
+| 066029 | Castellafiume | [www.comune.castellafiume.aq.it](https://www.comune.castellafiume.aq.it/) | wordpress | halley | planned |
+| 066030 | Castelvecchio Calvisio | [www.comune.castelvecchiocalvisio.aq.it](https://www.comune.castelvecchiocalvisio.aq.it/) | wordpress-agid | halley | planned |
+| 066031 | Castelvecchio Subequo | [www.castelvecchio-subequo.it](https://www.castelvecchio-subequo.it/) | – | – | – |
+| 066032 | Celano | [www.comune.celano.aq.it](https://www.comune.celano.aq.it/) | wordpress-agid | dg-egov | none |
+| 066033 | Cerchio | [www.comunedicerchio.it](https://www.comunedicerchio.it/) | – | – | – |
+| 066034 | Civita D'Antino | [www.comune.civitadantino.aq.it](https://www.comune.civitadantino.aq.it/) | wordpress | tinnvision-traspamm | none |
+| 066035 | Civitella Alfedena | [comune.civitellaalfedena.aq.it](https://comune.civitellaalfedena.aq.it/) | – | – | – |
+| 066036 | Civitella Roveto | [www.comune.civitella-roveto.aq.it](https://www.comune.civitella-roveto.aq.it/) | – | halley | planned |
+| 066037 | Cocullo | [comune.cocullo.aq.it](https://comune.cocullo.aq.it/) | wordpress | halley | planned |
+| 066038 | Collarmele | [comune.collarmele.aq.it](https://comune.collarmele.aq.it/) | – | halley | planned |
+| 066039 | Collelongo | [www.comune.collelongo.aq.it](https://www.comune.collelongo.aq.it/) | – | halley | planned |
+| 066040 | Collepietro | [comune.collepietro.aq.it](https://comune.collepietro.aq.it/) | wordpress | – | – |
+| 066041 | Corfinio | [comune.corfinio.aq.it](https://comune.corfinio.aq.it/) | – | halley | planned |
+| 066042 | Fagnano Alto | [www.comunefagnanoalto.it](https://www.comunefagnanoalto.it/hh/index.php) | – | halley | planned |
+| 066043 | Fontecchio | [comune.fontecchio.aq.it](https://comune.fontecchio.aq.it/) | wordpress | halley | planned |
+| 066044 | Fossa | [www.comunedifossa.it](https://www.comunedifossa.it/) | – | – | – |
+| 066045 | Gagliano Aterno | [comune.gaglianoaterno.aq.it](https://comune.gaglianoaterno.aq.it/) | wordpress | halley | planned |
+| 066046 | Gioia Dei Marsi | [comune.gioiadeimarsi.aq.it](https://comune.gioiadeimarsi.aq.it/) | wordpress-agid | halley | planned |
+| 066047 | Goriano Sicoli | [comune.gorianosicoli.aq.it](https://comune.gorianosicoli.aq.it/) | wordpress | halley | planned |
+| 066048 | Introdacqua | [comune.introdacqua.aq.it](https://comune.introdacqua.aq.it/) | wordpress | halley | planned |
+| 066049 | L'Aquila | [www.comune.laquila.it](https://www.comune.laquila.it/) | – | – | – |
+| 066050 | Lecce nei Marsi | [comune.lecceneimarsi.aq.it](https://comune.lecceneimarsi.aq.it/) | wordpress-agid | halley | planned |
+| 066051 | Luco Dei Marsi | [www.comune.lucodeimarsi.aq.it](https://www.comune.lucodeimarsi.aq.it/) | – | tinnvision-traspamm | none |
+| 066052 | Lucoli | [comune.lucoli.aq.it](https://comune.lucoli.aq.it/) | wordpress | halley | planned |
+| 066053 | Magliano De' Marsi | [comune.maglianodemarsi.aq.it](https://comune.maglianodemarsi.aq.it/) | – | halley | planned |
+| 066054 | Massa d'Albe | [www.comune.massadalbe.aq.it](https://www.comune.massadalbe.aq.it/) | – | tinnvision-traspamm | none |
+| 066055 | Molina Aterno | [comune.molinaaterno.aq.it](https://comune.molinaaterno.aq.it/) | – | – | – |
+| 066056 | Montereale | [www.comune.montereale.it](https://www.comune.montereale.it/) | halley | halley | planned |
+| 066057 | Morino | [www.comune.morino.aq.it](https://www.comune.morino.aq.it/) | wordpress | tinnvision-traspamm | none |
+| 066058 | Navelli | [comune.navelli.aq.it](https://comune.navelli.aq.it/) | – | – | – |
+| 066059 | Ocre | [comune.ocre.aq.it](https://comune.ocre.aq.it/) | – | tinnvision-traspamm | none |
+| 066060 | Ofena | [www.comune.ofena.aq.it](https://www.comune.ofena.aq.it/) | halley | halley | planned |
+| 066061 | Opi | [www.comune.opi.aq.it](https://www.comune.opi.aq.it/) | halley | halley | planned |
+| 066062 | Oricola | [www.comune.oricola.aq.it](https://www.comune.oricola.aq.it/hh/index.php) | – | halley | planned |
+| 066063 | Ortona Dei Marsi | [www.comune.ortona.aq.it](https://www.comune.ortona.aq.it/) | wordpress-agid | halley | planned |
+| 066064 | Ortucchio | [comune.ortucchio.aq.it](https://comune.ortucchio.aq.it/) | wordpress-agid | halley | planned |
+| 066065 | Ovindoli | [www.comune.ovindoli.aq.it](https://www.comune.ovindoli.aq.it/) | wordpress-agid | halley | planned |
+| 066066 | Pacentro | [www.comune.pacentro.aq.it](https://www.comune.pacentro.aq.it/) | halley | halley | planned |
+| 066067 | Pereto | [comune.pereto.aq.it](https://comune.pereto.aq.it/) | – | tinnvision-traspamm | none |
+| 066068 | Pescasseroli | [www.comune.pescasseroli.aq.it](https://www.comune.pescasseroli.aq.it/it) | municipium | – | – |
+| 066069 | Pescina | [comune.pescina.aq.it](https://comune.pescina.aq.it/) | – | halley | planned |
+| 066070 | Pescocostanzo | [comune.pescocostanzo.aq.it](https://comune.pescocostanzo.aq.it/) | halley | halley | planned |
+| 066071 | Pettorano sul Gizio | [comune.pettorano.aq.it](https://comune.pettorano.aq.it/) | – | halley | planned |
+| 066072 | Pizzoli | [www.comune.pizzoli.aq.it](https://www.comune.pizzoli.aq.it/) | halley | halley | planned |
+| 066073 | Poggio Picenze | [comune.poggiopicenze.aq.it](https://comune.poggiopicenze.aq.it/) | – | halley | planned |
+| 066074 | Prata D'Ansidonia | [www.comune.pratadansidonia.aq.it](https://www.comune.pratadansidonia.aq.it/) | halley | halley | planned |
+| 066075 | Pratola Peligna | [www.comune.pratolapeligna.aq.it](https://www.comune.pratolapeligna.aq.it/) | halley | halley | planned |
+| 066076 | Prezza | [comune.prezza.aq.it](https://comune.prezza.aq.it/) | – | halley | planned |
+| 066077 | Raiano | [comune.raiano.aq.it](https://comune.raiano.aq.it/) | – | halley | planned |
+| 066078 | Rivisondoli | [comune.rivisondoli.aq.it](https://comune.rivisondoli.aq.it/) | wordpress | halley | planned |
+| 066079 | Roccacasale | [comune.roccacasale.aq.it](https://comune.roccacasale.aq.it/) | – | halley | planned |
+| 066080 | Rocca di Botte | [www.comune.roccadibotte.aq.it](https://www.comune.roccadibotte.aq.it/) | halley | halley | planned |
+| 066081 | Rocca di Cambio | [comune.roccadicambio.aq.it](https://comune.roccadicambio.aq.it/) | – | halley | planned |
+| 066082 | Rocca di Mezzo | [comune.roccadimezzo.aq.it](https://comune.roccadimezzo.aq.it/) | wordpress | halley | planned |
+| 066083 | Rocca Pia | [www.comune.roccapia.aq.it](https://www.comune.roccapia.aq.it/) | halley | halley | planned |
+| 066084 | Roccaraso | [comune.roccaraso.aq.it](https://comune.roccaraso.aq.it/) | halley | halley | planned |
+| 066085 | San Benedetto Dei Marsi | [www.comune.sanbenedettodeimarsi.aq.it](https://www.comune.sanbenedettodeimarsi.aq.it/) | wordpress-agid | halley | planned |
+| 066086 | San Benedetto in Perillis | [comune.sanbenedettoinperillis.aq.it](https://comune.sanbenedettoinperillis.aq.it/) | wordpress | halley | planned |
+| 066087 | San Demetrio Ne' Vestini | [www.comune.sandemetrionevestini.aq.it](https://www.comune.sandemetrionevestini.aq.it/) | wordpress-agid | tinnvision-traspamm | none |
+| 066088 | San Pio Delle Camere | [comune.sanpiodellecamere.aq.it](https://comune.sanpiodellecamere.aq.it/) | wordpress | halley | planned |
+| 066089 | Sante Marie | [www.comune.santemarie.aq.it](https://www.comune.santemarie.aq.it/) | – | etrasparenza | none |
+| 066090 | Sant' Eusanio Forconese | [comune.santeusanio.aq.it](https://comune.santeusanio.aq.it/) | wordpress | tinnvision-traspamm | none |
+| 066091 | Santo Stefano di Sessanio | [www.comunesantostefanodisessanio.aq.it](https://www.comunesantostefanodisessanio.aq.it/) | halley | halley | planned |
+| 066092 | San Vincenzo Valle Roveto | [www.comune.sanvincenzovalleroveto.aq.it](https://www.comune.sanvincenzovalleroveto.aq.it/) | – | tinnvision-traspamm | none |
+| 066093 | Scanno | [www.comune.scanno.aq.it](https://www.comune.scanno.aq.it/) | halley | halley | planned |
+| 066094 | Scontrone | [www.comune.scontrone.aq.it](https://www.comune.scontrone.aq.it/) | wordpress | pa33 | none |
+| 066095 | Scoppito | [www.comune.scoppito.aq.it](https://www.comune.scoppito.aq.it/) | – | etrasparenza | none |
+| 066096 | Scurcola Marsicana | [comune.scurcolamarsicana.aq.it](https://comune.scurcolamarsicana.aq.it/) | – | – | – |
+| 066097 | Secinaro | [www.secinaro.comnet-ra.it](https://www.secinaro.comnet-ra.it/) | – | – | – |
+| 066098 | Sulmona | [comune.sulmona.aq.it](https://comune.sulmona.aq.it/) | – | halley | planned |
+| 066099 | Tagliacozzo | [www.comune.tagliacozzo.aq.it](https://www.comune.tagliacozzo.aq.it/) | – | tinnvision-traspamm | none |
+| 066100 | Tione Degli Abruzzi | [comune.tionedegliabruzzi.aq.it](https://comune.tionedegliabruzzi.aq.it/) | wordpress | halley | planned |
+| 066101 | Tornimparte | [www.comune.tornimparte.aq.it](https://www.comune.tornimparte.aq.it/it) | municipium | tinnvision-traspamm | none |
+| 066102 | Trasacco | [comune.trasacco.aq.it](https://comune.trasacco.aq.it/) | wordpress-agid | halley | planned |
+| 066103 | Villalago | [comune.villalago.aq.it](https://comune.villalago.aq.it/) | wordpress | halley | planned |
+| 066104 | Villa Santa Lucia Degli Abruzzi | [www.comunevillasantaluciadegliabruzzi.aq.it](https://www.comunevillasantaluciadegliabruzzi.aq.it/) | – | – | – |
+| 066105 | Villa Sant'Angelo | [comune.villasantangelo.aq.it](https://comune.villasantangelo.aq.it/) | – | tinnvision-traspamm | none |
+| 066106 | Villavallelonga | [comune.villavallelonga.aq.it](https://comune.villavallelonga.aq.it/) | – | halley | planned |
+| 066107 | Villetta Barrea | [comune.villettabarrea.aq.it](https://comune.villettabarrea.aq.it/it) | municipium | apkappa-hypersic | available |
+| 066108 | Vittorito | [www.comune.vittorito.aq.it](https://www.comune.vittorito.aq.it/hh/index.php) | – | halley | planned |
+| 067001 | Alba Adriatica | [www.comune.alba-adriatica.te.it](https://www.comune.alba-adriatica.te.it/) | opencity | – | – |
+| 067002 | Ancarano | [www.comune.ancarano.te.it](https://www.comune.ancarano.te.it/) | halley | halley | planned |
+| 067003 | Arsita | [www.comune.arsita.te.it](https://www.comune.arsita.te.it/) | halley | halley | planned |
+| 067004 | Atri | [www.comune.atri.te.it](https://www.comune.atri.te.it/it) | municipium | soluzionipa-openweb | none |
+| 067005 | Basciano | [www.comune.basciano.te.it](https://www.comune.basciano.te.it/) | – | – | – |
+| 067006 | Bellante | [www.comune.bellante.te.it](https://www.comune.bellante.te.it/) | – | – | – |
+| 067007 | Bisenti | [www.comune.bisenti.te.it](https://www.comune.bisenti.te.it/) | halley | halley | planned |
+| 067008 | Campli | [comune.campli.te.it](https://comune.campli.te.it/) | wordpress-agid | tinnvision-traspamm | none |
+| 067009 | Canzano | [www.comune.canzano.te.it](https://www.comune.canzano.te.it/hh/index.php) | – | halley | planned |
+| 067010 | Castel Castagna | [www.comune.castelcastagna.te.it](https://www.comune.castelcastagna.te.it/) | – | – | – |
+| 067011 | Castellalto | [www.comune.castellalto.te.it](https://www.comune.castellalto.te.it/it) | municipium | maggioli-jcitygov | available |
+| 067012 | Castelli | [www.comune.castelli.te.it](https://www.comune.castelli.te.it/) | halley | halley | planned |
+| 067013 | Castiglione Messer Raimondo | [www.comune.castiglione.te.it](https://www.comune.castiglione.te.it/) | – | – | – |
+| 067014 | Castilenti | [www.comune.castilenti.te.it](https://www.comune.castilenti.te.it/) | – | – | – |
+| 067015 | Cellino Attanasio | [www.comune.cellinoattanasio.te.it](https://www.comune.cellinoattanasio.te.it/) | halley | halley | planned |
+| 067016 | Cermignano | [www.comune.cermignano.te.it](https://www.comune.cermignano.te.it/) | halley | halley | planned |
+| 067017 | Civitella Del Tronto | [www.comune.civitelladeltronto.te.it](https://www.comune.civitelladeltronto.te.it/) | – | – | – |
+| 067018 | Colledara | [www.comune.colledara.te.it](https://www.comune.colledara.te.it/) | halley | halley | planned |
+| 067019 | Colonnella | [www.comune.colonnella.te.it](https://www.comune.colonnella.te.it/) | – | halley | planned |
+| 067020 | Controguerra | [www.comune.controguerra.te.it](https://www.comune.controguerra.te.it/) | – | – | – |
+| 067021 | Corropoli | [www.comune.corropoli.te.it](https://www.comune.corropoli.te.it/it) | municipium | maggioli-jcitygov | available |
+| 067022 | Cortino | [www.comune.cortino.te.it](https://www.comune.cortino.te.it/) | halley | halley | planned |
+| 067023 | Crognaleto | [www.comune.crognaleto.te.it](https://www.comune.crognaleto.te.it/) | wordpress | pa33 | none |
+| 067024 | Fano Adriano | [www.comune.fanoadriano.te.it](https://www.comune.fanoadriano.te.it/) | halley | halley | planned |
+| 067025 | Giulianova | [www.comune.giulianova.te.it](https://www.comune.giulianova.te.it/) | – | comuneweb | none |
+| 067026 | Isola del Gran Sasso | [comune.isola.te.it](https://comune.isola.te.it/) | – | – | – |
+| 067027 | Montefino | [www.comune.montefino.te.it](https://www.comune.montefino.te.it/) | halley | halley | planned |
+| 067028 | Montorio Al Vomano | [www.comune.montorio.te.it](https://www.comune.montorio.te.it/it) | municipium | tinnvision-traspamm | none |
+| 067029 | Morro D'Oro | [www.comune.morrodoro.te.it](https://www.comune.morrodoro.te.it/it) | municipium | tinnvision-traspamm | none |
+| 067030 | Mosciano Sant'Angelo | [www.comune.mosciano.te.it](https://www.comune.mosciano.te.it/) | wordpress | – | – |
+| 067031 | Nereto | [www.comune.nereto.te.it](https://www.comune.nereto.te.it/it) | municipium | halley | planned |
+| 067032 | Notaresco | [www.comune.notaresco.te.it](https://www.comune.notaresco.te.it/) | – | – | – |
+| 067033 | Penna Sant'Andrea | [www.comune.pennasantandrea.te.it](https://www.comune.pennasantandrea.te.it/) | halley | halley | planned |
+| 067034 | Pietracamela | [www.comune.pietracamela.te.it](https://www.comune.pietracamela.te.it/) | – | halley | planned |
+| 067035 | Pineto | [www.comune.pineto.te.it](https://www.comune.pineto.te.it/) | opencity | halley | planned |
+| 067036 | Rocca Santa Maria | [www.comune.roccasantamaria.te.it](https://www.comune.roccasantamaria.te.it/) | – | – | – |
+| 067037 | Roseto Degli Abruzzi | [www.comune.roseto.te.it](https://www.comune.roseto.te.it/) | – | – | – |
+| 067038 | Sant' Egidio alla Vibrata | [www.comune.santegidioallavibrata.te.it](https://www.comune.santegidioallavibrata.te.it/) | – | – | – |
+| 067039 | Sant'Omero | [comune.santomero.te.it](https://comune.santomero.te.it/) | wordpress | halley | planned |
+| 067040 | Silvi | [www.comune.silvi.te.it](https://www.comune.silvi.te.it/it) | municipium | maggioli-jcitygov | available |
+| 067041 | Teramo | [www.comune.teramo.it](https://www.comune.teramo.it/it) | municipium | tinnvision-traspamm | none |
+| 067042 | Torano Nuovo | [www.comune.toranonuovo.te.it](https://www.comune.toranonuovo.te.it/) | – | – | – |
+| 067043 | Torricella Sicura | [www.comune.torricellasicura.te.it](https://www.comune.torricellasicura.te.it/) | halley | halley | planned |
+| 067044 | Tortoreto | [www.comune.tortoreto.te.it](https://www.comune.tortoreto.te.it/) | – | – | – |
+| 067045 | Tossicia | [www.comune.tossicia.te.it](https://www.comune.tossicia.te.it/) | – | – | – |
+| 067046 | Valle Castellana | [www.comune.vallecastellana.te.it](https://www.comune.vallecastellana.te.it/) | – | – | – |
+| 067047 | Martinsicuro | [www.comune.martinsicuro.te.it](https://www.comune.martinsicuro.te.it/hh/index.php) | – | pa33 | none |
+| 068001 | Abbateggio | [www.comune.abbateggio.pe.it](https://www.comune.abbateggio.pe.it/it) | municipium | tinnvision-traspamm | none |
+| 068002 | Alanno | [www.comune.alanno.pe.it](https://www.comune.alanno.pe.it/it) | municipium | tinnvision-traspamm | none |
+| 068003 | Bolognano | [www.comune.bolognano.pe.it](https://www.comune.bolognano.pe.it/) | halley | halley | planned |
+| 068004 | Brittoli | [www.comune.brittoli.pe.it](https://www.comune.brittoli.pe.it/it) | municipium | halley | planned |
+| 068005 | Bussi sul Tirino | [www.comune.bussisultirino.pe.it](https://www.comune.bussisultirino.pe.it/it) | municipium | tinnvision-traspamm | none |
+| 068006 | Cappelle sul Tavo | [www.comune.cappellesultavo.pe.it](https://www.comune.cappellesultavo.pe.it/it) | municipium | tinnvision-traspamm | none |
+| 068007 | Caramanico Terme | [www.comune.caramanicoterme.pe.it](https://www.comune.caramanicoterme.pe.it/it) | municipium | tinnvision-traspamm | none |
+| 068008 | Carpineto della Nora | [www.comune.carpinetodellanora.pe.it](https://www.comune.carpinetodellanora.pe.it/) | halley | halley | planned |
+| 068009 | Castiglione a Casauria | [comune.castiglioneacasauria.pe.it](https://comune.castiglioneacasauria.pe.it/) | – | halley | planned |
+| 068010 | Catignano | [comune.catignano.pe.it](https://comune.catignano.pe.it/) | – | halley | planned |
+| 068011 | Cepagatti | [comune.cepagatti.pe.it](https://comune.cepagatti.pe.it/) | – | – | – |
+| 068012 | Citta' Sant'Angelo | [comune.cittasantangelo.pe.it](https://comune.cittasantangelo.pe.it/) | – | tinnvision-traspamm | none |
+| 068013 | Civitaquana | [www.comune.civitaquana.pe.it](https://www.comune.civitaquana.pe.it/) | – | – | – |
+| 068014 | Civitella Casanova | [www.comune.civitellacasanova.pe.it](https://www.comune.civitellacasanova.pe.it/) | halley | halley | planned |
+| 068015 | Collecorvino | [www.comune.collecorvino.pe.it](https://www.comune.collecorvino.pe.it/it) | municipium | wordpress-agid | available |
+| 068016 | Corvara | [www.comune.corvara.pe.it](https://www.comune.corvara.pe.it/it) | municipium | tinnvision-traspamm | none |
+| 068017 | Cugnoli | [www.comune.cugnoli.pe.it](https://www.comune.cugnoli.pe.it/it) | municipium | tinnvision-traspamm | none |
+| 068018 | Elice | [www.comune.elice.pe.it](https://www.comune.elice.pe.it/) | – | – | – |
+| 068019 | Farindola | [www.comune.farindola.pe.it](https://www.comune.farindola.pe.it/it) | municipium | halley | planned |
+| 068020 | Lettomanoppello | [www.comune.lettomanoppello.pe.it](https://www.comune.lettomanoppello.pe.it/it) | municipium | tinnvision-traspamm | none |
+| 068021 | Loreto Aprutino | [comune.loretoaprutino.pe.it](https://comune.loretoaprutino.pe.it/) | – | – | – |
+| 068022 | Manoppello | [comune.manoppello.pe.it](https://comune.manoppello.pe.it/it) | municipium | halley | planned |
+| 068023 | Montebello di Bertona | [comune.montebellodibertona.pe.it](https://comune.montebellodibertona.pe.it/) | – | tinnvision-traspamm | none |
+| 068024 | Montesilvano | [www.comune.montesilvano.pe.it](https://www.comune.montesilvano.pe.it/) | opencity | tinnvision-traspamm | none |
+| 068025 | Moscufo | [www.comunedimoscufo.it](https://www.comunedimoscufo.it/it) | municipium | apkappa-hypersic | available |
+| 068026 | Nocciano | [www.comune.nocciano.pe.it](https://www.comune.nocciano.pe.it/it) | municipium | – | – |
+| 068027 | Penne | [www.comune.penne.pe.it](https://www.comune.penne.pe.it/it) | municipium | – | – |
+| 068028 | Pescara | [www.comune.pescara.it](https://www.comune.pescara.it/) | wordpress | maggioli-jcitygov | available |
+| 068029 | Pescosansonesco | [www.pescosansonesco.pe.it](https://www.pescosansonesco.pe.it/) | – | – | – |
+| 068030 | Pianella | [www.comune.pianella.pe.it](https://www.comune.pianella.pe.it/) | halley | halley | planned |
+| 068031 | Picciano | [www.comunepicciano.pe.it](https://www.comunepicciano.pe.it/) | – | – | – |
+| 068032 | Pietranico | [comune.pietranico.pe.it](https://comune.pietranico.pe.it/) | halley | halley | planned |
+| 068033 | POPOLI TERME | [www.comune.popoli.pe.it](https://www.comune.popoli.pe.it/) | – | halley | planned |
+| 068034 | Roccamorice | [www.comune.roccamorice.pe.it](https://www.comune.roccamorice.pe.it/) | halley | halley | planned |
+| 068035 | Rosciano | [www.comunedirosciano.it](https://www.comunedirosciano.it/) | halley | halley | planned |
+| 068036 | Salle | [www.comune.salle.pe.it](https://www.comune.salle.pe.it/) | halley | halley | planned |
+| 068037 | Sant'Eufemia a Maiella | [www.comune.santeufemiaamaiella.pe.it](https://www.comune.santeufemiaamaiella.pe.it/it) | municipium | gazzetta-amministrativa | none |
+| 068038 | San Valentino in Abruzzo Citeriore | [www.comune.sanvalentino.pe.it](https://www.comune.sanvalentino.pe.it/it) | municipium | tinnvision-traspamm | none |
+| 068039 | Scafa | [www.comune.scafa.pe.it](https://www.comune.scafa.pe.it/it) | municipium | tinnvision-traspamm | none |
+| 068040 | Serramonacesca | [www.comune.serramonacesca.pe.it](https://www.comune.serramonacesca.pe.it/) | – | – | – |
+| 068041 | Spoltore | [www.comune.spoltore.pe.it](https://www.comune.spoltore.pe.it/) | – | – | – |
+| 068042 | Tocco da Casauria | [www.comune.toccodacasauria.pe.it](https://www.comune.toccodacasauria.pe.it/) | halley | halley | planned |
+| 068043 | Torre De' Passeri | [www.comune.torredepasseri.pe.it](https://www.comune.torredepasseri.pe.it/it) | municipium | halley | planned |
+| 068044 | Turrivalignani | [www.comune.turrivalignani.pe.it](https://www.comune.turrivalignani.pe.it/) | halley | halley | planned |
+| 068045 | Vicoli | [www.comune.vicoli.pe.it](https://www.comune.vicoli.pe.it/) | halley | halley | planned |
+| 068046 | Villa Celiera | [ww.comune.villaceliera.pe.it](https://ww.comune.villaceliera.pe.it/) | – | – | – |
+| 069001 | Altino | [comune.altino.ch.it](https://comune.altino.ch.it/) | – | halley | planned |
+| 069002 | Archi | [www.comune.archi.ch.it](https://www.comune.archi.ch.it/) | halley | halley | planned |
+| 069003 | Ari | [www.comune.ari.ch.it](https://www.comune.ari.ch.it/) | halley | halley | planned |
+| 069004 | Arielli | [www.comune.arielli.ch.it](https://www.comune.arielli.ch.it/) | – | tinnvision-traspamm | none |
+| 069005 | Atessa | [www.comune.atessa.ch.it](https://www.comune.atessa.ch.it/) | opencity | halley | planned |
+| 069006 | Bomba | [comune.bomba.ch.it](https://comune.bomba.ch.it/) | – | halley | planned |
+| 069007 | Borrello | [www.comune.borrello.ch.it](https://www.comune.borrello.ch.it/) | opencity | halley | planned |
+| 069008 | Bucchianico | [www.comune.bucchianico.ch.it](https://www.comune.bucchianico.ch.it/) | – | halley | planned |
+| 069009 | Montebello sul Sangro | [www.comune.montebellosulsangro.ch.it](https://www.comune.montebellosulsangro.ch.it/) | halley | halley | planned |
+| 069010 | Canosa Sannita | [www.comune.canosasannita.ch.it](https://www.comune.canosasannita.ch.it/) | halley | halley | planned |
+| 069011 | Carpineto Sinello | [www.comune.carpinetosinello.ch.it](https://www.comune.carpinetosinello.ch.it/it) | municipium | apkappa-hypersic | available |
+| 069012 | Carunchio | [comune.carunchio.ch.it](https://comune.carunchio.ch.it/) | halley | halley | planned |
+| 069013 | Casacanditella | [comune.casacanditella.ch.it](https://comune.casacanditella.ch.it/) | wordpress-agid | halley | planned |
+| 069014 | Casalanguida | [www.comune.casalanguida.ch.it](https://www.comune.casalanguida.ch.it/hh/index.php) | – | halley | planned |
+| 069015 | Casalbordino | [www.comune.casalbordino.ch.it](https://www.comune.casalbordino.ch.it/it) | municipium | apkappa-hypersic | available |
+| 069016 | Casalincontrada | [www.comune.casalincontrada.ch.it](https://www.comune.casalincontrada.ch.it/) | halley | halley | planned |
+| 069017 | Casoli | [comune.casoli.ch.it](https://comune.casoli.ch.it/) | – | halley | planned |
+| 069018 | Castel Frentano | [comune.castelfrentano.ch.it](https://comune.castelfrentano.ch.it/) | – | halley | planned |
+| 069019 | Castelguidone | [www.comune.castelguidone.ch.it](https://www.comune.castelguidone.ch.it/) | halley | halley | planned |
+| 069020 | Castiglione Messer Marino | [www.comune.castiglionemessermarino.ch.it](https://www.comune.castiglionemessermarino.ch.it/) | halley | halley | planned |
+| 069021 | Celenza sul Trigno | [www.comune.celenzasultrigno.ch.it](https://www.comune.celenzasultrigno.ch.it/it) | municipium | apkappa-hypersic | available |
+| 069022 | Chieti | [comune.chieti.it](https://comune.chieti.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 069023 | Civitaluparella | [www.comune.civitaluparella.ch.it](https://www.comune.civitaluparella.ch.it/) | opencity | halley | planned |
+| 069024 | Civitella Messer Raimondo | [www.civitellamesserraimondo.net](https://www.civitellamesserraimondo.net/hh/index.php) | – | halley | planned |
+| 069025 | Colledimacine | [www.comune.colledimacine.ch.it](https://www.comune.colledimacine.ch.it/it) | municipium | – | – |
+| 069026 | Colledimezzo | [comune.colledimezzo.ch.it](https://comune.colledimezzo.ch.it/) | – | halley | planned |
+| 069027 | Crecchio | [www.comune.crecchio.ch.it](https://www.comune.crecchio.ch.it/) | halley | halley | planned |
+| 069028 | Cupello | [www.comunedicupello.it](https://www.comunedicupello.it/) | halley | halley | planned |
+| 069029 | Dogliola | [www.dogliola.it](https://www.dogliola.it/) | – | – | – |
+| 069030 | Fara Filiorum Petri | [www.comunefarafiliorumpetri.it](https://www.comunefarafiliorumpetri.it/hh/index.php) | – | halley | planned |
+| 069031 | Fara San Martino | [comune.farasanmartino.ch.it](https://comune.farasanmartino.ch.it/) | – | halley | planned |
+| 069032 | Filetto | [www.comune.filetto.ch.it](https://www.comune.filetto.ch.it/) | halley | halley | planned |
+| 069033 | Fossacesia | [comune.fossacesia.ch.it](https://comune.fossacesia.ch.it/) | – | apkappa-hypersic | available |
+| 069034 | Fraine | [www.comune.fraine.ch.it](https://www.comune.fraine.ch.it/) | halley | halley | planned |
+| 069035 | Francavilla Al Mare | [www.comune.francavilla.ch.it](https://www.comune.francavilla.ch.it/) | – | isweb | none |
+| 069036 | Fresagrandinaria | [www.comunefresagrandinaria.it](https://www.comunefresagrandinaria.it/) | – | – | – |
+| 069037 | Frisa | [comune.frisa.ch.it](https://comune.frisa.ch.it/) | wordpress-agid | halley | planned |
+| 069038 | Furci | [www.comune.furci.ch.it](https://www.comune.furci.ch.it/it) | municipium | apkappa-hypersic | available |
+| 069039 | Gamberale | [www.comune.gamberale.ch.it](https://www.comune.gamberale.ch.it/it) | municipium | apkappa-hypersic | available |
+| 069040 | Gessopalena | [www.comune.gessopalena.ch.it](https://www.comune.gessopalena.ch.it/) | opencity | halley | planned |
+| 069041 | Gissi | [www.comune.gissi.ch.it](https://www.comune.gissi.ch.it/) | halley | halley | planned |
+| 069042 | Giuliano Teatino | [www.comune.giulianoteatino.ch.it](https://www.comune.giulianoteatino.ch.it/) | halley | halley | planned |
+| 069043 | Guardiagrele | [comune.guardiagrele.ch.it](https://comune.guardiagrele.ch.it/) | – | – | – |
+| 069044 | Guilmi | [www.comune.guilmi.ch.it](https://www.comune.guilmi.ch.it/it) | municipium | apkappa-hypersic | available |
+| 069045 | Lama Dei Peligni | [comune.lamadeipeligni.ch.it](https://comune.lamadeipeligni.ch.it/) | – | halley | planned |
+| 069046 | Lanciano | [www.comune.lanciano.ch.it](https://www.comune.lanciano.ch.it/) | opencity | halley | planned |
+| 069047 | Lentella | [www.comune.lentella.ch.it](https://www.comune.lentella.ch.it/) | halley | halley | planned |
+| 069048 | Lettopalena | [www.comunelettopalena.it](https://www.comunelettopalena.it/) | – | – | – |
+| 069049 | Liscia | [www.comune.liscia.ch.it](https://www.comune.liscia.ch.it/) | halley | halley | planned |
+| 069050 | Miglianico | [comune.miglianico.ch.it](https://comune.miglianico.ch.it/) | wordpress-agid | halley | planned |
+| 069051 | Montazzoli | [www.comune.montazzoli.ch.it](https://www.comune.montazzoli.ch.it/it) | municipium | apkappa-hypersic | available |
+| 069052 | Monteferrante | [www.comune.monteferrante.ch.it](https://www.comune.monteferrante.ch.it/) | halley | halley | planned |
+| 069053 | Montelapiano | [www.comune.montelapiano.ch.it](https://www.comune.montelapiano.ch.it/) | halley | halley | planned |
+| 069054 | Montenerodomo | [www.comune.montenerodomo.ch.it](https://www.comune.montenerodomo.ch.it/) | opencity | wordpress-agid | available |
+| 069055 | Monteodorisio | [www.comune.monteodorisio.ch.it](https://www.comune.monteodorisio.ch.it/it) | municipium | halley | planned |
+| 069056 | Mozzagrogna | [comune.mozzagrogna.ch.it](https://comune.mozzagrogna.ch.it/) | – | halley | planned |
+| 069057 | Orsogna | [www.comune.orsogna.chieti.it](https://www.comune.orsogna.chieti.it/) | opencity | halley | planned |
+| 069058 | Ortona | [www.comune.ortona.ch.it](https://www.comune.ortona.ch.it/) | – | – | – |
+| 069059 | Paglieta | [comune.paglieta.ch.it](https://comune.paglieta.ch.it/) | – | halley | planned |
+| 069060 | Palena | [www.comune.palena.ch.it](https://www.comune.palena.ch.it/it) | municipium | – | – |
+| 069061 | Palmoli | [www.comune.palmoli.ch.it](https://www.comune.palmoli.ch.it/it) | municipium | apkappa-hypersic | available |
+| 069062 | Palombaro | [www.comune.palombaro.gov.it](https://www.comune.palombaro.gov.it/) | – | – | – |
+| 069063 | Pennadomo | [www.comune.pennadomo.ch.it](https://www.comune.pennadomo.ch.it/) | opencity | wordpress-agid | available |
+| 069064 | Pennapiedimonte | [www.comune.pennapiedimonte.ch.it](https://www.comune.pennapiedimonte.ch.it/) | opencity | halley | planned |
+| 069065 | Perano | [comune.perano.ch.it](https://comune.perano.ch.it/) | – | halley | planned |
+| 069066 | Pizzoferrato | [www.comunepizzoferrato.it](https://www.comunepizzoferrato.it/) | – | – | – |
+| 069067 | Poggiofiorito | [www.comune.poggiofiorito.ch.it](https://www.comune.poggiofiorito.ch.it/) | halley | halley | planned |
+| 069068 | Pollutri | [www.comune.pollutri.ch.it](https://www.comune.pollutri.ch.it/it) | municipium | apkappa-hypersic | available |
+| 069069 | Pretoro | [www.comune.pretoro.ch.it](https://www.comune.pretoro.ch.it/) | halley | halley | planned |
+| 069070 | Quadri | [www.comune.quadri.ch.it](https://www.comune.quadri.ch.it/) | opencity | wordpress-agid | available |
+| 069071 | Rapino | [comune.rapino.ch.it](https://comune.rapino.ch.it/) | wordpress-agid | – | – |
+| 069072 | Ripa Teatina | [www.comuneripateatina.gov.it](https://www.comuneripateatina.gov.it/) | – | – | – |
+| 069073 | Roccamontepiano | [www.comune.roccamontepiano.ch.it](https://www.comune.roccamontepiano.ch.it/) | opencity | halley | planned |
+| 069074 | Rocca San Giovanni | [comune.roccasangiovanni.ch.it](https://comune.roccasangiovanni.ch.it/) | wordpress-agid | halley | planned |
+| 069075 | Roccascalegna | [comune.roccascalegna.ch.it](https://comune.roccascalegna.ch.it/) | – | halley | planned |
+| 069076 | Roccaspinalveti | [www.comune.roccaspinalveti.ch.it](https://www.comune.roccaspinalveti.ch.it/) | halley | halley | planned |
+| 069077 | Roio del Sangro | [www.comune.roiodelsangro.ch.it](https://www.comune.roiodelsangro.ch.it/) | halley | halley | planned |
+| 069078 | Rosello | [www.comunerosello.it](https://www.comunerosello.it/) | – | – | – |
+| 069079 | San Buono | [www.comune.sanbuono.ch.it](https://www.comune.sanbuono.ch.it/it) | municipium | halley | planned |
+| 069080 | San Giovanni Lipioni | [www.comune.sangiovannilipioni.ch.it](https://www.comune.sangiovannilipioni.ch.it/it) | municipium | apkappa-hypersic | available |
+| 069081 | San Giovanni Teatino | [comune.sangiovanniteatino.ch.it](https://comune.sangiovanniteatino.ch.it/) | halley | halley | planned |
+| 069082 | San Martino sulla Marrucina | [www.sanmartinosm.it](https://www.sanmartinosm.it/hh/index.php) | – | halley | planned |
+| 069083 | San Salvo | [comune.sansalvo.ch.it](https://comune.sansalvo.ch.it/) | – | apkappa-hypersic | available |
+| 069084 | Santa Maria Imbaro | [comune.santamariaimbaro.ch.it](https://comune.santamariaimbaro.ch.it/) | – | halley | planned |
+| 069085 | Sant'Eusanio del Sangro | [www.comune.santeusaniodelsangro.chieti.it](https://www.comune.santeusaniodelsangro.chieti.it/) | – | – | – |
+| 069086 | San Vito Chietino | [www.comune.sanvitochietino.ch.it](https://www.comune.sanvitochietino.ch.it/it/) | municipium | apkappa-hypersic | available |
+| 069087 | Scerni | [www.comunediscerni.com](https://www.comunediscerni.com/c069087/po/il-comune-informa.php?x=) | – | halley | planned |
+| 069088 | Schiavi Di Abruzzo | [www.comune.schiavidiabruzzo.ch.it](https://www.comune.schiavidiabruzzo.ch.it/it) | municipium | apkappa-hypersic | available |
+| 069089 | Taranta Peligna | [www.comune.tarantapeligna.ch.it](https://www.comune.tarantapeligna.ch.it/it) | municipium | – | – |
+| 069090 | Tollo | [comune.tollo.ch.it](https://comune.tollo.ch.it/) | – | tinnvision-traspamm | none |
+| 069091 | Torino di Sangro | [www.comune.torinodisangro.ch.it](https://www.comune.torinodisangro.ch.it/it) | municipium | apkappa-hypersic | available |
+| 069092 | Tornareccio | [www.comune.tornareccio.ch.it](https://www.comune.tornareccio.ch.it/) | halley | halley | planned |
+| 069093 | Torrebruna | [www.comune.torrebruna.ch.it](https://www.comune.torrebruna.ch.it/) | halley | halley | planned |
+| 069094 | Torrevecchia Teatina | [www.comune.torrevecchiateatina.ch.it](https://www.comune.torrevecchiateatina.ch.it/) | opencity | – | – |
+| 069095 | Torricella Peligna | [comune.torricellapeligna.ch.it](https://comune.torricellapeligna.ch.it/) | wordpress-agid | halley | planned |
+| 069096 | Treglio | [www.comune.treglio.chieti.it](https://www.comune.treglio.chieti.it/) | halley | halley | planned |
+| 069097 | Tufillo | [www.comune.tufillo.ch.it](https://www.comune.tufillo.ch.it/it) | municipium | apkappa-hypersic | available |
+| 069098 | Vacri | [www.comune.vacri.ch.it](https://www.comune.vacri.ch.it/) | – | halley | planned |
+| 069099 | Vasto | [www.comune.vasto.ch.it](https://www.comune.vasto.ch.it/it) | municipium | apkappa-hypersic | available |
+| 069100 | Villalfonsina | [comune.villalfonsina.ch.it](https://comune.villalfonsina.ch.it/) | municipium | apkappa-hypersic | available |
+| 069101 | Villamagna | [www.comune.villamagna.ch.it](https://www.comune.villamagna.ch.it/) | halley | halley | planned |
+| 069102 | VILLA SANTA MARIA | [www.villasantamaria.eu](https://www.villasantamaria.eu/c069102/hh/login.php) | – | – | – |
+| 069103 | Pietraferrazzana | [www.comune.pietraferrazzana.ch.it](https://www.comune.pietraferrazzana.ch.it/it) | municipium | – | – |
+| 069104 | Fallo | [www.comune.fallo.ch.it](https://www.comune.fallo.ch.it/) | opencity | wordpress-agid | available |
 | 070001 | Acquaviva Collecroce | [www.comune.acquavivacollecroce.cb.it](https://www.comune.acquavivacollecroce.cb.it/it) | municipium | apkappa-hypersic | available |
 | 070002 | Baranello | [comune.baranello.cb.it](https://comune.baranello.cb.it/) | wordpress-agid | halley | planned |
 | 070003 | Bojano | [www.comune.bojano.cb.it](https://www.comune.bojano.cb.it/) | halley | halley | planned |
@@ -2935,3 +4167,380 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 110008 | Spinazzola | [www.comune.spinazzola.bt.it](https://www.comune.spinazzola.bt.it/) | wordpress-agid | – | – |
 | 110009 | Trani | [www.comune.trani.bt.it](https://www.comune.trani.bt.it/it) | municipium | maggioli-jcitygov | available |
 | 110010 | Trinitapoli | [www.comune.trinitapoli.bt.it](https://www.comune.trinitapoli.bt.it/) | opencity | opencity | none |
+| 112001 | Alghero | [comune.alghero.ss.it](https://comune.alghero.ss.it/it/) | – | maggioli-jcitygov | available |
+| 112002 | Anela | [comune.anela.ss.it](https://comune.anela.ss.it/) | – | – | – |
+| 112003 | Ardara | [comune.ardara.ss.it](https://comune.ardara.ss.it/) | – | halley | planned |
+| 112004 | Banari | [comune.banari.ss.it](https://comune.banari.ss.it/) | – | halley | planned |
+| 112005 | Benetutti | [www.comune.benetutti.ss.it](https://www.comune.benetutti.ss.it/) | – | soluzionipa-openweb | none |
+| 112006 | Bessude | [comune.bessude.ss.it](https://comune.bessude.ss.it/) | – | – | – |
+| 112007 | Bonnanaro | [www.comune.bonnanaro.ss.it](https://www.comune.bonnanaro.ss.it/) | – | halley | planned |
+| 112008 | Bono | [www.comune.bono.ss.it](https://www.comune.bono.ss.it/) | – | – | – |
+| 112009 | Bonorva | [www.comune.bonorva.ss.it](https://www.comune.bonorva.ss.it/) | wordpress-agid | – | – |
+| 112010 | Borutta | [comune.borutta.ss.it](https://comune.borutta.ss.it/) | – | halley | planned |
+| 112011 | Bottidda | [www.comune.bottidda.ss.it](https://www.comune.bottidda.ss.it/) | – | tinnvision-traspamm | none |
+| 112012 | Bultei | [comune.bultei.ss.it](https://comune.bultei.ss.it/) | – | – | – |
+| 112013 | Bulzi | [www.comune.bulzi.ss.it](https://www.comune.bulzi.ss.it/) | – | – | – |
+| 112014 | Burgos | [www.comuneburgos.gov.it](https://www.comuneburgos.gov.it/index.asp) | – | – | – |
+| 112015 | Cargeghe | [comune.cargeghe.ss.it](https://comune.cargeghe.ss.it/) | – | halley | planned |
+| 112016 | Castelsardo | [www.comune.castelsardo.ss.it](https://www.comune.castelsardo.ss.it/) | – | apkappa-hypersic | available |
+| 112017 | Cheremule | [www.comune.cheremule.ss.it](https://www.comune.cheremule.ss.it/) | – | – | – |
+| 112018 | Chiaramonti | [comune.chiaramonti.ss.it](https://comune.chiaramonti.ss.it/) | – | halley | planned |
+| 112019 | Codrongianos | [www.comunecodrongianos.it](https://www.comunecodrongianos.it/) | – | – | – |
+| 112020 | Cossoine | [www.comune.cossoine.ss.it](https://www.comune.cossoine.ss.it/) | – | halley | planned |
+| 112021 | Erula | [comune.erula.ss.it](https://comune.erula.ss.it/) | – | – | – |
+| 112022 | Esporlatu | [comune.esporlatu.ss.it](https://comune.esporlatu.ss.it/) | – | – | – |
+| 112023 | Florinas | [comune.florinas.ss.it](https://comune.florinas.ss.it/) | – | halley | planned |
+| 112024 | Giave | [comune.giave.ss.it](https://comune.giave.ss.it/) | – | halley | planned |
+| 112025 | Illorai | [www.comune.illorai.ss.it](https://www.comune.illorai.ss.it/) | – | – | – |
+| 112026 | Ittireddu | [comune.ittireddu.ss.it](https://comune.ittireddu.ss.it/) | – | halley | planned |
+| 112027 | Ittiri | [www.comune.ittiri.ss.it](https://www.comune.ittiri.ss.it/it) | municipium | maggioli-jcitygov | available |
+| 112028 | Laerru | [comune.laerru.ss.it](https://comune.laerru.ss.it/) | – | halley | planned |
+| 112029 | Mara | [www.comune.mara.ss.it](https://www.comune.mara.ss.it/) | – | halley | planned |
+| 112030 | Martis | [www.comune.martis.ss.it](https://www.comune.martis.ss.it/) | – | – | – |
+| 112031 | Monteleone Rocca Doria | [comune.monteleoneroccadoria.ss.it](https://comune.monteleoneroccadoria.ss.it/) | – | – | – |
+| 112032 | Mores | [comune.mores.ss.it](https://comune.mores.ss.it/) | – | – | – |
+| 112033 | Muros | [www.comune.muros.ss.it](https://www.comune.muros.ss.it/) | – | halley | planned |
+| 112034 | Nughedu San Nicolo' | [www.comunenughedusn.it](https://www.comunenughedusn.it/) | – | – | – |
+| 112035 | Nule | [www.comune.nule.ss.it](https://www.comune.nule.ss.it/) | – | halley | planned |
+| 112036 | Nulvi | [www.comune.nulvi.ss.it](https://www.comune.nulvi.ss.it/) | – | – | – |
+| 112037 | Olmedo | [comune.olmedo.ss.it](https://comune.olmedo.ss.it/) | wordpress | – | – |
+| 112038 | Osilo | [www.comune.osilo.ss.it](https://www.comune.osilo.ss.it/) | – | halley | planned |
+| 112039 | Ossi | [www.comune.ossi.ss.it](https://www.comune.ossi.ss.it/it) | municipium | halley | planned |
+| 112040 | Ozieri | [comune.ozieri.ss.it](https://comune.ozieri.ss.it/) | – | halley | planned |
+| 112041 | Padria | [www.comune.padria.ss.it](https://www.comune.padria.ss.it/) | – | – | – |
+| 112042 | Pattada | [www.comune.pattada.ss.it](https://www.comune.pattada.ss.it/) | wordpress-agid | halley | planned |
+| 112043 | Perfugas | [comune.perfugas.ss.it](https://comune.perfugas.ss.it/) | – | – | – |
+| 112044 | Ploaghe | [www.comune.ploaghe.ss.it](https://www.comune.ploaghe.ss.it/it) | municipium | halley | planned |
+| 112045 | Porto Torres | [comune.porto-torres.ss.it](https://comune.porto-torres.ss.it/it/) | – | – | – |
+| 112046 | Pozzomaggiore | [comune.pozzomaggiore.ss.it](https://comune.pozzomaggiore.ss.it/) | – | halley | planned |
+| 112047 | Putifigari | [www.comune.putifigari.ss.it](https://www.comune.putifigari.ss.it/) | – | – | – |
+| 112048 | Romana | [www.comune.romana.ss.it](https://www.comune.romana.ss.it/) | – | tinnvision-traspamm | none |
+| 112049 | Santa Maria Coghinas | [comune.santamariacoghinas.ss.it](https://comune.santamariacoghinas.ss.it/) | – | maggioli-jcitygov | available |
+| 112050 | Sassari | [www.comune.sassari.it](https://www.comune.sassari.it/it/) | – | – | – |
+| 112051 | Sedini | [comune.sedini.ss.it](https://comune.sedini.ss.it/) | – | halley | planned |
+| 112052 | Semestene | [www.comune.semestene.ss.it](https://www.comune.semestene.ss.it/) | – | – | – |
+| 112053 | Sennori | [www.comune.sennori.ss.it](https://www.comune.sennori.ss.it/) | wordpress-agid | – | – |
+| 112054 | Siligo | [comune.siligo.ss.it](https://comune.siligo.ss.it/) | – | – | – |
+| 112055 | Sorso | [www.comune.sorso.ss.it](https://www.comune.sorso.ss.it/) | opencity | – | – |
+| 112056 | Stintino | [www.comune.stintino.ss.it](https://www.comune.stintino.ss.it/) | – | – | – |
+| 112057 | Tergu | [www.comune.tergu.ss.it](https://www.comune.tergu.ss.it/) | – | – | – |
+| 112058 | Thiesi | [www.comune.thiesi.ss.it](https://www.comune.thiesi.ss.it/) | – | halley | planned |
+| 112059 | Tissi | [www.comune.tissi.ss.it](https://www.comune.tissi.ss.it/) | – | halley | planned |
+| 112060 | Torralba | [comune.torralba.ss.it](https://comune.torralba.ss.it/) | – | halley | planned |
+| 112061 | Tula | [www.comune.tula.ss.it](https://www.comune.tula.ss.it/) | – | – | – |
+| 112062 | Uri | [comune.uri.ss.it](https://comune.uri.ss.it/) | – | – | – |
+| 112063 | Usini | [comune.usini.ss.it](https://comune.usini.ss.it/) | – | halley | planned |
+| 112064 | Valledoria | [comune.valledoria.ss.it](https://comune.valledoria.ss.it/) | – | – | – |
+| 112065 | Viddalba | [comune.viddalba.ss.it](https://comune.viddalba.ss.it/) | – | halley | planned |
+| 112066 | Villanova Monteleone | [www.comune.villanovamonteleone.ss.it](https://www.comune.villanovamonteleone.ss.it/) | – | – | – |
+| 113001 | Aggius | [www.comuneaggius.it](https://www.comuneaggius.it/) | – | – | – |
+| 113002 | Aglientu | [www.comune.aglientu.ot.it](https://www.comune.aglientu.ot.it/) | – | – | – |
+| 113003 | Ala Dei Sardi | [comune.aladeisardi.ss.it](https://comune.aladeisardi.ss.it/) | – | halley | planned |
+| 113004 | Arzachena | [www.comune.arzachena.ss.it](https://www.comune.arzachena.ss.it/) | joomla | apkappa-hypersic | available |
+| 113005 | Badesi | [www.comunebadesi.ot.it](https://www.comunebadesi.ot.it/) | – | – | – |
+| 113006 | Berchidda | [www.comune.berchidda.ss.it](https://www.comune.berchidda.ss.it/it) | municipium | maggioli-jcitygov | available |
+| 113007 | Bortigiadas | [www.comunebortigiadas.it](https://www.comunebortigiadas.it/) | – | – | – |
+| 113008 | Budduso' | [comune.budduso.ss.it](https://comune.budduso.ss.it/) | – | – | – |
+| 113009 | Budoni | [comune.budoni.ss.it](https://comune.budoni.ss.it/) | – | tinnvision-traspamm | none |
+| 113010 | Calangianus | [comune.calangianus.ss.it](https://comune.calangianus.ss.it/) | – | – | – |
+| 113011 | Golfo Aranci | [www.comune.golfoaranci.ss.it](https://www.comune.golfoaranci.ss.it/) | – | – | – |
+| 113012 | La Maddalena | [www.comunelamaddalena.it](https://www.comunelamaddalena.it/) | – | – | – |
+| 113013 | Loiri Porto San Paolo | [www.comune.loiriportosanpaolo.ss.it](https://www.comune.loiriportosanpaolo.ss.it/) | wordpress-agid | wordpress-agid | available |
+| 113014 | Luogosanto | [comune.luogosanto.ss.it](https://comune.luogosanto.ss.it/) | – | dg-egov | none |
+| 113015 | Luras | [www.comune.luras.ss.it](https://www.comune.luras.ss.it/) | – | – | – |
+| 113016 | Monti | [www.comune.monti.ss.it](https://www.comune.monti.ss.it/) | – | – | – |
+| 113017 | Olbia | [www.comune.olbia.ot.it](https://www.comune.olbia.ot.it/it) | municipium | – | – |
+| 113018 | Oschiri | [www.comune.oschiri.ss.it](https://www.comune.oschiri.ss.it/) | – | – | – |
+| 113019 | Padru | [comune.padru.ss.it](https://comune.padru.ss.it/) | – | halley | planned |
+| 113020 | Palau | [comune.palau.ss.it](https://comune.palau.ss.it/) | – | – | – |
+| 113021 | San Teodoro | [www.comune.santeodoro.ss.it](https://www.comune.santeodoro.ss.it/it) | municipium | maggioli-jcitygov | available |
+| 113022 | Santa Teresa Gallura | [www.comune.santateresagallura.ss.it](https://www.comune.santateresagallura.ss.it/it) | municipium | maggioli-jcitygov | available |
+| 113023 | Sant'Antonio di Gallura | [www.comune.santantoniodigallura.ss.it](https://www.comune.santantoniodigallura.ss.it/) | joomla | apkappa-hypersic | available |
+| 113024 | Telti | [comune.telti.ss.it](https://comune.telti.ss.it/) | – | – | – |
+| 113025 | Tempio Pausania | [comune.tempiopausania.ss.it](https://comune.tempiopausania.ss.it/) | – | halley | planned |
+| 113026 | Trinita' D'Agultu e Vignola | [comune.trinita.ss.it](https://comune.trinita.ss.it/) | – | – | – |
+| 114001 | Aritzo | [comune.aritzo.nu.it](https://comune.aritzo.nu.it/) | – | – | – |
+| 114002 | Atzara | [comune.atzara.nu.it](https://comune.atzara.nu.it/) | – | apkappa-hypersic | available |
+| 114003 | Austis | [www.comune.austis.nu.it](https://www.comune.austis.nu.it/) | – | soluzionipa-openweb | none |
+| 114004 | Belvi' | [www.comune.belvi.nu.it](https://www.comune.belvi.nu.it/) | – | – | – |
+| 114005 | Birori | [comune.birori.nu.it](https://comune.birori.nu.it/) | – | onlinepa | none |
+| 114006 | Bitti | [www.comune.bitti.nu.it](https://www.comune.bitti.nu.it/) | – | – | – |
+| 114007 | Bolotana | [www.comune.bolotana.nu.it](https://www.comune.bolotana.nu.it/) | joomla | apkappa-hypersic | available |
+| 114008 | Borore | [comune.borore.nu.it](https://comune.borore.nu.it/) | – | apkappa-hypersic | available |
+| 114009 | Bortigali | [comune.bortigali.nu.it](https://comune.bortigali.nu.it/) | wordpress | – | – |
+| 114010 | Desulo | [www.comune.desulo.nu.it](https://www.comune.desulo.nu.it/) | – | – | – |
+| 114011 | Dorgali | [www.comune.dorgali.nu.it](https://www.comune.dorgali.nu.it/) | – | tinnvision-traspamm | none |
+| 114012 | Dualchi | [www.comune.dualchi.nu.it](https://www.comune.dualchi.nu.it/) | wordpress | halley | planned |
+| 114013 | Fonni | [comune.fonni.nu.it](https://comune.fonni.nu.it/) | – | – | – |
+| 114014 | Gadoni | [www.comune.gadoni.nu.it](https://www.comune.gadoni.nu.it/) | – | – | – |
+| 114015 | Galtelli | [www.comune.galtelli.nu.it](https://www.comune.galtelli.nu.it/) | – | – | – |
+| 114016 | Gavoi | [www.comune.gavoi.nu.it](https://www.comune.gavoi.nu.it/) | – | – | – |
+| 114017 | Irgoli | [www.comune.irgoli.nu.it](https://www.comune.irgoli.nu.it/) | – | tinnvision-traspamm | none |
+| 114018 | Lei | [www.comune.lei.nu.it](https://www.comune.lei.nu.it/) | – | – | – |
+| 114019 | Loculi | [www.comune.loculi.nu.it](https://www.comune.loculi.nu.it/index.php/it) | municipium | tinnvision-traspamm | none |
+| 114020 | Lode' | [www.comune.lode.nu.it](https://www.comune.lode.nu.it/) | – | – | – |
+| 114021 | Lodine | [comune.lodine.nu.it](https://comune.lodine.nu.it/) | – | – | – |
+| 114022 | Lula | [www.comune.lula.nu.it](https://www.comune.lula.nu.it/) | – | – | – |
+| 114023 | Macomer | [comune.macomer.nu.it](https://comune.macomer.nu.it/) | – | halley | planned |
+| 114024 | Mamoiada | [www.comune.mamoiada.nu.it](https://www.comune.mamoiada.nu.it/) | – | – | – |
+| 114025 | Meana Sardo | [www.comune.meanasardo.nu.it](https://www.comune.meanasardo.nu.it/) | – | – | – |
+| 114026 | Noragugume | [comune.noragugume.nu.it](https://comune.noragugume.nu.it/) | – | – | – |
+| 114027 | Nuoro | [www.comune.nuoro.it](https://www.comune.nuoro.it/) | – | – | – |
+| 114028 | Oliena | [www.comune.oliena.nu.it](https://www.comune.oliena.nu.it/) | – | – | – |
+| 114029 | Ollolai | [www.comune.ollolai.nu.it](https://www.comune.ollolai.nu.it/) | joomla | apkappa-hypersic | available |
+| 114030 | Olzai | [www.comune.olzai.nu.it](https://www.comune.olzai.nu.it/) | – | tinnvision-traspamm | none |
+| 114031 | Onani | [www.comune.onani.nu.it](https://www.comune.onani.nu.it/) | – | tinnvision-traspamm | none |
+| 114032 | Onifai | [www.comune.onifai.nu.it](https://www.comune.onifai.nu.it/) | – | – | – |
+| 114033 | Oniferi | [www.comune.oniferi.nu.it](https://www.comune.oniferi.nu.it/) | – | tinnvision-traspamm | none |
+| 114034 | Orani | [www.comune.orani.nu.it](https://www.comune.orani.nu.it/) | – | halley | planned |
+| 114035 | Orgosolo | [www.comune.orgosolo.nu.it](https://www.comune.orgosolo.nu.it/) | – | – | – |
+| 114036 | Orosei | [www.comune.orosei.nu.it](https://www.comune.orosei.nu.it/) | – | – | – |
+| 114037 | Orotelli | [www.comune.orotelli.nu.it](https://www.comune.orotelli.nu.it/) | – | – | – |
+| 114038 | Ortueri | [www.comune.ortueri.nu.it](https://www.comune.ortueri.nu.it/) | – | – | – |
+| 114039 | Orune | [www.comune.orune.nu.it](https://www.comune.orune.nu.it/) | – | – | – |
+| 114040 | Osidda | [www.comune.osidda.nu.it](https://www.comune.osidda.nu.it/) | – | – | – |
+| 114041 | Ottana | [www.comune.ottana.nu.it](https://www.comune.ottana.nu.it/) | – | – | – |
+| 114042 | Ovodda | [www.comune.ovodda.nu.it](https://www.comune.ovodda.nu.it/) | – | – | – |
+| 114043 | Posada | [www.comune.posada.nu.it](https://www.comune.posada.nu.it/) | – | tinnvision-traspamm | none |
+| 114044 | Sarule | [www.comune.sarule.nu.it](https://www.comune.sarule.nu.it/) | – | – | – |
+| 114045 | Seulo | [comune.seulo.nu.it](https://comune.seulo.nu.it/) | – | – | – |
+| 114046 | Silanus | [www.comune.silanus.nu.it](https://www.comune.silanus.nu.it/) | – | tinnvision-traspamm | none |
+| 114047 | Sindia | [comune.sindia.nu.it](https://comune.sindia.nu.it/) | – | halley | planned |
+| 114048 | Siniscola | [www.comune.siniscola.nu.it](https://www.comune.siniscola.nu.it/) | – | – | – |
+| 114049 | Sorgono | [www.comune.sorgono.nu.it](https://www.comune.sorgono.nu.it/) | wordpress-agid | halley | planned |
+| 114050 | Teti | [www.comune.teti.nu.it](https://www.comune.teti.nu.it/) | joomla | apkappa-hypersic | available |
+| 114051 | Tiana | [www.comune.tiana.nu](https://www.comune.tiana.nu/) | – | – | – |
+| 114052 | Tonara | [www.comune.tonara.nu.it](https://www.comune.tonara.nu.it/it) | municipium | apkappa-hypersic | available |
+| 114053 | Torpe' | [www.comune.torpe.nu.it](https://www.comune.torpe.nu.it/) | – | – | – |
+| 115001 | Abbasanta | [www.comune.abbasanta.or.it](https://www.comune.abbasanta.or.it/) | – | – | – |
+| 115002 | Aidomaggiore | [www.comuneaidomaggiore.it](https://www.comuneaidomaggiore.it/) | – | halley | planned |
+| 115003 | Albagiara | [comune.albagiara.or.it](https://comune.albagiara.or.it/) | – | – | – |
+| 115004 | Ales | [www.comune.ales.or.it](https://www.comune.ales.or.it/) | – | – | – |
+| 115005 | Allai | [www.comune.allai.or.it](https://www.comune.allai.or.it/) | – | – | – |
+| 115006 | Arborea | [www.comune.arborea.or.it](https://www.comune.arborea.or.it/) | – | – | – |
+| 115007 | Ardauli | [www.comune.ardauli.or.it](https://www.comune.ardauli.or.it/) | – | – | – |
+| 115008 | Assolo | [www.comune.assolo.or.it](https://www.comune.assolo.or.it/) | – | siscom | available |
+| 115009 | Asuni | [www.comuneasuni.it](https://www.comuneasuni.it/) | – | – | – |
+| 115010 | Baradili | [www.comune.baradili.or.it](https://www.comune.baradili.or.it/) | opencity | halley | planned |
+| 115011 | Baratili San Pietro | [comune.baratilisanpietro.or.it](https://comune.baratilisanpietro.or.it/) | – | apkappa-hypersic | available |
+| 115012 | Baressa | [www.comune.baressa.or.it](https://www.comune.baressa.or.it/) | – | siscom | available |
+| 115013 | Bauladu | [www.comune.bauladu.or.it](https://www.comune.bauladu.or.it/) | – | halley | planned |
+| 115014 | Bidoni' | [www.comune.bidoni.or.it](https://www.comune.bidoni.or.it/) | – | halley | planned |
+| 115015 | Bonarcado | [comune.bonarcado.or.it](https://comune.bonarcado.or.it/) | – | – | – |
+| 115016 | Boroneddu | [www.comune.boroneddu.or.it](https://www.comune.boroneddu.or.it/) | – | – | – |
+| 115017 | Bosa | [comune.bosa.or.it](https://comune.bosa.or.it/) | wordpress | – | – |
+| 115018 | Busachi | [www.comune.busachi.or.it](https://www.comune.busachi.or.it/index.php) | – | – | – |
+| 115019 | Cabras | [www.comune.cabras.or.it](https://www.comune.cabras.or.it/it) | municipium | maggioli-jcitygov | available |
+| 115020 | Cuglieri | [www.comune.cuglieri.or.it](https://www.comune.cuglieri.or.it/) | – | – | – |
+| 115021 | Curcuris | [comune.curcuris.or.it](https://comune.curcuris.or.it/) | – | halley | planned |
+| 115022 | Flussio | [www.comune.flussio.or.it](https://www.comune.flussio.or.it/) | wordpress-agid | – | – |
+| 115023 | Fordongianus | [www.comune.fordongianus.or.it](https://www.comune.fordongianus.or.it/) | – | – | – |
+| 115024 | Ghilarza | [www.comune.ghilarza.or.it](https://www.comune.ghilarza.or.it/) | – | – | – |
+| 115025 | Gonnoscodina | [www.comune.gonnoscodina.oristano.it](https://www.comune.gonnoscodina.oristano.it/) | opencity | halley | planned |
+| 115026 | Gonnosno' | [comune.gonnosno.or.it](https://comune.gonnosno.or.it/) | wordpress | – | – |
+| 115027 | Gonnostramatza | [www.comune.gonnostramatza.oristano.it](https://www.comune.gonnostramatza.oristano.it/it/) | joomla | – | – |
+| 115028 | Laconi | [www.comune.laconi.or.it](https://www.comune.laconi.or.it/) | siscom | siscom | available |
+| 115029 | Magomadas | [comune.magomadas.or.it](https://comune.magomadas.or.it/) | – | gazzetta-amministrativa | none |
+| 115030 | Marrubiu | [www.comune.marrubiu.or.it](https://www.comune.marrubiu.or.it/it) | municipium | apkappa-hypersic | available |
+| 115031 | Masullas | [www.comune.masullas.or.it](https://www.comune.masullas.or.it/) | opencity | halley | planned |
+| 115032 | Milis | [www.comune.milis.or.it](https://www.comune.milis.or.it/) | – | – | – |
+| 115033 | Modolo | [comune.modolo.or.it](https://comune.modolo.or.it/) | – | – | – |
+| 115034 | Mogorella | [comune.mogorella.or.it](https://comune.mogorella.or.it/) | – | – | – |
+| 115035 | Mogoro | [www.comune.mogoro.oristano.it](https://www.comune.mogoro.oristano.it/it) | municipium | halley | planned |
+| 115036 | Montresta | [comune.montresta.or.it](https://comune.montresta.or.it/) | – | – | – |
+| 115037 | Morgongiori | [www.comune.morgongiori.or.it](https://www.comune.morgongiori.or.it/) | – | – | – |
+| 115038 | Narbolia | [www.comune.narbolia.or.it](https://www.comune.narbolia.or.it/) | – | – | – |
+| 115039 | Neoneli | [comune.neoneli.or.it](https://comune.neoneli.or.it/) | wordpress-agid | halley | planned |
+| 115040 | Norbello | [www.comune.norbello.or.it](https://www.comune.norbello.or.it/) | – | – | – |
+| 115041 | Nughedu Santa Vittoria | [www.comune.nughedusantavittoria.or.it](https://www.comune.nughedusantavittoria.or.it/) | – | – | – |
+| 115042 | Nurachi | [www.comune.nurachi.or.it](https://www.comune.nurachi.or.it/) | – | – | – |
+| 115043 | Nureci | [www.comune.nureci.or.it](https://www.comune.nureci.or.it/) | wordpress | – | – |
+| 115044 | Ollastra | [comune.ollastra.or.it](https://comune.ollastra.or.it/) | – | – | – |
+| 115045 | Oristano | [comune.oristano.it](https://comune.oristano.it/it/) | municipium | maggioli-jcitygov | available |
+| 115046 | Palmas Arborea | [www.comune.palmasarborea.or.it](https://www.comune.palmasarborea.or.it/) | – | – | – |
+| 115047 | Pau | [www.comune.pau.or.it](https://www.comune.pau.or.it/it/) | joomla | halley | planned |
+| 115048 | Paulilatino | [www.comune.paulilatino.or.it](https://www.comune.paulilatino.or.it/) | – | – | – |
+| 115049 | Pompu | [www.comune.pompu.or.it](https://www.comune.pompu.or.it/) | opencity | halley | planned |
+| 115050 | Riola Sardo | [www.comune.riolasardo.or.it](https://www.comune.riolasardo.or.it/) | – | siscom | available |
+| 115051 | Ruinas | [www.comune.ruinas.or.it](https://www.comune.ruinas.or.it/) | wordpress | siscom | available |
+| 115052 | Sagama | [comune.sagama.or.it](https://comune.sagama.or.it/) | – | gazzetta-amministrativa | none |
+| 115053 | Samugheo | [www.comune.samugheo.or.it](https://www.comune.samugheo.or.it/it) | municipium | maggioli-jcitygov | available |
+| 115054 | San Nicolo' D'Arcidano | [www.comune.sannicolodarcidano.or.it](https://www.comune.sannicolodarcidano.or.it/it) | municipium | apkappa-hypersic | available |
+| 115055 | San Vero Milis | [www.comune.sanveromilis.or.it](https://www.comune.sanveromilis.or.it/it) | municipium | halley | planned |
+| 115056 | Santa Giusta | [www.comune.santagiusta.or.it](https://www.comune.santagiusta.or.it/) | – | siscom | available |
+| 115057 | Santu Lussurgiu | [www.comune.santulussurgiu.or.it](https://www.comune.santulussurgiu.or.it/it/) | joomla | halley | planned |
+| 115058 | Scano di Montiferro | [www.comune.scanodimontiferro.or.it](https://www.comune.scanodimontiferro.or.it/it) | – | – | – |
+| 115059 | Sedilo | [www.comune.sedilo.or.it](https://www.comune.sedilo.or.it/) | – | – | – |
+| 115060 | Seneghe | [www.comune.seneghe.or.it](https://www.comune.seneghe.or.it/) | – | – | – |
+| 115061 | Senis | [comune.senis.or.it](https://comune.senis.or.it/) | – | – | – |
+| 115062 | Sennariolo | [www.comune.sennariolo.or.it](https://www.comune.sennariolo.or.it/) | – | – | – |
+| 115063 | Siamaggiore | [www.comune.siamaggiore.or.it](https://www.comune.siamaggiore.or.it/) | siscom | siscom | available |
+| 115064 | Siamanna | [www.comune.siamanna.or.it](https://www.comune.siamanna.or.it/) | – | – | – |
+| 115065 | Siapiccia | [comune.siapiccia.or.it](https://comune.siapiccia.or.it/) | – | – | – |
+| 115066 | Simala | [www.comune.simala.or.it](https://www.comune.simala.or.it/) | – | – | – |
+| 115067 | Simaxis | [comune.simaxis.or.it](https://comune.simaxis.or.it/) | – | – | – |
+| 115068 | Sini | [www.comune.sini.oristano.it](https://www.comune.sini.oristano.it/) | – | siscom | available |
+| 115069 | Siris | [www.comune.siris.or.it](https://www.comune.siris.or.it/) | – | siscom | available |
+| 115070 | Soddi' | [www.comune.soddi.or.it](https://www.comune.soddi.or.it/) | – | siscom | available |
+| 115071 | Solarussa | [comune.solarussa.or.it](https://comune.solarussa.or.it/) | – | halley | planned |
+| 115072 | Sorradile | [comune.sorradile.or.it](https://comune.sorradile.or.it/) | – | – | – |
+| 115073 | Suni | [comune.suni.or.it](https://comune.suni.or.it/) | – | – | – |
+| 115074 | Tadasuni | [comune.tadasuni.or.it](https://comune.tadasuni.or.it/) | – | halley | planned |
+| 115075 | Terralba | [comune.terralba.or.it](https://comune.terralba.or.it/it) | municipium | apkappa-hypersic | available |
+| 115076 | Tinnura | [comune.tinnura.or.it](https://comune.tinnura.or.it/) | – | – | – |
+| 115077 | Tramatza | [www.comune.tramatza.or.it](https://www.comune.tramatza.or.it/) | – | – | – |
+| 115078 | Tresnuraghes | [www.comune.tresnuraghes.or.it](https://www.comune.tresnuraghes.or.it/) | – | – | – |
+| 115079 | Ula Tirso | [www.comune.ulatirso.or.it](https://www.comune.ulatirso.or.it/) | – | soluzionipa-openweb | none |
+| 115080 | Uras | [www.comune.uras.or.it](https://www.comune.uras.or.it/it) | municipium | apkappa-hypersic | available |
+| 115081 | Usellus | [www.comune.usellus.or.it](https://www.comune.usellus.or.it/) | – | siscom | available |
+| 115082 | Villa Sant'Antonio | [comune.villasantantonio.or.it](https://comune.villasantantonio.or.it/) | – | halley | planned |
+| 115083 | Villa Verde | [www.comune.villaverde.oristano.it](https://www.comune.villaverde.oristano.it/) | opencity | halley | planned |
+| 115084 | Villanova Truschedu | [comune.villanovatruschedu.or.it](https://comune.villanovatruschedu.or.it/) | – | – | – |
+| 115085 | Villaurbana | [comune.villaurbana.or.it](https://comune.villaurbana.or.it/) | – | – | – |
+| 115086 | Zeddiani | [www.comune.zeddiani.or.it](https://www.comune.zeddiani.or.it/) | wordpress-agid | wordpress-agid | available |
+| 115087 | Zerfaliu | [www.comune.zerfaliu.or.it](https://www.comune.zerfaliu.or.it/) | – | – | – |
+| 116001 | Arzana | [comune.arzana.og.it](https://comune.arzana.og.it/) | – | – | – |
+| 116002 | Barisardo | [www.comune.barisardo.og.it](https://www.comune.barisardo.og.it/) | wordpress-agid | – | – |
+| 116003 | Baunei | [www.comunedibaunei.it](https://www.comunedibaunei.it/) | – | – | – |
+| 116004 | Cardedu | [www.comune.cardedu.nu.it](https://www.comune.cardedu.nu.it/) | – | – | – |
+| 116005 | Elini | [www.elini.nu.it](https://www.elini.nu.it/) | – | – | – |
+| 116006 | Gairo | [www.comune.gairo.og.it](https://www.comune.gairo.og.it/) | – | – | – |
+| 116007 | Girasole | [www.comune.girasole.og.it](https://www.comune.girasole.og.it/) | – | – | – |
+| 116008 | Ilbono | [www.comune.ilbono.nu.it](https://www.comune.ilbono.nu.it/) | – | – | – |
+| 116009 | Jerzu | [comune.jerzu.nu.it](https://comune.jerzu.nu.it/) | – | – | – |
+| 116010 | Lanusei | [comune.lanusei.og.it](https://comune.lanusei.og.it/) | – | – | – |
+| 116011 | Loceri | [www.comuneloceri.it](https://www.comuneloceri.it/) | – | – | – |
+| 116012 | Lotzorai | [comune.lotzorai.nu.it](https://comune.lotzorai.nu.it/it) | – | halley | planned |
+| 116013 | Osini | [www.comune.osini.nu.it](https://www.comune.osini.nu.it/) | – | – | – |
+| 116014 | Perdasdefogu | [www.comune.perdasdefogu.og.it](https://www.comune.perdasdefogu.og.it/) | wordpress-agid | – | – |
+| 116015 | Talana | [www.comune.talana.nu.it](https://www.comune.talana.nu.it/) | – | – | – |
+| 116016 | Tertenia | [comune.tertenia.og.it](https://comune.tertenia.og.it/) | – | – | – |
+| 116017 | Tortoli | [comune.tortoli.og.it](https://comune.tortoli.og.it/it) | municipium | – | – |
+| 116018 | Triei | [www.comune.triei.nu.it](https://www.comune.triei.nu.it/) | – | – | – |
+| 116019 | Ulassai | [www.comune.ulassai.nu.it](https://www.comune.ulassai.nu.it/) | – | – | – |
+| 116020 | Urzulei | [www.comune.urzulei.nu.it](https://www.comune.urzulei.nu.it/it) | municipium | siscom | available |
+| 116021 | Ussassai | [comune.ussassai.og.it](https://comune.ussassai.og.it/) | – | – | – |
+| 116022 | Villagrande Strisaili | [comune.villagrandestrisaili.og.it](https://comune.villagrandestrisaili.og.it/) | – | – | – |
+| 116023 | Seui | [comune.seui.su.it](https://comune.seui.su.it/it/) | – | – | – |
+| 117001 | Arbus | [comune.arbus.su.it](https://comune.arbus.su.it/) | joomla | apkappa-hypersic | available |
+| 117002 | Barumini | [www.comune.barumini.su.it](https://www.comune.barumini.su.it/) | – | – | – |
+| 117003 | Collinas | [www.comune.collinas.vs.it](https://www.comune.collinas.vs.it/) | – | – | – |
+| 117004 | Furtei | [www.comune.furtei.ca.it](https://www.comune.furtei.ca.it/) | – | halley | planned |
+| 117005 | Genuri | [www.comunedigenuri.it](https://www.comunedigenuri.it/) | – | halley | planned |
+| 117006 | Gesturi | [www.comune.gesturi.vs.it](https://www.comune.gesturi.vs.it/) | – | – | – |
+| 117007 | Gonnosfanadiga | [www.comune.gonnosfanadiga.su.it](https://www.comune.gonnosfanadiga.su.it/) | joomla | apkappa-hypersic | available |
+| 117008 | Guspini | [www.comune.guspini.su.it](https://www.comune.guspini.su.it/it) | municipium | – | – |
+| 117009 | Las Plassas | [www.comune.lasplassas.su.it](https://www.comune.lasplassas.su.it/) | – | siscom | available |
+| 117010 | Lunamatrona | [www.comune.lunamatrona.ca.it](https://www.comune.lunamatrona.ca.it/) | – | siscom | available |
+| 117011 | Pabillonis | [www.comune.pabillonis.vs.it](https://www.comune.pabillonis.vs.it/) | wordpress-agid | – | – |
+| 117012 | Pauli Arbarei | [www.comune.pauliarbarei.su.it](https://www.comune.pauliarbarei.su.it/) | – | – | – |
+| 117013 | Samassi | [www.comune.samassi.ca.it](https://www.comune.samassi.ca.it/) | – | – | – |
+| 117014 | San Gavino Monreale | [www.comune.sangavinomonreale.su.it](https://www.comune.sangavinomonreale.su.it/) | – | – | – |
+| 117015 | Sanluri | [www.comune.sanluri.su.it](https://www.comune.sanluri.su.it/) | wordpress-agid | wordpress-agid | available |
+| 117016 | Sardara | [www.comune.sardara.vs.it](https://www.comune.sardara.vs.it/) | – | – | – |
+| 117017 | Segariu | [www.comune.segariu.su.it](https://www.comune.segariu.su.it/) | – | – | – |
+| 117018 | Serramanna | [www.comune.serramanna.ca.it](https://www.comune.serramanna.ca.it/) | – | comuneweb | none |
+| 117019 | Serrenti | [www.comune.serrenti.su.it](https://www.comune.serrenti.su.it/) | – | – | – |
+| 117020 | Setzu | [www.comunedisetzu.it](https://www.comunedisetzu.it/) | – | halley | planned |
+| 117021 | Siddi | [www.comune.siddi.su.it](https://www.comune.siddi.su.it/) | – | – | – |
+| 117022 | Tuili | [www.comunetuili.it](https://www.comunetuili.it/) | – | gazzetta-amministrativa | none |
+| 117023 | Turri | [www.comune.turri.su.it](https://www.comune.turri.su.it/it/) | joomla | halley | planned |
+| 117024 | Ussaramanna | [comune.ussaramanna.su.it](https://comune.ussaramanna.su.it/) | – | – | – |
+| 117025 | Villacidro | [comune.villacidro.su.it](https://comune.villacidro.su.it/) | – | halley | planned |
+| 117026 | Villamar | [www.comunevillamar.it](https://www.comunevillamar.it/) | – | – | – |
+| 117027 | Villanovaforru | [www.comune.villanovaforru.su.it](https://www.comune.villanovaforru.su.it/) | – | – | – |
+| 117028 | Villanovafranca | [www.comune.villanovafranca.ca.it](https://www.comune.villanovafranca.ca.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 118001 | Armungia | [www.comune.armungia.ca.it](https://www.comune.armungia.ca.it/) | – | – | – |
+| 118002 | Assemini | [www.comune.assemini.ca.it](https://www.comune.assemini.ca.it/) | – | apkappa-hypersic | available |
+| 118003 | Ballao | [www.comune.ballao.su.it](https://www.comune.ballao.su.it/) | wordpress-agid | – | – |
+| 118004 | Barrali | [www.comune.barrali.ca.it](https://www.comune.barrali.ca.it/) | – | – | – |
+| 118005 | Burcei | [www.comune.burcei.su.it](https://www.comune.burcei.su.it/) | joomla | apkappa-hypersic | available |
+| 118006 | Cagliari | [www.comune.cagliari.it](https://www.comune.cagliari.it/portale/) | – | – | – |
+| 118007 | Capoterra | [www.comune.capoterra.ca.it](https://www.comune.capoterra.ca.it/it/index.html) | – | apkappa-hypersic | available |
+| 118008 | Castiadas | [www.comune.castiadas.su.it](https://www.comune.castiadas.su.it/it) | municipium | halley | planned |
+| 118009 | Decimomannu | [comune.decimomannu.ca.it](https://comune.decimomannu.ca.it/it/) | – | – | – |
+| 118010 | Decimoputzu | [www.comune.decimoputzu.ca.it](https://www.comune.decimoputzu.ca.it/) | – | – | – |
+| 118011 | Dolianova | [www.comune.dolianova.ca.it](https://www.comune.dolianova.ca.it/) | – | soluzionipa-openweb | none |
+| 118012 | Domus De Maria | [www.comune.domusdemaria.ca.it](https://www.comune.domusdemaria.ca.it/it) | municipium | maggioli-jcitygov | available |
+| 118013 | Donori | [comune.donori.su.it](https://comune.donori.su.it/it) | municipium | halley | planned |
+| 118014 | Elmas | [www.comune.elmas.ca.it](https://www.comune.elmas.ca.it/) | – | – | – |
+| 118015 | Escalaplano | [www.comune.escalaplano.ca.it](https://www.comune.escalaplano.ca.it/) | opencity | – | – |
+| 118016 | Escolca | [www.comune.escolca.ca.it](https://www.comune.escolca.ca.it/) | opencity | – | – |
+| 118017 | Esterzili | [comune.esterzili.su.it](https://comune.esterzili.su.it/) | – | halley | planned |
+| 118018 | Genoni | [comune.genoni.su.it](https://comune.genoni.su.it/) | wordpress | halley | planned |
+| 118019 | Gergei | [comune.gergei.ca.it](https://comune.gergei.ca.it/) | – | halley | planned |
+| 118020 | Gesico | [www.comune.gesico.su.it](https://www.comune.gesico.su.it/) | – | – | – |
+| 118021 | Goni | [www.comune.goni.ca.it](https://www.comune.goni.ca.it/) | – | – | – |
+| 118022 | Guamaggiore | [comune.guamaggiore.su.it](https://comune.guamaggiore.su.it/) | joomla | apkappa-hypersic | available |
+| 118023 | Guasila | [www.comune.guasila.su.it](https://www.comune.guasila.su.it/) | – | – | – |
+| 118024 | Isili | [comune.isili.ca.it](https://comune.isili.ca.it/) | – | halley | planned |
+| 118025 | Mandas | [www.comune.mandas.su.it](https://www.comune.mandas.su.it/) | joomla | apkappa-hypersic | available |
+| 118026 | Maracalagonis | [www.comune.maracalagonis.ca.it](https://www.comune.maracalagonis.ca.it/) | – | gazzetta-amministrativa | none |
+| 118027 | Monastir | [www.comune.monastir.su.it](https://www.comune.monastir.su.it/) | – | – | – |
+| 118028 | Monserrato | [www.comune.monserrato.ca.it](https://www.comune.monserrato.ca.it/it) | municipium | etrasparenza | none |
+| 118029 | Muravera | [www.comunedimuravera.it](https://www.comunedimuravera.it/) | – | apkappa-hypersic | available |
+| 118030 | Nuragus | [www.comune.nuragus.ca.it](https://www.comune.nuragus.ca.it/) | – | – | – |
+| 118031 | Nurallao | [www.comune.nurallao.su.it](https://www.comune.nurallao.su.it/it) | municipium | halley | planned |
+| 118032 | Nuraminis | [www.comune.nuraminis.ca.it](https://www.comune.nuraminis.ca.it/) | – | – | – |
+| 118033 | Nurri | [comune.nurri.su.it](https://comune.nurri.su.it/) | – | halley | planned |
+| 118034 | Orroli | [www.comune.orroli.su.it](https://www.comune.orroli.su.it/) | – | halley | planned |
+| 118035 | Ortacesus | [comune.ortacesus.su.it](https://comune.ortacesus.su.it/) | – | halley | planned |
+| 118036 | Pimentel | [www.comune.pimentel.ca.it](https://www.comune.pimentel.ca.it/) | – | halley | planned |
+| 118037 | Pula | [www.comune.pula.ca.it](https://www.comune.pula.ca.it/) | – | – | – |
+| 118038 | Quartu Sant'Elena | [www.comune.quartu.ca.it](https://www.comune.quartu.ca.it/) | joomla | apkappa-hypersic | available |
+| 118039 | Quartucciu | [www.comune.quartucciu.ca.it](https://www.comune.quartucciu.ca.it/) | – | – | – |
+| 118040 | Sadali | [www.comune.sadali.ca.it](https://www.comune.sadali.ca.it/hh/index.php) | – | – | – |
+| 118041 | Samatzai | [www.comune.samatzai.ca.it](https://www.comune.samatzai.ca.it/) | – | – | – |
+| 118042 | San Basilio | [comune.sanbasilio.su.it](https://comune.sanbasilio.su.it/) | – | – | – |
+| 118043 | San Nicolo' Gerrei | [www.comune.sannicologerrei.ca.it](https://www.comune.sannicologerrei.ca.it/) | wordpress-agid | – | – |
+| 118044 | San Sperate | [www.comune.sansperate.ca.it](https://www.comune.sansperate.ca.it/) | – | – | – |
+| 118045 | San Vito | [www.comune.sanvito.su.it](https://www.comune.sanvito.su.it/it) | municipium | maggioli-jcitygov | available |
+| 118046 | Sant'Andrea Frius | [www.comune.santandreafrius.ca.it](https://www.comune.santandreafrius.ca.it/) | – | – | – |
+| 118047 | Sarroch | [comune.sarroch.ca.it](https://comune.sarroch.ca.it/) | – | soluzionipa-openweb | none |
+| 118048 | Selargius | [www.comune.selargius.ca.it](https://www.comune.selargius.ca.it/) | – | isweb | none |
+| 118049 | Selegas | [www.comune.selegas.ca.it](https://www.comune.selegas.ca.it/) | – | – | – |
+| 118050 | Senorbi' | [www.comune.senorbi.su.it](https://www.comune.senorbi.su.it/) | – | – | – |
+| 118051 | Serdiana | [www.comune.serdiana.su.it](https://www.comune.serdiana.su.it/) | – | – | – |
+| 118052 | Serri | [www.comune.serri.su.it](https://www.comune.serri.su.it/) | – | – | – |
+| 118053 | Sestu | [comune.sestu.ca.it](https://comune.sestu.ca.it/) | wordpress | onlinepa | none |
+| 118054 | Settimo San Pietro | [www.comune.settimosanpietro.ca.it](https://www.comune.settimosanpietro.ca.it/) | – | – | – |
+| 118056 | Siliqua | [www.comune.siliqua.ca.it](https://www.comune.siliqua.ca.it/) | – | – | – |
+| 118057 | Silius | [www.comune.silius.ca.it](https://www.comune.silius.ca.it/) | – | – | – |
+| 118058 | Sinnai | [www.comune.sinnai.ca.it](https://www.comune.sinnai.ca.it/) | – | soluzionipa-openweb | none |
+| 118059 | Siurgus Donigala | [www.comune.siurgusdonigala.ca.it](https://www.comune.siurgusdonigala.ca.it/) | – | – | – |
+| 118060 | Soleminis | [www.comune.soleminis.su.it](https://www.comune.soleminis.su.it/) | – | halley | planned |
+| 118061 | Suelli | [www.comunesuelli.it](https://www.comunesuelli.it/) | – | – | – |
+| 118063 | Ussana | [www.comune.ussana.ca.it](https://www.comune.ussana.ca.it/) | – | – | – |
+| 118064 | Uta | [comune.uta.ca.it](https://comune.uta.ca.it/) | – | halley | planned |
+| 118065 | Vallermosa | [www.comune.vallermosa.su.it](https://www.comune.vallermosa.su.it/) | opencity | halley | planned |
+| 118066 | Villa San Pietro | [www.comune.villasanpietro.ca.it](https://www.comune.villasanpietro.ca.it/) | – | – | – |
+| 118067 | Villanova Tulo | [www.comune.villanovatulo.ca.it](https://www.comune.villanovatulo.ca.it/) | wordpress-agid | dg-egov | none |
+| 118068 | Villaputzu | [comune.villaputzu.su.it](https://comune.villaputzu.su.it/index.php) | – | – | – |
+| 118069 | Villasalto | [www.comune.villasalto.ca.it](https://www.comune.villasalto.ca.it/) | – | halley | planned |
+| 118070 | Villasimius | [www.comune.villasimius.ca.it](https://www.comune.villasimius.ca.it/) | – | – | – |
+| 118071 | Villasor | [comune.villasor.su.it](https://comune.villasor.su.it/) | – | – | – |
+| 118072 | Villaspeciosa | [www.comune.villaspeciosa.ca.it](https://www.comune.villaspeciosa.ca.it/it) | municipium | halley | planned |
+| 119001 | Buggerru | [www.comunebuggerru.it](https://www.comunebuggerru.it/it/index.html) | – | halley | planned |
+| 119002 | Calasetta | [comune.calasetta.ci.it](https://comune.calasetta.ci.it/) | wordpress-agid | – | – |
+| 119003 | Carbonia | [www.comune.carbonia.su.it](https://www.comune.carbonia.su.it/) | wordpress-agid | – | – |
+| 119004 | Carloforte | [www.comune.carloforte.su.it](https://www.comune.carloforte.su.it/it) | municipium | – | – |
+| 119005 | Domusnovas | [www.comune.domusnovas.ci.it](https://www.comune.domusnovas.ci.it/) | – | – | – |
+| 119006 | Fluminimaggiore | [www.comune.fluminimaggiore.su.it](https://www.comune.fluminimaggiore.su.it/) | wordpress-agid | – | – |
+| 119007 | Giba | [www.comune.giba.su.it](https://www.comune.giba.su.it/it) | municipium | maggioli-jcitygov | available |
+| 119008 | Gonnesa | [www.comune.gonnesa.ca.it](https://www.comune.gonnesa.ca.it/it/) | – | – | – |
+| 119009 | Iglesias | [www.comune.iglesias.ca.it](https://www.comune.iglesias.ca.it/it/index.html) | – | – | – |
+| 119010 | Masainas | [www.comune.masainas.ci.it](https://www.comune.masainas.ci.it/) | – | – | – |
+| 119011 | Musei | [comune.musei.ci.it](https://comune.musei.ci.it/) | – | – | – |
+| 119012 | Narcao | [www.comune.narcao.su.it](https://www.comune.narcao.su.it/it) | municipium | – | – |
+| 119013 | Nuxis | [www.comune.nuxis.su.it](https://www.comune.nuxis.su.it/) | – | – | – |
+| 119014 | Perdaxius | [www.comune.perdaxius.su.it](https://www.comune.perdaxius.su.it/) | – | – | – |
+| 119015 | Piscinas | [www.comune.piscinas.ci.it](https://www.comune.piscinas.ci.it/) | – | – | – |
+| 119016 | Portoscuso | [www.comune.portoscuso.ci.it](https://www.comune.portoscuso.ci.it/it) | drupal | soluzionipa-openweb | none |
+| 119017 | San Giovanni Suergiu | [comune.sangiovannisuergiu.ci.it](https://comune.sangiovannisuergiu.ci.it/) | wordpress | gazzetta-amministrativa | none |
+| 119018 | Santadi | [www.comune.santadi.su.it](https://www.comune.santadi.su.it/santadi/) | – | apkappa-hypersic | available |
+| 119019 | Sant'Anna Arresi | [www.comune.santannaarresi.su.it](https://www.comune.santannaarresi.su.it/) | – | – | – |
+| 119020 | Sant'Antioco | [comune.santantioco.su.it](https://comune.santantioco.su.it/portal) | – | – | – |
+| 119021 | Tratalias | [comune.tratalias.su.it](https://comune.tratalias.su.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 119022 | Villamassargia | [www.comune.villamassargia.ca.it](https://www.comune.villamassargia.ca.it/) | – | – | – |
+| 119023 | Villaperuccio | [www.comune.villaperuccio.ci.it](https://www.comune.villaperuccio.ci.it/) | – | – | – |
+| 119024 | Teulada | [comune.teulada.su.it](https://comune.teulada.su.it/) | wordpress-agid | gazzetta-amministrativa | none |

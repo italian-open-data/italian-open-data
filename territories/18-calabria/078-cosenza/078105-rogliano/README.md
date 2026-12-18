@@ -6,9 +6,9 @@ ISTAT 078105 · Province of Cosenza · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 30 % | 0 / 3 |
+| 5.6 | 11.1 % | 30 % | 3 / 3 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -37,22 +37,13 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 **A08 · Real estate and asset management** — score 0, medium priority
 - Publish "Real estate and asset management" as CSV or GEOJSON.
 
-**A10 · Town planning** — score 0, medium priority
-- None of the links works: fix or replace them.
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
 **A11 · Environmental information** — score 0, medium priority
 - Publish "Environmental information" as CSV.
 
-
-## Links that do not work
-
-| Dataset | Link | Problem | Since |
-|---|---|---|---|
-| A10 | <http://trasparenzarogliano.asmenet.it/index.php?action=index&p=295&event=vediallegato&id=103&seq=fileupload&allegato=fileupload&bid=632> | not_checked | – |
-| A10 | <http://trasparenzarogliano.asmenet.it/index.php?action=index&p=295&event=vediallegato&id=103&seq=fileupload_1&allegato=fileupload&bid=632> | not_checked | – |
-| A10 | <http://trasparenzarogliano.asmenet.it/index.php?action=index&p=295&event=vediallegato&id=103&seq=fileupload_2&allegato=fileupload&bid=632> | not_checked | – |
+**A10 · Town planning** — score 61.5, medium priority
+- Also publish it in a machine-readable format (SHP or GEOJSON).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 
 ## All datasets
@@ -68,7 +59,7 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | missing | – | 2025 | – | – | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |

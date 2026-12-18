@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "060011"
+name: "Atina"
+province:
+  istat_code: "060"
+  name: "Frosinone"
+  code: "FR"
+region:
+  istat_code: "12"
+  name: "Lazio"
+size_class: small
+population: { value: 4079, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.atina.fr.it/
+transparency_section: http://www.trasparenza.tinnservice.com:8010/traspamm/home/00275650604/?idperiodosezioni=2
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

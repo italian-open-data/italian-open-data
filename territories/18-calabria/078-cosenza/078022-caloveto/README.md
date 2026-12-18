@@ -6,9 +6,9 @@ ISTAT 078022 · Province of Cosenza · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 24.9 | 63.6 % | 36.7 % | 26 / 34 |
+| 29.8 | 63.6 % | 36.7 % | 34 / 34 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -22,13 +22,6 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 **A09 · Public works programme** — score 0, high priority
 - Publish "Public works programme" as CSV.
 
-**A02 · Annual financial statement** — score 28.3, high priority
-- The 2024 edition is listed but its links do not work.
-- Also publish it in a machine-readable format (CSV).
-- Publish the 2025 edition (due since 2026-06).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
 **A05 · Grants, subsidies and economic benefits** — score 40, high priority
 - Also publish it in a machine-readable format (CSV).
 - Publish the 2025 edition (due since 2026-03).
@@ -38,6 +31,12 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 **A01 · Budget forecast** — score 58.7, high priority
 - Also publish it in a machine-readable format (CSV).
 - Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A02 · Annual financial statement** — score 58.7, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2025 edition (due since 2026-06).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
@@ -65,33 +64,17 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A12 · Integrated activity and organisation plan (PIAO)** — score 40.3, low priority
-- The 2026 edition is listed but its links do not work.
-- Publish the 2026 edition (due since 2026-05).
+**A12 · Integrated activity and organisation plan (PIAO)** — score 71.7, low priority
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
-
-
-## Links that do not work
-
-| Dataset | Link | Problem | Since |
-|---|---|---|---|
-| A01 | <http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=508&event=vediallegato&id=618&seq=fileupload&allegato=fileupload&bid=821> | timeout | 2026-12-18 |
-| A01 | <http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=508&event=vediallegato&id=621&seq=fileupload&allegato=fileupload&bid=821> | timeout | 2026-12-18 |
-| A02 | <http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=509&event=vediallegato&id=610&seq=fileupload&allegato=fileupload&bid=820> | timeout | 2026-12-18 |
-| A02 | <http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=509&event=vediallegato&id=611&seq=fileupload_1&allegato=fileupload&bid=820> | timeout | 2026-12-18 |
-| A02 | <http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=509&event=vediallegato&id=622&seq=fileupload&allegato=fileupload&bid=820> | timeout | 2026-12-18 |
-| A02 | <http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=509&event=vediallegato&id=622&seq=fileupload_1&allegato=fileupload&bid=820> | timeout | 2026-12-18 |
-| A12 | <http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=596&event=vediallegato&id=607&seq=fileupload&allegato=fileupload&bid=956> | timeout | 2026-12-18 |
-| A12 | <http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=596&event=vediallegato&id=625&seq=fileupload&allegato=fileupload&bid=956> | timeout | 2026-12-18 |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2025 | 2026 | PDF-TEXT | 6 / 8 | 58.7 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2023 | 2025 | PDF-TEXT | 2 / 6 | 28.3 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2025 | 2026 | PDF-TEXT | 8 / 8 | 58.7 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2024 | 2025 | PDF-TEXT | 6 / 6 | 58.7 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2016-Q4 | 2026-Q3 | OLE2 | 3 / 3 | 40 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2016 | 2025 | HTML | 1 / 1 | 40 |
@@ -101,7 +84,7 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | missing | – | 2026 | – | – | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2025 | 2026 | PDF-TEXT | 3 / 5 | 40.3 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2026 | 2026 | PDF-TEXT | 5 / 5 | 71.7 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |

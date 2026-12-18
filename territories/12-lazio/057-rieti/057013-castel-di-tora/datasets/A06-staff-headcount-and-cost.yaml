@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Castel di Tora"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelditora/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=269
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelditora/portale/trasparenza/getfile.aspx?ref=2561
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelditora/portale/trasparenza/getfile.aspx?ref=2560
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelditora/portale/trasparenza/getfile.aspx?ref=2558
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelditora/portale/trasparenza/getfile.aspx?ref=2559
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 4 more publications whose title gives no period, e.g. 'Conto annuale del personale'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "066032"
+name: "Celano"
+province:
+  istat_code: "066"
+  name: "L'Aquila"
+  code: "AQ"
+region:
+  istat_code: "13"
+  name: "Abruzzo"
+size_class: medium
+population: { value: 10121, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.celano.aq.it/
+transparency_section: https://dgegovpa.it/Celano/AmministrazioneTrasparente/AmministrazioneTrasparente
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

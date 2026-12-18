@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A11 · Environmental information (Informazioni ambientali)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
+# Field reference: CONTRIBUTING.md
+expected: A11
+status: published
+holder: "Comune di Tivoli"
+landing_page: https://www.comune.tivoli.rm.it/amministrazione-trasparente/informazioni-ambientali
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L182/20/4259220_RelazioneAttivitaSettoreX_000068048.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L182/20/4259210_RelazioneAttivitaSettoreX-Isemestre2024_000068040.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/L182/20/4259213_Link_000068043.html
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

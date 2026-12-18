@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Forano"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsforano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=102
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsforano/portale/trasparenza/getfile.aspx?ref=1542
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsforano/portale/trasparenza/getfile.aspx?ref=1543
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsforano/portale/trasparenza/getfile.aspx?ref=1557
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsforano/portale/trasparenza/getfile.aspx?ref=1581
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsforano/portale/trasparenza/getfile.aspx?ref=1582
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsforano/portale/trasparenza/getfile.aspx?ref=1583
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsforano/portale/trasparenza/getfile.aspx?ref=848
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsforano/portale/trasparenza/getfile.aspx?ref=849
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsforano/portale/trasparenza/getfile.aspx?ref=850
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'DELIBERA NR.21 ( GIUNTA COMUNALE) del: 11/04/2025 · Bilancio Consuntivo'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

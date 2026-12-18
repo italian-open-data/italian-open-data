@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "117004"
+name: "Furtei"
+province:
+  istat_code: "117"
+  name: "Medio Campidano"
+  code: null
+region:
+  istat_code: "20"
+  name: "Sardegna"
+size_class: small
+population: { value: 1474, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.furtei.ca.it/
+transparency_section: https://sol.comune.furtei.ca.it/c111022/zf/index.php/trasparenza/index/index
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

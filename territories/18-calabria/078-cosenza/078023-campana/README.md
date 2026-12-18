@@ -6,9 +6,9 @@ ISTAT 078023 · Province of Cosenza · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 12.9 | 30 % | 33.3 % | 13 / 17 |
+| 16.5 | 40 % | 33.3 % | 17 / 17 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -34,12 +34,6 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A06 · Staff headcount and cost** — score 0, medium priority
-- None of the links works: fix or replace them.
-- Publish the 2025 edition (due since 2026-07).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
 **A08 · Real estate and asset management** — score 0, medium priority
 - Publish "Real estate and asset management" as CSV or GEOJSON.
 
@@ -48,6 +42,12 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 
 **A11 · Environmental information** — score 0, medium priority
 - Publish "Environmental information" as CSV.
+
+**A06 · Staff headcount and cost** — score 40, medium priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2025 edition (due since 2026-07).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A07 · Staff absence rates** — score 0, low priority
 - Publish "Staff absence rates" as CSV.
@@ -58,32 +58,22 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 - Describe the content and the date of the last update on the landing page.
 
 
-## Links that do not work
-
-| Dataset | Link | Problem | Since |
-|---|---|---|---|
-| A01 | <https://trasparenzacampana.asmenet.it/index.php?action=index&p=416&event=vediallegato&id=210&seq=fileupload_1&allegato=fileupload&bid=762> | network_error | 2026-12-18 |
-| A06 | <https://trasparenzacampana.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=211&seq=fileupload&allegato=fileupload&bid=588> | timeout | 2026-12-18 |
-| A12 | <https://trasparenzacampana.asmenet.it/index.php?action=index&p=688&event=vediallegato&id=228&seq=fileupload_1&allegato=fileupload&bid=1130> | timeout | 2026-12-18 |
-| A12 | <https://trasparenzacampana.asmenet.it/index.php?action=index&p=688&event=vediallegato&id=228&seq=fileupload_2&allegato=fileupload&bid=1130> | timeout | 2026-12-18 |
-
-
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2022 | 2026 | PDF-TEXT | 5 / 6 | 40 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2022 | 2026 | PDF-TEXT | 6 / 6 | 40 |
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2021 | 2025 | PDF-TEXT | 7 / 7 | 40 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2022 | 2025 | PDF-TEXT | 1 / 1 | 40 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | missing | – | 2025 | – | – | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2024 | 2026 | PDF-TEXT | 1 / 3 | 43.3 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2024 | 2026 | PDF-TEXT | 3 / 3 | 43.3 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |

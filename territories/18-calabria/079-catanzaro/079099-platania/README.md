@@ -6,9 +6,9 @@ ISTAT 079099 · Province of Catanzaro · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 26.7 % | 0 / 22 |
+| 29.9 | 50 % | 26.7 % | 22 / 22 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,30 +16,18 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 0, high priority
-- None of the links works: fix or replace them.
+**A03 · Payments data** — score 0, high priority
+- Publish "Payments data" as CSV.
+
+**A01 · Budget forecast** — score 58.7, high priority
+- Also publish it in a machine-readable format (CSV).
 - Publish the 2026 edition (due since 2026-05).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A02 · Annual financial statement** — score 0, high priority
-- None of the links works: fix or replace them.
+**A02 · Annual financial statement** — score 58.7, high priority
+- Also publish it in a machine-readable format (CSV).
 - Publish the 2025 edition (due since 2026-06).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
-**A03 · Payments data** — score 0, high priority
-- Publish "Payments data" as CSV.
-
-**A04 · Payment timeliness indicator** — score 0, medium priority
-- None of the links works: fix or replace them.
-- Publish the 2026-Q3 edition (due since 2026-11).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
-**A06 · Staff headcount and cost** — score 0, medium priority
-- None of the links works: fix or replace them.
-- Publish the 2025 edition (due since 2026-07).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
@@ -52,45 +40,28 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 **A11 · Environmental information** — score 0, medium priority
 - Publish "Environmental information" as CSV.
 
+**A04 · Payment timeliness indicator** — score 40, medium priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
-## Links that do not work
-
-| Dataset | Link | Problem | Since |
-|---|---|---|---|
-| A01 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=446&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=446&seq=fileupload_1&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=446&seq=fileupload_2&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=472&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=472&seq=fileupload_1&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=471&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=531&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=530&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=530&seq=fileupload_1&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=323&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=323&seq=fileupload_1&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=476&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=476&seq=fileupload_1&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=476&seq=fileupload_2&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=544&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=544&seq=fileupload_1&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=544&seq=fileupload_2&allegato=fileupload&bid=619> | not_checked | – |
-| A04 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=345&event=vediallegato&id=478&seq=fileupload&allegato=fileupload&bid=629> | not_checked | – |
-| A04 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=345&event=vediallegato&id=546&seq=fileupload&allegato=fileupload&bid=629> | not_checked | – |
-| A06 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=554&seq=fileupload&allegato=fileupload&bid=588> | not_checked | – |
-| A06 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=554&seq=fileupload_1&allegato=fileupload&bid=588> | not_checked | – |
-| A06 | <http://trasparenzaplatania.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=554&seq=fileupload_2&allegato=fileupload&bid=588> | not_checked | – |
+**A06 · Staff headcount and cost** — score 68.3, medium priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 8 | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2025 | 2026 | PDF-TEXT | 9 / 9 | 58.7 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2024 | 2025 | PDF-TEXT | 8 / 8 | 58.7 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | missing | – | 2026-Q3 | – | – | 0 |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 2 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2024-Q4 | 2026-Q3 | PDF-TEXT | 2 / 2 | 40 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2025 | 2025 | PDF-TEXT | 3 / 3 | 68.3 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | missing | – | 2025 | – | – | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |

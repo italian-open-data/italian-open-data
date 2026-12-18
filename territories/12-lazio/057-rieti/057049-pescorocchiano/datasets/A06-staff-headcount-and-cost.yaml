@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Pescorocchiano"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmspescorocchiano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspescorocchiano/portale/trasparenza/getfile.aspx?ref=517
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspescorocchiano/portale/trasparenza/getfile.aspx?ref=518
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspescorocchiano/portale/trasparenza/getfile.aspx?ref=400
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspescorocchiano/portale/trasparenza/getfile.aspx?ref=401
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspescorocchiano/portale/trasparenza/getfile.aspx?ref=402
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 2 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

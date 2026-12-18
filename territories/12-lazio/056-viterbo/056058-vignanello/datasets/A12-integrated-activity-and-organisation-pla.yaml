@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Vignanello"
+landing_page: https://www.comune.vignanello.vt.it/Menu?IDDettaglio=181731
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.vignanello.vt.it/portals/1692/SiscomArchivio/8/PIAO%202026-2028_003.pdf
+        declared_format: PDF
+      - url: https://www.comune.vignanello.vt.it/portals/1692/SiscomArchivio/8/PIAO%202026-2028_002.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vignanello.vt.it/portals/1692/SiscomArchivio/8/PIAO%20TRIENNIO%202025-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.vignanello.vt.it/portals/1692/SiscomArchivio/8/PIAO%20TRIENNIO%202025-2027_002.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.vignanello.vt.it/portals/1692/SiscomArchivio/8/PIAO%202023-2025_005.pdf
+        declared_format: PDF
+      - url: https://www.comune.vignanello.vt.it/portals/1692/SiscomArchivio/8/PIAO%202023-2025_004.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 4 more publications whose title gives no period, e.g. 'PIAO 26-28_AGGIORNAMENTO'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

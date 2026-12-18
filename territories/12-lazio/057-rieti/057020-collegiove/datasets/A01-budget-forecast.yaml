@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Collegiove"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmscollegiove/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=110
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscollegiove/portale/trasparenza/getfile.aspx?ref=285
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscollegiove/portale/trasparenza/getfile.aspx?ref=286
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscollegiove/portale/trasparenza/getfile.aspx?ref=287
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscollegiove/portale/trasparenza/getfile.aspx?ref=288
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscollegiove/portale/trasparenza/getfile.aspx?ref=166
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscollegiove/portale/trasparenza/getfile.aspx?ref=167
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

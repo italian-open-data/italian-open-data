@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A03 · Payments data (Dati sui pagamenti)
+# Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
+# Field reference: CONTRIBUTING.md
+expected: A03
+status: published
+holder: "Comune di Tivoli"
+landing_page: https://www.comune.tivoli.rm.it/amministrazione-trasparente/pagamenti-dellamministrazione/dati-sui-pagamenti
+license: null
+documented: false
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L182/81/4273140_REPORT_ITP_-_Fatture_Incluse_-_2026-1_per_dati_sui_pagamenti_000064748.csv
+        declared_format: CSV
+      - url: https://trasparenza.parsec326.it/repo/docs/L182/81/4273141_REPORT_ITP_-_Fatture_Incluse_-_2026-2__000064749.csv
+        declared_format: CSV
+      - url: https://trasparenza.parsec326.it/repo/docs/L182/81/4273142_REPORT_ITP_-_Fatture_Incluse_-_2026-3_000068464.csv
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L182/81/3903342_Prospetto_riassuntivo_pagamenti_quarto_trimestre_2025_000057200.pdf
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/L182/81/3903341_Prospetto_riassuntivo_pagamenti_terzo_trimestre_2025_000052619.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

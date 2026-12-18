@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Vasanello"
+landing_page: https://www.comune.vasanello.vt.it/Menu?IDDettaglio=313769
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.vasanello.vt.it/portals/2233/SiscomArchivio/8/Bilancio%20di%20previsione%202023-2025%20formato%20tabellare.zip
+        declared_format: ZIP
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.vasanello.vt.it/portals/2233/SiscomArchivio/8/CC-2022-00020.pdf
+        declared_format: PDF
+      - url: https://www.comune.vasanello.vt.it/portals/2233/SiscomArchivio/8/Bilancio%20di%20previsione%202022-2024%20formato%20tabellare.zip
+        declared_format: ZIP
+      - url: https://www.comune.vasanello.vt.it/portals/2233/SiscomArchivio/8/CC-2022-00020-A2.Zip
+        declared_format: ZIP
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.vasanello.vt.it/portals/2233/SiscomArchivio/8/ilovepdf_merged4.pdf
+        declared_format: PDF
+      - url: https://www.comune.vasanello.vt.it/portals/2233/SiscomArchivio/8/Bilancio%20di%20previsione%202021-2023%20formato%20tabellare.zip
+        declared_format: ZIP
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

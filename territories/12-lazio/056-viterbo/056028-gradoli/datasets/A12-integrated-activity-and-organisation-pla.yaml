@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Gradoli"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsgradoli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgradoli/portale/trasparenza/getfile.aspx?ref=623
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgradoli/portale/trasparenza/getfile.aspx?ref=624
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgradoli/portale/trasparenza/getfile.aspx?ref=625
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgradoli/portale/trasparenza/getfile.aspx?ref=513
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgradoli/portale/trasparenza/getfile.aspx?ref=514
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgradoli/portale/trasparenza/getfile.aspx?ref=515
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgradoli/portale/trasparenza/getfile.aspx?ref=321
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgradoli/portale/trasparenza/getfile.aspx?ref=322
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgradoli/portale/trasparenza/getfile.aspx?ref=323
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

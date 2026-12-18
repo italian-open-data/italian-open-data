@@ -6,9 +6,9 @@ ISTAT 102016 · Province of Vibo Valentia · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 26.7 % | 0 / 13 |
+| 30.4 | 37.5 % | 26.7 % | 13 / 13 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,29 +16,21 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 0, high priority
-- None of the links works: fix or replace them.
-- Publish the 2026 edition (due since 2026-05).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
-**A02 · Annual financial statement** — score 0, high priority
-- None of the links works: fix or replace them.
-- Publish the 2025 edition (due since 2026-06).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
 **A03 · Payments data** — score 0, high priority
 - Publish "Payments data" as CSV.
 
-**A04 · Payment timeliness indicator** — score 0, medium priority
-- Publish "Payment timeliness indicator" as CSV.
-
-**A06 · Staff headcount and cost** — score 0, medium priority
-- None of the links works: fix or replace them.
-- Publish the 2025 edition (due since 2026-07).
+**A01 · Budget forecast** — score 68.3, high priority
+- Also publish it in a machine-readable format (CSV).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
+
+**A02 · Annual financial statement** — score 68.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Publish "Payment timeliness indicator" as CSV.
 
 **A10 · Town planning** — score 0, medium priority
 - Publish "Town planning" as SHP or GEOJSON.
@@ -46,39 +38,25 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC �
 **A11 · Environmental information** — score 0, medium priority
 - Publish "Environmental information" as CSV.
 
+**A06 · Staff headcount and cost** — score 68.3, medium priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
 **A07 · Staff absence rates** — score 0, low priority
 - Publish "Staff absence rates" as CSV.
-
-
-## Links that do not work
-
-| Dataset | Link | Problem | Since |
-|---|---|---|---|
-| A01 | <http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=78&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=74&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=154&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=154&seq=fileupload_1&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=154&seq=fileupload_2&allegato=fileupload&bid=619> | not_checked | – |
-| A01 | <http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=383&event=vediallegato&id=297&seq=fileupload&allegato=fileupload&bid=712> | not_checked | – |
-| A01 | <http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=383&event=vediallegato&id=297&seq=fileupload_1&allegato=fileupload&bid=712> | not_checked | – |
-| A02 | <http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=73&seq=fileupload&allegato=fileupload&bid=619> | not_checked | – |
-| A02 | <http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=296&seq=fileupload&allegato=fileupload&bid=711> | not_checked | – |
-| A02 | <http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=296&seq=fileupload_1&allegato=fileupload&bid=711> | not_checked | – |
-| A02 | <http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=296&seq=fileupload_2&allegato=fileupload&bid=711> | not_checked | – |
-| A06 | <http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=278&seq=fileupload&allegato=fileupload&bid=588> | not_checked | – |
-| A06 | <http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=278&seq=fileupload_1&allegato=fileupload&bid=588> | not_checked | – |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 7 | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 4 | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2026 | 2026 | PDF-TEXT | 7 / 7 | 68.3 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | PDF-TEXT | 4 / 4 | 68.3 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 2 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2025 | 2025 | PDF-TEXT | 2 / 2 | 68.3 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
