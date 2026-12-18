@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "061038"
+name: "Gallo Matese"
+province:
+  istat_code: "061"
+  name: "Caserta"
+  code: "CE"
+region:
+  istat_code: "15"
+  name: "Campania"
+size_class: small
+population: { value: 439, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.gallomatese.ce.it/
+transparency_section: https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n200695&w3cbt=S
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

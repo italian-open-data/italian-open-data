@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Casalbore"
+landing_page: http://casalbore.openacta.it/index.php?action=index&p=337
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: http://casalbore.openacta.it/index.php?action=index&p=337&event=vediallegato&id=408&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+      - url: http://casalbore.openacta.it/index.php?action=index&p=337&event=vediallegato&id=407&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: http://casalbore.openacta.it/index.php?action=index&p=337&event=vediallegato&id=198&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+      - url: http://casalbore.openacta.it/index.php?action=index&p=337&event=vediallegato&id=197&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: http://casalbore.openacta.it/index.php?action=index&p=337&event=vediallegato&id=66&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+      - url: http://casalbore.openacta.it/index.php?action=index&p=337&event=vediallegato&id=65&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+      - url: http://casalbore.openacta.it/index.php?action=index&p=337&event=vediallegato&id=64&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Pagani"
+landing_page: https://portale.comunedipagani.it/cmspagani/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=129
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://portale.comunedipagani.it/cmspagani/portale/trasparenza/getfile.aspx?ref=7394
+        declared_format: null
+      - url: https://portale.comunedipagani.it/cmspagani/portale/trasparenza/getfile.aspx?ref=7395
+        declared_format: null
+      - url: https://portale.comunedipagani.it/cmspagani/portale/trasparenza/getfile.aspx?ref=7396
+        declared_format: null
+  - period: "2026"
+    distributions:
+      - url: https://portale.comunedipagani.it/cmspagani/portale/trasparenza/getfile.aspx?ref=6904
+        declared_format: null
+      - url: https://portale.comunedipagani.it/cmspagani/portale/trasparenza/getfile.aspx?ref=6903
+        declared_format: null
+      - url: https://portale.comunedipagani.it/cmspagani/portale/trasparenza/getfile.aspx?ref=6897
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://portale.comunedipagani.it/cmspagani/portale/trasparenza/getfile.aspx?ref=5830
+        declared_format: null
+      - url: https://portale.comunedipagani.it/cmspagani/portale/trasparenza/getfile.aspx?ref=5829
+        declared_format: null
+      - url: https://portale.comunedipagani.it/cmspagani/portale/trasparenza/getfile.aspx?ref=5826
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

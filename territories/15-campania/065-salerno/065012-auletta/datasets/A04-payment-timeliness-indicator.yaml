@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: to_verify
+holder: null
+landing_page: null
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "No section with this name was found in 'Amministrazione trasparente': check by hand. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

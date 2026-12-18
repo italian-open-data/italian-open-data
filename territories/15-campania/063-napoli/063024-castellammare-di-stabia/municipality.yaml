@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "063024"
+name: "Castellammare di Stabia"
+province:
+  istat_code: "063"
+  name: "Napoli"
+  code: "NA"
+region:
+  istat_code: "15"
+  name: "Campania"
+size_class: medium
+population: { value: 61937, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.castellammare-di-stabia.napoli.it/
+transparency_section: https://castellammare.soluzionipa.it/openweb/trasparenza/
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

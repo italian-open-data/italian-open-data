@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: published
+holder: "Comune di Cercola"
+landing_page: http://trasparenzacercola.openacta.it/index.php?action=index&p=314
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: http://trasparenzacercola.openacta.it/index.php?action=index&p=314&event=vediallegato&id=2111&seq=fileupload&allegato=fileupload&bid=590
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: http://trasparenzacercola.openacta.it/index.php?action=index&p=314&event=vediallegato&id=2110&seq=fileupload&allegato=fileupload&bid=590
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: http://trasparenzacercola.openacta.it/index.php?action=index&p=314&event=vediallegato&id=2109&seq=fileupload&allegato=fileupload&bid=590
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Tassi di assenza/presenza 01.01.2025_31.12.2025'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

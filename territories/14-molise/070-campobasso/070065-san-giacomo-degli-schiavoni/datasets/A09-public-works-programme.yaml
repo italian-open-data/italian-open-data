@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di San Giacomo degli Schiavoni"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmssgschiavoni/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=84
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssgschiavoni/portale/trasparenza/getfile.aspx?ref=601
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssgschiavoni/portale/trasparenza/getfile.aspx?ref=1250
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssgschiavoni/portale/trasparenza/getfile.aspx?ref=1251
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssgschiavoni/portale/trasparenza/getfile.aspx?ref=598
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssgschiavoni/portale/trasparenza/getfile.aspx?ref=599
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssgschiavoni/portale/trasparenza/getfile.aspx?ref=600
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssgschiavoni/portale/trasparenza/getfile.aspx?ref=422
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Collegamento ad altra sezione di \"Amministrazione trasparente\" - Opere pubbliche · Fascicolo documentale · Programma triennale dei lavori pubblici'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

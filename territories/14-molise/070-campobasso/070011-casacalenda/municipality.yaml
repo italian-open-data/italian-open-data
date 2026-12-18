@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "070011"
+name: "Casacalenda"
+province:
+  istat_code: "070"
+  name: "Campobasso"
+  code: "CB"
+region:
+  istat_code: "14"
+  name: "Molise"
+size_class: small
+population: { value: 1824, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.casacalenda.cb.it/
+transparency_section: https://servizionline.comune.casacalenda.cb.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200318
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

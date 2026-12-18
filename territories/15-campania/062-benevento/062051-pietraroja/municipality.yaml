@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "062051"
+name: "Pietraroja"
+province:
+  istat_code: "062"
+  name: "Benevento"
+  code: "BN"
+region:
+  istat_code: "15"
+  name: "Campania"
+size_class: small
+population: { value: 493, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.pietraroja.bn.it/
+transparency_section: https://www.trasparenzapa.it/ente/ammintrasparente.aspx?comune=G626
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

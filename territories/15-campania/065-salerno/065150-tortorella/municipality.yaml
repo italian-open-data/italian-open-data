@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "065150"
+name: "Tortorella"
+province:
+  istat_code: "065"
+  name: "Salerno"
+  code: "SA"
+region:
+  istat_code: "15"
+  name: "Campania"
+size_class: small
+population: { value: 462, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.tortorella.sa.it/
+transparency_section: http://tortorella.openacta.it/
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

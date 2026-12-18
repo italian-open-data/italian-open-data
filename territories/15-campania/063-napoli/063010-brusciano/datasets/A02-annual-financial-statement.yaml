@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Brusciano"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsbrusciano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=242
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsbrusciano/portale/trasparenza/getfile.aspx?ref=5202
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsbrusciano/portale/trasparenza/getfile.aspx?ref=5203
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsbrusciano/portale/trasparenza/getfile.aspx?ref=5204
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsbrusciano/portale/trasparenza/getfile.aspx?ref=4227
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsbrusciano/portale/trasparenza/getfile.aspx?ref=4230
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsbrusciano/portale/trasparenza/getfile.aspx?ref=4231
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsbrusciano/portale/trasparenza/getfile.aspx?ref=3576
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsbrusciano/portale/trasparenza/getfile.aspx?ref=3577
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsbrusciano/portale/trasparenza/getfile.aspx?ref=3578
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

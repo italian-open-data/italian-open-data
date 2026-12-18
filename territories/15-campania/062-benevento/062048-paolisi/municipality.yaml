@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "062048"
+name: "Paolisi"
+province:
+  istat_code: "062"
+  name: "Benevento"
+  code: "BN"
+region:
+  istat_code: "15"
+  name: "Campania"
+size_class: small
+population: { value: 1940, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.paolisi.bn.it/
+transparency_section: http://www.halleyweb.com/c062048/zf/index.php/trasparenza/index/index
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

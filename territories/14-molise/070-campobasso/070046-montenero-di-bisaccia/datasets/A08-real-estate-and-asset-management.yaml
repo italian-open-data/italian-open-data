@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Montenero di Bisaccia"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontebisaccia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=116
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontebisaccia/portale/trasparenza/getfile.aspx?ref=3252
+        declared_format: null
+  - period: "2022"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontebisaccia/portale/trasparenza/getfile.aspx?ref=3251
+        declared_format: null
+  - period: "2021"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontebisaccia/portale/trasparenza/getfile.aspx?ref=3250
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

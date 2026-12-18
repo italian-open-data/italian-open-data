@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "076084"
+name: "Savoia di Lucania"
+province:
+  istat_code: "076"
+  name: "Potenza"
+  code: "PZ"
+region:
+  istat_code: "17"
+  name: "Basilicata"
+size_class: small
+population: { value: 959, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.savoia.pz.it/
+transparency_section: https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDPagina=172619&Portale=1649
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

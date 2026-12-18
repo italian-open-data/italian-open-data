@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "076065"
+name: "Rapone"
+province:
+  istat_code: "076"
+  name: "Potenza"
+  code: "PZ"
+region:
+  istat_code: "17"
+  name: "Basilicata"
+size_class: small
+population: { value: 827, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.rapone.pz.it/
+transparency_section: https://servizionline.hspromilaprod.hypersicapp.net/cmsrapone/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

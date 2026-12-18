@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A03 · Payments data (Dati sui pagamenti)
+# Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
+# Field reference: CONTRIBUTING.md
+expected: A03
+status: published
+holder: "Comune di Sant'Egidio del Monte Albino"
+landing_page: http://santegidio.openacta.it/index.php?action=index&p=897
+license: null
+documented: false
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: http://santegidio.openacta.it/index.php?action=index&p=897&event=vediallegato&id=557&seq=fileupload&allegato=fileupload&bid=5272
+        declared_format: PDF
+      - url: http://santegidio.openacta.it/index.php?action=index&p=897&event=vediallegato&id=557&seq=fileupload_1&allegato=fileupload&bid=5272
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: http://santegidio.openacta.it/index.php?action=index&p=897&event=vediallegato&id=547&seq=fileupload&allegato=fileupload&bid=5272
+        declared_format: PDF
+      - url: http://santegidio.openacta.it/index.php?action=index&p=897&event=vediallegato&id=547&seq=fileupload_1&allegato=fileupload&bid=5272
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: http://santegidio.openacta.it/index.php?action=index&p=897&event=vediallegato&id=540&seq=fileupload&allegato=fileupload&bid=5272
+        declared_format: PDF
+      - url: http://santegidio.openacta.it/index.php?action=index&p=897&event=vediallegato&id=540&seq=fileupload_1&allegato=fileupload&bid=5272
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

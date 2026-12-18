@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: published
+holder: "Comune di Avigliano"
+landing_page: https://amministrazionetrasparente.comune.avigliano.pz.it/Menu?IDDettaglio=317645
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.avigliano.pz.it/portals/20010/SiscomArchivio/8/3%20TRIMESTRE%202026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.avigliano.pz.it/portals/20010/SiscomArchivio/8/2%20TRIMESTRE%202026.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.avigliano.pz.it/portals/20010/SiscomArchivio/8/1%20TRIMESTRE%202026.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 13 subsections read. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

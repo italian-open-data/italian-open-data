@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Anacapri"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=137
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/trasparenza/getfile.aspx?ref=27149
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/trasparenza/getfile.aspx?ref=27150
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/trasparenza/getfile.aspx?ref=27151
+        declared_format: null
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/trasparenza/getfile.aspx?ref=25115
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/trasparenza/getfile.aspx?ref=25116
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/trasparenza/getfile.aspx?ref=25117
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/trasparenza/getfile.aspx?ref=7307
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/trasparenza/getfile.aspx?ref=7308
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/trasparenza/getfile.aspx?ref=20194
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 5 more publications whose title gives no period, e.g. 'DELIBERA NR.4 ( GIUNTA COMUNALE) del: 10/01/2025'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

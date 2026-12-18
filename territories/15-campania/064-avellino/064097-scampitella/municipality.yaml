@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "064097"
+name: "Scampitella"
+province:
+  istat_code: "064"
+  name: "Avellino"
+  code: "AV"
+region:
+  istat_code: "15"
+  name: "Campania"
+size_class: small
+population: { value: 981, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.scampitella.av.it/
+transparency_section: https://comune.scampitella.av.it/amministrazione-trasparente
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

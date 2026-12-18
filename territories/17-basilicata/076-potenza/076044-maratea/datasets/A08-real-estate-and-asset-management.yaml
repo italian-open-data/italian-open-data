@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Maratea"
+landing_page: https://www.comune.maratea.pz.it/Menu?IDDettaglio=288910
+license: null
+documented: false
+editions:
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.maratea.pz.it/portals/2167/SiscomArchivio/8/BENIIMMOBILIMODELLOX.pdf
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.maratea.pz.it/portals/2167/SiscomArchivio/8/BENIIMMOBILIMODELLOA2019.pdf
+        declared_format: PDF
+      - url: https://www.comune.maratea.pz.it/portals/2167/SiscomArchivio/8/BENIIMMOBILIMODELLOX2019.pdf
+        declared_format: PDF
+      - url: https://www.comune.maratea.pz.it/portals/2167/SiscomArchivio/8/BENIMODELLOB2019.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. 5 more publications whose title gives no period, e.g. 'BENI IMMOBILI TERRENI AL 31.12.2020'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

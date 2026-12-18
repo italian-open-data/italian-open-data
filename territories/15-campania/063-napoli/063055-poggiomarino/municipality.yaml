@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "063055"
+name: "Poggiomarino"
+province:
+  istat_code: "063"
+  name: "Napoli"
+  code: "NA"
+region:
+  istat_code: "15"
+  name: "Campania"
+size_class: medium
+population: { value: 22803, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.poggiomarino.na.it/
+transparency_section: https://www.comune.poggiomarino.na.it/it/amministrazione-trasparente/adempimenti
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

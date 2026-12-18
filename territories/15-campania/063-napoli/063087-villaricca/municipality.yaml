@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "063087"
+name: "Villaricca"
+province:
+  istat_code: "063"
+  name: "Napoli"
+  code: "NA"
+region:
+  istat_code: "15"
+  name: "Campania"
+size_class: medium
+population: { value: 31482, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.villaricca.na.it/it-it/home
+transparency_section: https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n200095&w3cbt=S
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

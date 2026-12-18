@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "064033"
+name: "Fontanarosa"
+province:
+  istat_code: "064"
+  name: "Avellino"
+  code: "AV"
+region:
+  istat_code: "15"
+  name: "Campania"
+size_class: small
+population: { value: 2832, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.fontanarosa.av.it/
+transparency_section: https://www.comune.fontanarosa.av.it/Menu?IDVoceMenu=281617
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

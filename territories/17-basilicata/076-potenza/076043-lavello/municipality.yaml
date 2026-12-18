@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "076043"
+name: "Lavello"
+province:
+  istat_code: "076"
+  name: "Potenza"
+  code: "PZ"
+region:
+  istat_code: "17"
+  name: "Basilicata"
+size_class: medium
+population: { value: 12820, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.lavello.pz.it/
+transparency_section: http://halleyweb.com/c076043/zf/index.php/trasparenza/index/index?x=3a29a54f2500331ff04a846e74f57d64
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

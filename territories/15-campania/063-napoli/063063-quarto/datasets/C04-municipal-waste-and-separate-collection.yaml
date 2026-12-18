@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# C04 · Municipal waste and separate collection (Rifiuti urbani e raccolta differenziata)
+# Frequency: annual · priority: high
+# Typical source: ISPRA - Catasto rifiuti
+# Field reference: CONTRIBUTING.md
+expected: C04
+status: to_verify
+holder: null
+landing_page: null
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: null
+  verified_on: null
+  notes: null

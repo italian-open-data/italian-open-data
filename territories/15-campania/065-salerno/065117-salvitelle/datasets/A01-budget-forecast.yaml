@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Salvitelle"
+landing_page: http://salvitelle.openacta.it/index.php?action=index&p=337
+license: null
+documented: false
+editions:
+  - period: "2017"
+    distributions:
+      - url: http://salvitelle.openacta.it/index.php?action=index&p=337&event=vediallegato&id=516&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+  - period: "2016"
+    distributions:
+      - url: http://salvitelle.openacta.it/index.php?action=index&p=337&event=vediallegato&id=446&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+      - url: http://salvitelle.openacta.it/index.php?action=index&p=337&event=vediallegato&id=444&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+  - period: "2015"
+    distributions:
+      - url: http://salvitelle.openacta.it/index.php?action=index&p=337&event=vediallegato&id=368&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

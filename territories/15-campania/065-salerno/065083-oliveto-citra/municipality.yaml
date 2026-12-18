@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "065083"
+name: "Oliveto Citra"
+province:
+  istat_code: "065"
+  name: "Salerno"
+  code: "SA"
+region:
+  istat_code: "15"
+  name: "Campania"
+size_class: small
+population: { value: 3601, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.olivetocitra.sa.it/
+transparency_section: https://servizi-comunali.comune.olivetocitra.sa.it/c065083/zf/index.php/trasparenza/index/index
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

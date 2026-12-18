@@ -2,10 +2,141 @@
 
 # Territories
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 08:43 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 10:56 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|
+| [Accettura](17-basilicata/077-matera/077001-accettura/) | Matera | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Aliano](17-basilicata/077-matera/077002-aliano/) | Matera | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Bernalda](17-basilicata/077-matera/077003-bernalda/) | Matera | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Calciano](17-basilicata/077-matera/077004-calciano/) | Matera | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cirigliano](17-basilicata/077-matera/077005-cirigliano/) | Matera | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Colobraro](17-basilicata/077-matera/077006-colobraro/) | Matera | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Craco](17-basilicata/077-matera/077007-craco/) | Matera | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ferrandina](17-basilicata/077-matera/077008-ferrandina/) | Matera | small | – | – | 0 % | 0 / 0 |
+| [Garaguso](17-basilicata/077-matera/077009-garaguso/) | Matera | small | – | – | 0 % | 0 / 0 |
+| [Gorgoglione](17-basilicata/077-matera/077010-gorgoglione/) | Matera | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Grassano](17-basilicata/077-matera/077011-grassano/) | Matera | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Grottole](17-basilicata/077-matera/077012-grottole/) | Matera | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Irsina](17-basilicata/077-matera/077013-irsina/) | Matera | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Matera](17-basilicata/077-matera/077014-matera/) | Matera | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Miglionico](17-basilicata/077-matera/077015-miglionico/) | Matera | small | – | – | 0 % | 0 / 0 |
+| [Montalbano Jonico](17-basilicata/077-matera/077016-montalbano-jonico/) | Matera | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Montescaglioso](17-basilicata/077-matera/077017-montescaglioso/) | Matera | small | – | – | 0 % | 0 / 0 |
+| [Nova Siri](17-basilicata/077-matera/077018-nova-siri/) | Matera | small | – | – | 0 % | 0 / 0 |
+| [Oliveto Lucano](17-basilicata/077-matera/077019-oliveto-lucano/) | Matera | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pisticci](17-basilicata/077-matera/077020-pisticci/) | Matera | medium | – | – | 0 % | 0 / 0 |
+| [Policoro](17-basilicata/077-matera/077021-policoro/) | Matera | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Pomarico](17-basilicata/077-matera/077022-pomarico/) | Matera | small | – | – | 0 % | 0 / 0 |
+| [Rotondella](17-basilicata/077-matera/077023-rotondella/) | Matera | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Salandra](17-basilicata/077-matera/077024-salandra/) | Matera | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Giorgio Lucano](17-basilicata/077-matera/077025-san-giorgio-lucano/) | Matera | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Mauro Forte](17-basilicata/077-matera/077026-san-mauro-forte/) | Matera | small | – | – | 0 % | 0 / 0 |
+| [Scanzano Jonico](17-basilicata/077-matera/077031-scanzano-jonico/) | Matera | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Stigliano](17-basilicata/077-matera/077027-stigliano/) | Matera | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Tricarico](17-basilicata/077-matera/077028-tricarico/) | Matera | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Tursi](17-basilicata/077-matera/077029-tursi/) | Matera | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Valsinni](17-basilicata/077-matera/077030-valsinni/) | Matera | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Abriola](17-basilicata/076-potenza/076001-abriola/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Acerenza](17-basilicata/076-potenza/076002-acerenza/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Albano di Lucania](17-basilicata/076-potenza/076003-albano-di-lucania/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Anzi](17-basilicata/076-potenza/076004-anzi/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Armento](17-basilicata/076-potenza/076005-armento/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Atella](17-basilicata/076-potenza/076006-atella/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Avigliano](17-basilicata/076-potenza/076007-avigliano/) | Potenza | medium | 6.3 | 11.1 % | 30 % | 1 / 39 |
+| [Balvano](17-basilicata/076-potenza/076008-balvano/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Banzi](17-basilicata/076-potenza/076009-banzi/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Baragiano](17-basilicata/076-potenza/076010-baragiano/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Barile](17-basilicata/076-potenza/076011-barile/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Bella](17-basilicata/076-potenza/076012-bella/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Brienza](17-basilicata/076-potenza/076013-brienza/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Brindisi Montagna](17-basilicata/076-potenza/076014-brindisi-montagna/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Calvello](17-basilicata/076-potenza/076015-calvello/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Calvera](17-basilicata/076-potenza/076016-calvera/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Campomaggiore](17-basilicata/076-potenza/076017-campomaggiore/) | Potenza | small | 50 | 77.8 % | 30 % | 23 / 23 |
+| [Cancellara](17-basilicata/076-potenza/076018-cancellara/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Carbone](17-basilicata/076-potenza/076019-carbone/) | Potenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castelgrande](17-basilicata/076-potenza/076021-castelgrande/) | Potenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castelluccio Inferiore](17-basilicata/076-potenza/076022-castelluccio-inferiore/) | Potenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castelluccio Superiore](17-basilicata/076-potenza/076023-castelluccio-superiore/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Castelmezzano](17-basilicata/076-potenza/076024-castelmezzano/) | Potenza | small | 52.3 | 72.7 % | 36.7 % | 29 / 29 |
+| [Castelsaraceno](17-basilicata/076-potenza/076025-castelsaraceno/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Castronuovo di Sant'Andrea](17-basilicata/076-potenza/076026-castronuovo-di-sant-andrea/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Cersosimo](17-basilicata/076-potenza/076027-cersosimo/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Chiaromonte](17-basilicata/076-potenza/076028-chiaromonte/) | Potenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Corleto Perticara](17-basilicata/076-potenza/076029-corleto-perticara/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Episcopia](17-basilicata/076-potenza/076030-episcopia/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Fardella](17-basilicata/076-potenza/076031-fardella/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Filiano](17-basilicata/076-potenza/076032-filiano/) | Potenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Forenza](17-basilicata/076-potenza/076033-forenza/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Francavilla in Sinni](17-basilicata/076-potenza/076034-francavilla-in-sinni/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Gallicchio](17-basilicata/076-potenza/076035-gallicchio/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Genzano di Lucania](17-basilicata/076-potenza/076036-genzano-di-lucania/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Ginestra](17-basilicata/076-potenza/076099-ginestra/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Grumento Nova](17-basilicata/076-potenza/076037-grumento-nova/) | Potenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Guardia Perticara](17-basilicata/076-potenza/076038-guardia-perticara/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Lagonegro](17-basilicata/076-potenza/076039-lagonegro/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Latronico](17-basilicata/076-potenza/076040-latronico/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Laurenzana](17-basilicata/076-potenza/076041-laurenzana/) | Potenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Lauria](17-basilicata/076-potenza/076042-lauria/) | Potenza | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Lavello](17-basilicata/076-potenza/076043-lavello/) | Potenza | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Maratea](17-basilicata/076-potenza/076044-maratea/) | Potenza | small | 0 | 0 % | 40 % | 0 / 28 |
+| [Marsico Nuovo](17-basilicata/076-potenza/076045-marsico-nuovo/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Marsicovetere](17-basilicata/076-potenza/076046-marsicovetere/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Maschito](17-basilicata/076-potenza/076047-maschito/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Melfi](17-basilicata/076-potenza/076048-melfi/) | Potenza | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Missanello](17-basilicata/076-potenza/076049-missanello/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Moliterno](17-basilicata/076-potenza/076050-moliterno/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Montemilone](17-basilicata/076-potenza/076051-montemilone/) | Potenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Montemurro](17-basilicata/076-potenza/076052-montemurro/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Muro Lucano](17-basilicata/076-potenza/076053-muro-lucano/) | Potenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Nemoli](17-basilicata/076-potenza/076054-nemoli/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Noepoli](17-basilicata/076-potenza/076055-noepoli/) | Potenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Oppido Lucano](17-basilicata/076-potenza/076056-oppido-lucano/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Palazzo San Gervasio](17-basilicata/076-potenza/076057-palazzo-san-gervasio/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Paterno](17-basilicata/076-potenza/076100-paterno/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pescopagano](17-basilicata/076-potenza/076058-pescopagano/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Picerno](17-basilicata/076-potenza/076059-picerno/) | Potenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pietragalla](17-basilicata/076-potenza/076060-pietragalla/) | Potenza | small | 0 | 0 % | 36.7 % | 0 / 50 |
+| [Pietrapertosa](17-basilicata/076-potenza/076061-pietrapertosa/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Pignola](17-basilicata/076-potenza/076062-pignola/) | Potenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Potenza](17-basilicata/076-potenza/076063-potenza/) | Potenza | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Rapolla](17-basilicata/076-potenza/076064-rapolla/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Rapone](17-basilicata/076-potenza/076065-rapone/) | Potenza | small | 57.2 | 100 % | 33.3 % | 39 / 39 |
+| [Rionero In Vulture](17-basilicata/076-potenza/076066-rionero-in-vulture/) | Potenza | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Ripacandida](17-basilicata/076-potenza/076067-ripacandida/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Rivello](17-basilicata/076-potenza/076068-rivello/) | Potenza | small | 59.6 | 100 % | 33.3 % | 45 / 45 |
+| [Roccanova](17-basilicata/076-potenza/076069-roccanova/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Rotonda](17-basilicata/076-potenza/076070-rotonda/) | Potenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ruoti](17-basilicata/076-potenza/076071-ruoti/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Ruvo del Monte](17-basilicata/076-potenza/076072-ruvo-del-monte/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Chirico Nuovo](17-basilicata/076-potenza/076073-san-chirico-nuovo/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Chirico Raparo](17-basilicata/076-potenza/076074-san-chirico-raparo/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Costantino Albanese](17-basilicata/076-potenza/076075-san-costantino-albanese/) | Potenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Fele](17-basilicata/076-potenza/076076-san-fele/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Martino D'Agri](17-basilicata/076-potenza/076077-san-martino-d-agri/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Paolo Albanese](17-basilicata/076-potenza/076020-san-paolo-albanese/) | Potenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Severino Lucano](17-basilicata/076-potenza/076078-san-severino-lucano/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Sant'Angelo Le Fratte](17-basilicata/076-potenza/076079-sant-angelo-le-fratte/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Sant'Arcangelo](17-basilicata/076-potenza/076080-sant-arcangelo/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Sarconi](17-basilicata/076-potenza/076081-sarconi/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Sasso di Castalda](17-basilicata/076-potenza/076082-sasso-di-castalda/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Satriano di Lucania](17-basilicata/076-potenza/076083-satriano-di-lucania/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Savoia di Lucania](17-basilicata/076-potenza/076084-savoia-di-lucania/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Senise](17-basilicata/076-potenza/076085-senise/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Spinoso](17-basilicata/076-potenza/076086-spinoso/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Teana](17-basilicata/076-potenza/076087-teana/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Terranova di Pollino](17-basilicata/076-potenza/076088-terranova-di-pollino/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Tito](17-basilicata/076-potenza/076089-tito/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Tolve](17-basilicata/076-potenza/076090-tolve/) | Potenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Tramutola](17-basilicata/076-potenza/076091-tramutola/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Trecchina](17-basilicata/076-potenza/076092-trecchina/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Trivigno](17-basilicata/076-potenza/076093-trivigno/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Vaglio Basilicata](17-basilicata/076-potenza/076094-vaglio-basilicata/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Venosa](17-basilicata/076-potenza/076095-venosa/) | Potenza | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Vietri di Potenza](17-basilicata/076-potenza/076096-vietri-di-potenza/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Viggianello](17-basilicata/076-potenza/076097-viggianello/) | Potenza | small | – | – | 0 % | 0 / 0 |
+| [Viggiano](17-basilicata/076-potenza/076098-viggiano/) | Potenza | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Albi](18-calabria/079-catanzaro/079002-albi/) | Catanzaro | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Amaroni](18-calabria/079-catanzaro/079003-amaroni/) | Catanzaro | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Amato](18-calabria/079-catanzaro/079004-amato/) | Catanzaro | small | – | – | 0 % | 0 / 0 |
@@ -410,6 +541,692 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 08:43 UTC �
 | [Zaccanopoli](18-calabria/102-vibo-valentia/102048-zaccanopoli/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Zambrone](18-calabria/102-vibo-valentia/102049-zambrone/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Zungri](18-calabria/102-vibo-valentia/102050-zungri/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Aiello del Sabato](15-campania/064-avellino/064001-aiello-del-sabato/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Altavilla Irpina](15-campania/064-avellino/064002-altavilla-irpina/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Andretta](15-campania/064-avellino/064003-andretta/) | Avellino | small | 39.5 | 70 % | 33.3 % | 16 / 16 |
+| [Aquilonia](15-campania/064-avellino/064004-aquilonia/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ariano Irpino](15-campania/064-avellino/064005-ariano-irpino/) | Avellino | medium | 56.4 | 100 % | 40 % | 42 / 42 |
+| [Atripalda](15-campania/064-avellino/064006-atripalda/) | Avellino | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Avella](15-campania/064-avellino/064007-avella/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Avellino](15-campania/064-avellino/064008-avellino/) | Avellino | medium | – | – | 0 % | 0 / 0 |
+| [Bagnoli Irpino](15-campania/064-avellino/064009-bagnoli-irpino/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Baiano](15-campania/064-avellino/064010-baiano/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Bisaccia](15-campania/064-avellino/064011-bisaccia/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Bonito](15-campania/064-avellino/064012-bonito/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Cairano](15-campania/064-avellino/064013-cairano/) | Avellino | small | 34.9 | 50 % | 40 % | 23 / 23 |
+| [Calabritto](15-campania/064-avellino/064014-calabritto/) | Avellino | small | – | – | 0 % | 0 / 0 |
+| [Calitri](15-campania/064-avellino/064015-calitri/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Candida](15-campania/064-avellino/064016-candida/) | Avellino | small | 0 | 0 % | 36.7 % | 0 / 0 |
+| [Caposele](15-campania/064-avellino/064017-caposele/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Capriglia Irpina](15-campania/064-avellino/064018-capriglia-irpina/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Carife](15-campania/064-avellino/064019-carife/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Casalbore](15-campania/064-avellino/064020-casalbore/) | Avellino | small | 32 | 77.8 % | 30 % | 27 / 27 |
+| [Cassano Irpino](15-campania/064-avellino/064021-cassano-irpino/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castel Baronia](15-campania/064-avellino/064022-castel-baronia/) | Avellino | small | – | – | 0 % | 0 / 0 |
+| [Castelfranci](15-campania/064-avellino/064023-castelfranci/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Castelvetere Sul Calore](15-campania/064-avellino/064024-castelvetere-sul-calore/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Cervinara](15-campania/064-avellino/064025-cervinara/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Cesinali](15-campania/064-avellino/064026-cesinali/) | Avellino | small | 48.3 | 83.3 % | 40 % | 62 / 62 |
+| [Chianche](15-campania/064-avellino/064027-chianche/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Chiusano San Domenico](15-campania/064-avellino/064028-chiusano-san-domenico/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Contrada](15-campania/064-avellino/064029-contrada/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Conza della Campania](15-campania/064-avellino/064030-conza-della-campania/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Domicella](15-campania/064-avellino/064031-domicella/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Flumeri](15-campania/064-avellino/064032-flumeri/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Fontanarosa](15-campania/064-avellino/064033-fontanarosa/) | Avellino | small | 4.8 | 9.1 % | 36.7 % | 1 / 22 |
+| [Forino](15-campania/064-avellino/064034-forino/) | Avellino | small | 60.4 | 100 % | 36.7 % | 42 / 42 |
+| [Frigento](15-campania/064-avellino/064035-frigento/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Gesualdo](15-campania/064-avellino/064036-gesualdo/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Greci](15-campania/064-avellino/064037-greci/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Grottaminarda](15-campania/064-avellino/064038-grottaminarda/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Grottolella](15-campania/064-avellino/064039-grottolella/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Guardia Lombardi](15-campania/064-avellino/064040-guardia-lombardi/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Lacedonia](15-campania/064-avellino/064041-lacedonia/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Lapio](15-campania/064-avellino/064042-lapio/) | Avellino | small | 28.6 | 50 % | 40 % | 20 / 20 |
+| [Lauro](15-campania/064-avellino/064043-lauro/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Lioni](15-campania/064-avellino/064044-lioni/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Luogosano](15-campania/064-avellino/064045-luogosano/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Manocalzati](15-campania/064-avellino/064046-manocalzati/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Marzano di Nola](15-campania/064-avellino/064047-marzano-di-nola/) | Avellino | small | 0 | 0 % | 36.7 % | 0 / 0 |
+| [Melito Irpino](15-campania/064-avellino/064048-melito-irpino/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Mercogliano](15-campania/064-avellino/064049-mercogliano/) | Avellino | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Mirabella Eclano](15-campania/064-avellino/064050-mirabella-eclano/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Montaguto](15-campania/064-avellino/064051-montaguto/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Montecalvo Irpino](15-campania/064-avellino/064052-montecalvo-irpino/) | Avellino | small | – | – | 0 % | 0 / 0 |
+| [Montefalcione](15-campania/064-avellino/064053-montefalcione/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Monteforte Irpino](15-campania/064-avellino/064054-monteforte-irpino/) | Avellino | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Montefredane](15-campania/064-avellino/064055-montefredane/) | Avellino | small | – | – | 0 % | 0 / 0 |
+| [Montefusco](15-campania/064-avellino/064056-montefusco/) | Avellino | small | – | – | 0 % | 0 / 0 |
+| [Montella](15-campania/064-avellino/064057-montella/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Montemarano](15-campania/064-avellino/064058-montemarano/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Montemiletto](15-campania/064-avellino/064059-montemiletto/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Monteverde](15-campania/064-avellino/064060-monteverde/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Montoro](15-campania/064-avellino/064121-montoro/) | Avellino | medium | – | – | 0 % | 0 / 0 |
+| [Morra De Sanctis](15-campania/064-avellino/064063-morra-de-sanctis/) | Avellino | small | – | – | 0 % | 0 / 0 |
+| [Moschiano](15-campania/064-avellino/064064-moschiano/) | Avellino | small | – | – | 0 % | 0 / 0 |
+| [Mugnano del Cardinale](15-campania/064-avellino/064065-mugnano-del-cardinale/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Nusco](15-campania/064-avellino/064066-nusco/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ospedaletto D' Alpinolo](15-campania/064-avellino/064067-ospedaletto-d-alpinolo/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pago del Vallo di Lauro](15-campania/064-avellino/064068-pago-del-vallo-di-lauro/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Parolise](15-campania/064-avellino/064069-parolise/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Paternopoli](15-campania/064-avellino/064070-paternopoli/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Petruro Irpino](15-campania/064-avellino/064071-petruro-irpino/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pietradefusi](15-campania/064-avellino/064072-pietradefusi/) | Avellino | small | – | – | 0 % | 0 / 0 |
+| [Pietrastornina](15-campania/064-avellino/064073-pietrastornina/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Prata di Principato Ultra](15-campania/064-avellino/064074-prata-di-principato-ultra/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pratola Serra](15-campania/064-avellino/064075-pratola-serra/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Quadrelle](15-campania/064-avellino/064076-quadrelle/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Quindici](15-campania/064-avellino/064077-quindici/) | Avellino | small | – | – | 0 % | 0 / 0 |
+| [Rocca San Felice](15-campania/064-avellino/064079-rocca-san-felice/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Roccabascerana](15-campania/064-avellino/064078-roccabascerana/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Rotondi](15-campania/064-avellino/064080-rotondi/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Salza Irpina](15-campania/064-avellino/064081-salza-irpina/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Mango Sul Calore](15-campania/064-avellino/064082-san-mango-sul-calore/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Martino Valle Caudina](15-campania/064-avellino/064083-san-martino-valle-caudina/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Michele di Serino](15-campania/064-avellino/064084-san-michele-di-serino/) | Avellino | small | – | – | 0 % | 0 / 0 |
+| [San Nicola Baronia](15-campania/064-avellino/064085-san-nicola-baronia/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Potito Ultra](15-campania/064-avellino/064086-san-potito-ultra/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Sossio Baronia](15-campania/064-avellino/064087-san-sossio-baronia/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant Angelo a Scala](15-campania/064-avellino/064091-sant-angelo-a-scala/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant'Andrea di Conza](15-campania/064-avellino/064089-sant-andrea-di-conza/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant'Angelo Dei Lombardi](15-campania/064-avellino/064092-sant-angelo-dei-lombardi/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Sant'angelo All'Esca](15-campania/064-avellino/064090-sant-angelo-all-esca/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Santa Lucia di Serino](15-campania/064-avellino/064088-santa-lucia-di-serino/) | Avellino | small | 63.5 | 100 % | 40 % | 65 / 65 |
+| [Santa Paolina](15-campania/064-avellino/064093-santa-paolina/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Santo Stefano del Sole](15-campania/064-avellino/064095-santo-stefano-del-sole/) | Avellino | small | 58 | 100 % | 40 % | 48 / 48 |
+| [Savignano Irpino](15-campania/064-avellino/064096-savignano-irpino/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Scampitella](15-campania/064-avellino/064097-scampitella/) | Avellino | small | – | – | 0 % | 0 / 0 |
+| [Senerchia](15-campania/064-avellino/064098-senerchia/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Serino](15-campania/064-avellino/064099-serino/) | Avellino | small | 61.3 | 100 % | 40 % | 56 / 56 |
+| [Sirignano](15-campania/064-avellino/064100-sirignano/) | Avellino | small | – | – | 0 % | 0 / 0 |
+| [Solofra](15-campania/064-avellino/064101-solofra/) | Avellino | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Sorbo Serpico](15-campania/064-avellino/064102-sorbo-serpico/) | Avellino | small | – | – | 0 % | 0 / 0 |
+| [Sperone](15-campania/064-avellino/064103-sperone/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Sturno](15-campania/064-avellino/064104-sturno/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Summonte](15-campania/064-avellino/064105-summonte/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Taurano](15-campania/064-avellino/064106-taurano/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Taurasi](15-campania/064-avellino/064107-taurasi/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Teora](15-campania/064-avellino/064108-teora/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Torella dei Lombardi](15-campania/064-avellino/064109-torella-dei-lombardi/) | Avellino | small | – | – | 0 % | 0 / 0 |
+| [Torre Le Nocelle](15-campania/064-avellino/064110-torre-le-nocelle/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Torrioni](15-campania/064-avellino/064111-torrioni/) | Avellino | small | – | – | 0 % | 0 / 0 |
+| [Trevico](15-campania/064-avellino/064112-trevico/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Tufo](15-campania/064-avellino/064113-tufo/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Vallata](15-campania/064-avellino/064114-vallata/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Vallesaccarda](15-campania/064-avellino/064115-vallesaccarda/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Venticano](15-campania/064-avellino/064116-venticano/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Villamaina](15-campania/064-avellino/064117-villamaina/) | Avellino | small | – | – | 0 % | 0 / 0 |
+| [Villanova del Battista](15-campania/064-avellino/064118-villanova-del-battista/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Volturara Irpina](15-campania/064-avellino/064119-volturara-irpina/) | Avellino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Zungoli](15-campania/064-avellino/064120-zungoli/) | Avellino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Airola](15-campania/062-benevento/062001-airola/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Amorosi](15-campania/062-benevento/062002-amorosi/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Apice](15-campania/062-benevento/062003-apice/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Apollosa](15-campania/062-benevento/062004-apollosa/) | Benevento | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Arpaia](15-campania/062-benevento/062005-arpaia/) | Benevento | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Arpaise](15-campania/062-benevento/062006-arpaise/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Baselice](15-campania/062-benevento/062007-baselice/) | Benevento | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Benevento](15-campania/062-benevento/062008-benevento/) | Benevento | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Bonea](15-campania/062-benevento/062009-bonea/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Bucciano](15-campania/062-benevento/062010-bucciano/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Buonalbergo](15-campania/062-benevento/062011-buonalbergo/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Calvi](15-campania/062-benevento/062012-calvi/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Campolattaro](15-campania/062-benevento/062013-campolattaro/) | Benevento | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Campoli del Monte Taburno](15-campania/062-benevento/062014-campoli-del-monte-taburno/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Casalduni](15-campania/062-benevento/062015-casalduni/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castelfranco In Miscano](15-campania/062-benevento/062016-castelfranco-in-miscano/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castelpagano](15-campania/062-benevento/062017-castelpagano/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castelpoto](15-campania/062-benevento/062018-castelpoto/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Castelvenere](15-campania/062-benevento/062019-castelvenere/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castelvetere In Val Fortore](15-campania/062-benevento/062020-castelvetere-in-val-fortore/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cautano](15-campania/062-benevento/062021-cautano/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Ceppaloni](15-campania/062-benevento/062022-ceppaloni/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cerreto Sannita](15-campania/062-benevento/062023-cerreto-sannita/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Circello](15-campania/062-benevento/062024-circello/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Colle Sannita](15-campania/062-benevento/062025-colle-sannita/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cusano Mutri](15-campania/062-benevento/062026-cusano-mutri/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Dugenta](15-campania/062-benevento/062027-dugenta/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Durazzano](15-campania/062-benevento/062028-durazzano/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Faicchio](15-campania/062-benevento/062029-faicchio/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Foglianise](15-campania/062-benevento/062030-foglianise/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Foiano di Val Fortore](15-campania/062-benevento/062031-foiano-di-val-fortore/) | Benevento | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Forchia](15-campania/062-benevento/062032-forchia/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Fragneto L'Abate](15-campania/062-benevento/062033-fragneto-l-abate/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Fragneto Monforte](15-campania/062-benevento/062034-fragneto-monforte/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Frasso Telesino](15-campania/062-benevento/062035-frasso-telesino/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Ginestra Degli Schiavoni](15-campania/062-benevento/062036-ginestra-degli-schiavoni/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Guardia Sanframondi](15-campania/062-benevento/062037-guardia-sanframondi/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Limatola](15-campania/062-benevento/062038-limatola/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Melizzano](15-campania/062-benevento/062039-melizzano/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Moiano](15-campania/062-benevento/062040-moiano/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Molinara](15-campania/062-benevento/062041-molinara/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Montefalcone di Val Fortore](15-campania/062-benevento/062042-montefalcone-di-val-fortore/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Montesarchio](15-campania/062-benevento/062043-montesarchio/) | Benevento | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Morcone](15-campania/062-benevento/062044-morcone/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Paduli](15-campania/062-benevento/062045-paduli/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pago Veiano](15-campania/062-benevento/062046-pago-veiano/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pannarano](15-campania/062-benevento/062047-pannarano/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Paolisi](15-campania/062-benevento/062048-paolisi/) | Benevento | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Paupisi](15-campania/062-benevento/062049-paupisi/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pesco Sannita](15-campania/062-benevento/062050-pesco-sannita/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pietraroja](15-campania/062-benevento/062051-pietraroja/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Pietrelcina](15-campania/062-benevento/062052-pietrelcina/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ponte](15-campania/062-benevento/062053-ponte/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pontelandolfo](15-campania/062-benevento/062054-pontelandolfo/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Puglianello](15-campania/062-benevento/062055-puglianello/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Reino](15-campania/062-benevento/062056-reino/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Bartolomeo In Galdo](15-campania/062-benevento/062057-san-bartolomeo-in-galdo/) | Benevento | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Giorgio La Molara](15-campania/062-benevento/062059-san-giorgio-la-molara/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [San Giorgio del Sannio](15-campania/062-benevento/062058-san-giorgio-del-sannio/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Leucio del Sannio](15-campania/062-benevento/062060-san-leucio-del-sannio/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Lorenzello](15-campania/062-benevento/062061-san-lorenzello/) | Benevento | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Lorenzo Maggiore](15-campania/062-benevento/062062-san-lorenzo-maggiore/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [San Lupo](15-campania/062-benevento/062063-san-lupo/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Marco Dei Cavoti](15-campania/062-benevento/062064-san-marco-dei-cavoti/) | Benevento | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Martino Sannita](15-campania/062-benevento/062065-san-martino-sannita/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Nazzaro](15-campania/062-benevento/062066-san-nazzaro/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Nicola Manfredi](15-campania/062-benevento/062067-san-nicola-manfredi/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Salvatore Telesino](15-campania/062-benevento/062068-san-salvatore-telesino/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Sant'Agata de'Goti](15-campania/062-benevento/062070-sant-agata-de-goti/) | Benevento | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant'Angelo a Cupolo](15-campania/062-benevento/062071-sant-angelo-a-cupolo/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Sant'Arcangelo Trimonte](15-campania/062-benevento/062078-sant-arcangelo-trimonte/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Santa Croce del Sannio](15-campania/062-benevento/062069-santa-croce-del-sannio/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sassinoro](15-campania/062-benevento/062072-sassinoro/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Solopaca](15-campania/062-benevento/062073-solopaca/) | Benevento | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Telese Terme](15-campania/062-benevento/062074-telese-terme/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Tocco Caudio](15-campania/062-benevento/062075-tocco-caudio/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Torrecuso](15-campania/062-benevento/062076-torrecuso/) | Benevento | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Vitulano](15-campania/062-benevento/062077-vitulano/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Ailano](15-campania/061-caserta/061001-ailano/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Alife](15-campania/061-caserta/061002-alife/) | Caserta | small | – | – | 0 % | 0 / 0 |
+| [Alvignano](15-campania/061-caserta/061003-alvignano/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Arienzo](15-campania/061-caserta/061004-arienzo/) | Caserta | small | – | – | 0 % | 0 / 0 |
+| [Aversa](15-campania/061-caserta/061005-aversa/) | Caserta | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Baia E Latina](15-campania/061-caserta/061006-baia-e-latina/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Bellona](15-campania/061-caserta/061007-bellona/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Caianello](15-campania/061-caserta/061008-caianello/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Caiazzo](15-campania/061-caserta/061009-caiazzo/) | Caserta | small | – | – | 0 % | 0 / 0 |
+| [Calvi Risorta](15-campania/061-caserta/061010-calvi-risorta/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Camigliano](15-campania/061-caserta/061011-camigliano/) | Caserta | small | 30.1 | 42.9 % | 23.3 % | 12 / 12 |
+| [Cancello Ed Arnone](15-campania/061-caserta/061012-cancello-ed-arnone/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Capodrise](15-campania/061-caserta/061013-capodrise/) | Caserta | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Capriati a Volturno](15-campania/061-caserta/061014-capriati-a-volturno/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Capua](15-campania/061-caserta/061015-capua/) | Caserta | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Carinaro](15-campania/061-caserta/061016-carinaro/) | Caserta | small | – | – | 0 % | 0 / 0 |
+| [Carinola](15-campania/061-caserta/061017-carinola/) | Caserta | small | – | – | 0 % | 0 / 0 |
+| [Casagiove](15-campania/061-caserta/061018-casagiove/) | Caserta | medium | – | – | 0 % | 0 / 0 |
+| [Casal di Principe](15-campania/061-caserta/061019-casal-di-principe/) | Caserta | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Casaluce](15-campania/061-caserta/061020-casaluce/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Casapesenna](15-campania/061-caserta/061103-casapesenna/) | Caserta | small | – | – | 0 % | 0 / 0 |
+| [Casapulla](15-campania/061-caserta/061021-casapulla/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Caserta](15-campania/061-caserta/061022-caserta/) | Caserta | medium | – | – | 0 % | 0 / 0 |
+| [Castel Campagnano](15-campania/061-caserta/061023-castel-campagnano/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castel Morrone](15-campania/061-caserta/061026-castel-morrone/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castel Volturno](15-campania/061-caserta/061027-castel-volturno/) | Caserta | medium | – | – | 0 % | 0 / 0 |
+| [Castel di Sasso](15-campania/061-caserta/061024-castel-di-sasso/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castello del Matese](15-campania/061-caserta/061025-castello-del-matese/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cellole](15-campania/061-caserta/061102-cellole/) | Caserta | small | 64.5 | 90.9 % | 36.7 % | 51 / 51 |
+| [Cervino](15-campania/061-caserta/061028-cervino/) | Caserta | small | – | – | 0 % | 0 / 0 |
+| [Cesa](15-campania/061-caserta/061029-cesa/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ciorlano](15-campania/061-caserta/061030-ciorlano/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Conca della Campania](15-campania/061-caserta/061031-conca-della-campania/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Curti](15-campania/061-caserta/061032-curti/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Dragoni](15-campania/061-caserta/061033-dragoni/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Falciano del Massico](15-campania/061-caserta/061101-falciano-del-massico/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Fontegreca](15-campania/061-caserta/061034-fontegreca/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Formicola](15-campania/061-caserta/061035-formicola/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Francolise](15-campania/061-caserta/061036-francolise/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Frignano](15-campania/061-caserta/061037-frignano/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Gallo Matese](15-campania/061-caserta/061038-gallo-matese/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Galluccio](15-campania/061-caserta/061039-galluccio/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Giano Vetusto](15-campania/061-caserta/061040-giano-vetusto/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Gioia Sannitica](15-campania/061-caserta/061041-gioia-sannitica/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Grazzanise](15-campania/061-caserta/061042-grazzanise/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Gricignano di Aversa](15-campania/061-caserta/061043-gricignano-di-aversa/) | Caserta | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Letino](15-campania/061-caserta/061044-letino/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Liberi](15-campania/061-caserta/061045-liberi/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Lusciano](15-campania/061-caserta/061046-lusciano/) | Caserta | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Macerata Campania](15-campania/061-caserta/061047-macerata-campania/) | Caserta | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Maddaloni](15-campania/061-caserta/061048-maddaloni/) | Caserta | medium | – | – | 0 % | 0 / 0 |
+| [Marcianise](15-campania/061-caserta/061049-marcianise/) | Caserta | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Marzano Appio](15-campania/061-caserta/061050-marzano-appio/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Mignano Monte Lungo](15-campania/061-caserta/061051-mignano-monte-lungo/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Mondragone](15-campania/061-caserta/061052-mondragone/) | Caserta | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Orta di Atella](15-campania/061-caserta/061053-orta-di-atella/) | Caserta | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Parete](15-campania/061-caserta/061054-parete/) | Caserta | medium | – | – | 0 % | 0 / 0 |
+| [Pastorano](15-campania/061-caserta/061055-pastorano/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Piana di Monte Verna](15-campania/061-caserta/061056-piana-di-monte-verna/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Piedimonte Matese](15-campania/061-caserta/061057-piedimonte-matese/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pietramelara](15-campania/061-caserta/061058-pietramelara/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pietravairano](15-campania/061-caserta/061059-pietravairano/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pignataro Maggiore](15-campania/061-caserta/061060-pignataro-maggiore/) | Caserta | small | – | – | 0 % | 0 / 0 |
+| [Pontelatone](15-campania/061-caserta/061061-pontelatone/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Portico di Caserta](15-campania/061-caserta/061062-portico-di-caserta/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Prata Sannita](15-campania/061-caserta/061063-prata-sannita/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pratella](15-campania/061-caserta/061064-pratella/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Presenzano](15-campania/061-caserta/061065-presenzano/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Raviscanina](15-campania/061-caserta/061066-raviscanina/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Recale](15-campania/061-caserta/061067-recale/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Riardo](15-campania/061-caserta/061068-riardo/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Rocca D' Evandro](15-campania/061-caserta/061069-rocca-d-evandro/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Roccamonfina](15-campania/061-caserta/061070-roccamonfina/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Roccaromana](15-campania/061-caserta/061071-roccaromana/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Rocchetta E Croce](15-campania/061-caserta/061072-rocchetta-e-croce/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ruviano](15-campania/061-caserta/061073-ruviano/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Cipriano D' Aversa](15-campania/061-caserta/061074-san-cipriano-d-aversa/) | Caserta | medium | 42.8 | 72.7 % | 36.7 % | 51 / 51 |
+| [San Felice a Cancello](15-campania/061-caserta/061075-san-felice-a-cancello/) | Caserta | medium | – | – | 0 % | 0 / 0 |
+| [San Gregorio Matese](15-campania/061-caserta/061076-san-gregorio-matese/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Marcellino](15-campania/061-caserta/061077-san-marcellino/) | Caserta | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [San Marco Evangelista](15-campania/061-caserta/061104-san-marco-evangelista/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Nicola La Strada](15-campania/061-caserta/061078-san-nicola-la-strada/) | Caserta | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [San Pietro Infine](15-campania/061-caserta/061079-san-pietro-infine/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Potito Sannitico](15-campania/061-caserta/061080-san-potito-sannitico/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Prisco](15-campania/061-caserta/061081-san-prisco/) | Caserta | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [San Tammaro](15-campania/061-caserta/061085-san-tammaro/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant'Angelo d'Alife](15-campania/061-caserta/061086-sant-angelo-d-alife/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Sant'Arpino](15-campania/061-caserta/061087-sant-arpino/) | Caserta | medium | 59.4 | 100 % | 40 % | 60 / 60 |
+| [Santa Maria Capua Vetere](15-campania/061-caserta/061083-santa-maria-capua-vetere/) | Caserta | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Santa Maria a Vico](15-campania/061-caserta/061082-santa-maria-a-vico/) | Caserta | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Santa Maria la Fossa](15-campania/061-caserta/061084-santa-maria-la-fossa/) | Caserta | small | – | – | 0 % | 0 / 0 |
+| [Sessa Aurunca](15-campania/061-caserta/061088-sessa-aurunca/) | Caserta | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Sparanise](15-campania/061-caserta/061089-sparanise/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Succivo](15-campania/061-caserta/061090-succivo/) | Caserta | small | – | – | 0 % | 0 / 0 |
+| [Teano](15-campania/061-caserta/061091-teano/) | Caserta | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Teverola](15-campania/061-caserta/061092-teverola/) | Caserta | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Tora e Piccilli](15-campania/061-caserta/061093-tora-e-piccilli/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Trentola Ducenta](15-campania/061-caserta/061094-trentola-ducenta/) | Caserta | medium | 25.3 | 50 % | 26.7 % | 12 / 12 |
+| [Vairano Patenora](15-campania/061-caserta/061095-vairano-patenora/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Valle Agricola](15-campania/061-caserta/061096-valle-agricola/) | Caserta | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Valle di Maddaloni](15-campania/061-caserta/061097-valle-di-maddaloni/) | Caserta | small | – | – | 0 % | 0 / 0 |
+| [Villa Literno](15-campania/061-caserta/061099-villa-literno/) | Caserta | medium | 0 | 0 % | 36.7 % | 0 / 0 |
+| [Villa di Briano](15-campania/061-caserta/061098-villa-di-briano/) | Caserta | small | – | – | 0 % | 0 / 0 |
+| [Vitulazio](15-campania/061-caserta/061100-vitulazio/) | Caserta | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Acerra](15-campania/063-napoli/063001-acerra/) | Napoli | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Afragola](15-campania/063-napoli/063002-afragola/) | Napoli | medium | – | – | 0 % | 0 / 0 |
+| [Agerola](15-campania/063-napoli/063003-agerola/) | Napoli | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Anacapri](15-campania/063-napoli/063004-anacapri/) | Napoli | small | 67.7 | 100 % | 36.7 % | 61 / 61 |
+| [Arzano](15-campania/063-napoli/063005-arzano/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Bacoli](15-campania/063-napoli/063006-bacoli/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Barano D'Ischia](15-campania/063-napoli/063007-barano-d-ischia/) | Napoli | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Boscoreale](15-campania/063-napoli/063008-boscoreale/) | Napoli | medium | – | – | 0 % | 0 / 0 |
+| [Boscotrecase](15-campania/063-napoli/063009-boscotrecase/) | Napoli | small | – | – | 0 % | 0 / 0 |
+| [Brusciano](15-campania/063-napoli/063010-brusciano/) | Napoli | medium | 65.7 | 100 % | 36.7 % | 54 / 54 |
+| [Caivano](15-campania/063-napoli/063011-caivano/) | Napoli | medium | 68.3 | 100 % | 40 % | 70 / 70 |
+| [Calvizzano](15-campania/063-napoli/063012-calvizzano/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Camposano](15-campania/063-napoli/063013-camposano/) | Napoli | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Capri](15-campania/063-napoli/063014-capri/) | Napoli | small | – | – | 0 % | 0 / 0 |
+| [Carbonara di Nola](15-campania/063-napoli/063015-carbonara-di-nola/) | Napoli | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cardito](15-campania/063-napoli/063016-cardito/) | Napoli | medium | – | – | 0 % | 0 / 0 |
+| [Casalnuovo di Napoli](15-campania/063-napoli/063017-casalnuovo-di-napoli/) | Napoli | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Casamarciano](15-campania/063-napoli/063018-casamarciano/) | Napoli | small | – | – | 0 % | 0 / 0 |
+| [Casamicciola Terme](15-campania/063-napoli/063019-casamicciola-terme/) | Napoli | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Casandrino](15-campania/063-napoli/063020-casandrino/) | Napoli | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Casavatore](15-campania/063-napoli/063021-casavatore/) | Napoli | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Casola di Napoli](15-campania/063-napoli/063022-casola-di-napoli/) | Napoli | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Casoria](15-campania/063-napoli/063023-casoria/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Castellammare di Stabia](15-campania/063-napoli/063024-castellammare-di-stabia/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Castello di Cisterna](15-campania/063-napoli/063025-castello-di-cisterna/) | Napoli | small | 69.8 | 100 % | 40 % | 60 / 60 |
+| [Cercola](15-campania/063-napoli/063026-cercola/) | Napoli | medium | 50.9 | 81.8 % | 36.7 % | 49 / 52 |
+| [Cicciano](15-campania/063-napoli/063027-cicciano/) | Napoli | medium | – | – | 0 % | 0 / 0 |
+| [Cimitile](15-campania/063-napoli/063028-cimitile/) | Napoli | small | – | – | 0 % | 0 / 0 |
+| [Comiziano](15-campania/063-napoli/063029-comiziano/) | Napoli | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Crispano](15-campania/063-napoli/063030-crispano/) | Napoli | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Ercolano](15-campania/063-napoli/063064-ercolano/) | Napoli | medium | – | – | 0 % | 0 / 0 |
+| [Forio](15-campania/063-napoli/063031-forio/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Frattamaggiore](15-campania/063-napoli/063032-frattamaggiore/) | Napoli | medium | – | – | 0 % | 0 / 0 |
+| [Frattaminore](15-campania/063-napoli/063033-frattaminore/) | Napoli | medium | – | – | 0 % | 0 / 0 |
+| [Giugliano In Campania](15-campania/063-napoli/063034-giugliano-in-campania/) | Napoli | large | – | – | 0 % | 0 / 0 |
+| [Gragnano](15-campania/063-napoli/063035-gragnano/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Grumo Nevano](15-campania/063-napoli/063036-grumo-nevano/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Ischia](15-campania/063-napoli/063037-ischia/) | Napoli | medium | 62.9 | 100 % | 33.3 % | 37 / 37 |
+| [Lacco Ameno](15-campania/063-napoli/063038-lacco-ameno/) | Napoli | small | – | – | 0 % | 0 / 0 |
+| [Lettere](15-campania/063-napoli/063039-lettere/) | Napoli | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Liveri](15-campania/063-napoli/063040-liveri/) | Napoli | small | – | – | 0 % | 0 / 0 |
+| [Marano di Napoli](15-campania/063-napoli/063041-marano-di-napoli/) | Napoli | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Mariglianella](15-campania/063-napoli/063042-mariglianella/) | Napoli | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Marigliano](15-campania/063-napoli/063043-marigliano/) | Napoli | medium | – | – | 0 % | 0 / 0 |
+| [Massa Lubrense](15-campania/063-napoli/063044-massa-lubrense/) | Napoli | medium | 46.5 | 72.7 % | 36.7 % | 40 / 40 |
+| [Massa di Somma](15-campania/063-napoli/063092-massa-di-somma/) | Napoli | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Melito di Napoli](15-campania/063-napoli/063045-melito-di-napoli/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Meta](15-campania/063-napoli/063046-meta/) | Napoli | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Monte di Procida](15-campania/063-napoli/063047-monte-di-procida/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Mugnano di Napoli](15-campania/063-napoli/063048-mugnano-di-napoli/) | Napoli | medium | – | – | 0 % | 0 / 0 |
+| [Napoli](15-campania/063-napoli/063049-napoli/) | Napoli | large | 0 | 0 % | 70 % | 0 / 0 |
+| [Nola](15-campania/063-napoli/063050-nola/) | Napoli | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Ottaviano](15-campania/063-napoli/063051-ottaviano/) | Napoli | medium | 43.3 | 75 % | 40 % | 45 / 45 |
+| [Palma Campania](15-campania/063-napoli/063052-palma-campania/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Piano di Sorrento](15-campania/063-napoli/063053-piano-di-sorrento/) | Napoli | medium | 64.2 | 100 % | 36.7 % | 50 / 50 |
+| [Pimonte](15-campania/063-napoli/063054-pimonte/) | Napoli | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Poggiomarino](15-campania/063-napoli/063055-poggiomarino/) | Napoli | medium | – | – | 0 % | 0 / 0 |
+| [Pollena Trocchia](15-campania/063-napoli/063056-pollena-trocchia/) | Napoli | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Pomigliano D'Arco](15-campania/063-napoli/063057-pomigliano-d-arco/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Pompei](15-campania/063-napoli/063058-pompei/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Portici](15-campania/063-napoli/063059-portici/) | Napoli | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Pozzuoli](15-campania/063-napoli/063060-pozzuoli/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Procida](15-campania/063-napoli/063061-procida/) | Napoli | small | – | – | 0 % | 0 / 0 |
+| [Qualiano](15-campania/063-napoli/063062-qualiano/) | Napoli | medium | 21.6 | 33.3 % | 40 % | 12 / 12 |
+| [Quarto](15-campania/063-napoli/063063-quarto/) | Napoli | medium | 70.4 | 100 % | 40 % | 58 / 58 |
+| [Roccarainola](15-campania/063-napoli/063065-roccarainola/) | Napoli | small | 47.1 | 83.3 % | 40 % | 41 / 41 |
+| [San Gennaro Vesuviano](15-campania/063-napoli/063066-san-gennaro-vesuviano/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [San Giorgio a Cremano](15-campania/063-napoli/063067-san-giorgio-a-cremano/) | Napoli | medium | – | – | 0 % | 0 / 0 |
+| [San Giuseppe Vesuviano](15-campania/063-napoli/063068-san-giuseppe-vesuviano/) | Napoli | medium | – | – | 0 % | 0 / 0 |
+| [San Paolo Bel Sito](15-campania/063-napoli/063069-san-paolo-bel-sito/) | Napoli | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Sebastiano al Vesuvio](15-campania/063-napoli/063070-san-sebastiano-al-vesuvio/) | Napoli | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Vitaliano](15-campania/063-napoli/063075-san-vitaliano/) | Napoli | small | 64.7 | 100 % | 36.7 % | 51 / 51 |
+| [Sant 'Agnello](15-campania/063-napoli/063071-sant-agnello/) | Napoli | small | 58.1 | 80 % | 33.3 % | 49 / 49 |
+| [Sant'Anastasia](15-campania/063-napoli/063072-sant-anastasia/) | Napoli | medium | 62.2 | 87.5 % | 26.7 % | 22 / 22 |
+| [Sant'Antimo](15-campania/063-napoli/063073-sant-antimo/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Sant'Antonio Abate](15-campania/063-napoli/063074-sant-antonio-abate/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Santa Maria La Carita'](15-campania/063-napoli/063090-santa-maria-la-carita/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Saviano](15-campania/063-napoli/063076-saviano/) | Napoli | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Scisciano](15-campania/063-napoli/063077-scisciano/) | Napoli | small | – | – | 0 % | 0 / 0 |
+| [Serrara Fontana](15-campania/063-napoli/063078-serrara-fontana/) | Napoli | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Somma Vesuviana](15-campania/063-napoli/063079-somma-vesuviana/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Sorrento](15-campania/063-napoli/063080-sorrento/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Striano](15-campania/063-napoli/063081-striano/) | Napoli | small | – | – | 0 % | 0 / 0 |
+| [Terzigno](15-campania/063-napoli/063082-terzigno/) | Napoli | medium | – | – | 0 % | 0 / 0 |
+| [Torre Annunziata](15-campania/063-napoli/063083-torre-annunziata/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Torre del Greco](15-campania/063-napoli/063084-torre-del-greco/) | Napoli | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Trecase](15-campania/063-napoli/063091-trecase/) | Napoli | small | – | – | 0 % | 0 / 0 |
+| [Tufino](15-campania/063-napoli/063085-tufino/) | Napoli | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Vico Equense](15-campania/063-napoli/063086-vico-equense/) | Napoli | medium | 70.3 | 100 % | 33.3 % | 45 / 45 |
+| [Villaricca](15-campania/063-napoli/063087-villaricca/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Visciano](15-campania/063-napoli/063088-visciano/) | Napoli | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Volla](15-campania/063-napoli/063089-volla/) | Napoli | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Acerno](15-campania/065-salerno/065001-acerno/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Agropoli](15-campania/065-salerno/065002-agropoli/) | Salerno | medium | – | – | 0 % | 0 / 0 |
+| [Albanella](15-campania/065-salerno/065003-albanella/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Alfano](15-campania/065-salerno/065004-alfano/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Altavilla Silentina](15-campania/065-salerno/065005-altavilla-silentina/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Amalfi](15-campania/065-salerno/065006-amalfi/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Angri](15-campania/065-salerno/065007-angri/) | Salerno | medium | – | – | 0 % | 0 / 0 |
+| [Aquara](15-campania/065-salerno/065008-aquara/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Ascea](15-campania/065-salerno/065009-ascea/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Atena Lucana](15-campania/065-salerno/065010-atena-lucana/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Atrani](15-campania/065-salerno/065011-atrani/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Auletta](15-campania/065-salerno/065012-auletta/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Baronissi](15-campania/065-salerno/065013-baronissi/) | Salerno | medium | 56.7 | 90 % | 33.3 % | 39 / 39 |
+| [Battipaglia](15-campania/065-salerno/065014-battipaglia/) | Salerno | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Bellizzi](15-campania/065-salerno/065158-bellizzi/) | Salerno | medium | 69.2 | 100 % | 33.3 % | 54 / 54 |
+| [Bellosguardo](15-campania/065-salerno/065015-bellosguardo/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Bracigliano](15-campania/065-salerno/065016-bracigliano/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Buccino](15-campania/065-salerno/065017-buccino/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Buonabitacolo](15-campania/065-salerno/065018-buonabitacolo/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Caggiano](15-campania/065-salerno/065019-caggiano/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Calvanico](15-campania/065-salerno/065020-calvanico/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Camerota](15-campania/065-salerno/065021-camerota/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Campagna](15-campania/065-salerno/065022-campagna/) | Salerno | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Campora](15-campania/065-salerno/065023-campora/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Cannalonga](15-campania/065-salerno/065024-cannalonga/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Capaccio](15-campania/065-salerno/065025-capaccio/) | Salerno | medium | – | – | 0 % | 0 / 0 |
+| [Casal Velino](15-campania/065-salerno/065028-casal-velino/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Casalbuono](15-campania/065-salerno/065026-casalbuono/) | Salerno | small | 60.2 | 100 % | 36.7 % | 48 / 48 |
+| [Casaletto Spartano](15-campania/065-salerno/065027-casaletto-spartano/) | Salerno | small | 73.4 | 100 % | 40 % | 63 / 63 |
+| [Caselle in Pittari](15-campania/065-salerno/065029-caselle-in-pittari/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castel San Giorgio](15-campania/065-salerno/065034-castel-san-giorgio/) | Salerno | medium | – | – | 0 % | 0 / 0 |
+| [Castel San Lorenzo](15-campania/065-salerno/065035-castel-san-lorenzo/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castelcivita](15-campania/065-salerno/065030-castelcivita/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castellabate](15-campania/065-salerno/065031-castellabate/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castelnuovo Cilento](15-campania/065-salerno/065032-castelnuovo-cilento/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Castelnuovo di Conza](15-campania/065-salerno/065033-castelnuovo-di-conza/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castiglione del Genovesi](15-campania/065-salerno/065036-castiglione-del-genovesi/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cava De Tirreni](15-campania/065-salerno/065037-cava-de-tirreni/) | Salerno | medium | – | – | 0 % | 0 / 0 |
+| [Celle di Bulgheria](15-campania/065-salerno/065038-celle-di-bulgheria/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Centola](15-campania/065-salerno/065039-centola/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Ceraso](15-campania/065-salerno/065040-ceraso/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Cetara](15-campania/065-salerno/065041-cetara/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Cicerale](15-campania/065-salerno/065042-cicerale/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Colliano](15-campania/065-salerno/065043-colliano/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Conca dei Marini](15-campania/065-salerno/065044-conca-dei-marini/) | Salerno | small | 62.6 | 100 % | 36.7 % | 50 / 50 |
+| [Controne](15-campania/065-salerno/065045-controne/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Contursi Terme](15-campania/065-salerno/065046-contursi-terme/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Corbara](15-campania/065-salerno/065047-corbara/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Corleto Monforte](15-campania/065-salerno/065048-corleto-monforte/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cuccaro Vetere](15-campania/065-salerno/065049-cuccaro-vetere/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Eboli](15-campania/065-salerno/065050-eboli/) | Salerno | medium | – | – | 0 % | 0 / 0 |
+| [Felitto](15-campania/065-salerno/065051-felitto/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Fisciano](15-campania/065-salerno/065052-fisciano/) | Salerno | medium | – | – | 0 % | 0 / 0 |
+| [Furore](15-campania/065-salerno/065053-furore/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Futani](15-campania/065-salerno/065054-futani/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Giffoni Sei Casali](15-campania/065-salerno/065055-giffoni-sei-casali/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Giffoni Valle Piana](15-campania/065-salerno/065056-giffoni-valle-piana/) | Salerno | medium | 56.4 | 91.7 % | 40 % | 38 / 38 |
+| [Gioi](15-campania/065-salerno/065057-gioi/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Giungano](15-campania/065-salerno/065058-giungano/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Ispani](15-campania/065-salerno/065059-ispani/) | Salerno | small | 62.3 | 100 % | 40 % | 44 / 44 |
+| [Laureana Cilento](15-campania/065-salerno/065060-laureana-cilento/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Laurino](15-campania/065-salerno/065061-laurino/) | Salerno | small | 50.1 | 90.9 % | 36.7 % | 38 / 38 |
+| [Laurito](15-campania/065-salerno/065062-laurito/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Laviano](15-campania/065-salerno/065063-laviano/) | Salerno | small | 0 | 0 % | 36.7 % | 0 / 0 |
+| [Lustra](15-campania/065-salerno/065064-lustra/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Magliano Vetere](15-campania/065-salerno/065065-magliano-vetere/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Maiori](15-campania/065-salerno/065066-maiori/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Mercato San Severino](15-campania/065-salerno/065067-mercato-san-severino/) | Salerno | medium | 51.3 | 100 % | 36.7 % | 35 / 35 |
+| [Minori](15-campania/065-salerno/065068-minori/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Moio della Civitella](15-campania/065-salerno/065069-moio-della-civitella/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Montano Antilia](15-campania/065-salerno/065070-montano-antilia/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Monte San Giacomo](15-campania/065-salerno/065075-monte-san-giacomo/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Montecorice](15-campania/065-salerno/065071-montecorice/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Montecorvino Pugliano](15-campania/065-salerno/065072-montecorvino-pugliano/) | Salerno | medium | 62.7 | 100 % | 36.7 % | 54 / 54 |
+| [Montecorvino Rovella](15-campania/065-salerno/065073-montecorvino-rovella/) | Salerno | medium | 55.9 | 90.9 % | 36.7 % | 52 / 52 |
+| [Monteforte Cilento](15-campania/065-salerno/065074-monteforte-cilento/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Montesano sulla Marcellana](15-campania/065-salerno/065076-montesano-sulla-marcellana/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Morigerati](15-campania/065-salerno/065077-morigerati/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Nocera Inferiore](15-campania/065-salerno/065078-nocera-inferiore/) | Salerno | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Nocera Superiore](15-campania/065-salerno/065079-nocera-superiore/) | Salerno | medium | – | – | 0 % | 0 / 0 |
+| [Novi Velia](15-campania/065-salerno/065080-novi-velia/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Ogliastro Cilento](15-campania/065-salerno/065081-ogliastro-cilento/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Olevano sul Tusciano](15-campania/065-salerno/065082-olevano-sul-tusciano/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Oliveto Citra](15-campania/065-salerno/065083-oliveto-citra/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Omignano](15-campania/065-salerno/065084-omignano/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Orria](15-campania/065-salerno/065085-orria/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ottati](15-campania/065-salerno/065086-ottati/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Padula](15-campania/065-salerno/065087-padula/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pagani](15-campania/065-salerno/065088-pagani/) | Salerno | medium | 70.9 | 100 % | 33.3 % | 49 / 49 |
+| [Palomonte](15-campania/065-salerno/065089-palomonte/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pellezzano](15-campania/065-salerno/065090-pellezzano/) | Salerno | medium | 63.2 | 100 % | 40 % | 48 / 48 |
+| [Perdifumo](15-campania/065-salerno/065091-perdifumo/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Perito](15-campania/065-salerno/065092-perito/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pertosa](15-campania/065-salerno/065093-pertosa/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Petina](15-campania/065-salerno/065094-petina/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Piaggine](15-campania/065-salerno/065095-piaggine/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pisciotta](15-campania/065-salerno/065096-pisciotta/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Polla](15-campania/065-salerno/065097-polla/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pollica](15-campania/065-salerno/065098-pollica/) | Salerno | small | 58.9 | 100 % | 33.3 % | 34 / 34 |
+| [Pontecagnano Faiano](15-campania/065-salerno/065099-pontecagnano-faiano/) | Salerno | medium | – | – | 0 % | 0 / 0 |
+| [Positano](15-campania/065-salerno/065100-positano/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Postiglione](15-campania/065-salerno/065101-postiglione/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Praiano](15-campania/065-salerno/065102-praiano/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Prignano Cilento](15-campania/065-salerno/065103-prignano-cilento/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ravello](15-campania/065-salerno/065104-ravello/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Ricigliano](15-campania/065-salerno/065105-ricigliano/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Roccadaspide](15-campania/065-salerno/065106-roccadaspide/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Roccagloriosa](15-campania/065-salerno/065107-roccagloriosa/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Roccapiemonte](15-campania/065-salerno/065108-roccapiemonte/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Rofrano](15-campania/065-salerno/065109-rofrano/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Romagnano al Monte](15-campania/065-salerno/065110-romagnano-al-monte/) | Salerno | small | 0 | 0 % | 36.7 % | 0 / 0 |
+| [Roscigno](15-campania/065-salerno/065111-roscigno/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Rutino](15-campania/065-salerno/065112-rutino/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sacco](15-campania/065-salerno/065113-sacco/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Sala Consilina](15-campania/065-salerno/065114-sala-consilina/) | Salerno | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Salento](15-campania/065-salerno/065115-salento/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Salerno](15-campania/065-salerno/065116-salerno/) | Salerno | large | – | – | 0 % | 0 / 0 |
+| [Salvitelle](15-campania/065-salerno/065117-salvitelle/) | Salerno | small | 28.9 | 77.8 % | 30 % | 26 / 27 |
+| [San Cipriano Picentino](15-campania/065-salerno/065118-san-cipriano-picentino/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [San Giovanni a Piro](15-campania/065-salerno/065119-san-giovanni-a-piro/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Gregorio Magno](15-campania/065-salerno/065120-san-gregorio-magno/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [San Mango Piemonte](15-campania/065-salerno/065121-san-mango-piemonte/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [San Marzano sul Sarno](15-campania/065-salerno/065122-san-marzano-sul-sarno/) | Salerno | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [San Mauro Cilento](15-campania/065-salerno/065123-san-mauro-cilento/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Mauro La Bruca](15-campania/065-salerno/065124-san-mauro-la-bruca/) | Salerno | small | 23.9 | 33.3 % | 30 % | 6 / 6 |
+| [San Pietro Al Tanagro](15-campania/065-salerno/065125-san-pietro-al-tanagro/) | Salerno | small | 55.2 | 90.9 % | 36.7 % | 37 / 37 |
+| [San Rufo](15-campania/065-salerno/065126-san-rufo/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Valentino Torio](15-campania/065-salerno/065132-san-valentino-torio/) | Salerno | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Sant'Angelo a Fasanella](15-campania/065-salerno/065128-sant-angelo-a-fasanella/) | Salerno | small | 26 | 58.3 % | 40 % | 16 / 16 |
+| [Sant'Arsenio](15-campania/065-salerno/065129-sant-arsenio/) | Salerno | small | 51.9 | 83.3 % | 40 % | 55 / 55 |
+| [Sant'Egidio del Monte Albino](15-campania/065-salerno/065130-sant-egidio-del-monte-albino/) | Salerno | small | 36.5 | 54.5 % | 36.7 % | 25 / 25 |
+| [Santa Marina](15-campania/065-salerno/065127-santa-marina/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Santomenna](15-campania/065-salerno/065131-santomenna/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Sanza](15-campania/065-salerno/065133-sanza/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sapri](15-campania/065-salerno/065134-sapri/) | Salerno | small | 62 | 100 % | 36.7 % | 47 / 47 |
+| [Sarno](15-campania/065-salerno/065135-sarno/) | Salerno | medium | – | – | 0 % | 0 / 0 |
+| [Sassano](15-campania/065-salerno/065136-sassano/) | Salerno | small | 53.4 | 91.7 % | 40 % | 60 / 60 |
+| [Scafati](15-campania/065-salerno/065137-scafati/) | Salerno | medium | – | – | 0 % | 0 / 0 |
+| [Scala](15-campania/065-salerno/065138-scala/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Serramezzana](15-campania/065-salerno/065139-serramezzana/) | Salerno | small | 0 | 0 % | 36.7 % | 0 / 0 |
+| [Serre](15-campania/065-salerno/065140-serre/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sessa Cilento](15-campania/065-salerno/065141-sessa-cilento/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Siano](15-campania/065-salerno/065142-siano/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sicignano degli Alburni](15-campania/065-salerno/065143-sicignano-degli-alburni/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Stella Cilento](15-campania/065-salerno/065144-stella-cilento/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Stio](15-campania/065-salerno/065145-stio/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Teggiano](15-campania/065-salerno/065146-teggiano/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Torchiara](15-campania/065-salerno/065147-torchiara/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Torraca](15-campania/065-salerno/065148-torraca/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Torre Orsaia](15-campania/065-salerno/065149-torre-orsaia/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Tortorella](15-campania/065-salerno/065150-tortorella/) | Salerno | small | 7 | 20 % | 33.3 % | 2 / 2 |
+| [Tramonti](15-campania/065-salerno/065151-tramonti/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Trentinara](15-campania/065-salerno/065152-trentinara/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Valle dell'Angelo](15-campania/065-salerno/065153-valle-dell-angelo/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Vallo della Lucania](15-campania/065-salerno/065154-vallo-della-lucania/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Valva](15-campania/065-salerno/065155-valva/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Vibonati](15-campania/065-salerno/065156-vibonati/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Vietri Sul Mare](15-campania/065-salerno/065157-vietri-sul-mare/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Acquaviva Collecroce](14-molise/070-campobasso/070001-acquaviva-collecroce/) | Campobasso | small | 49.9 | 91.7 % | 40 % | 56 / 56 |
+| [Baranello](14-molise/070-campobasso/070002-baranello/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Bojano](14-molise/070-campobasso/070003-bojano/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Bonefro](14-molise/070-campobasso/070004-bonefro/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Busso](14-molise/070-campobasso/070005-busso/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Campobasso](14-molise/070-campobasso/070006-campobasso/) | Campobasso | medium | – | – | 0 % | 0 / 0 |
+| [Campochiaro](14-molise/070-campobasso/070007-campochiaro/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Campodipietra](14-molise/070-campobasso/070008-campodipietra/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Campolieto](14-molise/070-campobasso/070009-campolieto/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Campomarino](14-molise/070-campobasso/070010-campomarino/) | Campobasso | small | – | – | 0 % | 0 / 0 |
+| [Casacalenda](14-molise/070-campobasso/070011-casacalenda/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Casalciprano](14-molise/070-campobasso/070012-casalciprano/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Castelbottaccio](14-molise/070-campobasso/070013-castelbottaccio/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castellino del Biferno](14-molise/070-campobasso/070014-castellino-del-biferno/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castelmauro](14-molise/070-campobasso/070015-castelmauro/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Castropignano](14-molise/070-campobasso/070016-castropignano/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Cercemaggiore](14-molise/070-campobasso/070017-cercemaggiore/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cercepiccola](14-molise/070-campobasso/070018-cercepiccola/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Civitacampomarano](14-molise/070-campobasso/070019-civitacampomarano/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Colle d'Anchise](14-molise/070-campobasso/070020-colle-d-anchise/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Colletorto](14-molise/070-campobasso/070021-colletorto/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Duronia](14-molise/070-campobasso/070022-duronia/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Ferrazzano](14-molise/070-campobasso/070023-ferrazzano/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Fossalto](14-molise/070-campobasso/070024-fossalto/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Gambatesa](14-molise/070-campobasso/070025-gambatesa/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Gildone](14-molise/070-campobasso/070026-gildone/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Guardialfiera](14-molise/070-campobasso/070027-guardialfiera/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Guardiaregia](14-molise/070-campobasso/070028-guardiaregia/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Guglionesi](14-molise/070-campobasso/070029-guglionesi/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Jelsi](14-molise/070-campobasso/070030-jelsi/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Larino](14-molise/070-campobasso/070031-larino/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Limosano](14-molise/070-campobasso/070032-limosano/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Lucito](14-molise/070-campobasso/070033-lucito/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Lupara](14-molise/070-campobasso/070034-lupara/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Macchia Valfortore](14-molise/070-campobasso/070035-macchia-valfortore/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Mafalda](14-molise/070-campobasso/070036-mafalda/) | Campobasso | small | 55.1 | 100 % | 36.7 % | 51 / 51 |
+| [Matrice](14-molise/070-campobasso/070037-matrice/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Mirabello Sannitico](14-molise/070-campobasso/070038-mirabello-sannitico/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Molise](14-molise/070-campobasso/070039-molise/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Monacilioni](14-molise/070-campobasso/070040-monacilioni/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Montagano](14-molise/070-campobasso/070041-montagano/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Montecilfone](14-molise/070-campobasso/070042-montecilfone/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Montefalcone nel Sannio](14-molise/070-campobasso/070043-montefalcone-nel-sannio/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Montelongo](14-molise/070-campobasso/070044-montelongo/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Montemitro](14-molise/070-campobasso/070045-montemitro/) | Campobasso | small | 24.9 | 40 % | 33.3 % | 5 / 5 |
+| [Montenero di Bisaccia](14-molise/070-campobasso/070046-montenero-di-bisaccia/) | Campobasso | small | 61.4 | 100 % | 40 % | 44 / 44 |
+| [Montorio Nei Frentani](14-molise/070-campobasso/070047-montorio-nei-frentani/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Morrone del Sannio](14-molise/070-campobasso/070048-morrone-del-sannio/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Oratino](14-molise/070-campobasso/070049-oratino/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Palata](14-molise/070-campobasso/070050-palata/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Petacciato](14-molise/070-campobasso/070051-petacciato/) | Campobasso | small | – | – | 0 % | 0 / 0 |
+| [Petrella Tifernina](14-molise/070-campobasso/070052-petrella-tifernina/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pietracatella](14-molise/070-campobasso/070053-pietracatella/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pietracupa](14-molise/070-campobasso/070054-pietracupa/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Portocannone](14-molise/070-campobasso/070055-portocannone/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Provvidenti](14-molise/070-campobasso/070056-provvidenti/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Riccia](14-molise/070-campobasso/070057-riccia/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ripabottoni](14-molise/070-campobasso/070058-ripabottoni/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ripalimosani](14-molise/070-campobasso/070059-ripalimosani/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Roccavivara](14-molise/070-campobasso/070060-roccavivara/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Rotello](14-molise/070-campobasso/070061-rotello/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Salcito](14-molise/070-campobasso/070062-salcito/) | Campobasso | small | – | – | 0 % | 0 / 0 |
+| [San Biase](14-molise/070-campobasso/070063-san-biase/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Felice del Molise](14-molise/070-campobasso/070064-san-felice-del-molise/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Giacomo degli Schiavoni](14-molise/070-campobasso/070065-san-giacomo-degli-schiavoni/) | Campobasso | small | 55.7 | 100 % | 36.7 % | 42 / 42 |
+| [San Giovanni in Galdo](14-molise/070-campobasso/070066-san-giovanni-in-galdo/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Giuliano del Sannio](14-molise/070-campobasso/070067-san-giuliano-del-sannio/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Giuliano di Puglia](14-molise/070-campobasso/070068-san-giuliano-di-puglia/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Martino in Pensilis](14-molise/070-campobasso/070069-san-martino-in-pensilis/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Massimo](14-molise/070-campobasso/070070-san-massimo/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Polo Matese](14-molise/070-campobasso/070071-san-polo-matese/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant'Angelo Limosano](14-molise/070-campobasso/070073-sant-angelo-limosano/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant'Elia a Pianisi](14-molise/070-campobasso/070074-sant-elia-a-pianisi/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Santa Croce di Magliano](14-molise/070-campobasso/070072-santa-croce-di-magliano/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Sepino](14-molise/070-campobasso/070075-sepino/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Spinete](14-molise/070-campobasso/070076-spinete/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Tavenna](14-molise/070-campobasso/070077-tavenna/) | Campobasso | small | 66.8 | 100 % | 36.7 % | 55 / 55 |
+| [Termoli](14-molise/070-campobasso/070078-termoli/) | Campobasso | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Torella del Sannio](14-molise/070-campobasso/070079-torella-del-sannio/) | Campobasso | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Toro](14-molise/070-campobasso/070080-toro/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Trivento](14-molise/070-campobasso/070081-trivento/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Tufara](14-molise/070-campobasso/070082-tufara/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ururi](14-molise/070-campobasso/070083-ururi/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Vinchiaturo](14-molise/070-campobasso/070084-vinchiaturo/) | Campobasso | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Acquaviva d'Isernia](14-molise/094-isernia/094001-acquaviva-d-isernia/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Agnone](14-molise/094-isernia/094002-agnone/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Bagnoli del Trigno](14-molise/094-isernia/094003-bagnoli-del-trigno/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Belmonte del Sannio](14-molise/094-isernia/094004-belmonte-del-sannio/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cantalupo nel Sannio](14-molise/094-isernia/094005-cantalupo-nel-sannio/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Capracotta](14-molise/094-isernia/094006-capracotta/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Carovilli](14-molise/094-isernia/094007-carovilli/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Carpinone](14-molise/094-isernia/094008-carpinone/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castel San Vincenzo](14-molise/094-isernia/094012-castel-san-vincenzo/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castel del Giudice](14-molise/094-isernia/094009-castel-del-giudice/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Castelpetroso](14-molise/094-isernia/094010-castelpetroso/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castelpizzuto](14-molise/094-isernia/094011-castelpizzuto/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Castelverrino](14-molise/094-isernia/094013-castelverrino/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cerro al Volturno](14-molise/094-isernia/094014-cerro-al-volturno/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Chiauci](14-molise/094-isernia/094015-chiauci/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Civitanova del Sannio](14-molise/094-isernia/094016-civitanova-del-sannio/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Colli a Volturno](14-molise/094-isernia/094017-colli-a-volturno/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Conca Casale](14-molise/094-isernia/094018-conca-casale/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Filignano](14-molise/094-isernia/094019-filignano/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Forli' del Sannio](14-molise/094-isernia/094020-forli-del-sannio/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Fornelli](14-molise/094-isernia/094021-fornelli/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Frosolone](14-molise/094-isernia/094022-frosolone/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Isernia](14-molise/094-isernia/094023-isernia/) | Isernia | medium | – | – | 0 % | 0 / 0 |
+| [Longano](14-molise/094-isernia/094024-longano/) | Isernia | small | – | – | 0 % | 0 / 0 |
+| [Macchia d'Isernia](14-molise/094-isernia/094025-macchia-d-isernia/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Macchiagodena](14-molise/094-isernia/094026-macchiagodena/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Miranda](14-molise/094-isernia/094027-miranda/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Montaquila](14-molise/094-isernia/094028-montaquila/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Montenero Val Cocchiara](14-molise/094-isernia/094029-montenero-val-cocchiara/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Monteroduni](14-molise/094-isernia/094030-monteroduni/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pesche](14-molise/094-isernia/094031-pesche/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pescolanciano](14-molise/094-isernia/094032-pescolanciano/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pescopennataro](14-molise/094-isernia/094033-pescopennataro/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pettoranello del Molise](14-molise/094-isernia/094034-pettoranello-del-molise/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pietrabbondante](14-molise/094-isernia/094035-pietrabbondante/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pizzone](14-molise/094-isernia/094036-pizzone/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Poggio Sannita](14-molise/094-isernia/094037-poggio-sannita/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Pozzilli](14-molise/094-isernia/094038-pozzilli/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Rionero Sannitico](14-molise/094-isernia/094039-rionero-sannitico/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Roccamandolfi](14-molise/094-isernia/094040-roccamandolfi/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Roccasicura](14-molise/094-isernia/094041-roccasicura/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Rocchetta a Volturno](14-molise/094-isernia/094042-rocchetta-a-volturno/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Pietro Avellana](14-molise/094-isernia/094043-san-pietro-avellana/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant'Agapito](14-molise/094-isernia/094044-sant-agapito/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant'Angelo del Pesco](14-molise/094-isernia/094046-sant-angelo-del-pesco/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Sant'Elena Sannita](14-molise/094-isernia/094047-sant-elena-sannita/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Santa Maria del Molise](14-molise/094-isernia/094045-santa-maria-del-molise/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Scapoli](14-molise/094-isernia/094048-scapoli/) | Isernia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sessano del Molise](14-molise/094-isernia/094049-sessano-del-molise/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Sesto Campano](14-molise/094-isernia/094050-sesto-campano/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Vastogirardi](14-molise/094-isernia/094051-vastogirardi/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Venafro](14-molise/094-isernia/094052-venafro/) | Isernia | medium | – | – | 0 % | 0 / 0 |
 | [Acquaviva delle Fonti](16-puglia/072-bari/072001-acquaviva-delle-fonti/) | Bari | medium | 0 | 0 % | 40 % | 0 / 0 |
 | [Adelfia](16-puglia/072-bari/072002-adelfia/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Alberobello](16-puglia/072-bari/072003-alberobello/) | Bari | medium | 0 | 0 % | 70 % | 0 / 0 |

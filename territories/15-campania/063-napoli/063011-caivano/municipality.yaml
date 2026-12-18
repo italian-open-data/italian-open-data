@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "063011"
+name: "Caivano"
+province:
+  istat_code: "063"
+  name: "Napoli"
+  code: "NA"
+region:
+  istat_code: "15"
+  name: "Campania"
+size_class: medium
+population: { value: 35886, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.caivano.na.it/
+transparency_section: https://caivano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "070080"
+name: "Toro"
+province:
+  istat_code: "070"
+  name: "Campobasso"
+  code: "CB"
+region:
+  istat_code: "14"
+  name: "Molise"
+size_class: small
+population: { value: 1209, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.toro.cb.it/
+transparency_section: null
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

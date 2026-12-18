@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Castelmezzano"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelmezzano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=131
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelmezzano/portale/trasparenza/getfile.aspx?ref=331
+        declared_format: null
+  - period: "2025-Q4"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelmezzano/portale/trasparenza/getfile.aspx?ref=320
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 2 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."
