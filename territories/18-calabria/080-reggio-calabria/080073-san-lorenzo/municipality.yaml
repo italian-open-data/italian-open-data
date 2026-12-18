@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "080073"
+name: "San Lorenzo"
+province:
+  istat_code: "080"
+  name: "Reggio Calabria"
+  code: "RC"
+region:
+  istat_code: "18"
+  name: "Calabria"
+size_class: small
+population: { value: 2068, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.sanlorenzo.rc.it/
+transparency_section: http://trasparenzasanlorenzo.asmenet.it/
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Scido"
+landing_page: http://trasparenzascido.asmenet.it/index.php?action=index&p=534
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: http://trasparenzascido.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=1422&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: http://trasparenzascido.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=1978&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+      - url: http://trasparenzascido.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=1773&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+      - url: http://trasparenzascido.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=1773&seq=fileupload_1&allegato=fileupload&bid=619
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: http://trasparenzascido.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=1490&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+      - url: http://trasparenzascido.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=1490&seq=fileupload_1&allegato=fileupload&bid=619
+        declared_format: PDF
+      - url: http://trasparenzascido.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=1490&seq=fileupload_2&allegato=fileupload&bid=619
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. 4 more publications whose title gives no period, e.g. 'PRELEVAMENTO DAL FONDO DI RISERVA (ARTT. 166 E 176, D.LGS. 18 AGOSTO 2000, N. 267) · Bilancio Preventivo'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

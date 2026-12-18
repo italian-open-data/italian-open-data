@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` on 2026-12-18; website from IndicePA (AgID), population from ISTAT.
+istat_code: "080066"
+name: "Roccaforte del Greco"
+province:
+  istat_code: "080"
+  name: "Reggio Calabria"
+  code: "RC"
+region:
+  istat_code: "18"
+  name: "Calabria"
+size_class: small
+population: { value: 291, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.roccafortedelgreco.rc.it/
+transparency_section: http://trasparenzaroccafortedelgreco.asmenet.it/
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

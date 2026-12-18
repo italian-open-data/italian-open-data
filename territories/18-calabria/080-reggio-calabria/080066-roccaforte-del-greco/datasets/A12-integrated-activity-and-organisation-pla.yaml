@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Roccaforte del Greco"
+landing_page: http://trasparenzaroccafortedelgreco.asmenet.it/index.php?action=index&p=301
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: http://trasparenzaroccafortedelgreco.asmenet.it/index.php?action=index&p=530&event=vediallegato&id=814&seq=fileupload&allegato=fileupload&bid=854
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: http://trasparenzaroccafortedelgreco.asmenet.it/index.php?action=index&p=530&event=vediallegato&id=709&seq=fileupload&allegato=fileupload&bid=854
+        declared_format: PDF
+      - url: http://trasparenzaroccafortedelgreco.asmenet.it/index.php?action=index&p=530&event=vediallegato&id=709&seq=fileupload_1&allegato=fileupload&bid=854
+        declared_format: PDF
+      - url: http://trasparenzaroccafortedelgreco.asmenet.it/index.php?action=index&p=530&event=vediallegato&id=709&seq=fileupload_2&allegato=fileupload&bid=854
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 2 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

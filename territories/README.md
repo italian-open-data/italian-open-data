@@ -2,7 +2,7 @@
 
 # Territories
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 02:49 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 08:43 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|
@@ -263,6 +263,103 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 02:49 UTC �
 | [Strongoli](18-calabria/101-crotone/101025-strongoli/) | Crotone | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Umbriatico](18-calabria/101-crotone/101026-umbriatico/) | Crotone | small | – | – | 0 % | 0 / 0 |
 | [Verzino](18-calabria/101-crotone/101027-verzino/) | Crotone | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Africo](18-calabria/080-reggio-calabria/080001-africo/) | Reggio Calabria | small | 46 | 75 % | 40 % | 31 / 31 |
+| [Agnana Calabra](18-calabria/080-reggio-calabria/080002-agnana-calabra/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Anoia](18-calabria/080-reggio-calabria/080003-anoia/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Antonimina](18-calabria/080-reggio-calabria/080004-antonimina/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Ardore](18-calabria/080-reggio-calabria/080005-ardore/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Bagaladi](18-calabria/080-reggio-calabria/080006-bagaladi/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Bagnara Calabra](18-calabria/080-reggio-calabria/080007-bagnara-calabra/) | Reggio Calabria | small | 47.4 | 77.8 % | 30 % | 28 / 28 |
+| [Benestare](18-calabria/080-reggio-calabria/080008-benestare/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Bianco](18-calabria/080-reggio-calabria/080009-bianco/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Bivongi](18-calabria/080-reggio-calabria/080010-bivongi/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Bova](18-calabria/080-reggio-calabria/080011-bova/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Bova Marina](18-calabria/080-reggio-calabria/080013-bova-marina/) | Reggio Calabria | small | – | – | 0 % | 0 / 0 |
+| [Bovalino](18-calabria/080-reggio-calabria/080012-bovalino/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Brancaleone](18-calabria/080-reggio-calabria/080014-brancaleone/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Bruzzano Zeffirio](18-calabria/080-reggio-calabria/080015-bruzzano-zeffirio/) | Reggio Calabria | small | – | – | 0 % | 0 / 0 |
+| [Calanna](18-calabria/080-reggio-calabria/080016-calanna/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Camini](18-calabria/080-reggio-calabria/080017-camini/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Campo Calabro](18-calabria/080-reggio-calabria/080018-campo-calabro/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Candidoni](18-calabria/080-reggio-calabria/080019-candidoni/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Canolo](18-calabria/080-reggio-calabria/080020-canolo/) | Reggio Calabria | small | 65.3 | 90.9 % | 36.7 % | 48 / 50 |
+| [Caraffa del Bianco](18-calabria/080-reggio-calabria/080021-caraffa-del-bianco/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Cardeto](18-calabria/080-reggio-calabria/080022-cardeto/) | Reggio Calabria | small | – | – | 0 % | 0 / 0 |
+| [Careri](18-calabria/080-reggio-calabria/080023-careri/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Casignana](18-calabria/080-reggio-calabria/080024-casignana/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Caulonia](18-calabria/080-reggio-calabria/080025-caulonia/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Cimina'](18-calabria/080-reggio-calabria/080026-cimina/) | Reggio Calabria | small | – | – | 0 % | 0 / 0 |
+| [Cinquefrondi](18-calabria/080-reggio-calabria/080027-cinquefrondi/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cittanova](18-calabria/080-reggio-calabria/080028-cittanova/) | Reggio Calabria | small | 52.7 | 90.9 % | 36.7 % | 51 / 51 |
+| [Condofuri](18-calabria/080-reggio-calabria/080029-condofuri/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cosoleto](18-calabria/080-reggio-calabria/080030-cosoleto/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Delianuova](18-calabria/080-reggio-calabria/080031-delianuova/) | Reggio Calabria | small | 55.9 | 100 % | 40 % | 51 / 51 |
+| [Feroleto della Chiesa](18-calabria/080-reggio-calabria/080032-feroleto-della-chiesa/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Ferruzzano](18-calabria/080-reggio-calabria/080033-ferruzzano/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Fiumara](18-calabria/080-reggio-calabria/080034-fiumara/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Galatro](18-calabria/080-reggio-calabria/080035-galatro/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Gerace](18-calabria/080-reggio-calabria/080036-gerace/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Giffone](18-calabria/080-reggio-calabria/080037-giffone/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Gioia Tauro](18-calabria/080-reggio-calabria/080038-gioia-tauro/) | Reggio Calabria | medium | 62.3 | 90.9 % | 36.7 % | 49 / 49 |
+| [Gioiosa Jonica](18-calabria/080-reggio-calabria/080039-gioiosa-jonica/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Grotteria](18-calabria/080-reggio-calabria/080040-grotteria/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Laganadi](18-calabria/080-reggio-calabria/080041-laganadi/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Laureana di Borrello](18-calabria/080-reggio-calabria/080042-laureana-di-borrello/) | Reggio Calabria | small | – | – | 0 % | 0 / 0 |
+| [Locri](18-calabria/080-reggio-calabria/080043-locri/) | Reggio Calabria | medium | – | – | 0 % | 0 / 0 |
+| [Mammola](18-calabria/080-reggio-calabria/080044-mammola/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Marina di Gioiosa Ionica](18-calabria/080-reggio-calabria/080045-marina-di-gioiosa-ionica/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Maropati](18-calabria/080-reggio-calabria/080046-maropati/) | Reggio Calabria | small | 32.7 | 81.8 % | 36.7 % | 35 / 35 |
+| [Martone](18-calabria/080-reggio-calabria/080047-martone/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Melicucca'](18-calabria/080-reggio-calabria/080048-melicucca/) | Reggio Calabria | small | – | – | 0 % | 0 / 0 |
+| [Melicucco](18-calabria/080-reggio-calabria/080049-melicucco/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Melito di Porto Salvo](18-calabria/080-reggio-calabria/080050-melito-di-porto-salvo/) | Reggio Calabria | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Molochio](18-calabria/080-reggio-calabria/080051-molochio/) | Reggio Calabria | small | – | – | 0 % | 0 / 0 |
+| [Monasterace](18-calabria/080-reggio-calabria/080052-monasterace/) | Reggio Calabria | small | 33.1 | 66.7 % | 30 % | 32 / 32 |
+| [Montebello Ionico](18-calabria/080-reggio-calabria/080053-montebello-ionico/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Motta San Giovanni](18-calabria/080-reggio-calabria/080054-motta-san-giovanni/) | Reggio Calabria | small | 4 | 9.1 % | 36.7 % | 1 / 1 |
+| [Oppido Mamertina](18-calabria/080-reggio-calabria/080055-oppido-mamertina/) | Reggio Calabria | small | 30 | 71.4 % | 23.3 % | 29 / 29 |
+| [Palizzi](18-calabria/080-reggio-calabria/080056-palizzi/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Palmi](18-calabria/080-reggio-calabria/080057-palmi/) | Reggio Calabria | medium | – | – | 0 % | 0 / 0 |
+| [Pazzano](18-calabria/080-reggio-calabria/080058-pazzano/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Placanica](18-calabria/080-reggio-calabria/080059-placanica/) | Reggio Calabria | small | – | – | 0 % | 0 / 0 |
+| [Plati'](18-calabria/080-reggio-calabria/080060-plati/) | Reggio Calabria | small | 47.1 | 77.8 % | 30 % | 25 / 25 |
+| [Polistena](18-calabria/080-reggio-calabria/080061-polistena/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Portigliola](18-calabria/080-reggio-calabria/080062-portigliola/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Reggio Calabria](18-calabria/080-reggio-calabria/080063-reggio-calabria/) | Reggio Calabria | large | – | – | 0 % | 0 / 0 |
+| [Riace](18-calabria/080-reggio-calabria/080064-riace/) | Reggio Calabria | small | – | – | 0 % | 0 / 0 |
+| [Rizziconi](18-calabria/080-reggio-calabria/080065-rizziconi/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Roccaforte del Greco](18-calabria/080-reggio-calabria/080066-roccaforte-del-greco/) | Reggio Calabria | small | 31.5 | 70 % | 33.3 % | 27 / 27 |
+| [Roccella Jonica](18-calabria/080-reggio-calabria/080067-roccella-jonica/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Roghudi](18-calabria/080-reggio-calabria/080068-roghudi/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Rosarno](18-calabria/080-reggio-calabria/080069-rosarno/) | Reggio Calabria | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Samo](18-calabria/080-reggio-calabria/080070-samo/) | Reggio Calabria | small | 50.9 | 88.9 % | 30 % | 31 / 31 |
+| [San Ferdinando](18-calabria/080-reggio-calabria/080097-san-ferdinando/) | Reggio Calabria | small | 37.2 | 80 % | 33.3 % | 29 / 29 |
+| [San Giorgio Morgeto](18-calabria/080-reggio-calabria/080071-san-giorgio-morgeto/) | Reggio Calabria | small | 30.9 | 75 % | 26.7 % | 26 / 26 |
+| [San Giovanni di Gerace](18-calabria/080-reggio-calabria/080072-san-giovanni-di-gerace/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Lorenzo](18-calabria/080-reggio-calabria/080073-san-lorenzo/) | Reggio Calabria | small | 12 | 22.2 % | 30 % | 7 / 7 |
+| [San Luca](18-calabria/080-reggio-calabria/080074-san-luca/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Pietro di Carida'](18-calabria/080-reggio-calabria/080075-san-pietro-di-carida/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Procopio](18-calabria/080-reggio-calabria/080076-san-procopio/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [San Roberto](18-calabria/080-reggio-calabria/080077-san-roberto/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant'Agata del Bianco](18-calabria/080-reggio-calabria/080079-sant-agata-del-bianco/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sant'Alessio in Aspromonte](18-calabria/080-reggio-calabria/080080-sant-alessio-in-aspromonte/) | Reggio Calabria | small | 26.4 | 55.6 % | 30 % | 25 / 25 |
+| [Sant'Eufemia D'Aspromonte](18-calabria/080-reggio-calabria/080081-sant-eufemia-d-aspromonte/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Sant'Ilario dello Ionio](18-calabria/080-reggio-calabria/080082-sant-ilario-dello-ionio/) | Reggio Calabria | small | 55.3 | 91.7 % | 40 % | 50 / 52 |
+| [Santa Cristina D'Aspromonte](18-calabria/080-reggio-calabria/080078-santa-cristina-d-aspromonte/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Santo Stefano in Aspromonte](18-calabria/080-reggio-calabria/080083-santo-stefano-in-aspromonte/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Scido](18-calabria/080-reggio-calabria/080084-scido/) | Reggio Calabria | small | 54.5 | 90.9 % | 36.7 % | 59 / 59 |
+| [Scilla](18-calabria/080-reggio-calabria/080085-scilla/) | Reggio Calabria | small | 50.3 | 91.7 % | 40 % | 49 / 49 |
+| [Seminara](18-calabria/080-reggio-calabria/080086-seminara/) | Reggio Calabria | small | 57.8 | 83.3 % | 40 % | 50 / 50 |
+| [Serrata](18-calabria/080-reggio-calabria/080087-serrata/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Siderno](18-calabria/080-reggio-calabria/080088-siderno/) | Reggio Calabria | medium | 44.2 | 72.7 % | 36.7 % | 46 / 46 |
+| [Sinopoli](18-calabria/080-reggio-calabria/080089-sinopoli/) | Reggio Calabria | small | – | – | 0 % | 0 / 0 |
+| [Staiti](18-calabria/080-reggio-calabria/080090-staiti/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Stignano](18-calabria/080-reggio-calabria/080091-stignano/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Stilo](18-calabria/080-reggio-calabria/080092-stilo/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Taurianova](18-calabria/080-reggio-calabria/080093-taurianova/) | Reggio Calabria | medium | 64.3 | 100 % | 40 % | 72 / 72 |
+| [Terranova Sappo Minulio](18-calabria/080-reggio-calabria/080094-terranova-sappo-minulio/) | Reggio Calabria | small | 38 | 77.8 % | 30 % | 22 / 22 |
+| [Varapodio](18-calabria/080-reggio-calabria/080095-varapodio/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Villa San Giovanni](18-calabria/080-reggio-calabria/080096-villa-san-giovanni/) | Reggio Calabria | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Acquaro](18-calabria/102-vibo-valentia/102001-acquaro/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Arena](18-calabria/102-vibo-valentia/102002-arena/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Briatico](18-calabria/102-vibo-valentia/102003-briatico/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |

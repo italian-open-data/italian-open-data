@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: to_verify
+holder: null
+landing_page: http://trasparenzaterranovasappominulio.asmenet.it/index.php?action=index&p=339
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Publications found, but their titles give no period (e.g. 'Elenco Beni Confiscati ai sensi del D. Lgs. 159/2011 art. 48 comma 3 lettera c e ss.mm.ii'): set the periods by hand. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

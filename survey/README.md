@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-18 01:29 UTC · 954 municipalities · platforms catalog v0.3 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-18 08:18 UTC · 1051 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,41 +10,45 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 392 | 41 % |
-| Unknown platform: to study | 219 | 23 % |
+| Known transparency platform | 449 | 43 % |
+| Unknown platform: to study | 224 | 21 % |
 | No 'Amministrazione trasparente' link found | 14 | 1 % |
-| robots.txt forbids automated access | 165 | 17 % |
-| Website unreachable | 164 | 17 % |
+| robots.txt forbids automated access | 185 | 18 % |
+| Website unreachable | 179 | 17 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 400 | – |
-| Halley Informatica (`halley`) | 167 | planned |
-| Maggioli JCityGov (`maggioli-jcitygov`) | 107 | available |
-| APKAPPA Hypersic (`apkappa-hypersic`) | 55 | available |
-| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 50 | none |
+| *not recognised* | 419 | – |
+| Halley Informatica (`halley`) | 199 | planned |
+| Maggioli JCityGov (`maggioli-jcitygov`) | 113 | available |
+| APKAPPA Hypersic (`apkappa-hypersic`) | 59 | available |
+| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 53 | none |
+| ComuneWeb (comuneweb.it) (`comuneweb`) | 48 | none |
 | Siscom (`siscom`) | 42 | available |
 | Parsec 3.26 (`parsec326`) | 40 | available |
-| ComuneWeb (comuneweb.it) (`comuneweb`) | 34 | none |
 | OpenCity Italia (OpenContent) (`opencity`) | 17 | none |
 | DG eGov PA (`dg-egov`) | 15 | none |
-| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 11 | none |
+| Asmenet (ASMEL consortium), AV2 Framework (`asmenet-av2`) | 14 | available |
+| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 12 | none |
 | WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 11 | available |
 | WordPress with the "Amministrazione Trasparente" plugin (WPGov) (`wordpress-wpgov-trasparenza`) | 3 | none |
+| PA33 / Enti33 (`pa33`) | 2 | none |
 | Akropolis (`akropolis`) | 1 | none |
+| ConTrasparenza (`contrasparenza`) | 1 | none |
 | Maggioli (Sipal, older portal) (`maggioli-sipal`) | 1 | planned |
+| Tinn Vision TraspAmm (`tinnvision-traspamm`) | 1 | none |
 
 ## Institutional websites: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 327 | – |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 191 | planned |
-| Municipium (Maggioli) (`municipium`) | 136 | planned |
-| Halley Informatica (hosted website) (`halley`) | 122 | planned |
-| WordPress (other theme) (`wordpress`) | 101 | none |
+| *not recognised* | 359 | – |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 195 | planned |
+| Municipium (Maggioli) (`municipium`) | 159 | planned |
+| Halley Informatica (hosted website) (`halley`) | 143 | planned |
+| WordPress (other theme) (`wordpress`) | 118 | none |
 | OpenCity Italia (OpenContent) (`opencity`) | 51 | none |
 | Joomla (`joomla`) | 13 | none |
 | Siscom (`siscom`) | 6 | planned |
@@ -324,6 +328,46 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 079146 | Taverna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 079148 | Torre di Ruggiero | unknown platform | [comune.torrediruggiero.cz.it](https://comune.torrediruggiero.cz.it/documenti/2439765/amministrazione-trasparente) | comune.torrediruggiero.cz.it | – |
 | 079151 | Vallefiorita | unknown platform | [vallefiorita.nuvolapalitalsoft.it](https://vallefiorita.nuvolapalitalsoft.it/?page_id=753) | vallefiorita.nuvolapalitalsoft.it | transparency page: no answer within 25 s |
+| 080002 | Agnana Calabra | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080003 | Anoia | unknown platform | [anoia.comuneweb.it](https://anoia.comuneweb.it/Content/landingContent/?AmministrazioneTrasparente) | anoia.comuneweb.it | transparency page: no answer within 25 s |
+| 080005 | Ardore | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
+| 080006 | Bagaladi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080008 | Benestare | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080009 | Bianco | website unreachable | – | – | website: no answer within 25 s |
+| 080010 | Bivongi | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) |
+| 080011 | Bova | website unreachable | – | – | website: no answer within 25 s |
+| 080012 | Bovalino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080014 | Brancaleone | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 080016 | Calanna | website unreachable | – | – | website: no answer within 25 s |
+| 080017 | Camini | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080018 | Campo Calabro | unknown platform | [93.56.55.194](http://93.56.55.194/campoca/index.php?servizio=312) | 93.56.55.194 | transparency page: no answer within 25 s |
+| 080023 | Careri | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080027 | Cinquefrondi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080029 | Condofuri | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080034 | Fiumara | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080036 | Gerace | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080040 | Grotteria | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
+| 080041 | Laganadi | website unreachable | – | – | website: no answer within 25 s |
+| 080045 | Marina di Gioiosa Ionica | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080048 | Melicucca' | unknown platform | [cloudpa.golemnet.it](https://cloudpa.golemnet.it/melicucca/at-pa/) | cloudpa.golemnet.it | – |
+| 080050 | Melito di Porto Salvo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080056 | Palizzi | website unreachable | – | – | no usable website address in IndicePA |
+| 080058 | Pazzano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080059 | Placanica | unknown platform | [www.comune.placanica.rc.it](https://www.comune.placanica.rc.it/home.html) | www.comune.placanica.rc.it | – |
+| 080061 | Polistena | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080062 | Portigliola | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080063 | Reggio Calabria | unknown platform | [trasparenza.reggiocal.it](https://trasparenza.reggiocal.it/) | trasparenza.reggiocal.it | – |
+| 080068 | Roghudi | website unreachable | – | – | no usable website address in IndicePA |
+| 080072 | San Giovanni di Gerace | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080074 | San Luca | website unreachable | – | – | website: no answer within 25 s |
+| 080075 | San Pietro di Carida' | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
+| 080077 | San Roberto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080078 | Santa Cristina D'Aspromonte | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 080079 | Sant'Agata del Bianco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080083 | Santo Stefano in Aspromonte | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 080087 | Serrata | website unreachable | – | – | website: the address does not exist (DNS) |
+| 080091 | Stignano | website unreachable | – | server: aruba-proxy | website: HTTP 301 |
+| 080096 | Villa San Giovanni | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 081003 | Calatafimi Segesta | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 081005 | Castellammare del Golfo | website unreachable | – | – | website: no answer within 25 s |
 | 081009 | Favignana | unknown platform | [trasparenza.comune.favignana.tp.it](http://trasparenza.comune.favignana.tp.it/zf/index.php/trasparenza/index/index) | trasparenza.comune.favignana.tp.it | transparency page: no answer within 25 s |
@@ -1098,6 +1142,103 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 079151 | Vallefiorita | [comune.vallefiorita.cz.it](https://comune.vallefiorita.cz.it/) | – | – | – |
 | 079157 | Zagarise | [www.comune.zagarise.cz.it](https://www.comune.zagarise.cz.it/) | wordpress-agid | soluzionipa-openweb | none |
 | 079160 | Lamezia Terme | [www.comune.lamezia-terme.cz.it](https://www.comune.lamezia-terme.cz.it/it) | municipium | maggioli-jcitygov | available |
+| 080001 | Africo | [www.comune.africo.rc.it](https://www.comune.africo.rc.it/it) | municipium | apkappa-hypersic | available |
+| 080002 | Agnana Calabra | [www.comune.agnana.rc.it](https://www.comune.agnana.rc.it/) | halley | halley | planned |
+| 080003 | Anoia | [comune.anoia.rc.it](https://comune.anoia.rc.it/) | wordpress | – | – |
+| 080004 | Antonimina | [www.comune.antonimina.rc.it](https://www.comune.antonimina.rc.it/) | – | comuneweb | none |
+| 080005 | Ardore | [www.comune.ardore.rc.it](https://www.comune.ardore.rc.it/) | halley | halley | planned |
+| 080006 | Bagaladi | [www.comune.bagaladi.rc.it](https://www.comune.bagaladi.rc.it/) | halley | halley | planned |
+| 080007 | Bagnara Calabra | [www.comune.bagnaracalabra.rc.it](https://www.comune.bagnaracalabra.rc.it/it) | municipium | apkappa-hypersic | available |
+| 080008 | Benestare | [www.comune.benestare.rc.it](https://www.comune.benestare.rc.it/) | halley | halley | planned |
+| 080009 | Bianco | [www.comune.bianco.rc.it](https://www.comune.bianco.rc.it/) | – | – | – |
+| 080010 | Bivongi | [www.comunebivongi.it](https://www.comunebivongi.it/) | – | – | – |
+| 080011 | Bova | [www.comune.bova.rc.it](https://www.comune.bova.rc.it/) | – | – | – |
+| 080012 | Bovalino | [www.comune.bovalino.rc.it](https://www.comune.bovalino.rc.it/) | halley | halley | planned |
+| 080013 | Bova Marina | [comune.bovamarina.rc.it](https://comune.bovamarina.rc.it/) | wordpress | halley | planned |
+| 080014 | Brancaleone | [www.comune.brancaleone.rc.it](https://www.comune.brancaleone.rc.it/) | – | – | – |
+| 080015 | Bruzzano Zeffirio | [www.comune.bruzzanozeffirio.rc.it](https://www.comune.bruzzanozeffirio.rc.it/hh/index.php) | – | halley | planned |
+| 080016 | Calanna | [www.comune.calanna.rc.it](https://www.comune.calanna.rc.it/) | – | – | – |
+| 080017 | Camini | [www.comune.camini.rc.it](https://www.comune.camini.rc.it/) | halley | halley | planned |
+| 080018 | Campo Calabro | [www.comune.campocalabro.rc.it](https://www.comune.campocalabro.rc.it/it) | municipium | – | – |
+| 080019 | Candidoni | [comune.candidoni.rc.it](https://comune.candidoni.rc.it/) | wordpress | halley | planned |
+| 080020 | Canolo | [comune.canolo.rc.it](https://comune.canolo.rc.it/) | wordpress | asmenet-av2 | available |
+| 080021 | Caraffa del Bianco | [www.comune.caraffadelbianco.rc.it](https://www.comune.caraffadelbianco.rc.it/) | wordpress-agid | halley | planned |
+| 080022 | Cardeto | [www.comune.cardeto.rc.it](https://www.comune.cardeto.rc.it/it) | municipium | halley | planned |
+| 080023 | Careri | [www.comune.careri.rc.it](https://www.comune.careri.rc.it/) | halley | halley | planned |
+| 080024 | Casignana | [www.comune.casignana.rc.it](https://www.comune.casignana.rc.it/it) | municipium | tinnvision-traspamm | none |
+| 080025 | Caulonia | [www.comune.caulonia.rc.it](https://www.comune.caulonia.rc.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 080026 | Cimina' | [comune.cimina.rc.it](https://comune.cimina.rc.it/it) | municipium | contrasparenza | none |
+| 080027 | Cinquefrondi | [www.comune.cinquefrondi.rc.it](https://www.comune.cinquefrondi.rc.it/) | halley | halley | planned |
+| 080028 | Cittanova | [www.comune.cittanova.rc.it](https://www.comune.cittanova.rc.it/it) | municipium | maggioli-jcitygov | available |
+| 080029 | Condofuri | [www.comune.condofuri.rc.it](https://www.comune.condofuri.rc.it/) | halley | halley | planned |
+| 080030 | Cosoleto | [www.comune.cosoleto.rc.it](https://www.comune.cosoleto.rc.it/) | – | comuneweb | none |
+| 080031 | Delianuova | [www.comune.delianuova.rc.it](https://www.comune.delianuova.rc.it/it) | municipium | apkappa-hypersic | available |
+| 080032 | Feroleto della Chiesa | [comune.feroletodellachiesa.rc.it](https://comune.feroletodellachiesa.rc.it/) | wordpress | comuneweb | none |
+| 080033 | Ferruzzano | [comune.ferruzzano.rc.it](https://comune.ferruzzano.rc.it/it) | municipium | halley | planned |
+| 080034 | Fiumara | [www.comune.fiumara.rc.it](https://www.comune.fiumara.rc.it/) | halley | halley | planned |
+| 080035 | Galatro | [www.comune.galatro.rc.it](https://www.comune.galatro.rc.it/it) | municipium | comuneweb | none |
+| 080036 | Gerace | [www.comune.gerace.rc.it](https://www.comune.gerace.rc.it/) | halley | halley | planned |
+| 080037 | Giffone | [www.comune.giffone.rc.it](https://www.comune.giffone.rc.it/) | – | comuneweb | none |
+| 080038 | Gioia Tauro | [www.comune.gioiatauro.rc.it](https://www.comune.gioiatauro.rc.it/it) | municipium | maggioli-jcitygov | available |
+| 080039 | Gioiosa Jonica | [www.comune.gioiosaionica.rc.it](https://www.comune.gioiosaionica.rc.it/) | – | soluzionipa-openweb | none |
+| 080040 | Grotteria | [www.comune.grotteria.rc.it](https://www.comune.grotteria.rc.it/) | – | – | – |
+| 080041 | Laganadi | [www.comune.laganadi.rc.it](https://www.comune.laganadi.rc.it/) | – | – | – |
+| 080042 | Laureana di Borrello | [comune.laureanadiborrello.rc.it](https://comune.laureanadiborrello.rc.it/) | wordpress | halley | planned |
+| 080043 | Locri | [comune.locri.rc.it](https://comune.locri.rc.it/) | wordpress-agid | pa33 | none |
+| 080044 | Mammola | [comune.mammola.rc.it](https://comune.mammola.rc.it/) | wordpress | soluzionipa-openweb | none |
+| 080045 | Marina di Gioiosa Ionica | [www.comune.marinadigioiosaionica.rc.it](https://www.comune.marinadigioiosaionica.rc.it/) | halley | halley | planned |
+| 080046 | Maropati | [www.comune.maropati.rc.it](https://www.comune.maropati.rc.it/) | – | asmenet-av2 | available |
+| 080047 | Martone | [www.comune.martone.rc.it](https://www.comune.martone.rc.it/) | – | comuneweb | none |
+| 080048 | Melicucca' | [comune.melicucca.rc.it](https://comune.melicucca.rc.it/) | wordpress | – | – |
+| 080049 | Melicucco | [www.comune.melicucco.rc.it](https://www.comune.melicucco.rc.it/) | – | comuneweb | none |
+| 080050 | Melito di Porto Salvo | [www.comune.melitodiportosalvo.rc.it](https://www.comune.melitodiportosalvo.rc.it/hh/index.php) | halley | halley | planned |
+| 080051 | Molochio | [www.comune.molochio.rc.it](https://www.comune.molochio.rc.it/it) | municipium | halley | planned |
+| 080052 | Monasterace | [comune.monasterace.rc.it](https://comune.monasterace.rc.it/) | wordpress | asmenet-av2 | available |
+| 080053 | Montebello Ionico | [www.comune.montebellojonico.rc.it](https://www.comune.montebellojonico.rc.it/) | – | comuneweb | none |
+| 080054 | Motta San Giovanni | [www.comune.mottasangiovanni.rc.it](https://www.comune.mottasangiovanni.rc.it/it) | municipium | asmenet-av2 | available |
+| 080055 | Oppido Mamertina | [comune.oppidomamertina.rc.it](https://comune.oppidomamertina.rc.it/) | wordpress | asmenet-av2 | available |
+| 080056 | Palizzi | – | – | – | – |
+| 080057 | Palmi | [www.comune.palmi.rc.it](https://www.comune.palmi.rc.it/) | wordpress | pa33 | none |
+| 080058 | Pazzano | [www.comune.pazzano.rc.it](https://www.comune.pazzano.rc.it/) | halley | halley | planned |
+| 080059 | Placanica | [www.comune.placanica.rc.it](https://www.comune.placanica.rc.it/) | – | – | – |
+| 080060 | Plati' | [comune.plati.rc.it](https://comune.plati.rc.it/) | wordpress | asmenet-av2 | available |
+| 080061 | Polistena | [www.comune.polistena.rc.it](https://www.comune.polistena.rc.it/) | halley | halley | planned |
+| 080062 | Portigliola | [www.comune.portigliola.rc.it](https://www.comune.portigliola.rc.it/) | halley | halley | planned |
+| 080063 | Reggio Calabria | [www.comune.reggio-calabria.it](https://www.comune.reggio-calabria.it/) | – | – | – |
+| 080064 | Riace | [www.comune.riace.rc.it](https://www.comune.riace.rc.it/) | wordpress-agid | halley | planned |
+| 080065 | Rizziconi | [www.comune.rizziconi.rc.it](https://www.comune.rizziconi.rc.it/) | – | comuneweb | none |
+| 080066 | Roccaforte del Greco | [comune.roccafortedelgreco.rc.it](https://comune.roccafortedelgreco.rc.it/) | wordpress | asmenet-av2 | available |
+| 080067 | Roccella Jonica | [www.comune.roccella.rc.it](https://www.comune.roccella.rc.it/it) | municipium | gazzetta-amministrativa | none |
+| 080068 | Roghudi | – | – | – | – |
+| 080069 | Rosarno | [www.comune.rosarno.rc.it](https://www.comune.rosarno.rc.it/) | – | comuneweb | none |
+| 080070 | Samo | [comune.samo.rc.it](https://comune.samo.rc.it/) | wordpress | asmenet-av2 | available |
+| 080071 | San Giorgio Morgeto | [www.comune.sangiorgiomorgeto.rc.it](https://www.comune.sangiorgiomorgeto.rc.it/it) | municipium | asmenet-av2 | available |
+| 080072 | San Giovanni di Gerace | [www.comune.sangiovannidigerace.rc.it](https://www.comune.sangiovannidigerace.rc.it/) | halley | halley | planned |
+| 080073 | San Lorenzo | [comune.sanlorenzo.rc.it](https://comune.sanlorenzo.rc.it/) | wordpress | asmenet-av2 | available |
+| 080074 | San Luca | [www.comune.sanluca.rc.it](https://www.comune.sanluca.rc.it/) | – | – | – |
+| 080075 | San Pietro di Carida' | [sanpietrodicarida.asmenet.it](https://sanpietrodicarida.asmenet.it/) | – | – | – |
+| 080076 | San Procopio | [www.comune.sanprocopio.rc.it](https://www.comune.sanprocopio.rc.it/) | – | comuneweb | none |
+| 080077 | San Roberto | [www.comune.sanroberto.rc.it](https://www.comune.sanroberto.rc.it/) | halley | halley | planned |
+| 080078 | Santa Cristina D'Aspromonte | [www.comune.santacristinadaspromonte.rc.it](https://www.comune.santacristinadaspromonte.rc.it/) | – | – | – |
+| 080079 | Sant'Agata del Bianco | [www.comune.santagatadelbianco.rc.it](https://www.comune.santagatadelbianco.rc.it/) | halley | halley | planned |
+| 080080 | Sant'Alessio in Aspromonte | [comune.santalessioinaspromonte.rc.it](https://comune.santalessioinaspromonte.rc.it/) | wordpress | asmenet-av2 | available |
+| 080081 | Sant'Eufemia D'Aspromonte | [www.comune.santeufemiadaspromonte.rc.it](https://www.comune.santeufemiadaspromonte.rc.it/) | – | comuneweb | none |
+| 080082 | Sant'Ilario dello Ionio | [comune.santilariodelloionio.rc.it](https://comune.santilariodelloionio.rc.it/it) | municipium | maggioli-jcitygov | available |
+| 080083 | Santo Stefano in Aspromonte | [www.comune.santostefanoinaspromonte.rc.it](https://www.comune.santostefanoinaspromonte.rc.it/) | halley | halley | planned |
+| 080084 | Scido | [comune.scido.rc.it](https://comune.scido.rc.it/) | wordpress | asmenet-av2 | available |
+| 080085 | Scilla | [www.comune.scilla.rc.it](https://www.comune.scilla.rc.it/it) | municipium | maggioli-jcitygov | available |
+| 080086 | Seminara | [www.comune.seminara.rc.it](https://www.comune.seminara.rc.it/it) | municipium | apkappa-hypersic | available |
+| 080087 | Serrata | [comune.serrata.it](https://comune.serrata.it/) | – | – | – |
+| 080088 | Siderno | [www.comune.siderno.rc.it](https://www.comune.siderno.rc.it/it) | municipium | maggioli-jcitygov | available |
+| 080089 | Sinopoli | [www.comune.sinopoli.rc.it](https://www.comune.sinopoli.rc.it/hh/index.php) | – | halley | planned |
+| 080090 | Staiti | [www.comune.staiti.rc.it](https://www.comune.staiti.rc.it/) | – | comuneweb | none |
+| 080091 | Stignano | [www.comunestignano.it](https://www.comunestignano.it/) | – | – | – |
+| 080092 | Stilo | [www.comune.stilo.rc.it](https://www.comune.stilo.rc.it/) | – | comuneweb | none |
+| 080093 | Taurianova | [www.comune.taurianova.rc.it](https://www.comune.taurianova.rc.it/it) | municipium | maggioli-jcitygov | available |
+| 080094 | Terranova Sappo Minulio | [www.comune.terranovasappominulio.rc.it](https://www.comune.terranovasappominulio.rc.it/it) | municipium | asmenet-av2 | available |
+| 080095 | Varapodio | [www.comune.varapodio.rc.it](https://www.comune.varapodio.rc.it/it) | municipium | halley | planned |
+| 080096 | Villa San Giovanni | [www.comune.villasangiovanni.rc.it](https://www.comune.villasangiovanni.rc.it/) | halley | halley | planned |
+| 080097 | San Ferdinando | [www.comune.sanferdinando.rc.it](https://www.comune.sanferdinando.rc.it/it) | municipium | asmenet-av2 | available |
 | 081001 | Alcamo | [www.comune.alcamo.tp.it](https://www.comune.alcamo.tp.it/it) | municipium | maggioli-jcitygov | available |
 | 081002 | Buseto Palizzolo | [www.comune.busetopalizzolo.tp.it](https://www.comune.busetopalizzolo.tp.it/it) | municipium | maggioli-jcitygov | available |
 | 081003 | Calatafimi Segesta | [www.comune.calatafimisegesta.tp.it](https://www.comune.calatafimisegesta.tp.it/) | halley | halley | planned |
