@@ -5,12 +5,12 @@
 expected: A06
 status: to_verify
 holder: null
-landing_page: null
+landing_page: http://trasparenzasanmangodaquino.asmenet.it/index.php?action=index&p=312
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Publications found, but their titles give no period (e.g. 'Ufficio Amministrativo Responsabile: Dott. Antonio Larocca Dipendenti: Francesco Cataudo (Esecutore amm.vo), Luisa Marsico (Esec. Amm.vo), Laura Torchia (Esec. Amm.vo), Antonio Bennardo (Ufficiale anagrafe), Domenico Epifano (Polizia locale), Armando Marasco (Messo e Autista); Segreterio Comunale Dott.ssa Francesca Prestinaci Ufficio Tecnico Responsabile: Dott. Mauro Spina Operatori: Franca Mendicino, Filomena Marsico, Francesca Colosimo, Domenico Gallo, Angelo Guzzo, Pietro Gallo, Vitaliano Trunzo, Francesco Ferlaino; Ufficio Finanziario Responsabile: Dott. Antonio Larocca Dipendenti: Antonio Larocca'): set the periods by hand. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

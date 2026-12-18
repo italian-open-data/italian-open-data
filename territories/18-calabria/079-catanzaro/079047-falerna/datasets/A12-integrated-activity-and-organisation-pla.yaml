@@ -3,14 +3,28 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Falerna"
+landing_page: http://trasparenzafalerna.asmenet.it/index.php?action=index&p=364
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: http://trasparenzafalerna.asmenet.it/index.php?action=index&p=414&event=vediallegato&id=929&seq=fileupload&allegato=fileupload&bid=743
+        declared_format: PDF
+      - url: http://trasparenzafalerna.asmenet.it/index.php?action=index&p=414&event=vediallegato&id=929&seq=fileupload_1&allegato=fileupload&bid=743
+        declared_format: PDF
+      - url: http://trasparenzafalerna.asmenet.it/index.php?action=index&p=414&event=vediallegato&id=929&seq=fileupload_2&allegato=fileupload&bid=743
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: http://trasparenzafalerna.asmenet.it/index.php?action=index&p=414&event=vediallegato&id=739&seq=fileupload&allegato=fileupload&bid=743
+        declared_format: PDF
+      - url: http://trasparenzafalerna.asmenet.it/index.php?action=index&p=414&event=vediallegato&id=739&seq=fileupload_1&allegato=fileupload&bid=743
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 2 periods are listed. Adapter note: only 12 subsections read (4 older left). Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

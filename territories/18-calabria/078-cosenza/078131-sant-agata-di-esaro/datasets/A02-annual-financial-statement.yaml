@@ -3,14 +3,14 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: missing
+holder: "Comune di Sant'Agata di Esaro"
+landing_page: https://www.trasparentesantagatadiesaro.asmenet.it/index.php?action=index&p=10295
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "The section exists in 'Amministrazione trasparente' (platform asmenet-av2) but lists no publication. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torano Castello"
+landing_page: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=384
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=2759&seq=fileupload&allegato=fileupload&bid=1123
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=2654&seq=fileupload&allegato=fileupload&bid=1123
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=2555&seq=fileupload&allegato=fileupload&bid=1123
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=2535&seq=fileupload&allegato=fileupload&bid=1123
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=2470&seq=fileupload&allegato=fileupload&bid=1123
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=2417&seq=fileupload&allegato=fileupload&bid=1123
+        declared_format: DOCX
+  - period: "2022"
+    distributions:
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=2015&seq=fileupload&allegato=fileupload&bid=1123
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=2012&seq=fileupload&allegato=fileupload&bid=1123
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=2012&seq=fileupload_1&allegato=fileupload&bid=1123
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. 50 more publications whose title gives no period, e.g. 'APPROVAZIONE DOCUMENTO DI INDIRIZZO ALLA PROGETTAZIONE per la REALIZZAZIONE DI UNA MENSA SCOLASTICA NEL COMUNE DI TORANO CASTELLO (CS) Avviso Pubblico U.0104609 del 29.07.2024 - Ministero dell'Istruzione e del Merito - Unità di Missione per il Piano Nazionale di Ripresa e Resilienza- “per la presentazione di proposte per la messa in sicurezza e/o realizzazione di mense scolastiche, da finanziare nell'ambito del PNNR, Missione 4 - Istruzione e Ricerca - Componente 1 - Potenziamento dell'offerta dei servizi di istruzione: dagli asili nido alle università - Investimento 1.2: “Piano di estensione del tempo pieno e mense”, finanziato dall'Unione europea - Next Generation EU” C.U.P.: E35E24000100006'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

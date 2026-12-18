@@ -6,9 +6,9 @@ ISTAT 078040 · Province of Cosenza · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 29.7 | 66.7 % | 40 % | 25 / 48 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 10:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,117 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 10:56 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A02 · Annual financial statement** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2025 edition (due since 2026-06).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A09 · Public works programme** — score 0, high priority
+- Publish "Public works programme" as CSV.
+
+**A03 · Payments data** — score 25, high priority
+- The 2024-Q3 edition is listed but its links do not work.
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A01 · Budget forecast** — score 55.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A05 · Grants, subsidies and economic benefits** — score 55.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2025 edition (due since 2026-03).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- None of the links works: fix or replace them.
+- Publish the 2025 edition (due since 2026-03).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A11 · Environmental information** — score 0, medium priority
+- Publish "Environmental information" as CSV.
+
+**A04 · Payment timeliness indicator** — score 34, medium priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A10 · Town planning** — score 52.3, medium priority
+- Also publish it in a machine-readable format (SHP or GEOJSON).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A06 · Staff headcount and cost** — score 71.7, medium priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A07 · Staff absence rates** — score 25, low priority
+- The 2021-Q4 edition is listed but its links do not work.
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026-Q3 edition (due since 2026-12).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 55.3, low priority
+- Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=474&event=vediallegato&id=407&seq=fileupload&allegato=fileupload&bid=793> | timeout | 2026-12-18 |
+| A01 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=474&event=vediallegato&id=458&seq=fileupload&allegato=fileupload&bid=793> | timeout | 2026-12-18 |
+| A01 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=474&event=vediallegato&id=458&seq=fileupload_1&allegato=fileupload&bid=793> | timeout | 2026-12-18 |
+| A02 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=473&event=vediallegato&id=456&seq=fileupload&allegato=fileupload&bid=792> | timeout | 2026-12-18 |
+| A02 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=473&event=vediallegato&id=457&seq=fileupload&allegato=fileupload&bid=792> | timeout | 2026-12-18 |
+| A02 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=473&event=vediallegato&id=548&seq=fileupload&allegato=fileupload&bid=792> | timeout | 2026-12-18 |
+| A03 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=430&event=vediallegato&id=454&seq=fileupload&allegato=fileupload&bid=732> | timeout | 2026-12-18 |
+| A03 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=430&event=vediallegato&id=455&seq=fileupload&allegato=fileupload&bid=732> | timeout | 2026-12-18 |
+| A06 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=414&seq=fileupload&allegato=fileupload&bid=588> | timeout | 2026-12-18 |
+| A06 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=449&seq=fileupload&allegato=fileupload&bid=588> | timeout | 2026-12-18 |
+| A06 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=449&seq=fileupload_1&allegato=fileupload&bid=588> | timeout | 2026-12-18 |
+| A06 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=550&seq=fileupload&allegato=fileupload&bid=588> | timeout | 2026-12-18 |
+| A07 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=335&seq=fileupload&allegato=fileupload&bid=590> | timeout | 2026-12-18 |
+| A08 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=339&event=vediallegato&id=381&seq=fileupload&allegato=fileupload&bid=621> | timeout | 2026-12-18 |
+| A08 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=339&event=vediallegato&id=382&seq=fileupload&allegato=fileupload&bid=621> | timeout | 2026-12-18 |
+| A08 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=339&event=vediallegato&id=459&seq=fileupload&allegato=fileupload&bid=621> | timeout | 2026-12-18 |
+| A10 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=295&event=vediallegato&id=388&seq=fileupload&allegato=fileupload&bid=632> | timeout | 2026-12-18 |
+| A10 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=295&event=vediallegato&id=353&seq=fileupload_1&allegato=fileupload&bid=632> | timeout | 2026-12-18 |
+| A12 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=460&event=vediallegato&id=415&seq=fileupload&allegato=fileupload&bid=766> | timeout | 2026-12-18 |
+| A12 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=460&event=vediallegato&id=451&seq=fileupload&allegato=fileupload&bid=766> | timeout | 2026-12-18 |
+| A12 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=460&event=vediallegato&id=451&seq=fileupload_1&allegato=fileupload&bid=766> | timeout | 2026-12-18 |
+| A12 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=460&event=vediallegato&id=511&seq=fileupload&allegato=fileupload&bid=766> | timeout | 2026-12-18 |
+| A12 | <https://trasparenzacetraro.asmenet.it/index.php?action=index&p=460&event=vediallegato&id=482&seq=fileupload&allegato=fileupload&bid=766> | timeout | 2026-12-18 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2025 | 2026 | PDF-TEXT | 5 / 8 | 55.3 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2016-Q4 | 2026-Q3 | PDF-TEXT | 1 / 3 | 25 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2025-Q2 | 2026-Q3 | PDF-IMAGE | 7 / 7 | 34 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2024 | 2025 | HTML | 1 / 1 | 55.3 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2025 | 2025 | PDF-TEXT | 4 / 8 | 71.7 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2009-Q4 | 2026-Q3 | PDF-TEXT | 3 / 4 | 25 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | missing | – | 2026 | – | – | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-IMAGE | 1 / 3 | 52.3 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2025 | 2026 | PDF-TEXT | 3 / 8 | 55.3 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +148,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+18 datasets still have to be researched: B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

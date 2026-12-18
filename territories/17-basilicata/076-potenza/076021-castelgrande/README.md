@@ -6,9 +6,9 @@ ISTAT 076021 · Province of Potenza · Basilicata · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 70 % | 0 / 0 |
+| 26.1 | 40 % | 33.3 % | 7 / 48 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 10:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -17,94 +17,135 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 10:56 UTC �
 ## What is missing and how to fix it
 
 **A01 · Budget forecast** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**A02 · Annual financial statement** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- None of the links works: fix or replace them.
+- Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A03 · Payments data** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**A05 · Grants, subsidies and economic benefits** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- None of the links works: fix or replace them.
+- Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A09 · Public works programme** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- None of the links works: fix or replace them.
+- Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
-**B01 · Urban public transport timetables and stops** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A05 · Grants, subsidies and economic benefits** — score 65, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
-**B03 · Waste collection calendar and zones** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A02 · Annual financial statement** — score 71.7, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**A06 · Staff headcount and cost** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**A08 · Real estate and asset management** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- None of the links works: fix or replace them.
+- Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A10 · Town planning** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- None of the links works: fix or replace them.
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
-**A11 · Environmental information** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A06 · Staff headcount and cost** — score 40.3, medium priority
+- The 2026 edition is listed but its links do not work.
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2025 edition (due since 2026-07).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
-**B02 · Urban public transport real-time positions** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**B04 · Municipal facilities (offices, sports facilities, libraries)** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**B05 · Parking, limited traffic zones and disabled parking spaces** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**B06 · Public defibrillators (AED)** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A08 · Real estate and asset management** — score 68.3, medium priority
+- Also publish it in a machine-readable format (CSV or GEOJSON).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A07 · Staff absence rates** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- None of the links works: fix or replace them.
+- Publish the 2026-Q3 edition (due since 2026-12).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
-**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
 
-**B07 · Events and culture** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+## Links that do not work
 
-**B08 · Public Wi-Fi hotspots** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**B09 · Markets and fairs** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=213> | corrupted (empty_file) | 2026-12-18 |
+| A01 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=198> | corrupted (empty_file) | 2026-12-18 |
+| A01 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=469> | corrupted (empty_file) | 2026-12-18 |
+| A01 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=470> | corrupted (empty_file) | 2026-12-18 |
+| A01 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=471> | corrupted (empty_file) | 2026-12-18 |
+| A01 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=993> | corrupted (empty_file) | 2026-12-18 |
+| A01 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=994> | corrupted (empty_file) | 2026-12-18 |
+| A01 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=995> | corrupted (empty_file) | 2026-12-18 |
+| A02 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=275> | corrupted (empty_file) | 2026-12-18 |
+| A02 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=305> | corrupted (empty_file) | 2026-12-18 |
+| A02 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=304> | corrupted (empty_file) | 2026-12-18 |
+| A02 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=284> | corrupted (empty_file) | 2026-12-18 |
+| A02 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=609> | corrupted (empty_file) | 2026-12-18 |
+| A02 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=610> | corrupted (empty_file) | 2026-12-18 |
+| A03 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=792> | corrupted (empty_file) | 2026-12-18 |
+| A03 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=793> | corrupted (empty_file) | 2026-12-18 |
+| A03 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=941> | corrupted (empty_file) | 2026-12-18 |
+| A04 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=794> | corrupted (empty_file) | 2026-12-18 |
+| A04 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=940> | corrupted (empty_file) | 2026-12-18 |
+| A04 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=966> | corrupted (empty_file) | 2026-12-18 |
+| A06 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=240> | corrupted (empty_file) | 2026-12-18 |
+| A06 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=241> | corrupted (empty_file) | 2026-12-18 |
+| A06 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=388> | corrupted (empty_file) | 2026-12-18 |
+| A06 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=413> | corrupted (empty_file) | 2026-12-18 |
+| A06 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=662> | corrupted (empty_file) | 2026-12-18 |
+| A06 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=663> | corrupted (empty_file) | 2026-12-18 |
+| A06 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=664> | corrupted (empty_file) | 2026-12-18 |
+| A07 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=758> | corrupted (empty_file) | 2026-12-18 |
+| A07 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=942> | corrupted (empty_file) | 2026-12-18 |
+| A07 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=943> | corrupted (empty_file) | 2026-12-18 |
+| A08 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=58> | corrupted (empty_file) | 2026-12-18 |
+| A08 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=285> | corrupted (empty_file) | 2026-12-18 |
+| A08 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=286> | corrupted (empty_file) | 2026-12-18 |
+| A08 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=581> | corrupted (empty_file) | 2026-12-18 |
+| A09 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=273> | corrupted (empty_file) | 2026-12-18 |
+| A09 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=283> | corrupted (empty_file) | 2026-12-18 |
+| A09 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=361> | corrupted (empty_file) | 2026-12-18 |
+| A09 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=773> | corrupted (empty_file) | 2026-12-18 |
+| A09 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=774> | corrupted (empty_file) | 2026-12-18 |
+| A09 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=801> | corrupted (empty_file) | 2026-12-18 |
+| A10 | <https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=109> | corrupted (empty_file) | 2026-12-18 |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | unreadable | – | 2026 | – | – | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | unreadable | – | 2026-Q3 | – | – | 0 |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | unreadable | – | 2026-Q3 | – | – | 0 |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | unreadable | – | 2026-Q3 | – | – | 0 |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | unreadable | – | 2026 | – | – | 0 |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | unreadable | – | – | – | – | 0 |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | unreadable | – | – | – | – | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | unreadable | – | 2026 | – | – | 0 |
-| B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | unreadable | – | – | – | – | 0 |
-| B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | unreadable | – | – | – | – | 0 |
-| B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | unreadable | – | 2026 | – | – | 0 |
-| B04 | [Municipal facilities (offices, sports facilities, libraries)](datasets/B04-municipal-facilities-offices-sports-faci.yaml) | unreadable | – | – | – | – | 0 |
-| B05 | [Parking, limited traffic zones and disabled parking spaces](datasets/B05-parking-limited-traffic-zones-and-disabl.yaml) | unreadable | – | – | – | – | 0 |
-| B06 | [Public defibrillators (AED)](datasets/B06-public-defibrillators-aed.yaml) | unreadable | – | – | – | – | 0 |
-| B07 | [Events and culture](datasets/B07-events-and-culture.yaml) | unreadable | – | – | – | – | 0 |
-| B08 | [Public Wi-Fi hotspots](datasets/B08-public-wi-fi-hotspots.yaml) | unreadable | – | – | – | – | 0 |
-| B09 | [Markets and fairs](datasets/B09-markets-and-fairs.yaml) | unreadable | – | – | – | – | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | HTML | 2 / 8 | 71.7 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 65 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2024 | 2025 | PDF-TEXT | 1 / 8 | 40.3 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2026 | 2025 | HTML | 3 / 7 | 68.3 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 1 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
+| B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
+| B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
+| B04 | [Municipal facilities (offices, sports facilities, libraries)](datasets/B04-municipal-facilities-offices-sports-faci.yaml) | to verify | – | – | – | – | – |
+| B05 | [Parking, limited traffic zones and disabled parking spaces](datasets/B05-parking-limited-traffic-zones-and-disabl.yaml) | to verify | – | – | – | – | – |
+| B06 | [Public defibrillators (AED)](datasets/B06-public-defibrillators-aed.yaml) | to verify | – | – | – | – | – |
+| B07 | [Events and culture](datasets/B07-events-and-culture.yaml) | to verify | – | – | – | – | – |
+| B08 | [Public Wi-Fi hotspots](datasets/B08-public-wi-fi-hotspots.yaml) | to verify | – | – | – | – | – |
+| B09 | [Markets and fairs](datasets/B09-markets-and-fairs.yaml) | to verify | – | – | – | – | – |
 | C01 | [Resident population](datasets/C01-resident-population.yaml) | to verify | – | 2025 | – | – | – |
 | C02 | [Harmonised budgets](datasets/C02-harmonised-budgets.yaml) | to verify | – | 2025 | – | – | – |
 | C03 | [Receipts and payments (SIOPE)](datasets/C03-receipts-and-payments-siope.yaml) | to verify | – | 2026-09 | – | – | – |
@@ -117,5 +158,5 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 10:56 UTC �
 
 ## Not researched yet
 
-9 datasets still have to be researched: C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

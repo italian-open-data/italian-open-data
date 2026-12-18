@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gizzeria"
+landing_page: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=312
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=1648&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=1648&seq=fileupload_1&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=1648&seq=fileupload_2&allegato=fileupload&bid=588
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=1258&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=1196&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=1196&seq=fileupload_1&allegato=fileupload&bid=588
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=723&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=723&seq=fileupload_1&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=723&seq=fileupload_2&allegato=fileupload&bid=588
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. 7 more publications whose title gives no period, e.g. 'Assunzione di n. 1 dipendente con contratto di lavoro a tempo indeterminato da procedura selettiva per la stabilizzazione del personale a tempo determinato ex art. 3, comma 5, D.L. 22 aprile 2023, n. 44 convertito con modificazioni dalla L. n. 74 del 21/06/2023 “Disposizioni urgenti per il rafforzamento della capacità amministrativa delle amministrazioni pubbliche” presso l’Amministrazione Comunale di Gizzeria.'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

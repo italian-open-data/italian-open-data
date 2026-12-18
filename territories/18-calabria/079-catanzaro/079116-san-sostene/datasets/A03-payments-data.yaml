@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Sostene"
+landing_page: http://trasparenzasansostene.asmenet.it/index.php?action=index&p=364
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: http://trasparenzasansostene.asmenet.it/index.php?action=index&p=364&event=vediallegato&id=435&seq=fileupload&allegato=fileupload&bid=688
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: http://trasparenzasansostene.asmenet.it/index.php?action=index&p=364&event=vediallegato&id=434&seq=fileupload&allegato=fileupload&bid=688
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: http://trasparenzasansostene.asmenet.it/index.php?action=index&p=364&event=vediallegato&id=433&seq=fileupload&allegato=fileupload&bid=688
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

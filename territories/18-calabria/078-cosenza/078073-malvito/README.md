@@ -8,7 +8,7 @@ ISTAT 078073 · Province of Cosenza · Calabria · small municipality
 |---|---|---|---|
 | 42.6 | 66.7 % | 40 % | 35 / 35 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 10:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.

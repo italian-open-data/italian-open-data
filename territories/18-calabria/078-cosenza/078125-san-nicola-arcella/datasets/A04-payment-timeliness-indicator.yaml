@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Nicola Arcella"
+landing_page: http://trasparenzasannicolaarcella.asmenet.it/index.php?action=index&p=345
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: http://trasparenzasannicolaarcella.asmenet.it/index.php?action=index&p=617&event=vediallegato&id=524&seq=fileupload&allegato=fileupload&bid=778
+        declared_format: PDF
+      - url: http://trasparenzasannicolaarcella.asmenet.it/index.php?action=index&p=617&event=vediallegato&id=524&seq=fileupload_1&allegato=fileupload&bid=778
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: http://trasparenzasannicolaarcella.asmenet.it/index.php?action=index&p=616&event=vediallegato&id=486&seq=fileupload&allegato=fileupload&bid=777
+        declared_format: PDF
+      - url: http://trasparenzasannicolaarcella.asmenet.it/index.php?action=index&p=617&event=vediallegato&id=487&seq=fileupload&allegato=fileupload&bid=778
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: http://trasparenzasannicolaarcella.asmenet.it/index.php?action=index&p=616&event=vediallegato&id=484&seq=fileupload&allegato=fileupload&bid=777
+        declared_format: PDF
+      - url: http://trasparenzasannicolaarcella.asmenet.it/index.php?action=index&p=617&event=vediallegato&id=420&seq=fileupload&allegato=fileupload&bid=778
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Adapter note: only 12 subsections read (1 older left). Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

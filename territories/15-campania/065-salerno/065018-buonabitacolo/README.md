@@ -8,7 +8,7 @@ ISTAT 065018 · Province of Salerno · Campania · small municipality
 |---|---|---|---|
 | 0 | 0 % | 70 % | 0 / 0 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 10:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 16:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -17,67 +17,67 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 10:56 UTC �
 ## What is missing and how to fix it
 
 **A01 · Budget forecast** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **A02 · Annual financial statement** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **A03 · Payments data** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **A05 · Grants, subsidies and economic benefits** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **A09 · Public works programme** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **B01 · Urban public transport timetables and stops** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **B03 · Waste collection calendar and zones** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **A06 · Staff headcount and cost** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **A08 · Real estate and asset management** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **A10 · Town planning** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **A11 · Environmental information** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **B02 · Urban public transport real-time positions** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **B04 · Municipal facilities (offices, sports facilities, libraries)** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **B05 · Parking, limited traffic zones and disabled parking spaces** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **B06 · Public defibrillators (AED)** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **A07 · Staff absence rates** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **B07 · Events and culture** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **B08 · Public Wi-Fi hotspots** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 **B09 · Markets and fairs** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Serve the pages to automated clients too, without an anti-bot challenge.
 
 
 ## All datasets

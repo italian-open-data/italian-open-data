@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rocca di Neto"
+landing_page: http://trasparenzaroccadineto.asmenet.it/index.php?action=index&p=423
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: http://trasparenzaroccadineto.asmenet.it/index.php?action=index&p=440&event=vediallegato&id=247&seq=fileupload&allegato=fileupload&bid=813
+        declared_format: PDF
+      - url: http://trasparenzaroccadineto.asmenet.it/index.php?action=index&p=440&event=vediallegato&id=247&seq=fileupload_1&allegato=fileupload&bid=813
+        declared_format: PDF
+      - url: http://trasparenzaroccadineto.asmenet.it/index.php?action=index&p=440&event=vediallegato&id=247&seq=fileupload_2&allegato=fileupload&bid=813
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: http://trasparenzaroccadineto.asmenet.it/index.php?action=index&p=440&event=vediallegato&id=228&seq=fileupload&allegato=fileupload&bid=813
+        declared_format: PDF
+      - url: http://trasparenzaroccadineto.asmenet.it/index.php?action=index&p=440&event=vediallegato&id=228&seq=fileupload_1&allegato=fileupload&bid=813
+        declared_format: PDF
+      - url: http://trasparenzaroccadineto.asmenet.it/index.php?action=index&p=440&event=vediallegato&id=228&seq=fileupload_2&allegato=fileupload&bid=813
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: http://trasparenzaroccadineto.asmenet.it/index.php?action=index&p=440&event=vediallegato&id=226&seq=fileupload&allegato=fileupload&bid=813
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

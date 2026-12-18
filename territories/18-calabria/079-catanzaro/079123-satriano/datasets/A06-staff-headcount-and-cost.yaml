@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Satriano"
+landing_page: http://trasparenzasatriano.asmenet.it/index.php?action=index&p=312
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: http://trasparenzasatriano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=681&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: http://trasparenzasatriano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=475&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: http://trasparenzasatriano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=475&seq=fileupload_1&allegato=fileupload&bid=588
+        declared_format: PDF
+  - period: "2014"
+    distributions:
+      - url: http://trasparenzasatriano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=198&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

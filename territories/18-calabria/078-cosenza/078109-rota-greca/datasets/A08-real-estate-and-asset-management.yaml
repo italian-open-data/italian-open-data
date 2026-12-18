@@ -3,14 +3,18 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rota Greca"
+landing_page: http://trasparenzarotagreca.asmenet.it/index.php?action=index&p=339
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: http://trasparenzarotagreca.asmenet.it/index.php?action=index&p=339&event=vediallegato&id=2302&seq=fileupload&allegato=fileupload&bid=621
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 1 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

@@ -3,14 +3,32 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Soveria Simeri"
+landing_page: http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=377
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=433&event=vediallegato&id=473&seq=fileupload&allegato=fileupload&bid=773
+        declared_format: PDF
+      - url: http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=433&event=vediallegato&id=473&seq=fileupload_1&allegato=fileupload&bid=773
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=433&event=vediallegato&id=448&seq=fileupload&allegato=fileupload&bid=773
+        declared_format: PDF
+      - url: http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=433&event=vediallegato&id=448&seq=fileupload_1&allegato=fileupload&bid=773
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=433&event=vediallegato&id=452&seq=fileupload&allegato=fileupload&bid=773
+        declared_format: PDF
+      - url: http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=433&event=vediallegato&id=452&seq=fileupload_1&allegato=fileupload&bid=773
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Adozione Piano Integrato delle Attività e dell?Organizzazione · Piano Integrato di Attività e Organizzazione (PIAO)'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

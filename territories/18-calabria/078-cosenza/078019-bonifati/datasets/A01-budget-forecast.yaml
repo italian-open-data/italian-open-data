@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bonifati"
+landing_page: http://trasparenzabonifati.asmenet.it/index.php?action=index&p=337
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2017"
+    distributions:
+      - url: http://trasparenzabonifati.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=180&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+      - url: http://trasparenzabonifati.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=180&seq=fileupload_1&allegato=fileupload&bid=619
+        declared_format: PDF
+      - url: http://trasparenzabonifati.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=180&seq=fileupload_2&allegato=fileupload&bid=619
+        declared_format: PDF
+  - period: "2016"
+    distributions:
+      - url: http://trasparenzabonifati.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=169&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: XLS
+      - url: http://trasparenzabonifati.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=169&seq=fileupload_1&allegato=fileupload&bid=619
+        declared_format: XLS
+      - url: http://trasparenzabonifati.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=169&seq=fileupload_2&allegato=fileupload&bid=619
+        declared_format: XLS
+  - period: "2015"
+    distributions:
+      - url: http://trasparenzabonifati.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=137&seq=fileupload&allegato=fileupload&bid=619
+        declared_format: PDF
+      - url: http://trasparenzabonifati.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=137&seq=fileupload_1&allegato=fileupload&bid=619
+        declared_format: PDF
+      - url: http://trasparenzabonifati.asmenet.it/index.php?action=index&p=337&event=vediallegato&id=137&seq=fileupload_2&allegato=fileupload&bid=619
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

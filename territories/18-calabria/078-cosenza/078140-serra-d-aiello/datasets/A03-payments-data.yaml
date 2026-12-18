@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Serra D'Aiello"
+landing_page: http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=369
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023-Q4"
+    distributions:
+      - url: http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=369&event=vediallegato&id=499&seq=fileupload&allegato=fileupload&bid=709
+        declared_format: PDF
+  - period: "2022-Q4"
+    distributions:
+      - url: http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=369&event=vediallegato&id=498&seq=fileupload&allegato=fileupload&bid=709
+        declared_format: PDF
+  - period: "2020-Q4"
+    distributions:
+      - url: http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=369&event=vediallegato&id=374&seq=fileupload&allegato=fileupload&bid=709
+        declared_format: PDF
+      - url: http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=369&event=vediallegato&id=373&seq=fileupload&allegato=fileupload&bid=709
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

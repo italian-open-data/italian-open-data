@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castelgrande"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=111
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=993
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=994
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=995
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=469
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=470
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=471
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=213
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/getfile.aspx?ref=198
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 5 more publications whose title gives no period, e.g. 'DELIBERA NR.110 ( GIUNTA COMUNALE) del: 16/11/2026 · Bilancio Preventivo'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

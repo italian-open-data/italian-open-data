@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torano Castello"
+landing_page: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=312
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=2649&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=2625&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=2625&seq=fileupload_1&allegato=fileupload&bid=588
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=2792&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=2433&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=2433&seq=fileupload_1&allegato=fileupload&bid=588
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=2266&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=2266&seq=fileupload_1&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=2253&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Atto di indirizzo per l'incremento orario del personale stabilizzato ex LSU/LPU part time con impiego del contributo per l'integrazione oraria di cui al D.D. n. 3183/2022 del Dip. Lavoro e Welfare Settore 1 della Regione Calabria'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

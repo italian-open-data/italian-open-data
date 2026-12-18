@@ -3,14 +3,22 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Belcastro"
+landing_page: https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=364
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=468&event=vediallegato&id=154&seq=fileupload&allegato=fileupload&bid=835
+        declared_format: PDF
+      - url: https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=468&event=vediallegato&id=151&seq=fileupload&allegato=fileupload&bid=835
+        declared_format: PDF
+      - url: https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=468&event=vediallegato&id=148&seq=fileupload&allegato=fileupload&bid=835
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 1 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

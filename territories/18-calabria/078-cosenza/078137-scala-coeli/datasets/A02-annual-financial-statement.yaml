@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Scala Coeli"
+landing_page: http://trasparenzascalacoeli.asmenet.it/index.php?action=index&p=337
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: http://trasparenzascalacoeli.asmenet.it/index.php?action=index&p=442&event=vediallegato&id=272&seq=fileupload&allegato=fileupload&bid=764
+        declared_format: PDF
+      - url: http://trasparenzascalacoeli.asmenet.it/index.php?action=index&p=442&event=vediallegato&id=272&seq=fileupload_1&allegato=fileupload&bid=764
+        declared_format: PDF
+      - url: http://trasparenzascalacoeli.asmenet.it/index.php?action=index&p=442&event=vediallegato&id=272&seq=fileupload_2&allegato=fileupload&bid=764
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: http://trasparenzascalacoeli.asmenet.it/index.php?action=index&p=442&event=vediallegato&id=215&seq=fileupload&allegato=fileupload&bid=764
+        declared_format: PDF
+      - url: http://trasparenzascalacoeli.asmenet.it/index.php?action=index&p=442&event=vediallegato&id=215&seq=fileupload_1&allegato=fileupload&bid=764
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: http://trasparenzascalacoeli.asmenet.it/index.php?action=index&p=442&event=vediallegato&id=214&seq=fileupload&allegato=fileupload&bid=764
+        declared_format: PDF
+      - url: http://trasparenzascalacoeli.asmenet.it/index.php?action=index&p=442&event=vediallegato&id=214&seq=fileupload_1&allegato=fileupload&bid=764
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

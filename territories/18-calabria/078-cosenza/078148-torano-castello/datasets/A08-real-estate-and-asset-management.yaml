@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torano Castello"
+landing_page: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=339
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=339&event=vediallegato&id=2676&seq=fileupload&allegato=fileupload&bid=621
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=339&event=vediallegato&id=2551&seq=fileupload&allegato=fileupload&bid=621
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=339&event=vediallegato&id=2534&seq=fileupload&allegato=fileupload&bid=621
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=339&event=vediallegato&id=2533&seq=fileupload&allegato=fileupload&bid=621
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=339&event=vediallegato&id=2532&seq=fileupload&allegato=fileupload&bid=621
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=339&event=vediallegato&id=2382&seq=fileupload&allegato=fileupload&bid=621
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=339&event=vediallegato&id=2369&seq=fileupload&allegato=fileupload&bid=621
+        declared_format: PDF
+      - url: http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=339&event=vediallegato&id=2016&seq=fileupload&allegato=fileupload&bid=621
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. 38 more publications whose title gives no period, e.g. 'Nuova denominazione dello storico Palazzo baronale della frazione Sartano di proprietà comunale in \"Palazzo Cavalcanti - Mayerà\"'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

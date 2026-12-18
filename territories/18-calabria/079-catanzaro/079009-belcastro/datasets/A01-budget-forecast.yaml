@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Belcastro"
+landing_page: https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=337
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=407&event=vediallegato&id=128&seq=fileupload&allegato=fileupload&bid=729
+        declared_format: PDF
+      - url: https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=407&event=vediallegato&id=128&seq=fileupload_1&allegato=fileupload&bid=729
+        declared_format: PDF
+      - url: https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=407&event=vediallegato&id=128&seq=fileupload_2&allegato=fileupload&bid=729
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=407&event=vediallegato&id=101&seq=fileupload&allegato=fileupload&bid=729
+        declared_format: PDF
+      - url: https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=407&event=vediallegato&id=101&seq=fileupload_1&allegato=fileupload&bid=729
+        declared_format: PDF
+      - url: https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=407&event=vediallegato&id=101&seq=fileupload_2&allegato=fileupload&bid=729
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'Consulta il bilancio del Comune di Belcastro attraverso i Bilanci Armonizzati di OpenBDAP'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

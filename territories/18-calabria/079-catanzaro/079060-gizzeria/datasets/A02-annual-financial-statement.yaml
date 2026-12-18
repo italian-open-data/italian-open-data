@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gizzeria"
+landing_page: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=337
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=1807&seq=fileupload&allegato=fileupload&bid=703
+        declared_format: PDF
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=1807&seq=fileupload_1&allegato=fileupload&bid=703
+        declared_format: PDF
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=1807&seq=fileupload_2&allegato=fileupload&bid=703
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=1231&seq=fileupload&allegato=fileupload&bid=703
+        declared_format: PDF
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=1231&seq=fileupload_1&allegato=fileupload&bid=703
+        declared_format: PDF
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=1231&seq=fileupload_2&allegato=fileupload&bid=703
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=740&seq=fileupload&allegato=fileupload&bid=703
+        declared_format: PDF
+      - url: https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=384&event=vediallegato&id=740&seq=fileupload_1&allegato=fileupload&bid=703
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'RICOGNIZIONE DEI RESIDUI ATTIVI E PASSIVI AL 31/12/2023 AI FINI DELL’APPROVAZIONE DEL RENDICONTO DI GESTIONE'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

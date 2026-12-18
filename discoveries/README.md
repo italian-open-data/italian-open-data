@@ -2,7 +2,7 @@
 
 # Discoveries
 
-Updated 2026-12-18 09:17 UTC · 363 municipalities · sections map v0.1
+Updated 2026-12-18 15:47 UTC · 427 municipalities · sections map v0.1
 
 What the platform adapters found, without any human help, in each municipality's *Amministrazione trasparente*. These are **proposals**: a person checks them before they become records.
 
@@ -153,6 +153,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | San Cassiano | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
 | Avigliano | – | – | **2026-Q3** PDF | – | **2022** DOCX+PDF | **2026** PDF | **2026-Q3** PDF | **2023** XLS | **2027** PDF | **current** PDF | **current** PDF | **2026** PDF |
 | Campomaggiore | ≠ | **2025** | (no period) | **2026-Q3** | **2021** 141 | **2026** PDF | ∅ | **2018** | (no period) | **current** | ∅ | **2026** |
+| Castelgrande | **2027** PDF | **2025** P7M+PDF | **2026-Q3** | **2026-Q3** | **2026** P7M+PDF | **2026** P7M+PDF | **2026-Q3** | **2026** P7M+PDF | **2026** | **current** | **current** | **2026** |
 | Castelmezzano | **2026** | **2025** | **2025-Q4** | **2026-Q4** | (no period) | **2026** | ∅ | ∅ | **2026** PDF | **current** PDF | ∅ | **2026** |
 | Maratea | ∅ | ∅ | **2026-Q1** CSV | **2026*** XLSX | ∅ | **2026** P7M+PDF | **2025*** PDF | **2020** PDF | **2022** PDF | **current** PDF+ZIP | **current** PDF | **2026** PDF |
 | Pietragalla | **2018** PDF | **2016** PDF | **2025*** CSV | **2026-Q3** PDF | – | **2026** PDF | **2026*** PDF | **2024** PDF | **2025** PDF | **current** P7M+PDF | **current** PDF | **2026** PDF |
@@ -165,28 +166,44 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Alessandria del Carretto | ? | ? | **2025*** CSV | **2016*** PDF | ? | **2026** PDF | **2016*** PDF | (no period) | **2023** PDF | **current** PDF | ∅ | **2026** PDF |
 | Altomonte | ? | ? | **2025*** CSV | **2026-Q3** PDF | ? | ∅ | **2022*** PDF | **2016** PDF | **2021** PDF | **current** PDF | **current** PDF | **2026** PDF |
 | Amendolara | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Aprigliano | **2025** PDF | **2024** PDF | ∅ | **2025-Q3** PDF | **2000** | **2025** PDF | ∅ | ∅ | **2025** PDF | ? | ∅ | **2025** PDF |
 | Belvedere Marittimo | – | – | **2026*** P7M | **2025-Q4** PDF | **2024** | **2026** P7M+PDF | **2026*** PDF | **2026** P7M | **2026** P7M+PDF | **current** P7M+PDF | ∅ | **2026** P7M+PDF |
 | Bisignano | **2026** PDF | **2025** PDF+ZIP | **2026-Q2** PDF | **2026-Q3** PDF | ∅ | **2026** P7M | **2026-Q2** PDF | ∅ | **2023** PDF | **current** PDF | ∅ | **2026** PDF |
+| Bonifati | **2017** PDF | **2023** PDF+XLS | **2024*** PDF | **2024-Q4** PDF | ∅ | **2024** PDF | **2016*** PDF | (no period) | – | **current** PDF | ∅ | – |
 | Buonvicino | **2027** PDF | **2025** PDF | **2023*** PDF | **2024-Q3** PDF | **2025** | **2025** PDF+XLSX | **2025*** PDF | **2023** PDF | **2026** PDF | **current** JPG+PDF+TIF | **current** PDF | **2026** PDF |
+| Calopezzati | **2024** PDF | **2022** PDF | ∅ | **2021-Q1** PDF | (no period) | **2023** PDF | **2022*** PDF | ∅ | – | ∅ | **current** PDF | ≠ |
+| Caloveto | **2025** PDF | **2024** PDF | ∅ | **2016-Q4** DOC | **2016** | **2021** PDF | **2024*** PDF | ∅ | ∅ | **current** | ∅ | **2026** PDF |
+| Campana | **2022** PDF | **2021** PDF | ∅ | ? | ∅ | **2022** PDF | ∅ | ∅ | – | ∅ | ∅ | **2024** PDF |
 | Canna | ∅ | ∅ | ∅ | ∅ | ? | **2026** PDF | **2022*** PDF | **2026** PDF | **2026** PDF | ∅ | **current** PDF | **2026** DOCX+PDF |
+| Carpanzano | ∅ | ∅ | ∅ | ∅ | – | ∅ | **2013*** XLS | ∅ | – | **current** PDF | ∅ | – |
 | Cassano Allo Ionio | **2026** PDF+XLS | **2026** P7M | **2026-Q3** PDF | **2026-Q3** PDF | **2021** | **2025** P7M+PDF | **2025-Q4** DOCX+PDF | **2024** XLSX | **2022** P7M+PDF | **current** P7M+PDF | **current** P7M+PDF+XLSX | **2026** P7M+PDF |
 | Castiglione Cosentino | – | – | **2026-Q2** P7M+PDF+XLS | **2026-Q2** P7M+PDF+XLS | **2024** | **2026** DOC+DOCX+P7M+PDF+XLS+XLSX | **2026*** PDF | **2027** P7M+PDF | **2027** P7M | **current** P7M+PDF+ZIP | **current** DOCX+P7M+PDF | **2026** P7M |
 | Castroregio | **2026** PDF | **2025** PDF | ∅ | **2022-Q3** PDF | ? | ∅ | ∅ | ∅ | (no period) | ∅ | ∅ | **2026** PDF |
 | Celico | **2027** P7M+PDF | ≠ | **2024*** PDF | **2026-Q3** PDF | **2026** | **2026** P7M | **2026-Q3** PDF | **2025** P7M | **2026** DOC+P7M+PDF | **current** P7M+PDF | **current** DOC+P7M+PDF | **2026** P7M+PDF |
 | Cellara | **2023** PDF | **2022** PDF | ∅ | **2021*** PDF | ∅ | (no period) | ∅ | ∅ | **2023** PDF | ∅ | ∅ | **2022** PDF |
 | Cerchiara di Calabria | **2026** ZIP | **2024** ZIP | **2025*** PDF | **2025-Q4** PDF | ? | **2023** P7M | ∅ | ∅ | **2026** PDF | **current** ZIP | ∅ | **2024** PDF |
+| Cerisano | **2026** PDF+ZIP | **2025** PDF+ZIP | **2024*** CSV | **2024-Q3** PDF | ∅ | **2023** PDF | **2026-Q1** PDF | **2015** PDF | – | **current** PDF | **current** PDF | **2026** PDF |
 | Cerzeto | **2026** PDF | **2025** PDF | **2024*** XLSX | **2024*** PDF | **2026** | **2026** DOCX+P7M+PDF | **2025*** PDF | **2025** PDF | **2025** PDF | **current** P7M+PDF | **current** PDF | **2026** DOCX+P7M+PDF |
+| Cetraro | **2025** PDF | **2024** PDF | **2024*** PDF | **2025*** PDF | **2024** PDF | **2025** PDF | **2021-Q4** PDF | **2023** PDF | ∅ | **current** PDF | ∅ | **2025** PDF |
 | Civita | ? | ? | ∅ | – | ? | ∅ | ∅ | **2094** XLS | **2020** PDF | **current** PDF | ∅ | **2094** PDF |
+| Dipignano | **2026** PDF+ZIP | **2024** ZIP | **2023*** PDF | **2024-Q1** PDF | **2023** PDF | **2022** PDF | ∅ | **2013** PDF | – | ∅ | **current** PDF | **2025** ZIP |
+| Domanico | **2024** PDF+ZIP | **2023** PDF+ZIP | **2024*** XLSX | **2024*** DOC+DOCX | (no period) | **2022** DOC+DOCX+PDF | ∅ | (no period) | ∅ | ∅ | ∅ | **2022** DOC+DOCX+PDF |
+| Fagnano Castello | – | – | ? | – | – | ? | – | – | – | ? | ? | ? |
+| Figline Vegliaturo | **2025** PDF | **2024** PDF | **2021*** PDF | **2024-Q4** PDF | ∅ | **2022** PDF | **2014*** PDF | **2025** PDF | – | **current** PDF | ∅ | – |
 | Firmo | **2026** PDF | **2024** PDF | **2018*** XML | **2026-Q1** PDF | ∅ | **2025** PDF | ∅ | (no period) | **2024** PDF | ∅ | **current** PDF | **2025** PDF |
+| Fiumefreddo Bruzio | **2025** PDF | **2023** PDF | **2023*** PDF | **2025*** PDF | (no period) | **2024** PDF | ∅ | **2024** PDF | – | **current** PDF | **current** PDF | **2024** PDF |
 | Francavilla Marittima | ? | ? | **2024*** CSV | **2024-Q3** XLS | ? | **2023** PDF | ∅ | (no period) | **2022** ZIP | ∅ | ∅ | ≠ |
 | Frascineto | ≠ | ≠ | **2024*** CSV | **2024-Q4** PDF | ? | **2023** ZIP | **2026*** PDF | **2013** PDF | ∅ | ∅ | ∅ | **2022** PDF |
 | Fuscaldo | – | – | **2026-Q1** XLS | **2026-Q2** PDF | **2026** | **2026** PDF | **2026-Q3** PDF | **2025** PDF | **2023** PDF | **current** PDF+ZIP | **current** PDF+XLSX | **2026** PDF |
+| Grimaldi | **2024** PDF | **2024** PDF | **2022*** PDF | **2022-Q3** PDF | ? | (no period) | **2015*** PDF | **2012** PDF | – | **current** DOCX+PDF | ∅ | **2023** PDF |
+| Guardia Piemontese | **2024** PDF+ZIP | **2022** PDF | **2024*** PDF | **2024*** PDF | **2020** | **2025** PDF | **2020*** XLS | (no period) | – | **current** PDF | ∅ | **2025** PDF |
 | Lappano | **2026** P7M+PDF | ≠ | ∅ | (no period) | **2026** | **2026** P7M+PDF | (no period) | ∅ | ∅ | **current** PDF | **current** PDF | **2026** P7M+PDF |
 | Lattarico | **2026** P7M+PDF | **2024** P7M+PDF | **2026-Q3** XLSX | **2026-Q1** PDF | ∅ | **2024** PDF | **2024-Q4** PDF | ∅ | ∅ | ∅ | **current** PDF | ≠ |
 | Luzzi | **2027** P7M+PDF | **2026** P7M | (no period) | **2023*** PDF | ∅ | **2026** P7M+PDF | **2025*** PDF | ∅ | **2025** P7M+PDF | **current** P7M | ∅ | **2026** P7M+PDF |
 | Malvito | **2025** PDF | **2025** PDF | **2019*** PDF | **2026-Q3** PDF | **2021** | **2025** PDF | ∅ | ∅ | ∅ | ∅ | **current** PDF+XLSX | **2026** PDF |
 | Mangone | **2024** PDF | **2022** PDF | **2022-Q1** PDF | ∅ | ∅ | **2023** PDF+XLS | ∅ | ∅ | ∅ | **current** PDF | ∅ | **2026** PDF |
 | Marano Principato | ≠ | ≠ | **2026-Q3** PDF | **2026-Q3** PDF | **2026** | **2026** P7M+PDF | **2026*** PDF | **2027** P7M+PDF | **2026** P7M+PDF | **current** P7M+PDF | **current** P7M+PDF+XLSX | **2026** P7M+PDF |
+| Marzi | **2025** PDF | **2024** PDF | ∅ | **2021-Q4** PDF | ∅ | **2025** PDF | **2011*** PDF | **2024** PDF | – | **current** PDF | ∅ | – |
 | Mongrassano | **2026** P7M+PDF | **2025** P7M+PDF | **2026-Q3** PDF | **2026-Q3** PDF | ∅ | **2026** P7M+PDF | ∅ | **2025** P7M | **2026** P7M | **current** PDF | **current** PDF | **2026** P7M+PDF |
 | Montalto Uffugo | – | – | **2026-Q2** ODS+PDF | **2026*** | **2026** | **2026** ODT+P7M+PDF | **2026-Q3** PDF | **2026** P7M | **2027** ODT+P7M+PDF | **current** ODS+P7M+PDF | **current** P7M+PDF | **2026** ODT+P7M+PDF |
 | Morano Calabro | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
@@ -196,29 +213,63 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Papasidero | **2027** P7M | **2025** P7M+PDF | **2025-Q3** XLS | (no period) | **2024** | **2027** P7M | **2022*** XLSX | **2026** P7M | **2027** P7M+PDF | **current** P7M+PDF | **current** DOC+PDF | **2025** P7M+PDF |
 | Plataci | **2026** PDF | **2025** PDF | ∅ | **2025*** PDF | ? | **2013** PDF | **2016*** PDF | **2023** PDF | **2014** PDF | ∅ | ∅ | ≠ |
 | Rocca Imperiale | ? | ? | **2025*** CSV | ∅ | **2017** PDF+XLS | (no period) | ∅ | (no period) | (no period) | ∅ | ∅ | ≠ |
+| Roggiano Gravina | **2025** PDF | **2024** PDF | ∅ | **2024-Q4** PDF | **2022** PDF | **2025** PDF | **2023*** PDF | ∅ | – | **current** PDF | **current** PDF | ∅ |
+| Rogliano | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | – | ∅ | – | **current** PDF | ∅ | – |
+| Rose | – | – | ? | – | – | ? | – | – | – | ? | ? | ? |
+| Roseto Capo Spulico | **2025** PDF | **2024** PDF | ∅ | (no period) | **2024** PDF | ∅ | ∅ | (no period) | – | **current** PDF | ∅ | – |
+| Rota Greca | **2022** PDF+XLSX | **2022** PDF | **2024*** PDF | **2025-Q2** PDF | (no period) | **2024** PDF | **2021*** PDF | **2021** PDF | – | **current** PDF | ∅ | ≠ |
 | San Benedetto Ullano | **2027** DOC+PDF | **2025** DOC+PDF | **2026-Q3** XLSX | **2026-Q2** PDF | **2025** | **2026** DOC+PDF | ∅ | (no period) | **2026** PDF | **current** PDF+XLSX | ∅ | **2026** DOC+PDF |
+| San Cosmo Albanese | **2024** PDF | **2023** PDF | **2024*** PDF | **2022-Q3** RTF | **2013** | **2023** PDF | ∅ | (no period) | – | ∅ | ∅ | **2026** PDF |
 | San Donato di Ninea | ≠ | ≠ | **2025*** XLSX | **2025-Q4** PDF | ? | **2025** PDF | **2025*** PDF | **2024** PDF | **2026** PDF | **current** PDF | **current** PDF | **2025** PDF |
+| Sangineto | **2025** PDF+XLSX | **2024** PDF+XLSX | **2026-Q3** PDF | **2026-Q3** PDF | (no period) | **2023** PDF | ∅ | ∅ | – | ∅ | **current** ODT | ≠ |
+| San Giorgio Albanese | – | – | ? | – | – | ? | – | – | – | ? | ? | ? |
 | San Lorenzo Bellizzi | ? | ? | **2024*** CSV | **2024*** XLS | ? | ∅ | ∅ | (no period) | **2021** PDF | **current** PDF | ∅ | **2024** RAR |
 | San Lorenzo del Vallo | ? | ? | – | **2024*** XLS | ? | **2025** PDF | **2026*** PDF | **2020** PDF | **2025** PDF | **current** PDF | **current** PDF | **2026** PDF |
 | San Lucido | **2026** PDF | **2024** PDF+XLS | **2026*** PDF | **2023*** | ∅ | **2026** DOC+DOCX+PDF | **2024*** PDF | **2025** PDF | **2026** PDF | ∅ | **current** | **2026** DOC+PDF |
+| San Martino di Finita | **2025** PDF+ZIP | **2024** PDF+ZIP | ∅ | **2022*** PDF | **2019** | **2023** PDF | **2015*** PDF | ∅ | ∅ | ∅ | ∅ | – |
+| San Nicola Arcella | **2026** PDF | **2025** PDF+RTF | **2026*** PDF+XLSX | **2026*** PDF | **2022** | **2026** PDF | ∅ | **2024** PDF | – | **current** DOCX+PDF | ∅ | ≠ |
+| San Pietro in Amantea | **2023** PDF | **2020** PDF | ∅ | **2019*** PDF | – | ∅ | ∅ | ∅ | – | **current** PDF | ∅ | – |
 | San Sosti | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | **2025** PDF |
+| Sant'Agata di Esaro | ∅ | ∅ | ∅ | ∅ | (no period) | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ |
 | Santa Sofia D'Epiro | **2026** PDF | **2025** PDF | **2023*** XLS | ∅ | ∅ | **2026** P7M+PDF | **2026-Q1** XLS | **2025** P7M | ∅ | **current** P7M | **current** P7M+PDF | **2026** PDF |
 | Santo Stefano di Rogliano | **2027** DOCX+P7M+PDF | **2025** DOCX+P7M+PDF | **2022*** CSV | **2025*** DOCX | **2025** | **2026** P7M+PDF+XLS+XLSX | **2024*** PDF | **2026** P7M | **2027** P7M+PDF+XLS | **current** P7M+PDF | **current** PDF | **2026** P7M+PDF+XLS+XLSX |
 | San Vincenzo La Costa | **2025** DOC+PDF | ≠ | **2022-Q1** PDF | **2023-Q3** PDF | ∅ | ∅ | ∅ | ∅ | **2023** PDF | **current** PDF | ∅ | ≠ |
+| Scala Coeli | **2024** PDF | **2023** PDF | **2021*** CSV | **2022-Q1** PDF | (no period) | ∅ | ∅ | ∅ | – | ∅ | ∅ | **2024** PDF+ZIP |
+| Serra D'Aiello | **2022** PDF | **2022** PDF | **2023*** PDF | **2023-Q4** PDF | **2024** PDF | **2024** PDF | ∅ | (no period) | – | **current** PDF | ∅ | **2024** PDF |
 | Spezzano della Sila | **2022** PDF+ZIP | **2022** PDF+ZIP | ∅ | **2026*** PNG | ∅ | **2022** | ∅ | ∅ | ∅ | ∅ | ∅ | ≠ |
 | Terranova Da Sibari | ? | ? | **2026-Q1** CSV | **2025*** PDF | ? | **2026** PDF | **2026*** PDF | ∅ | **2023** PDF | **current** PDF | ∅ | **2025** PDF |
+| Terravecchia | ? | ? | **2021-Q1** PDF | **2021-Q4** PDF | **2000** | **2014** PDF | **2017*** PDF | ∅ | – | **current** PDF | ∅ | ≠ |
+| Torano Castello | **2025** PDF | ≠ | **2021*** PDF | **2024-Q2** PDF | **2000** | **2024** PDF | **2024*** PDF | **2024** PDF | **2024** PDF | **current** PDF | **current** PDF | **2024** PDF |
 | Trebisacce | ? | ? | ∅ | **2018*** PDF | ? | **2026** PDF | **2011*** PDF | (no period) | **2026** PDF | ∅ | **current** PDF | **2026** PDF |
 | Zumpano | ≠ | ≠ | (no period) | **2026-Q3** P7M | **2025** | **2025** PDF+XLS | ∅ | ∅ | **2027** PDF | ∅ | ∅ | **2026** P7M+PDF |
+| Amato | **2024** PDF | **2023** PDF | **2023*** PDF | **2024-Q2** PDF | – | **2024** PDF | **2017*** XLS | ∅ | – | **current** PDF | ∅ | – |
 | Badolato | **2026** | **2025** | (no period) | **2013*** | **2025** | **2026** | **2026*** | (no period) | **2025** | **current** | **current** | **2026** |
+| Belcastro | **2022** PDF | **2023** DOCX+PDF | ∅ | ∅ | (no period) | **2022** PDF | ∅ | (no period) | – | **current** | ∅ | **2023** PDF |
 | Carlopoli | **2026** PDF | **2025** P7M+PDF | **2021*** XLS | **2022-Q2** XLS | ∅ | **2026** DOCX+PDF | **2023-Q3** XLS | ∅ | ∅ | ∅ | ∅ | **2025** PDF |
+| Cicala | **2025** PDF | **2023** PDF | **2024*** PDF | **2024-Q1** PDF | (no period) | **2022** PDF | **2016*** PDF | **2024** PDF | ∅ | **current** PDF | ∅ | – |
 | Conflenti | **2027** PDF | **2025** PDF | ≠ | **2026-Q3** PDF | ∅ | **2026** PDF | ∅ | ∅ | ∅ | ∅ | ∅ | **2026** PDF |
+| Cortale | **2025** PDF | **2023** PDF | **2023*** PDF | **2025*** PDF | (no period) | **2024** PDF | ∅ | **2024** PDF | – | **current** PDF | **current** PDF | **2024** PDF |
 | Decollatura | **2026** P7M+PDF | **2025** P7M+PDF | **2024-Q3** PDF | **2026-Q3** PNG | ∅ | **2026** P7M+PDF | **2026-Q3** PDF | (no period) | ∅ | **current** DOCX+P7M+PDF | **current** PDF | **2025** PDF |
+| Falerna | **2024** PDF | **2023** PDF | **2024-Q1** PDF | **2024-Q1** PDF | – | **2023** PDF | **2024-Q1** PDF | **2017** PDF | – | **current** PDF | ∅ | **2023** PDF |
+| Gagliato | **2025** PDF | **2023** PDF | (no period) | **2024-Q3** PDF | **2017** | **2023** PDF | **2023*** PDF | (no period) | – | **current** PDF | ∅ | ≠ |
+| Gimigliano | **2024** PDF | **2023** PDF | **2023*** PDF | **2023*** PDF | – | **2024** PDF | **2017*** PDF | (no period) | – | **current** PDF | ∅ | **2024** PDF |
 | Girifalco | **2026** PDF+ZIP | **2025** PDF+ZIP | **2023*** P7M | **2026-Q2** XLS | **2024** | **2025** PDF | **2025-Q1** PDF | **2024** PDF | (no period) | **current** P7M | **current** DOC+P7M+PDF+ZIP | **2025** PDF |
+| Gizzeria | **2025** PDF | **2024** PDF | ∅ | **2015*** PDF | ? | **2025** PDF | ? | ? | – | **current** PDF | **current** PDF | **2025** PDF+XLSX |
 | Isca sullo Ionio | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
 | Marcedusa | **2025** | **2025** | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | **2025** | ∅ | ∅ | ≠ |
 | Martirano | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ |
+| Pentone | ∅ | ∅ | ∅ | ∅ | ? | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ |
+| Platania | **2025** PDF | **2024** PDF | ∅ | **2024*** PDF | – | **2025** PDF | ? | ∅ | – | ∅ | ∅ | – |
+| San Mango D'Aquino | **2026** PDF | **2025** PDF | **2024*** PDF | **2025*** PDF | **2022** PDF | (no period) | (no period) | **2024** PDF | – | **current** PDF | **current** PDF | ≠ |
 | San Pietro a Maida | **2026** PDF | **2026** PDF | ∅ | **2021*** PDF | **2024** | **2026** PDF | ∅ | ∅ | **2023** PDF | ∅ | ∅ | **2024** PDF+ZIP |
 | San Pietro Apostolo | **2025** PDF | **2024** PDF | (no period) | **2025-Q4** CSV | **2025** | **2025** PDF | **2026*** PDF | ∅ | ∅ | **current** PDF | **current** PDF | **2026** PDF |
+| San Sostene | **2026** PDF | **2025** PDF | **2025-Q4** PDF | **2025-Q4** PDF | – | **2025** PDF | ∅ | (no period) | – | ∅ | ∅ | – |
+| Sant'Andrea Apostolo dello Jonio | **2026** PDF | **2023** PDF | ∅ | ∅ | ? | **2026** PDF | **2016*** PDF | **2026** PDF | – | **current** PDF | ∅ | **2022** PDF |
+| Satriano | **2026** PDF | **2025** PDF | **2025-Q4** PDF | **2025-Q4** PDF | **2012** | **2026** PDF | **2014*** XLS | **2023** PDF | **2023** PDF | **current** PDF | **current** | **2026** PDF |
+| Sellia | – | – | ? | – | – | ? | – | – | – | ? | ? | ? |
+| Sellia Marina | **2025** PDF | **2024** PDF | **2024-Q4** PDF | **2024-Q4** PDF | ? | **2025** PDF | **2025-Q3** XLSX | **2024** PDF | **2022** PDF | **current** P7M+PDF | ? | ≠ |
+| Sersale | **2026** ZIP | **2025** ZIP | **2026*** XLS | **2026-Q1** PDF | **2000** | **2024** PDF | **2024*** PDF | **2026** PDF | – | **current** DOC+PDF | **current** PDF | **2026** ZIP |
+| Soveria Simeri | **2026** PDF | **2026** PDF | ∅ | ∅ | (no period) | **2017** PDF | **2014*** PDF | ∅ | – | ∅ | **current** PDF | **2026** PDF |
 | Lamezia Terme | – | – | ∅ | ∅ | **2026** | ∅ | **2026-Q3** PDF | **2026** | ∅ | – | ∅ | ∅ |
 | Africo | **2026** 4 | **2025** | ∅ | **2025*** | **2026** | **2025** PDF | ∅ | **2025** PDF | ∅ | **current** PDF | **current** PDF | **2022** PDF |
 | Bagnara Calabra | **2026** | **2025** | ∅ | **2023*** | (no period) | **2023** | **2025*** | **2025** | **2026** | ∅ | **current** | ≠ |
@@ -358,14 +409,27 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Isernia | transparency root: HTTP 404 | | | | | | | | | | | |
 | Belvedere di Spinello | – | – | ∅ | **2022*** | (no period) | **2025** | ∅ | ∅ | ∅ | **current** | **current** | ≠ |
 | Caccuri | **2026** | **2025** | **2024*** | **2026-Q3** | **2020** DOC | **2025** | ∅ | ∅ | ∅ | **current** | ∅ | **2023** |
+| Carfizzi | – | – | ? | – | – | ? | – | – | – | ? | ? | ? |
+| Casabona | **2022** PDF | **2021** PDF | ∅ | **2022*** PDF | ∅ | ∅ | ∅ | **2019** PDF | – | ∅ | ∅ | **2023** PDF |
+| Castelsilano | **2023** PDF | **2022** PDF | ∅ | **2022-Q3** PDF | (no period) | ∅ | **2022-Q1** DOC | **2014** PDF | – | ∅ | **current** | **2024** PDF+XLSX |
 | Cerenzia | **2025** | **2025** | **2026*** | **2024*** PDF | (no period) | **2026** 2028 | **2023*** | (no period) | ∅ | **current** | **current** | **2026** 2028 |
 | Isola di Capo Rizzuto | **2025** ZIP | **2025** P7M+ZIP | **2026*** P7M | **2026*** P7M | **2025** | **2026** P7M+PDF | **2026*** PDF | **2026** P7M | **2026** P7M+PDF | **current** P7M+PDF | – | **2026** P7M+PDF |
 | Pallagorio | **2025** | **2023** PDF | (no period) | ∅ | ∅ | **2026** PDF | (no period) | (no period) | (no period) | **current** P7M+PDF | **current** | **2025** 2027 |
+| Rocca di Neto | **2022** PDF | **2022** PDF | ∅ | ∅ | **2012** | **2024** PDF | ? | ∅ | – | ∅ | ∅ | **2024** PDF |
 | San Mauro Marchesato | **2025** PDF | **2026** P7M | **2026*** | **2021*** | **2025** | ∅ | ∅ | ∅ | (no period) | **current** P7M+PDF | **current** | **2025** |
+| SAN NICOLA DELL'ALTO | transparency root: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) | | | | | | | | | | | |
+| Scandale | **2026** PDF | **2025** PDF+ZIP | ∅ | **2023*** PDF | ? | **2025** PDF | **2013*** PDF | (no period) | **2024** PDF | **current** PDF | ∅ | **2026** PDF |
 | Capistrano | **2026** PDF+ZIP | **2025** PDF | ≠ | **2024-Q1** PDF | ∅ | **2022** PDF | ∅ | (no period) | ∅ | **current** PDF | ∅ | **2022** PDF |
+| Filadelfia | ∅ | ∅ | ∅ | (no period) | – | (no period) | ∅ | (no period) | – | **current** | **current** | – |
+| Filogaso | **2025** PDF | **2024** PDF | ∅ | ∅ | – | **2012** PDF | **2013-Q4** PDF | ∅ | – | **current** PDF | ∅ | – |
+| Gerocarne | **2026** PDF+ZIP | **2025** PDF+ZIP | ∅ | ∅ | (no period) | **2025** PDF | ∅ | (no period) | – | ∅ | ∅ | – |
+| Joppolo | ? | ? | ? | ? | **2013** | ? | ? | ? | – | ? | ? | ∅ |
+| Monterosso Calabro | ∅ | ∅ | ∅ | ≠ | **2014** | ∅ | **2014*** PDF | ∅ | ∅ | ∅ | ∅ | ≠ |
 | Parghelia | **2026** | **2025** | **2025*** | **2026-Q3** | **2026** | **2026** | ∅ | ∅ | ∅ | **current** | ∅ | **2026** |
+| Pizzo | **2025** PDF | **2024** PDF | – | **2025*** PDF | **2025** | **2026** PDF | **2026*** XLS | ∅ | – | ∅ | ? | ≠ |
 | Polia | **2026** | ≠ | **2017*** | **2025*** | ∅ | **2025** | **2026*** | (no period) | ∅ | **current** C | ∅ | **2025** |
 | San Nicola Da Crissa | **2023** | **2023** | ∅ | ∅ | ∅ | ∅ | **2024*** | ∅ | ∅ | ∅ | ∅ | ≠ |
+| Sant'Onofrio | **2026** PDF | **2025** PDF | ∅ | **2021*** PDF | – | ∅ | ∅ | (no period) | – | **current** PDF | ∅ | – |
 | Vallelonga | **2025** ZIP | **2025** ZIP | ∅ | ∅ | ? | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | **2025** PDF |
 | Andria | – | – | **2026-Q3** PDF+XLS | **2026-Q3** ODT+PDF | **2026** | **2025** | **2026-Q2** PDF | **2026** PDF | **2027** P7M+PDF | **current** P7M+PDF+ZIP | **current** PDF | **2026** PDF |
 | Bisceglie | ≠ | **2026** ODS+PDF+ZIP | **2026-Q3** CSV+PDF | **2026-Q3** ODT+PDF | **2024** XLS | **2031** ZIP | **2026-Q3** PDF | **2025** XLS+XLSX | **2026** PDF | **current** DOCX+PDF+RAR | **current** P7M+PDF | **2031** ZIP |
@@ -374,7 +438,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | San Ferdinando di Puglia | **2026** | **2025** 2026 | ∅ | **2026-Q3** | (no period) | **2026** | ∅ | ∅ | **2026** | **current** PDF | ∅ | **2026** |
 | Trani | **2026** P7M+PDF+XLS | **2025** P7M+PDF+XLS | **2026-Q3** ODS | **2026-Q3** PDF | **2027** | **2026** P7M+PDF | **2024*** ZIP | **2026** P7M+PDF | **2027** P7M | **current** P7M+PDF | **current** P7M+PDF | **2026** P7M+PDF |
 
-Found: **2866** of 3972 dataset searches.
+Found: **3274** of 4728 dataset searches.
 
 Datasets: A01 Bilancio di previsione · A02 Rendiconto di gestione (bilancio consuntivo) · A03 Dati sui pagamenti · A04 Indicatore di tempestività dei pagamenti · A05 Sovvenzioni, contributi, sussidi e vantaggi economici · A06 Dotazione organica e costo del personale · A07 Tassi di assenza del personale · A08 Beni immobili e gestione del patrimonio · A09 Opere pubbliche (programma triennale) · A10 Pianificazione e governo del territorio · A11 Informazioni ambientali · A12 Piano integrato di attività e organizzazione (PIAO)
 
@@ -5618,6 +5682,64 @@ Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionli
   - 2026: Piano integrato di attività e organizzazione · 2026 — 0 files
   - 2025: PIAO 2025-2027 · 2026 — 6 files (?)
 
+### Castelgrande (076021)
+
+Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700)
+
+- **A01** Bilancio di previsione ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=111))
+  - 2027: DELIBERA NR.111 ( GIUNTA COMUNALE) del: 16/11/2026 · Bilancio Preventivo — 3 files (PDF)
+  - 2026: APPROVAZIONE BILANCIO DI PREVISIONE 2026-2028_DCC N. 49_2025 · Bilancio Preventivo · APPROVAZ. SCHEMA BILANCIO DI PREVISIONE 2026-2028_DGC N. 123_2025 · Bilancio Preventivo — 61 files (PDF, P7M)
+  - 2025: APPROVAZIONE BILANCIO DI PREVISIONE 2025-2027_DCC N. 43_2024 · Bilancio Preventivo · APPROVAZ. SCHEMA BILANCIO DI PREVISIONE 2025-2027_DGC N. 115_2024 · Bilancio Preventivo — 2 files (?)
+  - without a period in the title: DELIBERA NR.110 ( GIUNTA COMUNALE) del: 16/11/2026 · Bilancio Preventivo · DELIBERA NR.13 ( CONSIGLIO COMUNALE) del: 25/06/2026 · Bilancio Preventivo · DELIBERA NR.3 ( CONSIGLIO COMUNALE) del: 18/03/2026 · Bilancio Preventivo …
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=111))
+  - 2025: APPROVAZIONE SCHEMA DI RENDICONTO DELLA GESTIONE _ESERCIZIO 2025_DGC N. 43_2026 · Bilancio Consuntivo · BILANCIO CONSUNTIVO ESERCIZIO 2025 — 75 files (P7M, PDF, ?)
+  - 2024: APPROVAZIONE RENDICONTO DELLA GESTIONE ESERCIZIO 2024_DCC N. 13_2025 · Bilancio Consuntivo · APPROVAZIONE SCHEMA DI RENDICONTO DELLA GESTIONE _ESERCIZIO 2024_DGC N. 38_2025 · Bilancio Consuntivo — 2 files (?)
+  - 2023: APPROVAZIONE RENDICONTO DELLA GESTIONE ESERCIZIO 2023_DCC N. 11_2024 · Bilancio Consuntivo · APPROVAZIONE SCHEMA DI RENDICONTO DELLA GESTIONE _ESERCIZIO 2023_DGC N. 39_2024 · Bilancio Consuntivo · Bilancio Consuntivo - anno 2023 · Fascicolo documentale — 3 files (?)
+  - without a period in the title: Bilancio Consuntivo · Fascicolo documentale
+- **A03** Dati sui pagamenti ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=128))
+  - 2026-Q3: Dati sui Pagamenti 3° Trimestre Anno 2026 — 1 files (?)
+  - 2026-Q2: Dati sui Pagamenti 2° Trimestre Anno 2026 — 1 files (?)
+  - 2026-Q1: Dati sui pagamenti 1° Trimestre Anno 2026 — 1 files (?)
+  - without a period in the title: Dati sui pagamenti 1° Trimestre · Dati sui Pagamenti 2° Trimestre · Dati sui pagamenti …
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=131))
+  - 2026-Q3: Indicatore tempestività dei pagamenti 3° Trim. anno 2026 · Indicatore di tempestività dei pagamenti — 1 files (?)
+  - 2026-Q2: Indicatore tempestività dei pagamenti 2° Trim. Anno 2026 · Indicatore di tempestività dei pagamenti — 1 files (?)
+  - 2026 (whole year): Stock del debito III timestre 2026 · Indicatore di tempestività dei pagamenti — 1 files (?)
+  - without a period in the title: Indicatore tempestività dei pagamenti 1° Trim. · Indicatore di tempestività dei pagamenti · Indicatore tempestività dei pagamenti 1° Trim. · Indicatore di tempestività dei pagamenti · Indicatore tempestività dei pagamenti 2° Trim. · Indicatore di tempestività dei pagamenti …
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=108))
+  - 2026: 3 publications (titles withheld: they name people)
+  - 2021: 1 publications (titles withheld: they name people)
+  - 5 publications without a period in the title (titles withheld: they name people)
+  - formats: ?, P7M, PDF
+- **A06** Dotazione organica e costo del personale ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40))
+  - 2026: PIAO 2026-2028_APPROVAZIONE_DGC N. 35_2026 + ALLEGATI · TRIENNIO 2026-2028 — 10 files (PDF, P7M)
+  - 2025: PIAO 2025-2027_APPROVAZIONE_DGC N. 30_2025 + ALLEGATI · TRIENNIO 2025-2027 · PIAO 2025-2027_MODIFICA ALL.N. 2 PDO 2025-2027_DGC N. 70_2025 · TRIENNIO 2025-2027 · PIAO 2025-2027_MODIFICA N. 2_ALL.N. 2 PDO 2025-2027_DGC N. 102_2025 · TRIENNIO 2025-2027 — 7 files (?, PDF, P7M)
+  - 2024: PIAO 2024-2026_APPROVAZIONE_DGC N. 33_2024 · TRIENNIO 2024-2026 · Dotazione organica - anno 2024 · Fascicolo documentale · SPESE PER IL PERSONALE A. 2024 · Fascicolo documentale — 2 files (?); files of 1 publications not loaded (request budget)
+  - without a period in the title: Dotazione organica · Fascicolo documentale
+- **A07** Tassi di assenza del personale ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=45))
+  - 2026-Q3: TASSI DI ASSENZA TERZO TRIMESTRE 2026 · Tassi di assenza trimestrali — 1 files (?)
+  - 2026-Q2: TASSI DI ASSENZA SECONDO TRIMESTRE 2026 · Tassi di assenza trimestrali — 1 files (?)
+  - 2026-Q1: TASSI DI ASSENZA PRIMO TRIMESTRE 2026 · Tassi di assenza trimestrali — 1 files (?)
+  - without a period in the title: Tassi di assenza · Fascicolo documentale
+- **A08** Beni immobili e gestione del patrimonio ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=114))
+  - 2026: AGG.TO-INTEGR. PIANO DELLE ALIENAZIONI E VALORIZZAZIONI 2026-2028_DCC 4_2026 · Patrimonio immobiliare · DELIBERA NR.23 ( CONSIGLIO COMUNALE) del: 05/10/2026 · Fascicolo documentale — 6 files (P7M, PDF)
+  - 2025: AGG.TO-INTEGR. PIANO DELLE ALIENAZIONI E VALORIZZAZIONI 2025-2027_DCC 8_2025 · Patrimonio immobiliare · AGG.TO-INTEGR. PIANO DELLE ALIENAZIONI E VALORIZZAZIONI 2025-2027_DCC 12_2025 · Patrimonio immobiliare · AGG.TO-INTEGR. PIANO DELLE ALIENAZIONI E VALORIZZAZIONI 2025-2027_DCC 40_2025 · Patrimonio immobiliare — 8 files (?, P7M, PDF)
+  - 2024: APPROVAZ. SCHEMA PIANO DELLE ALIENAZIONI E VALORIZZAZIONI 2024-2026_DGC 102_2023 · Patrimonio immobiliare · APPROVAZIONE PIANO DELLE ALIENAZIONI E VALORIZZAZIONI 2024-2026_DCC 49_2023 · Patrimonio immobiliare · AGG.TO-INTEGR. PIANO DELLE ALIENAZIONI E VALORIZZAZIONI 2024-2026_DCC 21_2024 · Patrimonio immobiliare — 1 files (?); files of 3 publications not loaded (request budget)
+  - without a period in the title: Patrimonio immobiliare · Fascicolo documentale
+- **A09** Opere pubbliche (programma triennale) ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=137))
+  - 2026: DELIBERA N.41 DEL 07/11/2025 APPROVAZIONE DUP 2026/2028 - PIANO TRIENNALE OO.PP. 2026/2028 E ANNUALE 2026 · TRIENNIO 2026-2028 · PIANO TRIENNALE OO.PP. 2026-2028 E ANNUALE 2026 _1^ VARIAZ._ADOZIONE_DGC 44_2026 · TRIENNIO 2026-2028 · PIANO TRIENNALE OO.PP. 2026-2028 E ANNUALE 2026 _2^ VARIAZ._ADOZIONE_DGC 67_2026 · TRIENNIO 2026-2028 — 3 files (?)
+  - 2025: PROT. N. 2323_2025_AVVISO_DI_PUBBLICAZIONE_E_DEPOSITO_DGC_39_2025_1^ VARIAZ. P.T.OO.PP. 2025-2027 · AVVISI ADOZIONE PROGRAMMA TRIENNALE OPERE PUBBLICHE · PIANO TRIENNALE OO.PP. 2025-2027 E ANNUALE 2025 _1^ VARIAZ._ADOZIONE_DGC 39_2025 · TRIENNIO 2025-2027 · PIANO TRIENNALE OO.PP. 2025-2027 E ANNUALE 2025_1^ VARIAZ._APPROVAZIONE_DCC_18_2025 · TRIENNIO 2025-2027 — 3 files (?); files of 2 publications not loaded (request budget)
+  - 2024: PROT. N. 6779_2024_AVVISO ADOZIONE P.T.OO.PP. 2025-2027 ED ELENCO ANNUALE 2025 · AVVISI ADOZIONE PROGRAMMA TRIENNALE OPERE PUBBLICHE · Atti di programmazione delle opere pubbliche - anno 2024 · Fascicolo documentale — 0 files; files of 2 publications not loaded (request budget)
+  - without a period in the title: DELIBERA NR.93 ( GIUNTA COMUNALE) del: 22/10/2026 · Fascicolo documentale · Atti di programmazione delle opere pubbliche · Fascicolo documentale
+- **A10** Pianificazione e governo del territorio ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=139))
+  - current: Individuaz. aree da destinarsi a residenza,attività produttive e terziarie_ PREZZI 2024_ DCC n. 50_2023 · Pianificazione e governo del territorio · Individuaz. aree da destinarsi a residenza,attività produttive e terziarie_PREZZI 2025_DCC N. 33_2024 · Pianificazione e governo del territorio · Individuaz. aree da destinarsi a residenza,attività produttive e terziarie_PREZZI 2026_DCC N. 46_2025 · Pianificazione e governo del territorio — 1 files (?); files of 13 publications not loaded (request budget)
+- **A11** Informazioni ambientali ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=140))
+  - current: PEF TARI_AGG.TO PER IL BIENNIO 2024-2025 _PRESA D'ATTO_APPROVAZIONE TARIFFE TARI PER L'ANNO 2024_DCC N. 15_2024 · Informazioni Ambientali · APPROVAZIONE TARIFFE TARI PER L'ANNO 2025_DCC N. 20_2025 · Informazioni Ambientali · DELIBERA NR.15 ( CONSIGLIO COMUNALE) del: 25/06/2026 · Informazioni Ambientali — 0 files; files of 5 publications not loaded (request budget)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmscastelgrande/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2))
+  - 2026: PIAO 2026-2028_APPROVAZIONE_DGC N. 35_2026 + ALLEGATI · Piano della Performance/Piano esecutivo di gestione — 0 files; files of 1 publications not loaded (request budget)
+  - 2025: PIAO 2025-2027_APPROVAZIONE_DGC N. 30_2025 + ALLEGATI · Piano triennale per la prevenzione della corruzione e della trasparenza (PTPCT) · PROT. N. 6226_2025_Direttiva n. 3_2025_Attuazione misure FORMAZIONE A. 2025_PIAO 2025-2027 · DIRETTIVE DEL RPCT · PIAO 2025-2027_APPROVAZIONE_DGC N. 30_2025 + ALLEGATI · Fascicolo documentale — 0 files; files of 6 publications not loaded (request budget)
+  - 2024: APPROVAZIONE PIAO 2024-2026_DGC N. 33_2024 · Piano triennale per la prevenzione della corruzione e della trasparenza (PTPCT) · PIAO 2024-2026_APPROVAZIONE_DGC N. 33_2024 · Fascicolo documentale · PIAO 2024-2026_APPROVAZIONE_DGC N. 33_2024 · Piano della Performance/Piano esecutivo di gestione — 0 files; files of 3 publications not loaded (request budget)
+
 ### Castelmezzano (076024)
 
 Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionline.hspromilaprod.hypersicapp.net/cmscastelmezzano/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700)
@@ -5949,6 +6071,40 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.altomonte.
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.amendolara.cs.it/Home/Menu?IDVoceMenu=175810)
 
 
+### Aprigliano (078012)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://trasparenzaaprigliano.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=337))
+  - 2025: nota di aggiornamento Dup 2025/2027 · Bilancio preventivo · DUP 2025/2027 · Bilancio preventivo · Bilancio di previsione finanziario 2025/2027 e allegati · Bilancio preventivo — 15 files (PDF)
+  - 2024: Relazione di inizio MandatoRelazione di inizio Mandato 2024_2029 · Bilancio preventivo · Bilancio 2024-2026 · Bilancio preventivo · DUP 2024-2026 · Bilancio preventivo — 11 files (PDF)
+  - 2023: BILANCIO PREVISONE 2023_2025 · Bilancio preventivo — 5 files (PDF)
+  - without a period in the title: riconoscimento debiti fuori bilancio · Bilancio preventivo · Riconoscimento debiti fuori bilancio · Bilancio preventivo · VARIA VARIE RICON DBF E RATIFICA BILANCIO PREV 22/24 · Bilancio preventivo …
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=337))
+  - 2024: Rendiconto di gestione per l'esercizio 2024 · Bilancio consuntivo — 11 files (PDF)
+  - 2023: RENDICONTO 2023 · Bilancio consuntivo — 10 files (PDF)
+  - 2022: Rendiconto 2022 · Bilancio consuntivo — 21 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=345))
+  - 2025-Q3: indicatore trimestrale di tempestività dei pagamenti - III trimestre 2025 — 1 files (PDF)
+  - 2025-Q2: ndicatore trimestrale di tempestività dei pagamenti II^ trimestre 2025 — 1 files (PDF)
+  - 2025-Q1: Indicatore trimestrale di tempestività dei pagamenti I^ trimestre 2025 — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=334))
+  - 2000: 1 publications (titles withheld: they name people)
+  - 14 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=312))
+  - 2025: Aggiornamento del Piano Integrato di Attività e Organizzazione (PIAO) 2025/2027 - sezione 3.3. "Piano triennale dei fabbisogni di personale" · Piao 2025/2027 — 9 files (PDF)
+  - 2023: Piano Integrato di Attività e Organizzazione (P.I.A.O.) - 2023/2025 · e Piano triennale del fabbisogno del personale 2023-2025 e aggiornamento dotazione organica — 9 files (PDF, XLS)
+  - 2022: Piano Integrato di Attività e Organizzazione 2022-2024 · Aggiornamento Piano triennale del fabbisogno del personale 2022-2024 e dotazione organica. (delibera di G.C.N. 111del 28.11.2022) · Piano triennale del fabbisogno del personale 2022-2024 e dotazione organica. Aggiornamento. (delibera di giunta n. 36/2022) — 10 files (PDF)
+  - without a period in the title: Aggiornamento struttura organizzativa
+- **A09** Opere pubbliche (programma triennale) ([section](https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=384))
+  - 2025: Dup 2025/2027 e Nota di aggiornamento Dup 2025/2027 — 4 files (PDF)
+  - 2024: Dup 2024-2026 · Opere Pubbliche 2024-2026 — 2 files (PDF)
+  - 2022: piano opere pubbliche 2022-2024 — 1 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://trasparenzaaprigliano.asmenet.it/index.php?action=index&p=301))
+  - 2025: sottosezione Rischi corruttivi e Trasparenza del Piano Integrato di Attività ed Organizzazione (P.I.A.O.) 2025/2027. Conferma annualità 2025 del Piano triennale della prevenzione della corruzione e della trasparenza 2024/2026. · link alla sotto-sezione Altri contenuti/Anticorruzione · Piao 2025/2027 · sottosezione Rischi corruttivi e Trasparenza del Piano Integrato di Attività ed Organizzazione (P.I.A.O.) 2025/2027. Conferma annualità 2025 del Piano triennale della prevenzione della corruzione e della trasparenza 2024/2026. · Piano triennale di prevenzione della corruzione e della trasparenza — 11 files (PDF)
+  - 2024: sottosezione PIAO 2024_PTPC — 13 files (PDF)
+  - 2023: Piano Integrato di Attività e Organizzazione (P.I.A.O.) - 2023/2025 · link alla sotto-sezione Altri contenuti/Anticorruzione · Piano Integrato di Attività e Organizzazione (P.I.A.O.) - 2023/2025 · Piano triennale di prevenzione della corruzione e della trasparenza — 10 files (PDF)
+
 ### Belvedere Marittimo (078015)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://belvederemarittimo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -6034,6 +6190,40 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://bisignano.
   - 2026: CIRCOLARE RPCT N.1/2026 –COINVOLGIMENTO ATTORI INTERNI NEL PROCESSO DI AGGIORNAMENTO 2026/2028 DEL PIAO -SEZIONE 2.3 PIANO TRIENNALE PREVENZIONE CORRUZIONE E TRASPARENZA /PTPC — 1 files (PDF)
   - note: first page of 2 read (newest publications)
 
+### Bonifati (078019)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzabonifati.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzabonifati.asmenet.it/index.php?action=index&p=337))
+  - 2017: Bilancio preventivo anno 2017/2019 — 5 files (PDF)
+  - 2016: Bilancio Preventivo 2016/2018 · Bilancio Preventivo — 15 files (XLS, PDF)
+  - 2015: Bilancio preventivo 2015- Entrate — 4 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzabonifati.asmenet.it/index.php?action=index&p=337))
+  - 2023: Bilancio consuntivo 2023 · SPESE DI RAPPRESENTANZA ANNO 2023 · Bilancio consuntivo — 6 files (PDF, XLS)
+  - 2022: BILANCIO CONSUNTIVO 2022 · BILANCIO CONSUNTIVO — 14 files (PDF, XLS)
+  - 2021: BILANCIO CONSUNTIVO 2021 · ELENCO DELLE SPESE DI RAPPRESENTANZA SOSTENUTE DAGLI ORGANI DI GOVERNO DELL'ENTE ANNO 2021 · Bilancio consuntivo — 6 files (PDF, XLS)
+- **A03** Dati sui pagamenti ([section](http://trasparenzabonifati.asmenet.it/index.php?action=index&p=449))
+  - 2024 (whole year): TABELLA_DEI_PAGAMENTI_2024 (EX_ART._4_BIS_D.LGS_33_2013) — 1 files (PDF)
+  - 2023 (whole year): TABELLA DEI PAGAMENTI 2023 — 1 files (PDF)
+  - 2022 (whole year): TABELLA DEI PAGAMENTI 2022 (EX ART. 4-BIS D.LGS. 33.2013) — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzabonifati.asmenet.it/index.php?action=index&p=345))
+  - 2024-Q4: Indicatore trimestrale pagamenti- 4° trimestre 2024 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2024-Q3: Indicatore trimestrale pagamenti- 3° trimestre · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2024-Q2: Indicatore trimestrale pagamenti- 2° trimestre · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - without a period in the title: TEMPI MEDI PAGAMENTO FATTURE 4° TRIM. · TEMPI MEDI DI PAGAMENTO FATTURE 2° TRIM. · TEMPI MEDI DI PAGAMENTI FATTURE 4° TRIMESTRE …
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzabonifati.asmenet.it/index.php?action=index&p=312))
+  - 2024: DLG - Modifica sez. 3.3 PIAO 2024-2026 - PIANO TRIENNALE DEL FABBISOGNO DEL PERSONALE · DGC n. 37 del 14.05.2024 - ADOZIONE PIAO triennio 2024-2026 — 2 files (PDF)
+  - 2023: DLGC 67 DEL 10/10/2023 ADOZIONE DEL PIAO 2023-2024-2025 — 2 files (PDF)
+  - without a period in the title: Organigramma · ORGANIGRAMMA · Dotazione Organica
+- **A07** Tassi di assenza del personale ([section](http://trasparenzabonifati.asmenet.it/index.php?action=index&p=314))
+  - 2016 (whole year): TASSI DI ASSENZA E PRESENZA DEL PERSONALE DIPENDENTE ANNO 2016 — 4 files (PDF)
+  - 2015 (whole year): TASSI DI ASSENZA E PRESENZA DEL PERSONALE DIPENDENTE ANNO 2015 — 4 files (PDF)
+  - 2015-Q1: Presenza e assenze personale 1° trimestre 2015 — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzabonifati.asmenet.it/index.php?action=index&p=339))
+  - without a period in the title: Aggiornamento ordinario dell'inventario e del patrimonio comunale al 31/12/2022 - DEL GC 21 DEL 04/04/2023
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzabonifati.asmenet.it/index.php?action=index&p=295))
+  - current: Controllo dell'attività edilizia anno 2015 — 3 files (PDF)
+
 ### Buonvicino (078020)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://buonvicino.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -6086,6 +6276,87 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://buonvicino
   - 2023: APPROVAZIONE PIANO INTEGRATO DI ATTIVITA E ORGANIZZAZIONE (PIAO) PROVVISORIO PER IL TRIENNIO 2023-2025: AGGIORNAMENTO DELLA 2^ SEZIONESOTTOSEZIONE 2.3: RISCHI CORRUTTIVI E TRASPARENZA - PIANO TRIENNALE DI PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA 2023-2025 — 0 files; files of 1 publications not loaded (request budget)
   - note: first page of 2 read (newest publications)
 
+### Calopezzati (078021)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://trasparenzacalopezzati.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](https://trasparenzacalopezzati.asmenet.it/index.php?action=index&p=337))
+  - 2024: Bilancio di previsione finanziario 2024/2026: approvazione ai sensi dell’art. 151 del D .Lgs. n. 267/2000 e dell’art. 10 del D.Lgs. n. 118/2011 e ss.mm.ii. APPROVATO CON DELIBERA DI CONSIGLIO COMUNALE N° 36 DEL 19.12.202 3 · Bilancio preventivo — 1 files (PDF)
+  - 2023: L BILANCIO DI PREVISIONE FINANZIARIO 2023-2025 (ART. 151, D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 118/2011) E RELATIVI ALLEGATI APPROVATO CON DELIBERA DI C.C. N. 23 DEL 25.07.2023 · Bilancio preventivo — 1 files (PDF)
+  - 2022: Bilancio di previsione 2022-2024 e relativi allegati Approvato con delibera di C.C. n° 21 del 08.06.2022 · Bilancio preventivo — 1 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://trasparenzacalopezzati.asmenet.it/index.php?action=index&p=337))
+  - 2022: Approvazione del Rendiconto della gestione dell'esercizio finanziario 2022, ai sensi dell’art. 227 comma 2 del D.Lgs. n. 267/2000 e dell’art. 18 comma 1 lett. b) del D.Lgs. n. 118/2011. Approvato con Delibera di C.C. n.7 del 27.04.2023. · Bilancio consuntivo — 1 files (PDF)
+  - 2021: SPESE DI RAPPRESENTANZA SOSTENUTA DAGLI ORGANI DI GOVERNO DELL'ENTE NELL'ANNO 2021 · Bilancio consuntivo · Approvazione del Rendiconto della gestione dell'esercizio finanziario 2021, ai sensi dell’art. 227 comma 2 del D.Lgs. n. 267/2000 e dell’art. 18 comma 1 lett. b) del D.Lgs. n. 118/2011. · Bilancio consuntivo — 2 files (PDF)
+  - 2020: Approvazione del rendiconto della gestione per l’esercizio finanziario 2020 e suoi allegati. · Bilancio consuntivo — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://trasparenzacalopezzati.asmenet.it/index.php?action=index&p=345))
+  - 2021-Q1: Indicatore di tempestività dei pagamenti - Periodo di riferimento: I trimestre 2021 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2020 (whole year): Indicatore di tempestività dei pagamenti Periodo di riferimento: Anno 2020 · Indicatore annuale di tempestività dei pagamenti — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://trasparenzacalopezzati.asmenet.it/index.php?action=index&p=334))
+  - 68 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](https://trasparenzacalopezzati.asmenet.it/index.php?action=index&p=312))
+  - 2023: ADOZIONE PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE 2023-2025 E PIANO ASSUNZIONALE DELL’ANNO 2023, RICOGNIZIONE DELLE ECCEDENZE E RIDETERMINAZIONE DELLA DOTAZIONE ORGANICA — 1 files (PDF)
+  - 2022: PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE 2022-2024 E PIANO ASSUNZIONALE DELL’ANNO 2022 E RICOGNIZIONE DELLE ECCEDENZE — 1 files (PDF)
+  - 2021: Piano triennale dei fabbisogni di personale 2021-2023 e piano assunzionale dell’anno 2021 – rideterminazione dotazione organica e ricognizione delle eccedenze — 1 files (PDF)
+  - without a period in the title: Ordinamento generale degli Uffici e dei servizi. · DOTAZIONE ORGANICA
+- **A07** Tassi di assenza del personale ([section](https://trasparenzacalopezzati.asmenet.it/index.php?action=index&p=314))
+  - 2022 (whole year): TASSI DI ASSENZA PERSONALE DAL 01.01.2022 AL 31.12.2022 — 1 files (PDF)
+  - 2021 (whole year): TASSI DI ASSENZE/PRESENZE PRIMO SEMESTRE 2021 — 1 files (PDF)
+- **A11** Informazioni ambientali ([section](https://trasparenzacalopezzati.asmenet.it/index.php?action=index&p=296))
+  - current: Portale Trasparenza - Gestione dei Rifiuti Urbani · PIANO COMUNALE SPIAGGIA - APPROVAZIONE RAPPORTO PRELIMINARE AMBIENTALE PER AVVIO PROCEDURA ASSOGGETTABILITA' ALLA VALUTAZIONE AMBIENTALE STRATEGICA (V.A.S.). — 1 files (PDF)
+
+### Caloveto (078022)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzacaloveto.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=337))
+  - 2025: NOTA INTEGRATIVA BILANCIO DI PREVISIONE 2025-2027 · Bilancio preventivo · ALLEGATI BILANCIO DI PREVISIONE 2025-2027 · Bilancio preventivo · DELIBERAZIONE DI CONSIGLIO COMUNALE N. 32 DEL 30.11.2024 APPROVAZIONE BILANCIO DI PREVISIONE 2025/2027 E ALLEGATI · Bilancio preventivo — 3 files (PDF)
+  - 2024: NOTA INTEGRATIVA BILANCIO DI PREVISIONE 2024-2026 · Bilancio preventivo · ALLEGATI BILANCIO DI PREVISIONE 2024-2026 · Bilancio preventivo · DELIBERAZIONE DI CONSIGLIO COMUNALE N.8 DEL 13.04.2024-APPROVAZ.BILANCIO DI PREVISIONE FINANZIARIO 2024/2026 E RELATVI ALLEGATI · Bilancio preventivo — 3 files (PDF)
+  - 2023: ALLEGATI BILANCIO DI PREVISIONE 2023-2025 · Bilancio preventivo · Deliberazione di Consiglio Comunale n.9 del 24.04.2023 - Approvazione Bilancio di previsione 2023/2025 e relativi allegati · Bilancio preventivo — 2 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=337))
+  - 2024: APPROVAZIONE RENDICONTO ANNO 2024 PIU' ALLEGATI · Bilancio consuntivo — 2 files (PDF)
+  - 2023: DELIBERAZIONE DI C.C. N.2 DEL 13.04.2024-APPROVAZIONE DEL RENDICONTO DELLA GESTIONE PER L’ESERCIZIO 2023 E RELATIVI ALLEGATI. · Bilancio consuntivo — 2 files (PDF)
+  - 2022: ALLEGATI DEL BILANCIO ESERCIZIO FINAZIARIO 2022 · Bilancio consuntivo · Deliberazione di Consiglio Comunale n.2 del 24.04.2023 · Bilancio consuntivo — 2 files (PDF)
+  - without a period in the title: APPPROVAZIONE AGGIORNAMENTO ORDINARIO DELL'INVENTIVO E DEL PATRIMONIO COMUNALE AL 31.12.2021 · Bilancio consuntivo
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=345))
+  - 2016-Q4: INDICATORI TRIMESTRALE DI TEMPESTIVITA' DEI PAGAMENTI · Indicatore trimestrale di tempestività dei pagamenti — 1 files (DOC)
+  - 2016-Q3: INDICATORI TRIMESTRALE DI TEMPESTIVITA' DEI PAGAMENTI · Indicatore trimestrale di tempestività dei pagamenti — 1 files (DOC)
+  - 2016-Q2: INDICATORI TRIMESTRALE DI TEMPESTIVITA' DEI PAGAMENTI · Indicatore trimestrale di tempestività dei pagamenti — 1 files (DOC)
+  - without a period in the title: Legge 102/2009 " Tempestività Pagamenti" · INDICATORI ANNUALE DI TEMPESTIVITA' DEI PAGAMENTI · Indicatore annuale di tempestività dei pagamenti
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=334))
+  - 2016: 2 publications (titles withheld: they name people)
+  - 2000: 3 publications (titles withheld: they name people)
+  - 58 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=312))
+  - 2021: PIANO TRIENNALE DEL FABBISOGNO AL PERSONALE 2021/2023-CONFERMA PIANO DELL'ASSUNZIONE DELL'ANNO 2021-RICOGNIZIONE ECCEDENZE DEL PERSONALE ANNO 2021 AI SENSI DELL'ART.33 D.LGS N.165/2001 — 1 files (PDF)
+  - 2012: index.php — 1 files (XLS)
+- **A07** Tassi di assenza del personale ([section](http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=314))
+  - 2024 (whole year): Tassi di assenza e presenza mesi di Ottobre, Novembre e Dicembre 2024 · Tassi di assenza e presenza mesi di Luglio ,Agosto e Settembre 2024 · Tassi di assenza e presenza mesi di Aprile, Maggio e Giugno 2024 — 12 files (PDF)
+  - 2023 (whole year): Tassi di assenza e presenza mesi di Ottobre Novembre e Dicembre 2023 · Tassi di assenza e presenza mesi di Luglio Agosto e Settembre 2023 · Tassi di assenza e presenza mesi di Aprile, Maggio, Giugno 2023 — 12 files (PDF, DOCX)
+  - 2022 (whole year): Tassi di assenze e presenze mesi di Ottobre, Novembre, Dicembre 2022 · TASSI DI ASSENZA E PRESENZA MESI LUGLIO, AGOSTO E SETTEMRE 2022 · tassi di assenza e presenza mesi di Aprile,Maggio Giugno 2022 — 12 files (DOCX)
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=295))
+  - current: Pianificazione e governo del territorio - Documentazione relativa a ciascun procedimento di presentazione e approvazione delle proposte di trasformazione urbanistica di iniziativa privata o pubblica — 0 files
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzacaloveto.asmenet.it/index.php?action=index&p=520))
+  - 2026: PIANO TRIENNIO 2026-2028 · PIAO — 1 files (PDF)
+  - 2025: PIAO 2025-2027 — 4 files (PDF)
+  - 2023: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE 2023-2025 — 1 files (PDF)
+
+### Campana (078023)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://trasparenzacampana.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](https://trasparenzacampana.asmenet.it/index.php?action=index&p=337))
+  - 2022: Bilancio di previsione 2022-2024 - Entrate e Spese · Bilancio preventivo — 2 files (PDF)
+  - 2021: Bilancio di previsione 2021-2023 - Entrate e Spese · Bilancio preventivo — 2 files (PDF)
+  - 2020: Bilancio di previsione 2020-2022 - Entrate e Spese · Bilancio preventivo — 2 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://trasparenzacampana.asmenet.it/index.php?action=index&p=337))
+  - 2021: Rendiconto 2021 - Entrate e Spese · Bilancio consuntivo — 2 files (PDF)
+  - 2020: Rendiconto 2020 - Entrate e Spese · Bilancio consuntivo — 2 files (PDF)
+  - 2016: Approvazione rendiconto della gestione per l'esercizio 2016 ( art. 227 D.lgs. 267/2000) · Bilancio consuntivo — 21 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](https://trasparenzacampana.asmenet.it/index.php?action=index&p=312))
+  - 2022: Dotazione Organica e Piano Occupazionale per il Triennio 2022-2024 — 1 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://trasparenzacampana.asmenet.it/index.php?action=index&p=373))
+  - 2024: Adozione del Piano Integrato di Attività e Organizzazione (PIAO) 2024 - 2026 ( ENTI CON MENO di 50 DIPENDENTI) - Art. 6, D.L. n. 80/2021 e art. 6 D.M. 132/2022. — 3 files (PDF)
+
 ### Canna (078024)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.canna.cs.it/Menu?IDVoceMenu=365266)
@@ -6113,6 +6384,15 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.canna.cs.i
   - 2026: modulo-presentazione-osservazioni PIAO 2026-2028 · PIAO 2026-2028 — 2 files (DOCX, PDF)
   - 2025: Piano Integrato Attività e Organizzazione 2025/2027 · PIAO 2025-2027 1^ MODIFICA · PIAO 2025-2027 2^ MODIFICA — 6 files (PDF)
   - 2024: Piano Integrato di Attività e Organizzazione 2024/2026 — 2 files (PDF)
+
+### Carpanzano (078027)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzacarpanzano.asmenet.it/)
+
+- **A07** Tassi di assenza del personale ([section](http://trasparenzacarpanzano.asmenet.it/index.php?action=index&p=314))
+  - 2013 (whole year): TASSO ASSENZA DICEMBRE 2013 · TASSO ASSENZA NOVEMBRE 2013 · TASSO ASSENZA OTTOBRE 2013 — 12 files (XLS)
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzacarpanzano.asmenet.it/index.php?action=index&p=295))
+  - current: Piano regolatore illuminazione Comunale anno 2023 · Regolamento Edilizio Comunale-Comunicazione — 2 files (PDF)
 
 ### Cassano Allo Ionio (078029)
 
@@ -6339,6 +6619,45 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.cerchiarad
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.cerchiaradicalabria.cs.it/Menu?IDDettaglio=228267))
   - 2024: PIAO - PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA · Anno 2024/2026 · Piano Integrato di Attività e Organizzazione (PIAO) 2024-2026 · Anno 2024-2026 · Piano Integrato di Attività e Organizzazione (PIAO) 2024-2026 — 3 files (PDF)
 
+### Cerisano (078037)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzacerisano.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzacerisano.asmenet.it/index.php?action=index&p=337))
+  - 2026: Bilancio di previsione finanziario 2026/2028. · Bilancio preventivo — 2 files (PDF, ZIP)
+  - 2025: Bilancio di previsione finanziario 2025/2027. · Bilancio preventivo — 2 files (ZIP, PDF)
+  - 2024: Bilancio di previsione finanziario 2024/2026. · Bilancio preventivo — 2 files (PDF, ZIP)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzacerisano.asmenet.it/index.php?action=index&p=337))
+  - 2025: Rendiconto della gestione, corredato da tutti gli allegati previsti dalla normativa vigente · Bilancio consuntivo — 3 files (PDF, ZIP)
+  - 2024: Rendiconto della gestione, corredato da tutti gli allegati previsti dalla normativa vigente · Bilancio consuntivo — 3 files (PDF, ZIP)
+  - 2023: Rendiconto della gestione, corredato da tutti gli allegati previsti dalla normativa vigente · Bilancio consuntivo — 3 files (PDF, ZIP)
+- **A03** Dati sui pagamenti ([section](http://trasparenzacerisano.asmenet.it/index.php?action=index&p=368))
+  - 2024 (whole year): Dati sui propri pagamenti in relazione alla tipologia di spesa sostenuta, all'ambito temporale di riferimento e ai beneficiari. Anno 2024 (sino al 25.10.2024) — 1 files (CSV)
+  - 2023 (whole year): Dati sui propri pagamenti in relazione alla tipologia di spesa sostenuta, all'ambito temporale di riferimento e ai beneficiari. Anno 2023 — 1 files (CSV)
+  - 2022 (whole year): Dati sui propri pagamenti in relazione alla tipologia di spesa sostenuta, all'ambito temporale di riferimento e ai beneficiari. Anno 2022 — 1 files (CSV)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzacerisano.asmenet.it/index.php?action=index&p=345))
+  - 2024-Q3: TEMPESTIVITA' TRIMESTRALE PAGAMENTI, I,II E III TRIMESTRE 2024 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2023-Q4: TEMPESTIVITA' TRIMESTRALE PAGAMENTI I,II,III E IV TRIMESTRE 2023 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2023 (whole year): INDICATORE TEMPESTIVITA' ANNUALE PAGAMENTI 2023 · Indicatore annuale di tempestività dei pagamenti — 1 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzacerisano.asmenet.it/index.php?action=index&p=312))
+  - 2023: Personale con rapporto di lavoro non a tempo indeterminato Costo complessivo del personale con rapporto di lavoro non a tempo indeterminato · Piano Integrato delle Attività e Organizzazione 2023 - 2025 — 5 files (PDF)
+  - 2015: RICOGNIZIONE DELLE ECCEDENZE DI PERSONALEADEMPIMENTO ANNUALE AI SENSI DELL'ART. 33 D.LGS. N. 165/2001 E S.M.I. - ANNO 2015 · RETTIFICA ALLEGATO DELIBERA G.C. N. 15/2009 ED ATTI CONSEGUENTI · COSTITUZIONE UFFICIO PROCEDIMENTI DISCIPLINARI — 3 files (PDF)
+  - 2014: PROGRAMMAZIONE TRIENNALE DEL FABBISOGNO DEL PERSONALE ANNI 2014/2016 - PIANO ANNUALE ASSUNZIONI 2014 · RICOGNIZIONE DELLE ECCEDENZE DI PERSONALE - ADEMPIMENTO ANNUALE AI SENSI DELL'ART. 33 D.LGS. N. 165/2001 E S.M.I. - ANNO 2014 · APPROVAZIONE DOTAZIONE ORGANICA DEL PERSONALE AI SENSI DELL'ART. 259 DEL TUEL — 3 files (PDF)
+- **A07** Tassi di assenza del personale ([section](http://trasparenzacerisano.asmenet.it/index.php?action=index&p=314))
+  - 2026-Q1: Percentuali di assenza e presenza del personale dipendente. — 1 files (PDF)
+  - 2025-Q4: Percentuali di assenza e presenza del personale dipendente. — 1 files (PDF)
+  - 2025-Q3: Percentuali di assenza e presenza del personale dipendente. — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzacerisano.asmenet.it/index.php?action=index&p=339))
+  - 2015: Adeguamento proventi dai beni patrimmoniali — 1 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzacerisano.asmenet.it/index.php?action=index&p=295))
+  - current: PRATICHE EDILIZIE SUE CERISANO GENNAIO _OTTOBRE 2022 · SITO WEB GEOPORTALE COMUNALE — 2 files (PDF)
+- **A11** Informazioni ambientali ([section](http://trasparenzacerisano.asmenet.it/index.php?action=index&p=296))
+  - current: IINFORMAZIONI AMBIENTALI DESCRIZIONE • Informazioni ambientali • Stato dell'ambiente • Fattori inquinanti • Misure incidenti sull'ambiente e relative analisi di impatto • Misure a protezione dell'ambiente e relative analisi • Relazioni sull'attuazione della legislazione • Stato della salute e della sicurezza umana • Relazione sullo stato dell'ambiente del Ministero dell'Ambiente e della tutela del territorio Art. 40, comma 2, del D.Lgs. 33/2013 Si attesta che il Comune non detiene ulteriori dati, documenti o procedimenti specifici relativi a questa sezione, fatte salve le informazioni di carattere generale pubblicate dai competenti organi statali, regionali o territoriali. Il link alle pagine delle Amministrazioni e associazioni ambientali che hanno competenza in materia ambientale, ove è possibile reperire informazioni ambientali di carattere generale, è stato regolarmente pubblicato · Aggiornamento delle particelle percorse dal fuoco ai sensi della Legge n. 353 del 21/11/2000 e ss.mm.ii. Determina dell'Area Tecnica/Vigilanza N. 298/125 del 23/05/2024 · Li nk alle pagine delle Amministrazioni associazioni ambientali che hanno competenza in materia ambientale ove è possibile reperire informazioni ambientali di carattere generale: MINISTERO DELL'AMBIENTE CON INFORMAZIONI GENERALI E RELAZIONI: https://www.minambiente.it/pagina/informazioni-ambientali MINISTERO DELL’AMBIENTE – ROMA - Relazione sull'attuazione della legislazione ambientale https://www.minambiente.it/pagina/relazioni-sullattuazione-della-legislazione ISPRA – ISTITUTO SUPERIORE PER LA PROTEZIONE E LA RICERCA AMBIENTALE - ROMA http://www.isprambiente.gov.it/it ARPACAL – AGENZIA REGIONALE PER LA PROTEZIONE DELL’AMBIENTE http://www.arpacal.it/index.php/temi-ambientali/tematiche — 13 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzacerisano.asmenet.it/index.php?action=index&p=389))
+  - 2026: PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE 2026 – 2028 — 2 files (PDF)
+  - 2025: Piano Integrato delle Attività e Organizzazione 2025 - 2027 — 4 files (PDF)
+  - 2024: Piano Integrato delle Attività e Organizzazione 2024 - 2026 — 7 files (PDF)
+
 ### Cerzeto (078039)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://cerzeto.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -6385,6 +6704,51 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://cerzeto.tr
   - 2026: APPROVAZIONE PIAO 2026/2028 COMUNE DI CERZETO — 6 files (P7M, PDF, DOCX)
   - 2025: AGGIORNAMENTO E INTEGRAZIONE- SEZIONE 3.3 "PIANO TRIENNALE DEI FABBISOGNI DL PERSONALE" PIANO INTEGRATO DL ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025-2027 - TIROCINI DL INCLUSIONE SOCIALE (TIS) · APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025-2027. — 8 files (PDF)
 
+### Cetraro (078040)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://trasparenzacetraro.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](https://trasparenzacetraro.asmenet.it/index.php?action=index&p=337))
+  - 2025: APPROVAZIONE BILANCIO DI PREVISIONE PER IL TRIENNIO 2025/2027 ED I REATIVI ALLEGATI. · Bilancio preventivo · RISORSE PREVISTE NELL'AMBITO DEL FONDO DI SOLIDARIETA' COMUNALE (FSC) PER IL POTENZIAMENTO DEGLI ASILI NIDO. · Bilancio preventivo — 11 files (PDF)
+  - 2023: Bilancio di previsione 2023/2025 con relativi allegati · Bilancio preventivo — 2 files (PDF)
+  - 2022: APPROVAZIONE BILANCIO DI PREVISIONE PER IL TRIENNIO 2022-2024 E RELATIVI ALLEGATI. · Bilancio preventivo — 5 files (PDF, ZIP)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://trasparenzacetraro.asmenet.it/index.php?action=index&p=337))
+  - 2024: APPROVAZIONE RENDICONTO DI GESTIONE ESERCIZIO FINANZIARIO 2024 AI SENSI DELL'ART. 227 DEL D.LGS. N. 267/2000. · Bilancio consuntivo — 1 files (PDF)
+  - 2023: rendiconto 2023 con relativi allegati · Bilancio consuntivo — 1 files (ZIP)
+  - 2022: rendiconto 2022 con relativi allegati · Bilancio consuntivo — 1 files (ZIP)
+- **A03** Dati sui pagamenti ([section](https://trasparenzacetraro.asmenet.it/index.php?action=index&p=430))
+  - 2024 (whole year): pagamenti per tipologia anno 2024 ( alla data del 12/12/2024) — 1 files (PDF)
+  - 2023 (whole year): pagamenti per tipologia anno 2023 — 1 files (PDF)
+  - 2016 (whole year): anno 2016 — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://trasparenzacetraro.asmenet.it/index.php?action=index&p=401))
+  - 2025 (whole year): SECONDO SEMESTRE 2025. · ATTESTAZIONE INDICATORE TEMPESTIVITA' DEI PAGAMENTI RELATIVI AD ACQUISTI DI BENI, SERVIZI E FORNITURE ANNO 2025. — 2 files (PDF)
+  - 2024 (whole year): STOCK DEL DEBITO ANNO 2024- AGGIORNATO · STOCK DEL DEBITO ANNO 2024 · - — 3 files (PDF)
+  - 2022 (whole year): ATTESTAZIONE INDICATORE TEMPESTIVITA' DEI PAGAMENTI RELATIVI AD ACQUISTI DI BENI, SERVIZI E FORNITURE ANNO 2022. · INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI (D.LGS. 33/2013 ART. 33) - ANNUALITA' 2022 — 2 files (PDF)
+  - without a period in the title: Attestazione tempestività dei pagamenti.
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://trasparenzacetraro.asmenet.it/index.php?action=index&p=334))
+  - 2024: 1 publications (titles withheld: they name people)
+  - 2 publications without a period in the title (titles withheld: they name people)
+  - formats: PDF
+- **A06** Dotazione organica e costo del personale ([section](https://trasparenzacetraro.asmenet.it/index.php?action=index&p=312))
+  - 2025: APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025/2027, AI SENSI DELL'ART. 6 D.L. N. 80/2021. — 6 files (PDF)
+  - 2024: APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024/2026, AI SENSI DELL'ART. 6 D.L. N. 80/2021. — 2 files (PDF)
+  - 2023: APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2023/2025 IN FORMA ORDINARIA, AI SENSI DELL’ART. 6 D.L. 9/06/2021, N.80, CONV. DALLA L. 06.08.2021, N. 113 DEL D.P.R. 24 GIUGNO 2022, N. 81 E DEL DM. 30 GIUGNO 2022, N. 132. — 5 files (PDF)
+  - without a period in the title: Dotazione Organica
+- **A07** Tassi di assenza del personale ([section](https://trasparenzacetraro.asmenet.it/index.php?action=index&p=314))
+  - 2021-Q4: Tasi di assenza e maggiore presenza del personale distinto per Area (Art. 21, comma 1, legge n. 69/2009 e circolare n. 3 del 17/07/2009 Dip. Funzione Pubblica) — 1 files (PDF)
+  - 2009 (whole year): TASSI DI ASSENZA E MAGGIORE PRESENZA DEL PERSONALE DISTINTO PER AREA (Art. 21, comma 1, Legge n° 69/2009 e circolare n° 3 del 17/07/2009 Dip. Funzione Pubblica) — 28 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://trasparenzacetraro.asmenet.it/index.php?action=index&p=339))
+  - 2023: AGGIORNAMENTO INVENTARIO ANNO 2023 AI SENSI DELL'ART. 230 COMMA 7 DEL D.LGS. N. 267/2000 E SS.MM.II. — 1 files (PDF)
+  - 2022: AGGIORNAMENTO INVENTARIO ANNO 2022 AI SENSI DELL'ART. 230 COMMA 7 DEL D.LGS. N. 267/2000 E SS.MM.II. — 1 files (PDF)
+  - 2021: AGGIORNAMENTO INVENTARIO ANNO 2021 AI SENSI DELL'ART. 230 COMMA 7 DEL D.LGS. N. 267/2000 E SS.MM.II. — 1 files (PDF)
+  - without a period in the title: Patrimonio · Elenco beni immobili di proprietà dell'ente
+- **A10** Pianificazione e governo del territorio ([section](https://trasparenzacetraro.asmenet.it/index.php?action=index&p=295))
+  - current: PIANO PER L’EDILIZIA ECONOMICA E POPOLARE (P.E.E.P.) E PER GLI INSEDIMENTI PRODUTTIVI (P.I.P.) – ASSENZA DI AREE E FABBRICATI DISPONIBILI PER LA CESSIONE IN PROPRIETÀ O DIRITTO DI SUPERFICIE. · ELENCO DEI PROVVEDIMENTI ADOTTATI ANNO 2022 - ART. 23 D.LVO 14 MARZO 2013 N. 23 · PIANI PER L'EDILIZIA ECONOMICA E POPOLARE (P.E.E.P.) E PER GLI INSEDIAMENTI PRODUTTIVI (P.I.P.) - ASSENZA DI AREE E FABBRICATI DISPONIBILI PER LA CESSIONE IN PROPRIETA' O DIRITTO DI SUPERFICIE. — 22 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://trasparenzacetraro.asmenet.it/index.php?action=index&p=460))
+  - 2025: APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025/2027, AI SENSI DELL'ART. 6 D.L. N. 80/2021. — 6 files (PDF)
+  - 2024: APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024/2026, AI SENSI DELL'ART. 6 D.L. N. 80/2021. — 2 files (PDF)
+  - 2023: APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2023/2025 IN FORMA ORDINARIA, AI SENSI DELL’ART. 6 D.L. 9/06/2021, N.80, CONV. DALLA L. 06.08.2021, N. 113 DEL D.P.R. 24 GIUGNO 2022, N. 81 E DEL DM. 30 GIUGNO 2022, N. 132. — 5 files (PDF)
+
 ### Civita (078041)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.civita.cs.it/Menu?IDVoceMenu=268246)
@@ -6401,6 +6765,105 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.civita.cs.
   - 2094: SCHEMA PIAO — 1 files (PDF)
   - 2026: PIAO 2026-2028 — 1 files (PDF)
   - 2025: Delibera di GC_001 · PIAO 2025-2027 · _PIAO 2025-2027__001 — 2 files (PDF)
+
+### Dipignano (078049)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzadipignano.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzadipignano.asmenet.it/index.php?action=index&p=337))
+  - 2026: DELIBERA DUP 2026 2028 index.php · Bilancio preventivo · DELIBERA index.php · Bilancio preventivo — 4 files (PDF, ZIP)
+  - 2025: delibera index.php · Bilancio preventivo · allegati — 2 files (ZIP, PDF)
+  - 2024: index.php · file testo delibera index.php · Bilancio preventivo — 6 files (PDF, ZIP)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzadipignano.asmenet.it/index.php?action=index&p=337))
+  - 2024: FILE DELIBERA index.php · Bilancio consuntivo — 1 files (ZIP)
+  - 2023: FILE DELIBERA index.php · Bilancio consuntivo — 1 files (ZIP)
+  - 2022: FILE DELIBERA index.php · Bilancio consuntivo — 0 files
+- **A03** Dati sui pagamenti ([section](http://trasparenzadipignano.asmenet.it/index.php?action=index&p=442))
+  - 2023 (whole year): INDICATORE TEMPESTIVITA' DEI PAGAMENTI ANNUALE 2023 · INDICATORE TEMPESTIVITA' DEI PAGAMENTI 4o TRIMESTRE 2023 · INDICATORE TEMPESTIVITA' DEI PAGAMENTI 3o TRIMESTRE 2023 — 5 files (PDF)
+  - without a period in the title: file index.php
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzadipignano.asmenet.it/index.php?action=index&p=345))
+  - 2024-Q1: file index.php — 3 files (PDF)
+  - 2023 (whole year): INDICATORE TEMPESTIVITA' DEI PAGAMENTI ANNUALE 2023 · INDICATORE TEMPESTIVITA' DEI PAGAMENTI 4o TRIMESTRE 2023 · INDICATORE TEMPESTIVITA' DEI PAGAMENTI 3o TRIMESTRE 2023 — 5 files (PDF)
+  - 2021 (whole year): index.php — 2 files (PDF)
+  - without a period in the title: index.php · index.php
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzadipignano.asmenet.it/index.php?action=index&p=369))
+  - 2023: 1 publications (titles withheld: they name people)
+  - 4 publications without a period in the title (titles withheld: they name people)
+  - formats: PDF
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzadipignano.asmenet.it/index.php?action=index&p=695))
+  - 2022: index.php — 4 files (PDF)
+  - without a period in the title: File index.php
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzadipignano.asmenet.it/index.php?action=index&p=339))
+  - 2013: Approvato con delibera n.8 del 14.01.2013 — 1 files (PDF)
+  - without a period in the title: IMMOBILI DI PROPRIETA' COMUNALE - INFORMAZIONI IDENTIFICATIVE DEGLI IMMOBILI DETENUTI O POSSEDUT
+- **A11** Informazioni ambientali ([section](http://trasparenzadipignano.asmenet.it/index.php?action=index&p=296))
+  - current: FILE index.php · Li nk alle pagine delle Amministrazioni associazioni ambientali che hanno competenza in materia ambientale ove è possibile reperire informazioni ambientali di carattere generale: MINISTERO DELL'AMBIENTE CON INFORMAZIONI GENERALI E RELAZIONI: https://www.minambiente.it/pagina/informazioni-ambientali MINISTERO DELL’AMBIENTE – ROMA - Relazione sull'attuazione della legislazione ambientale https://www.minambiente.it/pagina/relazioni-sullattuazione-della-legislazione ISPRA – ISTITUTO SUPERIORE PER LA PROTEZIONE E LA RICERCA AMBIENTALE - ROMA http://www.isprambiente.gov.it/it ARPACAL – AGENZIA REGIONALE PER LA PROTEZIONE DELL’AMBIENTE http://www.arpacal.it/index.php/temi-ambientali/tematiche · PIANO FINANZIARIO E TARIFFARIO DEL SERVIZIO DI GESTIONE DEI RIFIUTI URBANI ANNO 2020 — 6 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzadipignano.asmenet.it/index.php?action=index&p=394))
+  - 2025: file PIAO 2025 2027 — 1 files (ZIP)
+
+### Domanico (078050)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzadomanico.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzadomanico.asmenet.it/index.php?action=index&p=337))
+  - 2024: DUP 2024-2026 · BILANCIO DI PREVISIONE 2024-2026 E ALLEGATI — 4 files (PDF, ZIP)
+  - 2023: BILANCIO DI PREVISIONE 2023-2025 E ALLEGATI — 2 files (PDF, ZIP)
+  - 2022: BILANCIO DI PREVISIONE 2022/2024 E ALLEGATI — 2 files (PDF, ZIP)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzadomanico.asmenet.it/index.php?action=index&p=337))
+  - 2023: RENDICONTO DELLA GESTIONE 2023 E ALLEGATI — 2 files (PDF, ZIP)
+  - 2022: RENDICONTO DELLA GESTIONE 2022 — 2 files (PDF, ZIP)
+  - 2021: RENDICONTO DELLA GESTIONE ANNO 2021 — 2 files (PDF, ZIP)
+- **A03** Dati sui pagamenti ([section](http://trasparenzadomanico.asmenet.it/index.php?action=index&p=381))
+  - 2024 (whole year): Pagamenti in relazione alla tipologia di spesa sostenuta — 1 files (XLSX)
+  - 2021 (whole year): Pagamenti 2021 — 1 files (XLSX)
+  - without a period in the title: Pagamenti
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzadomanico.asmenet.it/index.php?action=index&p=345))
+  - 2024 (whole year): DETTAGLIO INDICATORI TRIMESTRALI 2024 · INDICATORE ANNO 2024 · Indicatore annuale di tempestività dei pagamenti — 2 files (DOCX, DOC)
+  - 2023-Q4: INDICATORE QUARTO TRIMESTRE 2023 · Indicatore trimestrale di tempestività dei pagamenti — 2 files (PDF, DOC)
+  - 2023-Q3: INDICATORE TERZO TRIMESTRE 2023 · Indicatore trimestrale di tempestività dei pagamenti — 2 files (PDF, DOC)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzadomanico.asmenet.it/index.php?action=index&p=334))
+  - 4 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzadomanico.asmenet.it/index.php?action=index&p=312))
+  - 2022: PIAO 2022 — 11 files (PDF, DOCX, DOC)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzadomanico.asmenet.it/index.php?action=index&p=339))
+  - without a period in the title: Modello elenco ex art. 048_co3_lett-c_CAM
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzadomanico.asmenet.it/index.php?action=index&p=360))
+  - 2022: PIAO 2022 — 5 files (PDF, DOC, DOCX)
+
+### Fagnano Castello (078051)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://servizionline.asmecal.it/)
+
+
+### Figline Vegliaturo (078053)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzafiglinevegliaturo.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzafiglinevegliaturo.asmenet.it/index.php?action=index&p=337))
+  - 2025: APPROVAZIONE DELLO SCHEMA DI BILANCIO DI PREVISIONE FINANZIARIO 2025 – 2027 (ART. 11 D.LGS. N. 118/2011) · Bilancio preventivo — 5 files (PDF)
+  - 2024: APPROVAZIONE DELLO SCHEMA DI BILANCIO DI PREVISIONE FINANZIARIO 2024 – 2026 (ART. 11 D.LGS. N. 118/2011) · Bilancio preventivo — 10 files (PDF)
+  - 2022: APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2022-2024 (ART. 151, D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 118/2011) · Bilancio preventivo — 3 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzafiglinevegliaturo.asmenet.it/index.php?action=index&p=337))
+  - 2024: APPROVAZIONE DEL RENDICONTO DELLA GESTIONE PER L’ESERCIZIO 2024 ai sensi dell’art. 227, D.Lgs. n. 267/2000 · Bilancio consuntivo — 5 files (PDF)
+  - 2023: APPROVAZIONE DEL RENDICONTO DELLA GESTIONE PER L’ESERCIZIO 2023 ai sensi dell’art. 227, D.Lgs. n. 267/2000 · Bilancio consuntivo — 7 files (PDF)
+  - 2022: APPROVAZIONE DEL RENDICONTO DELLA GESTIONE PER L’ESERCIZIO 2022 ai sensi dell’art. 227, D.Lgs. n. 267/2000 · Bilancio consuntivo — 3 files (PDF)
+- **A03** Dati sui pagamenti ([section](http://trasparenzafiglinevegliaturo.asmenet.it/index.php?action=index&p=381))
+  - 2021 (whole year): Dati sui propri pagamenti in relazione alla tipologia di spesa sostenuta, all'ambito temporale di riferimento e ai beneficiari - anno 2021 — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzafiglinevegliaturo.asmenet.it/index.php?action=index&p=345))
+  - 2024-Q4: INDICATORE TEMPESTIVITA’ DEI PAGAMENTI - PERIODO IV° TRIMESTRE 2024 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2024-Q3: INDICATORE TEMPESTIVITA’ DEI PAGAMENTI PERIODO III° TRIMESTRE 2024 · INDICATORE TEMPESTIVITA’ DEI PAGAMENTI PERIODO III TRIMESTRE 2024 · Indicatore trimestrale di tempestività dei pagamenti — 2 files (PDF)
+  - 2024-Q2: INDICATORE TEMPESTIVITA’ DEI PAGAMENTI PERIODO II TRIMESTRE 2024. · INDICATORE TEMPESTIVITA’ DEI PAGAMENTI - PERIODO II° TRIMESTRE 2024 · Indicatore trimestrale di tempestività dei pagamenti — 2 files (PDF)
+  - without a period in the title: tempo_medio_dei_pagamenti · tempi_medi_di_pagamento_globale
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzafiglinevegliaturo.asmenet.it/index.php?action=index&p=312))
+  - 2022: Delibera approvazione e PIAO 2022-2024 — 2 files (PDF)
+- **A07** Tassi di assenza del personale ([section](http://trasparenzafiglinevegliaturo.asmenet.it/index.php?action=index&p=314))
+  - 2014 (whole year): Scheda_assenze_2014-02 · Scheda_assenze_2014-01 — 2 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzafiglinevegliaturo.asmenet.it/index.php?action=index&p=339))
+  - 2025: PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI PERIODO 2025/2027 (art. 58, D.L. 25 giugno 2008, n. 112) — 2 files (PDF)
+  - 2024: STATO PATRIMONIALE 2024 - ALLEGATO AL RENDICONTO 2024 · PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI PERIODO 2024/2026 (art. 58, D.L. 25 giugno 2008, n. 112) — 3 files (PDF)
+  - 2023: Stato patrimoniale 2023 - allegato al Rendiconto 2023 — 1 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzafiglinevegliaturo.asmenet.it/index.php?action=index&p=295))
+  - current: Avviso di adozione del Piano Strutturale Associato (P.S.A.) e del Regolamento Edilizio Urbanistico (R.E.U.) per i Comuni associati di Mangone (Capofila), Cellara e Figline Vegliaturo (CS) RAPPORTO AMBIENTALE - RELAZIONE · Avviso di adozione del Piano Strutturale Associato (P.S.A.) e del Regolamento Edilizio Urbanistico (R.E.U.) per i Comuni associati di Mangone (Capofila), Cellara e Figline Vegliaturo (CS) QUADRO AMBIENTALE GEOLOGICO – TABELLE · Piano Strutturale Associato (P.S.A.) e del Regolamento Edilizio Urbanistico (R.E.U.) RAPPORTO AZIENDALE E RELAZIONE — 32 files (PDF)
 
 ### Firmo (078054)
 
@@ -6440,6 +6903,45 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://firmo.tras
   - 2025: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025-2027 - MODIFICA ED AGGIORNAMENTO SEZIONE 3 ORGANIZZAZIONE E CAPITALE UMANO SOTTOSEZIONE PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE. ADOZIONE — 1 files (PDF)
   - 2023: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO)2023-2025 · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2023 – 2025 — 2 files (PDF)
   - 2022: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2022-2024 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 -DELIBERA GIUNTA COMUNALE N. 93 DEL 21.12.2022. — 3 files (PDF)
+
+### Fiumefreddo Bruzio (078055)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzafiumefreddobruzio.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=337))
+  - 2025: Approvazione del Documento Unico di Programmazione 2025 – 2027 e relativi strumenti di programmazione in esso contenuti · Approvazione del Documento Unico di Programmazione 2025 - 2027 + ALLEGATO · Approvazione del bilancio di previsione finanziario 2025-2027 (art. 151, d.lgs. N. 267/2000 e art. 10, d.lgs. N. 118/2011) — 39 files (PDF)
+  - 2024: Approvazione del Documento Unico di Programmazione 2024 - 2026 · Approvazione del bilancio di previsione finanziario 2024-2026 ( art. 151, d.lgs. N. 267/2000 e art. 10, d.lgs. N. 118/2011 ) · Bilancio preventivo · Approvazione dello Schema di Bilancio di Previsione 2024/2026 · Bilancio preventivo — 36 files (PDF)
+  - 2023: Oggetto: Approvazione del Documento Unico di Programmazione 2023 - 2025 · Approvazione del Documento Unico di Programmazione 2023 - 2025 · Approvazione dello Schema di Bilancio di Previsione 2023/2025 · Bilancio preventivo — 27 files (PDF, ZIP)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=337))
+  - 2023: Rideterminazione giacenze vincolate alla data di approvazione del Rendiconto della gestione 2023 ai fini della contabilizzazione dell'utilizzo degli incassi vincolati da parte del tesoriere (punto 10.6 allegato n. 4/2 al D.Lgs. 118/2011). · Approvazione dello schema di rendiconto della gestione e approvazione del conto del bilancio, stato patrimoniale per l'esercizio finanziario 2023 · Bilancio consuntivo — 22 files (PDF)
+  - 2022: Approvazione dello schema di rendiconto della gestione e approvazione del conto del bilancio, stato patrimoniale per l'esercizio finanziario 2022 · Bilancio consuntivo · Approvazione dello schema di rendiconto della gestione e approvazione conto del bilancio, stato patrimoniale per l’esercizio finanziario 2022 E dei suoi allegati · Bilancio consuntivo — 35 files (PDF)
+  - 2021: Approvazione dello schema di rendiconto della gestione e approvazione del conto del bilancio, stato patrimoniale pe l'esercizio finanziario 2021 · Bilancio consuntivo — 11 files (PDF)
+- **A03** Dati sui pagamenti ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=368))
+  - 2023 (whole year): Elenco Fatture Non Pagate Fin. — 1 files (PDF)
+  - without a period in the title: Elenco Fatture Non Pagate Fin.
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=345))
+  - 2025 (whole year): APPROVAZIONE DEL PIANO ANNUALE DEI FLUSSI DI CASSA PER L’ESERCIZIO 2025. + ALLEGATO — 2 files (PDF)
+  - 2025-Q1: Indicatore tempestività dei pagamenti (D.Lgs 33/2013). PERIODO DAL 01/01/2025 AL 31/03/2025 — 1 files (PDF)
+  - 2023-Q4: Indicatore tempestività dei pagamenti (D.Lgs 33/2013). Periodo 01.10.2023/31.12.2023 — 1 files (PDF)
+  - without a period in the title: indicatore tempestività dei pagamenti periodo 01.04.2017/30.06.2017 · indicatore tempestività dei pagamenti periodo 01.10.2016 / 31.12.2016
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=334))
+  - 4 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=312))
+  - 2024: Modifica Fabbisogno del personale 2024/2026 e contestuale modifica del P. I.A.O. 2024/2026. + ALLEGATI · Modifica Fabbisogno del personale 2024/2026 e contestuale modifica del P. I.A.O. 2024/2026 · Adozione del Piano Integrato di Attività e Organizzazione (P.I.A.O.) 2024/2026 - Art. 6, D.L. n. 80/2021 - (ENTI CON MENO DI 50 DIPENDENTI). — 12 files (PDF)
+  - 2023: Seconda Modifica fabbisogno del personale 2023/2025 e contestuale modifica del P. I.A.O. 2023/2025. ALLEGATI: PIANO TRIENNALE DEL FABBISOGNO DEL PERSONALE 2023-2025 PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE 2023 – 2025 (art. 6, cc. 1-4, D.L. 9 giugno 2021, n. 80) · Modifica Fabbisogno del personale 2023/2025 e contestuale modifica del P. I.A.O. 2023/2025; ALLEGATI: Modifica PIAO: Allegato "A" Modifica fabbisogno triennale · Adozione del Piano Integrato di Attività e Organizzazione (P.I.A.O.) 2023/2025 - Art. 6, D.L. n. 80/2021 - (ENTI CON MENO DI 50 DIPENDENTI). — 11 files (PDF)
+  - 2022: Approvazione regolamento progressioni verticali in deroga REGOLAMENTO PER LE PROGRESSIONI DI CARRIERA AI SENSI DELL’ART. 13, COMMI 6 E SEGUENTI DEL C.C.N.L. 16 NOVEMBRE 2022 (DISCIPLINA SPECIALE O IN DEROGA) · CCNL Funzioni locali 16 novembre 2022 - Titolo III Ordinamento professionale - Nuovo sistema di classificazione del personale. Identificazione dei nuovi profili professionali e collocazione degli stessi nelle corrispondenti aree nel rispetto delle relative declaratorie · Approvazione del Piano Integrato di Attività e Organizzazione (P.I.A.O.) 2022-2024. — 8 files (PDF)
+  - without a period in the title: Riduzione dell'orario di lavoro da part-time del 56% a part-time al 50% del dipendente a tempo indeterminato Porco Antonio. Determinazioni. · Procedura comparativa per la copertura di n. 2 posti, dell’Area degli operatori esperti. Progressioni tra le Aree ex art. 52, c. 1-bis, D.Lgs. 30 marzo 2001, n. 165 e art. 13, cc. 6-8, CCNL 16.11.2022. Nomina dei vincitori
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=339))
+  - 2024: Approvazione piano delle alienazioni e valorizzazioni immobiliari per il periodo 2024/2026 (art. 58, D.L. 25 giugno 2008, n. 112). + ALLEGATO — 2 files (PDF)
+  - without a period in the title: Verifica delle quantità e delle qualità delle aree e dei fabbricati da destinare a residenza, alle attività produttive e terziarie.
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=295))
+  - current: APPROVAZIONE DELL'AGGIORNAMENTO ANNUALE DEL "CATASTO DELLE AREE PERCORSE DAL FUOCO" AI SENSI DELL'ART. 10 COMMA 2 LEGGE 21 NOVEMBRE 2000, N. 353 "LEGGE QUADRO IN MATERIA DI INCENDI BOSCHIVI" - ANNUALITÀ 2022 + ALLEGATI · ATTI DI PUBBLICAZIONE NELLA SEZIONE TRASPARENZA PIANIFICAZIONE E GOVERNO DEL TERRITORIO · APPROVAZIONE DELL'AGGIORNAMENTO ANNUALE DEL "CATASTO DELLE AREE PERCORSE DAL FUOCO" AI SENSI DELL'ART. 10 COMMA 2 LEGGE 21 NOVEMBRE 2000, N. 353 "LEGGE QUADRO IN MATERIA DI INCENDI BOSCHIVI" - ANNUALITÀ 2021 — 24 files (PDF)
+- **A11** Informazioni ambientali ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=296))
+  - current: APPROVAZIONE DELL'AGGIORNAMENTO ANNUALE DEL "CATASTO DELLE AREE PERCORSE DAL FUOCO" AI SENSI DELL'ART. 10 COMMA 2 LEGGE 21 NOVEMBRE 2000, N. 353 "LEGGE QUADRO IN MATERIA DI INCENDI BOSCHIVI" - ANNUALITÀ 2022 + ALLEGATI · Individuazione dello schema regolatorio per la regolazione della qualità per il comune di Fiumefreddo Bruzio per il periodo 2022-2025 (art. 3 - tqrif, allegato “a” alla deliberazione arera 15/2022/r/rif) in qualità di ente territorialmente competente · AFFIDAMENTO DEL SERVIZIO DI TRASPORTO, SMALTIMENTO E CERTIFICAZIONE DI AVVENUTO SMALTIMENTO PERCOLATO PRESENTE NEL CORPO DISCARICA – INTERVENTI PER L’ADEGUAMENTO DELLA EX DISCARICA RSU IN LOCALITÀ FERAUTO — 31 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=389))
+  - 2024: Modifica Fabbisogno del personale 2024/2026 e contestuale modifica del P. I.A.O. 2024/2026 + ALLEGATI · Modifica Fabbisogno del personale 2024/2026 e contestuale modifica del P. I.A.O. 2024/2026 · Adozione del Piano Integrato di Attività e Organizzazione (P.I.A.O.) 2024/2026 - Art. 6, D.L. n. 80/2021 - (ENTI CON MENO DI 50 DIPENDENTI). — 13 files (PDF)
+  - 2023: Seconda Modifica fabbisogno del personale 2023/2025 e contestuale modifica del P. I.A.O. 2023/2025. ALLEGATI: PIANO TRIENNALE DEL FABBISOGNO DEL PERSONALE 2023-2025 PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE 2023 – 2025 (art. 6, cc. 1-4, D.L. 9 giugno 2021, n. 80) · Modifica Fabbisogno del personale 2023/2025 e contestuale modifica del P. I.A.O. 2023/2025; ALLEGATI: Modifica PIAO: Allegato "A" Modifica fabbisogno triennale · Adozione del Piano Integrato di Attività e Organizzazione (P.I.A.O.) 2023/2025 - Art. 6, D.L. n. 80/2021 - (ENTI CON MENO DI 50 DIPENDENTI). — 8 files (PDF)
+  - 2022: Approvazione del Piano Integrato di Attività e Organizzazione (P.I.A.O.) 2022-2024. — 2 files (PDF)
 
 ### Francavilla Marittima (078056)
 
@@ -6535,6 +7037,85 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://fuscaldo.t
   - 2026: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026-2028 · SEZIONE 2 PIAO SOTTOSEZIONE RISCHI CORRUTTIVI/TRASPARENZA 2026- 2028 — 30 files (PDF)
   - 2025: APPROVAZIONE SEZIONE 2 PIAO SOTTOSEZIONE RISCHI CORRUTTIVI/TRASPARENZA 2025-2027 · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025-2027 — 30 files (PDF)
   - 2024: RISCHI CORRUTTIVI/TRASPARENZA DEL PIAO TRIENNIO 2024/2026 · PIAO 2024-2026 E ALLEGATI — 0 files; files of 3 publications not loaded (request budget)
+
+### Grimaldi (078059)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzagrimaldi.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzagrimaldi.asmenet.it/index.php?action=index&p=337))
+  - 2024: BILANCIO DI PREVISIONE 2024_2026 · Bilancio preventivo — 1 files (PDF)
+  - 2023: Bilancio di Previsione · Bilancio preventivo — 1 files (PDF)
+  - 2022: BILANCIO DI PREVISIONE PARTE PRIMA - ENTRATE ESERCIZIO: 2022 · Bilancio preventivo · Bilancio di Previsione Parte Seconda Spese Esercizio 2022 · Bilancio preventivo · Bilancio di Previsione Parte Prima - ENTRATE Esercizio 2022 · Bilancio preventivo — 7 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzagrimaldi.asmenet.it/index.php?action=index&p=337))
+  - 2024: RELAZIONE RENDICONTO 2024 — 9 files (PDF)
+  - 2023: RENDICONTO 2023 · Bilancio consuntivo — 2 files (PDF)
+  - 2022: RENDICONTO · Bilancio consuntivo · GESTIONE SPESE, PIU' GESTIONE ENTRATE · Bilancio consuntivo — 2 files (PDF)
+  - without a period in the title: Gestione delle spese · Bilancio consuntivo · Gestione delle entrate · Bilancio consuntivo
+- **A03** Dati sui pagamenti ([section](http://trasparenzagrimaldi.asmenet.it/index.php?action=index&p=405))
+  - 2022 (whole year): Pagamenti 2022 — 1 files (PDF)
+  - 2021 (whole year): Dati sui pagamenti 2021 — 1 files (PDF)
+  - 2020 (whole year): Dati sui pagamenti 2020 — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzagrimaldi.asmenet.it/index.php?action=index&p=345))
+  - 2022-Q3: 3 TRIM 2022 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2022-Q2: 2 TRIM 2022 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2022 (whole year): Indicatore tempestività dei pagamenti 2022 — 1 files (PDF)
+  - without a period in the title: tempi medi di pagamento · Indicatore annuale di tempestività dei pagamenti
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzagrimaldi.asmenet.it/index.php?action=index&p=312))
+  - without a period in the title: Dotazione Organica Vigente al 31/12/2015.
+- **A07** Tassi di assenza del personale ([section](http://trasparenzagrimaldi.asmenet.it/index.php?action=index&p=314))
+  - 2015 (whole year): Assenze Mese di Aprile 2015 · Assenze Mese di Marzo 2015 · Assenze Mese di Febbraio 2015 — 4 files (PDF)
+  - 2014 (whole year): Assenze Mese di Dicembre 2014. · Assenze Mese di Novembre 2014. · Assenze Mese di Ottobre 2014. — 12 files (PDF)
+  - 2013 (whole year): Assenze Mese di Dicembre 2013. · Assenze Mese di Novembre 2013. · Asenze/Presenze Ottobre 2013 — 12 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzagrimaldi.asmenet.it/index.php?action=index&p=339))
+  - 2012: Conto Patrimoniale Passivo 2012. · Conto Patrimoniale Attivo 2012. — 2 files (PDF)
+  - without a period in the title: ATTESTAZIONE AUTOMEZZI COMUNALI · Patrimonio Immobiliare · Patrimonio Immobiliare …
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzagrimaldi.asmenet.it/index.php?action=index&p=295))
+  - current: PIANIFICAZIONE E GOVERNO DEL TERRITORIO · Dichiarazione atti di pianificazione · PIANO STRUTTURALE COMUNALE — 13 files (PDF, DOCX)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzagrimaldi.asmenet.it/index.php?action=index&p=355))
+  - 2023: Sezione P.I.A.O. relativa ad Anticorruzione e trasparenza Piano anno 2023-2025 — 1 files (PDF)
+
+### Guardia Piemontese (078061)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://trasparenzaguardiapiemontese.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](https://trasparenzaguardiapiemontese.asmenet.it/index.php?action=index&p=337))
+  - 2024: bilancio di previsione 2024-2026 — 2 files (PDF, ZIP)
+  - 2023: bilancio di previsione 2023-2025 — 5 files (PDF, ZIP)
+  - 2020: bilancio di previsione 2020-2022 — 3 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://trasparenzaguardiapiemontese.asmenet.it/index.php?action=index&p=337))
+  - 2022: RENDICONTO DELLA DESTINAZIONE DELLA QUOTA DEL 5 PER MILLE DELL’IRPEF A SOSTEGNO DELLE ATTIVITÀ’ SOCIALI SVOLTE DAL COMUNE DI RESIDENZA DEL CONTRIBUENTE ATTRIBUITA NELL’ANNO 2022 E RIFERITA ALL’ANNO FINANZIARIO 2020 E ANNO DI IMPOSTA 2019 - RELAZIONE — 3 files (PDF)
+  - 2014: conto di bilancio anno 2014 — 1 files (PDF)
+  - 2013: conto di bilancio anno 2013 — 1 files (PDF)
+- **A03** Dati sui pagamenti ([section](https://trasparenzaguardiapiemontese.asmenet.it/index.php?action=index&p=376))
+  - 2024 (whole year): Dati sui pagamenti - costi contabilizzati anno 2024 fino al 27.11.2024 — 1 files (PDF)
+  - 2023 (whole year): Dati sui pagamenti - costi contabilizzati anno 2023 · Dati sui pagamenti - anno 2023 — 2 files (PDF)
+  - 2022 (whole year): Dati sui pagamenti - costi contabilizzati anno 2022 · Dati sui pagamenti - anno 2022 — 2 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://trasparenzaguardiapiemontese.asmenet.it/index.php?action=index&p=345))
+  - 2024 (whole year): Pagamenti dell'Amministrazione - Adempimento a quanto disposto dall'art. 6 del D.L. 35/2013 - Anno 2024 — 3 files (PDF)
+  - 2023 (whole year): Pagamenti dell'Amministrazione - Adempimento a quanto disposto dall'art. 6 del D.L. 35/2013 - Anno 2023 — 5 files (PDF)
+  - 2022 (whole year): Indicatore Trimestrale di tempestività dei pagamenti - Pagamenti dell'Amministrazione - Adempimento a quanto disposto dall'art. 6 del D.L. 35/2013 - Anno 2022 — 3 files (PDF)
+  - without a period in the title: Pagamenti dell'Amministrazione - Adempimento a quanto disposto dall'art. 6 del D.L. 35/2013
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://trasparenzaguardiapiemontese.asmenet.it/index.php?action=index&p=334))
+  - 2020: 1 publications (titles withheld: they name people)
+  - 2019: 1 publications (titles withheld: they name people)
+  - 2018: 2 publications (titles withheld: they name people)
+  - 14 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](https://trasparenzaguardiapiemontese.asmenet.it/index.php?action=index&p=312))
+  - 2025: Modifica P.I.A.O. 2025/2027 approvato con delibera di G.C. n° 21 del 04.04.2025 · Approvazione PIAO 2025.2027 Comune di Guardia Pimontese — 6 files (PDF)
+  - 2024: Approvazione PIAO " semplificato - triennio 2024.2026 " — 1 files (PDF)
+  - 2021: Piano Triennale Fabbisogno personale 2021/2023 - Piano annuale delle assunzioni 2021 - approvazione — 1 files (PDF)
+- **A07** Tassi di assenza del personale ([section](https://trasparenzaguardiapiemontese.asmenet.it/index.php?action=index&p=314))
+  - 2020 (whole year): Assenze personale dipendente a tempo indeterminato Settembre 2020 — 1 files (XLS)
+  - 2014 (whole year): Assenze personale Ottobre 2014 · Assenze personale Settembre 2014 · Assenze personale Agosto 2014 — 10 files (XLS, PDF)
+  - 2013 (whole year): Assenze personale Dicembre 2013 · Assenze personale Novembre 2013 · Assenze personale Ottobre 2013 — 12 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://trasparenzaguardiapiemontese.asmenet.it/index.php?action=index&p=339))
+  - without a period in the title: Inventario e Conto del Patrimonio al 31.12.2023 · Inventario e Conto del Patrimonio al 31.12.2022 · Inventario e Conto del Patrimonio al 31.12.2019 …
+- **A10** Pianificazione e governo del territorio ([section](https://trasparenzaguardiapiemontese.asmenet.it/index.php?action=index&p=295))
+  - current: Documentazione relativa a ciascun procedimento di presentazione e approvazione delle proposte di trasformazione urbanistica di iniziativa privata o pubblica in variante allo strumento urbanistico generale comunque denominato vigente nonché delle proposte di trasformazione urbanistica di iniziativa privata o pubblica in attuazione dello strumento urbanistico generale vigente che comportino premialità edificatorie a fronte dell'impegno dei privati alla realizzazione di opere di urbanizzazione extra oneri o della cessione di aree o volumetrie... · Atti di governo del territorio quali, tra gli altri, piani territoriali, piani di coordinamento, piani paesistici, strumenti urbanistici, generali e di attuazione, nonché le loro varianti · Pianificazione e controllo del territorio per le annualità 2017.2018. 2019.2020. 2021 e 2022 — 3 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://trasparenzaguardiapiemontese.asmenet.it/index.php?action=index&p=369))
+  - 2025: Approvazione PIAO 2025.2027 Comune di Guardia Pimontese — 5 files (PDF)
+  - 2024: Approvazione PIAO " semplificato - triennio 2024.2026 " — 1 files (PDF)
+  - 2023: Approvazione PIAO 2023-2025 - sottosezione di Programmazione : "Rischi corruttivi e trasparenza" — 1 files (PDF)
 
 ### Lappano (078065)
 
@@ -6735,6 +7316,33 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://maranoprin
   - 2026: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) PER IL TRIENNIO 2026-2028: APPROVAZIONE DELLA SOTTOSEZIONE 2.3: RISCHI CORRUTTIVI E TRASPARENZA - PIANO TRIENNALE DI PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA 2026-2028 – PNA 2025 · APPROVAZIONE PIANO TRIENNALE DELLA FORMAZIONE 2026/2028 - SEZ. PIAO 2026/2028 ANNO 2026 — 16 files (P7M, PDF)
   - 2025: APPROVAZIONE PIANO TRIENNALE DELLA FORMAZIONE 2025/2027 - SEZ. PIAO 2025/2027 ANNO 2025 · APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) TRIENNIO 2025 – 2027 – ANNO 2025. — 11 files (P7M, PDF)
   - note: first page of 2 read (newest publications)
+
+### Marzi (078078)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzamarzi.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzamarzi.asmenet.it/index.php?action=index&p=337))
+  - 2025: Art. 29 Testo Unico Trasparenza - Bilancio di previsione finanziario 2025-2027 · Art. 29 Testo Unico Trasparenza — 10 files (PDF)
+  - 2024: APPROVAZIONE SCHEMA DEL BILANCIO DI PREVISIONE 2024-2026 · Bilancio preventivo — 6 files (PDF)
+  - without a period in the title: Bilancio preventivo
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzamarzi.asmenet.it/index.php?action=index&p=337))
+  - 2024: Art 29 - Testo Unico Trasparenza · Art 29 Testo Unico Trasparenza - Bilancio consuntivo · Bilancio consuntivo — 8 files (PDF)
+  - 2022: Relazione_rendiconto_2022 — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzamarzi.asmenet.it/index.php?action=index&p=345))
+  - 2021-Q4: Indicatore tempestività pagamenti 4°trimestre 2021 — 1 files (PDF)
+  - 2021-Q3: Indicatore tempestività pagamenti 3°trimestre 2021 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2021-Q2: Indicatore tempestività pagamenti 2°trimestre 2021 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzamarzi.asmenet.it/index.php?action=index&p=312))
+  - 2025: Piano Triennale dei Fabbisogni del Personale 2025 – 2027 – SEZIONE 3.3. PIAO 2025-2027 – Modifiche e integrazioni - — 9 files (PDF)
+  - without a period in the title: Dotazione organica del Comune di Marzi, attraverso la rimodulazione dei posti di diverse categorie professionali, a tempo pieno e part time, come in premessa evidenziato e come risulta dal prospetto allegato, il quale forma parte integrante e sostanziale della presente deliberazione.
+- **A07** Tassi di assenza del personale ([section](http://trasparenzamarzi.asmenet.it/index.php?action=index&p=314))
+  - 2011 (whole year): Categoria B: Segretario Comunale Dott. Farina Giovanni Posizione economica C4: Dott.ssa Diana Maria Posizione economica B3 : Venneri Giovanni Posizione economica A1: Altimari Armanda - Gabriele Antonio - Gabriele Silvio - Oliveti Sonia - Rizzo Stella - Tucci Ovidio - Tucci Pietro Paolo Riepologo tassi di assenza dell'ultimo triennio — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzamarzi.asmenet.it/index.php?action=index&p=339))
+  - 2024: PROPOSTA PIANO DELLE ALIENAZIONI E DELLE VALORIZZAZIONI IMMOBILIARI - ANNO 2024 · PROPOSTA PIANO DELLE ALIENAZIONI E DELLE VALORIZZAZIONI IMMOBILIARI ANNO 2024 · PIANO TRIENNALE 2024-2026 DI RAZIONALIZZAZIONE DELLE DOTAZIONI STRUMENTALI, DELLE AUTOVETTURE DI SERVIZIO E DEI BENI IMMOBILI — 7 files (PDF)
+  - 2015: - Patrimonio dei beni immobili di uso pubblico per destinazione 2) Scuola Materna 3) Ex Sede Municipale 4) Scuola elementare Fi.4 n.321 5) Terreno edificabile ex scuola Elementare 6) Fabbricato via Grona 7) Fabbricato via S.Nicola 8) Fabbricato via Calabrese 9) Fabbricato via Livitello 10) Fabbricato via T.Ortale 11) Fabbricato vico T.Ortale 12) Centro Socio Culturale 13) Scuola Orafa via Serafino Mauro -Patrimonio dei beni immobili di uso pubblico per natura 1) Campo Sportivo 2) Cimitero 3) Mercato coperto 4) Depuratore 5) Acquedotto 6) Giardino pubblico 7) Rete idrica 8) Rete illuminante 9) Strada Carolita 10)Strada Britto 11) Strade Rurali Consultazione dei beni immobili di uso pubblico per natura index.php — 1 files (PDF)
+  - 2000: APPROVAZIONE VERIFICA QUANTITÀ E QUALITÀ AREE E FABBRICATI DA DESTINARE ALLE ATTIVITÀ PRODUTTIVE E TERZIARIE - LEGGE 865/71 DA CEDERE IN PROPRIETÀ OD IN DIRITTO DI SUPERFICIE ART 172 comma 1 lettera b) DECRETO LEGISLATIVO 267/2000 — 1 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzamarzi.asmenet.it/index.php?action=index&p=295))
+  - current: Pianificazione e governo del territorio — 1 files (PDF)
 
 ### Mongrassano (078080)
 
@@ -6961,6 +7569,108 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.roccaimper
 - **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.roccaimperiale.cs.it/Menu?IDDettaglio=265776))
   - without a period in the title: Avviso Contributo per Interventi Efficientamento Energetico e Sviluppo Territoriale Sostenibile · Conferenza dei servizi · Atti relativi alla Conferenza Dei Servizi per il progetto di (181R490/G1) · Avviso Finanziamento per Realizzazione Impianto Videosorveglianza nel Territorio Comunale
 
+### Roggiano Gravina (078104)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzaroggianogravina.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzaroggianogravina.asmenet.it/index.php?action=index&p=337))
+  - 2025: Bilancio di previsione 2025-2027 — 10 files (PDF)
+  - 2024: BILANCIO DI PREVISIONE 2024-2026 — 10 files (PDF)
+  - 2023: APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2023- 2025 (ART. 151, D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 118/2011). — 4 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzaroggianogravina.asmenet.it/index.php?action=index&p=337))
+  - 2024: Bilancio Consuntivo 2024 — 3 files (PDF)
+  - 2023: RENDICONTO DELLA GESTIONE ESERCIZIO 2023 — 3 files (PDF)
+  - 2022: rendiconto della gestione 2022 — 20 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzaroggianogravina.asmenet.it/index.php?action=index&p=345))
+  - 2024-Q4: Stock del debito e tempi medi di pagamento 3° e 4° trimestre 2024 — 1 files (PDF)
+  - 2024-Q2: STOCK DEBITO E INDICATORI DI PAGAMENTO 2° TRIMESTRE 2024 — 1 files (PDF)
+  - 2024 (whole year): Indicatore di tempestività dei pagamenti anno 2024 — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzaroggianogravina.asmenet.it/index.php?action=index&p=334))
+  - 2022: 3 publications (titles withheld: they name people)
+  - 2021: 2 publications (titles withheld: they name people)
+  - 2020: 2 publications (titles withheld: they name people)
+  - 1 publications without a period in the title (titles withheld: they name people)
+  - formats: PDF
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzaroggianogravina.asmenet.it/index.php?action=index&p=312))
+  - 2025: Paio 2025/2027 — 5 files (PDF)
+  - 2024: PIAO 2024/2026 — 3 files (PDF)
+  - 2023: APPROVAZIONE DEL PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE 2023/2024/2025 – RICOGNIZIONE ANNUALE DELLE ECCEDENZE DI PERSONALE E PROGRAMMAZIONE DEL FABBISOGNO ANNUALE. — 3 files (PDF)
+  - without a period in the title: Struttura organizzativa del comune di Roggiano Gravina – Variazione modello organizzativo
+- **A07** Tassi di assenza del personale ([section](http://trasparenzaroggianogravina.asmenet.it/index.php?action=index&p=314))
+  - 2023 (whole year): tassi di assenza anno 2023 — 1 files (PDF)
+  - 2022 (whole year): tassi di assenza anno 2022 — 1 files (PDF)
+  - 2021 (whole year): tassi di assenza anno 2021 — 1 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzaroggianogravina.asmenet.it/index.php?action=index&p=295))
+  - current: Pianificazione e governo del territorio anno 2023 · Pianificazione territoriale — 2 files (PDF)
+- **A11** Informazioni ambientali ([section](http://trasparenzaroggianogravina.asmenet.it/index.php?action=index&p=296))
+  - current: pubblicazione sito web comunale – Amministrazione trasparente – Dlgs 33/2013 – Sez. Informazioni ambientali – fattori Inquinanti. · pubblicazione sito web comunale – Amministrazione trasparente – Dlgs 33/2013 – Relazione sullo stato dell’ambiente del Ministero dell’Ambiente e della tutela del territorio. · pubblicazione sito web comunale – Amministrazione trasparente – Dlgs 33/2013 – Sez. Informazioni ambientali – Monitoraggio e rilevazione qualità dell’aria. — 6 files (PDF)
+
+### Rogliano (078105)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzarogliano.asmenet.it/)
+
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzarogliano.asmenet.it/index.php?action=index&p=295))
+  - current: MODULISTICA VARIA · Piano Strutturale Comunale - Studio Agronomico · Piano Strutturale Comunale - Studio Urbanistico — 39 files (PDF)
+
+### Rose (078106)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://servizionline.asmecal.it/)
+
+
+### Roseto Capo Spulico (078107)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://trasparenzarosetocapospulico.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](https://trasparenzarosetocapospulico.asmenet.it/index.php?action=index&p=337))
+  - 2025: BILANCIO DI PREVISIONE 2025-2027 · Bilancio preventivo — 1 files (PDF)
+  - 2024: BILANCIO PREVENTIVO 2024-2026 SPESE · BILANCIO DI PREVISIONE 2024-2026 ENTRATE · Bilancio preventivo — 2 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://trasparenzarosetocapospulico.asmenet.it/index.php?action=index&p=337))
+  - 2024: COMUNE DI ROSETO CAPO SPULICO - CONTO CONSUNTIBO 2024 · Bilancio consuntivo — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://trasparenzarosetocapospulico.asmenet.it/index.php?action=index&p=345))
+  - without a period in the title: Piano degli indicatori e dei risultati attesi di bilancio.
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://trasparenzarosetocapospulico.asmenet.it/index.php?action=index&p=334))
+  - 2024: 1 publications (titles withheld: they name people)
+  - 1 publications without a period in the title (titles withheld: they name people)
+  - formats: PDF
+- **A08** Beni immobili e gestione del patrimonio ([section](https://trasparenzarosetocapospulico.asmenet.it/index.php?action=index&p=339))
+  - without a period in the title: Elenco dei beni confiscati e destinati dall'ANBSC all'ente locale ai sensi dell'art.48 comma3 lett.C del D.lgs 159/2011 · Patrimonio Immobiliare
+- **A10** Pianificazione e governo del territorio ([section](https://trasparenzarosetocapospulico.asmenet.it/index.php?action=index&p=295))
+  - current: DELIBERA CONSIGLIO COMUNALE 2002-00025 — 1 files (PDF)
+
+### Rota Greca (078109)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzarotagreca.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzarotagreca.asmenet.it/index.php?action=index&p=337))
+  - 2022: APPROVAZIONE BILANCIO DI PREVISIONE 2022/2024 E RELATIVI ALLEGATI; · Relazione RPCT anno 2022 · Bilancio preventivo — 6 files (PDF, XLSX)
+  - 2017: Approvazione Bilancio di previsione 2017/2019 e relativi allegati. — 4 files (PDF)
+  - 2016: Approvazione bilancio di previsione 2016/2018 e relativi allegati. — 4 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzarotagreca.asmenet.it/index.php?action=index&p=337))
+  - 2022: Pubblicazione avviso deposito rendiconto ex art. 227, comma 2, del D.lgs. n. 267/2000 · APPROVAZIONE DELLO SCHEMA DI RENDICONTO DELL'ESERCIZIO FINANZIARIO 2022, AI SENSI DELL’ART. 227 COMMA 2 DEL D.LGS. N. 267/2000 E DELL’ART. 18, COMMA 1 LETT. B), DEL D.LGS. N. 118/2011, E DELLA RELAZIONE ILLUSTRATIVA DELLA GIUNTA AI SENSI DELL’ART. 151 COMMA 6 DEL D.LGS. N. 267/2000. — 19 files (PDF)
+  - 2021: Approvazione rendiconto di gestione anno 2021. — 9 files (PDF)
+  - 2016: Approvazione Rendiconto di Gestione Anno 2016 — 5 files (PDF)
+- **A03** Dati sui pagamenti ([section](http://trasparenzarotagreca.asmenet.it/index.php?action=index&p=371))
+  - 2024 (whole year): Elenco Mandati 2024 . — 1 files (PDF)
+  - 2022-Q3: Elenco pagamenti 3° trim. 2022 — 1 files (PDF)
+  - without a period in the title: DATI SUI PAGAMENTI DAL 1.1.2022 AL 30.6.2022
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzarotagreca.asmenet.it/index.php?action=index&p=345))
+  - 2025-Q2: INDICATORE TEMPESTIVITA' DEI PAGAMENTI 2° TRIMESTRE 2025. — 1 files (PDF)
+  - 2025-Q1: INDICATORE TEMPESTIVITA' DEI PAGAMENTI 1° TRIMESTRE 2025. — 1 files (PDF)
+  - 2024-Q4: INDICATORE TEMPESTIVITA' DEI PAGAMENTI 4° TRIMESTRE 2024 — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzarotagreca.asmenet.it/index.php?action=index&p=334))
+  - 44 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzarotagreca.asmenet.it/index.php?action=index&p=312))
+  - 2024: Piano Integrato Attività ed Organizzazione 2024-2026 · APPROVAZIONE PROGRAMMA TRIENNALE DEL FABBISOGNO DEL PERSONALE 2024/2026 E PIANO ANNUALE DELLE ASSUNZIONI 2024/2026. — 9 files (PDF)
+  - 2023: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2023/2025. ART. 6 DEL DECRETO-LEGGE 9 GIUGNO 2021, N. 80, CONVERTITO IN LEGGE 6 AGOSTO 2021 N. 113. — 2 files (PDF)
+  - 2022: Piano Integrato di Attività e Organizzazione (PIAO) 2022-2024. In allegato la deliberazione di Giunta Comunale n. 103 avente ad oggetto l'approvazione del PIAO 2022-2024 unitamente al Piano della Formazione 2022-2024 ed al Piano Organizzativo del Lavoro Agile 2022-2024 — 5 files (PDF)
+- **A07** Tassi di assenza del personale ([section](http://trasparenzarotagreca.asmenet.it/index.php?action=index&p=314))
+  - 2021 (whole year): T11 GIORNI DI ASSENZA - CONTO ANNUALE 2021 — 1 files (PDF)
+  - 2020 (whole year): T11 GIORNI DI ASSENZA — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzarotagreca.asmenet.it/index.php?action=index&p=339))
+  - 2021: INVENTARIO GENERALE DEI BENI ANNO 2021 — 1 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzarotagreca.asmenet.it/index.php?action=index&p=295))
+  - current: Adozione del Documento Preliminare del Piano Strutturale Comunale, completo di Regolamento Edilizio-Urbanistico e del Rapporto Preliminare Ambientale del Comune di Rota Greca E' possibile scaricare gli elaborati in formato PDF cliccando dai link di seguito: 0 Elenco Elaborati 1 ST_Inquadramento Territoriale 2 SS_Sistema della Pianificazione Vigente e delle Tutele 3 SA_Sistema Ambientale e Storico-Culturale (Paesaggistico) 4 SR_Sistema Infrastrutturale 5 SI_Sistema Insediativo 6 SC_Sistesi Conoscitiva (analisi SWOT) (schede conservazione) 7 SP_Assetto del Territorio 8 Rapporto Ambientale Preliminare — 1 files (PDF)
+
 ### San Benedetto Ullano (078112)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://sanbenedettoullano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -7004,6 +7714,36 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://sanbenedet
   - 2025: APPROVAZIONE PIANO INTEGRATO ATTIVITÀ E ORGANIZZAZIONE (PIAO ) 2025-2027 — 2 files (PDF)
   - 2024: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024/2026. APPROVAZIONE . — 1 files (PDF)
 
+### San Cosmo Albanese (078113)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzasancosmoalbanese.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzasancosmoalbanese.asmenet.it/index.php?action=index&p=337))
+  - 2024: Approvazione Documento Unico di Programmazione semplificato per il triennio 2024-2026 — 2 files (PDF)
+  - 2021: BILANCIO DI PREVISIONE 2021-2023 — 1 files (ZIP)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzasancosmoalbanese.asmenet.it/index.php?action=index&p=337))
+  - 2023: CONSUNTIVO 2023 — 3 files (PDF)
+  - 2021: RENDICONTO 2021 — 1 files (ZIP)
+  - 2020: RENDICONTO 2020 — 1 files (ZIP)
+- **A03** Dati sui pagamenti ([section](http://trasparenzasancosmoalbanese.asmenet.it/index.php?action=index&p=379))
+  - 2024 (whole year): Pagamenti dell'amministrazione — 2 files (PDF)
+  - 2021 (whole year): DATI SUI PAGAMENTI ANNO 2021 — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzasancosmoalbanese.asmenet.it/index.php?action=index&p=345))
+  - 2022-Q3: INDICATORI SUI PAGAMENTI 3 TRIM. 2022 — 1 files (RTF)
+  - 2022-Q2: INDICATORE SUI PAGAMENTI 2 TRIM. 2022 — 1 files (RTF)
+  - 2022-Q1: INDICATORE SUI PAGAMENTI 1 TRIM. 2022 — 1 files (RTF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzasancosmoalbanese.asmenet.it/index.php?action=index&p=334))
+  - 2013: 4 publications (titles withheld: they name people)
+  - 40 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzasancosmoalbanese.asmenet.it/index.php?action=index&p=312))
+  - 2023: Conto annuale anno 2023 — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzasancosmoalbanese.asmenet.it/index.php?action=index&p=339))
+  - without a period in the title: Elenco beni immobile comunali
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzasancosmoalbanese.asmenet.it/index.php?action=index&p=359))
+  - 2026: P.I.A.O 2026-2028 · Piano Integrato di Attività e Organizzazione (PIAO) — 5 files (PDF)
+  - 2023: Approvazione integrato di attività e organizzazione P.I.A.O. 2023-2025 · Piano Integrato di Attività e Organizzazione (PIAO) — 5 files (PDF)
+  - 2022: RELAZIONE ANNUALE DEL RESPONSABILE DELLA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA La presente scheda è compilata dal RPCT delle pubbliche amministrazioni/enti tenuti all'adozione della sezione anticorruzione e trasparenza del PIAO 2022 o del PTPCT 2022, e pubblicata sul sito istituzionale dell'amministrazione. Le società e gli altri enti di diritto privato in controllo pubblico nonché gli enti pubblici economici utilizzano, per quanto compatibile, la presente scheda con riferimento alle misure anticorruzione adottate in base al PNA 2019 (Delibera Anac n. 1064 del 13 novembre 2019) e al documento ANAC Orientamenti per la pianificazione anticorruzione e trasparenza del 2.2.2022. · Relazione del responsabile della prevenzione corruzione e della trasparenza · Piano integrato di attività e organizzazione 2022- 2024 · Piano Integrato di Attività e Organizzazione (PIAO) — 3 files (XLSX, PDF)
+
 ### San Donato di Ninea (078115)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.sandonatodininea.cs.it/Menu?IDVoceMenu=265806)
@@ -7041,6 +7781,42 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.sandonatod
   - 2025: 1 Deliberazione di Giunta Comunale n 60-2025 - Approvazione PIAO 2025-2027_001 · P.I.A.O. 2025-2027 · ALL_ 1- Piao_2025-2027_SANDONATO DI NINEA_001 · P.I.A.O. 2025-2027 · All_ A - Performance - obiettivi_001 · P.I.A.O. 2025-2027 — 20 files (PDF)
   - 2024: P.I.A.O · PIANO TRIENNALE PREVENZIONE CORRUZIONE 2024-2026 · Conferma nomina referenti PIAO 2024-2026 · REFERENTI ANTICORRUZIONE E TRASPARENZA — 2 files (PDF)
   - 2023: Nomina Referenti 2023-2025 sezione 2 - sottosezione 2.3 del PIAO - Anticorruzione e Trasparenza · P.I.A.O. 2023-2025_001 · PIANO TRIENNALE PREVENZIONE CORRUZIONE 2023-2025 · Nomina Referenti 2023-2025 sezione 2 - sottosezione 2.3 del PIAO - Anticorruzione e Trasparenza · REFERENTI ANTICORRUZIONE E TRASPARENZA — 3 files (PDF)
+
+### Sangineto (078117)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzasangineto.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzasangineto.asmenet.it/index.php?action=index&p=337))
+  - 2025: BILANCIO DI PREVISIONE 2025 - 2027 ART. 29 COMMA 1 DLGS N. 33/2013 · BILANCIO DI PREVISIONE 2025 - 2027 ENTRATE E SPESE IN FORMATO TABELLARE DPCM 22/09/2014 — 4 files (PDF, XLSX)
+  - 2024: BILANCIO DI PREVISIONE 2024 - 2026 ART. 29 COMMA 1 DLGS N. 33/2013 · BILANCIO DI PREVISIONE 2024 - 2026 ENTRATE E SPESE IN FORMATO TABELLARE DPCM 22/09/2014 — 3 files (PDF, XLSX)
+  - 2023: BILANCIO DI PREVISIONE 2023 - 2025 ENTRATE E SPESE FORMATO TABELLARE DPCM 22/09/2014 · BILANCIO DI PREVISIONE 2023/2025 ED ALLEGATI — 11 files (XLSX, PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzasangineto.asmenet.it/index.php?action=index&p=337))
+  - 2024: BILANCIO CONSUNTIVO 2024 - INDICATORI ART. 29 COMMA 2 DLGS N. 33/2013 · BILANCIO CONSUNTIVO 2024 ENTRATE E SPESE IN FORMATO TABELLARE DPCM 22/09/2024 · BILANCIO CONSUNTIVO 2024 PUBBLICAZIONE EX ART. 29 COMMA 1 DLGS N. 33/2013 — 5 files (PDF, XLSX)
+  - 2023: RENDICONTO 2023 SPESE ANCHE IN FORMATO TABELLARE · RENDICONTO 2023 ENTRATE ANCHE IN FORMATO TABELLARE — 4 files (PDF, XLSX)
+  - 2022: BILANCIO CONSUNTIVO 2022 - INDICATORI DPCM 22.09.2014 · BILANCIO CONSUNTIVO 2022 - SCHEMI DPCM 22.09.2014 — 3 files (PDF)
+- **A03** Dati sui pagamenti ([section](http://trasparenzasangineto.asmenet.it/index.php?action=index&p=365))
+  - 2026-Q3: UTILIZZO RISORSE PUBBLICHE III TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q2: UTILIZZO RISORSE PUBBLICHE II TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q1: UTILIZZO RISORSE PUBBLICHE I TRIMESTRE 2026 — 1 files (PDF)
+  - without a period in the title: UTILIZZO RISORSE PUBBLICHE ART. 4-BIS DLGS 33/2013 AL 31/03/2024
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzasangineto.asmenet.it/index.php?action=index&p=345))
+  - 2026-Q3: INDICATORE TRIMESTRALE ITP III TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q2: INDICATORE ITP II TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q1: INDICATORE TRIMESTRALE ITP I TRIMESTRE 2026 — 1 files (PDF)
+  - without a period in the title: IL RESPONSABILE DEL SERVIZIO FINANZIARIO COMUNICA CHE IN DATA 03/07/2013 E’ STATO PUBBLICATO L’ELENCO DEI DEBITI DI CUI ALL’ART. 6 COMMA 9 DEL D.L. N 35/2013 E S.M.I NELL’APPOSITA SEZIONE DEL PORTALE ISTITUZIONALE DELL’ENTE. DISPONE CHE LA PRESENTE COMUNICAZIONE SIA PUBBLICATA NELLA SEZIONE AVVISI DELL’ALBO PRETORIO ON-LINE DEL COMUNE DI SANGINETO. SANGINETO 03/07/2013 IL RESPONSABILE DEL SERVIZIO FINANZIARIO DOTT.SSA ROMINA DE LUCA
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzasangineto.asmenet.it/index.php?action=index&p=334))
+  - 2 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzasangineto.asmenet.it/index.php?action=index&p=312))
+  - 2023: CONTO ANNUALE 2023 — 1 files (PDF)
+  - 2022: CONTO ANNUALE 2022 — 1 files (PDF)
+  - without a period in the title: INSERIMENTO CONTRATTO COLLETTIVO NAZIONALE DI LAVORO DEL PERSONALE DIPENDENTE · INSERIMENTO DEL DECRETO DEL PRESIDENTE DELLA REPUBBLICA N. 62 DEL 16/04/2013 INERENTE IL REGOLAMENTO RECANTE CODICE DI COMPORTAMENTO DEI DIPENDENTI PUBBLICI- AD INTEGRAZIONE DELLA PREDETTA SCHE SI PUBBLICA : DPR 16/04/2013 N. 62 ESTRATTO DECRETO LEGISDLATIVO N.33/2001 SANZIONI DISCIPLINARI PREVISTE DAL CCNL PERSONALE NON DIRIGENTI DEL COMPARTO REGIONI ED AUTONOMIE LOCALI CODICE DISCIPLINARE CCNL 11/082008 · si allegano i prospetti del riepilogo spese /costi annui per retribuzioni lorde DI CUI AL CONTO ANNUALE DEL PERSONALE
+- **A11** Informazioni ambientali ([section](http://trasparenzasangineto.asmenet.it/index.php?action=index&p=296))
+  - current: Relazione sullo stato dell'ambiente redatta dal Ministero dell'Ambiente e della tutela del territorio · Stato della salute e della sicurezza umana, compresa la contaminazione della catena alimentare, le condizioni della vita umana, il paesaggio, i siti e gli edifici d'interesse culturale, per quanto influenzabili dallo stato degli elementi dell'ambiente, attraverso tali elementi, da qualsiasi fattore. · Relazioni sull'attuazione della legislazione ambientale — 7 files (ODT)
+
+### San Giorgio Albanese (078118)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://servizionline.asmecal.it/)
+
 
 ### San Lorenzo Bellizzi (078120)
 
@@ -7141,12 +7917,104 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://sanlucido.
   - 2026: APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE 2026-2028. — 12 files (PDF, DOC)
   - 2025: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025 – 2027. — 20 files (PDF, XLSX)
 
+### San Martino di Finita (078124)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzasanmartinodifinita.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzasanmartinodifinita.asmenet.it/index.php?action=index&p=337))
+  - 2025: BILANCIO DI PREVISIONE FINANZIARIA 2025/2027 · BILANCIO DI PREVISIONE FINANZIARIA 2025/2027 · Bilancio preventivo — 6 files (PDF, ZIP)
+  - 2024: BILANCIO DI PREVISIONE 2024-2026 E RELATIVI ALLEGATI · BILANCIO DI PREVISIONE 2024-2026 E RELATIVI ALLEGATI · Bilancio preventivo — 2 files (ZIP)
+  - 2023: BILANCIO DI PREVISIONE 2023-2025 E RELATIVI ALLEGATI — 1 files (ZIP)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzasanmartinodifinita.asmenet.it/index.php?action=index&p=337))
+  - 2024: Approvazione del rendiconto della gestione e approvazione conto del bilancio, stato patrimoniale dell'esercizio finanziario per l’esercizio finanziario 2024 · Bilancio consuntivo — 2 files (PDF, ZIP)
+  - 2023: RENDICONTO DELLA GESTIONE 2023 · RENDICONTO DELLA GESTIONE 2023 · Bilancio consuntivo — 2 files (ZIP)
+  - 2022: RENDICONTO DELLA GESTIONE, CONTO DEL BILANCIO E STATO PATRIMONIALE PER L’ESERCIZIO FINANZIARIO 2022 . · RENDICONTO DELLA GESTIONE, CONTO DEL BILANCIO E STATO PATRIMONIALE PER L’ESERCIZIO FINANZIARIO 2022 . · Bilancio consuntivo — 4 files (PDF, ZIP)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzasanmartinodifinita.asmenet.it/index.php?action=index&p=345))
+  - 2022 (whole year): Fatture di spesa-Tempi medi di pagamento globale periodo 01/01/2022-31/12/2022 · Fatture di spesa-Tempi medi di pagamento globale periodo 01/01/2022-31/12/2022 · Indicatore di tempestività dei pagamenti — 2 files (PDF)
+  - without a period in the title: FATTURE DI SPESA - TEMPI MEDI DI PAGAMENTO GLOBALE 01/10/2023-31/12/2023 · FATTURE DI SPESA - TEMPI MEDI DI PAGAMENTO 01/07/2023-30/09/2023 · FATTURE DI SPESA - TEMPI MEDI DI PAGAMENTO FATTURA - DPCM 22/09/2014 01/04/2023-30/06/2023 …
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzasanmartinodifinita.asmenet.it/index.php?action=index&p=334))
+  - 2019: 2 publications (titles withheld: they name people)
+  - 2018: 2 publications (titles withheld: they name people)
+  - 2017: 3 publications (titles withheld: they name people)
+  - 7 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzasanmartinodifinita.asmenet.it/index.php?action=index&p=312))
+  - 2023: PIANO TRIENNALE FABBISOGNI DI PERSONALE (PTFP) PER IL PERIODO 2023-2025 E DOTAZIONE ORGANICA. — 1 files (PDF)
+  - 2014: Fabbisogno personale triennio 2014-2016 e rideterminazione organica. Atto di organizzazione interna della gestione delle risorse. · CONTRATTO INDIVIDUALE DI LAVORO A TEMPO INDETERMINATO DI DIPENDENTI COMUNALI PART-TIME. INCREMENTO ORE LAVORATIVE — 2 files (PDF)
+  - 2013: Riassegnazione L.S.U./L.P.U. ai vari settori — 1 files (PDF)
+  - without a period in the title: Allegato A) alla deliberazione del Commissario Straordinario n. 19 del 26/02/2013 · Riorganizzazione funzionale delle aree e dei servizi comunali
+- **A07** Tassi di assenza del personale ([section](http://trasparenzasanmartinodifinita.asmenet.it/index.php?action=index&p=314))
+  - 2015 (whole year): ASSENZE PERSONALE DIPENDENTE PERIODO 01/07/2015-31/12/2015 — 1 files (PDF)
+
+### San Nicola Arcella (078125)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzasannicolaarcella.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzasannicolaarcella.asmenet.it/index.php?action=index&p=337))
+  - 2026: BILANCIO DI PREVISIONE 2026-2028 — 11 files (PDF)
+  - 2025: BILANCIO DI PREVISIONE 2025-2027 · Bilancio preventivo — 9 files (PDF)
+  - 2024: BILANCIO DI PREVISIONE 2024-2026 APPROVATO CON DELIBERAZIONE DI CONSIGLIO COMUNALE N. 7 DEL 26 MARZO 2024 · Bilancio preventivo — 15 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzasannicolaarcella.asmenet.it/index.php?action=index&p=337))
+  - 2025: RENDICONTO 2025 · Bilancio consuntivo — 7 files (RTF, PDF)
+  - 2024: RENDICONTO DELLA GESTIONE 2024 APPROVATO CON DELIBERAZIONE DI CONSIGLIO COMUNALE N. 19 DEL 06.06.2025 · Bilancio consuntivo — 7 files (PDF)
+  - 2023: RENDICONTO DELLA GESTIONE 2023 APPROVATO CON DELIBERAZIONE DI CONSIGLIO COMUNALE N. 12 DEL 13.06.2024 · Bilancio consuntivo — 11 files (PDF)
+- **A03** Dati sui pagamenti ([section](http://trasparenzasannicolaarcella.asmenet.it/index.php?action=index&p=594))
+  - 2026 (whole year): Mandati 2026 — 4 files (PDF, XLSX)
+  - 2025 (whole year): MANDATI DI PAGAMENTO ANNO 2025 — 4 files (PDF, XLSX)
+  - 2024 (whole year): Dati sui pagamenti anno 2024 — 3 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzasannicolaarcella.asmenet.it/index.php?action=index&p=345))
+  - 2026 (whole year): Indicatore trimestrale dei pagamenti anno 2026 — 2 files (PDF)
+  - 2025 (whole year): INDICATORE ANNUALE DI TEMPESTIVITA' DEI PAGAMENTI ANNO 2025 · Indicatore annuale di tempestività dei pagamenti · INDICATORE TRIMESTRALE DI TEMPESTIVITA' DEI PAGAMENTI ANNO 2025 · Indicatore trimestrale di tempestività dei pagamenti — 2 files (PDF)
+  - 2024 (whole year): INDICATORE ANNUALE DI TEMPESTIVITA' DEI PAGAMENTI ANNO 2024 · INDICATORI DI TEMPESTIVITA' DEI PAGAMENTI ANNO 2024 · Indicatore trimestrale di tempestività dei pagamenti — 2 files (PDF)
+  - note: only 12 subsections read (1 older left)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzasannicolaarcella.asmenet.it/index.php?action=index&p=334))
+  - 2022: 6 publications (titles withheld: they name people)
+  - 2021: 3 publications (titles withheld: they name people)
+  - 2019: 1 publications (titles withheld: they name people)
+  - 37 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzasannicolaarcella.asmenet.it/index.php?action=index&p=312))
+  - 2026: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE 2026-2028 — 8 files (PDF)
+  - 2025: PIAO 2025 — 7 files (PDF)
+  - 2024: DOTAZIONE ROGANICA ANNO 2024 — 2 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzasannicolaarcella.asmenet.it/index.php?action=index&p=339))
+  - 2024: INVENTARIO BENI IMMOBILI AL 31.12.2024 — 1 files (PDF)
+  - 2023: INVENTARIO AL 31.12.2023 — 1 files (PDF)
+  - 2022: elenco beni confiscati e consegnati al comune — 1 files (DOCX)
+  - without a period in the title: Inventario al 31/12/2022
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzasannicolaarcella.asmenet.it/index.php?action=index&p=295))
+  - current: PROPOSTE DI TRASFORMAZIONE URBANISTICA ANNO 2025 · ATTESTAZIONE ATTI DI GOVERNO DEL TERRITORIO ANNO 2025 · ATTESTAZIONE DI PROPOSTE DI TRASFORMAZIONE URBANISTICA ANNO 2024 — 20 files (PDF, DOCX)
+
+### San Pietro in Amantea (078126)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzasanpietroinamantea.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzasanpietroinamantea.asmenet.it/index.php?action=index&p=337))
+  - 2023: DOCUMENTO UNICO DI PROGRAMMAZIONE 2023/2025 · BILANCIO DI PREVISIONE 2023-2025 — 2 files (PDF)
+  - 2021: BILANCIO DI PREVISIONE 2021/2023 — 1 files (PDF)
+  - 2020: BILANCIO DI PREVISIONE 2020/2022 — 1 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzasanpietroinamantea.asmenet.it/index.php?action=index&p=337))
+  - 2020: CONTO CONSUNTIVO 2020 — 1 files (PDF)
+  - 2018: RENDICONTO ESERCIZIO FINANZIARIO 2018 — 1 files (PDF)
+  - 2017: RENDICONTO ESERCIZIO FINANZIARIO 2017 — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzasanpietroinamantea.asmenet.it/index.php?action=index&p=345))
+  - 2019 (whole year): tempi medi pagamento anno 2019 — 1 files (PDF)
+  - 2018 (whole year): tempi medi pagamento anno 2018 — 1 files (PDF)
+  - 2017 (whole year): tempi medi pagamento anno 2017 — 1 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzasanpietroinamantea.asmenet.it/index.php?action=index&p=295))
+  - current: Legge Regionale n° 19/2002 e ss.mm. e ii - art. 14 e art. 65 comma 2, lett. b);-Raccordi procedimentali con strumenti urbanistici. Indizione e convocazione di Conferenza dei Servizi istruttoria. Progetto “Centro raccolta rifiuti a servizio della raccolta differenziata - Isola ecologica”. Legge 7 agosto 1990, n. 241 – art. 14 Indizione e convocazione della Conferenza dei servizi. Ulteriori n. 3 allegati · Legge Regionale n° 19/2002 e ss.mm. e ii - art. 14 e art. 65 comma 2, lett. b);-Raccordi procedimentali con strumenti urbanistici. Indizione e convocazione di Conferenza dei Servizi istruttoria. Progetto “Centro raccolta rifiuti a servizio della raccolta differenziata - Isola ecologica”. Legge 7 agosto 1990, n. 241 – art. 14 Indizione e convocazione della Conferenza dei servizi. — 13 files (PDF)
+
 ### San Sosti (078128)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://sansosti.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
 
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://sansosti.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24401&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24402))
   - 2025: PIAO SEZIONE ANTICORRUZIONE E TRASPARENZA — 1 files (PDF)
+
+### Sant'Agata di Esaro (078131)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://www.trasparentesantagatadiesaro.asmenet.it/)
+
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.trasparentesantagatadiesaro.asmenet.it/index.php?action=index&p=10294))
+  - 1 publications without a period in the title (titles withheld: they name people)
 
 ### Santa Sofia D'Epiro (078133)
 
@@ -7259,6 +8127,65 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://sanvincenz
 - **A10** Pianificazione e governo del territorio ([section](https://sanvincenzolacosta.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=8459))
   - current: PRATICHE SUE · DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) - PERIODO 2024-2026 - DISCUSSIONE E CONSEGUENTE DELIBERAZIONE (ART.170, COMMA 1, DEL D.L.GS. N. 267/2000) · INTITOLAZIONE PIAZZA AL VENERABILE PADRE BERNARDO MARIA CLAUSI — 3 files (PDF)
 
+### Scala Coeli (078137)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzascalacoeli.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzascalacoeli.asmenet.it/index.php?action=index&p=337))
+  - 2024: APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2024-2026 · Bilancio preventivo · APPROVAZIONE DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) PERIODO 2024-2026 · Bilancio preventivo — 4 files (PDF)
+  - 2023: DOCUMENTO UNICO DI PROGRAMMAZIONE 2023-2025 · Bilancio preventivo · APPROCAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2023-2025 · Bilancio preventivo — 12 files (PDF)
+  - 2022: DUP 2022-2024 · Bilancio preventivo · BILANCIO PREVISIONE 2022-2024 · Bilancio preventivo — 2 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzascalacoeli.asmenet.it/index.php?action=index&p=337))
+  - 2023: RENDICONTO DELLA GESTIONE PER L'ESERCIZIO 2023 - ESAME ED APPROVAZIONE · Bilancio consuntivo — 3 files (PDF)
+  - 2022: RENDICONTO DI GESTIONE ESERCIZIO 2022 · Bilancio consuntivo — 2 files (PDF)
+  - 2021: RENDICONTO DI GESTIONE ESERCIZIO ANNO 2021 · Bilancio consuntivo — 2 files (PDF)
+- **A03** Dati sui pagamenti ([section](http://trasparenzascalacoeli.asmenet.it/index.php?action=index&p=432))
+  - 2021 (whole year): DATI SUI PAGAMENTI — 1 files (CSV)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzascalacoeli.asmenet.it/index.php?action=index&p=345))
+  - 2022-Q1: INDICATORE I TRIMESTRE 2022 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2021-Q4: INDICATORE IV TRIMESTRE 2021 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2021-Q3: INDICATORE III TRIMESTRE 2021 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzascalacoeli.asmenet.it/index.php?action=index&p=334))
+  - 7 publications without a period in the title (titles withheld: they name people)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzascalacoeli.asmenet.it/index.php?action=index&p=301))
+  - 2024: APPROVAZIONE PIANO INTEGRATO ATTIVITA' E ORGANIZZAZIONE (PIAO) 2024/2026 · link alla sotto-sezione Altri contenuti/Anticorruzione · CONFERMA PER IL TRIENNIO 2024/2026 DEL PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E PER LA TRASPARENZA SEZIONE PIAO 2023/2025 · link alla sotto-sezione Altri contenuti/Anticorruzione · APPROVAZIONE PIANO INTEGRATO ATTIVITA' E ORGANIZZAZIONE (PIAO) 2024/2026 · Piano triennale di prevenzione della corruzione e della trasparenza — 11 files (PDF, ZIP)
+  - 2023: APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2023 - 2025 — 1 files (PDF)
+  - note: only 12 subsections read (2 older left); only 12 subsections read (8 older left)
+
+### Serra D'Aiello (078140)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzaserradaiello.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=337))
+  - 2022: SI PUBBLICA BILANCIO DI PREVSIONE ESERCIZIO 2022/2023 · Bilancio preventivo — 1 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=337))
+  - 2022: SI PUBBLICA RENDICONTO DELLA GESTIONE ESERCIZIO 2022 · Bilancio consuntivo — 1 files (PDF)
+- **A03** Dati sui pagamenti ([section](http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=369))
+  - 2023 (whole year): SI PUBBLICANO I DATI RELATIVI AI PAGAMENTI PER L'ANNO 2023 — 1 files (PDF)
+  - 2022 (whole year): SI PUBBLICANO I DATI RELATIVI AI PAGAMENTI PER L'ANNO 2022 — 1 files (PDF)
+  - 2020 (whole year): SI PUBBLICANO I DATI RELATIVI AI PAGAMENTI PER L'ANNO 2020 — 2 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=345))
+  - 2023-Q4: SI PUBBLICA INDICATORE TEMPESTIVITÀ DEI PAGAMENTI IV° TRIMESTRE 2023 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2023-Q3: SI PUBBLICA INDICATORE TEMPESTIVITÀ DEI PAGAMENTI III° TRIMESTRE 2023 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2023-Q2: SI PUBBLICA INDICATORE TEMPESTIVITÀ DEI PAGAMENTI II° TRIMESTRE 2023 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=334))
+  - 2024: 2 publications (titles withheld: they name people)
+  - 2021: 1 publications (titles withheld: they name people)
+  - 1 publications without a period in the title (titles withheld: they name people)
+  - formats: PDF
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=312))
+  - 2024: SI PUBBLICA PIAO (PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE) 2024/2026 — 2 files (PDF)
+  - 2023: SI PUBBLICA PIAO ( PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE ) 2023/2025 — 2 files (PDF)
+  - 2022: Si pubblica Approvazione Piano Integrato di Attività e Organizzazione (P.I.A.O.) 2022/2024 — 2 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=339))
+  - without a period in the title: SI PUBBLICA ESTRATTO CATASTALE DEL PATRIMONIO IMMOBILIARE COMUNALE
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=295))
+  - current: Piano Strutturale Associato (PSA) tra i Comuni di Amantea, Aiello Calabro, Belmonte Calabro, Cleto, San Pietro in Amantea, Serra d?Aiello (CS), art. 27-bis della LUR n. 19/02, completo del Rapporto ambientale e della sintesi non tecnica?. · SI PUBBLICA ATTESTAZIONE NEGATIVA ATTI DI PIANIFICAZIONE E GOVERNO DEL TERRITORIO ANNO 2021 — 2 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=414))
+  - 2024: SI PUBBLICA PIAO (PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE) 2024/2026 — 2 files (PDF)
+  - 2023: SI PUBBLICA PIAO ( PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE ) 2023/2025 — 2 files (PDF)
+  - 2022: SI PUBBLICA PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E PER LA TRASPARENZA 2022/2024 . CONFERMA PER L’ANNO 2023. INSERIMENTO NELLA SEZIONE DEDICATA “ ANTICORRUZIONE E TRASPARENZA “ DEL P.I.A.O. 2023/2025 . · Si pubblica Approvazione Piano Integrato di Attività e Organizzazione (P.I.A.O.) 2022/2024 — 6 files (PDF)
+
 ### Spezzano della Sila (078143)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://spezzanodellasila.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -7308,6 +8235,76 @@ Platform `siscom` · [Amministrazione trasparente](https://amministrazionetraspa
   - 2025: Piano Integrato di Attività e Organizzazione (PIAO) Triennio 2025 - 2027 · Piano triennale per la prevenzione della corruzione e della trasparenza · Piano Integrato di Attività e Organizzazione (PIAO) Triennio 2025-2027 · Adozione del Piano Integrato di Attività e Organizzazione (PIAO) · Piano triennale per la prevenzione della corruzione e della trasparenza — 4 files (PDF)
   - 2023: Piano Integrato di Attività e Organizzazione (PIAO) Triennio 2023-2025 · P.I.A.O · Piano triennale per la prevenzione della corruzione e della trasparenza — 2 files (PDF)
   - without a period in the title: PIAO 20262028_003 · PIAO 20262028_002
+
+### Terravecchia (078147)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://trasparenzaterravecchia.asmenet.it/)
+
+- **A03** Dati sui pagamenti ([section](https://trasparenzaterravecchia.asmenet.it/index.php?action=index&p=410))
+  - 2021-Q1: tempi medi di pagamento 1 trimestre 2021 — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://trasparenzaterravecchia.asmenet.it/index.php?action=index&p=345))
+  - 2021-Q4: IV TRIMESTRE 2021 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2021-Q3: III trimestre 2021 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2021-Q2: II TRIMESTRE 2021 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://trasparenzaterravecchia.asmenet.it/index.php?action=index&p=334))
+  - 2000: 2 publications (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](https://trasparenzaterravecchia.asmenet.it/index.php?action=index&p=312))
+  - 2014: DOTAZIONE ORGANICA COMUNE DI TERRAVECCHIA — 1 files (PDF)
+- **A07** Tassi di assenza del personale ([section](https://trasparenzaterravecchia.asmenet.it/index.php?action=index&p=314))
+  - 2017 (whole year): Tasso di assenza mese di Febbraio 2017 · Tasso di assenza mese di Gennaio 2017 — 2 files (PDF)
+  - 2016 (whole year): TASSI DI ASSENZA MESE DI AGOSTO 2016 — 1 files (PDF)
+  - 2014 (whole year): Tasso di assenza personale mese di febbraio 2014 · TASSI DI ASSENZA GENNAIO 2014 — 2 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](https://trasparenzaterravecchia.asmenet.it/index.php?action=index&p=295))
+  - current: AGGIORNAMENTO CATASTO SOPRASSUOLI GIA' PERCORSI DAL FUOCO - ANNI 2021 e 2022 - LEGGE 353/2000 – ART. 10 - O.P.C.M. N. 3606/2007 · FOTOGRAMMA PRG — 2 files (PDF)
+
+### Torano Castello (078148)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzatoranocastello.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=337))
+  - 2025: Documento Unico di Programmazione (DUP) semplificato di cui all’art. 170, comma 1, D.Lgs. n. 267/2000 - Periodo 2025/2027 e stato di attuazione dei programmi: Approvazione. · Bilancio preventivo · Approvazione schema DUP 2025/2027 e presentazione al Consiglio Comunale · Bilancio preventivo — 4 files (PDF)
+  - 2024: Servizio Economato – Liquidazione spese sostenute dall’Economo Comunale III Trimestre Anno 2024 · Bilancio preventivo · Servizio economato-anticipazione somme all economo III trimestre anno 2024 · Bilancio preventivo · Servizio Economato – Liquidazione spese sostenute dall’Economo Comunale II Trimestre Anno 2024 · Bilancio preventivo — 46 files (PDF)
+  - 2023: Verifica Controllo interno di gestione IV 2023 · Bilancio preventivo · Verifica Controllo interno di gestione III TRIMESTRE 2023 · Bilancio preventivo · Servizio Economato – Anticipazione somme all’Economo Comunale III Trimestre Anno 2023. · Bilancio preventivo — 63 files (PDF)
+  - without a period in the title: Project financing di iniziativa privata ai sensi dell’art. 193 del D.lgs. 36/2023 per la progettazione dell’adeguamento e realizzazione degli impianti elettrici votivi di pubblica illuminazione, video sorveglianza e automazione cancello di ingresso del cimitero comunale di Torano Castello. Dichiarazione di fattibilità e di pubblico interesse - Approvazione progetto di fattibilità tecnica economica. · Bilancio preventivo · Armonizzazione dei sistemi e degli schemi contabili di cui al D.lgs. n. 118/2011. Esercizio dell'opzione di non tenere la contabilità economico-patrimoniale (Comuni sotto i 5.000 abitanti) (Art. 57, c.2-ter, D.L. n. 124/2019) · Bilancio preventivo · Requisiti reddituali di accesso Servizio Civico- Rideterminazioni - Atto di indirizzo · Bilancio preventivo …
+- **A03** Dati sui pagamenti ([section](http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=381))
+  - 2021 (whole year): ELENCO MANDATI DI PAGAMENTO - ANNO 2021 — 2 files (PDF)
+  - 2020 (whole year): ELENCO MANDATI DI PAGAMENTO - ANNO 2020 — 2 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=345))
+  - 2024-Q2: Indicatore Tempestività pagamenti 2° trimestre 2024 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2024-Q1: Indicatore Tempestività pagamenti 1° trimestre 2024 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2023-Q3: Indicatore trimestrale tempestività pagamenti 3° trimestre 2023 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - without a period in the title: Indicatore di tempestività annuale dal 01.01.2023 al 29.12.2023 · Indicatore trimestrale di tempestività dei pagamenti IV trimestre · INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI II TRIMESTRE (D.Lgs. 33 art.33) · Indicatore trimestrale di tempestività dei pagamenti
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=334))
+  - 2000: 4 publications (titles withheld: they name people)
+  - 33 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=312))
+  - 2024: Ricognizione eccedenze del personale Anno 2024 (Art. 33 D.lgs. n. 165/2001) · Approvazione Piano Integrato di Azione e Organizzazione - PIAO - 2024/2026 — 3 files (PDF)
+  - 2023: Conto annuale 2023 · Approvazione del piano integrato di attività e organizzazione (P.I.A.O.) 2023-2025 ai sensi dell'art. 6 del dl n. 80/2021, convertito con modificazioni in legge n. 113- 2021. — 10 files (PDF)
+  - 2022: Aggiornamento del Piano Integrato di Attività e Organizzazione 2022-2024 ai sensi dell'art. 6 del D.L. n. 80/2021, conv. con modificazioni con L. n. 113/2021 · Modifica e Integrazione PTFP 2022/2024 – Anno 2023 – di cui alla Deliberazione di G.C. n. 69/2022 e ss.mm. · Disponibilità a titolo gratuito di supporto e collaborazione al Settore Vigilanza del Sig. Camillo Orrico – Modifica PTFP 2022/2024 Anno 2022.- — 15 files (PDF)
+  - without a period in the title: Atto di indirizzo per l'incremento orario del personale stabilizzato ex LSU/LPU part time con impiego del contributo per l'integrazione oraria di cui al D.D. n. 3183/2022 del Dip. Lavoro e Welfare Settore 1 della Regione Calabria · Iniziativa a favore di ex percettori di mobilità in deroga della Regione Calabria · Rideterminazione Dotazione organica a seguito stabilizzazione di n. 21 unità ex LSU/LPU con contratto a tempo indeterminato part time a 18 ore settimanali dal 01.01.2021-
+- **A07** Tassi di assenza del personale ([section](http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=314))
+  - 2024 (whole year): Tassi di assenze personale comunale dipendente dal 01/10/2024 al 31/10/2024 · Tassi di assenze personale comunale dipendente dal 01/08/2024 al 31/08/2024 · Tassi di assenze personale comunale dipendente dal 01/07/2024 al 31/07/2024 — 7 files (PDF)
+  - 2023 (whole year): Tassi di assenze personale comunale dipendente dal 01/09/2023 al 30/09/2023 · Tassi di assenze personale comunale dipendente dal 01-08-2023 al 31-08-2023 · Tassi di assenze personale comunale dipendente dal 01-07-2023 al 31-07-2023 — 9 files (PDF)
+  - 2022 (whole year): ASSENZE PERSONALE DIPENDENTE MESE DI OTTOBRE · Assenze Personale dipendente dal 01.09.2022 al 30.09.2022 · Assenze Personale comunale dipendente dal 01.08.2022 al 31.08.2022 — 10 files (PDF)
+  - without a period in the title: Tassi di assenze personale comunale dipendente dal 01/02/2024 al 29/02/2024 · Tassi di assenze personale comunale dipendente dal 01/01/2024 al 31/01/2024 · Tassi di assenze personale comunale dipendente dal 01/12/2023 al 31/12/2023 …
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=339))
+  - 2024: LOCAZIONE DEL CORPO C DELLA SEDE MUNICIPALE UBICATA IN VIA MARCONI -LARGO PAOLO BORSELLINO DEL COMUNE DI TORANO CASTELLO DA ADIBIRE A CASERMA DEI CARABINIERI. · BP 2024/2026, art. 172 lett. B) D.lgs. 267/00 "Cessione aree e fabbricati", anno 2024 — 2 files (PDF)
+  - 2023: Accettazione cessione gratuita da parte della Sig.ra Angotti Rosina di un fabbricato su piazza San pietro da destinarsi ad uso pubblico · Acquisizione immobile di proprietà privata ubicato in via Castello , identificato nel N.C.E.U. al Foglio 16 Particella 53 sub 3. · Acquisizione immobile di proprietà privata ubicato in piazza A.Filoseleno, identificato nel N.C.E.U. al Foglio 16 Particella 179 — 8 files (PDF)
+  - 2022: LEGGE 431/98 ART. 11 - FONDO NAZIONALE PER IL SOSTEGNO ALL'ACCESSO ALLE ABITAZIONI IN LOCAZIONE -APPROVAZIONE GRADUATORIA DEFINITIVA AVENTI DIRITTO – ANNO 2022 · LEGGE 431/98 ART. 11 - FONDO NAZIONALE PER IL SOSTEGNO ALL'ACCESSO ALLE ABITAZIONI IN LOCAZIONE -APPROVAZIONE GRADUATORIA PROVVISORIA AVENTI DIRITTO – ANNO 2022 · ELENCO IMMOBILI SUSCETTIBILI DI VALORIZZAZIONE O DISMISSIONE -PIANO 2022/2024 — 14 files (PDF)
+  - without a period in the title: Nuova denominazione dello storico Palazzo baronale della frazione Sartano di proprietà comunale in "Palazzo Cavalcanti - Mayerà" · Intitolazione spazi pubblici e posa targa commemorativa · Presa d’atto per l’assegnazione e la determinazione dei canoni di locazione degli alloggi di edilizia residenziale pubblica. …
+- **A09** Opere pubbliche (programma triennale) ([section](http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=384))
+  - 2024: Variazione del programma Triennale dei Lavori pubblici 2024/2026 elenco annuale 2024 delle Opere pubbliche adottato con deliberazione di Giunta Comunale n. 19 del 09.3.2023 e deliberazioni di Consiglio Comunale n. 18 del 31.5.2023 e n. 44 del 01.12.2023 · Accesso al fondo investimenti stradali nei piccoli comuni di cui all'art.19 del decreto-legge 10 agosto 2023, n. 104 “Fondo investimenti stradali piccoli comuni” Decreto MIT n. 6 del 08/02/2024 - fondo investimenti stradali nei piccoli comuni per gli interventi per la messa in sicurezza di tratti stradali, ponti e viadotti di competenza degli enti locali. Intervento di “ripristino e sistemazione del manto stradale di tratti di viabilità comunale – strade comunali Luccio, Farina e Varanetto” -Atto di indirizzo e approvazione progetto esecutivo -Cup: E35F24000040001 · Adozione programma triennale di acquisti di beni e servizi 2024/2026 ed elenco annuale 2024 — 7 files (PDF)
+  - 2023: Lavori di realizzazione loculi cimiteriali comunali – Approvazione progetto Esecutivo · “Approvazione progetto definitivo-esecutivo. – Lavori di efficientamento energetico e sviluppo territoriale - Art. 1 c. 29 legge n. 160 del 27 dicembre 2019 - DM 30/01/2020 - DM 06/08/2021 – annualità 2023 – PNRR M2C4-2.2 – Finanziato dalla Unione Europea – NextGenerationUE. Manutenzione straordinaria ed efficientamento energetico completamento piano primo locali palazzo Caputo - CUP E34D22005560006”. · Adozione piano triennale dei LL.PP. 2023/2025 e dell'elenco annuale dei Lavori Anno 2023 (Deliberazione di G.C. n. 19 del 09.3.2023) — 4 files (PDF, DOCX)
+  - 2022: PIANO OO.PP. 2022/2024 - ANNO 2022 · Piano OO.PP. 2022/2024 e Programma Biennale forniture di beni e servizi 2022/2023 - Approvazione · Nomina dei referenti per la redazione del programma triennale dei lavori pubblici 2022-2024 e del programma biennale degli acquisti di fornitura beni e servizi 2022-2023 e dei rispettivi elenchi annuali di aggiornamento ai sensi dell'art. 21 del D.lgs 50/20216 e s.m.i. - Decreto MIT n. 14/16.01.2018 G.U. 57/09.03.2018 (in vigore dal 24.3.2018) — 7 files (PDF)
+  - without a period in the title: APPROVAZIONE DOCUMENTO DI INDIRIZZO ALLA PROGETTAZIONE per la REALIZZAZIONE DI UNA MENSA SCOLASTICA NEL COMUNE DI TORANO CASTELLO (CS) Avviso Pubblico U.0104609 del 29.07.2024 - Ministero dell'Istruzione e del Merito - Unità di Missione per il Piano Nazionale di Ripresa e Resilienza- “per la presentazione di proposte per la messa in sicurezza e/o realizzazione di mense scolastiche, da finanziare nell'ambito del PNNR, Missione 4 - Istruzione e Ricerca - Componente 1 - Potenziamento dell'offerta dei servizi di istruzione: dagli asili nido alle università - Investimento 1.2: “Piano di estensione del tempo pieno e mense”, finanziato dall'Unione europea - Next Generation EU” C.U.P.: E35E24000100006 · APPROVAZIONE PROGETTO DI FATTIBILITÀ TECNICO ED ECONOMICA LAVORI DI ADEGUAMENTO FUNZIONALE DEL CORPO C DELLA SEDE MUNICIPALE UBICATA IN VIA MARCONI - LARGO PAOLO BORSELLINO DEL COMUNE DI TORANO CASTELLO DA ADIBIRE A CASERMA DEI CARABINIERI · Interventi di REALIZZAZIONE DI UNA SCUOLA MATERNA E PRIMARIA ALLA LOCALITA' SCALO DEL COMUNE DI TORANO CASTELLO (CS) - Approvazione in linea tecnica del progetto di fattibilità tecnica ed economica …
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=295))
+  - current: Aggiornamento annuale delle aree percorse dal fuoco "Catasto Incendi" ai sensi dell'art. 10 comma 2 Legge 21 Novembre 2000, N.353 "LEGGE QUADRO IN MATERIA DI INCENDI BOSCHIVI" ADOZIONE ANNUALITA' 2024 · AGGIORNAMENTO ANNUALE DELLE AREE PERCORSE DAL FUOCO "CATASTO INCENDI” AI SENSI DELL'ART. 10 COMMA 2 LEGGE 21 NOVEMBRE 2000, N. 353 "LEGGE QUADRO IN MATERIA DI INCENDI BOSCHIVI" e s.m.i. - ADOZIONE ANNUALITÀ 2023 · Catasto incendi "Catasto soprassuoli percorsi dal fuoco - Aggiornamento 2022" aggiornato al 11.4.2022 - Legge 353 del 21 novembre 2000 e ss.mm.ii. - Legge Quadro in materia di incendi boschivi — 15 files (PDF)
+- **A11** Informazioni ambientali ([section](http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=296))
+  - current: Programma sperimentale mangiaplastica promosso dal Ministero della Transizione Ecologica - Adesione al progetto · Adesione ARRICAL · Tassa sui rifiuti (T.A.R.I.): approvazione Piano Finanziario e tariffe per l’anno 2022 — 6 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzatoranocastello.asmenet.it/index.php?action=index&p=301))
+  - 2024: Approvazione Piano Integrato di Azione e Organizzazione - PIAO - 2024/2026 — 2 files (PDF)
+  - 2023: Approvazione del piano integrato di attività e organizzazione (P.I.A.O.) 2023-2025 ai sensi dell'art. 6 del dl n. 80/2021, convertito con modificazioni in legge n. 113- 2021. — 9 files (PDF)
+  - 2022: Aggiornamento del Piano Integrato di Attività e Organizzazione 2022-2024 ai sensi dell'art. 6 del D.L. n. 80/2021, conv. con modificazioni con L. n. 113/2021 · APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) TRIENNIO 2022 – 2023 – 2024 – Assegnazione PEG 2022 definitivo . — 7 files (PDF)
 
 ### Trebisacce (078150)
 
@@ -7359,6 +8356,36 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://zumpano.tr
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://zumpano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24001&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24002))
   - 2026: APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2026-2028 — 9 files (P7M, PDF)
 
+### Amato (079004)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzaamato.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzaamato.asmenet.it/index.php?action=index&p=337))
+  - 2024: BILANCIO DI PREVISIONE FINANZIARIO 2024 - 2026 (ART. 151, D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 1 · Bilancio preventivo — 3 files (PDF)
+  - 2023: APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2023-2025 (ART. 151 DEL D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 118/2011). · Bilancio preventivo · DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) – PERIODO 2023-2025 - DISCUSSIONE E CONSEGUENTE DELIBERAZIONE (ART. 170, COMMA 1, DEL D.LGS. N. 267/2000) · Bilancio preventivo — 12 files (PDF, XLS)
+  - 2022: APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2022-2024 (ART. 151 DEL D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 118/2011) · Bilancio preventivo · DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) – PERIODO 2022/2024 DISCUSSIONE E CONSEGUENTE DELIBERAZIONE (ART. 170, COMMA 1, DEL D.LGS. N. 267/2000). · Bilancio preventivo — 12 files (PDF, XLS)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzaamato.asmenet.it/index.php?action=index&p=337))
+  - 2023: rendiconto della gestione per l’esercizio 2023 ai sensi dell’art. 227, d. Lgs. n. 267/2000. · Bilancio consuntivo — 2 files (PDF)
+  - 2022: Approvazione del rendiconto della gestione per l’esercizio 2022 ai sensi dell’art. 227, d.Lgs. n. 267/2000. · Bilancio consuntivo — 11 files (PDF, XLS)
+  - 2021: Conto Consuntivo 2021 · Bilancio consuntivo — 11 files (PDF)
+- **A03** Dati sui pagamenti ([section](http://trasparenzaamato.asmenet.it/index.php?action=index&p=377))
+  - 2023 (whole year): PAGAMENTI ESEGUITI NEL 2023 — 1 files (PDF)
+  - 2021-Q4: Dati sui pagamenti in relazione alla spesa sostenuta, all'ambito temporale di riferimento e ai beneficiari 4 'trim.2021 — 1 files (XLSX)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzaamato.asmenet.it/index.php?action=index&p=345))
+  - 2024-Q2: IiNDICATORE TEMPESTIVITA DEI PAGAMENTI 1° E 2° TRIM 2024 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2023 (whole year): Indicatore trimestrale e annuale pagamenti 2023 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2022 (whole year): Indicatore trimestrale e annuale Tempestività dei pagamenti 2022 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzaamato.asmenet.it/index.php?action=index&p=312))
+  - 2024: Adozione del Piano Integrato di Attività e Organizzazione (PIAO) Art. 6 DL 80/2024. 2024-2026 — 2 files (PDF)
+  - 2023: Adozione del Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021 - 2023 – 2025. — 2 files (PDF)
+  - 2022: Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021 - 2022 – 2024. Atto di ricognizione. — 2 files (PDF)
+- **A07** Tassi di assenza del personale ([section](http://trasparenzaamato.asmenet.it/index.php?action=index&p=314))
+  - 2017 (whole year): COMUNE AMATO GEN FEB MAR 2017 — 1 files (XLS)
+  - 2016-Q2: ASSENZE MAGGIO -GIUGNO 2016 — 1 files (XLS)
+  - 2016 (whole year): ASSENZE OTTOBRE NOVEMBRE DICEMBRE 2016 · ASSENZE LUGLIO AGOSTO SETTEMBRE 2016 · tassi di Assenze e presenze Luglio Agosto Settembre 2016 — 3 files (XLS)
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzaamato.asmenet.it/index.php?action=index&p=295))
+  - current: Delibera di Consiglio Comunale n. 01 del 06.04.2023 - Approvazione del PSC e RET — 1 files (PDF)
+
 ### Badolato (079008)
 
 Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionline.hspromilaprod.hypersicapp.net/cmsbadolato/portale/trasparenza/trasparenzaamministrativa.aspx)
@@ -7401,6 +8428,29 @@ Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionli
   - 2025: PIAO 2025 - 2027 · Approvazione Piano Integrato di Attività e Organizzazione (PIAO) 2025 - 2027 — 6 files (?)
   - 2024: PIAO 2024 - 2026 · Piano Triennale Anticorruzione 2024-2026 - Sottosezione n. 2 del PIAO — 2 files (?); files of 1 publications not loaded (request budget)
 
+### Belcastro (079009)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://trasparenzabelcastro.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=337))
+  - 2022: APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2022/2024 (ART.151 DEL dlgs.vo n. 267/2000 e art.10 dlgs.vo n. 118/2011 · Bilancio preventivo · APPROVAZIONE SCHEMA BILANCIO PREVISIONE ESERCIZIO 2022/2024 · Bilancio preventivo — 4 files (PDF)
+  - 2021: APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2021/2023 (ART.151 DEL DLGS.VO 267/2000 E ART. 10 DEL DLGS.VO 118/2011) · Bilancio preventivo — 3 files (PDF)
+  - without a period in the title: Consulta il bilancio del Comune di Belcastro attraverso i Bilanci Armonizzati di OpenBDAP
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=337))
+  - 2023: APPROVAZIONE DELLA RELAZIONE SULLA GESTIONE (ART. 151, COMMA 6 E ART. 231, COMMA 1, D.LGS. N. 267/2000 E ART. 11, COMMA. 6, D.LGS. N. 118/2011) E DELLO SCHEMA DI RENDICONTO DELL'ESERCIZIO 2023. · Bilancio consuntivo — 3 files (DOCX, PDF)
+  - 2021: APPROVAZIONE DEL RENDICONTO DELLA GESTIONE DELL'ESERCIZIO FINANZIARIO2021 AI SENSI DELL'ART. 227 COMMA 2 D.LGS.VO N. 267/2000 E DELL'AT. 18 COMMA 1 LETTERA B) DEL D.LGS.VO N. 118/2011 · Bilancio consuntivo · APPROVAZIONE SCHEMA CONTO BILANCIO ANNO 2021 E RELATIVA RELAZIONE ILLUSTRATIVA A RENDICONTO · Bilancio consuntivo — 5 files (PDF)
+  - 2020: APPROVAZIONE DEL RENDICONTO DI GESTIONE DELL'ESERCIZIO FINANZIARIO 2020 AI SENSI DELL'ART.227 COMMA 2 DEL DLGS.VO 267/2000 E DELL'ART. 18 COMMA 1 LETT. B) DEL DLGS.VO 118/2011. · Bilancio consuntivo — 3 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=334))
+  - 17 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=312))
+  - 2022: CONTO ANNUALE 2022 — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=339))
+  - without a period in the title: Open data immobili PA
+- **A10** Pianificazione e governo del territorio ([section](https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=295))
+  - current: PIANO SPIAGGIA — 0 files
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://trasparenzabelcastro.asmenet.it/index.php?action=index&p=364))
+  - 2023: Piano Integrato di Attività e Organizzazione (PIAO) 2023/2025 · Adozione del Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021 - 2023 - 2025 — 3 files (PDF)
+
 ### Carlopoli (079020)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://carlopoli.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -7432,6 +8482,41 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://carlopoli.
   - 2024: SOTTOSEZIONE RISCHI CORRUTTIVI E TRASPARENZA - PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE 2024-2026 (ART. 6, CC. 1-4, D.L. 9 GIUGNO 2021, N. 80) · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE 2024 2026 (ART. 6, CC. 1-4, D.L. 9 GIUGNO 2021, N. 80) SOTTOSEZIONE RISCHI CORRUTTIVI E TRASPARENZA · ADOZIONE DEL PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) - ART. 6, D.L. N. 80/2021 2024/2026 (ENTI CON MENO DI 50 DIPENDENTI). — 32 files (PDF)
   - 2023: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE - PIAO SEMPLIFICATO - 2023/2025 — 5 files (PDF)
 
+### Cicala (079030)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://trasparenzacicala.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](https://trasparenzacicala.asmenet.it/index.php?action=index&p=337))
+  - 2025: APPROVAZIONE DELLO SCHEMA DI BILANCIO DI PREVISIONE FINANZIARIO 2025-2027 (ART. 11 D.LGS. N. 118/2011). · Bilancio preventivo — 7 files (PDF)
+  - 2024: APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2024-2026 (ART. 151 DEL D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 118/2011). · Bilancio preventivo — 7 files (PDF)
+  - 2023: Bilancio di previsione 2023-2025 · Bilancio preventivo — 7 files (PDF)
+  - without a period in the title: APPROVAZIONE DEL PIANO DI RIEQUILIBRIO FINANZIARIO PLURIENNALE (ART. 243-BIS, D.LGS. N. 267/2000). · Bilancio preventivo · Approvazione DUP 25-27 · Bilancio preventivo
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://trasparenzacicala.asmenet.it/index.php?action=index&p=337))
+  - 2023: APPROVAZIONE DEL RENDICONTO DELLA GESTIONE PER L’ESERCIZIO 2023 (ART. 227 DEL D.LGS. N. 267/2000). · Bilancio consuntivo — 6 files (PDF)
+  - 2022: Rendiconto 2022 · Bilancio consuntivo — 2 files (PDF)
+  - 2021: Rendiconto 2021 · Bilancio consuntivo — 7 files (PDF)
+- **A03** Dati sui pagamenti ([section](https://trasparenzacicala.asmenet.it/index.php?action=index&p=412))
+  - 2024 (whole year): Pagamenti 2024 — 2 files (PDF)
+  - 2023 (whole year): Elenco fatture PAGATE 2023 — 1 files (PDF)
+  - 2020 (whole year): Elenco pagamenti commerciali - anno 2020 — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://trasparenzacicala.asmenet.it/index.php?action=index&p=345))
+  - 2024-Q1: Tempi medi di pagamento 2024-Trim1-2 · Indicatore trimestrale di tempestività dei pagamenti — 2 files (PDF)
+  - 2023 (whole year): Tempi medi di pagamento 2023-Annuale · Indicatore annuale di tempestività dei pagamenti — 1 files (PDF)
+  - 2023-Q1: Tempi medi di pagamento 2023-Trim1-4 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://trasparenzacicala.asmenet.it/index.php?action=index&p=334))
+  - 1 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](https://trasparenzacicala.asmenet.it/index.php?action=index&p=312))
+  - 2022: Dotazione Organica - 2022 — 1 files (PDF)
+  - 2021: Dotazione Organica 2021 — 1 files (PDF)
+- **A07** Tassi di assenza del personale ([section](https://trasparenzacicala.asmenet.it/index.php?action=index&p=314))
+  - 2016 (whole year): Tassi di assenza del personale — 5 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://trasparenzacicala.asmenet.it/index.php?action=index&p=339))
+  - 2024: Piano Ricognizione e valorizzazione allegato al DUP 2024-2026 — 1 files (PDF)
+  - 2021: Piano Ricognizione e valorizzazione 2021 — 1 files (PDF)
+  - 2016: Piano Immobiliare — 2 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](https://trasparenzacicala.asmenet.it/index.php?action=index&p=295))
+  - current: Attestazione Negativa — 1 files (PDF)
+
 ### Conflenti (079033)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://conflenti.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -7450,6 +8535,45 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://conflenti.
   - 2025: CONTO ANNUALE DEL PERSONALE ANNO 2025 — 1 files (PDF)
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://conflenti.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=13201&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=13202))
   - 2026: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2026-2028 — 2 files (PDF)
+
+### Cortale (079034)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzafiumefreddobruzio.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=337))
+  - 2025: Approvazione del Documento Unico di Programmazione 2025 – 2027 e relativi strumenti di programmazione in esso contenuti · Approvazione del Documento Unico di Programmazione 2025 - 2027 + ALLEGATO — 4 files (PDF)
+  - 2024: Approvazione del Documento Unico di Programmazione 2024 - 2026 — 4 files (PDF)
+  - 2023: Oggetto: Approvazione del Documento Unico di Programmazione 2023 - 2025 · Approvazione del Documento Unico di Programmazione 2023 - 2025 — 7 files (PDF, ZIP)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=337))
+  - 2023: Rideterminazione giacenze vincolate alla data di approvazione del Rendiconto della gestione 2023 ai fini della contabilizzazione dell'utilizzo degli incassi vincolati da parte del tesoriere (punto 10.6 allegato n. 4/2 al D.Lgs. 118/2011). · Approvazione dello schema di rendiconto della gestione e approvazione del conto del bilancio, stato patrimoniale per l'esercizio finanziario 2023 · Bilancio consuntivo — 22 files (PDF)
+  - 2022: Approvazione dello schema di rendiconto della gestione e approvazione del conto del bilancio, stato patrimoniale per l'esercizio finanziario 2022 · Bilancio consuntivo · Approvazione dello schema di rendiconto della gestione e approvazione conto del bilancio, stato patrimoniale per l’esercizio finanziario 2022 E dei suoi allegati · Bilancio consuntivo — 35 files (PDF)
+  - 2021: Approvazione dello schema di rendiconto della gestione e approvazione del conto del bilancio, stato patrimoniale pe l'esercizio finanziario 2021 · Bilancio consuntivo — 11 files (PDF)
+- **A03** Dati sui pagamenti ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=368))
+  - 2023 (whole year): Elenco Fatture Non Pagate Fin. — 1 files (PDF)
+  - without a period in the title: Elenco Fatture Non Pagate Fin.
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=345))
+  - 2025 (whole year): APPROVAZIONE DEL PIANO ANNUALE DEI FLUSSI DI CASSA PER L’ESERCIZIO 2025. + ALLEGATO — 2 files (PDF)
+  - 2025-Q1: Indicatore tempestività dei pagamenti (D.Lgs 33/2013). PERIODO DAL 01/01/2025 AL 31/03/2025 — 1 files (PDF)
+  - 2023-Q4: Indicatore tempestività dei pagamenti (D.Lgs 33/2013). Periodo 01.10.2023/31.12.2023 — 1 files (PDF)
+  - without a period in the title: indicatore tempestività dei pagamenti periodo 01.04.2017/30.06.2017 · indicatore tempestività dei pagamenti periodo 01.10.2016 / 31.12.2016
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=334))
+  - 4 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=312))
+  - 2024: Modifica Fabbisogno del personale 2024/2026 e contestuale modifica del P. I.A.O. 2024/2026. + ALLEGATI · Modifica Fabbisogno del personale 2024/2026 e contestuale modifica del P. I.A.O. 2024/2026 · Adozione del Piano Integrato di Attività e Organizzazione (P.I.A.O.) 2024/2026 - Art. 6, D.L. n. 80/2021 - (ENTI CON MENO DI 50 DIPENDENTI). — 12 files (PDF)
+  - 2023: Seconda Modifica fabbisogno del personale 2023/2025 e contestuale modifica del P. I.A.O. 2023/2025. ALLEGATI: PIANO TRIENNALE DEL FABBISOGNO DEL PERSONALE 2023-2025 PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE 2023 – 2025 (art. 6, cc. 1-4, D.L. 9 giugno 2021, n. 80) · Modifica Fabbisogno del personale 2023/2025 e contestuale modifica del P. I.A.O. 2023/2025; ALLEGATI: Modifica PIAO: Allegato "A" Modifica fabbisogno triennale · Adozione del Piano Integrato di Attività e Organizzazione (P.I.A.O.) 2023/2025 - Art. 6, D.L. n. 80/2021 - (ENTI CON MENO DI 50 DIPENDENTI). — 11 files (PDF)
+  - 2022: Approvazione regolamento progressioni verticali in deroga REGOLAMENTO PER LE PROGRESSIONI DI CARRIERA AI SENSI DELL’ART. 13, COMMI 6 E SEGUENTI DEL C.C.N.L. 16 NOVEMBRE 2022 (DISCIPLINA SPECIALE O IN DEROGA) · CCNL Funzioni locali 16 novembre 2022 - Titolo III Ordinamento professionale - Nuovo sistema di classificazione del personale. Identificazione dei nuovi profili professionali e collocazione degli stessi nelle corrispondenti aree nel rispetto delle relative declaratorie · Approvazione del Piano Integrato di Attività e Organizzazione (P.I.A.O.) 2022-2024. — 8 files (PDF)
+  - without a period in the title: Riduzione dell'orario di lavoro da part-time del 56% a part-time al 50% del dipendente a tempo indeterminato Porco Antonio. Determinazioni. · Procedura comparativa per la copertura di n. 2 posti, dell’Area degli operatori esperti. Progressioni tra le Aree ex art. 52, c. 1-bis, D.Lgs. 30 marzo 2001, n. 165 e art. 13, cc. 6-8, CCNL 16.11.2022. Nomina dei vincitori
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=339))
+  - 2024: Approvazione piano delle alienazioni e valorizzazioni immobiliari per il periodo 2024/2026 (art. 58, D.L. 25 giugno 2008, n. 112). + ALLEGATO — 2 files (PDF)
+  - without a period in the title: Verifica delle quantità e delle qualità delle aree e dei fabbricati da destinare a residenza, alle attività produttive e terziarie.
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=295))
+  - current: APPROVAZIONE DELL'AGGIORNAMENTO ANNUALE DEL "CATASTO DELLE AREE PERCORSE DAL FUOCO" AI SENSI DELL'ART. 10 COMMA 2 LEGGE 21 NOVEMBRE 2000, N. 353 "LEGGE QUADRO IN MATERIA DI INCENDI BOSCHIVI" - ANNUALITÀ 2022 + ALLEGATI · ATTI DI PUBBLICAZIONE NELLA SEZIONE TRASPARENZA PIANIFICAZIONE E GOVERNO DEL TERRITORIO · APPROVAZIONE DELL'AGGIORNAMENTO ANNUALE DEL "CATASTO DELLE AREE PERCORSE DAL FUOCO" AI SENSI DELL'ART. 10 COMMA 2 LEGGE 21 NOVEMBRE 2000, N. 353 "LEGGE QUADRO IN MATERIA DI INCENDI BOSCHIVI" - ANNUALITÀ 2021 — 24 files (PDF)
+- **A11** Informazioni ambientali ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=296))
+  - current: APPROVAZIONE DELL'AGGIORNAMENTO ANNUALE DEL "CATASTO DELLE AREE PERCORSE DAL FUOCO" AI SENSI DELL'ART. 10 COMMA 2 LEGGE 21 NOVEMBRE 2000, N. 353 "LEGGE QUADRO IN MATERIA DI INCENDI BOSCHIVI" - ANNUALITÀ 2022 + ALLEGATI · Individuazione dello schema regolatorio per la regolazione della qualità per il comune di Fiumefreddo Bruzio per il periodo 2022-2025 (art. 3 - tqrif, allegato “a” alla deliberazione arera 15/2022/r/rif) in qualità di ente territorialmente competente · AFFIDAMENTO DEL SERVIZIO DI TRASPORTO, SMALTIMENTO E CERTIFICAZIONE DI AVVENUTO SMALTIMENTO PERCOLATO PRESENTE NEL CORPO DISCARICA – INTERVENTI PER L’ADEGUAMENTO DELLA EX DISCARICA RSU IN LOCALITÀ FERAUTO — 31 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzafiumefreddobruzio.asmenet.it/index.php?action=index&p=389))
+  - 2024: Modifica Fabbisogno del personale 2024/2026 e contestuale modifica del P. I.A.O. 2024/2026 + ALLEGATI · Modifica Fabbisogno del personale 2024/2026 e contestuale modifica del P. I.A.O. 2024/2026 · Adozione del Piano Integrato di Attività e Organizzazione (P.I.A.O.) 2024/2026 - Art. 6, D.L. n. 80/2021 - (ENTI CON MENO DI 50 DIPENDENTI). — 13 files (PDF)
+  - 2023: Seconda Modifica fabbisogno del personale 2023/2025 e contestuale modifica del P. I.A.O. 2023/2025. ALLEGATI: PIANO TRIENNALE DEL FABBISOGNO DEL PERSONALE 2023-2025 PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE 2023 – 2025 (art. 6, cc. 1-4, D.L. 9 giugno 2021, n. 80) · Modifica Fabbisogno del personale 2023/2025 e contestuale modifica del P. I.A.O. 2023/2025; ALLEGATI: Modifica PIAO: Allegato "A" Modifica fabbisogno triennale · Adozione del Piano Integrato di Attività e Organizzazione (P.I.A.O.) 2023/2025 - Art. 6, D.L. n. 80/2021 - (ENTI CON MENO DI 50 DIPENDENTI). — 8 files (PDF)
+  - 2022: Approvazione del Piano Integrato di Attività e Organizzazione (P.I.A.O.) 2022-2024. — 2 files (PDF)
 
 ### Decollatura (079043)
 
@@ -7491,6 +8615,116 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://decollatur
   - current: RELAZIONE SULLO STATO DELL'AMBIENTE - MINISTERO DELL'AMBIENTE · STATO DELLA SALUTE E DELLA SICUREZZA UMANA – ART. 40 C. 2 D.LGS. 33/13 E SUCC. MOD. ATTESTAZIONE NEGATIVA SULLA DETENZIONE DI NOTIZIE. PUBBLICAZIONE AI SENSI DELL’ALL. 1) DELIBERA ANAC 264 DEL 20.6.2023, COME MODIFICATO CON DELIBERA 601 DEL 19 DICEMBRE 2023. — 2 files (PDF)
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://decollatura.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=18401&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=18402))
   - 2025: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025 – 2027 - SOTTOSEZIONE RISCHI CORRUTTIVI E TRASPARENZA · ADOZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) - ART. 6, D.L. N. 80/2021– 2025/2027 (ENTI CON MENO DI 50 DIPENDENTI). — 13 files (PDF)
+
+### Falerna (079047)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzafalerna.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzafalerna.asmenet.it/index.php?action=index&p=337))
+  - 2024: Bilancio di Previsione 2024-2026 · Documento Unico di Programmazione - DUP semplificato, per il periodo 2024-2026. Presentazione al Consiglio Comunale — 4 files (PDF)
+  - 2023: Bilancio di Previsione 2023 - 2025 · Nota di Aggiornamento al DUP 2023-2025 — 6 files (PDF)
+  - 2022: Bilancio di Previsione 2022-2024 - Allegati 1 e 4 — 3 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzafalerna.asmenet.it/index.php?action=index&p=337))
+  - 2023: Rendiconto Esercizio 2023 - Allegati 2 e 4 — 2 files (PDF)
+  - 2022: Rendiconto Esercizio 2022 - Allegati 2 e 4 · Rendiconto di Gestione Esercizio Finanziario 2022 — 12 files (PDF)
+  - 2021: ENTI IN CONTABILITA' FINANZIARIA SOGGETTI AL DLGS 118/2011 DATI RENDICONTO ANNO 2021 ALLEGATO 2 e 4 - Prospetto di cui all'articolo 8, comma 1, del Decreto Legge 24 aprile 2014, n. 66 — 3 files (PDF)
+- **A03** Dati sui pagamenti ([section](http://trasparenzafalerna.asmenet.it/index.php?action=index&p=387))
+  - 2024-Q1: Statistica Trimestrale Dati sui Pagamenti I Trimestre 2024 — 1 files (PDF)
+  - 2023-Q4: Statistica Trimestrale Dati sui Pagamenti IV Trimestre 2023 — 1 files (PDF)
+  - 2023-Q3: Statistica Trimestrale Dati sui Pagamenti III Trimestre 2023 — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzafalerna.asmenet.it/index.php?action=index&p=345))
+  - 2024-Q1: Indicatore trimestrale tempestività dei pagamenti - I Trimestre 2024 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2023-Q4: Indicatore trimestrale tempestività dei pagamenti - IV Trimestre 2023 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2023-Q3: Indicatore tempestività dei pagamenti - III Trimestre 2023 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzafalerna.asmenet.it/index.php?action=index&p=312))
+  - 2023: P.I.A.O. 2023_2025 approvato con delibera di GC n. 141 del 12.10.2023 · RICOGNIZIONE ANNUALE DELLE CONDIZIONI DI SOPRANNUMERO E DI ECCEDENZA DEL PERSONALE – ART 33 DLGS 165/2001 e s.m. i. — 2 files (PDF)
+  - 2022: Attribuzione al personale in servizio del nuovo profilo professionale in applicazione del CCNL Funzioni Locali del 16 novembre 2022 con decorrenza 1° aprile 2023 – art. 13, c. 3. · Si pubblica Approvazione Piano di Organizzazione del Lavoro Agile (P.O.L.A.) 2022/2024. · SI PUBBLICA PIANO INTEGRATO DI ATTIVITÀ ED ORGANIZZAZIONE (PIAO) 2022/2023/2024 – ANNUALITÀ 2022 — 8 files (PDF)
+  - 2017: Ricognizione personale comunale assunto e aggiornamento fabbisogno 2017 — 1 files (PDF)
+- **A07** Tassi di assenza del personale ([section](http://trasparenzafalerna.asmenet.it/index.php?action=index&p=314))
+  - 2024-Q1: Tassi di Assenza I Trimestre 2024 — 1 files (PDF)
+  - 2023-Q4: Tassi di Assenza IV Trimestre 2023 — 1 files (PDF)
+  - 2023-Q3: Tassi di Assenza III Trimestre 2023 — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzafalerna.asmenet.it/index.php?action=index&p=339))
+  - 2017: Alienazione dei beni mobili ed immobili del Comune di Falerna - Atto di indirizzo esercizio finanziario 2017 — 1 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzafalerna.asmenet.it/index.php?action=index&p=295))
+  - current: SI PUBBLICA ATTESTAZIONE NEGATIVA ATTI DI PIANIFICAZIONE E GOVERNO DEL TERRITORIO — 1 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzafalerna.asmenet.it/index.php?action=index&p=364))
+  - 2023: Piano della Prevenzione della Corruzione e Trasparenza_PTPCT) 2023.2025 sezione 2 _sottosezione 2.3. _rischi corruttivi e trasparenza _del PIAO 2023.2025 approvato con delibera di G.C. n. 141 del 12.10 2023. Conferma con integrazioni per l’anno 2024. · Piano triennale di prevenzione della corruzione e della trasparenza · Piano Triennale della Prevenzione della Corruzione e della Trasparenza (PTPCT) 2023_2025 Sezione 2_Sottosezione_Rischi corruttivi e trasparenza_del Piano Integrato di Attività e Organizzazione (P.I.A.O.) 2023_2025. Approvato con deliberazione di G. C. n. 54 del 31.03.2023. · Piano triennale di prevenzione della corruzione e della trasparenza · Piano della Prevenzione della Corruzione e Trasparenza_PTPCT) 2023.2025 sezione 2 _sottosezione 2.3. _rischi corruttivi e trasparenza _del PIAO 2023.2025 approvato con delibera di G.C. n. 141 del 12.10 2023. Conferma con integrazioni per l’anno 2024. — 13 files (PDF)
+  - 2022: SI PUBBLICA PIANO INTEGRATO DI ATTIVITÀ ED ORGANIZZAZIONE (PIAO) 2022/2023/2024 – ANNUALITÀ 2022 · Piano triennale di prevenzione della corruzione e della trasparenza — 2 files (PDF)
+  - note: only 12 subsections read (4 older left)
+
+### Gagliato (079055)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzagagliato.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzagagliato.asmenet.it/index.php?action=index&p=337))
+  - 2025: bilancio di previsione 2025-2026-2027 — 3 files (PDF)
+  - 2024: BILANCIO 2024 · Bilancio preventivo — 3 files (PDF)
+  - 2023: APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2023-2025 (ART. 151, D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 118/2011). · Bilancio preventivo — 3 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzagagliato.asmenet.it/index.php?action=index&p=337))
+  - 2023: RENDICONTO 2023 · Bilancio consuntivo — 3 files (PDF)
+  - 2022: APPROVAZIONE DEL RENDICONTO DELLA GESTIONE PER L'ESERCIZIO 2022 AI SENSI DELL'ART. 227, D.LGS. N. 267/2000. · Bilancio consuntivo — 3 files (PDF)
+  - 2021: Modelli DPCM 29 APRILE 2016 · Bilancio consuntivo — 2 files (PDF)
+- **A03** Dati sui pagamenti ([section](http://trasparenzagagliato.asmenet.it/index.php?action=index&p=414))
+  - without a period in the title: Dati sui propri pagamenti in relazione alla tipologia di spesa sostenuta, all'ambito temporale di riferimento e ai beneficiari - aggiornamento trimestrale
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzagagliato.asmenet.it/index.php?action=index&p=345))
+  - 2024-Q3: INDICATORE TEMPESTIVITA' PAGAMENTI III TRIM 2024 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2024-Q2: INDICATORE TEMPESTIVITA' PAGAMENTI II TRIM 2024 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2024-Q1: INDICATORE TEMPESTIVITA' PAGAMENTI I TRIM 2024 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzagagliato.asmenet.it/index.php?action=index&p=334))
+  - 2017: 1 publications (titles withheld: they name people)
+  - 2016: 1 publications (titles withheld: they name people)
+  - 83 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzagagliato.asmenet.it/index.php?action=index&p=312))
+  - 2023: CONTO ANNUALE DEL PERSONALE 2023 — 1 files (PDF)
+  - 2022: conto annuale del personale 2022 — 1 files (PDF)
+  - 2021: conto annuale del personale 2021 — 1 files (PDF)
+  - without a period in the title: Costo personale a tempo indeterminato · Conto annuale del personale e delle spese sostenute · Rideterminazione Pianta Organica
+- **A07** Tassi di assenza del personale ([section](http://trasparenzagagliato.asmenet.it/index.php?action=index&p=314))
+  - 2023 (whole year): tassi assenza 2023 — 1 files (PDF)
+  - 2022 (whole year): tassi di presenza e assenza anno 2022 — 1 files (PDF)
+  - 2015 (whole year): TASSI DI ASSENZA E PRESENZA DEL PERSONALE (ART. 21 Legge 69/2009) — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzagagliato.asmenet.it/index.php?action=index&p=339))
+  - without a period in the title: Elenco beni immobili
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzagagliato.asmenet.it/index.php?action=index&p=295))
+  - current: Delibera di G.C.10 del 07.04.2025 "Avvio della "PROCEDURA SEMPLIFICATA" SECONDO I DETTAMI DELL'ART. 27 TER DELLA LEGGE URBANISTICA DELLA REGIONE CALABRIA N.19 DEL 16 APRILE 2002 E SS.MM.II. AL FINE DI DOTARE IL COMUNE DI GAGLIATO DEL REGOLAMENTO OPERATIVO (RO) QUALE STRUMENTO FLESSIBILE SOSTITUTIVO DELLE PREVIGENTI NORME TECNICHE DI ATTUAZIONE (NTA) DEL VIGENTE PROGRAMMA DI FABBRICAZIONE. NOMINA Responsabile Unico del Procedimento". · Atti di governo del territorio · Atti di governo del territorio quali, tra gli altri, piani territoriali, piani di coordinamento, piani paesistici, strumenti urbanistici, generali e di attuazione, nonché le loro varianti - aggiornamento tempestivo · Alla data del 31.05.2024non ricorre la casistica di cui all'art 39 co. 2 D.Lgs. n. 33/2013 — 1 files (PDF)
+
+### Gimigliano (079058)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzagimigliano.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337))
+  - 2024: APPROVAZIONE DELLA NOTA DI AGGIORNAMENTO AL DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) - PERIODO 2024-2026 (ART. 170, COMMA 1, DEL D.LGS. N. 267/2000 · DELIBERA DI CONSIGLIO COMUNALE N. 14/2024 APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2024 - 2026 (ART. 151, D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 118/2011 — 6 files (PDF)
+  - 2023: DELIBERAZIONE C.C. N. 17 DEL 11/07/2023 BILANCIO PREVISIONE 2023/2025 — 3 files (PDF)
+  - 2021: BILANCIO DI PREVISIONE ANNO 2021 — 2 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=337))
+  - 2023: RENDICONTO DI GESTIONE ANNO 2023 — 4 files (PDF)
+  - 2022: RENDICONTO ANNO 2022 — 4 files (PDF)
+  - 2021: RENDICONTO DI GESTIONE ANNO 2021 — 3 files (PDF)
+- **A03** Dati sui pagamenti ([section](http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=456))
+  - 2023 (whole year): DATI SUI PAGAMENTI ANNO 2023 — 1 files (PDF)
+  - 2022 (whole year): DATI SUI PAGAMENTI ANNO 2022 — 1 files (PDF)
+  - 2021 (whole year): DATI SUI PAGAMENTI ANNO 2021 · ELENCO TABELLARE SPESE COMPLESSIVE ANNO 2021 — 2 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=345))
+  - 2023 (whole year): INDICATORE ANNIALE ANNO 2023 · Indicatore annuale di tempestività dei pagamenti · INDICATORE TRIMESTRALE 2023 · Indicatore trimestrale di tempestività dei pagamenti — 5 files (PDF)
+  - 2022 (whole year): INDICATORE DI PAGAMENTO ANNUALE ANNO 2022 · Indicatore annuale di tempestività dei pagamenti · INDICATORE TRIMESTRALE ANNO 2022 · Indicatore trimestrale di tempestività dei pagamenti — 5 files (PDF)
+  - 2021 (whole year): INDICATORE ANNUALE DI PAGAMENTO ANNO 2021 · Indicatore annuale di tempestività dei pagamenti · INDICATORE TRIMESTRALE ANNO 2021 · Indicatore trimestrale di tempestività dei pagamenti — 5 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=312))
+  - 2024: DELIBERAZIONE DI G.M. N.34 DEL 11/04/2024 E PIAO 2024-2026 — 2 files (PDF)
+  - 2023: Piano Integrato di Attività e Organizzazione 2023-2025 - Approvazione — 2 files (PDF)
+  - 2022: Approvazione del Piano Integrato di Attività e Organizzazione 2022-2024 - ai sensi dell'art. 6 del DL n. 80/2021, convertito con modificazioni in Legge n. 113/2021 — 1 files (PDF)
+- **A07** Tassi di assenza del personale ([section](http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=314))
+  - 2017 (whole year): Rilevazione presenze mese di agosto 2017 · Rilevazione presenze luglio 2017 · Rilevazioni assenze personale mese di aprile 2017 — 5 files (PDF)
+  - 2016 (whole year): RILEVAZIONE ASSENZE MESE DI DICEMBRE 2016 · Mese di Settembre 2016 · Rilevazione tassi di assenza — 7 files (PDF)
+  - 2015 (whole year): TASSO DI ASSENZE MESE DI GENNAIO 2015 — 1 files (XLS)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=339))
+  - without a period in the title: ELENCO IMMOBILI AL 31/12/2023 · Patrimonio Immobiliare elenco beni immobi del Comune
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=295))
+  - current: PIANO STRUTTURALE ASSOCIATO · STRUMENTO URBANISTICO VIGENTE · DECRETO PER L'OCCUPAZIONE D'URGENZA PREORDINATA ALL'ESPROPRIAZIONE (ex art. 22-bis del D.P.R. 8 giugno 2001 n. 327) a favore del COMUNE DI GIMIGLIANO (CZ), dei beni immobili ubicati nel Comune di Gimigliano ed occorrenti alla realizzazione dell'impianto di depurazione e relativi collettori fognari a servizio della località Corbino/Trearie del Comune di Gimigliano. D.G.R. 34/2018 - programma degli interventi nel settore della depurazione - POR CALABRIA FESR/FSE 2014/2020 - CUP J52E23 — 7 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=558))
+  - 2024: DELIBERAZIONE G.M. N. 34 DEL 11/04/2024 E PIAO — 2 files (PDF)
+  - 2023: NOMINA RESPONSABILE Nomina Responsabile della prevenzione della corruzione e della trasparenza 2023/2025 Contenuta all'interno del PIAO 2023/2025 · Piano Integrato di Attività e Organizzazione 2023-2025 - Approvazione — 3 files (PDF)
+  - 2022: Approvazione del Piano Integrato di Attività e Organizzazione 2022-2024 - ai sensi dell'art. 6 del DL n. 80/2021, convertito con modificazioni in Legge n. 113/2021 — 1 files (PDF)
 
 ### Girifalco (079059)
 
@@ -7541,6 +8775,34 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://girifalco.
   - 2025: PIAO 2025-2027 — 1 files (PDF)
   - 2024: PIAO 2024-2026 — 2 files (PDF)
 
+### Gizzeria (079060)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://trasparenzagizzeria.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=337))
+  - 2025: Approvazione del bilancio di previsione finanziario 2025 - 2027 (art. 151, d.lgs. n. 267/2000 e art. 10, d.lgs. n. 118/2011). L’anno · Bilancio preventivo · Approvazione dello schema di bilancio di previsione finanziario 2025-2027 (art. 11 d.lgs. n. 118/2011). · Bilancio preventivo · IMU 2025: approvazione aliquote e detrazioni · Bilancio preventivo — 11 files (PDF)
+  - 2024: Individuazione degli enti e delle società partecipate costituenti il Gruppo Amministrazione Pubblica (G.A.P.) del Comune di Gizzeria e definizione dell’area del bilancio consolidato - esercizio 2024 · Bilancio preventivo · Tari 2024: validazione PEF e approvazione tariffe · Bilancio preventivo · Approvazione del bilancio di previsione finanziario 2024 - 2026 (art. 151, d.lgs. n. 267/2000 e art. 10, d.lgs. n. 118/2011). · Bilancio preventivo — 13 files (PDF)
+  - 2023: Approvazione dello schema di bilancio di previsione finanziario 2023-2025 (ART. 11 D.LGS. N. 118/2011). · Bilancio preventivo — 3 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=337))
+  - 2024: Approvazione dello schema di bilancio consolidato per l’esercizio 2024 - art. 11-bis, d.lgs. n. 118/2011. · Bilancio consuntivo · Approvazione del rendiconto della gestione per l’esercizio 2024 ai sensi dell’art. 227, d.Lgs. n. 267/2000 · Bilancio consuntivo · Approvazione della relazione sulla gestione (art. 151, comma 6 e art. 231, comma 1, d.lgs. n. 267/2000 e art. 11, comma. 6, d.lgs. n. 118/2011), della nota integrativa e dello schema di rendiconto dell’esercizio 2024 · Bilancio consuntivo — 8 files (PDF)
+  - 2023: Approvazione dello schema di bilancio consolidato per l’esercizio 2023 - art. 11-bis, d.lgs. n. 118/2011. · Bilancio consuntivo · Approvazione del rendiconto della gestione per l’esercizio 2023 ai sensi dell’art. 227, d.Lgs. n. 267/2000. · Bilancio consuntivo · APPROVAZIONE DELLA RELAZIONE SULLA GESTIONE (ART. 151, COMMA 6 E ART. 231, COMMA 1, D.LGS. N. 267/2000 E ART. 11, COMMA. 6, D.LGS. N. 118/2011), DELLA NOTA INTEGRATIVA E DELLO SCHEMA DI RENDICONTO DELL’ESERCIZIO 2023 · Bilancio consuntivo — 9 files (PDF)
+  - 2022: Approvazione della relazione sulla gestione (art. 151, comma 6 e art. 231, comma 1, d.lgs. n. 267/2000 e art. 11, comma. 6, d.lgs. n. 118/2011), e dello schema di rendiconto dell’esercizio 2022. · Bilancio consuntivo — 2 files (PDF)
+  - without a period in the title: RICOGNIZIONE DEI RESIDUI ATTIVI E PASSIVI AL 31/12/2023 AI FINI DELL’APPROVAZIONE DEL RENDICONTO DI GESTIONE
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=345))
+  - 2015 (whole year): tempi medi pagamento anno 2015 · Indicatore annuale di tempestività dei pagamenti · indicatori tempestività di pagamento 2015 · Indicatore annuale di tempestività dei pagamenti — 2 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=312))
+  - 2025: Modifica del Piano Triennale Fabbisogni di Personale (PTFP) 2025-2027. Aggiornamento e modifica alla sezione del piano integrato di attività e organizzazione (PIAO),"organizzazione e capitale umano", sottosezione "piano triennale dei fabbisogni di personale ". · Approvazione Piano Triennale Fabbisogni di Personale (PTFP) 2025-2027 Sezione del Piano Integrato di Attività e Organizzazione (PIAO), Sezione 3.3 "organizzazione e capitale umano", sottosezione "piano triennale dei fabbisogni di personale ". — 6 files (PDF)
+  - 2024: ATTO DI INDIRIZZO RECLUTAMENTO DEL PERSONALE - PIANO TRIENNALE DEL FABBISOGNO DEL PERSONALE 2024/2026. · Modifica del Piano Triennale Fabbisogni di Personale (PTFP) 2024-2026 e della dotazione organica - Aggiornamento e modifica alla sezione del piano integrato di attività e organizzazione (PIAO),"organizzazione e capitale umano", sottosezione "piano triennale dei fabbisogni di personale · Approvazione del Piano Triennale Fabbisogni di Personale (PTFP) 2024-2026 e della dotazione organica — 8 files (PDF)
+  - 2023: Adozione del Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021 - 2023 - 2025 (ENTI CON MENO DI 50 DIPENDENTI). · Atto di indirizzo per l’attuazione delle prime misure di applicazione del nuovo ordinamento professionale di cui al CCNL 16.11.2022, in vigore con decorrenza 1° aprile 2023. — 13 files (PDF)
+  - without a period in the title: Assunzione di n. 1 dipendente con contratto di lavoro a tempo indeterminato da procedura selettiva per la stabilizzazione del personale a tempo determinato ex art. 3, comma 5, D.L. 22 aprile 2023, n. 44 convertito con modificazioni dalla L. n. 74 del 21/06/2023 “Disposizioni urgenti per il rafforzamento della capacità amministrativa delle amministrazioni pubbliche” presso l’Amministrazione Comunale di Gizzeria. · Approvazione schema convenzione di programma ex art.11 legge n. 68 del 12 marzo 1999 e s.m.i. per assunzione di lavoratori appartenenti alla categoria protetta · Integrazione permanente orario di lavoro personale part-time in servizio a tempo indeterminato presso il Comune di Gizzeria – presa d’atto deliberazione giunta comunale n. 78 del 01/07/2024 …
+- **A10** Pianificazione e governo del territorio ([section](https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=295))
+  - current: Coordinamento tecnico scientifico relativo alla redazione del Piano Comunale di spiaggia e relativi studi per la valutazione ambientale e di incidenza – informatizzazione cartografica delle modifiche ed integrazioni. Liquidazione di spesa · Approvazione della Variante al PSC ed Adeguamento al QTRP – Tutti gli elaborati sono pubblicati online di cui al link di pag. 8 della presente Delibera · Nulla osta al rilascio del permesso di costruire in deroga alle norme del REU e del PSC vigente, relativo all’ampliamento funzionale di un edificio industriale da realizzare in località Pernicella del Comune di Gizzeria di proprietà della società ai sensi dell’articolo 14 comma 1 bis del dpr 380/01 — 10 files (PDF)
+- **A11** Informazioni ambientali ([section](https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=296))
+  - current: Approvazione schema di convenzione predisposto dal Dipartimento Territorio e Tutela dell’Ambiente, Settore 3 Parchi e Aree Protette della Regione Calabria, per la gestione della Riserva Naturale Regionale Laghi La Vota di Gizzeria. Autorizzazione alla stipula · Lavori somma urgenza mareggiata del 18.072016 — 3 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://trasparenzagizzeria.asmenet.it/index.php?action=index&p=484))
+  - 2025: Approvazione Piano della Prevenzione della Corruzione e Trasparenza (PTPCT) 2025/2027 – Sottosezione 2.3. “Rischi Corruttivi e Trasparenza “del PIAO 2025/2027. · Piano triennale di prevenzione della corruzione e della trasparenza — 12 files (PDF, XLSX)
+  - 2023: Adozione del Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021 - 2023 - 2025 (ENTI CON MENO DI 50 DIPENDENTI). · Piano triennale di prevenzione della corruzione e della trasparenza — 18 files (PDF)
+
 ### Marcedusa (079071)
 
 Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionline.hspromilaprod.hypersicapp.net/cmsmarcedusa/portale/trasparenza/trasparenzaamministrativa.aspx)
@@ -7560,6 +8822,65 @@ Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionli
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://martirano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
 
+
+### Pentone (079092)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzapentone.asmenet.it/)
+
+
+### Platania (079099)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzaplatania.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337))
+  - 2025: DUP 2025/2027 · BILANCIO PREVISIONE 2025/2027 — 3 files (PDF)
+  - 2024: BILANCIO DI PREVISIONE 2024/2026 · NOTA AGGIORNAMENTO DUP 2024/2026 — 3 files (PDF)
+  - 2023: Bilancio Preventivo 2023/2025 — 4 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzaplatania.asmenet.it/index.php?action=index&p=337))
+  - 2024: Consuntivo 2024 — 5 files (PDF)
+  - 2023: CONSUNTIVO 2023 — 6 files (PDF)
+  - 2020: Consuntivo 2020 — 2 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzaplatania.asmenet.it/index.php?action=index&p=345))
+  - 2024 (whole year): Tempestività pagamenti anno 2024 — 1 files (PDF)
+  - 2023 (whole year): Indicatore tempestività pagamenti — 1 files (PDF)
+  - without a period in the title: DELIBERA TEMPESTIVITA' PAGAMENTI
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzaplatania.asmenet.it/index.php?action=index&p=312))
+  - 2025: Adozione del Piano Integrato di Attività e Organizzazione (PIAO) - Art. 6, D.L. n. 80/2021– 2025/2027 (ENTI CON MENO DI 50 DIPENDENTI). — 5 files (PDF)
+  - without a period in the title: Dotazione organica
+
+### San Mango D'Aquino (079110)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzasanmangodaquino.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzasanmangodaquino.asmenet.it/index.php?action=index&p=337))
+  - 2026: Bilancio preventivo completo 2026 · BILANCIO DI PREVISIONE 2026 – 2028 Allegati al seguente link: http://albosanmangodaquino.asmenet.it/allegati.php?id_doc=9120142&sez=&data1=09/01/2026&data2=24/01/2026 · Bilancio preventivo — 4 files (PDF)
+  - 2025: Approvazione del Bilancio di Previsione 2025-2027 e dei suoi allegati. · Bilancio preventivo · Approvazione del Documento Unico Di Programmazione ( DUP ) 2025-2027 · Bilancio preventivo — 8 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzasanmangodaquino.asmenet.it/index.php?action=index&p=337))
+  - 2025: Rendiconto 2025 completo di tutti gli allegati · Bilancio consuntivo — 11 files (PDF)
+  - 2024: Approvazione del Rendiconto della Gestione dell'Esercizio Finanziario 2024 e dei Suoi Allegati · Bilancio consuntivo — 7 files (PDF, ZIP)
+  - 2023: Bilancio Consuntivo 2023, con allegati — 4 files (PDF)
+- **A03** Dati sui pagamenti ([section](http://trasparenzasanmangodaquino.asmenet.it/index.php?action=index&p=381))
+  - 2024 (whole year): Dati sui pagamenti anni 2024 - 2025 - 2026 — 11 files (PDF)
+  - 2023 (whole year): Dettaglio spese per capitoli — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzasanmangodaquino.asmenet.it/index.php?action=index&p=345))
+  - 2025 (whole year): Pagamenti trimestri anno 2025 · Indicatore trimestrale di tempestività dei pagamenti — 4 files (PDF)
+  - 2024-Q2: INDICATORE TEMPESTIVITA’ DEI PAGAMENTI PRIMO E SECONDO TRIMESTRE 2024 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2024 (whole year): Tempestivita' pagamenti anni 2024 - 2025 · Indicatore annuale di tempestività dei pagamenti — 2 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzasanmangodaquino.asmenet.it/index.php?action=index&p=711))
+  - 2022: 2 publications (titles withheld: they name people)
+  - 2 publications without a period in the title (titles withheld: they name people)
+  - formats: PDF
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzasanmangodaquino.asmenet.it/index.php?action=index&p=312))
+  - without a period in the title: Ufficio Amministrativo Responsabile: Dott. Antonio Larocca Dipendenti: Francesco Cataudo (Esecutore amm.vo), Luisa Marsico (Esec. Amm.vo), Laura Torchia (Esec. Amm.vo), Antonio Bennardo (Ufficiale anagrafe), Domenico Epifano (Polizia locale), Armando Marasco (Messo e Autista); Segreterio Comunale Dott.ssa Francesca Prestinaci Ufficio Tecnico Responsabile: Dott. Mauro Spina Operatori: Franca Mendicino, Filomena Marsico, Francesca Colosimo, Domenico Gallo, Angelo Guzzo, Pietro Gallo, Vitaliano Trunzo, Francesco Ferlaino; Ufficio Finanziario Responsabile: Dott. Antonio Larocca Dipendenti: Antonio Larocca
+- **A07** Tassi di assenza del personale ([section](http://trasparenzasanmangodaquino.asmenet.it/index.php?action=index&p=314))
+  - without a period in the title: Prospetto Riepilogativo dei Tassi di Assenza
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzasanmangodaquino.asmenet.it/index.php?action=index&p=339))
+  - 2024: Visure immobili del Comune di San Mango d'Aquino. Aggiornamento al 19.06.2024 — 1 files (PDF)
+  - without a period in the title: Patrimonio immobiliare comunale
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzasanmangodaquino.asmenet.it/index.php?action=index&p=295))
+  - current: Interventi straordinari e di emergenza · MONITORAGGIO ABUSIVISMO EDILIZIO Art.31, COMMA 7, DPR 380/2001 · Piano Strutturale Comunale — 3 files (PDF)
+- **A11** Informazioni ambientali ([section](http://trasparenzasanmangodaquino.asmenet.it/index.php?action=index&p=296))
+  - current: MONITORAGGIO ABUSIVISMO EDILIZIO Art.31, COMMA 7, DPR 380/2001 — 1 files (PDF)
 
 ### San Pietro a Maida (079114)
 
@@ -7622,6 +8943,223 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://sanpietroa
   - 2026: PIANO DI PREVENZIONE DELLA CORRUZIONE E SULLA TRASPARENZA 2026 – “SEZIONE RISCHI CORRUZIONE E TRASPARENZA” DEL P.I.A.O. 2026/2028. APPROVAZIONE. · PIANO DI PREVENZIONE DELLA CORRUZIONE E SULLA TRASPARENZA 2026 – “SEZIONE RISCHI CORRUZIONE E TRASPARENZA” DEL P.I.A.O. 2026/2028. CONFERMA DEL PTPCT VIGENTE. — 8 files (PDF)
   - 2025: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (P.I.A.O.) 2025/2027. APPROVAZIONE — 10 files (PDF)
   - 2024: PIANO DI PREVENZIONE DELLA CORRUZIONE E SULLA TRASPARENZA 2024 – “SEZIONE RISCHI CORRUZIONE E TRASPARENZA” DEL P.I.A.O. 2024/2026. CONFERMA DEL PTPCT VIGENTE — 1 files (PDF)
+
+### San Sostene (079116)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzasansostene.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzasansostene.asmenet.it/index.php?action=index&p=337))
+  - 2026: Bilancio previsione 2028 2028 · Bilancio preventivo — 5 files (PDF)
+  - 2025: Bilancio previsione 2025 2027 · Bilancio preventivo — 4 files (PDF)
+  - 2024: Bilancio di previsione 2024 2026 · BILANCIO PREVISIONE 202 2024 COMPLETO PDF · Indicatori 5 Bilancio di previsione 2024 2026 · Bilancio preventivo — 7 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzasansostene.asmenet.it/index.php?action=index&p=337))
+  - 2025: Rendiconto 2025 · Bilancio consuntivo — 6 files (PDF)
+  - 2024: Rendiconto 2024 · Bilancio consuntivo — 6 files (PDF)
+  - 2023: Rendiconto 2023 · Bilancio consuntivo · Indicatori 5 Rendiconto 2023 · Bilancio consuntivo · Indicatori 4 Rendiconto 2023 · Bilancio consuntivo — 14 files (PDF)
+- **A03** Dati sui pagamenti ([section](http://trasparenzasansostene.asmenet.it/index.php?action=index&p=364))
+  - 2025-Q4: Pagamenti IV trim. 2025 — 1 files (PDF)
+  - 2025-Q3: Pagamenti III trim. 2025 — 1 files (PDF)
+  - 2025-Q2: Pagamenti II trim. 2025 — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzasansostene.asmenet.it/index.php?action=index&p=345))
+  - 2025-Q4: INDICATORE TEMPESTIVITA' PAGAMENTI IV TRIM. 2025 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2025-Q3: INDICATORE TEMPESTIVITA' PAGAMENTI III TRIM. 2025 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2025-Q2: INDICATORE TEMPESTIVITA' PAGAMENTI II TRIM. 2025 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzasansostene.asmenet.it/index.php?action=index&p=312))
+  - 2025: PIAO 2025 2027 — 1 files (PDF)
+  - 2024: PIAO 2024 2026 · Modifica Piao 20242026 — 2 files (PDF)
+  - 2021: FABBISOGNO PERSONALE 2021 2023 — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzasansostene.asmenet.it/index.php?action=index&p=339))
+  - without a period in the title: Modello_elenco_ex_art.48_co3_lett-c_CAM (3) (1). · ELENCO IMMOBILI
+
+### Sant'Andrea Apostolo dello Jonio (079118)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenza.comunesantandrea.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenza.comunesantandrea.it/index.php?action=index&p=337))
+  - 2026: APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2026-2028 (ART. 151 D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 118/2011.) · Bilancio preventivo · APPROVAZIONE DEL DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) PERIODO 2026 - 2028 (ART. 170, COMMA 1, DEL D.LGS. N. 267/2000) · Bilancio preventivo — 12 files (PDF)
+  - 2025: APPROVAZIONE DEL DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) – PERIODO 2025-2027 (ART. 170, COMMA 1, DEL D.LGS. N. 267/2000) · Bilancio preventivo — 3 files (PDF)
+  - 2024: APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2024-2026 (ART. 151 D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 118/2011. · Bilancio preventivo · APPROVAZIONE DEL DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) – PERIODO 2024-2026 (ART. 170, COMMA 1, DEL D.LGS. N. 267/2000) · Bilancio preventivo — 14 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenza.comunesantandrea.it/index.php?action=index&p=337))
+  - 2023: DOCUMENTO UNICO di PROGRAMMAZIONE (D.U.P.) 2023 · Bilancio consuntivo — 3 files (PDF)
+  - 2022: Approvazione del rendiconto della gestione per l’esercizio 2022 ai sensi dell’art. 227, d.Lgs. n. 267/2000 · Bilancio consuntivo — 7 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenza.comunesantandrea.it/index.php?action=index&p=312))
+  - 2026: PIAO 2026_2028 — 1 files (PDF)
+  - 2022: PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE 2022 – 2024 · APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2022-2024 AI SENSI DELL'ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 · Piano Integrato di Attivita' e Organizzazione (PIAO) — 4 files (PDF)
+  - 2018: DOTAZIONE ORGANICA E PROGRAMMAZIONE TRIENNALE DI PERSONALE PER IL PERIODO 2018-2020. — 1 files (PDF)
+- **A07** Tassi di assenza del personale ([section](http://trasparenza.comunesantandrea.it/index.php?action=index&p=314))
+  - 2016 (whole year): tassi assenze — 9 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenza.comunesantandrea.it/index.php?action=index&p=339))
+  - 2026: RICOGNIZIONE DEGLI IMMOBILI DI PROPRIETA’ SUSCETTIBILI DI ALIENAZIONE E/O VALORIZZAZIONE, AI SENSI DELL’ART. 58 DEL D.L. 112/2008 CONVERTITO CON MODIFICAZIONI NELLA LEGGE N. 133/2008 ED APPROVAZIONE DELLO SCHEMA DI PIANO DELLE ALIENAZIONI E/O DELLE VALORIZZAZIONI DEGLI IMMOBILI DA ALLEGARSI AL BILANCIO DI PREVISIONE PER L’ANNO 2026. — 2 files (PDF)
+  - 2025: RICOGNIZIONE DEGLI IMMOBILI DI PROPRIETA’ SUSCETTIBILI DI ALIENAZIONE E/O VALORIZZAZIONE, AI SENSI DELL’ART. 58 DEL D.L. 112/2008 CONVERTITO CON MODIFICAZIONI NELLA LEGGE N. 133/2008 ED APPROVAZIONE DELLO SCHEMA DI PIANO DELLE ALIENAZIONI E/O DELLE VALORIZZAZIONI DEGLI IMMOBILI DA ALLEGARSI AL BILANCIO DI PREVISIONE PER L’ANNO 2025. — 2 files (PDF)
+  - 2024: RICOGNIZIONE DEGLI IMMOBILI DI PROPRIETA’ SUSCETTIBILI DI ALIENAZIONE E/O VALORIZZAZIONE, AI SENSI DELL’ART. 58 DEL D.L. 112/2008 CONVERTITO CON MODIFICAZIONI NELLA LEGGE N. 133/2008 ED APPROVAZIONE DELLO SCHEMA DI PIANO DELLE ALIENAZIONI E/O DELLE VALORIZZAZIONI DEGLI IMMOBILI DA ALLEGARSI AL BILANCIO DI PREVISIONE PER L’ANNO 2024 — 2 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenza.comunesantandrea.it/index.php?action=index&p=295))
+  - current: ADOZIONE DEL PROGRAMMA BIENNALE DEGLI ACQUISTI DI BENI E SERVIZI 2022-2023 E DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2022- 2024 - ELENCO ANNUALE 2022, AI SENSI DELL’ART.21 DEL D.LGS. N.50/2016 E S.M.I.. — 3 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenza.comunesantandrea.it/index.php?action=index&p=301))
+  - 2022: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2022-2024 AI SENSI DELL'ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 · Piano Integrato di Attivita' e Organizzazione (PIAO) — 2 files (PDF)
+
+### Satriano (079123)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzasatriano.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzasatriano.asmenet.it/index.php?action=index&p=337))
+  - 2026: Bilancio previsione 2026 2028 · BILANCIO PREVENTIVO - LINK — 1 files (PDF)
+  - 2025: BILANCIO PREVISIONE 2025 2027 · BILANCIO PREVENTIVO - LINK — 1 files (PDF)
+  - 2024: BILANCIO PREVISIONE 2024 2026 · BILANCIO PREVENTIVO - LINK — 1 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzasatriano.asmenet.it/index.php?action=index&p=337))
+  - 2025: RENDICONTO 2025 · BILANCIO CONSUNTIVO - LINK — 1 files (PDF)
+  - 2024: Rendiconto 2024 · BILANCIO CONSUNTIVO - LINK — 1 files (PDF)
+  - 2023: STAMPA RENDICONTO 2023 · BILANCIO CONSUNTIVO - LINK — 1 files (PDF)
+- **A03** Dati sui pagamenti ([section](http://trasparenzasatriano.asmenet.it/index.php?action=index&p=418))
+  - 2025-Q4: PAGAMENTI IV TRIM. 2025 — 1 files (PDF)
+  - 2025-Q3: PAGAMENTI III TRIM. 2025 — 1 files (PDF)
+  - 2025-Q2: PAGAMENTI II TRIM. 2025 — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzasatriano.asmenet.it/index.php?action=index&p=345))
+  - 2025-Q4: INDICATORE TRIMESTRALE DEI PAGAMENTI 2025 - IV TRIMESTRE · INDICATORE TRIMESTRALE DI TEMPESTIVITA' DEI PAGAMENTI — 1 files (PDF)
+  - 2025-Q3: INDICATORE TRIMESTRALE DEI PAGAMENTI 2025 - III TRIMESTRE · INDICATORE TRIMESTRALE DI TEMPESTIVITA' DEI PAGAMENTI — 1 files (PDF)
+  - 2025-Q2: INDICATORE TRIMESTRALE DEI PAGAMENTI 2025 - II TRIMESTRE · INDICATORE TRIMESTRALE DI TEMPESTIVITA' DEI PAGAMENTI — 1 files (PDF)
+  - without a period in the title: INDICATORE TRIMESTRALE DI TEMPESTIVITA' DEI PAGAMENTI - LINK · INDICATORE ANNUALE DI TEMPESTIVITA' DEI PAGAMENTI - LINK
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzasatriano.asmenet.it/index.php?action=index&p=334))
+  - 2012: 1 publications (titles withheld: they name people)
+  - 2010: 1 publications (titles withheld: they name people)
+  - 5 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzasatriano.asmenet.it/index.php?action=index&p=312))
+  - 2026: PIAO 2026_2028 CON DELIBERA DI APPROVAZIONE — 1 files (PDF)
+  - 2023: PROGRAMMAZIONE TRIENNALE DEL FABBISOGNO DEL PERSONALE PER IL TRIENNIO 2023-2025 PIAO 2023-2025 — 2 files (PDF)
+  - 2014: detlibera rideterminazione dotazione organica e fabbisogno — 1 files (PDF)
+- **A07** Tassi di assenza del personale ([section](http://trasparenzasatriano.asmenet.it/index.php?action=index&p=314))
+  - 2014 (whole year): luglio 2014 — 1 files (XLS)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzasatriano.asmenet.it/index.php?action=index&p=339))
+  - 2023: ELENCO IMMOBILI ANNO 2023 — 1 files (PDF)
+  - without a period in the title: ELENCO COMUNE DI SATRIANO · ELENCO COMUNE DI SATRIANO
+- **A09** Opere pubbliche (programma triennale) ([section](http://trasparenzasatriano.asmenet.it/index.php?action=index&p=471))
+  - 2023: Adozione Programma triennale OO.PP. 2023-2025 e programma biennale acquisti di beni e servizi 2023-2024 · link alla sotto-sezione "bandi di gara e contratti" — 3 files (PDF)
+  - 2022: programma opere pubbliche 2022-2024 - DUP — 2 files (PDF)
+  - 2021: Programma opere pubbliche 2021-2023 - DUP — 3 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzasatriano.asmenet.it/index.php?action=index&p=295))
+  - current: Alla data del 27.10.2022 non ricorre la casistica di cui all'art 39 co. 2 D.Lgs. n. 33/2013 Alla data del 16.09.2023 non ricorre la casistica di cui all'art 39 co. 2 D.Lgs. n. 33/2013 · TRASVERSALE DELLE SERRE - ATTO DI ASSENSO AL PROGETTO DEFINITIVO E ADOZIONE VARIANTE ALLO STRUMENTO URBANISTICO · Adozione variante urbanistica realizzazione depuratore - 2° Lotto — 7 files (PDF)
+- **A11** Informazioni ambientali ([section](http://trasparenzasatriano.asmenet.it/index.php?action=index&p=296))
+  - current: Relazione sullo stato dell'ambiente del Ministero dell'Ambiente e della tutela del territorio · Stato della salute e della sicurezza umana · Relazioni sull'attuazione della legislazione — 0 files
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzasatriano.asmenet.it/index.php?action=index&p=516))
+  - 2026: PIAO 2026_2028 CON DELIBERA DI APPROVAZIONE · link alla sotto-sezione Altri contenuti/Anticorruzione · CONFERMA PER L'ANNO 2026 DELLA SOTTOSEZIONE “RISCHI CORRUTTIVI E TRASPARENZA” DEL PIAO (PIANO INTEGRATO DI AZIONE E ORGANIZZAZIONE) 2026-2028. · Programma per la Trasparenza e L'integrità · PIAO 2026_2028 CON DELIBERA DI APPROVAZIONE · Piano triennale per la prevenzione della corruzione e per la trasparenza — 3 files (PDF)
+
+### Sellia (079126)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://servizionline.asmecal.it/)
+
+
+### Sellia Marina (079127)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzaselliamarina.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzaselliamarina.asmenet.it/index.php?action=index&p=337))
+  - 2025: bilancio preventivo 2025-2027 — 1 files (PDF)
+  - 2024: bilancio di previsione 2024-2026 · Bilancio preventivo — 1 files (PDF)
+  - 2023: bilancio 2023-2025 · Bilancio preventivo — 1 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzaselliamarina.asmenet.it/index.php?action=index&p=337))
+  - 2024: consuntivo 2024 · Bilancio consuntivo — 2 files (PDF)
+  - 2023: rendiconto 2023 · Bilancio consuntivo — 5 files (PDF)
+  - 2022: spese rappresentanza 2022 · Bilancio consuntivo · RENDICONTO 2022 · Bilancio consuntivo — 4 files (PDF)
+- **A03** Dati sui pagamenti ([section](http://trasparenzaselliamarina.asmenet.it/index.php?action=index&p=555))
+  - 2024-Q4: Pagamenti IV trimestre 2024 — 1 files (PDF)
+  - 2024-Q3: Pagamenti III trimestre 2024 — 1 files (PDF)
+  - 2024-Q2: Pagamenti II trimestre 2024 — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzaselliamarina.asmenet.it/index.php?action=index&p=345))
+  - 2024-Q4: IV° trimestre 2024 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2024-Q3: III° trimestre 2024 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2024-Q2: II° trimestre 2024 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzaselliamarina.asmenet.it/index.php?action=index&p=312))
+  - 2025: Avvio delle procedure di stabilizzazione dei Tirocinanti di Inclusione Sociale · Piano Integrato di Attivita' e Organizzazione (PIAO) · Approvazione del Piano Integrato di attività e organizzazione (PIAO) 2025-2027 ai sensi dell’art. 6 del D.L. n. 80/2021, convertito con modificazioni nella legge n. 113/2021 · Piano Integrato di Attivita' e Organizzazione (PIAO) — 3 files (PDF)
+  - 2024: CONTO ANNUALE 2024 · Piano Integrato di Attività e Organizzazione (PIAO) 2024/2026 con DGC · Piano Integrato di Attivita' e Organizzazione (PIAO) — 2 files (PDF)
+  - 2023: conto annuale 2023 · Approvazione del Piano Integrato di attività e organizzazione (PIAO) 2023-2025 ai sensi dell’art. 6 del D.L. n. 80/2021, convertito con modificazioni nella legge n. 113/2021 · Piano Integrato di Attivita' e Organizzazione (PIAO) — 3 files (PDF)
+  - without a period in the title: Dotazione Organica
+- **A07** Tassi di assenza del personale ([section](http://trasparenzaselliamarina.asmenet.it/index.php?action=index&p=314))
+  - 2025-Q3: tassi assenze dipendenti non dirigente III trimestre 2025 — 3 files (XLSX)
+  - 2025-Q2: tassi assenze dipendenti non dirigente II trimestre 2025 — 3 files (XLSX)
+  - 2025-Q1: tassi assenze dipendenti non dirigente I trimestre 2025 — 3 files (XLSX)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzaselliamarina.asmenet.it/index.php?action=index&p=339))
+  - 2024: Elenco beni immobili non strumentali all'esercizio delle proprie funzioni istituzionali suscettibili di essere alienati o valorizzati ai sensi dell'art. 58 del n. 112/2008 — 2 files (PDF)
+  - 2023: Integrazione piano alienazioni e valorizzazioni immobililari. Art. 58 D.L. n. 112/2008. Modifica DUP 2023/2025 — 1 files (PDF)
+  - 2008: Delibera C.C. n. 35 del 30.09.2014 - Patrimonio Comune di Sellia Marina art 58 D.L. n. 112-2008 · DELIBERAZIONE DI CONSIGLIO COMUNALE N.36 DEL 29/11/2013 — 2 files (PDF)
+  - without a period in the title: Elenco beni immobili non strumentali all'esercizio delle proprie funzioni istituzionali suscettibili di essere alienati o valorizzati ai sensi dell'art. 58 del n. 112/2008 · Ricognizione, valorizzazione e dismissione immobiliare del patrimonio comunale - art. 58 D.L. 25.06.2008, n. 112 convertito in legge n. 133 del 06.08.2008 · Ricognizione, valorizzazione e dismissione immobiliare del patrimonio comunale - Art. 58 D.L. 25.06.2008, n. 112 convertito in legge n. 133 del 06.08.2008 …
+- **A09** Opere pubbliche (programma triennale) ([section](http://trasparenzaselliamarina.asmenet.it/index.php?action=index&p=801))
+  - 2022: Programma Triennale LLPP 2022/2024 — 1 files (PDF)
+  - 2021: Programma Triennale — 1 files (PDF)
+  - 2020: Programma triennale dei lavori pubblici 2020/2022 — 1 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzaselliamarina.asmenet.it/index.php?action=index&p=295))
+  - current: Delibera di Consiglio Comunale n. 40 del 29.11.2013 · Adozione PAU – Ditte Sinopoli/Dardano · PIANO ATTUATIVO UNITARIO · Adozione PAU – Ditte Sinopoli/Dardano · Delibera n. 42 del 29.11.2013 · Adozione PAU – Ditta Ragusa Pietro — 118 files (PDF, P7M)
+  - note: only 12 subsections read (29 older left)
+
+### Sersale (079130)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzasersale.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzasersale.asmenet.it/index.php?action=index&p=337))
+  - 2026: BILANCIO DI PREVISIONE 2026.2028 · Bilancio preventivo — 1 files (ZIP)
+  - 2025: BILANCIO DI PREVISIONE 2025/2027 · Bilancio preventivo — 1 files (ZIP)
+  - 2024: BILANCIO DI PREVISIONE 2024.2026 · Bilancio preventivo — 1 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzasersale.asmenet.it/index.php?action=index&p=337))
+  - 2025: RENDICONTO 2025 · Bilancio consuntivo — 1 files (ZIP)
+  - 2024: RENDICONTO 2024 · Bilancio consuntivo — 1 files (ZIP)
+  - 2023: RENDICONTO 2023 · Bilancio consuntivo — 3 files (PDF)
+  - without a period in the title: QUADRO RIASSUNTIVO GESTIONE COMPETENZA · Bilancio consuntivo
+- **A03** Dati sui pagamenti ([section](http://trasparenzasersale.asmenet.it/index.php?action=index&p=387))
+  - 2026 (whole year): PAGAMENTI 2026 — 2 files (XLS)
+  - 2025 (whole year): PAGAMENTI 2025 — 4 files (XLS)
+  - 2024 (whole year): PAGAMENTI 2024 — 4 files (XLS)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzasersale.asmenet.it/index.php?action=index&p=345))
+  - 2026-Q1: I TRIMESTRE 2026 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2025 (whole year): ANNO 2025 · Indicatore annuale di tempestività dei pagamenti · INDICATORI TRIMESTRALI 2025 · Indicatore trimestrale di tempestività dei pagamenti · INDICATORE TRIMESTRALE DI PAGAMENTO ANNO 2025 · Indicatore trimestrale di tempestività dei pagamenti — 3 files (PDF)
+  - 2024 (whole year): ANNO 2024 · Indicatore annuale di tempestività dei pagamenti · ANNO 2024 · Indicatore trimestrale di tempestività dei pagamenti — 2 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzasersale.asmenet.it/index.php?action=index&p=334))
+  - 2000: 2 publications (titles withheld: they name people)
+  - 116 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzasersale.asmenet.it/index.php?action=index&p=312))
+  - 2024: COSTO ANNUALE 2024-2025 · CONTO ANNUALE 2024 — 3 files (PDF)
+  - 2023: CONTO ANNUALE 2023 — 1 files (PDF)
+  - 2022: http://trasparenzasersale.asmenet.it/index.php?action=index&p=302 · CONTO ANNUALE 2022 · PIAO 2022.2024 — 7 files (PDF)
+- **A07** Tassi di assenza del personale ([section](http://trasparenzasersale.asmenet.it/index.php?action=index&p=314))
+  - 2024 (whole year): ANNO 2024-2025 — 2 files (PDF)
+  - 2022 (whole year): ANNO 2022 — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzasersale.asmenet.it/index.php?action=index&p=339))
+  - 2026: Patrimonio immobiliare al 31.12.2026 — 2 files (PDF)
+  - 2025: Patrimonio immobiliare al 31.12.2025 — 2 files (PDF)
+  - 2024: Patrimonio immobiliare al 31.12.2024 — 2 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzasersale.asmenet.it/index.php?action=index&p=295))
+  - current: Piano Strutturale Comunale Scarica gli elaborati del Piano — 5 files (PDF, DOC)
+- **A11** Informazioni ambientali ([section](http://trasparenzasersale.asmenet.it/index.php?action=index&p=296))
+  - current: PRESA D'ATTO DEL PIANO ECONOMICO FINANZIARIO TARI 2022 E DELLO SCHEMA REGOLATORIO PER LA REGOLAZIONE DELLA QUALITA’ TECNICA E CONTRATTUALE — 1 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzasersale.asmenet.it/index.php?action=index&p=366))
+  - 2026: PIAO 2026/2028 · Piano triennale di prevenzione della corruzione — 1 files (ZIP)
+  - 2025: http://trasparenzasersale.asmenet.it/index.php?action=index&p=302 · Piano triennale di prevenzione della corruzione — 0 files
+
+### Soveria Simeri (079139)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzasoveriasimeri.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=337))
+  - 2026: C.C.9/2026 - Approvazione del bilancio di previsione finanziario 2026-2028 (art. 151, D.Lgs. n. 267/2000 e art. 10, D.Lgs. n. 118/2011). · Bilancio preventivo — 1 files (PDF)
+  - 2025: C.C.9/2025 - APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2025-2027 (ART. 151, D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 118/2011) · Bilancio preventivo · G.M. n.11/2025 -Approvazione dello schema di bilancio di previsione finanziario 2025/2027 (Art. 11 D.Lgs. n. 118/2011). · Bilancio preventivo — 3 files (PDF)
+  - 2017: Delib. C.C. 13/2017 - Approvazione del bilancio di previsione finanziario 2017/2019 (Art. 151 del D.Lgs. n. 267/2000 e Art. 10 del D.Lgs. n. 118/2011). · Bilancio preventivo — 1 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=337))
+  - 2026: C.C.10/2026 - Approvazione del rendiconto della gestione per l’esercizio 2025 ai sensi dell’art. 227, d.Lgs. n. 267/2000. · Bilancio consuntivo — 1 files (PDF)
+  - 2025: C.C.12/2025 - Approvazione del rendiconto della gestione per l’esercizio 2024 ai sensi dell’art. 227, d.Lgs. n. 267/2000. · Bilancio consuntivo — 1 files (PDF)
+  - 2016: DELIBERA C.C. N. 19 /2017 - Approvazione del rendiconto della gestione per l’esercizio 2016 ai sensi Approvazione del rendiconto della gestione per l’esercizio 2016 ai sensi · Bilancio consuntivo — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=334))
+  - 1 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=312))
+  - 2017: G.M. 45/2017 - art. 4 commi 2 e 3 D. Lgs. n. 75/2017. Piano triennale dei Fabbisogni del Personale e rimodulazione dotazione organica. — 1 files (PDF)
+  - 2015: G.M. 32/2015 - Approvazione della programmazione triennale del fabbisogno di personale 2015-2017 e nuova dotazione organica. Approvazione della programmazione triennale del fabbisogno di personale 2015-2017 e nuova dotazione organica. Approvazione della programmazione triennale del fabbisogno di personale 2015-2017 e nuova dotazione organica. Approvazione della programmazione triennale del fabbisogno di personale 2015-2017 e nuova dotazione organica. — 1 files (PDF)
+  - 2014: DELIBERA G.M. 29/2014 AD OGGETTO: Approvazione della programmazione triennale del fabbisogno di personale 2014-2016 e nuova dotazione organica. — 1 files (PDF)
+  - without a period in the title: DELIBERA G.M. N. 21/2017 - Approvazione dotazione organica dell’Ente.
+- **A07** Tassi di assenza del personale ([section](http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=314))
+  - 2014 (whole year): tassi assenza dicembre 2014 · tassi assenza novembre 2014 · tassi assenza ottobre 2014 — 10 files (PDF)
+- **A11** Informazioni ambientali ([section](http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=296))
+  - current: C.C.14/2026 - PRESA D'ATTO DELLA VALIDAZIONE E DETERMINAZIONE DEL PIANO ECONOMICO FINANZIARIO DEL SERVIZIO INTEGRATO DI GESTIONE DEI RIFIUTI DA PARTE DI ARRICAL (E.T.C.) – METODO TARIFFARIO RIFIUTI PER IL TERZO PERIODO REGOLATORIO 2026 – 2029 (MTR3 – DELIBERAZIONE ARERA 397/2025/R/RIF) E APPROVAZIONE TARIFFE TARI PER L’ANNO 2026. · C.C.16/2024 - Approvazione TARIFFE · DELIBERA C.C. 15/2024 - APPROVAZIONE PEF — 6 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=377))
+  - 2026: DELIBERA G.M. 39/2026 - APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (P.I.A.O.) 2026/2028 – AI SENSI DELL’ART. 6 DEL DECRETO LEGGE 9 GIUGNO 2021, N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE 6 AGOSTO 2021, N. 113. · Piano Integrato di Attività e Organizzazione (PIAO) — 2 files (PDF)
+  - 2025: G.M. 31/2025 - APPROVAZIONE PIAO 2025 – 2027. · Piano Integrato di Attività e Organizzazione (PIAO) — 2 files (PDF)
+  - 2024: G.M.6/2024 - APPROVAZIONE PIAO 2024 – 2026. · Piano Integrato di Attività e Organizzazione (PIAO) — 2 files (PDF)
+  - without a period in the title: Adozione Piano Integrato delle Attività e dell?Organizzazione · Piano Integrato di Attività e Organizzazione (PIAO)
 
 ### Lamezia Terme (079160)
 
@@ -11959,6 +13497,63 @@ Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionli
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmscaccuri/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=283))
   - 2023: Piano prevenzione e corruzzione 2023-2025 (PIAO) · Piano prevenzione e corruzzione (PIAO) 2023-2025 · Piano performance (PIAO) 2023-2025 · Piano Performance 2023-2025 (PIAO) — 5 files (?)
 
+### Carfizzi (101003)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://servizionline.asmecal.it/)
+
+
+### Casabona (101004)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://trasparenzacasabona.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](https://trasparenzacasabona.asmenet.it/index.php?action=index&p=337))
+  - 2022: bilancio di previsione 2022-2024 · Bilancio preventivo — 4 files (PDF)
+  - 2021: bilancio di previsione 2021-2023 · Bilancio preventivo — 4 files (PDF)
+  - 2020: BILANCIO DI PREVISIONE 2020-2022 · Bilancio preventivo — 3 files (ZIP, PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://trasparenzacasabona.asmenet.it/index.php?action=index&p=337))
+  - 2021: conto di bilancio 2021 · Bilancio consuntivo — 4 files (PDF)
+  - 2020: RENDICONTO DI GESTIONE 2020 · Bilancio consuntivo — 4 files (PDF)
+  - 2019: CONTO CONSUNTIVO 2019 · Bilancio consuntivo — 4 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://trasparenzacasabona.asmenet.it/index.php?action=index&p=345))
+  - 2022 (whole year): tempi medi pagamenti anno 2022 · Indicatore annuale di tempestività dei pagamenti — 1 files (PDF)
+  - 2020 (whole year): ANNO 2020 · Indicatore annuale di tempestività dei pagamenti — 1 files (RTF)
+  - 2019 (whole year): ANNO 2019 · Indicatore annuale di tempestività dei pagamenti — 1 files (RTF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://trasparenzacasabona.asmenet.it/index.php?action=index&p=339))
+  - 2019: inventario beni anno 2019 — 1 files (PDF)
+  - 2018: inventario beni anno 2018 — 1 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://trasparenzacasabona.asmenet.it/index.php?action=index&p=367))
+  - 2023: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE-2023/2025. APPROVAZIONE · Piano Integrato di Attività e Organizzazione (PIAO) — 8 files (PDF)
+
+### Castelsilano (101005)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://trasparenzacastelsilano.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](https://trasparenzacastelsilano.asmenet.it/index.php?action=index&p=337))
+  - 2023: Bilancio di previsione esercizio 2023/2025 · Bilancio Preventivo — 1 files (PDF)
+  - 2022: Bilancio di previsione esercizio 2022/2024 · Bilancio Preventivo — 1 files (PDF)
+  - 2021: Bilancio di previsione esercizio 2021/2023 · Bilancio Preventivo — 1 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://trasparenzacastelsilano.asmenet.it/index.php?action=index&p=337))
+  - 2022: Rendiconto della gestione esercizio 2022 · Bilancio Consuntivo — 1 files (PDF)
+  - 2021: Rendiconto della gestione esercizio 2021 · Bilancio Consuntivo — 1 files (PDF)
+  - 2020: Rendiconto della gestione esercizio 2020 · Bilancio Consuntivo — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://trasparenzacastelsilano.asmenet.it/index.php?action=index&p=345))
+  - 2022-Q3: Tempi medi di pagamento 3 TRIMESTRE 2022 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2022-Q2: Tempi medi di pagamento 2 TRIMESTRE 2022 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2022-Q1: Tempi medi di pagamento 1 TRIMESTRE 2022 · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - without a period in the title: Indicatore dei tempi di pagamento del Comune di Castelsilano (KR). Il Responsabile Finanziario Rag. Giovanni Lamanna · Indicatore annuale di tempestività dei pagamenti
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://trasparenzacastelsilano.asmenet.it/index.php?action=index&p=334))
+  - 1 publications without a period in the title (titles withheld: they name people)
+- **A07** Tassi di assenza del personale ([section](https://trasparenzacastelsilano.asmenet.it/index.php?action=index&p=314))
+  - 2022-Q1: TASSI DI ASSENZA. TRIMESTRE GENNAIO-MARZO 2022 — 1 files (DOC)
+  - 2021-Q4: TASSI DI ASSENZA. TRIMESTRE OTTOBRE-DICEMBRE 2021 — 3 files (DOC)
+  - 2021-Q3: TASSI DI ASSENZA. TRIMESTRE LUGLIO-SETTEMBRE 2021 — 3 files (DOC)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://trasparenzacastelsilano.asmenet.it/index.php?action=index&p=339))
+  - 2014: Conto patrimonio 2014 passivo · Conto patrimonio attivo — 2 files (PDF)
+- **A11** Informazioni ambientali ([section](https://trasparenzacastelsilano.asmenet.it/index.php?action=index&p=296))
+  - current: Relazione sullo stato dell'ambiente · Stato dell'Ambiente — 0 files
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://trasparenzacastelsilano.asmenet.it/index.php?action=index&p=301))
+  - 2024: Adozione del Piano Integrato di Attività e Organizzazione (PIAO) 2024-2026 - Art. 6 D.L. n. 80/2021. — 4 files (PDF, XLSX)
+
 ### Cerenzia (101006)
 
 Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionline.hspromilaprod.hypersicapp.net/cmscerenzia/portale/trasparenza/trasparenzaamministrativa.aspx)
@@ -12086,6 +13681,32 @@ Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionli
   - 2024: APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024–2026 IN FORMA SEMPLIFICATA, AI SENSI DELL’ART. 6 D.L. 9 GIUGNO 2021, N. 80, CONVERTITO DALLA L. 6 AGOSTO 2021, N. 113, DEL D.P.R. 24 GIUGNO 2022, N. 81 E DEL D.M. 30 GIUGNO 2022, N. 132. — 2 files (2026)
   - 2023: Approvazione Piano integrato di attività e organizzazione (PIAO) 2023–2025 in forma semplificata, ai sensi dell’art. 6 D.L. 9 giugno 2021, n. 80, convertito dalla L. 6 agosto 2021, n. 113, del D.P.R. 24 giugno 2022, n. 81 e del D.M. 30 giugno 2022, n. 132 — 2 files (2025, ?)
 
+### Rocca di Neto (101019)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzaroccadineto.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzaroccadineto.asmenet.it/index.php?action=index&p=337))
+  - 2022: Bilancio preventivo 2022 — 3 files (PDF)
+  - 2021: Bilancio preventivo 2021 — 3 files (PDF)
+  - 2020: APPROVAZIONE DEL bilancio di previsione FINANZIARIO 2020-2022 · Bilancio preventivo — 9 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzaroccadineto.asmenet.it/index.php?action=index&p=337))
+  - 2022: Rendiconto 2022 · Bilancio consuntivo — 2 files (PDF)
+  - 2021: Rendiconto 2021 · Bilancio consuntivo — 2 files (PDF)
+  - 2019: rendiconto della Gestione –esercizio Finanziario 2019- Esame ed approvazione · Bilancio consuntivo — 10 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzaroccadineto.asmenet.it/index.php?action=index&p=334))
+  - 2012: 1 publications (titles withheld: they name people)
+  - 2010: 1 publications (titles withheld: they name people)
+  - 8 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzaroccadineto.asmenet.it/index.php?action=index&p=312))
+  - 2024: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024-2026 · Piano Integrato di Attivita' e Organizzazione (PIAO) — 4 files (PDF)
+  - 2023: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE - PIAO SEMPLIFICATO - 2023/2025 · Piano Integrato di Attivita' e Organizzazione (PIAO) — 10 files (PDF)
+  - 2022: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2022 – 2024 · Piano Integrato di Attivita' e Organizzazione (PIAO) — 1 files (PDF)
+  - without a period in the title: CONFERMA ARTICOLAZIONE DELLA STRUTTURA ORGANIZZATIVA DELL'ENTE IN SERVIZI ED UFFICI E NUOVA ORGANIZZAZIONE DEGLI STESSI. DELIBERAZIONE DELLA GIUNTA COMUNALE N.75 DEL 23/11/2015.
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzaroccadineto.asmenet.it/index.php?action=index&p=423))
+  - 2024: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024-2026 · Piano Integrato di Attivita' e Organizzazione (PIAO) — 4 files (PDF)
+  - 2023: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE - PIAO SEMPLIFICATO - 2023/2025 · Piano Integrato di Attivita' e Organizzazione (PIAO) — 10 files (PDF)
+  - 2022: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2022 – 2024 · Piano Integrato di Attivita' e Organizzazione (PIAO) — 1 files (PDF)
+
 ### San Mauro Marchesato (101020)
 
 Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionline.hspromilaprod.hypersicapp.net/cmssmmarchesato/portale/trasparenza/trasparenzaamministrativa.aspx)
@@ -12119,6 +13740,42 @@ Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionli
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmssmmarchesato/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2))
   - 2025: PIAO 2025/2027 — 0 files
 
+### Scandale (101024)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzascandale.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzascandale.asmenet.it/index.php?action=index&p=337))
+  - 2026: Approvazione bilancio di previsione 2026-2028 · Bilancio preventivo · APPROVAZIONE DUP 2026-2028 · Bilancio preventivo — 5 files (PDF)
+  - 2022: BILANCIO DI PREVISIONE 2022-2024 · Bilancio preventivo — 3 files (PDF)
+  - 2016: BILANCIO DI PREVISIONE 2016 · Bilancio preventivo · BILANCIO DI PREVISIONE 2016 QUADRO RIASSUNTIVO E RELAZIONE REVISORE BILANCIO 2016 · Bilancio preventivo — 4 files (ZIP, PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzascandale.asmenet.it/index.php?action=index&p=337))
+  - 2025: RENDICONTO DI GESTIONE 2025 · Bilancio consuntivo — 4 files (PDF, ZIP)
+  - 2022: RENDICONTO DI GESTIONE 2022 · Bilancio consuntivo — 3 files (PDF)
+  - 2021: RENDICONTO DI GESTIONE 2021 · Bilancio consuntivo — 3 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzascandale.asmenet.it/index.php?action=index&p=345))
+  - 2023 (whole year): INDICATORE ANNUALE PAGAMENTI ANNO 2023 · Indicatore annuale di tempestività dei pagamenti · INDICATORE TRIMESTRALI PAGAMENTI ANNO 2023 · Indicatore trimestrale di tempestività dei pagamenti — 5 files (PDF)
+  - 2022 (whole year): INDICATORE ANNUALE PAGAMENTI ANNO 2022 · Indicatore annuale di tempestività dei pagamenti · INDICATORE TRIMESTRALI PAGAMENTI ANNO 2022 · Indicatore trimestrale di tempestività dei pagamenti — 5 files (PDF)
+  - 2021 (whole year): indicatore anno 2021 tempestività pagamenti · Indicatore annuale di tempestività dei pagamenti · Indicatore trimestrale anno 2021 tempestività pagamenti · Indicatore trimestrale di tempestività dei pagamenti — 2 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzascandale.asmenet.it/index.php?action=index&p=312))
+  - 2025: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE 2025-2027 — 12 files (PDF)
+  - 2024: Conto Annuale del Personale 2024 — 1 files (PDF)
+  - 2023: DELIBERA G.C. N. 8 DEL 25.01.2023 - APPROVAZIONE DEI FABBISOGNI PERSONALE 2023-2025. — 1 files (PDF)
+  - without a period in the title: PROSPETTO DOTAZIONE ORGANICA VIGENTE · DOTAZIONE ORGANIZA VIGENTE
+- **A07** Tassi di assenza del personale ([section](http://trasparenzascandale.asmenet.it/index.php?action=index&p=314))
+  - 2013 (whole year): pubblicazione tassi assenze mese di novembre 2013 · tasso assenzemese di ottobre 2013 · Tassi assenza personale mese di agosto 2013 — 3 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzascandale.asmenet.it/index.php?action=index&p=339))
+  - without a period in the title: Patrimonio Immobiliare Comune di Scandale
+- **A09** Opere pubbliche (programma triennale) ([section](http://trasparenzascandale.asmenet.it/index.php?action=index&p=459))
+  - 2024: APPROVAZIONE PROGRAMMA DELLE OO.PP. E BENI E SERVIZI 2024-2026 ED ELENCHI 2024 · Adozione del programma triennale dei lavori pubblici 2024/2026, del programma triennale degli acquisti di beni e servizi 2024/2026 e dei relativi elenchi annuali 2024 — 3 files (PDF)
+  - 2023: AGGIORNAMENTO PROGRAMMA BIENNALE 2023-2024 BENI E SERVIZI · APPROVAZIONE PROGRAMMA TRIENNALE OO.PP. 2023-2025 E PROGRAMMA BIENALE BENI E SERVIZI 2023-2024 · ADOZIONE PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2023-2025 ED ELENCO ANNUALE 2023 E PROGRAMMA BIENNALE ACQUISIZIONE BENI E SERVIZI 2023-2024. — 18 files (PDF, XLS)
+  - 2022: AVVISO DI DEPOSITO PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2022-2024 ED ELENCO ANNUALE 2022 PROGRAMMA BIENNALE 2022-2023 DEGLI ACQUISTI DI BENI E SERVIZI DI IMPORTO PARI O SUPERIORE A 40 MILA EURO — 4 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzascandale.asmenet.it/index.php?action=index&p=295))
+  - current: Delibera del Consiglio Comunale n. 37 del 6.8.2000 "Adozione Piano Regolatore Generale" · Tavola Piano Regolatore Vigente - Allegato 1 · Norme Tecniche di Attuazione dello strumento urbanistico vigente — 3 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](http://trasparenzascandale.asmenet.it/index.php?action=index&p=373))
+  - 2026: DELIBERA DI GC N. 28 DEL 27.04.2026: PIANO TRIENNALE DELLA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - SEZIONE RISCHI CORRUTTIVI E TRASPARENZA DEL PIANO INTEGRATO DI ATTIVITÀ ED ORGANIZZAZIONE (P.I.A.O.) 2026/2028: CONFERMA ANNUALITÀ 2026 · Piano triennale di prevenzione della corruzione — 2 files (PDF)
+  - 2025: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE 2025-2027 · Piano triennale di prevenzione della corruzione — 5 files (PDF)
+  - 2022: DELIBERA DI GIUNTA COMUNALE DI CONFERMA PTPC 2022-2024 PER L'ANNO 2024 QUALE SOTTOSEZIONE PIAO 2024-2026 · Piano triennale di prevenzione della corruzione — 1 files (PDF)
+
 ### Capistrano (102005)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://capistrano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -12142,6 +13799,83 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://capistrano
   - current: DETRMIONA N 7 - REGOLAMENTAZIONE TRANSITO E SOSTA STRADA PRUNIA · REALIZZAZIONE CESTOVIA BIPOSTO A COLLEGAMENTO PERMANENTE DELLA “PICCOLA SILA” DI CAPISTRANO E REALIZZAZIONE DI UN POLIGONO DI TIRO E DI AREE PIC- NIC (CONTRATTO ISTITUZIONALE DI SVILUPPO “CALABRIA”). CUP H75B22000250001.AVVISO DI INDIZIONE CONFERENZA DI SERVIZI DECISORIA, EX ART. 14, C. 2, LEGGE N. 241/1990 ‐ FORMA SEMPLIFICATA IN MODALITÀ ASINCRONA. · SI PUBBLICA ATTESTAZIONE NEGATIVA ADOZIONE ATTI DI GOVERNO DEL TERRITORIO (ART.39 CO.1 LETT.A D.LGS 33/2013) E PROCEDIMENTI RELATIVI A — 5 files (PDF)
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://capistrano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=7501&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7502))
   - 2022: SI PUBBLICA PIAO 2022/2024 — 1 files (PDF)
+
+### Filadelfia (102011)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzafiladelfia.asmenet.it/)
+
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzafiladelfia.asmenet.it/index.php?action=index&p=345))
+  - without a period in the title: In pubblicazione monitoraggio dei tempi procedimentali dei pagamenti
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzafiladelfia.asmenet.it/index.php?action=index&p=312))
+  - without a period in the title: In fase di pubblicazione
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzafiladelfia.asmenet.it/index.php?action=index&p=339))
+  - without a period in the title: Conto del patrimonio in fase di pubblicazione
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzafiladelfia.asmenet.it/index.php?action=index&p=295))
+  - current: In fase di pubblicazione — 0 files
+- **A11** Informazioni ambientali ([section](http://trasparenzafiladelfia.asmenet.it/index.php?action=index&p=296))
+  - current: Non sono presenti rapporti ed informazioni ambientali alla data dell'ultimo aggiornamento — 0 files
+
+### Filogaso (102013)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzafilogaso.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzafilogaso.asmenet.it/index.php?action=index&p=337))
+  - 2025: Bilancio di previsione pluriennale 2025/2027 · Bilancio preventivo — 1 files (PDF)
+  - 2024: Bilancio di previsione pluriennale 2024/2026 · Bilancio preventivo — 1 files (PDF)
+  - 2023: Bilancio di previsione pluriennale 2023/2025 · Bilancio preventivo — 1 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzafilogaso.asmenet.it/index.php?action=index&p=337))
+  - 2024: conto consultivo 2024 · Bilancio consuntivo — 3 files (PDF)
+  - 2023: conto consultivo 2023 · Bilancio consuntivo — 2 files (PDF)
+  - 2022: conto consultivo 2022 · Bilancio consuntivo — 1 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzafilogaso.asmenet.it/index.php?action=index&p=312))
+  - 2012: Relazione al conto annuale 2012 · Conto annuale del personale 2012 — 2 files (PDF)
+  - without a period in the title: Dotazione organica · Costo personale a tempo indeterminato
+- **A07** Tassi di assenza del personale ([section](http://trasparenzafilogaso.asmenet.it/index.php?action=index&p=314))
+  - 2013-Q4: assenze personale ottobre-dicembre 2013 — 1 files (PDF)
+  - 2013-Q3: assenze personale luglio-settembre 2013 — 1 files (PDF)
+  - 2013-Q2: assenze personale aprile-giugno 2013 — 1 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzafilogaso.asmenet.it/index.php?action=index&p=295))
+  - current: Deliberazione C.C. n. 30/2012 " Adozione Piano Strutturale Comunale" · Delibera C.C. n. 33-2012 " approvazione Piano Emergenza Comunale" · Schede tecniche — 12 files (PDF)
+
+### Gerocarne (102016)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzagerocarne.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=337))
+  - 2026: Approvazione del Bilancio di Previsione Finanziario 2026 - 2028 (ART. 151, D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 118/2011). · Bilancio preventivo — 2 files (PDF, ZIP)
+  - 2017: Bilancio di Previsione Triennale 2017/2019 — 6 files (PDF)
+  - 2013: Relazione Previsionale e Programmatica 2013-2015 · BILANCIO DI PREVISIONE 2013 — 2 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=337))
+  - 2025: Approvazione della relazione sulla gestione (art. 151, comma 6 e art. 231, comma 1, d.lgs. N. 267/2000 e art. 11, comma. 6, d.lgs. N. 118/2011) e dello schema di rendiconto dell’esercizio 2025. · Bilancio consuntivo — 3 files (PDF, ZIP)
+  - 2012: CONTO DEL BILANCIO ESERCIZIO 2012 — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=334))
+  - 1 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=312))
+  - 2025: Approvazione Piano Integrato di Attività e Organizzazione (PIAO) - Triennio 2025 - 2026 – 2027. — 2 files (PDF)
+  - without a period in the title: Parziale modifica della dotazione organica del personale dipendente.
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzagerocarne.asmenet.it/index.php?action=index&p=339))
+  - without a period in the title: Elenco pubblicato ai sensi dell’ art. 48 del D.Lgs. 159/2011 Il D.lgs. 159/2011 istitutivo del Codice Antimafia all’art. 48 dispone che i beni confiscati alla criminalità organizzata siano trasferiti per finalità istituzionali o sociali in via prioritaria al comune ove l’immobile è sito o al patrimonio della Provincia o Regione. Gli enti per legge devono pubblicare un elenco apposito aggiornato periodicamente dei beni ad essi trasferiti. Tale elenco deve contenere i dati concernenti la consistenza, la destinazione e l’utilizzo dei beni nonché, in caso di assegnazione a terzi, i dati identificativi del concessionario e gli estremi, l’oggetto e la durata della concessione · Patrimonio immobiliare del Comune di Gerocarne (parte 5^) · Patrimonio immobiliare del Comune di Gerocarne (Parte 4^) …
+
+### Joppolo (102018)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzajoppolo.asmenet.it/)
+
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzajoppolo.asmenet.it/index.php?action=index&p=362))
+  - 2013: 1 publications (titles withheld: they name people)
+  - 6 publications without a period in the title (titles withheld: they name people)
+
+### Monterosso Calabro (102023)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzamonterossocalabro.asmenet.it/)
+
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzamonterossocalabro.asmenet.it/index.php?action=index&p=334))
+  - 2014: 1 publications (titles withheld: they name people)
+  - 2013: 4 publications (titles withheld: they name people)
+  - 2012: 1 publications (titles withheld: they name people)
+  - 8 publications without a period in the title (titles withheld: they name people)
+- **A07** Tassi di assenza del personale ([section](http://trasparenzamonterossocalabro.asmenet.it/index.php?action=index&p=314))
+  - 2014 (whole year): ASSENZE/PRESENZE MARZO 2014 · Comune Monterosso C. · Comune di Monterosso Calabro — 3 files (PDF)
+  - 2013 (whole year): Comune di Monterosso C. · Comune Monterosso C. · Comune di Monterosso Calabro — 3 files (PDF)
 
 ### Parghelia (102026)
 
@@ -12169,6 +13903,39 @@ Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionli
   - current: AVVISO DI AVVENUTO DEPOSITO DELLA VARIANTE Variante Urbanistica, Apposizione del Vincolo Preordinato all’Esproprio e Dichiarazione di Pubblica Utilità (Ai sensi dell’art. 30, comma 10 della L.R. n. 19/2002 e ss.mm.ii., degli artt. 10 e 19 del D.P.R. 327/2001 e del D.Lgs. 36/2023) · Pianificazione e governo del territorio — 1 files (?)
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2))
   - 2026: APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE PIAO 2026-2028 · Piano triennale per la prevenzione della corruzione e della trasparenza · APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE PIAO 2026-2028 · Fascicolo documentale — 8 files (?)
+
+### Pizzo (102027)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzapizzo.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzapizzo.asmenet.it/index.php?action=index&p=337))
+  - 2025: APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2025/2027 · Bilancio preventivo — 5 files (PDF)
+  - 2023: APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2023/2025 — 4 files (PDF)
+  - 2021: approvazione bilancio previsionale 2021/2023 — 7 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzapizzo.asmenet.it/index.php?action=index&p=337))
+  - 2024: RENDICONTO ESERCIZIO FINANZIARIO 2024.ESAME ED APPROVAZIONE · Bilancio consuntivo — 5 files (PDF)
+  - 2023: RENDICONTO ESERCIZIO FINANZIARIO 2023 ESAME ED APPROVAZIONE — 1 files (PDF)
+  - 2022: RENDICONTO ESERCIZIO FINANZIARIO 2022 ESAME ED APPROVAZIONE · N. 10-2022-CS-CC RENDICONTO ESERCIZIO FINANZIARIO 2021 ESAME ED APPROVAZIONEN. 10-2022-CS-CC RENDICO · Link al Rendiconto dell'esercizio 2022 · Bilancio consuntivo — 27 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzapizzo.asmenet.it/index.php?action=index&p=345))
+  - 2025 (whole year): Indicatore annuale tempestività dei pagamenti 2025 · Indicatore annuale di tempestività dei pagamenti — 1 files (PDF)
+  - 2025-Q1: STOCK TRIMESTRALE DEL DEBITO · Indicatore trimestrale di tempestività dei pagamenti — 1 files (PDF)
+  - 2021 (whole year): indicatore tempestività pagamenti anno 2021 · Indicatore annuale di tempestività dei pagamenti — 1 files (PDF)
+  - without a period in the title: tempestività pagamenti 4 trimestre · TERZO TRIMESTRE TEMPESTIVITA' PAGAMENTI · STOCK DEL DEBITO · Indicatore annuale di tempestività dei pagamenti
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](http://trasparenzapizzo.asmenet.it/index.php?action=index&p=334))
+  - 2025: 1 publications (titles withheld: they name people)
+  - 2024: 2 publications (titles withheld: they name people)
+  - 2021: 1 publications (titles withheld: they name people)
+  - 158 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](http://trasparenzapizzo.asmenet.it/index.php?action=index&p=312))
+  - 2026: INCARICO DI ELEVATA QUALIFICAZIONE AI SENSI DEL CONTRATTO COLLETTIVO NAZIONALE DI LAVORO DEL COMPARTO FUNZIONI LOCALI-SETTORE TRIBUTI,PERSONALE E AFFARI ISTITUZIONALI AD INTERIM AL SEGRETARIO DOTT.DOMENICO LIBERO SCUGLIA — 1 files (PDF)
+  - 2025: MODIFICA SEZIONE FABBISOGNO DEL PERSONALE -P.I.A.O. 2025-2027 · INTEGRAZIONE SEZIONE FABBISOGNO DEL PERSONALE - PIAO 2025-2027 · MODIFICA SEZIONE FABBISOGNO DEL PERSONALE- P.I.A.O.2025-2027 — 10 files (PDF)
+  - 2020: IMPEGNO DI SPESA E LIQUIDAZONE ANF AL PERSONALE DIPENDENTE A TEMPO INDETERMINATO EX L.U.S. IV TRIMESTRE 2020 I TRIMESTRE 2021. · DETERMINAZIONE LIMITE DI SPESA PER NUOVE ASSUNZIONI AI SENSI DEL D.M. MINISTERO DELL'INTERNO 17 MARZO 2020.ANNO 2023 — 2 files (PDF)
+  - without a period in the title: TRASFORMAZIONE DEL RAPPORTO DI LAVORO DA PART TIME A FULL TIME PER MARCHESE ROSANNA · TRASFORMAZIONE DEL RAPPORTO DI LAVORO DA PART TIME A FULL TIME PER BELSITO SEBASTIANO · CONTRATTO INDIVIDUALE DI LAVORO A TEMPO PIENO E INDETERMINATO IN ESECUZIONE DELLA PROCEDURA COMPARATIVA PER PROGRESSIONE VERTICALE RISERVATA AL PERSONALE INTERNO. PER CUTRI' ERMANNA …
+- **A07** Tassi di assenza del personale ([section](http://trasparenzapizzo.asmenet.it/index.php?action=index&p=314))
+  - 2026 (whole year): MALATTIA LUGLIO 2026 · MALATTIA GIUGNO 2026 · ASSENE MALATTIA MESE MAGGIO 2026 — 7 files (XLS)
+  - 2025 (whole year): TASSI ASSENZA DICEMBRE 2025 · TASSI ASSENZA NOVEMBRE 2025 · malattia settembre 2025 — 11 files (XLS)
+  - 2024 (whole year): tassi assenza dicembre 2024 · tassi assenza novembre 2024 · tassi assenza mese di ottobre 2024 — 13 files (XLS)
+  - without a period in the title: tassi di assenza mese di Maggio
 
 ### Polia (102029)
 
@@ -12212,6 +13979,27 @@ Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionli
   - 2024 (whole year): Tassi di assenza anno 2024 · Fascicolo documentale — 1 files (?)
   - 2023 (whole year): Tassi di assenza anno 2023 · Fascicolo documentale — 1 files (?)
   - 2022 (whole year): Tassi di assenza anno 2022 · Fascicolo documentale — 1 files (?)
+
+### Sant'Onofrio (102036)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzasantonofrio.asmenet.it/)
+
+- **A01** Bilancio di previsione ([section](http://trasparenzasantonofrio.asmenet.it/index.php?action=index&p=337))
+  - 2026: Bilancio di previsione 2026-2028 · DUP 2026-2028 — 7 files (PDF)
+  - 2025: BILANCIO DI PREVISIONE 2025-2027 · DUP 2025-2027 — 6 files (PDF)
+  - 2024: bilancio di previsione 2024-2026 — 4 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](http://trasparenzasantonofrio.asmenet.it/index.php?action=index&p=337))
+  - 2025: Rendiconto 2025 — 7 files (PDF)
+  - 2024: rendiconto 2024 — 7 files (ZIP, PDF)
+  - 2022: APPROVAZIONE DELLA RELAZIONE SULLA GESTIONE (ART. 151, COMMA 6 E ART. 231, COMMA 1, D.LGS. N. 267/2000 E ART. 11, COMMA. 6, D.LGS. N. 118/2011), DELLA NOTA INTEGRATIVA E DELLO SCHEMA DI RENDICONTO DELL’ESERCIZIO 2022 — 2 files (PDF, ZIP)
+- **A04** Indicatore di tempestività dei pagamenti ([section](http://trasparenzasantonofrio.asmenet.it/index.php?action=index&p=345))
+  - 2021 (whole year): INDICATORE TEMPESTIVITA' DEI PAGAMENTI 2021 — 1 files (PDF)
+  - 2020 (whole year): INDICATORE TEMPESTIVITA' DEI PAGAMENTI 2020 — 1 files (PDF)
+  - 2019 (whole year): INDICATORE TEMPESTIVITA' DEI PAGAMENTI 2019 — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](http://trasparenzasantonofrio.asmenet.it/index.php?action=index&p=339))
+  - without a period in the title: PATRIMONIO INVENTARIO BENI IMMOBILI E MOBILI
+- **A10** Pianificazione e governo del territorio ([section](http://trasparenzasantonofrio.asmenet.it/index.php?action=index&p=295))
+  - current: PIANO REGOLATORE GENERALE — 2 files (PDF)
 
 ### Vallelonga (102045)
 

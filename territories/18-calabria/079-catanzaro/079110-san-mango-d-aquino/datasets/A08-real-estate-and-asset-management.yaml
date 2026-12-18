@@ -3,14 +3,18 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Mango D'Aquino"
+landing_page: http://trasparenzasanmangodaquino.asmenet.it/index.php?action=index&p=339
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: http://trasparenzasanmangodaquino.asmenet.it/index.php?action=index&p=339&event=vediallegato&id=165&seq=fileupload&allegato=fileupload&bid=621
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 1 periods are listed. 1 more publications whose title gives no period, e.g. 'Patrimonio immobiliare comunale'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

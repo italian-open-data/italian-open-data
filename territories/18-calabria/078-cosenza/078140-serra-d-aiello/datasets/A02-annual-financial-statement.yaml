@@ -3,14 +3,18 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Serra D'Aiello"
+landing_page: http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=337
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=379&event=vediallegato&id=462&seq=fileupload&allegato=fileupload&bid=697
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 1 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

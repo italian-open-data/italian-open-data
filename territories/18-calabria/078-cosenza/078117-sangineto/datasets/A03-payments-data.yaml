@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sangineto"
+landing_page: http://trasparenzasangineto.asmenet.it/index.php?action=index&p=365
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: http://trasparenzasangineto.asmenet.it/index.php?action=index&p=365&event=vediallegato&id=888&seq=fileupload&allegato=fileupload&bid=691
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: http://trasparenzasangineto.asmenet.it/index.php?action=index&p=365&event=vediallegato&id=887&seq=fileupload&allegato=fileupload&bid=691
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: http://trasparenzasangineto.asmenet.it/index.php?action=index&p=365&event=vediallegato&id=886&seq=fileupload&allegato=fileupload&bid=691
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'UTILIZZO RISORSE PUBBLICHE ART. 4-BIS DLGS 33/2013 AL 31/03/2024'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

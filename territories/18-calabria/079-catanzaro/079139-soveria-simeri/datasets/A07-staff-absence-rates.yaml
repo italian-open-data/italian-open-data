@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Soveria Simeri"
+landing_page: http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=314
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2014-Q4"
+    distributions:
+      - url: http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=224&seq=fileupload&allegato=fileupload&bid=590
+        declared_format: PDF
+      - url: http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=223&seq=fileupload&allegato=fileupload&bid=590
+        declared_format: PDF
+      - url: http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=222&seq=fileupload&allegato=fileupload&bid=590
+        declared_format: PDF
+  - period: "2014-Q2"
+    distributions:
+      - url: http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=196&seq=fileupload&allegato=fileupload&bid=590
+        declared_format: PDF
+      - url: http://trasparenzasoveriasimeri.asmenet.it/index.php?action=index&p=314&event=vediallegato&id=193&seq=fileupload&allegato=fileupload&bid=590
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

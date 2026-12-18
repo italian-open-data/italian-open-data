@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cerisano"
+landing_page: http://trasparenzacerisano.asmenet.it/index.php?action=index&p=312
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: http://trasparenzacerisano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=414&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: http://trasparenzacerisano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=414&seq=fileupload_1&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: http://trasparenzacerisano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=414&seq=fileupload_2&allegato=fileupload&bid=588
+        declared_format: PDF
+  - period: "2015"
+    distributions:
+      - url: http://trasparenzacerisano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=85&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: http://trasparenzacerisano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=87&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: http://trasparenzacerisano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=86&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+  - period: "2014"
+    distributions:
+      - url: http://trasparenzacerisano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=84&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: http://trasparenzacerisano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=82&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
+      - url: http://trasparenzacerisano.asmenet.it/index.php?action=index&p=312&event=vediallegato&id=83&seq=fileupload&allegato=fileupload&bid=588
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."
