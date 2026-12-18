@@ -20,7 +20,8 @@
 #
 # Why each item is not up to date (and who must act) is on the site: reasons.html.
 #
-# To add provinces: Actions → Update → Run workflow, with their ISTAT codes in "province" ("073 074 075").
+# To add provinces: list their ISTAT codes in survey/provinces-to-add.txt (one per line), or Actions → Update →
+# Run workflow, with the codes in "province" ("073 074 075").
 #
 # One-time setup in the repository settings: Settings → Pages → Source: "GitHub Actions".
 name: Update
@@ -92,24 +93,38 @@ jobs:
         run: dotnet publish src/ItalianOpenData.Cli -c Release -r linux-x64 -o out
 
       # Provinces to add are surveyed whole; their municipalities, never read, then come first in every other step.
+      # They come from the "province" input or from survey/provinces-to-add.txt, which survives a run that GitHub
+      # drops from its queue: a province leaves the file only once its survey is done.
       - name: Survey the platforms
         env:
           PROVINCE: ${{ inputs.province }}
         run: |
-          codes=$(echo "$PROVINCE" | tr ',;' '  ')
-          if [ -n "${codes// /}" ]; then
+          queue=survey/provinces-to-add.txt
+          codes=$( { echo "$PROVINCE"; [ -f "$queue" ] && sed 's/#.*//' "$queue"; } | tr ',; ' '\n\n\n' | grep -v '^$' | sort -u || true)
+          if [ -n "$codes" ]; then
             for code in $codes; do
               if ! [[ "$code" =~ ^[0-9]{3}$ ]]; then
                 echo "::error::'$code' is not a 3-digit ISTAT province code"
                 exit 1
               fi
             done
-            # One province that fails does not lose the others: it is named, to start again.
+            # One province that fails does not lose the others: it stays in the file, for the next run.
+            left=""
             for code in $codes; do
-              if ! ./out/iod survey --province "$code" | tee -a work.log; then
-                echo "::error::the survey of province $code failed: start it again with province $code"
+              if ./out/iod survey --province "$code" | tee -a work.log; then
+                :
+              else
+                echo "::error::the survey of province $code failed: the next run tries it again"
+                left="$left $code"
               fi
             done
+            if [ -f "$queue" ]; then
+              { grep '^#' "$queue" || true; for code in $left; do echo "$code"; done; } > "$queue.new"
+              mv "$queue.new" "$queue"
+            fi
+            if [ -n "$left" ]; then
+              echo "iod: work left for the next run" >> work.log
+            fi
           else
             ./out/iod survey --max-age 30 --budget 45 | tee -a work.log
           fi

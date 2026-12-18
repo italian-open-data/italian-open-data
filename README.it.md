@@ -1044,7 +1044,9 @@ inesistente; il robots.txt viene riletto quando la voce invecchia. La pagina *Pe
 comune deve aprire ai programmi (da contattare), il comune deve correggere i link rotti, noi dobbiamo scrivere un
 adattatore, oppure nessuno (un errore temporaneo).
 
-Per aggiungere province: su GitHub, *Actions → Update → Run workflow*, con i loro codici ISTAT in
+Per aggiungere province: scrivere i loro codici ISTAT in [`survey/provinces-to-add.txt`](survey/provinces-to-add.txt),
+uno per riga (il giro successivo li prende e toglie ciascuno una volta censito); oppure su GitHub, *Actions → Update →
+Run workflow*, con i codici in
 "province" (ad esempio `072` per Bari, oppure `073 074 075` per tre insieme). Quel giro censisce le province intere
 e crea i loro comuni (provincia e regione dall'elenco ISTAT); da lì in poi l'aggiornamento li legge per primi,
 perché non sono mai stati letti, giro dopo giro finché non sono letti tutti.

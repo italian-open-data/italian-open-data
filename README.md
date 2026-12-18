@@ -1041,7 +1041,9 @@ municipality or file that could not be read, grouped by who must act: the munici
 (to be contacted), the municipality must fix broken links, we must write an adapter, or nobody (a temporary
 failure).
 
-To add provinces: on GitHub, *Actions → Update → Run workflow*, with their ISTAT codes in "province"
+To add provinces: list their ISTAT codes in [`survey/provinces-to-add.txt`](survey/provinces-to-add.txt), one per
+line (the next run takes them and removes each once surveyed); or on GitHub, *Actions → Update → Run workflow*,
+with the codes in "province"
 (e.g. `072` for Bari, or `073 074 075` for three at once). That run surveys the whole provinces and creates their
 municipalities (province and region from the ISTAT list); from then on the update reads them first, because they
 were never read, run after run until they are all read.

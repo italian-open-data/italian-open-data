@@ -1,0 +1,12 @@
+# Provinces to add to the index: one 3-digit ISTAT code per line (a comment after "#" is allowed).
+# The update surveys each one whole at its next run, then removes it from this file; a province whose survey
+# fails stays here and is tried again at the run after.
+061 # Caserta
+062 # Benevento
+063 # Napoli
+064 # Avellino
+065 # Salerno
+070 # Campobasso
+094 # Isernia
+076 # Potenza
+077 # Matera
