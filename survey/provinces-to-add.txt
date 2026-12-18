@@ -1,3 +1,20 @@
 # Provinces to add to the index: one 3-digit ISTAT code per line (a comment after "#" is allowed).
 # The update surveys each one whole at its next run, then removes it from this file; a province whose survey
 # fails stays here and is tried again at the run after.
+066  # L'Aquila
+067  # Teramo
+068  # Pescara
+069  # Chieti
+056  # Viterbo
+057  # Rieti
+058  # Roma
+059  # Latina
+060  # Frosinone
+112  # Sassari (Sardinia's 2023 codes, as IndicePA gives them)
+113  # Nord-Est Sardegna
+114  # Nuoro
+115  # Oristano
+116  # Ogliastra
+117  # Medio Campidano
+118  # Cagliari
+119  # Sulcis Iglesiente

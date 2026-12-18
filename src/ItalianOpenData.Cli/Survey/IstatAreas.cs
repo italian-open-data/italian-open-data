@@ -42,6 +42,30 @@ public static class IstatAreas
                 new AreaRef(row[0].Trim().PadLeft(2, '0'), row[10].Trim(), null));
         }
 
+        // Sardinia's provinces as reorganised by regional law 9/2023: IndicePA already gives its municipalities
+        // these codes, while the ISTAT list still has the old ones (090, 091, 092, 095, 111). Added only while missing.
+        var sardinia = areas.Values.FirstOrDefault(a => a.Region.IstatCode == "20")?.Region;
+        if (sardinia is not null)
+        {
+            foreach (var (code, name) in SardiniaProvinces)
+            {
+                areas.TryAdd(code, new Areas(new AreaRef(code, name, null), sardinia));
+            }
+        }
+
         return areas;
     }
+
+    /// <summary>Codes as IndicePA uses them, matched to the provinces by their municipalities (Olbia 113, Tortolì 116…).</summary>
+    internal static readonly (string Code, string Name)[] SardiniaProvinces =
+    [
+        ("112", "Sassari"),
+        ("113", "Nord-Est Sardegna"),
+        ("114", "Nuoro"),
+        ("115", "Oristano"),
+        ("116", "Ogliastra"),
+        ("117", "Medio Campidano"),
+        ("118", "Cagliari"),
+        ("119", "Sulcis Iglesiente"),
+    ];
 }

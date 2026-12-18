@@ -44,13 +44,28 @@ public static class IndicePa
             var istat = Text(record, "Codice_comune_ISTAT");
             var ipa = Text(record, "Codice_IPA");
 
-            // Category L6 also holds a few consortia: keep only the municipalities themselves.
-            if (name is null || istat is null || ipa is null || !name.StartsWith("Comune di ", StringComparison.OrdinalIgnoreCase) || istat.Length != 6)
+            // Category L6 also holds a few consortia: keep only the municipalities themselves. Rome is listed as
+            // "Roma Capitale", without "Comune di".
+            if (name is null || istat is null || ipa is null || istat.Length != 6)
             {
                 continue;
             }
 
-            result.Add(new IpaMunicipality(istat, name["Comune di ".Length..].Trim(), ipa, Text(record, "Sito_istituzionale")));
+            string municipality;
+            if (name.StartsWith("Comune di ", StringComparison.OrdinalIgnoreCase))
+            {
+                municipality = name["Comune di ".Length..].Trim();
+            }
+            else if (name.Equals("Roma Capitale", StringComparison.OrdinalIgnoreCase))
+            {
+                municipality = "Roma";
+            }
+            else
+            {
+                continue;
+            }
+
+            result.Add(new IpaMunicipality(istat, municipality, ipa, Text(record, "Sito_istituzionale")));
         }
 
         return result.OrderBy(m => m.IstatCode, StringComparer.Ordinal).ToList();

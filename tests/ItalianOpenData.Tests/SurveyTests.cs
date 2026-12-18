@@ -284,6 +284,19 @@ public class IndicePaTests
         var municipality = Assert.Single(IndicePa.Parse(json));
         Assert.Equal(new IpaMunicipality("071020", "Cerignola", "c_c514", "www.comune.cerignola.fg.it"), municipality);
     }
+
+    [Fact]
+    public void Keeps_Rome_listed_as_Roma_Capitale()
+    {
+        using var json = JsonDocument.Parse("""
+            {"success": true, "result": {"records": [
+              {"Codice_IPA": "c_h501", "Denominazione_ente": "Roma Capitale", "Codice_comune_ISTAT": "058091", "Sito_istituzionale": "www.comune.roma.it"},
+              {"Codice_IPA": "cmrc", "Denominazione_ente": "Citta' Metropolitana di Roma Capitale", "Codice_comune_ISTAT": "058091", "Sito_istituzionale": null}
+            ]}}
+            """);
+        var rome = Assert.Single(IndicePa.Parse(json));
+        Assert.Equal(("058091", "Roma", "c_h501"), (rome.IstatCode, rome.Name, rome.IpaCode));
+    }
 }
 
 public class DnsAnswerTests

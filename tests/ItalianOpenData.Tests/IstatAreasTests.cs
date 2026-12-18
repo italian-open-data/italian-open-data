@@ -21,4 +21,16 @@ public class IstatAreasTests
         Assert.Equal(("072", "Bari", "BA"), (bari.Province.IstatCode, bari.Province.Name, bari.Province.Code));
         Assert.Equal(("16", "Puglia"), (bari.Region.IstatCode, bari.Region.Name));
     }
+
+    [Fact]
+    public void Adds_the_new_sardinian_codes_that_IndicePA_uses()
+    {
+        var areas = IstatAreas.Parse(Sample + "20;090;090;047;090047;Olbia;Olbia;;5;Isole;Sardegna;Sassari;2;0;SS;90047\r\n");
+
+        var gallura = areas["113"];
+        Assert.Equal(("113", "Nord-Est Sardegna"), (gallura.Province.IstatCode, gallura.Province.Name));
+        Assert.Equal(("20", "Sardegna"), (gallura.Region.IstatCode, gallura.Region.Name));
+        Assert.Equal("Sassari", areas["090"].Province.Name); // the old code stays
+        Assert.False(IstatAreas.Parse(Sample).ContainsKey("113")); // no Sardinia in the file, nothing added
+    }
 }
