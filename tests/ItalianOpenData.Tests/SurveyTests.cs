@@ -170,6 +170,7 @@ public class HtmlLinksTests
     [InlineData("www.comune.stornara.fg.it.", "https://www.comune.stornara.fg.it/")]
     [InlineData("  https://WWW.Comune.Foggia.IT/it ", "https://www.comune.foggia.it/it")]
     [InlineData("http://www.comune.carpino.fg.it", "http://www.comune.carpino.fg.it/")]
+    [InlineData("www://comune.serrata.it", "https://comune.serrata.it/")]
     public void Normalizes_indicepa_addresses(string raw, string expected)
     {
         Assert.Equal(expected, HtmlLinks.NormalizeWebsite(raw)?.AbsoluteUri);

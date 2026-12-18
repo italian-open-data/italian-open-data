@@ -32,6 +32,9 @@ public static partial class TitleParser
         return year;
     }
 
+    /// <summary>The latest year a title may name as its period: next year (a budget for next year is published now).</summary>
+    public static int MaxYear => DateTime.UtcNow.Year + 1;
+
     /// <summary>The period of exactly the expected kind, with no fallback to the year.</summary>
     public static Period? Exact(string text, PeriodKind expected)
     {
@@ -41,8 +44,10 @@ public static partial class TitleParser
         }
 
         var clean = ActNumberRegex().Replace(LawDateRegex().Replace(DateRegex().Replace(text.Replace('_', ' ').ToLowerInvariant(), " "), " "), " ");
-        var yearMatch = YearRegex().Match(clean);
-        if (!yearMatch.Success)
+
+        // A number such as "determina n. 2099" is not a year: only years up to next year are periods.
+        var yearMatch = YearRegex().Matches(clean).FirstOrDefault(m => int.Parse(m.Groups[1].ValueSpan, CultureInfo.InvariantCulture) <= MaxYear);
+        if (yearMatch is null)
         {
             return null;
         }

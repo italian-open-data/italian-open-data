@@ -141,7 +141,10 @@ clean file is under 50 MB. The pilot aims for **zero or one** copy.
    transparency sections built as a tree of **WordPress pages** with the AGID municipal theme (Turi,
    Cellamare): instead of opening every page it asks WordPress's public REST API (`/wp-json/wp/v2/pages`
    and `/media`, the API every WordPress page announces) for the pages below a section, one request per
-   level, and for the files of the editions it keeps. `iod apply` only writes proposals from adapters marked
+   level, and for the files of the editions it keeps. The seventh reads **Asmenet** (the ASMEL consortium's
+   AV2 portals, `trasparenza<nome>.asmenet.it`: 62 municipalities of Calabria and Sicily): each section is a
+   tree of pages whose tables list date, subject, notes and files, all rows in the page; it follows up to
+   12 subsections, undated ones first, then the newest years. `iod apply` only writes proposals from adapters marked
    `available` in `catalog/platforms.yaml`. The survey prefers the transparency address a record
    already holds, and never takes the albo pretorio for the transparency section. Together they found
    an edition for 183 of 240 dataset searches (20 municipalities) with no human help; on Foggia, where the pilot was

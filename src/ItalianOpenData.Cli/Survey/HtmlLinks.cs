@@ -148,9 +148,14 @@ public static partial class HtmlLinks
         }
 
         var text = raw.Trim();
-        if (!text.Contains("://", StringComparison.Ordinal))
+        var separator = text.IndexOf("://", StringComparison.Ordinal);
+        if (separator < 0)
         {
             text = "https://" + text;
+        }
+        else if (text[..separator].ToLowerInvariant() is "www" or "htp" or "htps" or "htttp" or "htttps" or "hhtp" or "hhtps")
+        {
+            text = "https://" + text[(separator + 3)..]; // a mistyped scheme, as in "www://comune.serrata.it"
         }
 
         if (!Uri.TryCreate(text, UriKind.Absolute, out var uri) || (uri.Scheme != Uri.UriSchemeHttp && uri.Scheme != Uri.UriSchemeHttps))

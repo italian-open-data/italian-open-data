@@ -153,7 +153,7 @@ platforms:
     # trasparenza<nome>.asmenet.it (asmecal.it in Calabria), the same portal for every member: a tree of section
     # pages (index.php?action=index&p=N) whose leaves list rows with dates, a description and attached files
     # (event=vediallegato). robots.txt forbids only /cache/. Some members run a copy on their own domain.
-    adapter: planned
+    adapter: available
     match_host: ['(^|\.)asmenet\.it$', '(^|\.)asmecal\.it$']
     match_html: ['AV2 Framework']
     seen_in: Aprigliano, Bonifati, Calopezzati, Campana, Sant'Andrea Apostolo

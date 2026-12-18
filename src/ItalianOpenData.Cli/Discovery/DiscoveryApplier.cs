@@ -284,7 +284,8 @@ public static partial class DiscoveryApplier
         b.Append(population is null
             ? "population: null\n"
             : string.Create(CultureInfo.InvariantCulture, $"population: {{ value: {population.Value}, year: {population.Year}, source: {Quote(population.Source)} }}\n"));
-        b.Append(CultureInfo.InvariantCulture, $"website: {Url(entry?.Website ?? entry?.WebsiteListed)}\n");
+        // Only a usable address: IndicePA holds typos ("www://…") that would make the whole record invalid.
+        b.Append(CultureInfo.InvariantCulture, $"website: {Url(entry?.Website ?? HtmlLinks.NormalizeWebsite(entry?.WebsiteListed)?.AbsoluteUri)}\n");
         b.Append(CultureInfo.InvariantCulture, $"transparency_section: {Url(discovery.TransparencyUrl)}\n");
         b.Append("open_data_portal: null\n");
         b.Append("federated_catalogs: []\n");

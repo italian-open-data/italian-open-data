@@ -145,7 +145,10 @@ personali; il file pulito pesa meno di 50 MB. Nella sperimentazione puntiamo a *
    WordPress** con il tema AGID dei comuni (Turi, Cellamare): invece di aprire ogni pagina chiede
    all'API REST pubblica di WordPress (`/wp-json/wp/v2/pages` e `/media`, l'API che ogni pagina
    WordPress annuncia) le pagine sotto una sezione, una richiesta per livello, e i file delle edizioni
-   che tiene. `iod apply` scrive
+   che tiene. Il settimo legge **Asmenet** (i portali AV2 del consorzio ASMEL,
+   `trasparenza<nome>.asmenet.it`: 62 comuni di Calabria e Sicilia): ogni sezione è un albero di pagine le cui
+   tabelle elencano data, oggetto, note e file, con tutte le righe nella pagina; segue fino a 12 sottosezioni,
+   prima quelle senza anno, poi gli anni più recenti. `iod apply` scrive
    solo le proposte degli adattatori segnati `available` in `catalog/platforms.yaml`. Il censimento
    preferisce l'indirizzo della trasparenza già presente in una scheda e non scambia mai l'albo
    pretorio per la sezione trasparenza. Insieme hanno trovato un'edizione per 183 ricerche su 240 (20 comuni)
