@@ -1031,8 +1031,9 @@ volta, legge tutti i comuni che la usano), un dato che l'adattatore non ha ricon
 revisione delle schede proposte dal programma. Le schede riviste da una persona non vengono mai
 riscritte da un programma.
 
-Ogni passo ha un tempo massimo: finito quello non comincia niente di nuovo, e il giro successivo, che GitHub
-tiene in attesa, continua subito. Un giro che non trova niente di dovuto finisce in un paio di minuti e non fa
+Ogni passo ha un tempo massimo: finito quello non comincia niente di nuovo, e il giro avvia da sé il successivo,
+che continua subito (la pianificazione ogni 2 ore è la riserva: GitHub avvia in ritardo i giri pianificati quando è
+carico). Un giro che non trova niente di dovuto finisce in un paio di minuti e non fa
 commit. Così nessun giro si avvicina al limite di tempo di GitHub, per quanti comuni ci siano: ciò che è dovuto
 viene letto appena lo è.
 

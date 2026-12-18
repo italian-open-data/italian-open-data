@@ -266,7 +266,7 @@ paga solo quando cambia il codice: il workflow tiene il binario in cache.
 
 | Workflow | Quando | Cosa fa |
 |---|---|---|
-| `update.yml` | ogni 2 ore al minuto 17 + avvio manuale (con "province": aggiunge province, censite per intero) | solo ciò che è dovuto (prima il mai letto; poi ciò che è vecchio; gli errori dopo un'attesa che dipende dal motivo): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod run --max-age 7 --budget 120` → commit e pubblicazione del sito solo se qualcosa è cambiato; un giro che si ferma al suo tempo lascia il resto al successivo, che GitHub tiene in attesa; tiene aggiornata una sola issue, *Records to review*, con le schede fermate o con un'edizione più recente; una sola issue, *Update failed*, con un commento per ogni giro fallito |
+| `update.yml` | ogni 2 ore al minuto 17 + avvio manuale (con "province": aggiunge province, censite per intero) | solo ciò che è dovuto (prima il mai letto; poi ciò che è vecchio; gli errori dopo un'attesa che dipende dal motivo): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod run --max-age 7 --budget 120` → commit e pubblicazione del sito solo se qualcosa è cambiato; un giro che si ferma al suo tempo avvia da sé il successivo (fino a 24 di fila); tiene aggiornata una sola issue, *Records to review*, con le schede fermate o con un'edizione più recente; una sola issue, *Update failed*, con un commento per ogni giro fallito |
 | `ci.yml` | a ogni push e pull request | test, compilazione AOT, `iod validate` |
 | `site.yml` | a ogni push su `main` che cambia codice o dati + avvio manuale | `iod site` → pubblica il sito, dai dati già nel repository (nessuna richiesta ai siti dei comuni) |
 

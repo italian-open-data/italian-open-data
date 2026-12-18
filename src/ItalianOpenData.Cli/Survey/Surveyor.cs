@@ -73,7 +73,26 @@ public sealed class Surveyor
                     return null;
                 }
 
-                var entry = await SurveyAsync(m, cancellationToken);
+                SurveyEntry entry;
+                try
+                {
+                    entry = await SurveyAsync(m, cancellationToken);
+                }
+                catch (Exception ex) when (ex is not OperationCanceledException || !cancellationToken.IsCancellationRequested)
+                {
+                    // A fault of ours on one site must not lose the survey of all the others: recorded, tried again later.
+                    entry = new SurveyEntry
+                    {
+                        IstatCode = m.IstatCode,
+                        Name = m.Name,
+                        IpaCode = m.IpaCode,
+                        WebsiteListed = m.Website,
+                        SurveyedAt = _clock(),
+                        Result = EnumText.ToSnake(SurveyClass.WebsiteUnreachable),
+                        Problem = $"website: error of the survey itself ({ex.GetType().Name}: {ex.Message})",
+                    };
+                }
+
                 lock (_logLock)
                 {
                     _log.WriteLine($"  {entry.IstatCode} {entry.Name,-30} {entry.Result,-22} {entry.TransparencyPlatform ?? "-",-24} {entry.Problem}");

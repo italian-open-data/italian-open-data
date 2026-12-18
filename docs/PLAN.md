@@ -256,7 +256,7 @@ changes: the workflow caches the binary.
 
 | Workflow | When | What |
 |---|---|---|
-| `update.yml` | every 2 hours at minute 17 + manual start (with "province": add provinces, surveyed whole) | only what is due (never read first; then what got old; failures after a wait by reason): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod run --max-age 7 --budget 120` → commit and publish the site only when something changed; a run that stops on its budget leaves the rest to the next, which GitHub keeps waiting; keeps one issue, *Records to review*, with the records held or with a newer edition; keeps one issue, *Update failed*, with a comment per failed run |
+| `update.yml` | every 2 hours at minute 17 + manual start (with "province": add provinces, surveyed whole) | only what is due (never read first; then what got old; failures after a wait by reason): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod run --max-age 7 --budget 120` → commit and publish the site only when something changed; a run that stops on its budget starts the next one itself (up to 24 in a row); keeps one issue, *Records to review*, with the records held or with a newer edition; keeps one issue, *Update failed*, with a comment per failed run |
 | `ci.yml` | every push and pull request | tests, AOT build, `iod validate` |
 | `site.yml` | every push to `main` that changes code or data + manual start | `iod site` → publish the site, from the data already in the repository (no request to municipal websites) |
 

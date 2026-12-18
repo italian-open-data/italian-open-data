@@ -34,8 +34,13 @@ on:
         description: "Add provinces to the index: their 3-digit ISTAT codes, separated by spaces or commas (e.g. 072 for Bari; 073 074 075). Leave empty for a normal run."
         required: false
         default: ""
+      chain:
+        description: "Runs started one after the other by the update itself because work was left (leave 0)."
+        required: false
+        default: "0"
 
 permissions:
+  actions: write # to start the next run when work is left
   contents: write
   pages: write
   id-token: write
@@ -43,6 +48,10 @@ permissions:
 
 # Never two runs writing at the same time. GitHub keeps at most one run waiting: the next one starts as soon as this
 # one ends, and the others scheduled meanwhile are dropped (they would read the same things).
+#
+# GitHub starts scheduled runs late, or not at all, when it is busy (on the first night: 2 hours late, and half of
+# them never started). So a run that leaves work starts the next one itself (last step), up to 24 in a row; the
+# schedule is the fallback.
 concurrency:
   group: data
   cancel-in-progress: false
@@ -53,10 +62,17 @@ jobs:
     # Budgets below: 45 + 120 + 120 minutes, plus build, apply, score and the site; one item read when a budget
     # runs out can still take a few minutes.
     timeout-minutes: 330
+    defaults:
+      run:
+        shell: bash # with pipefail: "iod … | tee" fails when iod fails
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
+      # The latest commit of the branch, not the one of the event: a run that waited in the queue would otherwise
+      # read stale data, and its commit would conflict with the run before it.
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
 
       # The AOT binary is rebuilt only when the source code changes.
       - name: Restore the iod binary
@@ -88,8 +104,11 @@ jobs:
                 exit 1
               fi
             done
+            # One province that fails does not lose the others: it is named, to start again.
             for code in $codes; do
-              ./out/iod survey --province "$code" | tee -a work.log
+              if ! ./out/iod survey --province "$code" | tee -a work.log; then
+                echo "::error::the survey of province $code failed: start it again with province $code"
+              fi
             done
           else
             ./out/iod survey --max-age 30 --budget 45 | tee -a work.log
@@ -165,15 +184,31 @@ jobs:
             gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body-file body.md
           fi
 
-      - if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+      - name: Start the next run if work is left
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHAIN: ${{ inputs.chain || '0' }}
+        run: |
+          if ! grep -q '^iod: work left for the next run' work.log; then
+            exit 0
+          fi
+          if [ "$CHAIN" -ge 24 ]; then
+            echo "24 runs in a row: the schedule takes over." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/dispatches" \
+            -f ref="$GITHUB_REF_NAME" -f "inputs[province]=" -f "inputs[chain]=$((CHAIN + 1))"
+          echo "Next run started (number $((CHAIN + 1)) in a row)." | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - if: steps.commit.outputs.changed == 'true' || (github.event_name == 'workflow_dispatch' && inputs.chain == '0')
         uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
-  # The site is published only when something changed (or on a manual start, to publish it anew).
+  # The site is published only when something changed (or on a start by hand, to publish it anew).
   deploy:
     needs: update
-    if: needs.update.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+    if: needs.update.outputs.changed == 'true' || (github.event_name == 'workflow_dispatch' && inputs.chain == '0')
     runs-on: ubuntu-latest
     environment:
       name: github-pages

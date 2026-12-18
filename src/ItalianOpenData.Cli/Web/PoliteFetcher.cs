@@ -158,18 +158,7 @@ public sealed class PoliteFetcher
             total += read;
         }
 
-        var charset = response.Content.Headers.ContentType?.CharSet?.Trim('"');
-        Encoding encoding;
-        try
-        {
-            encoding = charset is null ? Encoding.UTF8 : Encoding.GetEncoding(charset);
-        }
-        catch (ArgumentException)
-        {
-            encoding = Encoding.UTF8;
-        }
-
-        return encoding.GetString(buffer, 0, total);
+        return HttpText.EncodingOf(response.Content.Headers.ContentType?.CharSet).GetString(buffer, 0, total);
     }
 
     private async Task<RobotsInfo> FetchRobotsAsync(Uri url, CancellationToken cancellationToken)
@@ -190,7 +179,7 @@ public sealed class PoliteFetcher
                 return allowAll with { Server = server }; // missing, or an HTML error page served as robots.txt
             }
 
-            var text = await response.Content.ReadAsStringAsync(timeout.Token);
+            var text = await HttpText.ReadAsync(response.Content, timeout.Token);
             return new RobotsInfo(RobotsTxt.Parse(text, CheckOptions.ProductToken), text, server);
         }
         catch (Exception ex) when (ex is HttpRequestException or OperationCanceledException)

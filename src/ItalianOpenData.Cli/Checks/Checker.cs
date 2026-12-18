@@ -246,7 +246,7 @@ public sealed class Checker
                 return RobotsTxt.AllowAll;
             }
 
-            var text = await response.Content.ReadAsStringAsync(timeout.Token).ConfigureAwait(false);
+            var text = await Web.HttpText.ReadAsync(response.Content, timeout.Token).ConfigureAwait(false);
             return RobotsTxt.Parse(text, CheckOptions.ProductToken);
         }
         catch (Exception ex) when (ex is HttpRequestException or TaskCanceledException && !cancellationToken.IsCancellationRequested)
