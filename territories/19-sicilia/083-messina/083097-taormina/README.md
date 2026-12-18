@@ -6,9 +6,9 @@ ISTAT 083097 · Province of Messina · Sicilia · medium municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 71.4 | 100 % | 40 % | 47 / 48 |
+| 71.4 | 100 % | 40 % | 48 / 48 |
 
-Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 19:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 02:49 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -77,13 +77,6 @@ Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 19:31 UTC �
 - Describe the content and the date of the last update on the landing page.
 
 
-## Links that do not work
-
-| Dataset | Link | Problem | Since |
-|---|---|---|---|
-| A09 | <https://taormina.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet&p_p_lifecycle=2&p_p_state=pop_up&p_p_mode=view&p_p_resource_id=downloadAllegato&p_p_cacheability=cacheLevelPage&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4238115&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio> | timeout | 2026-12-17 |
-
-
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
@@ -96,7 +89,7 @@ Method v0.2 · reference date 2026-12-17 · links checked 2026-12-17 19:31 UTC �
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2026 | 2025 | PDF-TEXT | 6 / 6 | 71.7 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2025-Q4 | 2026-Q3 | PDF-TEXT | 3 / 3 | 40 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2026 | 2025 | PDF-IMAGE | 1 / 1 | 59 |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2026 | 2026 | PDF-TEXT | 6 / 7 | 75 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2026 | 2026 | PDF-TEXT | 7 / 7 | 75 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2026 | 2026 | PDF-TEXT | 3 / 3 | 68.3 |

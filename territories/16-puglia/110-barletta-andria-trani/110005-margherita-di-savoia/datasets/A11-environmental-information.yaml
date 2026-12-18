@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Margherita di Savoia"
+landing_page: https://trasparenza.parsec326.it/it/web/margherita-di-savoia/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E946/20/3595154_Misure_a_protezione_ambiente_000004670.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E946/20/3595241_Misureaprotezione_000004675.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E946/20/3595232_attuazionedellalegislazioneambientale_000004674.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

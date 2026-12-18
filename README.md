@@ -22,36 +22,36 @@ and file fingerprints.
 <!-- iod:stats:start -->
 ## Latest figures
 
-*Updated automatically by the update run of 2026-12-17 · scoring method v0.2*
+*Updated automatically by the update run of 2026-12-18 · scoring method v0.2*
 
 | | |
 |---|---:|
 | Municipalities indexed | **954** |
-| Datasets researched | **10904** of 28620 (38.1 %) |
-| Published · Missing · Not applicable · Closed to robots | 1458 · 322 · 2 · 9122 |
-| Links checked | 6335, working **91 %** |
-| Machine-readable files | **1.1 %** of working links (CSV, JSON, XML, GTFS…) |
-| Closed to robots | **521** of 954: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
+| Datasets researched | **10456** of 28620 (36.5 %) |
+| Published · Missing · Not applicable · Closed to robots | 1865 · 421 · 2 · 8168 |
+| Links checked | 8083, working **92.9 %** |
+| Machine-readable files | **1.2 %** of working links (CSV, JSON, XML, GTFS…) |
+| Closed to robots | **464** of 954: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
 
 | Municipality | Publication index | Coverage index | Census |
 |---|---:|---:|---:|
-| Acate | – | – | 0 % |
+| Acate | 58.1 | 88.9 | 30 % |
 | Accadia | 2.9 | 9.1 | 36.7 % |
 | Aci Bonaccorsi 🔒 | 0 | 0 | 40 % |
-| Aci Castello | – | – | 0 % |
+| Aci Castello | 69.1 | 100 | 40 % |
 | Aci Catena 🔒 | 0 | 0 | 40 % |
 | Aci Sant'Antonio 🔒 | 0 | 0 | 70 % |
-| Acireale | – | – | 0 % |
+| Acireale | 74.3 | 100 | 40 % |
 | Acquaformosa | 0 | 0 | 36.7 % |
 | Acquappesa | 21.1 | 45.5 | 36.7 % |
 | Acquaro 🔒 | 0 | 0 | 40 % |
 | Acquaviva Platani | – | – | 0 % |
-| Acquaviva delle Fonti 🔒 | 0 | 0 | 70 % |
+| Acquaviva delle Fonti 🔒 | 0 | 0 | 40 % |
 | Acquedolci | – | – | 0 % |
 | Acri 🔒 | 0 | 0 | 40 % |
 | Adelfia 🔒 | 0 | 0 | 70 % |
 | Adrano 🔒 | 0 | 0 | 70 % |
-| Agira | – | – | 0 % |
+| Agira | 59.7 | 91.7 | 40 % |
 | Agrigento 🔒 | 0 | 0 | 40 % |
 | Aidone | – | – | 0 % |
 | Aiello Calabro 🔒 | 0 | 0 | 40 % |
@@ -59,7 +59,7 @@ and file fingerprints.
 | Alberobello 🔒 | 0 | 0 | 70 % |
 | Alberona 🔒 | 0 | 0 | 70 % |
 | Albi 🔒 | 0 | 0 | 40 % |
-| Albidona 🔒 | 0 | 0 | 70 % |
+| Albidona | – | – | 0 % |
 | Alcamo | 67.1 | 100 | 40 % |
 | Alcara Li Fusi | 66.4 | 100 | 40 % |
 | Alessandria del Carretto | 0 | 0 | 26.7 % |
@@ -80,9 +80,9 @@ and file fingerprints.
 | Amantea 🔒 | 0 | 0 | 70 % |
 | Amaroni 🔒 | 0 | 0 | 40 % |
 | Amato | – | – | 0 % |
-| Amendolara 🔒 | 0 | 0 | 70 % |
+| Amendolara | – | – | 0 % |
 | Andali | – | – | 0 % |
-| Andrano 🔒 | 0 | 0 | 70 % |
+| Andrano 🔒 | 0 | 0 | 40 % |
 | Andria | 68.1 | 100 | 33.3 % |
 | Antillo | – | – | 0 % |
 | Anzano di Puglia 🔒 | 0 | 0 | 70 % |
@@ -100,7 +100,7 @@ and file fingerprints.
 | Avola 🔒 | 0 | 0 | 70 % |
 | Badolato | 63.9 | 100 | 30 % |
 | Bagheria | 58 | 100 | 40 % |
-| Bagnolo del Salento 🔒 | 0 | 0 | 40 % |
+| Bagnolo del Salento | – | – | 0 % |
 | Balestrate 🔒 | 0 | 0 | 70 % |
 | Barcellona Pozzo di Gotto 🔒 | 0 | 0 | 40 % |
 | Bari 🔒 | 0 | 0 | 70 % |
@@ -114,20 +114,20 @@ and file fingerprints.
 | Belpasso | – | – | 0 % |
 | Belsito 🔒 | 0 | 0 | 70 % |
 | Belvedere Marittimo | 50.7 | 90 | 33.3 % |
-| Belvedere di Spinello | – | – | 0 % |
-| Biancavilla | – | – | 0 % |
+| Belvedere di Spinello | 26.9 | 50 | 26.7 % |
+| Biancavilla | 61.5 | 100 | 40 % |
 | Bianchi 🔒 | 0 | 0 | 70 % |
 | Biccari | 57.5 | 91.7 | 40 % |
-| Binetto 🔒 | 0 | 0 | 40 % |
+| Binetto | – | – | 0 % |
 | Bisacquino | – | – | 0 % |
 | Bisceglie | 73.3 | 100 | 36.7 % |
 | Bisignano | 45.6 | 75 | 40 % |
-| Bitetto 🔒 | 0 | 0 | 40 % |
+| Bitetto | – | – | 0 % |
 | Bitonto | 65.4 | 100 | 40 % |
-| Bitritto 🔒 | 0 | 0 | 40 % |
+| Bitritto | – | – | 0 % |
 | Bivona 🔒 | 0 | 0 | 70 % |
 | Blufi | 64.8 | 100 | 33.3 % |
-| Bocchigliero 🔒 | 0 | 0 | 40 % |
+| Bocchigliero | – | – | 0 % |
 | Bolognetta 🔒 | 0 | 0 | 70 % |
 | Bompensiere 🔒 | 0 | 0 | 70 % |
 | Bompietro | 60.6 | 90.9 | 36.7 % |
@@ -135,8 +135,8 @@ and file fingerprints.
 | Borgetto | – | – | 0 % |
 | Borgia 🔒 | 0 | 0 | 70 % |
 | Botricello 🔒 | 0 | 0 | 70 % |
-| Botrugno 🔒 | 0 | 0 | 70 % |
-| Bovino 🔒 | 0 | 0 | 40 % |
+| Botrugno | – | – | 0 % |
+| Bovino | – | – | 0 % |
 | Briatico 🔒 | 0 | 0 | 70 % |
 | Brindisi | – | – | 0 % |
 | Brognaturo 🔒 | 0 | 0 | 70 % |
@@ -149,7 +149,7 @@ and file fingerprints.
 | Buseto Palizzolo | 63.9 | 100 | 40 % |
 | Butera 🔒 | 0 | 0 | 70 % |
 | Caccamo 🔒 | 0 | 0 | 40 % |
-| Caccuri | – | – | 0 % |
+| Caccuri | 42.5 | 66.7 | 40 % |
 | Cagnano Varano | 44.7 | 70 | 33.3 % |
 | Calamonaci | 47.8 | 91.7 | 40 % |
 | Calascibetta | – | – | 0 % |
@@ -158,8 +158,8 @@ and file fingerprints.
 | Calimera 🔒 | 0 | 0 | 70 % |
 | Calopezzati | – | – | 0 % |
 | Caloveto | – | – | 0 % |
-| Caltabellotta | – | – | 0 % |
-| Caltagirone 🔒 | 0 | 0 | 40 % |
+| Caltabellotta | 48.6 | 66.7 | 40 % |
+| Caltagirone 🔒 | 0 | 0 | 70 % |
 | Caltanissetta | – | – | 0 % |
 | Caltavuturo | – | – | 0 % |
 | Camastra 🔒 | 0 | 0 | 70 % |
@@ -181,7 +181,7 @@ and file fingerprints.
 | Cannole 🔒 | 0 | 0 | 70 % |
 | Canosa di Puglia | 70.9 | 100 | 36.7 % |
 | Capaci 🔒 | 0 | 0 | 40 % |
-| Capistrano | – | – | 0 % |
+| Capistrano | 34.2 | 60 | 33.3 % |
 | Capizzi | – | – | 0 % |
 | Capo D'Orlando 🔒 | 0 | 0 | 40 % |
 | Caprarica di Lecce | – | – | 0 % |
@@ -205,22 +205,22 @@ and file fingerprints.
 | Carpignano Salentino | 45.5 | 81.8 | 36.7 % |
 | Carpino 🔒 | 0 | 0 | 70 % |
 | Casabona | – | – | 0 % |
-| Casali del Manco 🔒 | 0 | 0 | 40 % |
+| Casali del Manco 🔒 | 0 | 0 | 70 % |
 | Casalnuovo Monterotaro 🔒 | 0 | 0 | 70 % |
 | Casalvecchio Siculo | – | – | 0 % |
 | Casalvecchio di Puglia | 66.5 | 100 | 36.7 % |
 | Casamassima 🔒 | 0 | 0 | 70 % |
 | Casarano 🔒 | 0 | 0 | 70 % |
 | Cassano Allo Ionio | 62.6 | 100 | 40 % |
-| Cassano delle Murge 🔒 | 0 | 0 | 40 % |
+| Cassano delle Murge | – | – | 0 % |
 | Cassaro | – | – | 0 % |
-| Castel di Iudica | – | – | 0 % |
+| Castel di Iudica | 54.8 | 90.9 | 36.7 % |
 | Castel di Lucio 🔒 | 0 | 0 | 40 % |
 | Castelbuono 🔒 | 0 | 0 | 70 % |
 | Casteldaccia 🔒 | 0 | 0 | 70 % |
 | Castell'Umberto 🔒 | 0 | 0 | 40 % |
 | Castellammare del Golfo 🔒 | 0 | 0 | 70 % |
-| Castellana Grotte 🔒 | 0 | 0 | 40 % |
+| Castellana Grotte | – | – | 0 % |
 | Castellana Sicula 🔒 | 0 | 0 | 70 % |
 | Castellaneta | – | – | 0 % |
 | Castelluccio Valmaggiore 🔒 | 0 | 0 | 70 % |
@@ -232,7 +232,7 @@ and file fingerprints.
 | Castelvetrano | 42.9 | 66.7 | 40 % |
 | Castiglione Cosentino | 60.2 | 100 | 33.3 % |
 | Castiglione di Sicilia | – | – | 0 % |
-| Castri di Lecce 🔒 | 0 | 0 | 40 % |
+| Castri di Lecce | – | – | 0 % |
 | Castrignano Del Capo 🔒 | 0 | 0 | 70 % |
 | Castrignano de' Greci 🔒 | 0 | 0 | 40 % |
 | Castro | – | – | 0 % |
@@ -259,21 +259,21 @@ and file fingerprints.
 | Cenadi 🔒 | 0 | 0 | 40 % |
 | Centrache | – | – | 0 % |
 | Centuripe 🔒 | 0 | 0 | 70 % |
-| Cerami | – | – | 0 % |
+| Cerami | 64.3 | 100 | 36.7 % |
 | Cerchiara di Calabria | 0 | 0 | 36.7 % |
 | Cerda 🔒 | 0 | 0 | 70 % |
-| Cerenzia | – | – | 0 % |
-| Cerignola 🔒 | 11.6 | 15 | 66.7 % |
+| Cerenzia | 52.3 | 88.9 | 30 % |
+| Cerignola | 33.8 | 37.5 | 26.7 % |
 | Cerisano | – | – | 0 % |
 | Cerva | – | – | 0 % |
-| Cervicati 🔒 | 0 | 0 | 40 % |
+| Cervicati | – | – | 0 % |
 | Cerzeto | 60.4 | 100 | 40 % |
 | Cesaro' 🔒 | 0 | 0 | 70 % |
 | Cessaniti 🔒 | 0 | 0 | 70 % |
 | Cetraro | – | – | 0 % |
 | Chiaramonte Gulfi 🔒 | 0 | 0 | 40 % |
 | Chiaravalle Centrale | – | – | 0 % |
-| Chieuti 🔒 | 0 | 0 | 70 % |
+| Chieuti | – | – | 0 % |
 | Chiusa Sclafani 🔒 | 0 | 0 | 70 % |
 | Cianciana | – | – | 0 % |
 | Cicala | – | – | 0 % |
@@ -284,11 +284,11 @@ and file fingerprints.
 | Cisternino | – | – | 0 % |
 | Civita | 0 | 0 | 26.7 % |
 | Cleto 🔒 | 0 | 0 | 70 % |
-| Collepasso 🔒 | 0 | 0 | 70 % |
+| Collepasso | – | – | 0 % |
 | Collesano | – | – | 0 % |
 | Colosimi | – | – | 0 % |
 | Comiso 🔒 | 0 | 0 | 40 % |
-| Comitini | – | – | 0 % |
+| Comitini | 18.8 | 30 | 33.3 % |
 | Condro' 🔒 | 0 | 0 | 70 % |
 | Conflenti | 31.9 | 45.5 | 36.7 % |
 | Contessa Entellina 🔒 | 0 | 0 | 70 % |
@@ -324,17 +324,17 @@ and file fingerprints.
 | Diso 🔒 | 0 | 0 | 70 % |
 | Domanico | – | – | 0 % |
 | Drapia | – | – | 0 % |
-| Enna | – | – | 0 % |
+| Enna | 59.2 | 91.7 | 40 % |
 | Erchie 🔒 | 0 | 0 | 40 % |
 | Erice | – | – | 0 % |
-| Fabrizia 🔒 | 0 | 0 | 40 % |
+| Fabrizia 🔒 | 0 | 0 | 70 % |
 | Faeto | 44.8 | 63.6 | 36.7 % |
 | Faggiano 🔒 | 0 | 0 | 40 % |
 | Fagnano Castello | – | – | 0 % |
 | Falconara Albanese 🔒 | 0 | 0 | 70 % |
 | Falcone | – | – | 0 % |
 | Falerna | – | – | 0 % |
-| Fasano 🔒 | 0 | 0 | 70 % |
+| Fasano 🔒 | 0 | 0 | 40 % |
 | Favara 🔒 | 0 | 0 | 70 % |
 | Favignana 🔒 | 0 | 0 | 40 % |
 | Ferla 🔒 | 0 | 0 | 70 % |
@@ -355,7 +355,7 @@ and file fingerprints.
 | Fondachelli Fantina 🔒 | 0 | 0 | 40 % |
 | Forza D'Agro' | – | – | 0 % |
 | Fossato Serralta 🔒 | 0 | 0 | 70 % |
-| Fragagnano 🔒 | 0 | 0 | 70 % |
+| Fragagnano | – | – | 0 % |
 | Francavilla Angitola | – | – | 0 % |
 | Francavilla Fontana 🔒 | 0 | 0 | 70 % |
 | Francavilla Marittima | 0 | 0 | 23.3 % |
@@ -368,11 +368,11 @@ and file fingerprints.
 | Furnari | 0 | 0 | 30 % |
 | Fuscaldo | 60.9 | 100 | 33.3 % |
 | Gaggi 🔒 | 0 | 0 | 70 % |
-| Gagliano Castelferrato 🔒 | 0 | 0 | 70 % |
+| Gagliano Castelferrato | – | – | 0 % |
 | Gagliano del Capo | – | – | 0 % |
 | Gagliato | – | – | 0 % |
 | Galati Mamertino | 58.9 | 90.9 | 36.7 % |
-| Galatina 🔒 | 0 | 0 | 40 % |
+| Galatina 🔒 | 0 | 0 | 70 % |
 | Galatone 🔒 | 0 | 0 | 70 % |
 | Gallipoli | – | – | 0 % |
 | Gallodoro | – | – | 0 % |
@@ -384,11 +384,11 @@ and file fingerprints.
 | Giardinello | 62.6 | 100 | 40 % |
 | Giardini Naxos 🔒 | 0 | 0 | 40 % |
 | Giarratana 🔒 | 0 | 0 | 70 % |
-| Giarre | – | – | 0 % |
+| Giarre | 57 | 100 | 40 % |
 | Gibellina 🔒 | 0 | 0 | 40 % |
 | Gimigliano | – | – | 0 % |
 | Ginosa 🔒 | 0 | 0 | 70 % |
-| Gioia del Colle 🔒 | 0 | 0 | 70 % |
+| Gioia del Colle 🔒 | 0 | 0 | 40 % |
 | Gioiosa Marea 🔒 | 0 | 0 | 70 % |
 | Giovinazzo | – | – | 0 % |
 | Girifalco | 59.5 | 100 | 36.7 % |
@@ -415,9 +415,9 @@ and file fingerprints.
 | Ischitella 🔒 | 0 | 0 | 70 % |
 | Isnello 🔒 | 0 | 0 | 70 % |
 | Isola delle Femmine 🔒 | 0 | 0 | 70 % |
-| Isola di Capo Rizzuto | – | – | 0 % |
+| Isola di Capo Rizzuto | 61.5 | 100 | 36.7 % |
 | Isole Tremiti 🔒 | 0 | 0 | 70 % |
-| Ispica | – | – | 0 % |
+| Ispica | 31.4 | 72.7 | 36.7 % |
 | Itala | – | – | 0 % |
 | Jacurso | – | – | 0 % |
 | Jonadi 🔒 | 0 | 0 | 70 % |
@@ -435,7 +435,7 @@ and file fingerprints.
 | Lattarico | 35.8 | 63.6 | 36.7 % |
 | Lecce | – | – | 0 % |
 | Leni | 0 | 0 | 36.7 % |
-| Lentini | – | – | 0 % |
+| Lentini | 66.4 | 100 | 36.7 % |
 | Leonforte 🔒 | 0 | 0 | 70 % |
 | Leporano 🔒 | 0 | 0 | 40 % |
 | Lequile | 4.6 | 9.1 | 36.7 % |
@@ -456,9 +456,9 @@ and file fingerprints.
 | Longi | – | – | 0 % |
 | Longobardi | – | – | 0 % |
 | Longobucco 🔒 | 0 | 0 | 40 % |
-| Lucca Sicula | – | – | 0 % |
+| Lucca Sicula | 25.4 | 37.5 | 26.7 % |
 | Lucera 🔒 | 0 | 0 | 70 % |
-| Lungro 🔒 | 0 | 0 | 40 % |
+| Lungro | – | – | 0 % |
 | Luzzi | 40 | 72.7 | 36.7 % |
 | Magisano 🔒 | 0 | 0 | 70 % |
 | Maglie 🔒 | 0 | 0 | 70 % |
@@ -471,16 +471,16 @@ and file fingerprints.
 | Malvagna | 30.6 | 72.7 | 36.7 % |
 | Malvito | 42.6 | 66.7 | 40 % |
 | Mandanici | – | – | 0 % |
-| Mandatoriccio 🔒 | 0 | 0 | 40 % |
-| Manduria 🔒 | 0 | 0 | 40 % |
+| Mandatoriccio | – | – | 0 % |
+| Manduria 🔒 | 0 | 0 | 70 % |
 | Manfredonia | 63.6 | 100 | 36.7 % |
 | Mangone | 23.3 | 50 | 40 % |
-| Maniace | – | – | 0 % |
+| Maniace | 24.7 | 54.5 | 36.7 % |
 | Marano Marchesato | – | – | 0 % |
 | Marano Principato | 64.5 | 100 | 33.3 % |
 | Marcedusa | 19.5 | 27.3 | 36.7 % |
 | Marcellinara | – | – | 0 % |
-| Margherita di Savoia 🔒 | 0 | 0 | 70 % |
+| Margherita di Savoia | 58 | 100 | 33.3 % |
 | Marianopoli 🔒 | 0 | 0 | 70 % |
 | Marineo 🔒 | 0 | 0 | 70 % |
 | Marsala | 67.9 | 100 | 36.7 % |
@@ -491,11 +491,11 @@ and file fingerprints.
 | Martirano Lombardo 🔒 | 0 | 0 | 70 % |
 | Maruggio 🔒 | 0 | 0 | 40 % |
 | Marzi | – | – | 0 % |
-| Mascali | – | – | 0 % |
-| Mascalucia | – | – | 0 % |
+| Mascali | 40.5 | 70 | 33.3 % |
+| Mascalucia | 70.1 | 100 | 40 % |
 | Massafra 🔒 | 0 | 0 | 40 % |
 | Matino 🔒 | 0 | 0 | 70 % |
-| Mattinata 🔒 | 0 | 0 | 70 % |
+| Mattinata | – | – | 0 % |
 | Mazara del Vallo | 62.8 | 100 | 40 % |
 | Mazzarino 🔒 | 0 | 0 | 70 % |
 | Mazzarra' Sant'Andrea | – | – | 0 % |
@@ -521,12 +521,12 @@ and file fingerprints.
 | Militello in Val di Catania 🔒 | 0 | 0 | 70 % |
 | Milo 🔒 | 0 | 0 | 70 % |
 | Mineo 🔒 | 0 | 0 | 40 % |
-| Minervino Murge 🔒 | 0 | 0 | 70 % |
-| Minervino di Lecce 🔒 | 0 | 0 | 70 % |
+| Minervino Murge | – | – | 0 % |
+| Minervino di Lecce | – | – | 0 % |
 | Mirabella Imbaccari 🔒 | 0 | 0 | 70 % |
 | Mirto | – | – | 0 % |
 | Misilmeri 🔒 | 0 | 0 | 70 % |
-| Misterbianco | – | – | 0 % |
+| Misterbianco | 74.6 | 100 | 40 % |
 | Mistretta | – | – | 0 % |
 | Modica 🔒 | 0 | 0 | 70 % |
 | Modugno 🔒 | 0 | 0 | 70 % |
@@ -538,10 +538,10 @@ and file fingerprints.
 | Mongiuffi Melia | – | – | 0 % |
 | Mongrassano | 56.8 | 83.3 | 40 % |
 | Monopoli | 72 | 100 | 40 % |
-| Monreale 🔒 | 0 | 0 | 70 % |
+| Monreale 🔒 | 0 | 0 | 40 % |
 | Montagnareale 🔒 | 0 | 0 | 70 % |
 | Montalbano Elicona 🔒 | 0 | 0 | 40 % |
-| Montallegro | – | – | 0 % |
+| Montallegro | 53.5 | 100 | 36.7 % |
 | Montalto Uffugo | 58.8 | 100 | 33.3 % |
 | Montauro 🔒 | 0 | 0 | 70 % |
 | Monte Sant'Angelo | 63.6 | 91.7 | 40 % |
@@ -549,17 +549,17 @@ and file fingerprints.
 | Montegiordano | – | – | 0 % |
 | Monteiasi 🔒 | 0 | 0 | 40 % |
 | Monteleone di Puglia 🔒 | 0 | 0 | 70 % |
-| Montelepre 🔒 | 0 | 0 | 70 % |
+| Montelepre | 57.8 | 91.7 | 40 % |
 | Montemaggiore Belsito 🔒 | 0 | 0 | 40 % |
 | Montemesola 🔒 | 0 | 0 | 40 % |
 | Montepaone 🔒 | 0 | 0 | 70 % |
-| Monteparano 🔒 | 0 | 0 | 70 % |
+| Monteparano 🔒 | 0 | 0 | 40 % |
 | Monteroni di Lecce 🔒 | 0 | 0 | 40 % |
 | Monterosso Almo | – | – | 0 % |
 | Monterosso Calabro | – | – | 0 % |
 | Montesano Salentino 🔒 | 0 | 0 | 70 % |
 | Montevago 🔒 | 0 | 0 | 70 % |
-| Morano Calabro 🔒 | 0 | 0 | 70 % |
+| Morano Calabro | – | – | 0 % |
 | Morciano di Leuca | 37.6 | 60 | 33.3 % |
 | Mormanno 🔒 | 0 | 0 | 70 % |
 | Motta Camastra 🔒 | 0 | 0 | 40 % |
@@ -576,13 +576,13 @@ and file fingerprints.
 | Naro 🔒 | 0 | 0 | 70 % |
 | Naso | – | – | 0 % |
 | Neviano | – | – | 0 % |
-| Nicolosi | – | – | 0 % |
+| Nicolosi | 58.9 | 100 | 33.3 % |
 | Nicosia 🔒 | 0 | 0 | 40 % |
 | Nicotera 🔒 | 0 | 0 | 70 % |
 | Niscemi 🔒 | 0 | 0 | 70 % |
 | Nissoria | – | – | 0 % |
 | Nizza di Sicilia | – | – | 0 % |
-| Nocara 🔒 | 0 | 0 | 70 % |
+| Nocara | – | – | 0 % |
 | Nocera Terinese | – | – | 0 % |
 | Noci 🔒 | 0 | 0 | 70 % |
 | Nociglia 🔒 | 0 | 0 | 40 % |
@@ -594,7 +594,7 @@ and file fingerprints.
 | Oliveri | 62.8 | 100 | 33.3 % |
 | Ordona | 47.9 | 63.6 | 36.7 % |
 | Oria | 63.8 | 100 | 36.7 % |
-| Oriolo 🔒 | 0 | 0 | 70 % |
+| Oriolo | – | – | 0 % |
 | Orsara di Puglia | 57.9 | 90.9 | 36.7 % |
 | Orsomarso 🔒 | 0 | 0 | 40 % |
 | Orta Nova 🔒 | 0 | 0 | 70 % |
@@ -606,17 +606,17 @@ and file fingerprints.
 | Pachino 🔒 | 0 | 0 | 40 % |
 | Pagliara | – | – | 0 % |
 | Palagianello 🔒 | 0 | 0 | 40 % |
-| Palagiano 🔒 | 0 | 0 | 70 % |
+| Palagiano | 70.2 | 100 | 33.3 % |
 | Palagonia 🔒 | 0 | 0 | 40 % |
 | Palazzo Adriano | 46.7 | 80 | 33.3 % |
 | Palazzolo Acreide 🔒 | 0 | 0 | 40 % |
 | Palermiti 🔒 | 0 | 0 | 70 % |
 | Palermo | – | – | 0 % |
-| Pallagorio | – | – | 0 % |
+| Pallagorio | 39.4 | 71.4 | 23.3 % |
 | Palma di Montechiaro 🔒 | 0 | 0 | 70 % |
-| Palmariggi 🔒 | 0 | 0 | 70 % |
+| Palmariggi | – | – | 0 % |
 | Palo del Colle 🔒 | 0 | 0 | 70 % |
-| Paludi 🔒 | 0 | 0 | 40 % |
+| Paludi | – | – | 0 % |
 | Panettieri 🔒 | 0 | 0 | 40 % |
 | Panni 🔒 | 0 | 0 | 70 % |
 | Pantelleria 🔒 | 0 | 0 | 40 % |
@@ -624,11 +624,11 @@ and file fingerprints.
 | Papasidero | 57.1 | 100 | 36.7 % |
 | Parabita | 55.6 | 90.9 | 36.7 % |
 | Parenti | – | – | 0 % |
-| Parghelia | – | – | 0 % |
+| Parghelia | 42.5 | 66.7 | 40 % |
 | Partanna 🔒 | 0 | 0 | 70 % |
 | Partinico 🔒 | 0 | 0 | 40 % |
 | Paterno Calabro 🔒 | 0 | 0 | 40 % |
-| Paterno' | – | – | 0 % |
+| Paterno' | 44.9 | 75 | 40 % |
 | Patti | – | – | 0 % |
 | Patu' | – | – | 0 % |
 | Pedara | – | – | 0 % |
@@ -637,19 +637,19 @@ and file fingerprints.
 | Peschici 🔒 | 0 | 0 | 70 % |
 | Petilia Policastro 🔒 | 0 | 0 | 70 % |
 | Petralia Soprana 🔒 | 0 | 0 | 40 % |
-| Petralia Sottana 🔒 | 0 | 0 | 70 % |
+| Petralia Sottana | – | – | 0 % |
 | Petrizzi | – | – | 0 % |
 | Petrona 🔒 | 0 | 0 | 70 % |
 | Petrosino 🔒 | 0 | 0 | 40 % |
 | Pettineo 🔒 | 0 | 0 | 40 % |
-| Piana Degli Albanesi 🔒 | 0 | 0 | 70 % |
-| Piane Crati 🔒 | 0 | 0 | 40 % |
+| Piana Degli Albanesi 🔒 | 0 | 0 | 40 % |
+| Piane Crati | – | – | 0 % |
 | Pianopoli | – | – | 0 % |
 | Piazza Armerina 🔒 | 0 | 0 | 70 % |
 | Piedimonte Etneo 🔒 | 0 | 0 | 40 % |
 | Pietrafitta | – | – | 0 % |
 | Pietramontecorvino | 47.3 | 75 | 40 % |
-| Pietrapaola 🔒 | 0 | 0 | 40 % |
+| Pietrapaola | – | – | 0 % |
 | Pietraperzia | – | – | 0 % |
 | Piraino 🔒 | 0 | 0 | 70 % |
 | Pizzo | – | – | 0 % |
@@ -660,8 +660,8 @@ and file fingerprints.
 | Poggio Imperiale 🔒 | 0 | 0 | 70 % |
 | Poggioreale 🔒 | 0 | 0 | 70 % |
 | Poggiorsini 🔒 | 0 | 0 | 70 % |
-| Polia | – | – | 0 % |
-| Polignano a Mare 🔒 | 0 | 0 | 40 % |
+| Polia | 31.6 | 70 | 33.3 % |
+| Polignano a Mare | – | – | 0 % |
 | Polizzi Generosa 🔒 | 0 | 0 | 40 % |
 | Pollina 🔒 | 0 | 0 | 40 % |
 | Porto Cesareo 🔒 | 0 | 0 | 70 % |
@@ -679,8 +679,8 @@ and file fingerprints.
 | Raddusa 🔒 | 0 | 0 | 70 % |
 | Raffadali 🔒 | 0 | 0 | 40 % |
 | Ragalna 🔒 | 0 | 0 | 40 % |
-| Ragusa | – | – | 0 % |
-| Ramacca | – | – | 0 % |
+| Ragusa | 70 | 100 | 40 % |
+| Ramacca | 47.7 | 83.3 | 40 % |
 | Randazzo 🔒 | 0 | 0 | 70 % |
 | Ravanusa 🔒 | 0 | 0 | 40 % |
 | Realmonte | – | – | 0 % |
@@ -691,7 +691,7 @@ and file fingerprints.
 | Ribera | – | – | 0 % |
 | Ricadi 🔒 | 0 | 0 | 70 % |
 | Riesi 🔒 | 0 | 0 | 70 % |
-| Rignano Garganico 🔒 | 0 | 0 | 70 % |
+| Rignano Garganico | – | – | 0 % |
 | Riposto 🔒 | 0 | 0 | 70 % |
 | Rocca Imperiale | 9.2 | 16.7 | 20 % |
 | Rocca di Neto | – | – | 0 % |
@@ -703,7 +703,7 @@ and file fingerprints.
 | Roccapalumba 🔒 | 0 | 0 | 70 % |
 | Roccavaldina 🔒 | 0 | 0 | 40 % |
 | Roccella Valdemone 🔒 | 0 | 0 | 70 % |
-| Rocchetta Sant'Antonio 🔒 | 0 | 0 | 40 % |
+| Rocchetta Sant'Antonio | – | – | 0 % |
 | Rodi Garganico 🔒 | 0 | 0 | 70 % |
 | Rodi' Milici | – | – | 0 % |
 | Roggiano Gravina | – | – | 0 % |
@@ -716,21 +716,21 @@ and file fingerprints.
 | Rosolini 🔒 | 0 | 0 | 70 % |
 | Rota Greca | – | – | 0 % |
 | Rovito 🔒 | 0 | 0 | 70 % |
-| Ruffano 🔒 | 0 | 0 | 40 % |
-| Rutigliano 🔒 | 0 | 0 | 40 % |
+| Ruffano | – | – | 0 % |
+| Rutigliano | – | – | 0 % |
 | Ruvo di Puglia 🔒 | 0 | 0 | 40 % |
-| SAN NICOLA DELL'ALTO 🔒 | 0 | 0 | 70 % |
+| SAN NICOLA DELL'ALTO 🔒 | 0 | 0 | 40 % |
 | Salaparuta 🔒 | 0 | 0 | 70 % |
 | Salemi | 58.5 | 100 | 40 % |
 | Salice Salentino | 63.5 | 100 | 30 % |
-| Salve 🔒 | 0 | 0 | 40 % |
-| Sambuca di Sicilia | – | – | 0 % |
-| Sammichele di Bari 🔒 | 0 | 0 | 40 % |
-| San Basile 🔒 | 0 | 0 | 40 % |
+| Salve | – | – | 0 % |
+| Sambuca di Sicilia | 18.3 | 28.6 | 23.3 % |
+| Sammichele di Bari | – | – | 0 % |
+| San Basile | – | – | 0 % |
 | San Benedetto Ullano | 62.1 | 81.8 | 36.7 % |
 | San Biagio Platani 🔒 | 0 | 0 | 40 % |
 | San Calogero 🔒 | 0 | 0 | 40 % |
-| San Cassiano 🔒 | 0 | 0 | 70 % |
+| San Cassiano | – | – | 0 % |
 | San Cataldo | – | – | 0 % |
 | San Cesario di Lecce 🔒 | 0 | 0 | 40 % |
 | San Cipirello | – | – | 0 % |
@@ -741,7 +741,7 @@ and file fingerprints.
 | San Donaci 🔒 | 0 | 0 | 70 % |
 | San Donato di Lecce | 4.4 | 8.3 | 40 % |
 | San Donato di Ninea | 0 | 0 | 30 % |
-| San Ferdinando di Puglia 🔒 | 0 | 0 | 70 % |
+| San Ferdinando di Puglia | 45.5 | 63.6 | 36.7 % |
 | San Fili 🔒 | 0 | 0 | 40 % |
 | San Filippo del Mela 🔒 | 0 | 0 | 70 % |
 | San Floro 🔒 | 0 | 0 | 40 % |
@@ -751,10 +751,10 @@ and file fingerprints.
 | San Giovanni Gemini 🔒 | 0 | 0 | 70 % |
 | San Giovanni In Fiore | – | – | 0 % |
 | San Giovanni La Punta 🔒 | 0 | 0 | 40 % |
-| San Giovanni Rotondo 🔒 | 0 | 0 | 40 % |
+| San Giovanni Rotondo | – | – | 0 % |
 | San Giuseppe Jato 🔒 | 0 | 0 | 70 % |
 | San Gregorio D'Ippona 🔒 | 0 | 0 | 40 % |
-| San Gregorio di Catania | – | – | 0 % |
+| San Gregorio di Catania | 63.7 | 100 | 36.7 % |
 | San Lorenzo Bellizzi | 0 | 0 | 26.7 % |
 | San Lorenzo del Vallo | 0 | 0 | 26.7 % |
 | San Lucido | 47.6 | 81.8 | 36.7 % |
@@ -764,14 +764,14 @@ and file fingerprints.
 | San Marco La Catola 🔒 | 0 | 0 | 70 % |
 | San Marco d'Alunzio 🔒 | 0 | 0 | 70 % |
 | San Martino di Finita | – | – | 0 % |
-| San Marzano di San Giuseppe 🔒 | 0 | 0 | 70 % |
+| San Marzano di San Giuseppe 🔒 | 0 | 0 | 40 % |
 | San Mauro Castelverde 🔒 | 0 | 0 | 70 % |
-| San Mauro Marchesato | – | – | 0 % |
+| San Mauro Marchesato | 48.2 | 70 | 33.3 % |
 | San Michele Salentino 🔒 | 0 | 0 | 70 % |
 | San Michele di Ganzaria | – | – | 0 % |
 | San Nicandro Garganico 🔒 | 0 | 0 | 70 % |
 | San Nicola Arcella | – | – | 0 % |
-| San Nicola Da Crissa | – | – | 0 % |
+| San Nicola Da Crissa | 11.1 | 27.3 | 36.7 % |
 | San Pancrazio Salentino | 69.9 | 100 | 33.3 % |
 | San Paolo di Civitate 🔒 | 0 | 0 | 70 % |
 | San Pier Niceto 🔒 | 0 | 0 | 70 % |
@@ -794,9 +794,9 @@ and file fingerprints.
 | San Vito sullo Ionio 🔒 | 0 | 0 | 70 % |
 | Sanarica 🔒 | 0 | 0 | 70 % |
 | Sangineto | – | – | 0 % |
-| Sannicandro di Bari 🔒 | 0 | 0 | 40 % |
+| Sannicandro di Bari | – | – | 0 % |
 | Sannicola 🔒 | 0 | 0 | 70 % |
-| Sant'Agata Li Battiati | – | – | 0 % |
+| Sant'Agata Li Battiati | 61.4 | 100 | 36.7 % |
 | Sant'Agata di Esaro | – | – | 0 % |
 | Sant'Agata di Militello 🔒 | 0 | 0 | 70 % |
 | Sant'Agata di Puglia 🔒 | 0 | 0 | 70 % |
@@ -819,7 +819,7 @@ and file fingerprints.
 | Santa Lucia del Mela 🔒 | 0 | 0 | 70 % |
 | Santa Margherita di Belice 🔒 | 0 | 0 | 40 % |
 | Santa Maria del Cedro 🔒 | 0 | 0 | 70 % |
-| Santa Maria di Licodia | – | – | 0 % |
+| Santa Maria di Licodia | 66.4 | 100 | 40 % |
 | Santa Marina Salina | – | – | 0 % |
 | Santa Ninfa 🔒 | 0 | 0 | 70 % |
 | Santa Severina 🔒 | 0 | 0 | 70 % |
@@ -831,15 +831,15 @@ and file fingerprints.
 | Santo Stefano di Camastra 🔒 | 0 | 0 | 40 % |
 | Santo Stefano di Rogliano | 58.7 | 100 | 40 % |
 | Saponara | – | – | 0 % |
-| Saracena 🔒 | 0 | 0 | 40 % |
+| Saracena | – | – | 0 % |
 | Satriano | – | – | 0 % |
 | Sava 🔒 | 0 | 0 | 40 % |
-| Savelli 🔒 | 0 | 0 | 70 % |
+| Savelli 🔒 | 0 | 0 | 40 % |
 | Savoca 🔒 | 0 | 0 | 40 % |
 | Scala Coeli | – | – | 0 % |
 | Scalea 🔒 | 0 | 0 | 40 % |
 | Scaletta Zanclea | – | – | 0 % |
-| Scandale 🔒 | 0 | 0 | 70 % |
+| Scandale | – | – | 0 % |
 | Sciacca 🔒 | 0 | 0 | 70 % |
 | Sciara | – | – | 0 % |
 | Scicli 🔒 | 0 | 0 | 70 % |
@@ -847,13 +847,13 @@ and file fingerprints.
 | Scillato | – | – | 0 % |
 | Sclafani Bagni 🔒 | 0 | 0 | 40 % |
 | Scordia 🔒 | 0 | 0 | 40 % |
-| Scorrano 🔒 | 0 | 0 | 40 % |
+| Scorrano | – | – | 0 % |
 | Secli' 🔒 | 0 | 0 | 70 % |
 | Sellia | – | – | 0 % |
 | Sellia Marina | – | – | 0 % |
 | Serra D'Aiello | – | – | 0 % |
 | Serra San Bruno 🔒 | 0 | 0 | 70 % |
-| Serracapriola 🔒 | 0 | 0 | 70 % |
+| Serracapriola | – | – | 0 % |
 | Serradifalco 🔒 | 0 | 0 | 40 % |
 | Serrastretta | – | – | 0 % |
 | Sersale | – | – | 0 % |
@@ -861,10 +861,10 @@ and file fingerprints.
 | Siculiana 🔒 | 0 | 0 | 70 % |
 | Simbario 🔒 | 0 | 0 | 70 % |
 | Simeri Crichi 🔒 | 0 | 0 | 40 % |
-| Sinagra 🔒 | 0 | 0 | 70 % |
+| Sinagra | 51 | 100 | 26.7 % |
 | Siracusa 🔒 | 0 | 0 | 70 % |
 | Sogliano Cavour | – | – | 0 % |
-| Solarino | – | – | 0 % |
+| Solarino | 4.4 | 9.1 | 36.7 % |
 | Soleto 🔒 | 0 | 0 | 40 % |
 | Sommatino 🔒 | 0 | 0 | 70 % |
 | Sorbo San Basile 🔒 | 0 | 0 | 40 % |
@@ -877,20 +877,20 @@ and file fingerprints.
 | Spadafora | – | – | 0 % |
 | Spadola | – | – | 0 % |
 | Specchia 🔒 | 0 | 0 | 70 % |
-| Sperlinga 🔒 | 0 | 0 | 40 % |
+| Sperlinga | – | – | 0 % |
 | Spezzano Albanese | – | – | 0 % |
 | Spezzano della Sila | 17.1 | 36.4 | 36.7 % |
 | Spilinga 🔒 | 0 | 0 | 70 % |
-| Spinazzola 🔒 | 0 | 0 | 70 % |
+| Spinazzola 🔒 | 0 | 0 | 40 % |
 | Spongano 🔒 | 0 | 0 | 70 % |
 | Squillace | – | – | 0 % |
 | Squinzano | 53.8 | 100 | 36.7 % |
 | Staletti' 🔒 | 0 | 0 | 70 % |
-| Statte 🔒 | 0 | 0 | 40 % |
+| Statte | – | – | 0 % |
 | Stefanaconi 🔒 | 0 | 0 | 40 % |
 | Sternatia | 0 | 0 | 33.3 % |
 | Stornara | 22.7 | 47.4 | 70 % |
-| Stornarella 🔒 | 0 | 0 | 40 % |
+| Stornarella | – | – | 0 % |
 | Strongoli 🔒 | 0 | 0 | 70 % |
 | Supersano 🔒 | 0 | 0 | 70 % |
 | Surano | – | – | 0 % |
@@ -899,7 +899,7 @@ and file fingerprints.
 | Taormina | 71.4 | 100 | 40 % |
 | Taranto | 64.6 | 100 | 40 % |
 | Tarsia | – | – | 0 % |
-| Taurisano 🔒 | 0 | 0 | 40 % |
+| Taurisano | – | – | 0 % |
 | Taverna 🔒 | 0 | 0 | 70 % |
 | Taviano 🔒 | 0 | 0 | 70 % |
 | Terlizzi 🔒 | 0 | 0 | 70 % |
@@ -908,7 +908,7 @@ and file fingerprints.
 | Terranova Da Sibari | 0 | 0 | 30 % |
 | Terrasini 🔒 | 0 | 0 | 40 % |
 | Terravecchia | – | – | 0 % |
-| Tiggiano 🔒 | 0 | 0 | 40 % |
+| Tiggiano | – | – | 0 % |
 | Tiriolo 🔒 | 0 | 0 | 40 % |
 | Torano Castello | – | – | 0 % |
 | Torchiarolo 🔒 | 0 | 0 | 70 % |
@@ -928,14 +928,14 @@ and file fingerprints.
 | Trappeto 🔒 | 0 | 0 | 40 % |
 | Trebisacce | 0 | 0 | 26.7 % |
 | Trecastagni 🔒 | 0 | 0 | 40 % |
-| Tremestieri Etneo | – | – | 0 % |
+| Tremestieri Etneo | 61.2 | 83.3 | 40 % |
 | Trepuzzi | 33.8 | 50 | 33.3 % |
 | Tricase 🔒 | 0 | 0 | 40 % |
 | Triggiano | 58.9 | 88.9 | 30 % |
 | Trinitapoli 🔒 | 0 | 0 | 70 % |
 | Tripi | – | – | 0 % |
 | Troia | 62.6 | 100 | 36.7 % |
-| Troina | – | – | 0 % |
+| Troina | 64 | 100 | 40 % |
 | Tropea 🔒 | 0 | 0 | 40 % |
 | Tuglie 🔒 | 0 | 0 | 70 % |
 | Turi 🔒 | 0 | 0 | 70 % |
@@ -952,7 +952,7 @@ and file fingerprints.
 | Valguarnera Caropepe 🔒 | 0 | 0 | 70 % |
 | Valledolmo 🔒 | 0 | 0 | 70 % |
 | Vallefiorita 🔒 | 0 | 0 | 40 % |
-| Vallelonga | – | – | 0 % |
+| Vallelonga | 0 | 0 | 36.7 % |
 | Vallelunga Pratameno 🔒 | 0 | 0 | 70 % |
 | Valverde CT 🔒 | 0 | 0 | 70 % |
 | Vazzano | – | – | 0 % |
@@ -981,10 +981,10 @@ and file fingerprints.
 | Volturara Appula | 32.7 | 45.5 | 36.7 % |
 | Volturino 🔒 | 0 | 0 | 70 % |
 | Zaccanopoli 🔒 | 0 | 0 | 70 % |
-| Zafferana Etnea | – | – | 0 % |
+| Zafferana Etnea | 54.8 | 100 | 36.7 % |
 | Zagarise | – | – | 0 % |
 | Zambrone 🔒 | 0 | 0 | 70 % |
-| Zapponeta 🔒 | 0 | 0 | 40 % |
+| Zapponeta | – | – | 0 % |
 | Zollino 🔒 | 0 | 0 | 40 % |
 | Zumpano | 43 | 55.6 | 30 % |
 | Zungri 🔒 | 0 | 0 | 70 % |
@@ -994,7 +994,7 @@ and file fingerprints.
 
 In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings](https://italian-open-data.github.io/italian-open-data/rankings.html)**: category A only, same size, full research only.
 
-**Platform survey** (954 municipalities): platform recognised for 539, robots.txt forbids automated access for 160, website unreachable from the cloud for 195 → [details](survey/README.md)
+**Platform survey** (954 municipalities): platform recognised for 554, robots.txt forbids automated access for 165, website unreachable from the cloud for 164 → [details](survey/README.md)
 
 📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data.
 <!-- iod:stats:end -->

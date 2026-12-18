@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montallegro"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontallegro/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=140
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontallegro/portale/trasparenza/getfile.aspx?ref=1528
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontallegro/portale/trasparenza/getfile.aspx?ref=1529
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontallegro/portale/trasparenza/getfile.aspx?ref=1530
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 1 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

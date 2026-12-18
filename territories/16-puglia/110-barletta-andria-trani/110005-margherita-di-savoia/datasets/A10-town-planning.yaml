@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Margherita di Savoia"
+landing_page: https://trasparenza.parsec326.it/it/web/margherita-di-savoia/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E946/19/4165882_Avviso_firmato_in_calce_variante_12_alloggi_ERP_PROT.15737_000009328.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E946/19/4097470_Det_2023_152_v1.pdf_000008810.p7m
+        declared_format: null
+      - url: https://trasparenza.parsec326.it/repo/docs/E946/19/4083008_Det_2023_151_v1.pdf_000008401.p7m
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 1 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

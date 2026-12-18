@@ -3,14 +3,24 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Margherita di Savoia"
+landing_page: https://trasparenza.parsec326.it/it/web/margherita-di-savoia/atti-di-programmazione-delle-opere-pubbliche
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E946/84/2931443_Margherita_di_Savoia_-_Programma_triennale_2024-2026_Firmato_000000194.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.parsec326.it/repo/docs/E946/84/2931445_Margherita_di_Savoia_-_Programma_triennale_2023-2025_Var_1_000000195.pdf
+        declared_format: PDF
+      - url: https://trasparenza.parsec326.it/repo/docs/E946/84/2931483_Allegato_A_Programma_triennale_000000198.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform parsec326); the latest 2 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

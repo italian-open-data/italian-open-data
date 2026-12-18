@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Parghelia"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=130
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/portale/trasparenza/getfile.aspx?ref=544
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/portale/trasparenza/getfile.aspx?ref=368
+        declared_format: null
+  - period: "2025-Q3"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsparghelia/portale/trasparenza/getfile.aspx?ref=43
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Rilevazione della tempestività dei pagamenti delle transazioni commerciali · Indicatore di tempestività dei pagamenti'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

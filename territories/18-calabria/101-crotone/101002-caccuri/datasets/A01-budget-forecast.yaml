@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Caccuri"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmscaccuri/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=384
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscaccuri/portale/trasparenza/getfile.aspx?ref=579
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscaccuri/portale/trasparenza/getfile.aspx?ref=580
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscaccuri/portale/trasparenza/getfile.aspx?ref=352
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscaccuri/portale/trasparenza/getfile.aspx?ref=353
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscaccuri/portale/trasparenza/getfile.aspx?ref=354
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscaccuri/portale/trasparenza/getfile.aspx?ref=253
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscaccuri/portale/trasparenza/getfile.aspx?ref=254
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscaccuri/portale/trasparenza/getfile.aspx?ref=255
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

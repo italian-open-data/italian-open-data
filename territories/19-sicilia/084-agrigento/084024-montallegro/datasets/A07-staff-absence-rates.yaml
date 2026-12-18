@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montallegro"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontallegro/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=45
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontallegro/portale/trasparenza/getfile.aspx?ref=1820
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontallegro/portale/trasparenza/getfile.aspx?ref=1821
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontallegro/portale/trasparenza/getfile.aspx?ref=1822
+        declared_format: null
+  - period: "2025-Q4"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontallegro/portale/trasparenza/getfile.aspx?ref=1623
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontallegro/portale/trasparenza/getfile.aspx?ref=1668
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontallegro/portale/trasparenza/getfile.aspx?ref=1669
+        declared_format: null
+  - period: "2025-Q3"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontallegro/portale/trasparenza/getfile.aspx?ref=1582
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontallegro/portale/trasparenza/getfile.aspx?ref=1583
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmontallegro/portale/trasparenza/getfile.aspx?ref=1584
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-18
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."
