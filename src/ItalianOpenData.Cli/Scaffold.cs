@@ -73,6 +73,10 @@ public static class Scaffold
             {
                 b.Append(c);
             }
+            else if (Plain(c) is { } plain)
+            {
+                b.Append(plain); // "Vallée" → "vallee", "Südtirol" → "sudtirol", "Nabrežina" → "nabrezina"
+            }
             else if (b.Length > 0 && b[^1] != '-')
             {
                 b.Append('-');
@@ -86,4 +90,25 @@ public static class Scaffold
 
         return b.ToString().Trim('-');
     }
+
+    /// <summary>A region's or province's folder: by its Italian name only ("Bolzano/Bozen" → "bolzano").</summary>
+    internal static string AreaSlug(string name) => Slug(name.Split('/')[0]);
+
+    /// <summary>The letter without its accent, for the accented letters of Italian, German, French and Slovenian names.</summary>
+    private static string? Plain(char c) => c switch
+    {
+        'à' or 'á' or 'â' or 'ä' or 'ã' or 'å' => "a",
+        'è' or 'é' or 'ê' or 'ë' => "e",
+        'ì' or 'í' or 'î' or 'ï' => "i",
+        'ò' or 'ó' or 'ô' or 'ö' or 'õ' or 'ø' => "o",
+        'ù' or 'ú' or 'û' or 'ü' => "u",
+        'ç' or 'č' or 'ć' => "c",
+        'š' => "s",
+        'ž' => "z",
+        'ñ' => "n",
+        'ß' => "ss",
+        'æ' => "ae",
+        'œ' => "oe",
+        _ => null,
+    };
 }

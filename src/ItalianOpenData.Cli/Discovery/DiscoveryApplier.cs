@@ -260,8 +260,8 @@ public static partial class DiscoveryApplier
             .Where(m => m.Info.Region.IstatCode == found.Region.IstatCode)
             .Select(m => Path.GetDirectoryName(Path.GetDirectoryName(m.Directory))!)
             .FirstOrDefault()
-            ?? Path.Combine(territories, $"{found.Region.IstatCode}-{Scaffold.Slug(found.Region.Name)}");
-        return (Path.Combine(region, $"{found.Province.IstatCode}-{Scaffold.Slug(found.Province.Name)}", folder), found);
+            ?? Path.Combine(territories, $"{found.Region.IstatCode}-{Scaffold.AreaSlug(found.Region.Name)}");
+        return (Path.Combine(region, $"{found.Province.IstatCode}-{Scaffold.AreaSlug(found.Province.Name)}", folder), found);
     }
 
     internal static string MunicipalityYaml(MunicipalityDiscovery discovery, SurveyEntry? entry, Areas areas, PopulationFigure? population, DateOnly today)

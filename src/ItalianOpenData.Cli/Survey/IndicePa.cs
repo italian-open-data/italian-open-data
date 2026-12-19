@@ -37,37 +37,39 @@ public static class IndicePa
             throw new InvalidDataException("IndicePA answered with an error");
         }
 
-        var result = new List<IpaMunicipality>();
+        // Category L6 also holds a few consortia, which share the code of their municipality: keep the record
+        // named "Comune di …" where there is one. Otherwise the code's own record is the municipality, named in
+        // some other way: "Roma Capitale", "Comune Alluvioni Piovera", "Montagna sulla strada del vino".
+        var byCode = new Dictionary<string, IpaMunicipality>(StringComparer.Ordinal);
+        var named = new HashSet<string>(StringComparer.Ordinal);
         foreach (var record in root.GetProperty("result").GetProperty("records").EnumerateArray())
         {
             var name = Text(record, "Denominazione_ente");
             var istat = Text(record, "Codice_comune_ISTAT");
             var ipa = Text(record, "Codice_IPA");
-
-            // Category L6 also holds a few consortia: keep only the municipalities themselves. Rome is listed as
-            // "Roma Capitale", without "Comune di".
             if (name is null || istat is null || ipa is null || istat.Length != 6)
             {
                 continue;
             }
 
-            string municipality;
+            var website = Text(record, "Sito_istituzionale");
             if (name.StartsWith("Comune di ", StringComparison.OrdinalIgnoreCase))
             {
-                municipality = name["Comune di ".Length..].Trim();
+                if (named.Add(istat))
+                {
+                    byCode[istat] = new IpaMunicipality(istat, name["Comune di ".Length..].Trim(), ipa, website);
+                }
             }
-            else if (name.Equals("Roma Capitale", StringComparison.OrdinalIgnoreCase))
+            else if (!named.Contains(istat))
             {
-                municipality = "Roma";
+                var municipality = name.Equals("Roma Capitale", StringComparison.OrdinalIgnoreCase) ? "Roma"
+                    : name.StartsWith("Comune ", StringComparison.OrdinalIgnoreCase) ? name["Comune ".Length..].Trim()
+                    : name.Trim();
+                byCode.TryAdd(istat, new IpaMunicipality(istat, municipality, ipa, website));
             }
-            else
-            {
-                continue;
-            }
-
-            result.Add(new IpaMunicipality(istat, municipality, ipa, Text(record, "Sito_istituzionale")));
         }
 
+        var result = byCode.Values;
         return result.OrderBy(m => m.IstatCode, StringComparer.Ordinal).ToList();
     }
 

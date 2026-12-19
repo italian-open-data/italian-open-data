@@ -297,6 +297,18 @@ public class IndicePaTests
         var rome = Assert.Single(IndicePa.Parse(json));
         Assert.Equal(("058091", "Roma", "c_h501"), (rome.IstatCode, rome.Name, rome.IpaCode));
     }
+
+    [Fact]
+    public void Keeps_municipalities_named_without_Comune_di()
+    {
+        using var json = JsonDocument.Parse("""
+            {"success": true, "result": {"records": [
+              {"Codice_IPA": "c_m397", "Denominazione_ente": "Comune Alluvioni Piovera", "Codice_comune_ISTAT": "006192", "Sito_istituzionale": null},
+              {"Codice_IPA": "c_f392", "Denominazione_ente": "Montagna sulla strada del vino", "Codice_comune_ISTAT": "021053", "Sito_istituzionale": null}
+            ]}}
+            """);
+        Assert.Equal(["Alluvioni Piovera", "Montagna sulla strada del vino"], IndicePa.Parse(json).Select(m => m.Name));
+    }
 }
 
 public class DnsAnswerTests

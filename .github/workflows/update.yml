@@ -108,9 +108,16 @@ jobs:
                 exit 1
               fi
             done
-            # One province that fails does not lose the others: it stays in the file, for the next run.
+            # One province that fails does not lose the others: it stays in the file, for the next run. No new
+            # province starts after 40 minutes, so the run keeps its time for discovery, the links and the site:
+            # the rest stay in the file too, for the next run.
             left=""
+            started=$(date +%s)
             for code in $codes; do
+              if (( $(date +%s) - started > 40 * 60 )); then
+                left="$left $code"
+                continue
+              fi
               if ./out/iod survey --province "$code" | tee -a work.log; then
                 :
               else
@@ -123,6 +130,7 @@ jobs:
               mv "$queue.new" "$queue"
             fi
             if [ -n "$left" ]; then
+              echo "survey: provinces left for the next run:$left"
               echo "iod: work left for the next run" >> work.log
             fi
           else
