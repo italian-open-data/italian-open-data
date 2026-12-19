@@ -2,7 +2,7 @@
 
 # Discoveries
 
-Updated 2026-12-19 00:18 UTC · 592 municipalities · sections map v0.1
+Updated 2026-12-19 03:40 UTC · 592 municipalities · sections map v0.1
 
 What the platform adapters found, without any human help, in each municipality's *Amministrazione trasparente*. These are **proposals**: a person checks them before they become records.
 
@@ -595,7 +595,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Burcei | **2026** 9 | **2025** PDF | **2024*** PDF | **2026*** | **2025** 09+10+2024+2025+PDF | **2026** | **2026*** | **2023** CSV | **2024** PDF | **current** | ∅ | **2026** |
 | Capoterra | **2026** | **2025** 2026 | **2025*** | **2026*** | **2025** | **2024** | **2026*** | **2024** | **2027** 2026 | **current** | ∅ | ≠ |
 | Domus De Maria | **2026** P7M+PDF+PNG+XLS | **2025** PDF | **2025*** CSV | **2025*** PDF | **2027** | **2025** PDF | **2026*** PDF | **2022** PDF | **2026** PDF | **current** P7M+PDF | **current** PDF+XLSX | **2026** PDF |
-| Guamaggiore | transparency root: no answer within 25 s | | | | | | | | | | | |
+| Guamaggiore | **2026** P7M+PDF | **2025** P7M+PDF | **2026-Q1** | **2025-Q4** | ∅ | ∅ | ∅ | **2023** PDF | – | **current** ZIP | – | **2025** |
 | Mandas | ≠ | ≠ | **2025*** | **2025*** | (no period) | **2025** | **2023*** | (no period) | **2026** | **current** PDF | **current** | **2023** |
 | Muravera | **2026** 2026 | **2025** 2026+PDF | – | **2023-Q4** | **2026** 2025 | **2024** | **2026*** | – | **2026** 2025+2026 | **current** 1+2+2014+3+4+5+P7M | ∅ | **2022** 2024 |
 | Quartu Sant'Elena | **2026** | **2025** P | **2026-Q3** | ≠ | (no period) | **2025** | **2026*** | **2026** | **2026** | **current** 2025 | **current** | **2023** PDF |
@@ -603,7 +603,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Giba | ∅ | ∅ | **2026-Q1** XLS | **2025-Q3** PDF | **2026** | **2024** PDF | **2026-Q3** PDF | ∅ | **2027** P7M+PDF | **current** PDF | ∅ | **2026** DOCX+PDF+XLSX |
 | Santadi | **2026** | **2025** | **2025*** | **2025*** | (no period) | **2026** 2028 | **2026-Q1** | (no period) | **2025** PDF | **current** | **current** | **2025** |
 
-Found: **4630** of 6504 dataset searches.
+Found: **4637** of 6516 dataset searches.
 
 Datasets: A01 Bilancio di previsione · A02 Rendiconto di gestione (bilancio consuntivo) · A03 Dati sui pagamenti · A04 Indicatore di tempestività dei pagamenti · A05 Sovvenzioni, contributi, sussidi e vantaggi economici · A06 Dotazione organica e costo del personale · A07 Tassi di assenza del personale · A08 Beni immobili e gestione del patrimonio · A09 Opere pubbliche (programma triennale) · A10 Pianificazione e governo del territorio · A11 Informazioni ambientali · A12 Piano integrato di attività e organizzazione (PIAO)
 
@@ -19753,6 +19753,35 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://domusdemar
   - 2025: ADOZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) - ART. 6, D.L. N. 80/2021 - 2025 - 2027 (ENTI CON MENO DI 50 DIPENDENTI) — 4 files (PDF)
   - 2024: MODIFICA N. 4 DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) - ART. 6, D.L. N. 80/2021 – 2024, 2025 E 2026 (ENTI CON MENO DI 50 DIPENDENTI) · MODIFICA N. 3 DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) - ART. 6, D.L. N. 80/2021 - 2024 - 2026 (ENTI CON MENO DI 50 DIPENDENTI) · MODIFICA N. 2 DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) - ART. 6, D.L. N. 80/2021 - 2024 - 2026 (ENTI CON MENO DI 50 DIPENDENTI) — 4 files (P7M, PDF); files of 3 publications not loaded (request budget)
   - note: first page of 2 read (newest publications)
+
+### Guamaggiore (118022)
+
+Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativa.aspx)
+
+- **A01** Bilancio di previsione ([section](https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=169))
+  - 2026: Bilancio di Previsione 2026/2028 — 30 files (PDF, P7M)
+  - 2025: Bilancio di previsione 2025/2027 — 1 files (?)
+  - 2024: Bilancio di previsione 2024/2026 — 1 files (?)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=169))
+  - 2025: Bilancio Consuntivo 2025 · Rendiconto di Gestione — 74 files (P7M, PDF)
+  - 2024: Bilancio Consuntivo 2024. · Rendiconto di Gestione — 32 files (PDF, P7M)
+  - 2023: Bilancio Consuntivo 2023 · Rendiconto di Gestione — 1 files (?)
+- **A03** Dati sui pagamenti ([section](https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=345))
+  - 2026-Q1: Dati Pagamenti Sostenuti nel 1^ Trim. 2026 Macroaggregati 103-104-107-108-110-202-203-204-205-301 · Fascicolo documentale — 1 files (?)
+  - 2025-Q4: Dati Pagamenti Sostenuti nel 4^ Trim. 2025 Macroaggregati 103-104-107-108-110-202-203-204-205-301 · Fascicolo documentale — 1 files (?)
+  - 2025-Q3: Dati Pagamenti Sostenuti nel 3^ Trim. 2025 Macroaggregati 103-104-107-108-110-202-203-204-205-301 · Fascicolo documentale — 1 files (?)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=181))
+  - 2025-Q4: INDICATORE TEMPESTIVITA' DEI PAGAMENTI 4^ TRIM. 2025 · Fascicolo documentale — 1 files (?)
+  - 2025-Q3: INDICATORE TEMPESTIVITA' DEI PAGAMENTI 3^ TRIM. 2025 · Fascicolo documentale — 1 files (?)
+  - 2025-Q2: INDICATORE TEMPESTIVITA' DEI PAGAMENTI 2^ TRIM. 2025 · Fascicolo documentale — 1 files (?)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=172))
+  - 2023: Piano delle alienazioni e valorizzazioni immobiliari Anno 2023 · Fascicolo documentale — 1 files (PDF)
+  - without a period in the title: Informazioni Identificative Immobili Posseduti e Detenuti · Fascicolo documentale
+- **A10** Pianificazione e governo del territorio ([section](https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=184))
+  - current: PIANO DI PROTEZIONE CIVILE - ALLEGATI · Fascicolo documentale · PIANO URBANISTICO COMUNALE VIGENTE · Fascicolo documentale · STUDIO DI COMPATIBILITA IDRAULICA, GEOLOGICA E GEOTECNICA DI CUI ALLART. 8 COMMA 2 DELLE NORME TECNICHE DI ATTUAZIONE DEL PAI ESTESO A TUTTO IL TERRITORIO COMUNALE DI GUAMAGGIORE · Fascicolo documentale — 2 files (ZIP)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=145))
+  - 2025: PIAO 2025/2027 · Fascicolo documentale — 3 files (?)
+  - 2024: ALLEGATO B PIAO 2024/2026 - PIANO DEGLI OBIETTIVI 2024/2026 · Fascicolo documentale · ALLEGATO A PIAO 2024/2026 - OBIETTIVI SC 2024 · Fascicolo documentale · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE 2024/2026 · Fascicolo documentale — 0 files
 
 ### Mandas (118025)
 

@@ -27,9 +27,9 @@ and file fingerprints.
 | | |
 |---|---:|
 | Municipalities indexed | **2928** |
-| Datasets researched | **31763** of 87840 (36.2 %) |
-| Published · Missing · Not applicable · Closed to robots | 4275 · 1074 · 2 · 26412 |
-| Links checked | 18656, working **92.1 %** |
+| Datasets researched | **31773** of 87840 (36.2 %) |
+| Published · Missing · Not applicable · Closed to robots | 4282 · 1077 · 2 · 26412 |
+| Links checked | 18680, working **92.1 %** |
 | Machine-readable files | **1.2 %** of working links (CSV, JSON, XML, GTFS…) |
 | Closed to robots | **1511** of 2928: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
 
@@ -821,7 +821,7 @@ and file fingerprints.
 | Collelongo | – | – | 0 % |
 | Collepardo 🔒 | 0 | 0 | 70 % |
 | Collepasso 🔒 | 0 | 0 | 70 % |
-| Collepietro 🔒 | 0 | 0 | 40 % |
+| Collepietro 🔒 | 0 | 0 | 70 % |
 | Collesano | – | – | 0 % |
 | Colletorto | – | – | 0 % |
 | Collevecchio | 52.3 | 100 | 30 % |
@@ -1178,7 +1178,7 @@ and file fingerprints.
 | Grumo Nevano 🔒 | 0 | 0 | 40 % |
 | Guagnano | 66 | 91.7 | 40 % |
 | Gualtieri Sicamino' | – | – | 0 % |
-| Guamaggiore | – | – | 0 % |
+| Guamaggiore | 41.9 | 70 | 33.3 % |
 | Guarcino 🔒 | 0 | 0 | 40 % |
 | Guardavalle 🔒 | 0 | 0 | 70 % |
 | Guardia Lombardi 🔒 | 0 | 0 | 70 % |
@@ -2921,7 +2921,7 @@ and file fingerprints.
 | Villanova Tulo 🔒 | 0 | 0 | 40 % |
 | Villanova del Battista | – | – | 0 % |
 | Villanovaforru 🔒 | 0 | 0 | 70 % |
-| Villanovafranca 🔒 | 0 | 0 | 70 % |
+| Villanovafranca 🔒 | 0 | 0 | 40 % |
 | Villaperuccio 🔒 | 0 | 0 | 70 % |
 | Villapiana 🔒 | 0 | 0 | 70 % |
 | Villaputzu | – | – | 0 % |
@@ -2968,7 +2968,7 @@ and file fingerprints.
 
 In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings](https://italian-open-data.github.io/italian-open-data/rankings.html)**: category A only, same size, full research only.
 
-**Platform survey** (2928 municipalities): platform recognised for 2007, robots.txt forbids automated access for 681, website unreachable from the cloud for 424 → [details](survey/README.md)
+**Platform survey** (2928 municipalities): platform recognised for 2008, robots.txt forbids automated access for 681, website unreachable from the cloud for 424 → [details](survey/README.md)
 
 📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data.
 <!-- iod:stats:end -->

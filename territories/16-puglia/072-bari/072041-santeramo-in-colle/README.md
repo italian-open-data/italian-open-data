@@ -8,7 +8,7 @@ ISTAT 072041 · Province of Bari · Puglia · medium municipality
 |---|---|---|---|
 | 61.3 | 91.7 % | 40 % | 43 / 43 |
 
-Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 02:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 03:42 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.

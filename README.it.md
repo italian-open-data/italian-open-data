@@ -27,9 +27,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | | |
 |---|---:|
 | Comuni indicizzati | **2928** |
-| Dataset censiti | **31763** su 87840 (36,2 %) |
-| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 4275 · 1074 · 2 · 26412 |
-| Link controllati | 18656, funzionanti **92,1 %** |
+| Dataset censiti | **31773** su 87840 (36,2 %) |
+| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 4282 · 1077 · 2 · 26412 |
+| Link controllati | 18680, funzionanti **92,1 %** |
 | File leggibili da una macchina | **1,2 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
 | Chiusi ai robot | **1511** su 2928: il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0 |
 
@@ -821,7 +821,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Collelongo | – | – | 0 % |
 | Collepardo 🔒 | 0 | 0 | 70 % |
 | Collepasso 🔒 | 0 | 0 | 70 % |
-| Collepietro 🔒 | 0 | 0 | 40 % |
+| Collepietro 🔒 | 0 | 0 | 70 % |
 | Collesano | – | – | 0 % |
 | Colletorto | – | – | 0 % |
 | Collevecchio | 52,3 | 100 | 30 % |
@@ -1178,7 +1178,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Grumo Nevano 🔒 | 0 | 0 | 40 % |
 | Guagnano | 66 | 91,7 | 40 % |
 | Gualtieri Sicamino' | – | – | 0 % |
-| Guamaggiore | – | – | 0 % |
+| Guamaggiore | 41,9 | 70 | 33,3 % |
 | Guarcino 🔒 | 0 | 0 | 40 % |
 | Guardavalle 🔒 | 0 | 0 | 70 % |
 | Guardia Lombardi 🔒 | 0 | 0 | 70 % |
@@ -2921,7 +2921,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Villanova Tulo 🔒 | 0 | 0 | 40 % |
 | Villanova del Battista | – | – | 0 % |
 | Villanovaforru 🔒 | 0 | 0 | 70 % |
-| Villanovafranca 🔒 | 0 | 0 | 70 % |
+| Villanovafranca 🔒 | 0 | 0 | 40 % |
 | Villaperuccio 🔒 | 0 | 0 | 70 % |
 | Villapiana 🔒 | 0 | 0 | 70 % |
 | Villaputzu | – | – | 0 % |
@@ -2968,7 +2968,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 
 In ordine alfabetico: comuni di dimensione diversa, e censiti in misura diversa, non sono confrontabili. 🏆 **[Classifiche](https://italian-open-data.github.io/italian-open-data/it/rankings.html)**: solo categoria A, stessa dimensione, solo comuni censiti per intero.
 
-**Censimento delle piattaforme** (2928 comuni): piattaforma riconosciuta per 2007, il robots.txt vieta l'accesso automatico per 681, sito irraggiungibile dal cloud per 424 → [dettagli](survey/README.md)
+**Censimento delle piattaforme** (2928 comuni): piattaforma riconosciuta per 2008, il robots.txt vieta l'accesso automatico per 681, sito irraggiungibile dal cloud per 424 → [dettagli](survey/README.md)
 
 📊 **[Apri la pagina delle statistiche](https://italian-open-data.github.io/italian-open-data/it/)**: grafici, storico e tutti i dati in formato aperto.
 <!-- iod:stats:end -->

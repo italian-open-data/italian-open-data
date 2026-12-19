@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T23:33:33+00:00",
+  "updated_at": "2026-12-19T02:58:54+00:00",
   "source": "IndicePA (AgID), dataset \u0022Enti\u0022, CC BY 4.0",
   "platforms_version": "0.4",
   "municipalities": [
@@ -26,11 +26,11 @@
       "istat_code": "056002",
       "name": "Arlena di Castro",
       "ipa_code": "c_a412",
-      "surveyed_at": "2026-12-19T00:13:12+00:00",
+      "surveyed_at": "2026-12-19T03:34:54+00:00",
       "result": "website_unreachable",
       "problem": "no usable website address in IndicePA",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "056003",
@@ -155,7 +155,7 @@
       "istat_code": "056010",
       "name": "Calcata",
       "ipa_code": "c_b388",
-      "surveyed_at": "2026-12-19T00:13:12+00:00",
+      "surveyed_at": "2026-12-19T03:34:54+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.calcata.vt.it",
       "website": "https://www.comune.calcata.vt.it/",
@@ -170,7 +170,7 @@
       "adapter": "none",
       "problem": "transparency page: no answer within 25 s (platform recognised from DNS)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "056011",
@@ -244,7 +244,7 @@
       "istat_code": "056015",
       "name": "Caprarola",
       "ipa_code": "c_b691",
-      "surveyed_at": "2026-12-19T00:13:25+00:00",
+      "surveyed_at": "2026-12-19T03:34:54+00:00",
       "result": "website_unreachable",
       "website_listed": "https://www.comune.caprarola.vt.it",
       "website": "https://www.comune.caprarola.vt.it/",
@@ -253,7 +253,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "056016",
@@ -277,7 +277,7 @@
       "istat_code": "056017",
       "name": "Castel Sant\u0027Elia",
       "ipa_code": "c_c269",
-      "surveyed_at": "2026-12-19T00:13:38+00:00",
+      "surveyed_at": "2026-12-19T03:34:56+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.castelsantelia.vt.it",
       "website": "https://www.comune.castelsantelia.vt.it/",
@@ -286,7 +286,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "056018",
@@ -342,7 +342,7 @@
       "istat_code": "056021",
       "name": "Civita Castellana",
       "ipa_code": "c_c765",
-      "surveyed_at": "2026-12-19T00:13:39+00:00",
+      "surveyed_at": "2026-12-19T03:35:05+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.civitacastellana.vt.it",
       "website": "https://www.comune.civitacastellana.vt.it/",
@@ -351,13 +351,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "056022",
       "name": "Civitella D\u0027Agliano",
       "ipa_code": "c_c780",
-      "surveyed_at": "2026-12-19T00:13:43+00:00",
+      "surveyed_at": "2026-12-19T03:35:24+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.civitelladagliano.vt.it",
       "website": "https://www.comune.civitelladagliano.vt.it/",
@@ -366,13 +366,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "056023",
       "name": "Corchiano",
       "ipa_code": "c_c988",
-      "surveyed_at": "2026-12-19T00:13:55+00:00",
+      "surveyed_at": "2026-12-19T03:35:25+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.corchiano.vt.it",
       "website": "https://www.comune.corchiano.vt.it/",
@@ -382,7 +382,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "056024",
@@ -438,7 +438,7 @@
       "istat_code": "056027",
       "name": "Gallese",
       "ipa_code": "c_d870",
-      "surveyed_at": "2026-12-19T00:14:08+00:00",
+      "surveyed_at": "2026-12-19T03:35:26+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.gallese.vt.it",
       "website": "https://www.comune.gallese.vt.it/",
@@ -447,7 +447,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "056028",
@@ -507,14 +507,14 @@
       "istat_code": "056031",
       "name": "Ischia di Castro",
       "ipa_code": "c_e330",
-      "surveyed_at": "2026-12-19T00:14:10+00:00",
+      "surveyed_at": "2026-12-19T03:35:35+00:00",
       "result": "website_unreachable",
       "website_listed": "comune.ischiadicastro.it",
       "website": "https://comune.ischiadicastro.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "056032",
@@ -552,7 +552,7 @@
       "istat_code": "056034",
       "name": "Marta",
       "ipa_code": "c_e978",
-      "surveyed_at": "2026-12-19T00:14:10+00:00",
+      "surveyed_at": "2026-12-19T03:35:36+00:00",
       "result": "unknown_platform",
       "website_listed": "www.comune.marta.vt.it",
       "website": "https://comune.marta.vt.it/",
@@ -564,13 +564,13 @@
       ],
       "problem": "transparency page: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "056035",
       "name": "Montalto di Castro",
       "ipa_code": "c_f419",
-      "surveyed_at": "2026-12-19T00:14:13+00:00",
+      "surveyed_at": "2026-12-19T03:35:54+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.montaltodicastro.vt.it",
       "website": "https://www.comune.montaltodicastro.vt.it/",
@@ -579,7 +579,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "056036",
@@ -783,7 +783,7 @@
       "istat_code": "056048",
       "name": "Soriano nel Cimino",
       "ipa_code": "c_i855",
-      "surveyed_at": "2026-12-19T00:14:25+00:00",
+      "surveyed_at": "2026-12-19T03:35:54+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.sorianonelcimino.vt.it",
       "website": "https://www.comune.sorianonelcimino.vt.it/",
@@ -792,13 +792,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "056049",
       "name": "Sutri",
       "ipa_code": "c_l017",
-      "surveyed_at": "2026-12-19T00:14:28+00:00",
+      "surveyed_at": "2026-12-19T03:35:55+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.sutri.vt.it",
       "website": "https://www.comune.sutri.vt.it/",
@@ -807,7 +807,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "056050",
@@ -913,7 +913,7 @@
       "istat_code": "056056",
       "name": "Vejano",
       "ipa_code": "c_l713",
-      "surveyed_at": "2026-12-19T00:14:38+00:00",
+      "surveyed_at": "2026-12-19T03:35:56+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.vejano.vt.it",
       "website": "https://www.comune.vejano.vt.it/",
@@ -922,7 +922,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "056057",
@@ -964,7 +964,7 @@
       "istat_code": "056059",
       "name": "Viterbo",
       "ipa_code": "c_m082",
-      "surveyed_at": "2026-12-19T00:14:44+00:00",
+      "surveyed_at": "2026-12-19T03:36:24+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.viterbo.it",
       "website": "https://www.comune.viterbo.it/",
@@ -974,13 +974,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "056060",
       "name": "Vitorchiano",
       "ipa_code": "c_m086",
-      "surveyed_at": "2026-12-19T00:14:56+00:00",
+      "surveyed_at": "2026-12-19T03:36:24+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.vitorchiano.vt.it",
       "website": "https://www.comune.vitorchiano.vt.it/",
@@ -989,7 +989,7 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057001",
@@ -1103,7 +1103,7 @@
       "istat_code": "057007",
       "name": "Borgorose",
       "ipa_code": "c_b008",
-      "surveyed_at": "2026-12-19T00:14:57+00:00",
+      "surveyed_at": "2026-12-19T03:36:25+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comuneborgorose.ri.it",
       "website": "https://www.comuneborgorose.ri.it/",
@@ -1113,9 +1113,9 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS)",
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057008",
@@ -1276,14 +1276,14 @@
       "istat_code": "057017",
       "name": "Cittareale",
       "ipa_code": "c_c749",
-      "surveyed_at": "2026-12-19T00:14:58+00:00",
+      "surveyed_at": "2026-12-19T03:36:26+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.cittareale.ri.it",
       "website": "https://www.comune.cittareale.ri.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057018",
@@ -1361,7 +1361,7 @@
       "istat_code": "057022",
       "name": "Colli sul Velino",
       "ipa_code": "c_c880",
-      "surveyed_at": "2026-12-19T00:14:58+00:00",
+      "surveyed_at": "2026-12-19T03:36:26+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.collisulvelino.ri.it/",
       "website": "https://www.comune.collisulvelino.ri.it/",
@@ -1372,7 +1372,7 @@
       "adapter": "none",
       "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057023",
@@ -1411,7 +1411,7 @@
       "istat_code": "057025",
       "name": "Contigliano",
       "ipa_code": "c_c969",
-      "surveyed_at": "2026-12-19T00:14:59+00:00",
+      "surveyed_at": "2026-12-19T03:36:26+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.contigliano.ri.it",
       "website": "https://www.comune.contigliano.ri.it/",
@@ -1420,26 +1420,26 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057026",
       "name": "Cottanello",
       "ipa_code": "c_d124",
-      "surveyed_at": "2026-12-19T00:15:00+00:00",
+      "surveyed_at": "2026-12-19T03:36:29+00:00",
       "result": "website_unreachable",
       "website_listed": "comune.cottanello.it",
       "website": "https://comune.cottanello.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057027",
       "name": "Fara In Sabina",
       "ipa_code": "c_d493",
-      "surveyed_at": "2026-12-18T18:53:37+00:00",
+      "surveyed_at": "2026-12-19T03:34:27+00:00",
       "result": "unknown_platform",
       "website_listed": "www.comunefarainsabina.rieti.it",
       "website": "https://www.comunefarainsabina.rieti.it/",
@@ -1454,7 +1454,7 @@
       "transparency_http_status": 403,
       "problem": "transparency page: HTTP 403",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "057028",
@@ -1512,7 +1512,7 @@
       "istat_code": "057031",
       "name": "Greccio",
       "ipa_code": "c_e160",
-      "surveyed_at": "2026-12-19T00:15:00+00:00",
+      "surveyed_at": "2026-12-19T03:36:30+00:00",
       "result": "unknown_platform",
       "website_listed": "http://www.comune.greccio.ri.it/",
       "website": "https://www.comune.greccio.ri.it/",
@@ -1524,7 +1524,7 @@
       ],
       "problem": "transparency page: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057032",
@@ -1547,7 +1547,7 @@
       "istat_code": "057033",
       "name": "Leonessa",
       "ipa_code": "c_e535",
-      "surveyed_at": "2026-12-19T00:15:08+00:00",
+      "surveyed_at": "2026-12-19T03:36:35+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.leonessa.ri.it",
       "website": "https://www.comune.leonessa.ri.it/it",
@@ -1560,13 +1560,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057034",
       "name": "Longone Sabino",
       "ipa_code": "c_e681",
-      "surveyed_at": "2026-12-19T00:15:11+00:00",
+      "surveyed_at": "2026-12-19T03:36:37+00:00",
       "result": "unknown_platform",
       "website_listed": "comune.longonesabino.ri.it",
       "website": "https://www.comune.longonesabino.ri.it/",
@@ -1580,7 +1580,7 @@
       ],
       "problem": "transparency page: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057035",
@@ -1762,7 +1762,7 @@
       "istat_code": "057045",
       "name": "MORRO REATINO",
       "ipa_code": "c_f746",
-      "surveyed_at": "2026-12-19T00:15:14+00:00",
+      "surveyed_at": "2026-12-19T03:36:46+00:00",
       "result": "website_unreachable",
       "website_listed": "WWW.COMUNE.MORROREATINO.RI.IT",
       "website": "https://www.comune.morroreatino.ri.it/",
@@ -1771,13 +1771,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057046",
       "name": "Nespolo",
       "ipa_code": "c_f876",
-      "surveyed_at": "2026-12-19T00:15:17+00:00",
+      "surveyed_at": "2026-12-19T03:36:54+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunedinespolo.it",
       "website": "https://www.comunedinespolo.it/",
@@ -1787,13 +1787,13 @@
       ],
       "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057047",
       "name": "Orvinio",
       "ipa_code": "c_b595",
-      "surveyed_at": "2026-12-19T00:15:18+00:00",
+      "surveyed_at": "2026-12-19T03:36:56+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.orvinio.ri.it",
       "website": "https://www.comune.orvinio.ri.it/",
@@ -1802,13 +1802,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057048",
       "name": "Paganico Sabino",
       "ipa_code": "c_p0f4",
-      "surveyed_at": "2026-12-19T00:15:29+00:00",
+      "surveyed_at": "2026-12-19T03:36:56+00:00",
       "result": "website_unreachable",
       "website_listed": "comune.paganicosabino.ri.it",
       "website": "https://comune.paganicosabino.ri.it/",
@@ -1819,7 +1819,7 @@
       ],
       "problem": "website: HTTP 307",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057049",
@@ -1910,7 +1910,7 @@
       "istat_code": "057054",
       "name": "Poggio Moiano",
       "ipa_code": "c_g764",
-      "surveyed_at": "2026-12-19T00:15:29+00:00",
+      "surveyed_at": "2026-12-19T03:36:57+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.poggiomoiano.ri.it",
       "website": "https://www.comune.poggiomoiano.ri.it/",
@@ -1919,7 +1919,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057055",
@@ -1978,7 +1978,7 @@
       "istat_code": "057058",
       "name": "Pozzaglia Sabina",
       "ipa_code": "c_g951",
-      "surveyed_at": "2026-12-19T00:15:34+00:00",
+      "surveyed_at": "2026-12-19T03:37:03+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.pozzagliasabina.ri.it",
       "website": "https://www.comune.pozzagliasabina.ri.it/",
@@ -1987,13 +1987,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057059",
       "name": "Rieti",
       "ipa_code": "c_h282",
-      "surveyed_at": "2026-12-19T00:15:44+00:00",
+      "surveyed_at": "2026-12-19T03:37:17+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.rieti.it",
       "website": "https://www.comune.rieti.it/",
@@ -2002,7 +2002,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057060",
@@ -2145,7 +2145,7 @@
       "istat_code": "057068",
       "name": "Toffia",
       "ipa_code": "c_l189",
-      "surveyed_at": "2026-12-19T00:15:48+00:00",
+      "surveyed_at": "2026-12-19T03:37:27+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.toffia.ri.it",
       "website": "https://www.comune.toffia.ri.it/",
@@ -2154,20 +2154,20 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057069",
       "name": "Torricella in Sabina",
       "ipa_code": "c_l293",
-      "surveyed_at": "2026-12-19T00:15:49+00:00",
+      "surveyed_at": "2026-12-19T03:37:28+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.torricellainsabina.ti.it",
       "website": "https://www.comune.torricellainsabina.ti.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "057070",
@@ -2339,7 +2339,7 @@
       "istat_code": "058007",
       "name": "Anzio",
       "ipa_code": "c_a323",
-      "surveyed_at": "2026-12-18T18:55:49+00:00",
+      "surveyed_at": "2026-12-19T03:34:30+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.anzio.roma.it",
       "website": "https://www.comune.anzio.roma.it/",
@@ -2352,7 +2352,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 403 (platform recognised from its address)",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "058008",
@@ -2424,7 +2424,7 @@
       "istat_code": "058012",
       "name": "Bellegra",
       "ipa_code": "c_a749",
-      "surveyed_at": "2026-12-19T00:15:50+00:00",
+      "surveyed_at": "2026-12-19T03:37:28+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.bellegra.roma.it",
       "website": "https://www.comune.bellegra.roma.it/",
@@ -2434,7 +2434,7 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058013",
@@ -2474,7 +2474,7 @@
       "istat_code": "058015",
       "name": "Campagnano di Roma",
       "ipa_code": "c_b496",
-      "surveyed_at": "2026-12-19T00:15:51+00:00",
+      "surveyed_at": "2026-12-19T03:37:28+00:00",
       "result": "website_unreachable",
       "website_listed": "https://comune.campagnanodiroma.rm.it",
       "website": "https://comune.campagnanodiroma.rm.it/",
@@ -2483,7 +2483,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058016",
@@ -2537,7 +2537,7 @@
       "istat_code": "058019",
       "name": "Capranica Prenestina",
       "ipa_code": "c_b687",
-      "surveyed_at": "2026-12-19T00:16:00+00:00",
+      "surveyed_at": "2026-12-19T03:37:30+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.capranicaprenestina.rm.it",
       "website": "https://www.comune.capranicaprenestina.rm.it/",
@@ -2547,7 +2547,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058020",
@@ -2571,7 +2571,7 @@
       "istat_code": "058021",
       "name": "Casape",
       "ipa_code": "c_b932",
-      "surveyed_at": "2026-12-19T00:16:04+00:00",
+      "surveyed_at": "2026-12-19T03:37:34+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.casape.rm.it",
       "website": "https://www.comune.casape.rm.it/",
@@ -2580,7 +2580,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058022",
@@ -2789,7 +2789,7 @@
       "istat_code": "058034",
       "name": "Colleferro",
       "ipa_code": "c_c858",
-      "surveyed_at": "2026-12-18T18:56:38+00:00",
+      "surveyed_at": "2026-12-19T03:34:30+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.colleferro.rm.it",
       "website": "https://www.comune.colleferro.rm.it/",
@@ -2802,7 +2802,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 403 (platform recognised from its address)",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "058035",
@@ -2843,14 +2843,14 @@
       "istat_code": "058037",
       "name": "Filacciano",
       "ipa_code": "c_D586",
-      "surveyed_at": "2026-12-19T00:16:14+00:00",
+      "surveyed_at": "2026-12-19T03:37:47+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunefilaccianorm.it/",
       "website": "https://www.comunefilaccianorm.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058038",
@@ -2890,14 +2890,14 @@
       "istat_code": "058040",
       "name": "Gallicano nel Lazio",
       "ipa_code": "c_d875",
-      "surveyed_at": "2026-12-19T00:16:14+00:00",
+      "surveyed_at": "2026-12-19T03:37:47+00:00",
       "result": "website_unreachable",
       "website_listed": "www.gallicanonellazio.rm.gov.it",
       "website": "https://www.gallicanonellazio.rm.gov.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058041",
@@ -2921,7 +2921,7 @@
       "istat_code": "058042",
       "name": "Genazzano",
       "ipa_code": "c_d964",
-      "surveyed_at": "2026-12-19T00:16:14+00:00",
+      "surveyed_at": "2026-12-19T03:37:48+00:00",
       "result": "known_platform",
       "website_listed": "www.genazzano.org",
       "website": "https://www.comune.genazzano.roma.it/it",
@@ -2933,7 +2933,7 @@
       "adapter": "none",
       "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058043",
@@ -3077,7 +3077,7 @@
       "istat_code": "058051",
       "name": "Licenza",
       "ipa_code": "c_e576",
-      "surveyed_at": "2026-12-19T00:16:17+00:00",
+      "surveyed_at": "2026-12-19T03:37:52+00:00",
       "result": "website_unreachable",
       "website_listed": "comune.licenza.rm.it",
       "website": "https://comune.licenza.rm.it/",
@@ -3086,7 +3086,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058052",
@@ -3108,7 +3108,7 @@
       "istat_code": "058053",
       "name": "Mandela",
       "ipa_code": "c_b632",
-      "surveyed_at": "2026-12-19T00:16:21+00:00",
+      "surveyed_at": "2026-12-19T03:37:58+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.mandela.roma.it",
       "website": "https://www.comune.mandela.roma.it/",
@@ -3117,7 +3117,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058054",
@@ -3276,7 +3276,7 @@
       "istat_code": "058063",
       "name": "Montelibretti",
       "ipa_code": "c_f545",
-      "surveyed_at": "2026-12-19T00:16:30+00:00",
+      "surveyed_at": "2026-12-19T03:38:00+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.montelibretti.roma.it",
       "website": "https://www.comune.montelibretti.roma.it/",
@@ -3285,7 +3285,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058064",
@@ -3326,7 +3326,7 @@
       "istat_code": "058066",
       "name": "Montorio Romano",
       "ipa_code": "c_f692",
-      "surveyed_at": "2026-12-19T00:16:34+00:00",
+      "surveyed_at": "2026-12-19T03:38:04+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunemontorioromano.it",
       "website": "https://www.comunemontorioromano.it/",
@@ -3336,15 +3336,15 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS)",
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058067",
       "name": "Moricone",
       "ipa_code": "c_f730",
-      "surveyed_at": "2026-12-19T00:16:35+00:00",
+      "surveyed_at": "2026-12-19T03:38:14+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.moricone.rm.it",
       "website": "https://www.comune.moricone.rm.it/",
@@ -3359,13 +3359,13 @@
       "adapter": "none",
       "problem": "transparency page: no answer within 25 s (platform recognised from DNS)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058068",
       "name": "Morlupo",
       "ipa_code": "c_f734",
-      "surveyed_at": "2026-12-19T00:16:47+00:00",
+      "surveyed_at": "2026-12-19T03:38:22+00:00",
       "result": "website_unreachable",
       "website_listed": "https://comune.morlupo.roma.it",
       "website": "https://comune.morlupo.roma.it/",
@@ -3374,7 +3374,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058069",
@@ -3417,7 +3417,7 @@
       "istat_code": "058071",
       "name": "Nerola",
       "ipa_code": "c_f871",
-      "surveyed_at": "2026-12-19T00:16:51+00:00",
+      "surveyed_at": "2026-12-19T03:38:29+00:00",
       "result": "website_unreachable",
       "website_listed": "https://comune.nerola.rm.it/",
       "website": "https://comune.nerola.rm.it/",
@@ -3426,7 +3426,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058072",
@@ -3485,7 +3485,7 @@
       "istat_code": "058075",
       "name": "Palombara Sabina",
       "ipa_code": "c_g293",
-      "surveyed_at": "2026-12-19T00:17:00+00:00",
+      "surveyed_at": "2026-12-19T03:38:31+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.palombarasabina.rm.it",
       "website": "https://www.comune.palombarasabina.rm.it/",
@@ -3494,33 +3494,33 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058076",
       "name": "Percile",
       "ipa_code": "c_g444",
-      "surveyed_at": "2026-12-19T00:17:06+00:00",
+      "surveyed_at": "2026-12-19T03:38:45+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunepercile.it",
       "website": "https://www.comunepercile.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058077",
       "name": "Pisoniano",
       "ipa_code": "c_g704",
-      "surveyed_at": "2026-12-19T00:17:06+00:00",
+      "surveyed_at": "2026-12-19T03:38:46+00:00",
       "result": "website_unreachable",
       "website_listed": "www.pisoniano.rm.gov.it",
       "website": "https://www.pisoniano.rm.gov.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058078",
@@ -3634,7 +3634,7 @@
       "istat_code": "058084",
       "name": "Rocca Canterano",
       "ipa_code": "c_h387",
-      "surveyed_at": "2026-12-19T00:17:07+00:00",
+      "surveyed_at": "2026-12-19T03:38:46+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.roccacanterano.rm.it",
       "website": "https://www.comune.roccacanterano.rm.it/",
@@ -3644,15 +3644,15 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS)",
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058085",
       "name": "Rocca di Cave",
       "ipa_code": "c_h401",
-      "surveyed_at": "2026-12-19T00:17:08+00:00",
+      "surveyed_at": "2026-12-19T03:38:53+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.roccadicave.rm.it",
       "website": "https://www.comune.roccadicave.rm.it/",
@@ -3661,7 +3661,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058086",
@@ -3734,7 +3734,7 @@
       "istat_code": "058090",
       "name": "Roiate",
       "ipa_code": "c_i400",
-      "surveyed_at": "2026-12-19T00:17:17+00:00",
+      "surveyed_at": "2026-12-19T03:38:56+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.roiate.rm.it",
       "website": "https://www.comune.roiate.rm.it/",
@@ -3744,9 +3744,9 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS)",
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058091",
@@ -3820,7 +3820,7 @@
       "istat_code": "058095",
       "name": "San Gregorio da Sassola",
       "ipa_code": "c_i284",
-      "surveyed_at": "2026-12-19T00:17:19+00:00",
+      "surveyed_at": "2026-12-19T03:38:59+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.sangregoriodasassola.rm.it",
       "website": "https://www.comune.sangregoriodasassola.rm.it/",
@@ -3829,7 +3829,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058096",
@@ -3851,7 +3851,7 @@
       "istat_code": "058097",
       "name": "Santa Marinella",
       "ipa_code": "c_i255",
-      "surveyed_at": "2026-12-19T00:17:22+00:00",
+      "surveyed_at": "2026-12-19T03:39:01+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.santamarinella.rm.it/",
       "website": "https://www.comune.santamarinella.rm.it/",
@@ -3860,7 +3860,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058098",
@@ -3883,7 +3883,7 @@
       "istat_code": "058099",
       "name": "Sant\u0027Oreste",
       "ipa_code": "c_i352",
-      "surveyed_at": "2026-12-19T00:17:30+00:00",
+      "surveyed_at": "2026-12-19T03:39:05+00:00",
       "result": "website_unreachable",
       "website_listed": "www.santoreste.it",
       "website": "https://www.santoreste.it/",
@@ -3892,7 +3892,7 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058100",
@@ -3913,14 +3913,14 @@
       "istat_code": "058101",
       "name": "Saracinesco",
       "ipa_code": "c_i424",
-      "surveyed_at": "2026-12-19T00:17:32+00:00",
+      "surveyed_at": "2026-12-19T03:39:07+00:00",
       "result": "website_unreachable",
       "website_listed": "http//:www.comune.saracinesco.rm.it",
       "website": "https://http//:www.comune.saracinesco.rm.it",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058102",
@@ -3942,7 +3942,7 @@
       "istat_code": "058103",
       "name": "Subiaco",
       "ipa_code": "c_i992",
-      "surveyed_at": "2026-12-19T00:17:34+00:00",
+      "surveyed_at": "2026-12-19T03:39:09+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.subiaco.rm.it",
       "website": "https://comune.subiaco.rm.it/",
@@ -3953,7 +3953,7 @@
       "adapter": "none",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058104",
@@ -4070,7 +4070,7 @@
       "istat_code": "058110",
       "name": "Valmontone",
       "ipa_code": "c_l639a",
-      "surveyed_at": "2026-12-19T00:17:38+00:00",
+      "surveyed_at": "2026-12-19T03:39:23+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.valmontone.rm.it",
       "website": "https://www.comune.valmontone.rm.it/",
@@ -4079,7 +4079,7 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058111",
@@ -4139,7 +4139,7 @@
       "istat_code": "058114",
       "name": "Zagarolo",
       "ipa_code": "c_m141",
-      "surveyed_at": "2026-12-19T00:17:39+00:00",
+      "surveyed_at": "2026-12-19T03:39:24+00:00",
       "result": "website_unreachable",
       "website_listed": "https://comune.zagarolo.rm.it/",
       "website": "https://comune.zagarolo.rm.it/",
@@ -4148,7 +4148,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058115",
@@ -4170,7 +4170,7 @@
       "istat_code": "058116",
       "name": "Ladispoli",
       "ipa_code": "c_m212",
-      "surveyed_at": "2026-12-19T00:17:49+00:00",
+      "surveyed_at": "2026-12-19T03:39:29+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunediladispoli.it",
       "website": "https://www.comunediladispoli.it/",
@@ -4181,7 +4181,7 @@
       ],
       "problem": "website: HTTP 301",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "058117",
@@ -4254,7 +4254,7 @@
       "istat_code": "058122",
       "name": "Fonte Nuova",
       "ipa_code": "c_m309",
-      "surveyed_at": "2026-12-19T00:17:50+00:00",
+      "surveyed_at": "2026-12-19T03:39:30+00:00",
       "result": "known_platform",
       "website_listed": "https://comune.fontenuova.rm.it/",
       "website": "https://comune.fontenuova.rm.it/",
@@ -4266,7 +4266,7 @@
       "adapter": "none",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "059001",
@@ -4290,7 +4290,7 @@
       "istat_code": "059002",
       "name": "Bassiano",
       "ipa_code": "c_a707",
-      "surveyed_at": "2026-12-19T00:17:52+00:00",
+      "surveyed_at": "2026-12-19T03:39:31+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.bassiano.lt.it/",
       "website": "https://www.comune.bassiano.lt.it/",
@@ -4299,13 +4299,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "059003",
       "name": "Campodimele",
       "ipa_code": "c_b527",
-      "surveyed_at": "2026-12-19T00:18:06+00:00",
+      "surveyed_at": "2026-12-19T03:39:42+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.campodimele.lt.it",
       "website": "https://www.comune.campodimele.lt.it/",
@@ -4313,12 +4313,11 @@
       "website_platform": "wordpress",
       "website_server": "BitNinja-WafPro",
       "transparency_url": "http://www.halleyweb.com/c059003/zf/index.php/trasparenza/index/index",
-      "transparency_http_status": 500,
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "transparency page: HTTP 500 (platform recognised from its address)",
-      "reason": "server_error",
-      "failures": 2
+      "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 3
     },
     {
       "istat_code": "059004",
@@ -4373,7 +4372,7 @@
       "istat_code": "059007",
       "name": "Fondi",
       "ipa_code": "c_d662",
-      "surveyed_at": "2026-12-19T00:18:09+00:00",
+      "surveyed_at": "2026-12-19T03:39:54+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunedifondi.it",
       "website": "https://www.comunedifondi.it/",
@@ -4383,13 +4382,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "059008",
       "name": "Formia",
       "ipa_code": "c_d708",
-      "surveyed_at": "2026-12-18T19:00:42+00:00",
+      "surveyed_at": "2026-12-19T03:34:31+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.formia.lt.it",
       "website": "https://www.comune.formia.lt.it/",
@@ -4401,7 +4400,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 403 (platform recognised from its address)",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "059009",
@@ -4425,7 +4424,7 @@
       "istat_code": "059010",
       "name": "Itri",
       "ipa_code": "c_e375",
-      "surveyed_at": "2026-12-19T00:18:22+00:00",
+      "surveyed_at": "2026-12-19T03:40:01+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.itri.lt.it",
       "website": "https://comune.itri.lt.it/",
@@ -4437,13 +4436,13 @@
       "adapter": "none",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "059011",
       "name": "Latina",
       "ipa_code": "c_e472",
-      "surveyed_at": "2026-12-19T00:18:22+00:00",
+      "surveyed_at": "2026-12-19T03:40:02+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.latina.it",
       "website": "https://www.comune.latina.it/",
@@ -4454,7 +4453,7 @@
       "adapter": "none",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 2
+      "failures": 3
     },
     {
       "istat_code": "059012",
@@ -4512,14 +4511,14 @@
       "istat_code": "059015",
       "name": "Monte San Biagio",
       "ipa_code": "c_f616",
-      "surveyed_at": "2026-12-18T19:01:14+00:00",
+      "surveyed_at": "2026-12-19T02:59:01+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunedimontesanbiagio.it",
       "website": "https://www.comunedimontesanbiagio.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "059016",
@@ -4542,7 +4541,7 @@
       "istat_code": "059017",
       "name": "Pontinia",
       "ipa_code": "c_g865",
-      "surveyed_at": "2026-12-18T19:01:22+00:00",
+      "surveyed_at": "2026-12-19T02:59:01+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.pontinia.lt.it",
       "website": "https://www.comune.pontinia.lt.it/",
@@ -4552,7 +4551,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "059018",
@@ -4592,7 +4591,7 @@
       "istat_code": "059020",
       "name": "Prossedi",
       "ipa_code": "c_h076",
-      "surveyed_at": "2026-12-18T19:01:34+00:00",
+      "surveyed_at": "2026-12-19T02:59:01+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.prossedi.lt.it",
       "website": "https://www.comune.prossedi.lt.it/",
@@ -4603,28 +4602,28 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) (platform recognised from DNS)",
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "059021",
       "name": "Roccagorga",
       "ipa_code": "c_h413",
-      "surveyed_at": "2026-12-18T19:01:37+00:00",
+      "surveyed_at": "2026-12-19T02:59:01+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comuneroccagorga.it",
       "website": "https://www.comuneroccagorga.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "059022",
       "name": "Rocca Massima",
       "ipa_code": "c_h421",
-      "surveyed_at": "2026-12-18T19:01:37+00:00",
+      "surveyed_at": "2026-12-19T02:59:02+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.roccamassima.latina.it/hh/index.php",
       "website": "https://www.comune.roccamassima.latina.it/hh/index.php",
@@ -4635,22 +4634,22 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) (platform recognised from DNS)",
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "059023",
       "name": "Roccasecca Dei Volsci",
       "ipa_code": "c_h444",
-      "surveyed_at": "2026-12-18T19:01:42+00:00",
+      "surveyed_at": "2026-12-19T02:59:10+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.roccaseccadeivolsci.lt.it",
       "website": "https://www.comune.roccaseccadeivolsci.lt.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "059024",
@@ -4725,7 +4724,7 @@
       "istat_code": "059028",
       "name": "Sezze",
       "ipa_code": "c_i712",
-      "surveyed_at": "2026-12-18T19:01:55+00:00",
+      "surveyed_at": "2026-12-19T02:59:10+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.sezze.lt.it",
       "website": "https://www.comune.sezze.lt.it/",
@@ -4740,13 +4739,13 @@
       "adapter": "none",
       "problem": "transparency page: no answer within 25 s (platform recognised from DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "059029",
       "name": "Sonnino",
       "ipa_code": "c_i832",
-      "surveyed_at": "2026-12-18T19:02:10+00:00",
+      "surveyed_at": "2026-12-19T02:59:12+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.sonnino.latina.it",
       "website": "https://www.comune.sonnino.latina.it/",
@@ -4755,7 +4754,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "059030",
@@ -4823,7 +4822,7 @@
       "istat_code": "060001",
       "name": "Acquafondata",
       "ipa_code": "c_a032",
-      "surveyed_at": "2026-12-18T19:02:44+00:00",
+      "surveyed_at": "2026-12-19T02:59:18+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.acquafondata.fr.it",
       "website": "https://comune.acquafondata.fr.it/",
@@ -4835,7 +4834,7 @@
       "adapter": "none",
       "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060002",
@@ -4908,7 +4907,7 @@
       "istat_code": "060006",
       "name": "Anagni",
       "ipa_code": "c_a269",
-      "surveyed_at": "2026-12-18T19:02:48+00:00",
+      "surveyed_at": "2026-12-19T03:34:33+00:00",
       "result": "known_platform",
       "website_listed": "https://comune.anagni.fr.it",
       "website": "https://comune.anagni.fr.it/",
@@ -4921,7 +4920,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 403 (platform recognised from its address)",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060007",
@@ -4998,7 +4997,7 @@
       "istat_code": "060011",
       "name": "Atina",
       "ipa_code": "c_a486",
-      "surveyed_at": "2026-12-18T19:02:55+00:00",
+      "surveyed_at": "2026-12-19T02:59:26+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.atina.fr.it",
       "website": "https://www.comune.atina.fr.it/",
@@ -5011,7 +5010,7 @@
       "adapter": "none",
       "problem": "transparency page: TLS/certificate error (Cannot determine the frame size or a corrupted frame was received.) (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060012",
@@ -5033,7 +5032,7 @@
       "istat_code": "060013",
       "name": "Belmonte Castello",
       "ipa_code": "c_a763",
-      "surveyed_at": "2026-12-18T19:02:57+00:00",
+      "surveyed_at": "2026-12-19T02:59:32+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.belmontecastello.fr.it",
       "website": "https://comune.belmontecastello.fr.it/",
@@ -5046,7 +5045,7 @@
       "adapter": "none",
       "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060014",
@@ -5173,7 +5172,7 @@
       "istat_code": "060021",
       "name": "Castelnuovo Parano",
       "ipa_code": "c_c223",
-      "surveyed_at": "2026-12-18T19:03:09+00:00",
+      "surveyed_at": "2026-12-19T02:59:33+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.castelnuovoparano.fr.it",
       "website": "https://www.comune.castelnuovoparano.fr.it/",
@@ -5182,7 +5181,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060022",
@@ -5291,7 +5290,7 @@
       "istat_code": "060028",
       "name": "Collepardo",
       "ipa_code": "c_c864",
-      "surveyed_at": "2026-12-18T19:03:35+00:00",
+      "surveyed_at": "2026-12-19T02:59:40+00:00",
       "result": "website_unreachable",
       "website_listed": "www.collepardo.it",
       "website": "https://www.collepardo.it/",
@@ -5301,13 +5300,13 @@
       ],
       "problem": "website: TLS/certificate error (Cannot determine the frame size or a corrupted frame was received.)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060029",
       "name": "Colle San Magno",
       "ipa_code": "c_c870",
-      "surveyed_at": "2026-12-18T19:03:38+00:00",
+      "surveyed_at": "2026-12-19T02:59:42+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.collesanmagno.fr.it",
       "website": "https://www.comune.collesanmagno.fr.it/",
@@ -5316,7 +5315,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060030",
@@ -5357,14 +5356,14 @@
       "istat_code": "060032",
       "name": "Falvaterra",
       "ipa_code": "c_d483",
-      "surveyed_at": "2026-12-18T19:03:40+00:00",
+      "surveyed_at": "2026-12-19T02:59:42+00:00",
       "result": "website_unreachable",
       "website_listed": "www.falvaterra.workmm.com/",
       "website": "https://www.falvaterra.workmm.com/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060033",
@@ -5388,7 +5387,7 @@
       "istat_code": "060034",
       "name": "Filettino",
       "ipa_code": "c_d591",
-      "surveyed_at": "2026-12-18T19:03:44+00:00",
+      "surveyed_at": "2026-12-19T02:59:42+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.filettino.fr.it",
       "website": "https://www.comune.filettino.fr.it/",
@@ -5398,13 +5397,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060035",
       "name": "Fiuggi",
       "ipa_code": "c_a310",
-      "surveyed_at": "2026-12-18T19:03:45+00:00",
+      "surveyed_at": "2026-12-19T02:59:43+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.fiuggi.fr.it/",
       "website": "https://comune.fiuggi.fr.it/",
@@ -5415,7 +5414,7 @@
       "adapter": "none",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060036",
@@ -5455,7 +5454,7 @@
       "istat_code": "060038",
       "name": "Frosinone",
       "ipa_code": "c_d810",
-      "surveyed_at": "2026-12-18T19:04:08+00:00",
+      "surveyed_at": "2026-12-19T03:34:33+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.frosinone.it",
       "website": "https://comune.frosinone.it/",
@@ -5472,7 +5471,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 403 (platform recognised from DNS)",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060039",
@@ -5529,7 +5528,7 @@
       "istat_code": "060042",
       "name": "Guarcino",
       "ipa_code": "c_e236",
-      "surveyed_at": "2026-12-18T19:04:19+00:00",
+      "surveyed_at": "2026-12-19T03:00:03+00:00",
       "result": "unknown_platform",
       "website_listed": "www.comune.guarcino.fr.it",
       "website": "https://www.comune.guarcino.fr.it/it",
@@ -5542,13 +5541,13 @@
       ],
       "problem": "transparency page: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: UntrustedRoot)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060043",
       "name": "Isola del Liri",
       "ipa_code": "c_e340",
-      "surveyed_at": "2026-12-18T19:04:19+00:00",
+      "surveyed_at": "2026-12-19T03:00:07+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.isoladelliri.fr.it",
       "website": "https://www.comune.isoladelliri.fr.it/",
@@ -5561,13 +5560,13 @@
       "adapter": "none",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060044",
       "name": "Monte San Giovanni Campano",
       "ipa_code": "c_f620",
-      "surveyed_at": "2026-12-18T19:04:22+00:00",
+      "surveyed_at": "2026-12-19T03:00:12+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.montesangiovannicampano.fr.it",
       "website": "https://www.comune.montesangiovannicampano.fr.it/",
@@ -5582,7 +5581,7 @@
       "adapter": "none",
       "problem": "transparency page: no answer within 25 s (platform recognised from DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060045",
@@ -5605,7 +5604,7 @@
       "istat_code": "060046",
       "name": "Paliano",
       "ipa_code": "c_g276",
-      "surveyed_at": "2026-12-18T19:04:27+00:00",
+      "surveyed_at": "2026-12-19T03:00:13+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.paliano.fr.it",
       "website": "https://www.comune.paliano.fr.it/",
@@ -5617,7 +5616,7 @@
       ],
       "problem": "website: HTTP 302",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060047",
@@ -5811,7 +5810,7 @@
       "istat_code": "060058",
       "name": "Ripi",
       "ipa_code": "c_h324",
-      "surveyed_at": "2026-12-18T19:05:09+00:00",
+      "surveyed_at": "2026-12-19T03:00:15+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.ripi.fr.it",
       "website": "https://www.comune.ripi.fr.it/",
@@ -5820,27 +5819,25 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060059",
       "name": "Rocca D\u0027Arce",
       "ipa_code": "c_H393",
-      "surveyed_at": "2026-12-18T19:05:10+00:00",
+      "surveyed_at": "2026-12-19T03:00:15+00:00",
       "result": "website_unreachable",
       "website_listed": "https://www.halleyweb.com/c060059/hh",
-      "website": "https://www.halleyweb.com/hh/?multiente=c060059",
-      "website_http_status": 500,
+      "website": "https://www.halleyweb.com/c060059/hh",
       "website_platform": "halley",
-      "website_server": "Apache",
       "website_dns": [
         "195.78.210.236"
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: HTTP 500 (platform recognised from DNS)",
-      "reason": "server_error",
-      "failures": 1
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
+      "reason": "unreachable",
+      "failures": 2
     },
     {
       "istat_code": "060060",
@@ -6042,7 +6039,7 @@
       "istat_code": "060071",
       "name": "Serrone",
       "ipa_code": "c_i669",
-      "surveyed_at": "2026-12-18T19:05:48+00:00",
+      "surveyed_at": "2026-12-19T03:00:32+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.serrone.fr.it",
       "website": "https://www.comune.serrone.fr.it/",
@@ -6051,7 +6048,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060072",
@@ -6128,14 +6125,14 @@
       "istat_code": "060076",
       "name": "Supino",
       "ipa_code": "c_l009",
-      "surveyed_at": "2026-12-18T19:06:07+00:00",
+      "surveyed_at": "2026-12-19T03:00:41+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunesupino.it",
       "website": "https://www.comunesupino.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060077",
@@ -6157,7 +6154,7 @@
       "istat_code": "060078",
       "name": "Torre Cajetani",
       "ipa_code": "c_I243",
-      "surveyed_at": "2026-12-18T19:06:13+00:00",
+      "surveyed_at": "2026-12-19T03:00:42+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.torrecajetani.fr.it",
       "website": "https://www.comune.torrecajetani.fr.it/it",
@@ -6169,7 +6166,7 @@
       "adapter": "none",
       "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060079",
@@ -6192,11 +6189,11 @@
       "istat_code": "060080",
       "name": "Trevi nel Lazio",
       "ipa_code": "c_l398",
-      "surveyed_at": "2026-12-18T19:06:16+00:00",
+      "surveyed_at": "2026-12-19T03:00:44+00:00",
       "result": "website_unreachable",
       "problem": "no usable website address in IndicePA",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060081",
@@ -6255,7 +6252,7 @@
       "istat_code": "060084",
       "name": "Vallerotonda",
       "ipa_code": "c_m083",
-      "surveyed_at": "2026-12-18T19:06:20+00:00",
+      "surveyed_at": "2026-12-19T03:00:44+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.vallerotonda.fr.it",
       "website": "https://www.comune.vallerotonda.fr.it/",
@@ -6266,13 +6263,13 @@
       ],
       "problem": "website: HTTP 500",
       "reason": "server_error",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060085",
       "name": "Veroli",
       "ipa_code": "c_l780",
-      "surveyed_at": "2026-12-18T19:06:20+00:00",
+      "surveyed_at": "2026-12-19T03:00:45+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.veroli.fr.it",
       "website": "https://www.comune.veroli.fr.it/",
@@ -6283,7 +6280,7 @@
       "adapter": "none",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060086",
@@ -6306,7 +6303,7 @@
       "istat_code": "060087",
       "name": "Vico nel Lazio",
       "ipa_code": "c_l843",
-      "surveyed_at": "2026-12-18T19:06:22+00:00",
+      "surveyed_at": "2026-12-19T03:00:45+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.viconellazio.fr.it",
       "website": "https://www.comune.viconellazio.fr.it/",
@@ -6316,13 +6313,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060088",
       "name": "Villa Latina",
       "ipa_code": "ca081",
-      "surveyed_at": "2026-12-18T19:06:27+00:00",
+      "surveyed_at": "2026-12-19T03:00:46+00:00",
       "result": "unknown_platform",
       "website_listed": "www.comune.villalatina.fr.it",
       "website": "https://www.comune.villalatina.fr.it/",
@@ -6335,7 +6332,7 @@
       ],
       "problem": "transparency page: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "060089",
@@ -6377,7 +6374,7 @@
       "istat_code": "060091",
       "name": "Viticuso",
       "ipa_code": "c_ddt8",
-      "surveyed_at": "2026-12-18T19:06:52+00:00",
+      "surveyed_at": "2026-12-19T03:01:02+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.viticuso.fr.it",
       "website": "https://comune.viticuso.fr.it/",
@@ -6389,7 +6386,7 @@
       "adapter": "none",
       "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "061001",
@@ -15685,7 +15682,7 @@
       "istat_code": "066003",
       "name": "Alfedena",
       "ipa_code": "c_a187",
-      "surveyed_at": "2026-12-18T19:07:05+00:00",
+      "surveyed_at": "2026-12-19T03:01:09+00:00",
       "result": "unknown_platform",
       "website_listed": "www.comune.alfedena.aq.it",
       "website": "https://www.comune.alfedena.aq.it/it",
@@ -15698,7 +15695,7 @@
       ],
       "problem": "transparency page: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066004",
@@ -15776,7 +15773,7 @@
       "istat_code": "066008",
       "name": "Barete",
       "ipa_code": "c_a656",
-      "surveyed_at": "2026-12-18T19:07:21+00:00",
+      "surveyed_at": "2026-12-19T03:01:15+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.barete.aq.it",
       "website": "https://www.comune.barete.aq.it/",
@@ -15790,7 +15787,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066009",
@@ -15864,7 +15861,7 @@
       "istat_code": "066013",
       "name": "Cagnano Amiterno",
       "ipa_code": "c_b358",
-      "surveyed_at": "2026-12-18T19:07:31+00:00",
+      "surveyed_at": "2026-12-19T03:01:16+00:00",
       "result": "known_platform",
       "website_listed": "comune.cagnanoamiterno.aq.it",
       "website": "https://comune.cagnanoamiterno.aq.it/",
@@ -15876,7 +15873,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066014",
@@ -15937,7 +15934,7 @@
       "istat_code": "066017",
       "name": "Canistro",
       "ipa_code": "c_b606",
-      "surveyed_at": "2026-12-18T19:07:54+00:00",
+      "surveyed_at": "2026-12-19T03:01:18+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunecanistro.it",
       "website": "https://www.comunecanistro.it/",
@@ -15947,7 +15944,7 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: UntrustedRoot)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066018",
@@ -15988,7 +15985,7 @@
       "istat_code": "066020",
       "name": "Capistrello",
       "ipa_code": "c_b656",
-      "surveyed_at": "2026-12-18T19:07:59+00:00",
+      "surveyed_at": "2026-12-19T03:01:20+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.capistrello.aq.it",
       "website": "https://www.comune.capistrello.aq.it/",
@@ -16001,13 +15998,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066021",
       "name": "Capitignano",
       "ipa_code": "c_b658",
-      "surveyed_at": "2026-12-18T19:08:01+00:00",
+      "surveyed_at": "2026-12-19T03:01:21+00:00",
       "result": "website_unreachable",
       "website_listed": "https://www.comune.capitignano.aq.it/",
       "website": "https://www.comune.capitignano.aq.it/",
@@ -16016,13 +16013,13 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066022",
       "name": "Caporciano",
       "ipa_code": "c_b672",
-      "surveyed_at": "2026-12-18T19:08:02+00:00",
+      "surveyed_at": "2026-12-19T03:01:22+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunecaporciano.aq.it",
       "website": "https://www.comunecaporciano.aq.it/",
@@ -16032,9 +16029,9 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS)",
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066023",
@@ -16225,7 +16222,7 @@
       "istat_code": "066034",
       "name": "Civita D\u0027Antino",
       "ipa_code": "c_c766",
-      "surveyed_at": "2026-12-18T19:08:35+00:00",
+      "surveyed_at": "2026-12-19T03:01:32+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.civitadantino.aq.it",
       "website": "https://www.comune.civitadantino.aq.it/",
@@ -16238,7 +16235,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066035",
@@ -16329,20 +16326,17 @@
       "istat_code": "066040",
       "name": "Collepietro",
       "ipa_code": "c_c866",
-      "surveyed_at": "2026-12-18T19:08:56+00:00",
-      "result": "unknown_platform",
+      "surveyed_at": "2026-12-19T03:01:38+00:00",
+      "result": "website_unreachable",
       "website_listed": "www.comune.collepietro.aq.it",
-      "website": "https://comune.collepietro.aq.it/",
-      "website_http_status": 200,
-      "website_platform": "wordpress",
-      "website_server": "LiteSpeed",
-      "transparency_url": "http://www.halley.it/home/egov/st_comune.php?ent=COMUNE\u002BDI\u002BCOLLEPIETRO",
-      "transparency_dns": [
-        "185.199.48.25"
+      "website": "https://www.comune.collepietro.aq.it/",
+      "website_dns": [
+        "comune.collepietro.aq.it",
+        "185.221.174.105"
       ],
-      "problem": "transparency page: no answer within 25 s",
+      "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066041",
@@ -16400,14 +16394,14 @@
       "istat_code": "066044",
       "name": "Fossa",
       "ipa_code": "c_d736",
-      "surveyed_at": "2026-12-18T19:09:41+00:00",
+      "surveyed_at": "2026-12-19T03:01:49+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunedifossa.it/",
       "website": "https://www.comunedifossa.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066045",
@@ -16521,7 +16515,7 @@
       "istat_code": "066051",
       "name": "Luco Dei Marsi",
       "ipa_code": "c_e723",
-      "surveyed_at": "2026-12-18T19:10:32+00:00",
+      "surveyed_at": "2026-12-19T03:01:49+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.lucodeimarsi.aq.it",
       "website": "https://www.comune.lucodeimarsi.aq.it/",
@@ -16533,7 +16527,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066052",
@@ -16574,7 +16568,7 @@
       "istat_code": "066054",
       "name": "Massa d\u0027Albe",
       "ipa_code": "c_f022",
-      "surveyed_at": "2026-12-18T19:10:44+00:00",
+      "surveyed_at": "2026-12-19T03:02:13+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.massadalbe.aq.it",
       "website": "https://www.comune.massadalbe.aq.it/",
@@ -16586,7 +16580,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066055",
@@ -16624,7 +16618,7 @@
       "istat_code": "066057",
       "name": "Morino",
       "ipa_code": "c_f732",
-      "surveyed_at": "2026-12-18T19:11:07+00:00",
+      "surveyed_at": "2026-12-19T03:02:19+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.morino.aq.it",
       "website": "https://www.comune.morino.aq.it/",
@@ -16637,13 +16631,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066058",
       "name": "Navelli",
       "ipa_code": "c_f852",
-      "surveyed_at": "2026-12-18T19:11:09+00:00",
+      "surveyed_at": "2026-12-19T03:02:50+00:00",
       "result": "unknown_platform",
       "website_listed": "www.comune.navelli.aq.it",
       "website": "https://comune.navelli.aq.it/",
@@ -16655,13 +16649,13 @@
       ],
       "problem": "transparency page: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066059",
       "name": "Ocre",
       "ipa_code": "c_f996",
-      "surveyed_at": "2026-12-18T19:11:27+00:00",
+      "surveyed_at": "2026-12-19T03:03:08+00:00",
       "result": "known_platform",
       "website_listed": "https://comune.ocre.aq.it/",
       "website": "https://comune.ocre.aq.it/",
@@ -16673,7 +16667,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066060",
@@ -16801,7 +16795,7 @@
       "istat_code": "066067",
       "name": "Pereto",
       "ipa_code": "c_g449",
-      "surveyed_at": "2026-12-18T19:11:55+00:00",
+      "surveyed_at": "2026-12-19T03:03:21+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.pereto.aq.it",
       "website": "https://comune.pereto.aq.it/",
@@ -16813,7 +16807,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066068",
@@ -17141,7 +17135,7 @@
       "istat_code": "066087",
       "name": "San Demetrio Ne\u0027 Vestini",
       "ipa_code": "c_h819",
-      "surveyed_at": "2026-12-18T19:14:05+00:00",
+      "surveyed_at": "2026-12-19T03:03:51+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.sandemetrionevestini.aq.it",
       "website": "https://www.comune.sandemetrionevestini.aq.it/",
@@ -17155,7 +17149,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066088",
@@ -17179,7 +17173,7 @@
       "istat_code": "066089",
       "name": "Sante Marie",
       "ipa_code": "c_i326",
-      "surveyed_at": "2026-12-18T19:14:19+00:00",
+      "surveyed_at": "2026-12-19T03:34:34+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.santemarie.aq.it",
       "website": "https://www.comune.santemarie.aq.it/",
@@ -17192,13 +17186,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 403 (platform recognised from its address)",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066090",
       "name": "Sant\u0027 Eusanio Forconese",
       "ipa_code": "c_i336",
-      "surveyed_at": "2026-12-18T19:14:22+00:00",
+      "surveyed_at": "2026-12-19T03:04:22+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.santeusanio.aq.it",
       "website": "https://comune.santeusanio.aq.it/",
@@ -17211,13 +17205,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066091",
       "name": "Santo Stefano di Sessanio",
       "ipa_code": "c_i360",
-      "surveyed_at": "2026-12-18T19:14:39+00:00",
+      "surveyed_at": "2026-12-19T03:04:53+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunesantostefanodisessanio.aq.it",
       "website": "https://www.comunesantostefanodisessanio.aq.it/",
@@ -17228,15 +17222,15 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) (platform recognised from DNS)",
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066092",
       "name": "San Vincenzo Valle Roveto",
       "ipa_code": "c_i389",
-      "surveyed_at": "2026-12-18T19:14:40+00:00",
+      "surveyed_at": "2026-12-19T03:05:02+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.sanvincenzovalleroveto.aq.it",
       "website": "https://www.comune.sanvincenzovalleroveto.aq.it/",
@@ -17248,13 +17242,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066093",
       "name": "Scanno",
       "ipa_code": "c_i501",
-      "surveyed_at": "2026-12-18T19:14:41+00:00",
+      "surveyed_at": "2026-12-19T03:05:23+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.scanno.aq.it",
       "website": "https://www.comune.scanno.aq.it/",
@@ -17264,9 +17258,9 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS)",
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066094",
@@ -17290,7 +17284,7 @@
       "istat_code": "066095",
       "name": "Scoppito",
       "ipa_code": "c_i546",
-      "surveyed_at": "2026-12-18T19:14:47+00:00",
+      "surveyed_at": "2026-12-19T03:34:37+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.scoppito.aq.it",
       "website": "https://www.comune.scoppito.aq.it/",
@@ -17303,7 +17297,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 403 (platform recognised from its address)",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066096",
@@ -17325,7 +17319,7 @@
       "istat_code": "066097",
       "name": "Secinaro",
       "ipa_code": "c_i558",
-      "surveyed_at": "2026-12-18T19:14:54+00:00",
+      "surveyed_at": "2026-12-19T03:05:33+00:00",
       "result": "website_unreachable",
       "website_listed": "www.secinaro.comnet-ra.it/",
       "website": "https://www.secinaro.comnet-ra.it/",
@@ -17334,7 +17328,7 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066098",
@@ -17357,7 +17351,7 @@
       "istat_code": "066099",
       "name": "Tagliacozzo",
       "ipa_code": "c_l025",
-      "surveyed_at": "2026-12-18T19:15:01+00:00",
+      "surveyed_at": "2026-12-19T03:05:35+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.tagliacozzo.aq.it",
       "website": "https://www.comune.tagliacozzo.aq.it/",
@@ -17368,7 +17362,7 @@
       "adapter": "none",
       "problem": "transparency page: TLS/certificate error (Cannot determine the frame size or a corrupted frame was received.) (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066100",
@@ -17392,7 +17386,7 @@
       "istat_code": "066101",
       "name": "Tornimparte",
       "ipa_code": "c_l227",
-      "surveyed_at": "2026-12-18T19:15:10+00:00",
+      "surveyed_at": "2026-12-19T03:05:40+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.tornimparte.aq.it",
       "website": "https://www.comune.tornimparte.aq.it/it",
@@ -17405,7 +17399,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066102",
@@ -17448,7 +17442,7 @@
       "istat_code": "066104",
       "name": "Villa Santa Lucia Degli Abruzzi",
       "ipa_code": "c_m021",
-      "surveyed_at": "2026-12-18T19:15:25+00:00",
+      "surveyed_at": "2026-12-19T03:05:54+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunevillasantaluciadegliabruzzi.aq.it",
       "website": "https://www.comunevillasantaluciadegliabruzzi.aq.it/",
@@ -17458,13 +17452,13 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066105",
       "name": "Villa Sant\u0027Angelo",
       "ipa_code": "c_M023",
-      "surveyed_at": "2026-12-18T19:15:28+00:00",
+      "surveyed_at": "2026-12-19T03:05:56+00:00",
       "result": "known_platform",
       "website_listed": "comune.villasantangelo.aq.it/",
       "website": "https://comune.villasantangelo.aq.it/",
@@ -17476,7 +17470,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "066106",
@@ -17582,7 +17576,7 @@
       "istat_code": "067004",
       "name": "Atri",
       "ipa_code": "c_a488",
-      "surveyed_at": "2026-12-18T19:16:16+00:00",
+      "surveyed_at": "2026-12-19T03:34:41+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.atri.te.it",
       "website": "https://www.comune.atri.te.it/it",
@@ -17595,7 +17589,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 403 (platform recognised from its address)",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "067005",
@@ -17645,7 +17639,7 @@
       "istat_code": "067008",
       "name": "Campli",
       "ipa_code": "c_b515",
-      "surveyed_at": "2026-12-18T19:16:18+00:00",
+      "surveyed_at": "2026-12-19T03:06:24+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.campli.te.it",
       "website": "https://comune.campli.te.it/",
@@ -17658,7 +17652,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "067009",
@@ -17920,7 +17914,7 @@
       "istat_code": "067025",
       "name": "Giulianova",
       "ipa_code": "c_e058",
-      "surveyed_at": "2026-12-18T19:16:31+00:00",
+      "surveyed_at": "2026-12-19T03:06:55+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.giulianova.te.it",
       "website": "https://www.comune.giulianova.te.it/",
@@ -17936,7 +17930,7 @@
       "adapter": "none",
       "problem": "transparency page: no answer within 25 s (platform recognised from DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "067026",
@@ -17972,7 +17966,7 @@
       "istat_code": "067028",
       "name": "Montorio Al Vomano",
       "ipa_code": "c_f690",
-      "surveyed_at": "2026-12-18T19:16:34+00:00",
+      "surveyed_at": "2026-12-19T03:07:26+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.montorio.te.it",
       "website": "https://www.comune.montorio.te.it/it",
@@ -17985,13 +17979,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "067029",
       "name": "Morro D\u0027Oro",
       "ipa_code": "c_f747",
-      "surveyed_at": "2026-12-18T19:16:40+00:00",
+      "surveyed_at": "2026-12-19T03:07:27+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.morrodoro.te.it",
       "website": "https://www.comune.morrodoro.te.it/it",
@@ -18004,7 +17998,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "067030",
@@ -18110,7 +18104,7 @@
       "istat_code": "067036",
       "name": "Rocca Santa Maria",
       "ipa_code": "c_h440",
-      "surveyed_at": "2026-12-18T19:16:57+00:00",
+      "surveyed_at": "2026-12-19T03:07:56+00:00",
       "result": "website_unreachable",
       "website_listed": "WWW.COMUNE.ROCCASANTAMARIA.TE.IT",
       "website": "https://www.comune.roccasantamaria.te.it/",
@@ -18122,7 +18116,7 @@
       ],
       "problem": "website: HTTP 301",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "067037",
@@ -18194,7 +18188,7 @@
       "istat_code": "067041",
       "name": "Teramo",
       "ipa_code": "c_l103",
-      "surveyed_at": "2026-12-18T19:17:03+00:00",
+      "surveyed_at": "2026-12-19T03:07:58+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.teramo.it",
       "website": "https://www.comune.teramo.it/it",
@@ -18207,7 +18201,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "067042",
@@ -18302,7 +18296,7 @@
       "istat_code": "068001",
       "name": "Abbateggio",
       "ipa_code": "c_a008",
-      "surveyed_at": "2026-12-18T19:17:57+00:00",
+      "surveyed_at": "2026-12-19T03:08:27+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.abbateggio.pe.it",
       "website": "https://www.comune.abbateggio.pe.it/it",
@@ -18315,13 +18309,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068002",
       "name": "Alanno",
       "ipa_code": "c_a120",
-      "surveyed_at": "2026-12-18T19:17:57+00:00",
+      "surveyed_at": "2026-12-19T03:08:58+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.alanno.pe.it",
       "website": "https://www.comune.alanno.pe.it/it",
@@ -18334,7 +18328,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068003",
@@ -18374,7 +18368,7 @@
       "istat_code": "068005",
       "name": "Bussi sul Tirino",
       "ipa_code": "c_b294",
-      "surveyed_at": "2026-12-18T19:17:59+00:00",
+      "surveyed_at": "2026-12-19T03:09:28+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.bussisultirino.pe.it",
       "website": "https://www.comune.bussisultirino.pe.it/it",
@@ -18387,13 +18381,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068006",
       "name": "Cappelle sul Tavo",
       "ipa_code": "c_b681",
-      "surveyed_at": "2026-12-18T19:18:00+00:00",
+      "surveyed_at": "2026-12-19T03:09:59+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.cappellesultavo.pe.it",
       "website": "https://www.comune.cappellesultavo.pe.it/it",
@@ -18406,13 +18400,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068007",
       "name": "Caramanico Terme",
       "ipa_code": "c_b722",
-      "surveyed_at": "2026-12-18T19:18:01+00:00",
+      "surveyed_at": "2026-12-19T03:10:29+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.caramanicoterme.pe.it",
       "website": "https://www.comune.caramanicoterme.pe.it/it",
@@ -18425,7 +18419,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068008",
@@ -18498,7 +18492,7 @@
       "istat_code": "068012",
       "name": "Citta\u0027 Sant\u0027Angelo",
       "ipa_code": "c_c750",
-      "surveyed_at": "2026-12-18T19:18:44+00:00",
+      "surveyed_at": "2026-12-19T03:11:00+00:00",
       "result": "known_platform",
       "website_listed": "https://comune.cittasantangelo.pe.it/",
       "website": "https://comune.cittasantangelo.pe.it/",
@@ -18510,7 +18504,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068013",
@@ -18565,7 +18559,7 @@
       "istat_code": "068016",
       "name": "Corvara",
       "ipa_code": "c_d078",
-      "surveyed_at": "2026-12-18T19:19:15+00:00",
+      "surveyed_at": "2026-12-19T03:11:30+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.corvara.pe.it",
       "website": "https://www.comune.corvara.pe.it/it",
@@ -18578,13 +18572,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068017",
       "name": "Cugnoli",
       "ipa_code": "c_d201",
-      "surveyed_at": "2026-12-18T19:19:32+00:00",
+      "surveyed_at": "2026-12-19T03:12:01+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.cugnoli.pe.it/",
       "website": "https://www.comune.cugnoli.pe.it/it",
@@ -18597,7 +18591,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068018",
@@ -18635,7 +18629,7 @@
       "istat_code": "068020",
       "name": "Lettomanoppello",
       "ipa_code": "c_e558",
-      "surveyed_at": "2026-12-18T19:20:08+00:00",
+      "surveyed_at": "2026-12-19T03:12:32+00:00",
       "result": "known_platform",
       "website_listed": "https://www.comune.lettomanoppello.pe.it/it",
       "website": "https://www.comune.lettomanoppello.pe.it/it",
@@ -18648,13 +18642,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068021",
       "name": "Loreto Aprutino",
       "ipa_code": "c_e691",
-      "surveyed_at": "2026-12-18T19:20:34+00:00",
+      "surveyed_at": "2026-12-19T03:13:02+00:00",
       "result": "website_unreachable",
       "website_listed": "comune.loretoaprutino.pe.it",
       "website": "https://comune.loretoaprutino.pe.it/",
@@ -18663,7 +18657,7 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068022",
@@ -18687,7 +18681,7 @@
       "istat_code": "068023",
       "name": "Montebello di Bertona",
       "ipa_code": "c_f441",
-      "surveyed_at": "2026-12-18T19:20:39+00:00",
+      "surveyed_at": "2026-12-19T03:13:04+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.montebellodibertona.pe.it",
       "website": "https://comune.montebellodibertona.pe.it/",
@@ -18699,13 +18693,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068024",
       "name": "Montesilvano",
       "ipa_code": "c_f646",
-      "surveyed_at": "2026-12-18T19:21:04+00:00",
+      "surveyed_at": "2026-12-19T03:13:33+00:00",
       "result": "known_platform",
       "website_listed": "https://www.comune.montesilvano.pe.it",
       "website": "https://www.comune.montesilvano.pe.it/",
@@ -18717,7 +18711,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068025",
@@ -18793,14 +18787,14 @@
       "istat_code": "068029",
       "name": "Pescosansonesco",
       "ipa_code": "c_g499",
-      "surveyed_at": "2026-12-18T19:21:48+00:00",
+      "surveyed_at": "2026-12-19T03:14:04+00:00",
       "result": "website_unreachable",
       "website_listed": "www.pescosansonesco.pe.it",
       "website": "https://www.pescosansonesco.pe.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068030",
@@ -18822,14 +18816,14 @@
       "istat_code": "068031",
       "name": "Picciano",
       "ipa_code": "c_g589",
-      "surveyed_at": "2026-12-18T19:21:50+00:00",
+      "surveyed_at": "2026-12-19T03:14:04+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunepicciano.pe.it",
       "website": "https://www.comunepicciano.pe.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068032",
@@ -18918,7 +18912,7 @@
       "istat_code": "068037",
       "name": "Sant\u0027Eufemia a Maiella",
       "ipa_code": "c_i332",
-      "surveyed_at": "2026-12-18T19:21:59+00:00",
+      "surveyed_at": "2026-12-19T03:14:05+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.santeufemiaamaiella.pe.it",
       "website": "https://www.comune.santeufemiaamaiella.pe.it/it",
@@ -18930,13 +18924,13 @@
       "adapter": "none",
       "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068038",
       "name": "San Valentino in Abruzzo Citeriore",
       "ipa_code": "c_i376",
-      "surveyed_at": "2026-12-18T19:22:03+00:00",
+      "surveyed_at": "2026-12-19T03:14:07+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.sanvalentino.pe.it",
       "website": "https://www.comune.sanvalentino.pe.it/it",
@@ -18949,13 +18943,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068039",
       "name": "Scafa",
       "ipa_code": "c_i482",
-      "surveyed_at": "2026-12-18T19:22:05+00:00",
+      "surveyed_at": "2026-12-19T03:14:34+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.scafa.pe.it",
       "website": "https://www.comune.scafa.pe.it/it",
@@ -18968,13 +18962,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068040",
       "name": "Serramonacesca",
       "ipa_code": "c_i649",
-      "surveyed_at": "2026-12-18T19:22:35+00:00",
+      "surveyed_at": "2026-12-19T03:15:05+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.serramonacesca.pe.it",
       "website": "https://www.comune.serramonacesca.pe.it/",
@@ -18984,7 +18978,7 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068041",
@@ -19052,7 +19046,7 @@
       "istat_code": "068045",
       "name": "Vicoli",
       "ipa_code": "c_l846",
-      "surveyed_at": "2026-12-18T19:22:44+00:00",
+      "surveyed_at": "2026-12-19T03:15:07+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.vicoli.pe.it/",
       "website": "https://www.comune.vicoli.pe.it/",
@@ -19063,22 +19057,22 @@
       ],
       "transparency_platform": "halley",
       "adapter": "planned",
-      "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS)",
+      "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "068046",
       "name": "Villa Celiera",
       "ipa_code": "c_l922",
-      "surveyed_at": "2026-12-18T19:22:46+00:00",
+      "surveyed_at": "2026-12-19T03:15:17+00:00",
       "result": "website_unreachable",
       "website_listed": "ww.comune.villaceliera.pe.it",
       "website": "https://ww.comune.villaceliera.pe.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "069001",
@@ -19133,7 +19127,7 @@
       "istat_code": "069004",
       "name": "Arielli",
       "ipa_code": "c_a402",
-      "surveyed_at": "2026-12-18T19:24:11+00:00",
+      "surveyed_at": "2026-12-19T03:15:18+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.arielli.ch.it",
       "website": "https://www.comune.arielli.ch.it/",
@@ -19145,7 +19139,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "069005",
@@ -19443,7 +19437,7 @@
       "istat_code": "069022",
       "name": "Chieti",
       "ipa_code": "c_c632",
-      "surveyed_at": "2026-12-18T19:24:48+00:00",
+      "surveyed_at": "2026-12-19T03:15:35+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.chieti.it",
       "website": "https://comune.chieti.it/",
@@ -19456,7 +19450,7 @@
       "adapter": "none",
       "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "069023",
@@ -19563,7 +19557,7 @@
       "istat_code": "069029",
       "name": "Dogliola",
       "ipa_code": "c_d315",
-      "surveyed_at": "2026-12-18T19:25:06+00:00",
+      "surveyed_at": "2026-12-19T03:34:42+00:00",
       "result": "website_unreachable",
       "website_listed": "www.dogliola.it",
       "website": "https://www.dogliola.it/",
@@ -19571,14 +19565,14 @@
       "website_server": "awselb/2.0",
       "website_dns": [
         "dogliola.it",
-        "18.161.156.52",
-        "18.161.156.75",
-        "18.161.156.47",
-        "18.161.156.92"
+        "52.84.158.62",
+        "52.84.158.101",
+        "52.84.158.65",
+        "52.84.158.105"
       ],
       "problem": "website: HTTP 403",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "069030",
@@ -19685,14 +19679,14 @@
       "istat_code": "069036",
       "name": "Fresagrandinaria",
       "ipa_code": "c_d796",
-      "surveyed_at": "2026-12-18T19:25:41+00:00",
+      "surveyed_at": "2026-12-19T03:15:42+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunefresagrandinaria.it",
       "website": "https://www.comunefresagrandinaria.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "069037",
@@ -19886,14 +19880,14 @@
       "istat_code": "069048",
       "name": "Lettopalena",
       "ipa_code": "c_e559",
-      "surveyed_at": "2026-12-18T19:26:13+00:00",
+      "surveyed_at": "2026-12-19T03:15:42+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunelettopalena.it",
       "website": "https://www.comunelettopalena.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "069049",
@@ -20124,14 +20118,14 @@
       "istat_code": "069062",
       "name": "Palombaro",
       "ipa_code": "c_g294",
-      "surveyed_at": "2026-12-18T19:26:46+00:00",
+      "surveyed_at": "2026-12-19T03:15:42+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.palombaro.gov.it",
       "website": "https://www.comune.palombaro.gov.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "069063",
@@ -20189,14 +20183,14 @@
       "istat_code": "069066",
       "name": "Pizzoferrato",
       "ipa_code": "c_g724",
-      "surveyed_at": "2026-12-18T19:26:57+00:00",
+      "surveyed_at": "2026-12-19T03:15:43+00:00",
       "result": "website_unreachable",
       "website_listed": "https://www.comunepizzoferrato.it/",
       "website": "https://www.comunepizzoferrato.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "069067",
@@ -20288,14 +20282,14 @@
       "istat_code": "069072",
       "name": "Ripa Teatina",
       "ipa_code": "c_h320",
-      "surveyed_at": "2026-12-18T19:27:11+00:00",
+      "surveyed_at": "2026-12-19T03:15:43+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comuneripateatina.gov.it",
       "website": "https://www.comuneripateatina.gov.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "069073",
@@ -20388,14 +20382,14 @@
       "istat_code": "069078",
       "name": "Rosello",
       "ipa_code": "c_h566a",
-      "surveyed_at": "2026-12-18T19:27:19+00:00",
+      "surveyed_at": "2026-12-19T03:15:44+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunerosello.it",
       "website": "https://www.comunerosello.it/",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "069079",
@@ -20504,7 +20498,7 @@
       "istat_code": "069085",
       "name": "Sant\u0027Eusanio del Sangro",
       "ipa_code": "c_i335",
-      "surveyed_at": "2026-12-18T19:27:29+00:00",
+      "surveyed_at": "2026-12-19T03:15:44+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.santeusaniodelsangro.chieti.it",
       "website": "https://www.comune.santeusaniodelsangro.chieti.it/",
@@ -20515,7 +20509,7 @@
       ],
       "problem": "website: HTTP 302",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "069086",
@@ -20592,7 +20586,7 @@
       "istat_code": "069090",
       "name": "Tollo",
       "ipa_code": "c_l194",
-      "surveyed_at": "2026-12-18T19:27:45+00:00",
+      "surveyed_at": "2026-12-19T03:15:46+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.tollo.ch.it",
       "website": "https://comune.tollo.ch.it/",
@@ -20604,7 +20598,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "069091",
@@ -20813,7 +20807,7 @@
       "istat_code": "069103",
       "name": "Pietraferrazzana",
       "ipa_code": "c_g613",
-      "surveyed_at": "2026-12-18T19:27:58+00:00",
+      "surveyed_at": "2026-12-19T03:16:06+00:00",
       "result": "unknown_platform",
       "website_listed": "www.comune.pietraferrazzana.ch.it",
       "website": "https://www.comune.pietraferrazzana.ch.it/it",
@@ -20826,7 +20820,7 @@
       ],
       "problem": "transparency page: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "069104",
@@ -43738,7 +43732,7 @@
       "istat_code": "112005",
       "name": "Benetutti",
       "ipa_code": "c_a781",
-      "surveyed_at": "2026-12-18T19:28:37+00:00",
+      "surveyed_at": "2026-12-19T03:34:42+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.benetutti.ss.it",
       "website": "https://www.comune.benetutti.ss.it/",
@@ -43750,7 +43744,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 403 (platform recognised from its address)",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112006",
@@ -43789,7 +43783,7 @@
       "istat_code": "112008",
       "name": "Bono",
       "ipa_code": "c_a977",
-      "surveyed_at": "2026-12-18T19:28:39+00:00",
+      "surveyed_at": "2026-12-19T03:16:23+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.bono.ss.it",
       "website": "https://www.comune.bono.ss.it/",
@@ -43798,7 +43792,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112009",
@@ -43838,7 +43832,7 @@
       "istat_code": "112011",
       "name": "Bottidda",
       "ipa_code": "c_B094",
-      "surveyed_at": "2026-12-18T19:28:44+00:00",
+      "surveyed_at": "2026-12-19T03:16:37+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.bottidda.ss.it",
       "website": "https://www.comune.bottidda.ss.it/",
@@ -43850,7 +43844,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112012",
@@ -43872,7 +43866,7 @@
       "istat_code": "112013",
       "name": "Bulzi",
       "ipa_code": "c_b265",
-      "surveyed_at": "2026-12-18T19:28:46+00:00",
+      "surveyed_at": "2026-12-19T03:16:53+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.bulzi.ss.it",
       "website": "https://www.comune.bulzi.ss.it/",
@@ -43882,26 +43876,26 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112014",
       "name": "Burgos",
       "ipa_code": "c_b276",
-      "surveyed_at": "2026-12-18T19:28:47+00:00",
+      "surveyed_at": "2026-12-19T03:17:07+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comuneburgos.gov.it/index.asp",
       "website": "https://www.comuneburgos.gov.it/index.asp",
       "website_dns": [],
       "problem": "website: the address does not exist (DNS)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112015",
       "name": "Cargeghe",
       "ipa_code": "c_b772",
-      "surveyed_at": "2026-12-18T19:28:49+00:00",
+      "surveyed_at": "2026-12-19T03:17:10+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.cargeghe.ss.it",
       "website": "https://comune.cargeghe.ss.it/",
@@ -43912,7 +43906,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112016",
@@ -43935,7 +43929,7 @@
       "istat_code": "112017",
       "name": "Cheremule",
       "ipa_code": "c_c600",
-      "surveyed_at": "2026-12-18T19:28:54+00:00",
+      "surveyed_at": "2026-12-19T03:17:23+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.cheremule.ss.it",
       "website": "https://www.comune.cheremule.ss.it/",
@@ -43944,13 +43938,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112018",
       "name": "Chiaramonti",
       "ipa_code": "c_c613",
-      "surveyed_at": "2026-12-18T19:29:09+00:00",
+      "surveyed_at": "2026-12-19T03:17:38+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.chiaramonti.ss.it",
       "website": "https://comune.chiaramonti.ss.it/",
@@ -43961,13 +43955,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112019",
       "name": "Codrongianos",
       "ipa_code": "c_c818",
-      "surveyed_at": "2026-12-18T19:29:16+00:00",
+      "surveyed_at": "2026-12-19T03:17:46+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunecodrongianos.it",
       "website": "https://www.comunecodrongianos.it/",
@@ -43976,7 +43970,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112020",
@@ -44081,7 +44075,7 @@
       "istat_code": "112026",
       "name": "Ittireddu",
       "ipa_code": "c_e376",
-      "surveyed_at": "2026-12-18T19:29:35+00:00",
+      "surveyed_at": "2026-12-19T03:17:54+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.ittireddu.ss.it",
       "website": "https://comune.ittireddu.ss.it/",
@@ -44092,7 +44086,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112027",
@@ -44116,7 +44110,7 @@
       "istat_code": "112028",
       "name": "Laerru",
       "ipa_code": "c_e401",
-      "surveyed_at": "2026-12-18T19:29:41+00:00",
+      "surveyed_at": "2026-12-19T03:18:08+00:00",
       "result": "known_platform",
       "website_listed": "www.comunelaerru.ss.it",
       "website": "https://comune.laerru.ss.it/",
@@ -44127,13 +44121,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112029",
       "name": "Mara",
       "ipa_code": "c_e902",
-      "surveyed_at": "2026-12-18T19:29:41+00:00",
+      "surveyed_at": "2026-12-19T03:18:11+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.mara.ss.it",
       "website": "https://www.comune.mara.ss.it/",
@@ -44144,7 +44138,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112030",
@@ -44197,7 +44191,7 @@
       "istat_code": "112033",
       "name": "Muros",
       "ipa_code": "c_f818",
-      "surveyed_at": "2026-12-18T19:30:01+00:00",
+      "surveyed_at": "2026-12-19T03:18:16+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.muros.ss.it",
       "website": "https://www.comune.muros.ss.it/",
@@ -44208,13 +44202,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112034",
       "name": "Nughedu San Nicolo\u0027",
       "ipa_code": "c_f975",
-      "surveyed_at": "2026-12-18T19:30:07+00:00",
+      "surveyed_at": "2026-12-19T03:18:26+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunenughedusn.it",
       "website": "https://www.comunenughedusn.it/",
@@ -44223,13 +44217,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112035",
       "name": "Nule",
       "ipa_code": "c_f976",
-      "surveyed_at": "2026-12-18T19:30:13+00:00",
+      "surveyed_at": "2026-12-19T03:18:42+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.nule.ss.it",
       "website": "https://www.comune.nule.ss.it/",
@@ -44240,13 +44234,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112036",
       "name": "Nulvi",
       "ipa_code": "c_f977",
-      "surveyed_at": "2026-12-18T19:30:33+00:00",
+      "surveyed_at": "2026-12-19T03:18:48+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.nulvi.ss.it",
       "website": "https://www.comune.nulvi.ss.it/",
@@ -44256,7 +44250,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112037",
@@ -44296,7 +44290,7 @@
       "istat_code": "112039",
       "name": "Ossi",
       "ipa_code": "c_g178",
-      "surveyed_at": "2026-12-18T19:30:46+00:00",
+      "surveyed_at": "2026-12-19T03:18:56+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.ossi.ss.it",
       "website": "https://www.comune.ossi.ss.it/it",
@@ -44308,13 +44302,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112040",
       "name": "Ozieri",
       "ipa_code": "c_g203",
-      "surveyed_at": "2026-12-18T19:30:47+00:00",
+      "surveyed_at": "2026-12-19T03:19:14+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.ozieri.ss.it",
       "website": "https://comune.ozieri.ss.it/",
@@ -44325,13 +44319,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112041",
       "name": "Padria",
       "ipa_code": "c_g225",
-      "surveyed_at": "2026-12-18T19:30:48+00:00",
+      "surveyed_at": "2026-12-19T03:19:14+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.padria.ss.it",
       "website": "https://www.comune.padria.ss.it/",
@@ -44340,13 +44334,13 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112042",
       "name": "Pattada",
       "ipa_code": "c_g376",
-      "surveyed_at": "2026-12-18T19:30:50+00:00",
+      "surveyed_at": "2026-12-19T03:19:16+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.pattada.ss.it",
       "website": "https://www.comune.pattada.ss.it/",
@@ -44359,7 +44353,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112043",
@@ -44380,7 +44374,7 @@
       "istat_code": "112044",
       "name": "Ploaghe",
       "ipa_code": "c_g740",
-      "surveyed_at": "2026-12-18T19:31:05+00:00",
+      "surveyed_at": "2026-12-19T03:19:18+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.ploaghe.ss.it",
       "website": "https://www.comune.ploaghe.ss.it/it",
@@ -44392,7 +44386,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112045",
@@ -44431,7 +44425,7 @@
       "istat_code": "112047",
       "name": "Putifigari",
       "ipa_code": "c_h095",
-      "surveyed_at": "2026-12-18T19:31:18+00:00",
+      "surveyed_at": "2026-12-19T03:19:29+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.putifigari.ss.it",
       "website": "https://www.comune.putifigari.ss.it/",
@@ -44440,13 +44434,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112048",
       "name": "Romana",
       "ipa_code": "c_h507",
-      "surveyed_at": "2026-12-18T19:31:18+00:00",
+      "surveyed_at": "2026-12-19T03:19:35+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.romana.ss.it",
       "website": "https://www.comune.romana.ss.it/",
@@ -44458,7 +44452,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112049",
@@ -44497,7 +44491,7 @@
       "istat_code": "112051",
       "name": "Sedini",
       "ipa_code": "c_i565",
-      "surveyed_at": "2026-12-18T19:31:24+00:00",
+      "surveyed_at": "2026-12-19T03:19:35+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.sedini.ss.it",
       "website": "https://comune.sedini.ss.it/",
@@ -44508,7 +44502,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112052",
@@ -44594,7 +44588,7 @@
       "istat_code": "112057",
       "name": "Tergu",
       "ipa_code": "c_m282",
-      "surveyed_at": "2026-12-18T19:31:40+00:00",
+      "surveyed_at": "2026-12-19T03:19:36+00:00",
       "result": "website_unreachable",
       "website_listed": "https://www.comune.tergu.ss.it/",
       "website": "https://www.comune.tergu.ss.it/",
@@ -44604,13 +44598,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112058",
       "name": "Thiesi",
       "ipa_code": "c_l158a",
-      "surveyed_at": "2026-12-18T19:31:41+00:00",
+      "surveyed_at": "2026-12-19T03:19:52+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.thiesi.ss.it",
       "website": "https://www.comune.thiesi.ss.it/",
@@ -44621,7 +44615,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112059",
@@ -44644,7 +44638,7 @@
       "istat_code": "112060",
       "name": "Torralba",
       "ipa_code": "c_l235",
-      "surveyed_at": "2026-12-18T19:31:47+00:00",
+      "surveyed_at": "2026-12-19T03:19:59+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.torralba.ss.it",
       "website": "https://comune.torralba.ss.it/",
@@ -44655,13 +44649,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112061",
       "name": "Tula",
       "ipa_code": "c_l464",
-      "surveyed_at": "2026-12-18T19:31:48+00:00",
+      "surveyed_at": "2026-12-19T03:20:06+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.tula.ss.it",
       "website": "https://www.comune.tula.ss.it/",
@@ -44671,13 +44665,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112062",
       "name": "Uri",
       "ipa_code": "c_l503",
-      "surveyed_at": "2026-12-18T19:31:57+00:00",
+      "surveyed_at": "2026-12-19T03:20:06+00:00",
       "result": "unknown_platform",
       "website_listed": "www.comune.uri.ss.it",
       "website": "https://comune.uri.ss.it/",
@@ -44689,13 +44683,13 @@
       ],
       "problem": "transparency page: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112063",
       "name": "Usini",
       "ipa_code": "c_l509",
-      "surveyed_at": "2026-12-18T19:32:04+00:00",
+      "surveyed_at": "2026-12-19T03:20:17+00:00",
       "result": "known_platform",
       "website_listed": "https://comune.usini.ss.it/",
       "website": "https://comune.usini.ss.it/",
@@ -44706,7 +44700,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112064",
@@ -44728,7 +44722,7 @@
       "istat_code": "112065",
       "name": "Viddalba",
       "ipa_code": "c_m259",
-      "surveyed_at": "2026-12-18T19:32:15+00:00",
+      "surveyed_at": "2026-12-19T03:20:23+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.viddalba.ss.it/",
       "website": "https://comune.viddalba.ss.it/",
@@ -44739,13 +44733,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "112066",
       "name": "Villanova Monteleone",
       "ipa_code": "c_l989",
-      "surveyed_at": "2026-12-18T19:32:18+00:00",
+      "surveyed_at": "2026-12-19T03:20:36+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.villanovamonteleone.ss.it",
       "website": "https://www.comune.villanovamonteleone.ss.it/",
@@ -44754,13 +44748,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "113001",
       "name": "Aggius",
       "ipa_code": "c_A069",
-      "surveyed_at": "2026-12-18T19:32:51+00:00",
+      "surveyed_at": "2026-12-19T03:20:50+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comuneaggius.it",
       "website": "https://www.comuneaggius.it/",
@@ -44769,7 +44763,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "113002",
@@ -44791,7 +44785,7 @@
       "istat_code": "113003",
       "name": "Ala Dei Sardi",
       "ipa_code": "c_wfs6",
-      "surveyed_at": "2026-12-18T19:32:51+00:00",
+      "surveyed_at": "2026-12-19T03:20:51+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.aladeisardi.ot.it",
       "website": "https://comune.aladeisardi.ss.it/",
@@ -44802,13 +44796,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "113004",
       "name": "Arzachena",
       "ipa_code": "c_a453",
-      "surveyed_at": "2026-12-18T19:32:51+00:00",
+      "surveyed_at": "2026-12-19T03:20:55+00:00",
       "result": "known_platform",
       "website_listed": "https://www.comunearzachena.it",
       "website": "https://www.comune.arzachena.ss.it/",
@@ -44820,13 +44814,13 @@
       "adapter": "available",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "113005",
       "name": "Badesi",
       "ipa_code": "c_m214",
-      "surveyed_at": "2026-12-18T19:32:56+00:00",
+      "surveyed_at": "2026-12-19T03:21:06+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunebadesi.ot.it",
       "website": "https://www.comunebadesi.ot.it/",
@@ -44835,7 +44829,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "113006",
@@ -44891,7 +44885,7 @@
       "istat_code": "113009",
       "name": "Budoni",
       "ipa_code": "c_b248",
-      "surveyed_at": "2026-12-18T19:33:26+00:00",
+      "surveyed_at": "2026-12-19T03:21:21+00:00",
       "result": "known_platform",
       "website_listed": "https://comune.budoni.ss.it/",
       "website": "https://comune.budoni.ss.it/",
@@ -44903,7 +44897,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "113010",
@@ -44925,7 +44919,7 @@
       "istat_code": "113011",
       "name": "Golfo Aranci",
       "ipa_code": "c_m274",
-      "surveyed_at": "2026-12-18T19:33:27+00:00",
+      "surveyed_at": "2026-12-19T03:21:23+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.golfoaranci.ss.it",
       "website": "https://www.comune.golfoaranci.ss.it/",
@@ -44934,13 +44928,13 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "113012",
       "name": "La Maddalena",
       "ipa_code": "c_e425",
-      "surveyed_at": "2026-12-18T19:33:28+00:00",
+      "surveyed_at": "2026-12-19T03:21:24+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunelamaddalena.it",
       "website": "https://www.comunelamaddalena.it/",
@@ -44949,7 +44943,7 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "113013",
@@ -45061,7 +45055,7 @@
       "istat_code": "113019",
       "name": "Padru",
       "ipa_code": "c_m301",
-      "surveyed_at": "2026-12-18T19:33:36+00:00",
+      "surveyed_at": "2026-12-19T03:21:24+00:00",
       "result": "known_platform",
       "website_listed": "https://comune.padru.ss.it/",
       "website": "https://comune.padru.ss.it/",
@@ -45072,7 +45066,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "113020",
@@ -45234,7 +45228,7 @@
       "istat_code": "114003",
       "name": "Austis",
       "ipa_code": "c_a503",
-      "surveyed_at": "2026-12-18T19:34:11+00:00",
+      "surveyed_at": "2026-12-19T03:34:43+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.austis.nu.it",
       "website": "https://www.comune.austis.nu.it/",
@@ -45246,7 +45240,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 403 (platform recognised from its address)",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114004",
@@ -45369,7 +45363,7 @@
       "istat_code": "114011",
       "name": "Dorgali",
       "ipa_code": "c_d345",
-      "surveyed_at": "2026-12-18T19:34:19+00:00",
+      "surveyed_at": "2026-12-19T03:21:25+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.dorgali.nu.it",
       "website": "https://www.comune.dorgali.nu.it/",
@@ -45381,7 +45375,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114012",
@@ -45469,7 +45463,7 @@
       "istat_code": "114017",
       "name": "Irgoli",
       "ipa_code": "c_e323",
-      "surveyed_at": "2026-12-18T19:34:26+00:00",
+      "surveyed_at": "2026-12-19T03:21:27+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.irgoli.nu.it",
       "website": "https://www.comune.irgoli.nu.it/",
@@ -45481,13 +45475,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114018",
       "name": "Lei",
       "ipa_code": "c_e517",
-      "surveyed_at": "2026-12-18T19:34:27+00:00",
+      "surveyed_at": "2026-12-19T03:21:36+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.lei.nu.it",
       "website": "https://www.comune.lei.nu.it/",
@@ -45496,13 +45490,13 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114019",
       "name": "Loculi",
       "ipa_code": "c_e646",
-      "surveyed_at": "2026-12-18T19:34:28+00:00",
+      "surveyed_at": "2026-12-19T03:21:38+00:00",
       "result": "known_platform",
       "website_listed": "https://www.comune.loculi.nu.it/index.php",
       "website": "https://www.comune.loculi.nu.it/index.php/it",
@@ -45515,7 +45509,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114020",
@@ -45568,7 +45562,7 @@
       "istat_code": "114023",
       "name": "Macomer",
       "ipa_code": "c_e788",
-      "surveyed_at": "2026-12-18T19:34:33+00:00",
+      "surveyed_at": "2026-12-19T03:21:41+00:00",
       "result": "known_platform",
       "website_listed": "https://www.comune.macomer.nu.it/",
       "website": "https://comune.macomer.nu.it/",
@@ -45579,7 +45573,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114024",
@@ -45687,7 +45681,7 @@
       "istat_code": "114030",
       "name": "Olzai",
       "ipa_code": "c_g058",
-      "surveyed_at": "2026-12-18T19:34:52+00:00",
+      "surveyed_at": "2026-12-19T03:21:54+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.olzai.nu.it",
       "website": "https://www.comune.olzai.nu.it/",
@@ -45699,13 +45693,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114031",
       "name": "Onani",
       "ipa_code": "c_g064",
-      "surveyed_at": "2026-12-18T19:34:53+00:00",
+      "surveyed_at": "2026-12-19T03:21:59+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.onani.nu.it/",
       "website": "https://www.comune.onani.nu.it/",
@@ -45717,7 +45711,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114032",
@@ -45739,7 +45733,7 @@
       "istat_code": "114033",
       "name": "Oniferi",
       "ipa_code": "c_g071",
-      "surveyed_at": "2026-12-18T19:35:09+00:00",
+      "surveyed_at": "2026-12-19T03:22:24+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.oniferi.nu.it",
       "website": "https://www.comune.oniferi.nu.it/",
@@ -45751,13 +45745,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114034",
       "name": "Orani",
       "ipa_code": "c_g084",
-      "surveyed_at": "2026-12-18T19:35:23+00:00",
+      "surveyed_at": "2026-12-19T03:22:55+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.orani.nu.it",
       "website": "https://www.comune.orani.nu.it/",
@@ -45768,7 +45762,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114035",
@@ -45822,7 +45816,7 @@
       "istat_code": "114038",
       "name": "Ortueri",
       "ipa_code": "c_g146",
-      "surveyed_at": "2026-12-18T19:35:58+00:00",
+      "surveyed_at": "2026-12-19T03:23:12+00:00",
       "result": "unknown_platform",
       "website_listed": "www.comune.ortueri.nu.it",
       "website": "https://www.comune.ortueri.nu.it/",
@@ -45834,7 +45828,7 @@
       ],
       "problem": "transparency page: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114039",
@@ -45872,7 +45866,7 @@
       "istat_code": "114041",
       "name": "Ottana",
       "ipa_code": "c_g191",
-      "surveyed_at": "2026-12-18T19:36:08+00:00",
+      "surveyed_at": "2026-12-19T03:23:25+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.ottana.nu.it",
       "website": "https://www.comune.ottana.nu.it/",
@@ -45881,7 +45875,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114042",
@@ -45903,7 +45897,7 @@
       "istat_code": "114043",
       "name": "Posada",
       "ipa_code": "c_g929",
-      "surveyed_at": "2026-12-18T19:36:18+00:00",
+      "surveyed_at": "2026-12-19T03:23:28+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.posada.nu.it",
       "website": "https://www.comune.posada.nu.it/",
@@ -45915,7 +45909,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114044",
@@ -45953,7 +45947,7 @@
       "istat_code": "114046",
       "name": "Silanus",
       "ipa_code": "c_i730",
-      "surveyed_at": "2026-12-18T19:36:30+00:00",
+      "surveyed_at": "2026-12-19T03:23:56+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.silanus.nu.it",
       "website": "https://www.comune.silanus.nu.it/",
@@ -45965,13 +45959,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 429 (platform recognised from its address)",
       "reason": "rate_limited",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114047",
       "name": "Sindia",
       "ipa_code": "c_i748",
-      "surveyed_at": "2026-12-18T19:36:38+00:00",
+      "surveyed_at": "2026-12-19T03:23:56+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.sindia.nu.it",
       "website": "https://comune.sindia.nu.it/",
@@ -45982,7 +45976,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114048",
@@ -46004,7 +45998,7 @@
       "istat_code": "114049",
       "name": "Sorgono",
       "ipa_code": "c_i851",
-      "surveyed_at": "2026-12-18T19:36:56+00:00",
+      "surveyed_at": "2026-12-19T03:24:13+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.sorgono.nu.it",
       "website": "https://www.comune.sorgono.nu.it/",
@@ -46016,7 +46010,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114050",
@@ -46040,7 +46034,7 @@
       "istat_code": "114051",
       "name": "Tiana",
       "ipa_code": "c_l160",
-      "surveyed_at": "2026-12-18T19:37:01+00:00",
+      "surveyed_at": "2026-12-19T03:24:26+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.tiana.nu",
       "website": "https://www.comune.tiana.nu/",
@@ -46049,7 +46043,7 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "114052",
@@ -46138,7 +46132,7 @@
       "istat_code": "115004",
       "name": "Ales",
       "ipa_code": "c_a180",
-      "surveyed_at": "2026-12-18T19:38:00+00:00",
+      "surveyed_at": "2026-12-19T03:24:28+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.ales.or.it",
       "website": "https://www.comune.ales.or.it/",
@@ -46148,7 +46142,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115005",
@@ -46218,7 +46212,7 @@
       "istat_code": "115009",
       "name": "Asuni",
       "ipa_code": "c_a480",
-      "surveyed_at": "2026-12-18T19:38:07+00:00",
+      "surveyed_at": "2026-12-19T03:24:30+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comuneasuni.it",
       "website": "https://www.comuneasuni.it/",
@@ -46227,13 +46221,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115010",
       "name": "Baradili",
       "ipa_code": "c_a614",
-      "surveyed_at": "2026-12-18T19:38:07+00:00",
+      "surveyed_at": "2026-12-19T03:24:57+00:00",
       "result": "known_platform",
       "website_listed": "https://www.comune.baradili.or.it",
       "website": "https://www.comune.baradili.or.it/",
@@ -46244,7 +46238,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115011",
@@ -46284,7 +46278,7 @@
       "istat_code": "115013",
       "name": "Bauladu",
       "ipa_code": "c_a721",
-      "surveyed_at": "2026-12-18T19:38:21+00:00",
+      "surveyed_at": "2026-12-19T03:24:58+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.bauladu.or.it",
       "website": "https://www.comune.bauladu.or.it/",
@@ -46295,13 +46289,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115014",
       "name": "Bidoni\u0027",
       "ipa_code": "c_a856",
-      "surveyed_at": "2026-12-18T19:38:30+00:00",
+      "surveyed_at": "2026-12-19T03:25:00+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.bidoni.or.it",
       "website": "https://www.comune.bidoni.or.it/",
@@ -46312,7 +46306,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115015",
@@ -46418,7 +46412,7 @@
       "istat_code": "115021",
       "name": "Curcuris",
       "ipa_code": "c_d214",
-      "surveyed_at": "2026-12-18T19:38:51+00:00",
+      "surveyed_at": "2026-12-19T03:25:14+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.curcuris.or.it",
       "website": "https://comune.curcuris.or.it/",
@@ -46429,7 +46423,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115022",
@@ -46484,7 +46478,7 @@
       "istat_code": "115025",
       "name": "Gonnoscodina",
       "ipa_code": "c_e087",
-      "surveyed_at": "2026-12-18T19:39:06+00:00",
+      "surveyed_at": "2026-12-19T03:25:28+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.gonnoscodina.oristano.it",
       "website": "https://www.comune.gonnoscodina.oristano.it/",
@@ -46495,7 +46489,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115026",
@@ -46597,7 +46591,7 @@
       "istat_code": "115031",
       "name": "Masullas",
       "ipa_code": "c_f050",
-      "surveyed_at": "2026-12-18T19:39:23+00:00",
+      "surveyed_at": "2026-12-19T03:25:31+00:00",
       "result": "known_platform",
       "website_listed": "https://www.comune.masullas.or.it",
       "website": "https://www.comune.masullas.or.it/",
@@ -46608,7 +46602,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115032",
@@ -46661,7 +46655,7 @@
       "istat_code": "115035",
       "name": "Mogoro",
       "ipa_code": "c_f272",
-      "surveyed_at": "2026-12-18T19:39:27+00:00",
+      "surveyed_at": "2026-12-19T03:25:32+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.mogoro.oristano.it",
       "website": "https://www.comune.mogoro.oristano.it/it",
@@ -46673,7 +46667,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115036",
@@ -46694,7 +46688,7 @@
       "istat_code": "115037",
       "name": "Morgongiori",
       "ipa_code": "c_f727",
-      "surveyed_at": "2026-12-18T19:39:29+00:00",
+      "surveyed_at": "2026-12-19T03:25:44+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.morgongiori.or.it",
       "website": "https://www.comune.morgongiori.or.it/",
@@ -46703,13 +46697,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115038",
       "name": "Narbolia",
       "ipa_code": "c_f840",
-      "surveyed_at": "2026-12-18T19:39:33+00:00",
+      "surveyed_at": "2026-12-19T03:25:48+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.narbolia.or.it/",
       "website": "https://www.comune.narbolia.or.it/",
@@ -46718,13 +46712,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115039",
       "name": "Neoneli",
       "ipa_code": "c_f867",
-      "surveyed_at": "2026-12-18T19:39:39+00:00",
+      "surveyed_at": "2026-12-19T03:26:05+00:00",
       "result": "known_platform",
       "website_listed": "https://www.comune.neoneli.or.it",
       "website": "https://comune.neoneli.or.it/",
@@ -46737,13 +46731,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115040",
       "name": "Norbello",
       "ipa_code": "c_f934",
-      "surveyed_at": "2026-12-18T19:39:57+00:00",
+      "surveyed_at": "2026-12-19T03:26:05+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.norbello.or.it",
       "website": "https://www.comune.norbello.or.it/",
@@ -46752,7 +46746,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115041",
@@ -46778,7 +46772,7 @@
       "istat_code": "115042",
       "name": "Nurachi",
       "ipa_code": "c_f980",
-      "surveyed_at": "2026-12-18T19:39:59+00:00",
+      "surveyed_at": "2026-12-19T03:26:15+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.nurachi.or.it",
       "website": "https://www.comune.nurachi.or.it/",
@@ -46787,7 +46781,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115043",
@@ -46860,7 +46854,7 @@
       "istat_code": "115047",
       "name": "Pau",
       "ipa_code": "c_g379",
-      "surveyed_at": "2026-12-18T19:40:12+00:00",
+      "surveyed_at": "2026-12-19T03:26:18+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.pau.or.it",
       "website": "https://www.comune.pau.or.it/it/",
@@ -46872,13 +46866,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115048",
       "name": "Paulilatino",
       "ipa_code": "c_g384",
-      "surveyed_at": "2026-12-18T19:40:17+00:00",
+      "surveyed_at": "2026-12-19T03:26:23+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.paulilatino.or.it",
       "website": "https://www.comune.paulilatino.or.it/",
@@ -46887,13 +46881,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115049",
       "name": "Pompu",
       "ipa_code": "c_g817",
-      "surveyed_at": "2026-12-18T19:40:28+00:00",
+      "surveyed_at": "2026-12-19T03:26:35+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.pompu.or.it",
       "website": "https://www.comune.pompu.or.it/",
@@ -46904,7 +46898,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115050",
@@ -46998,7 +46992,7 @@
       "istat_code": "115055",
       "name": "San Vero Milis",
       "ipa_code": "c_i384",
-      "surveyed_at": "2026-12-18T19:40:38+00:00",
+      "surveyed_at": "2026-12-19T03:26:40+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.sanveromilis.or.it",
       "website": "https://www.comune.sanveromilis.or.it/it",
@@ -47010,7 +47004,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115056",
@@ -47033,7 +47027,7 @@
       "istat_code": "115057",
       "name": "Santu Lussurgiu",
       "ipa_code": "c_i374",
-      "surveyed_at": "2026-12-18T19:40:45+00:00",
+      "surveyed_at": "2026-12-19T03:26:45+00:00",
       "result": "known_platform",
       "website_listed": "www.comunesantulussurgiu.it",
       "website": "https://www.comune.santulussurgiu.or.it/it/",
@@ -47045,7 +47039,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115058",
@@ -47087,7 +47081,7 @@
       "istat_code": "115060",
       "name": "Seneghe",
       "ipa_code": "c_i605",
-      "surveyed_at": "2026-12-18T19:40:54+00:00",
+      "surveyed_at": "2026-12-19T03:26:52+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.seneghe.or.it",
       "website": "https://www.comune.seneghe.or.it/",
@@ -47096,7 +47090,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115061",
@@ -47269,7 +47263,7 @@
       "istat_code": "115071",
       "name": "Solarussa",
       "ipa_code": "c_i791",
-      "surveyed_at": "2026-12-18T19:41:29+00:00",
+      "surveyed_at": "2026-12-19T03:26:53+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.solarussa.or.it",
       "website": "https://comune.solarussa.or.it/",
@@ -47280,7 +47274,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115072",
@@ -47367,7 +47361,7 @@
       "istat_code": "115077",
       "name": "Tramatza",
       "ipa_code": "c_l321",
-      "surveyed_at": "2026-12-18T19:41:36+00:00",
+      "surveyed_at": "2026-12-19T03:27:09+00:00",
       "result": "unknown_platform",
       "website_listed": "www.comune.tramatza.or.it",
       "website": "https://www.comune.tramatza.or.it/",
@@ -47379,7 +47373,7 @@
       ],
       "problem": "transparency page: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115078",
@@ -47400,7 +47394,7 @@
       "istat_code": "115079",
       "name": "Ula Tirso",
       "ipa_code": "c_l488",
-      "surveyed_at": "2026-12-18T19:41:38+00:00",
+      "surveyed_at": "2026-12-19T03:34:44+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.ulatirso.or.it",
       "website": "https://www.comune.ulatirso.or.it/",
@@ -47412,13 +47406,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 403 (platform recognised from its address)",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115080",
       "name": "Uras",
       "ipa_code": "c_l496",
-      "surveyed_at": "2026-12-18T19:41:40+00:00",
+      "surveyed_at": "2026-12-19T03:27:11+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.uras.or.it",
       "website": "https://www.comune.uras.or.it/it",
@@ -47430,7 +47424,7 @@
       "adapter": "available",
       "problem": "transparency page: The response ended prematurely. (ResponseEnded) (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115081",
@@ -47470,7 +47464,7 @@
       "istat_code": "115083",
       "name": "Villa Verde",
       "ipa_code": "c_a609",
-      "surveyed_at": "2026-12-18T19:41:49+00:00",
+      "surveyed_at": "2026-12-19T03:27:14+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.villaverde.oristano.it",
       "website": "https://www.comune.villaverde.oristano.it/",
@@ -47481,7 +47475,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "115084",
@@ -47539,7 +47533,7 @@
       "istat_code": "115087",
       "name": "Zerfaliu",
       "ipa_code": "c_m168s",
-      "surveyed_at": "2026-12-18T19:42:02+00:00",
+      "surveyed_at": "2026-12-19T03:27:20+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.zerfaliu.or.it",
       "website": "https://www.comune.zerfaliu.or.it/",
@@ -47548,7 +47542,7 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "116001",
@@ -47634,7 +47628,7 @@
       "istat_code": "116006",
       "name": "Gairo",
       "ipa_code": "c_d859",
-      "surveyed_at": "2026-12-18T19:42:27+00:00",
+      "surveyed_at": "2026-12-19T03:27:21+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.gairo.og.it",
       "website": "https://www.comune.gairo.og.it/",
@@ -47645,7 +47639,7 @@
       ],
       "problem": "website: HTTP 500",
       "reason": "server_error",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "116007",
@@ -47667,7 +47661,7 @@
       "istat_code": "116008",
       "name": "Ilbono",
       "ipa_code": "c_e283",
-      "surveyed_at": "2026-12-18T19:42:30+00:00",
+      "surveyed_at": "2026-12-19T03:27:22+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.ilbono.nu.it",
       "website": "https://www.comune.ilbono.nu.it/",
@@ -47677,7 +47671,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "116009",
@@ -47747,7 +47741,7 @@
       "istat_code": "116013",
       "name": "Osini",
       "ipa_code": "c_g158",
-      "surveyed_at": "2026-12-18T19:42:35+00:00",
+      "surveyed_at": "2026-12-19T03:27:23+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.osini.nu.it",
       "website": "https://www.comune.osini.nu.it/",
@@ -47756,7 +47750,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "116014",
@@ -47942,7 +47936,7 @@
       "istat_code": "117002",
       "name": "Barumini",
       "ipa_code": "c_a681",
-      "surveyed_at": "2026-12-18T19:43:09+00:00",
+      "surveyed_at": "2026-12-19T03:27:45+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.barumini.su.it",
       "website": "https://www.comune.barumini.su.it/",
@@ -47952,13 +47946,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "117003",
       "name": "Collinas",
       "ipa_code": "c_c882",
-      "surveyed_at": "2026-12-18T19:43:09+00:00",
+      "surveyed_at": "2026-12-19T03:27:48+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.collinas.vs.it",
       "website": "https://www.comune.collinas.vs.it/",
@@ -47967,7 +47961,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "117004",
@@ -47990,7 +47984,7 @@
       "istat_code": "117005",
       "name": "Genuri",
       "ipa_code": "c_d970",
-      "surveyed_at": "2026-12-18T19:43:12+00:00",
+      "surveyed_at": "2026-12-19T03:27:52+00:00",
       "result": "known_platform",
       "website_listed": "www.comunedigenuri.it",
       "website": "https://www.comunedigenuri.it/",
@@ -48001,13 +47995,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "117006",
       "name": "Gesturi",
       "ipa_code": "c_d997",
-      "surveyed_at": "2026-12-18T19:43:15+00:00",
+      "surveyed_at": "2026-12-19T03:27:53+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.gesturi.vs.it",
       "website": "https://www.comune.gesturi.vs.it/",
@@ -48016,7 +48010,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "117007",
@@ -48109,7 +48103,7 @@
       "istat_code": "117012",
       "name": "Pauli Arbarei",
       "ipa_code": "c_g382",
-      "surveyed_at": "2026-12-18T19:43:45+00:00",
+      "surveyed_at": "2026-12-19T03:28:16+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.pauliarbarei.su.it",
       "website": "https://www.comune.pauliarbarei.su.it/",
@@ -48119,13 +48113,13 @@
       ],
       "problem": "website: HTTP 301",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "117013",
       "name": "Samassi",
       "ipa_code": "c_h738",
-      "surveyed_at": "2026-12-18T19:43:46+00:00",
+      "surveyed_at": "2026-12-19T03:28:17+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.samassi.ca.it",
       "website": "https://www.comune.samassi.ca.it/",
@@ -48134,13 +48128,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "117014",
       "name": "San Gavino Monreale",
       "ipa_code": "c_h856",
-      "surveyed_at": "2026-12-18T19:43:48+00:00",
+      "surveyed_at": "2026-12-19T03:28:18+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.sangavinomonreale.su.it",
       "website": "https://www.comune.sangavinomonreale.su.it/",
@@ -48150,7 +48144,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "117015",
@@ -48176,7 +48170,7 @@
       "istat_code": "117016",
       "name": "Sardara",
       "ipa_code": "c_i428",
-      "surveyed_at": "2026-12-18T19:43:51+00:00",
+      "surveyed_at": "2026-12-19T03:28:23+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.sardara.vs.it",
       "website": "https://www.comune.sardara.vs.it/",
@@ -48185,13 +48179,13 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "117017",
       "name": "Segariu",
       "ipa_code": "c_i570",
-      "surveyed_at": "2026-12-18T19:43:51+00:00",
+      "surveyed_at": "2026-12-19T03:28:24+00:00",
       "result": "website_unreachable",
       "website_listed": "http://www.comune.segariu.su.it",
       "website": "https://www.comune.segariu.su.it/",
@@ -48201,13 +48195,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "117018",
       "name": "Serramanna",
       "ipa_code": "c_i647",
-      "surveyed_at": "2026-12-18T19:43:52+00:00",
+      "surveyed_at": "2026-12-19T03:28:24+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.serramanna.ca.it",
       "website": "https://www.comune.serramanna.ca.it/",
@@ -48218,7 +48212,7 @@
       "adapter": "none",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "117019",
@@ -48238,7 +48232,7 @@
       "istat_code": "117020",
       "name": "Setzu",
       "ipa_code": "c_i705",
-      "surveyed_at": "2026-12-18T19:44:18+00:00",
+      "surveyed_at": "2026-12-19T03:28:47+00:00",
       "result": "known_platform",
       "website_listed": "www.comunedisetzu.it",
       "website": "https://www.comunedisetzu.it/",
@@ -48249,13 +48243,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "117021",
       "name": "Siddi",
       "ipa_code": "c_i724",
-      "surveyed_at": "2026-12-18T19:44:21+00:00",
+      "surveyed_at": "2026-12-19T03:28:48+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.siddi.su.it",
       "website": "https://www.comune.siddi.su.it/",
@@ -48265,7 +48259,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "117022",
@@ -48288,7 +48282,7 @@
       "istat_code": "117023",
       "name": "Turri",
       "ipa_code": "c_l473",
-      "surveyed_at": "2026-12-18T19:44:24+00:00",
+      "surveyed_at": "2026-12-19T03:28:56+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.turri.su.it",
       "website": "https://www.comune.turri.su.it/it/",
@@ -48300,7 +48294,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "117024",
@@ -48355,7 +48349,7 @@
       "istat_code": "117027",
       "name": "Villanovaforru",
       "ipa_code": "c_l986",
-      "surveyed_at": "2026-12-18T19:44:38+00:00",
+      "surveyed_at": "2026-12-19T03:28:57+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.villanovaforru.su.it",
       "website": "https://www.comune.villanovaforru.su.it/",
@@ -48364,31 +48358,32 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "117028",
       "name": "Villanovafranca",
       "ipa_code": "c_l987",
-      "surveyed_at": "2026-12-18T19:44:51+00:00",
-      "result": "website_unreachable",
+      "surveyed_at": "2026-12-19T03:34:44+00:00",
+      "result": "known_platform",
       "website_listed": "www.comune.villanovafranca.ca.it",
-      "website": "https://www.comune.villanovafranca.ca.it/Login.aspx?ReturnUrl=%2f",
-      "website_http_status": 401,
+      "website": "https://www.comune.villanovafranca.ca.it/",
+      "website_http_status": 200,
+      "website_platform": "siscom",
+      "website_generator": "DotNetNuke",
       "website_server": "Microsoft-IIS/8.5",
-      "website_dns": [
-        "siti.siscom.eu",
-        "185.77.32.227"
-      ],
-      "problem": "website: HTTP 401",
-      "reason": "refused",
-      "failures": 1
+      "transparency_url": "https://sac2-hs.halleysac.it/vfranca/zf/index.php/trasparenza/index/index",
+      "transparency_platform": "halley",
+      "adapter": "planned",
+      "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
+      "reason": "unreachable",
+      "failures": 2
     },
     {
       "istat_code": "118001",
       "name": "Armungia",
       "ipa_code": "c_a419",
-      "surveyed_at": "2026-12-18T19:45:23+00:00",
+      "surveyed_at": "2026-12-19T03:29:15+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.armungia.ca.it/",
       "website": "https://www.comune.armungia.ca.it/",
@@ -48397,7 +48392,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118002",
@@ -48436,7 +48431,7 @@
       "istat_code": "118004",
       "name": "Barrali",
       "ipa_code": "c_a677",
-      "surveyed_at": "2026-12-18T19:45:23+00:00",
+      "surveyed_at": "2026-12-19T03:29:19+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.barrali.ca.it",
       "website": "https://www.comune.barrali.ca.it/",
@@ -48445,7 +48440,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118005",
@@ -48502,7 +48497,7 @@
       "istat_code": "118008",
       "name": "Castiadas",
       "ipa_code": "c_m288",
-      "surveyed_at": "2026-12-18T19:45:34+00:00",
+      "surveyed_at": "2026-12-19T03:29:27+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.castiadas.su.it",
       "website": "https://www.comune.castiadas.su.it/it",
@@ -48514,7 +48509,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118009",
@@ -48536,7 +48531,7 @@
       "istat_code": "118010",
       "name": "Decimoputzu",
       "ipa_code": "c_d260",
-      "surveyed_at": "2026-12-18T19:45:41+00:00",
+      "surveyed_at": "2026-12-19T03:29:34+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.decimoputzu.ca.it",
       "website": "https://www.comune.decimoputzu.ca.it/",
@@ -48545,13 +48540,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118011",
       "name": "Dolianova",
       "ipa_code": "c_d323",
-      "surveyed_at": "2026-12-18T19:45:53+00:00",
+      "surveyed_at": "2026-12-19T03:34:45+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.dolianova.ca.it",
       "website": "https://www.comune.dolianova.ca.it/",
@@ -48563,7 +48558,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 403 (platform recognised from its address)",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118012",
@@ -48587,7 +48582,7 @@
       "istat_code": "118013",
       "name": "Donori",
       "ipa_code": "c_d344",
-      "surveyed_at": "2026-12-18T19:45:55+00:00",
+      "surveyed_at": "2026-12-19T03:29:44+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.donori.ca.it",
       "website": "https://comune.donori.su.it/it",
@@ -48599,13 +48594,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118014",
       "name": "Elmas",
       "ipa_code": "c_d399",
-      "surveyed_at": "2026-12-18T19:46:00+00:00",
+      "surveyed_at": "2026-12-19T03:29:46+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.elmas.ca.it",
       "website": "https://www.comune.elmas.ca.it/",
@@ -48615,7 +48610,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118015",
@@ -48687,7 +48682,7 @@
       "istat_code": "118019",
       "name": "Gergei",
       "ipa_code": "c_d982",
-      "surveyed_at": "2026-12-18T19:46:13+00:00",
+      "surveyed_at": "2026-12-19T03:29:49+00:00",
       "result": "known_platform",
       "website_listed": "Comune.gergei.ca.it",
       "website": "https://comune.gergei.ca.it/",
@@ -48698,13 +48693,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118020",
       "name": "Gesico",
       "ipa_code": "c_d994",
-      "surveyed_at": "2026-12-18T19:46:17+00:00",
+      "surveyed_at": "2026-12-19T03:30:04+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.gesico.su.it",
       "website": "https://www.comune.gesico.su.it/",
@@ -48714,13 +48709,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118021",
       "name": "Goni",
       "ipa_code": "c_e084",
-      "surveyed_at": "2026-12-18T19:46:28+00:00",
+      "surveyed_at": "2026-12-19T03:30:05+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.goni.ca.it",
       "website": "https://www.comune.goni.ca.it/",
@@ -48729,7 +48724,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118022",
@@ -48769,7 +48764,7 @@
       "istat_code": "118024",
       "name": "Isili",
       "ipa_code": "c_e336",
-      "surveyed_at": "2026-12-18T19:46:35+00:00",
+      "surveyed_at": "2026-12-19T03:30:16+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.isili.ca.it",
       "website": "https://comune.isili.ca.it/",
@@ -48780,7 +48775,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118025",
@@ -48822,7 +48817,7 @@
       "istat_code": "118027",
       "name": "Monastir",
       "ipa_code": "c_f333",
-      "surveyed_at": "2026-12-18T19:46:44+00:00",
+      "surveyed_at": "2026-12-19T03:30:17+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.monastir.su.it",
       "website": "https://www.comune.monastir.su.it/",
@@ -48832,13 +48827,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118028",
       "name": "Monserrato",
       "ipa_code": "c_f383",
-      "surveyed_at": "2026-12-18T19:46:48+00:00",
+      "surveyed_at": "2026-12-19T03:34:47+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.monserrato.ca.it",
       "website": "https://www.comune.monserrato.ca.it/it",
@@ -48851,7 +48846,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 403 (platform recognised from its address)",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118029",
@@ -48889,7 +48884,7 @@
       "istat_code": "118031",
       "name": "Nurallao",
       "ipa_code": "c_f982",
-      "surveyed_at": "2026-12-18T19:46:56+00:00",
+      "surveyed_at": "2026-12-19T03:30:34+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.nurallao.ca.it",
       "website": "https://www.comune.nurallao.su.it/it",
@@ -48901,13 +48896,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118032",
       "name": "Nuraminis",
       "ipa_code": "c_f983",
-      "surveyed_at": "2026-12-18T19:46:59+00:00",
+      "surveyed_at": "2026-12-19T03:30:35+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.nuraminis.ca.it",
       "website": "https://www.comune.nuraminis.ca.it/",
@@ -48916,13 +48911,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118033",
       "name": "Nurri",
       "ipa_code": "c_f986",
-      "surveyed_at": "2026-12-18T19:47:08+00:00",
+      "surveyed_at": "2026-12-19T03:30:47+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.nurri.ca.it",
       "website": "https://comune.nurri.su.it/",
@@ -48933,13 +48928,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118034",
       "name": "Orroli",
       "ipa_code": "c_g122",
-      "surveyed_at": "2026-12-18T19:47:14+00:00",
+      "surveyed_at": "2026-12-19T03:30:48+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.orroli.su.it",
       "website": "https://www.comune.orroli.su.it/",
@@ -48950,13 +48945,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118035",
       "name": "Ortacesus",
       "ipa_code": "c_g133",
-      "surveyed_at": "2026-12-18T19:47:14+00:00",
+      "surveyed_at": "2026-12-19T03:30:53+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.ortacesus.su.it",
       "website": "https://comune.ortacesus.su.it/",
@@ -48967,7 +48962,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118036",
@@ -49036,7 +49031,7 @@
       "istat_code": "118040",
       "name": "Sadali",
       "ipa_code": "c_h659",
-      "surveyed_at": "2026-12-18T19:47:42+00:00",
+      "surveyed_at": "2026-12-19T03:31:05+00:00",
       "result": "website_unreachable",
       "website_listed": "https://www.comune.sadali.ca.it/hh/index.php",
       "website": "https://www.comune.sadali.ca.it/hh/index.php",
@@ -49045,13 +49040,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118041",
       "name": "Samatzai",
       "ipa_code": "c_h739",
-      "surveyed_at": "2026-12-18T19:47:46+00:00",
+      "surveyed_at": "2026-12-19T03:31:21+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.samatzai.ca.it",
       "website": "https://www.comune.samatzai.ca.it/",
@@ -49060,7 +49055,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118042",
@@ -49132,7 +49127,7 @@
       "istat_code": "118046",
       "name": "Sant\u0027Andrea Frius",
       "ipa_code": "c_i271",
-      "surveyed_at": "2026-12-18T19:48:10+00:00",
+      "surveyed_at": "2026-12-19T03:31:27+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.santandreafrius.ca.it",
       "website": "https://www.comune.santandreafrius.ca.it/",
@@ -49141,13 +49136,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118047",
       "name": "Sarroch",
       "ipa_code": "c_i443",
-      "surveyed_at": "2026-12-18T19:48:14+00:00",
+      "surveyed_at": "2026-12-19T03:34:47+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.sarroch.ca.it",
       "website": "https://comune.sarroch.ca.it/",
@@ -49159,7 +49154,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 403 (platform recognised from its address)",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118048",
@@ -49183,7 +49178,7 @@
       "istat_code": "118049",
       "name": "Selegas",
       "ipa_code": "c_i582",
-      "surveyed_at": "2026-12-18T19:48:25+00:00",
+      "surveyed_at": "2026-12-19T03:31:35+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.selegas.ca.it",
       "website": "https://www.comune.selegas.ca.it/",
@@ -49192,13 +49187,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118050",
       "name": "Senorbi\u0027",
       "ipa_code": "c_i615",
-      "surveyed_at": "2026-12-18T19:48:27+00:00",
+      "surveyed_at": "2026-12-19T03:31:51+00:00",
       "result": "website_unreachable",
       "website_listed": "https://www.comune.senorbi.su.it",
       "website": "https://www.comune.senorbi.su.it/",
@@ -49208,13 +49203,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118051",
       "name": "Serdiana",
       "ipa_code": "c_i624",
-      "surveyed_at": "2026-12-18T19:48:29+00:00",
+      "surveyed_at": "2026-12-19T03:31:53+00:00",
       "result": "website_unreachable",
       "website_listed": "https://www.comune.serdiana.su.it/",
       "website": "https://www.comune.serdiana.su.it/",
@@ -49224,13 +49219,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118052",
       "name": "Serri",
       "ipa_code": "c_i668",
-      "surveyed_at": "2026-12-18T19:48:40+00:00",
+      "surveyed_at": "2026-12-19T03:31:57+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.serri.su.it",
       "website": "https://www.comune.serri.su.it/",
@@ -49240,7 +49235,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118053",
@@ -49297,7 +49292,7 @@
       "istat_code": "118057",
       "name": "Silius",
       "ipa_code": "c_i735",
-      "surveyed_at": "2026-12-18T19:49:01+00:00",
+      "surveyed_at": "2026-12-19T03:32:06+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.silius.ca.it",
       "website": "https://www.comune.silius.ca.it/",
@@ -49306,13 +49301,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118058",
       "name": "Sinnai",
       "ipa_code": "c_i752",
-      "surveyed_at": "2026-12-18T19:49:01+00:00",
+      "surveyed_at": "2026-12-19T03:34:50+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.sinnai.ca.it",
       "website": "https://www.comune.sinnai.ca.it/",
@@ -49324,13 +49319,13 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 403 (platform recognised from its address)",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118059",
       "name": "Siurgus Donigala",
       "ipa_code": "c_i765",
-      "surveyed_at": "2026-12-18T19:49:03+00:00",
+      "surveyed_at": "2026-12-19T03:32:21+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.siurgusdonigala.ca.it",
       "website": "https://www.comune.siurgusdonigala.ca.it/",
@@ -49339,13 +49334,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118060",
       "name": "Soleminis",
       "ipa_code": "c_i797",
-      "surveyed_at": "2026-12-18T19:49:04+00:00",
+      "surveyed_at": "2026-12-19T03:32:23+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.soleminis.su.it/",
       "website": "https://www.comune.soleminis.su.it/",
@@ -49356,13 +49351,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118061",
       "name": "Suelli",
       "ipa_code": "c_i995",
-      "surveyed_at": "2026-12-18T19:49:10+00:00",
+      "surveyed_at": "2026-12-19T03:32:27+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comunesuelli.it",
       "website": "https://www.comunesuelli.it/",
@@ -49371,7 +49366,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118063",
@@ -49392,7 +49387,7 @@
       "istat_code": "118064",
       "name": "Uta",
       "ipa_code": "c_l521",
-      "surveyed_at": "2026-12-18T19:49:33+00:00",
+      "surveyed_at": "2026-12-19T03:32:36+00:00",
       "result": "known_platform",
       "website_listed": "comune.uta.ca.it",
       "website": "https://comune.uta.ca.it/",
@@ -49403,13 +49398,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118065",
       "name": "Vallermosa",
       "ipa_code": "c_l613",
-      "surveyed_at": "2026-12-18T19:49:33+00:00",
+      "surveyed_at": "2026-12-19T03:32:51+00:00",
       "result": "known_platform",
       "website_listed": "https://www.comune.vallermosa.su.it",
       "website": "https://www.comune.vallermosa.su.it/",
@@ -49420,13 +49415,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118066",
       "name": "Villa San Pietro",
       "ipa_code": "c_i118",
-      "surveyed_at": "2026-12-18T19:49:35+00:00",
+      "surveyed_at": "2026-12-19T03:32:54+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.villasanpietro.ca.it",
       "website": "https://www.comune.villasanpietro.ca.it/",
@@ -49435,7 +49430,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118067",
@@ -49476,7 +49471,7 @@
       "istat_code": "118069",
       "name": "Villasalto",
       "ipa_code": "c_m016",
-      "surveyed_at": "2026-12-18T19:49:51+00:00",
+      "surveyed_at": "2026-12-19T03:32:57+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.villasalto.ca.it",
       "website": "https://www.comune.villasalto.ca.it/",
@@ -49487,13 +49482,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118070",
       "name": "Villasimius",
       "ipa_code": "c_b738",
-      "surveyed_at": "2026-12-18T19:50:05+00:00",
+      "surveyed_at": "2026-12-19T03:33:07+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.villasimius.ca.it",
       "website": "https://www.comune.villasimius.ca.it/",
@@ -49502,7 +49497,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "118071",
@@ -49524,7 +49519,7 @@
       "istat_code": "118072",
       "name": "Villaspeciosa",
       "ipa_code": "c_m026",
-      "surveyed_at": "2026-12-18T19:50:07+00:00",
+      "surveyed_at": "2026-12-19T03:33:08+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.villaspeciosa.ca.it",
       "website": "https://www.comune.villaspeciosa.ca.it/it",
@@ -49536,13 +49531,13 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "119001",
       "name": "Buggerru",
       "ipa_code": "c_b250",
-      "surveyed_at": "2026-12-18T19:50:40+00:00",
+      "surveyed_at": "2026-12-19T03:33:25+00:00",
       "result": "known_platform",
       "website_listed": "https://www.comunebuggerru.it/",
       "website": "https://www.comunebuggerru.it/it/index.html",
@@ -49553,7 +49548,7 @@
       "adapter": "planned",
       "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "119002",
@@ -49612,7 +49607,7 @@
       "istat_code": "119005",
       "name": "Domusnovas",
       "ipa_code": "c_d334",
-      "surveyed_at": "2026-12-18T19:50:43+00:00",
+      "surveyed_at": "2026-12-19T03:33:26+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.domusnovas.ci.it/",
       "website": "https://www.comune.domusnovas.ci.it/",
@@ -49621,7 +49616,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "119006",
@@ -49694,7 +49689,7 @@
       "istat_code": "119010",
       "name": "Masainas",
       "ipa_code": "c_m270",
-      "surveyed_at": "2026-12-18T19:50:52+00:00",
+      "surveyed_at": "2026-12-19T03:33:28+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.masainas.ci.it",
       "website": "https://www.comune.masainas.ci.it/",
@@ -49706,13 +49701,13 @@
       ],
       "problem": "website: HTTP 301",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "119011",
       "name": "Musei",
       "ipa_code": "c_f822",
-      "surveyed_at": "2026-12-18T19:50:54+00:00",
+      "surveyed_at": "2026-12-19T03:33:30+00:00",
       "result": "website_unreachable",
       "website_listed": "comune.musei.ci.it",
       "website": "https://comune.musei.ci.it/",
@@ -49721,7 +49716,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "119012",
@@ -49743,7 +49738,7 @@
       "istat_code": "119013",
       "name": "Nuxis",
       "ipa_code": "c_f991",
-      "surveyed_at": "2026-12-18T19:50:58+00:00",
+      "surveyed_at": "2026-12-19T03:33:38+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.nuxis.su.it",
       "website": "https://www.comune.nuxis.su.it/",
@@ -49753,13 +49748,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "119014",
       "name": "Perdaxius",
       "ipa_code": "c_g446",
-      "surveyed_at": "2026-12-18T19:51:13+00:00",
+      "surveyed_at": "2026-12-19T03:33:56+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.perdaxius.su.it",
       "website": "https://www.comune.perdaxius.su.it/",
@@ -49769,13 +49764,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "119015",
       "name": "Piscinas",
       "ipa_code": "c_m291",
-      "surveyed_at": "2026-12-18T19:51:24+00:00",
+      "surveyed_at": "2026-12-19T03:34:00+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.piscinas.ci.it",
       "website": "https://www.comune.piscinas.ci.it/",
@@ -49785,13 +49780,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "119016",
       "name": "Portoscuso",
       "ipa_code": "c_g922",
-      "surveyed_at": "2026-12-18T19:51:28+00:00",
+      "surveyed_at": "2026-12-19T03:34:53+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.portoscuso.ci.it",
       "website": "https://www.comune.portoscuso.ci.it/it",
@@ -49805,7 +49800,7 @@
       "adapter": "none",
       "problem": "transparency page: HTTP 403 (platform recognised from its address)",
       "reason": "refused",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "119017",
@@ -49847,7 +49842,7 @@
       "istat_code": "119019",
       "name": "Sant\u0027Anna Arresi",
       "ipa_code": "c_m209",
-      "surveyed_at": "2026-12-18T19:51:40+00:00",
+      "surveyed_at": "2026-12-19T03:34:01+00:00",
       "result": "website_unreachable",
       "website_listed": "https://www.comune.santannaarresi.su.it/",
       "website": "https://www.comune.santannaarresi.su.it/",
@@ -49857,7 +49852,7 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "119020",
@@ -49879,7 +49874,7 @@
       "istat_code": "119021",
       "name": "Tratalias",
       "ipa_code": "c_l337",
-      "surveyed_at": "2026-12-18T19:51:43+00:00",
+      "surveyed_at": "2026-12-19T03:34:08+00:00",
       "result": "known_platform",
       "website_listed": "www.comune.tratalias.su.it",
       "website": "https://comune.tratalias.su.it/",
@@ -49892,13 +49887,13 @@
       "adapter": "none",
       "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "119022",
       "name": "Villamassargia",
       "ipa_code": "c_l968",
-      "surveyed_at": "2026-12-18T19:51:47+00:00",
+      "surveyed_at": "2026-12-19T03:34:12+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.villamassargia.ca.it",
       "website": "https://www.comune.villamassargia.ca.it/",
@@ -49907,13 +49902,13 @@
       ],
       "problem": "website: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "119023",
       "name": "Villaperuccio",
       "ipa_code": "c_m278",
-      "surveyed_at": "2026-12-18T19:51:52+00:00",
+      "surveyed_at": "2026-12-19T03:34:26+00:00",
       "result": "website_unreachable",
       "website_listed": "www.comune.villaperuccio.ci.it",
       "website": "https://www.comune.villaperuccio.ci.it/",
@@ -49922,7 +49917,7 @@
       ],
       "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
       "reason": "unreachable",
-      "failures": 1
+      "failures": 2
     },
     {
       "istat_code": "119024",

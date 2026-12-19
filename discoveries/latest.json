@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T00:18:55+00:00",
+  "updated_at": "2026-12-19T03:40:36+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -88112,10 +88112,10 @@
       "name": "Strangolagalli",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://strangolagalli.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-19T00:41:27+00:00",
+      "discovered_at": "2026-12-19T03:40:45+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 1,
+      "failures": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -173758,10 +173758,10 @@
       "name": "Pescara",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://pescara.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-19T00:58:53+00:00",
+      "discovered_at": "2026-12-19T03:40:46+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 1,
+      "failures": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -188759,10 +188759,10 @@
       "name": "Villalfonsina",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvillalfonsina/listaservizi.aspx?U=1\u0026S=500",
-      "discovered_at": "2026-12-19T01:39:37+00:00",
+      "discovered_at": "2026-12-19T03:40:48+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 1,
+      "failures": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -245283,10 +245283,10 @@
       "name": "Cisternino",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://cisternino.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-18T16:38:44+00:00",
+      "discovered_at": "2026-12-19T03:40:38+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "datasets": [
         {
           "dataset": "A01",
@@ -361082,10 +361082,10 @@
       "name": "Isca sullo Ionio",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsiscasulloionio/listaservizi.aspx?U=1\u0026S=500",
-      "discovered_at": "2026-12-18T16:38:44+00:00",
+      "discovered_at": "2026-12-19T03:40:38+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "datasets": [
         {
           "dataset": "A01",
@@ -401580,10 +401580,10 @@
       "name": "Custonaci",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://custonaci.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-18T16:38:46+00:00",
+      "discovered_at": "2026-12-19T03:40:38+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "datasets": [
         {
           "dataset": "A01",
@@ -420564,10 +420564,10 @@
       "name": "Cinisi",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://cinisi.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-18T16:38:47+00:00",
+      "discovered_at": "2026-12-19T03:40:38+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "datasets": [
         {
           "dataset": "A01",
@@ -434169,10 +434169,10 @@
       "name": "Ali\u0027 Terme",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.aliterme.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10208",
-      "discovered_at": "2026-12-18T16:38:47+00:00",
+      "discovered_at": "2026-12-19T03:40:40+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "datasets": [
         {
           "dataset": "A01",
@@ -435525,10 +435525,10 @@
       "name": "Capri Leone",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscaprileone/listaservizi.aspx?U=1\u0026S=1200",
-      "discovered_at": "2026-12-18T16:38:49+00:00",
+      "discovered_at": "2026-12-19T03:40:40+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "datasets": [
         {
           "dataset": "A01",
@@ -435645,10 +435645,10 @@
       "name": "Casalvecchio Siculo",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.casalvecchiosiculo.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10201",
-      "discovered_at": "2026-12-18T16:38:49+00:00",
+      "discovered_at": "2026-12-19T03:40:40+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "datasets": [
         {
           "dataset": "A01",
@@ -436821,10 +436821,10 @@
       "name": "Forza D\u0027Agro\u0027",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.forzadagro.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10212",
-      "discovered_at": "2026-12-18T16:38:50+00:00",
+      "discovered_at": "2026-12-19T03:40:40+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "datasets": [
         {
           "dataset": "A01",
@@ -439018,10 +439018,10 @@
       "name": "Itala",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.itala.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10209",
-      "discovered_at": "2026-12-18T16:38:51+00:00",
+      "discovered_at": "2026-12-19T03:40:42+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "datasets": [
         {
           "dataset": "A01",
@@ -440851,10 +440851,10 @@
       "name": "Limina",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.limina.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10214",
-      "discovered_at": "2026-12-18T16:38:52+00:00",
+      "discovered_at": "2026-12-19T03:40:42+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "datasets": [
         {
           "dataset": "A01",
@@ -448502,10 +448502,10 @@
       "name": "Nizza di Sicilia",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.nizzadisicilia.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10202",
-      "discovered_at": "2026-12-18T16:38:53+00:00",
+      "discovered_at": "2026-12-19T03:40:42+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "datasets": [
         {
           "dataset": "A01",
@@ -452355,10 +452355,10 @@
       "name": "Roccafiorita",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.roccafiorita.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10210",
-      "discovered_at": "2026-12-18T16:38:53+00:00",
+      "discovered_at": "2026-12-19T03:40:43+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "datasets": [
         {
           "dataset": "A01",
@@ -455172,10 +455172,10 @@
       "name": "Santa Marina Salina",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssmariasalina/listaservizi.aspx?U=1\u0026S=500",
-      "discovered_at": "2026-12-18T16:38:54+00:00",
+      "discovered_at": "2026-12-19T03:40:43+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "datasets": [
         {
           "dataset": "A01",
@@ -456943,10 +456943,10 @@
       "name": "Scaletta Zanclea",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.scalettazanclea.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10197https://servizi.comune.scalettazanclea.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10197",
-      "discovered_at": "2026-12-18T16:38:55+00:00",
+      "discovered_at": "2026-12-19T03:40:43+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "datasets": [
         {
           "dataset": "A01",
@@ -457935,10 +457935,10 @@
       "name": "Spadafora",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.spadafora.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10216",
-      "discovered_at": "2026-12-18T16:38:55+00:00",
+      "discovered_at": "2026-12-19T03:40:45+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "datasets": [
         {
           "dataset": "A01",
@@ -464478,10 +464478,10 @@
       "name": "Canicatti\u0027",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://canicatti.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-18T01:58:39+00:00",
+      "discovered_at": "2026-12-19T03:40:46+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -466194,10 +466194,10 @@
       "name": "Caltanissetta",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://caltanissetta.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-18T02:07:36+00:00",
+      "discovered_at": "2026-12-19T03:40:46+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -495089,10 +495089,10 @@
       "name": "Pedara",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://pedara.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-18T02:21:57+00:00",
+      "discovered_at": "2026-12-19T03:40:47+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -508998,10 +508998,10 @@
       "name": "Augusta",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://augusta.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-18T02:28:51+00:00",
+      "discovered_at": "2026-12-19T03:40:48+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -546096,10 +546096,10 @@
       "name": "Arzachena",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizi.comune.arzachena.ss.it/portale/trasparenza/trasparenzaamministrativa.aspx",
-      "discovered_at": "2026-12-19T01:42:16+00:00",
+      "discovered_at": "2026-12-19T03:40:48+00:00",
       "problem": "transparency root: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -584892,10 +584892,10 @@
       "name": "Uras",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizi.comune.uras.or.it/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
-      "discovered_at": "2026-12-19T01:58:23+00:00",
+      "discovered_at": "2026-12-19T03:40:50+00:00",
       "problem": "transparency root: The response ended prematurely. (ResponseEnded)",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -602325,10 +602325,10 @@
       "name": "Assemini",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.comune.assemini.ca.it/portale/trasparenza/consultaamministrazioneaperta.aspx",
-      "discovered_at": "2026-12-19T02:03:52+00:00",
+      "discovered_at": "2026-12-19T03:40:50+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 1,
+      "failures": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -606355,11 +606355,1153 @@
       "name": "Guamaggiore",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativa.aspx",
-      "discovered_at": "2026-12-19T02:06:17+00:00",
-      "problem": "transparency root: no answer within 25 s",
-      "reason": "unreachable",
-      "failures": 1,
-      "datasets": []
+      "discovered_at": "2026-12-19T03:40:53+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=169"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di Previsione 2026/2028",
+                  "published_on": "2025-12-31",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2682",
+                      "name": "D000001192_034000_PA_1192.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2683",
+                      "name": "P000001279_001000_01_BILANCIO_2026-2028_ENTRATE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2684",
+                      "name": "P000001279_002000_02_BILANCIO_2026-2028_SPESA.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2685",
+                      "name": "P000001279_003000_03_BILANCIO_2026-2028_RIEP.GEN._TIT.ENTRATE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2686",
+                      "name": "P000001279_004000_04_BILANCIO_2026-2028_RIEP.GEN._TIT._SPESA.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2687",
+                      "name": "P000001279_005000_05_BILANCIO_2026-2028_RIEP.GEN._SPESE_MISS.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2688",
+                      "name": "P000001279_006000_06_BILANCIO_2026-2028_QGR.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2689",
+                      "name": "P000001279_007000_07_BILANCIO_2026-2028_EQUILIBRI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2690",
+                      "name": "P000001279_008000_08_BILANCIO_2026-2028_AVANZO_PRESUNTO.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2691",
+                      "name": "P000001279_009000_09_BILANCIO_2026-2028_AVANZO_PRESUNTO_A1.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2692",
+                      "name": "P000001279_010000_10_BILANCIO_2026-2028_AVANZO_PRESUNTO_A2.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2693",
+                      "name": "P000001279_011000_11_BILANCIO_2026-2028_AVANZO_PRESUNTO_A3.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2694",
+                      "name": "P000001279_012000_12_BILANCIO_2026-2028_COMPOSIZ_FPV.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2695",
+                      "name": "P000001279_013000_13_BILANCIO_2026-2028_COMPOSIZ_FCDE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2696",
+                      "name": "P000001279_014000_14_BILANCIO_2026-2028_VINCOLI_INDEBITAM.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2697",
+                      "name": "P000001279_015000_15_BILANCIO_2026-2028_UTILIZZO_CONTR._TRASFER.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2698",
+                      "name": "P000001279_016000_16_BILANCIO_2026-2028_FUNZ._DELEG._REGIONE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2699",
+                      "name": "P000001279_017000_17_BILANCIO_2026-2028_TAB._DEFICIT_STRUTTUR.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2700",
+                      "name": "P000001279_018000_18_BILANCIO_2026-2028_ENTR._TIT._TIPOL._CAT.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2701",
+                      "name": "P000001279_019000_19_BILANCIO_2026-2028_SPESE_MISS._PROGR._MACRO_TIT._1.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2702",
+                      "name": "P000001279_020000_20_BILANCIO_2026-2028_SPESE_MISS._PROGR._MACRO_TIT._2-3.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2703",
+                      "name": "P000001279_021000_21_BILANCIO_2026-2028_SPESE_MISS._PROGR._MACRO_TIT._7.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2704",
+                      "name": "P000001279_022000_22_BILANCIO_2026-2028_SPESE_TIT._MACRO.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2705",
+                      "name": "P000001279_023000_23_BILANCIO_2026-2028_INDICAT_SINTETICI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2706",
+                      "name": "P000001279_024000_24_BILANCIO_2026-2028_INDICAT_ANALIT._ENTRATE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2707",
+                      "name": "P000001279_025000_25_BILANCIO_2026-2028_INDICAT_ANALIT._SPESE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2708",
+                      "name": "P000001279_026000_Nota_Integrativa_Bilancio_2026-2028.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2709",
+                      "name": "D000001192_042000_OGN_1192.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2710",
+                      "name": "D000001192_040000_OGN_1192.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2711",
+                      "name": "D000001192_040000_CGN_1192.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2025/2027",
+                  "published_on": "2025-11-07",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2629",
+                      "name": "Bilancio di previsione 2025 27"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2024/2026",
+                  "published_on": "2025-11-07",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2627",
+                      "name": "Bilancio di previsione 2024 26"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=169"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio Consuntivo 2025 \u00B7 Rendiconto di Gestione",
+                  "published_on": "2026-05-07",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2834",
+                      "name": "D000001237_050000_CN_1339.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2835",
+                      "name": "D000001237_051000_01_CONSUNTIVO_2025_ENTRATE.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2836",
+                      "name": "D000001237_052000_02_CONSUNTIVO_2025_SPESA.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2837",
+                      "name": "D000001237_053000_03_CONSUNTIVO_2025_RIEP_GEN_ENTRATE.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2838",
+                      "name": "D000001237_054000_04_CONSUNTIVO_2025_RIEP_GEN_SPESE.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2839",
+                      "name": "D000001237_055000_05_CONSUNTIVO_2025_RIEP_GEN_SPESE_X_MISSIONI.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2840",
+                      "name": "D000001237_056000_06_CONSUNTIVO_2025_QUADRO_GEN_RIASSUNTIVO.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2841",
+                      "name": "D000001237_057000_07_CONSUNTIVO_2025_EQUILIBRI.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2842",
+                      "name": "D000001237_058000_08_CONSUNTIVO_2025_PROSP_AVANZO_ALLEG_A.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2843",
+                      "name": "D000001237_059000_09_CONSUNTIVO_2025_ELENCO_ANALITICO_AVANZO_ALLEG_A1.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2844",
+                      "name": "D000001237_060000_10_CONSUNTIVO_2025_ELENCO_ANALITICO_AVANZO_VINCOLATO_ALLEG_A2.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2845",
+                      "name": "D000001237_061000_11_CONSUNTIVO_2025_ELENCO_RISORSE_DEST_INVESTIMENTI.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2846",
+                      "name": "D000001237_062000_12_CONSUNTIVO_2025_COMPOSIZIONE_FPV.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2847",
+                      "name": "D000001237_063000_14_CONSUNTIVO_2025_ENTRATE_X_TIT_TIPOL_CATEG.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2848",
+                      "name": "D000001237_064000_15_CONSUNTIVO_2025_SPESE_X_MISS_PROGR_MACRO_TIT_1_ALLEG_E.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2849",
+                      "name": "D000001237_065000_16_CONSUNTIVO_2025_SPESE_X_MISS_PROGR_MACRO_TIT_2_3_ALLEG_E.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2850",
+                      "name": "D000001237_066000_17_CONSUNTIVO_2025_SPESE_X_MISS_PROGR_MACRO_TIT_4_ALLEG_E.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2851",
+                      "name": "D000001237_067000_18_CONSUNTIVO_2025_SPESE_X_MISS_PROGR_MACRO_TIT_7_ALLEG_E.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2852",
+                      "name": "D000001237_068000_19_CONSUNTIVO_2025_SPESE_X_TIT_MACRO__ALLEG_E.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2853",
+                      "name": "D000001237_069000_20_CONSUNTIVO_2025_ACCERT_PLURIENN__ALLEG_F.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2854",
+                      "name": "D000001237_070000_21_CONSUNTIVO_2025_IMP_PLURIENN__ALLEG_G.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2855",
+                      "name": "D000001237_071000_22_CONSUNTIVO_2025_UTILIZZO_CONTR_COMUNITARI_ALLEG_J.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2856",
+                      "name": "D000001237_072000_23_CONSUNTIVO_2025_FUNZ_DELEG_REGIONE_ALLEG_K.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2857",
+                      "name": "D000001237_073000_24_CONSUNTIVO_2025_INDICATORI_SINTETICI_ALL_2A.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2858",
+                      "name": "D000001237_074000_25_CONSUNTIVO_2025_INDICATORI_ANALITICI_ALL_2B-C.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2859",
+                      "name": "D000001237_075000_26_CONSUNTIVO_2025_INDICATORI_CAPACITA_PAGARE_ALL_2D.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2860",
+                      "name": "D000001237_076000_27_CONSUNTIVO_2025_TAB_DEFICIT_STRUTTURALE_ALL_I.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2861",
+                      "name": "D000001237_077000_DISP_LIQUIDE_AL_12-2025.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2862",
+                      "name": "D000001237_078000_INCASSI_AL_12-2025.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2863",
+                      "name": "D000001237_079000_PAGAMENTI_AL_12-2025.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2864",
+                      "name": "D000001237_080000_verbale_7_Relazione_rendiconto_2025_signed.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2865",
+                      "name": "D000001237_084000_Relazione_e_Nota_Integrativa_Rendiconto_2025.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2866",
+                      "name": "P000001339_092000_PA_1339.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2867",
+                      "name": "D000001237_085000_13_CONSUNTIVO_2025_COMPOSIZIONE_FCDE_ALL_C.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2868",
+                      "name": "P000001339_095000_02_-_STATO_PATRIMONIALE_PASSIVO.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2869",
+                      "name": "P000001339_096000_03_-_NOTA_INTEGRATIVA.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2870",
+                      "name": "D000001237_094000_PA_1237.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2871",
+                      "name": "P000001339_001000_01_CONSUNTIVO_2025_ENTRATE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2872",
+                      "name": "P000001339_002000_02_CONSUNTIVO_2025_SPESA.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2873",
+                      "name": "P000001339_003000_03_CONSUNTIVO_2025_RIEP_GEN_ENTRATE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2874",
+                      "name": "P000001339_004000_04_CONSUNTIVO_2025_RIEP_GEN_SPESE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2875",
+                      "name": "P000001339_005000_05_CONSUNTIVO_2025_RIEP_GEN_SPESE_X_MISSIONI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2876",
+                      "name": "P000001339_006000_06_CONSUNTIVO_2025_QUADRO_GEN_RIASSUNTIVO.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2877",
+                      "name": "P000001339_007000_07_CONSUNTIVO_2025_EQUILIBRI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2878",
+                      "name": "P000001339_008000_08_CONSUNTIVO_2025_PROSP_AVANZO_ALLEG_A.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2879",
+                      "name": "P000001339_009000_09_CONSUNTIVO_2025_ELENCO_ANALITICO_AVANZO_ALLEG_A1.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2880",
+                      "name": "P000001339_010000_10_CONSUNTIVO_2025_ELENCO_ANALITICO_AVANZO_VINCOLATO_ALLEG_A2.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2881",
+                      "name": "P000001339_011000_11_CONSUNTIVO_2025_ELENCO_RISORSE_DEST_INVESTIMENTI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2882",
+                      "name": "P000001339_012000_12_CONSUNTIVO_2025_COMPOSIZIONE_FPV.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2883",
+                      "name": "P000001339_014000_14_CONSUNTIVO_2025_ENTRATE_X_TIT_TIPOL_CATEG.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2884",
+                      "name": "P000001339_015000_15_CONSUNTIVO_2025_SPESE_X_MISS_PROGR_MACRO_TIT_1_ALLEG_E.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2885",
+                      "name": "P000001339_016000_16_CONSUNTIVO_2025_SPESE_X_MISS_PROGR_MACRO_TIT_2_3_ALLEG_E.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2886",
+                      "name": "P000001339_017000_17_CONSUNTIVO_2025_SPESE_X_MISS_PROGR_MACRO_TIT_4_ALLEG_E.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2887",
+                      "name": "P000001339_018000_18_CONSUNTIVO_2025_SPESE_X_MISS_PROGR_MACRO_TIT_7_ALLEG_E.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2888",
+                      "name": "P000001339_019000_19_CONSUNTIVO_2025_SPESE_X_TIT_MACRO__ALLEG_E.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2889",
+                      "name": "P000001339_020000_20_CONSUNTIVO_2025_ACCERT_PLURIENN__ALLEG_F.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2890",
+                      "name": "P000001339_021000_21_CONSUNTIVO_2025_IMP_PLURIENN__ALLEG_G.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2891",
+                      "name": "P000001339_022000_22_CONSUNTIVO_2025_UTILIZZO_CONTR_COMUNITARI_ALLEG_J.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2892",
+                      "name": "P000001339_023000_23_CONSUNTIVO_2025_FUNZ_DELEG_REGIONE_ALLEG_K.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2893",
+                      "name": "P000001339_024000_24_CONSUNTIVO_2025_INDICATORI_SINTETICI_ALL_2A.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2894",
+                      "name": "P000001339_025000_25_CONSUNTIVO_2025_INDICATORI_ANALITICI_ALL_2B-C.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2895",
+                      "name": "P000001339_026000_26_CONSUNTIVO_2025_INDICATORI_CAPACITA_PAGARE_ALL_2D.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2896",
+                      "name": "P000001339_027000_27_CONSUNTIVO_2025_TAB_DEFICIT_STRUTTURALE_ALL_I.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2897",
+                      "name": "P000001339_028000_DISP_LIQUIDE_AL_12-2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2898",
+                      "name": "P000001339_029000_INCASSI_AL_12-2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2899",
+                      "name": "P000001339_030000_PAGAMENTI_AL_12-2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2900",
+                      "name": "P000001339_031000_verbale_7_Relazione_rendiconto_2025_signed.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2901",
+                      "name": "P000001339_035000_Relazione_e_Nota_Integrativa_Rendiconto_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2902",
+                      "name": "P000001339_042000_13_CONSUNTIVO_2025_COMPOSIZIONE_FCDE_ALL_C.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2903",
+                      "name": "P000001339_094000_01_-_STATO_PATRIMONIALE_ATTIVO.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2904",
+                      "name": "D000001237_108000_OCN_1237.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2905",
+                      "name": "D000001237_106000_OCN_1237.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2906",
+                      "name": "D000001237_109000_CCN_1237.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2907",
+                      "name": "D000001237_106000_CCN_1237.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio Consuntivo 2024. \u00B7 Rendiconto di Gestione",
+                  "published_on": "2025-05-05",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1341",
+                      "name": "D000001115_040000_PA_1115.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1342",
+                      "name": "P000001215_001000_verbale_6_25_03_12_Relazione_rendiconto_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1343",
+                      "name": "P000001215_002000_01_CONSUNTIVO_2024_ENTRATE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1344",
+                      "name": "P000001215_003000_02_CONSUNTIVO_2024_SPESE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1345",
+                      "name": "P000001215_004000_03_CONSUNTIVO_2024_RIEP_GEN_ENTRATE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1346",
+                      "name": "P000001215_005000_04_CONSUNTIVO_2024_RIEP_GEN_SPESE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1347",
+                      "name": "P000001215_006000_05_CONSUNTIVO_2024_RIEP_GEN_SPESE_X_MISSIONI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1348",
+                      "name": "P000001215_007000_06_CONSUNTIVO_2024_QUADRO_RIASSUNT.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1349",
+                      "name": "P000001215_008000_07_CONSUNTIVO_2024_EQUILIBRI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1350",
+                      "name": "P000001215_009000_08_CONSUNTIVO_2024_PROSP_AVANZO_ALL_A).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1351",
+                      "name": "P000001215_010000_09_CONSUNTIVO_2024_PROSP_AVANZO_ACCANT_ANALIT_ALL_A1).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1352",
+                      "name": "P000001215_011000_10_CONSUNTIVO_2024_PROSP_AVANZO_VINC_ELE_ANALIT_ALL_A2).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1353",
+                      "name": "P000001215_012000_11_CONSUNTIVO_2024_PROSP_AVANZO_INVEST_ELE_ANALIT_ALL_A3).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1354",
+                      "name": "P000001215_013000_12_CONSUNTIVO_2024_COMPOSIZ_FPV_ALL_B).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1355",
+                      "name": "P000001215_014000_13_CONSUNTIVO_2024_COMPOSIZ_FCDE_ALL_C).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1356",
+                      "name": "P000001215_016000_14_CONSUNTIVO_2024_ENTRATE_TIT-TIPOL-CATEGOR_ALL_D).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1357",
+                      "name": "P000001215_017000_15_CONSUNTIVO_2024_SPESE_MISS-PROGR-MACRO_TIT_1_ALL_E).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1358",
+                      "name": "P000001215_018000_16_CONSUNTIVO_2024_SPESE_MISS-PROGR-MACRO_TIT_2-3_ALL_E).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1359",
+                      "name": "P000001215_019000_17_CONSUNTIVO_2024_SPESE_MISS-PROGR-MACRO_TIT_4_ALL_E).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1360",
+                      "name": "P000001215_020000_18_CONSUNTIVO_2024_SPESE_MISS-PROGR-MACRO_TIT_7_ALL_E).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1361",
+                      "name": "P000001215_021000_19_CONSUNTIVO_2024_SPESE_TIT-MACRO_ALL_E).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1362",
+                      "name": "P000001215_022000_20_CONSUNTIVO_2024_ACCERT_PLURIENN_ALL_F).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1363",
+                      "name": "P000001215_023000_21_CONSUNTIVO_2024_IMP_PLURIENN_ALL_G).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1364",
+                      "name": "P000001215_024000_22_CONSUNTIVO_2024_CONTR_COMUNITARI_ALL_J).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1365",
+                      "name": "P000001215_025000_23_CONSUNTIVO_2024_FUNZ_DELEG_REGIONE_ALL_K).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1366",
+                      "name": "P000001215_026000_24_CONSUNTIVO_2024_INDICAT_SINTET_ALL_2A).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1367",
+                      "name": "P000001215_027000_25_CONSUNTIVO_2024_INDICAT_ANALIT_ALL_2B-C).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1368",
+                      "name": "P000001215_028000_26_CONSUNTIVO_2024_INDICAT_CAPAC_PAGARE_ALL_2D).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1369",
+                      "name": "P000001215_029000_27_CONSUNTIVO_2024_TAB_DEFICIT.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1370",
+                      "name": "D000001115_066000_OCN_1115.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1371",
+                      "name": "D000001115_064000_OCN_1115.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=1372",
+                      "name": "D000001115_064000_CCN_1115.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio Consuntivo 2023 \u00B7 Rendiconto di Gestione",
+                  "published_on": "2025-11-07",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2628",
+                      "name": "Consuntivo 2023"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=345"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati Pagamenti Sostenuti nel 1^ Trim. 2026 Macroaggregati 103-104-107-108-110-202-203-204-205-301 \u00B7 Fascicolo documentale",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=3056",
+                      "name": "Dati sui Pagamenti 1 Trim 2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati Pagamenti Sostenuti nel 4^ Trim. 2025 Macroaggregati 103-104-107-108-110-202-203-204-205-301 \u00B7 Fascicolo documentale",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=3057",
+                      "name": "Dati sui Pagamenti 4 Trim 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati Pagamenti Sostenuti nel 3^ Trim. 2025 Macroaggregati 103-104-107-108-110-202-203-204-205-301 \u00B7 Fascicolo documentale",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=3054",
+                      "name": "Dati sui Pagamenti 3 Trim 2025"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=181"
+          ],
+          "editions": [
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 DEI PAGAMENTI 4^ TRIM. 2025 \u00B7 Fascicolo documentale",
+                  "published_on": "2026-03-27",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2814",
+                      "name": "INDICATORE TEMPESTIVITA\u0027 DEI PAGAMENTI 4^ TRIM. 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 DEI PAGAMENTI 3^ TRIM. 2025 \u00B7 Fascicolo documentale",
+                  "published_on": "2025-11-20",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2667",
+                      "name": "INDICATORE TEMPESTIVITA\u0027 DEI PAGAMENTI 3^ TRIM. 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 DEI PAGAMENTI 2^ TRIM. 2025 \u00B7 Fascicolo documentale",
+                  "published_on": "2025-11-20",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2665",
+                      "name": "INDICATORE TEMPESTIVITA\u0027 DEI PAGAMENTI 2^ TRIM. 2025"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=167"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=136"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=138"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=172"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano delle alienazioni e valorizzazioni immobiliari Anno 2023 \u00B7 Fascicolo documentale",
+                  "published_on": "2023-04-13",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=511",
+                      "name": "Piano delle alienazioni e valorizzazioni immobiliari Anno 2023.PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Informazioni Identificative Immobili Posseduti e Detenuti \u00B7 Fascicolo documentale"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=184"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO DI PROTEZIONE CIVILE - ALLEGATI \u00B7 Fascicolo documentale",
+                  "published_on": "2021-03-26",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=562",
+                      "name": "Piano di protezione civile ALLEGATI.zip",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO URBANISTICO COMUNALE VIGENTE \u00B7 Fascicolo documentale",
+                  "published_on": "2021-01-05",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=561",
+                      "name": "PUC.zip",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "STUDIO DI COMPATIBILITA IDRAULICA, GEOLOGICA E GEOTECNICA DI CUI ALLART. 8 COMMA 2 DELLE NORME TECNICHE DI ATTUAZIONE DEL PAI ESTESO A TUTTO IL TERRITORIO COMUNALE DI GUAMAGGIORE \u00B7 Fascicolo documentale",
+                  "published_on": "2024-07-01",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO PARTICOLAREGGIATO DEL CENTRO STORICO E MATRICE \u00B7 Fascicolo documentale",
+                  "published_on": "2024-07-02",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=145"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025/2027 \u00B7 Fascicolo documentale",
+                  "published_on": "2025-09-01",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2170",
+                      "name": "PIAO 2025 2027"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2171",
+                      "name": "PIANO DEGLI OBIETTIVI 2025 Guamaggiore"
+                    },
+                    {
+                      "url": "https://servizi.comune.guamaggiore.su.it/portale/trasparenza/getfile.aspx?ref=2172",
+                      "name": "obiettivi segretario 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ALLEGATO B PIAO 2024/2026 - PIANO DEGLI OBIETTIVI 2024/2026 \u00B7 Fascicolo documentale",
+                  "published_on": "2024-03-28",
+                  "documents": []
+                },
+                {
+                  "title": "ALLEGATO A PIAO 2024/2026 - OBIETTIVI SC 2024 \u00B7 Fascicolo documentale",
+                  "published_on": "2024-03-28",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE 2024/2026 \u00B7 Fascicolo documentale",
+                  "published_on": "2024-03-28",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "118025",

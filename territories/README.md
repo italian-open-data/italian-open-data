@@ -2,7 +2,7 @@
 
 # Territories
 
-Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 02:14 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 03:42 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|
@@ -149,7 +149,7 @@ Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 02:14 UTC �
 | [Cocullo](13-abruzzo/066-l-aquila/066037-cocullo/) | L'Aquila | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Collarmele](13-abruzzo/066-l-aquila/066038-collarmele/) | L'Aquila | small | – | – | 0 % | 0 / 0 |
 | [Collelongo](13-abruzzo/066-l-aquila/066039-collelongo/) | L'Aquila | small | – | – | 0 % | 0 / 0 |
-| [Collepietro](13-abruzzo/066-l-aquila/066040-collepietro/) | L'Aquila | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Collepietro](13-abruzzo/066-l-aquila/066040-collepietro/) | L'Aquila | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Corfinio](13-abruzzo/066-l-aquila/066041-corfinio/) | L'Aquila | small | – | – | 0 % | 0 / 0 |
 | [Fagnano Alto](13-abruzzo/066-l-aquila/066042-fagnano-alto/) | L'Aquila | small | – | – | 0 % | 0 / 0 |
 | [Fontecchio](13-abruzzo/066-l-aquila/066043-fontecchio/) | L'Aquila | small | – | – | 0 % | 0 / 0 |
@@ -2187,7 +2187,7 @@ Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 02:14 UTC �
 | [Gergei](20-sardegna/118-cagliari/118019-gergei/) | Cagliari | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Gesico](20-sardegna/118-cagliari/118020-gesico/) | Cagliari | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Goni](20-sardegna/118-cagliari/118021-goni/) | Cagliari | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Guamaggiore](20-sardegna/118-cagliari/118022-guamaggiore/) | Cagliari | small | – | – | 0 % | 0 / 0 |
+| [Guamaggiore](20-sardegna/118-cagliari/118022-guamaggiore/) | Cagliari | small | 41.9 | 70 % | 33.3 % | 24 / 24 |
 | [Guasila](20-sardegna/118-cagliari/118023-guasila/) | Cagliari | small | – | – | 0 % | 0 / 0 |
 | [Isili](20-sardegna/118-cagliari/118024-isili/) | Cagliari | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Mandas](20-sardegna/118-cagliari/118025-mandas/) | Cagliari | small | 54.6 | 100 % | 26.7 % | 33 / 33 |
@@ -2263,7 +2263,7 @@ Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 02:14 UTC �
 | [Villacidro](20-sardegna/117-medio-campidano/117025-villacidro/) | Medio Campidano | medium | – | – | 0 % | 0 / 0 |
 | [Villamar](20-sardegna/117-medio-campidano/117026-villamar/) | Medio Campidano | small | – | – | 0 % | 0 / 0 |
 | [Villanovaforru](20-sardegna/117-medio-campidano/117027-villanovaforru/) | Medio Campidano | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Villanovafranca](20-sardegna/117-medio-campidano/117028-villanovafranca/) | Medio Campidano | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Villanovafranca](20-sardegna/117-medio-campidano/117028-villanovafranca/) | Medio Campidano | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Aggius](20-sardegna/113-nord-est-sardegna/113001-aggius/) | Nord-Est Sardegna | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Aglientu](20-sardegna/113-nord-est-sardegna/113002-aglientu/) | Nord-Est Sardegna | small | – | – | 0 % | 0 / 0 |
 | [Ala Dei Sardi](20-sardegna/113-nord-est-sardegna/113003-ala-dei-sardi/) | Nord-Est Sardegna | small | 0 | 0 % | 40 % | 0 / 0 |
