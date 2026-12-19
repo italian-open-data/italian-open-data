@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Bruzolo"
+landing_page: https://www.comune.bruzolo.to.it/Menu?IDDettaglio=338231
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.bruzolo.to.it/portals/2278/SiscomArchivio/8/Screen%20pcp.png
+        declared_format: null
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.bruzolo.to.it/portals/2278/SiscomArchivio/8/REPORT%20ITP%20-%20Fatture%20Incluse%20-%202026-2.csv
+        declared_format: CSV
+      - url: https://www.comune.bruzolo.to.it/portals/2278/SiscomArchivio/8/itp.jpg
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.bruzolo.to.it/portals/2278/SiscomArchivio/8/I%20TRIMESTRE%202026.jpg
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 17 more publications whose title gives no period, e.g. 'CertificazioneDebiti_Imprese_Art33Trim3'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

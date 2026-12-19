@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Palazzolo Vercellese"
+landing_page: https://www.comune.palazzolovercellese.vc.it/Menu?IDDettaglio=278009
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.palazzolovercellese.vc.it/portals/2150/SiscomArchivio/8/PIANOACQUISTI-2023-00004-A2_001.xls
+        declared_format: XLS
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.palazzolovercellese.vc.it/portals/2150/SiscomArchivio/8/delib58_2022pianotriennalelavpubblici.pdf
+        declared_format: PDF
+      - url: https://www.comune.palazzolovercellese.vc.it/portals/2150/SiscomArchivio/8/CopiadiPRGC-2022-00066-A1.XLS
+        declared_format: XLS
+      - url: https://www.comune.palazzolovercellese.vc.it/portals/2150/SiscomArchivio/8/CopiadiPRGC-2022-00066-A2.XLS
+        declared_format: XLS
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.palazzolovercellese.vc.it/portals/2150/SiscomArchivio/8/PRGC-2021-00099-A1.xls
+        declared_format: XLS
+      - url: https://www.comune.palazzolovercellese.vc.it/portals/2150/SiscomArchivio/8/PRGC-2021-00099-A2.xls
+        declared_format: XLS
+      - url: https://www.comune.palazzolovercellese.vc.it/portals/2150/SiscomArchivio/8/PRGC-2021-00099-A4.xls
+        declared_format: XLS
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 4 more publications whose title gives no period, e.g. 'SCHEDA A AGG. PIANO TRIENNALE OOPP'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

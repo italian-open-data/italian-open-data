@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Scopa"
+landing_page: https://www.comune.scopa.vc.it/Menu?IDDettaglio=215165
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.scopa.vc.it/portals/1794/SiscomArchivio/8/StampaBilancioPrevisione118%20-%20AllegatoE19022026-155748.pdf
+        declared_format: PDF
+      - url: https://www.comune.scopa.vc.it/portals/1794/SiscomArchivio/8/StampaBilancioPrevisione118%20-%20AllegatoF19022026-155843%201.PDF
+        declared_format: PDF
+      - url: https://www.comune.scopa.vc.it/portals/1794/SiscomArchivio/8/StampaBilancioPrevisione118%20-%20AllegatoF19022026-155843.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.scopa.vc.it/portals/1794/SiscomArchivio/8/ALLEGATI.pdf
+        declared_format: PDF
+      - url: https://www.comune.scopa.vc.it/portals/1794/SiscomArchivio/8/BILANCIO%20PREVISIONE%20ENTRATA.pdf
+        declared_format: PDF
+      - url: https://www.comune.scopa.vc.it/portals/1794/SiscomArchivio/8/BILANCIO%20PREVISIONE%20USCITA.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.scopa.vc.it/portals/1794/SiscomArchivio/8/BILANCIO%202023-2025%20ALLEGATI.pdf
+        declared_format: PDF
+      - url: https://www.comune.scopa.vc.it/portals/1794/SiscomArchivio/8/DELIBERAZIONE%20CC%20APPROVAZIONE%20BILANCIO%202023-2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.scopa.vc.it/portals/1794/SiscomArchivio/8/DELIBERAZIONE%20GC%20PRESENTAZIONE%20DUP.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 15 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

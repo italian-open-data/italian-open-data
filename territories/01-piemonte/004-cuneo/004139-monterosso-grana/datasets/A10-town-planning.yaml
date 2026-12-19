@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Monterosso Grana"
+landing_page: https://www.comune.monterossograna.cn.it/Menu?IDDettaglio=256668
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/GC-2019-00026.pdf
+        declared_format: PDF
+      - url: https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/a164cdb23e5fMonterossoGrana_TAVII-geomorfologica_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/4aeb5cd631f2MonterossoGrana_TAVIII-valanghe_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

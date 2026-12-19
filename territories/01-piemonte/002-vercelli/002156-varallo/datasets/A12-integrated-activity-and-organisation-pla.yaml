@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Varallo"
+landing_page: https://www.comune.varallo.vc.it/Menu?IDDettaglio=288029
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.varallo.vc.it/portals/2118/SiscomArchivio/8/GC-2026-00108-A4_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.varallo.vc.it/portals/2118/SiscomArchivio/8/GC-2026-00108_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.varallo.vc.it/portals/2118/SiscomArchivio/8/Allegato%201%20-%20PIAO%202026-2028.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.varallo.vc.it/portals/2118/SiscomArchivio/8/Deliberazione%20GC-2025-00030.PDF
+        declared_format: PDF
+      - url: https://www.comune.varallo.vc.it/portals/2118/SiscomArchivio/8/PIAO%202025-2027%20senza%20allegati.pdf
+        declared_format: PDF
+      - url: https://www.comune.varallo.vc.it/portals/2118/SiscomArchivio/8/Allegato%20C%20PTPCT.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.varallo.vc.it/portals/2118/SiscomArchivio/8/AllegatoCPTPC_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.varallo.vc.it/portals/2118/SiscomArchivio/8/PianoPerformance2024-2026_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.varallo.vc.it/portals/2118/SiscomArchivio/8/Delibera%20PIAO%202024-2026%20aggiornamento.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

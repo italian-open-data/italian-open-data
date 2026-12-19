@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Pecetto Torinese"
+landing_page: https://amministrazionetrasparente.comune.pecetto.to.it/Menu?IDDettaglio=320803
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.pecetto.to.it/portals/20015/SiscomArchivio/8/organigramma2026_001.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.pecetto.to.it/portals/20015/SiscomArchivio/8/modello_2025_C_5272_1_RALN%20CERTIFICATO.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.pecetto.to.it/portals/20015/SiscomArchivio/8/modello_2024_C_5272_1_RALN.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

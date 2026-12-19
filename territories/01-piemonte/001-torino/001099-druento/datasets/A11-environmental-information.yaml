@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A11 · Environmental information (Informazioni ambientali)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
+# Field reference: CONTRIBUTING.md
+expected: A11
+status: published
+holder: "Comune di Druento"
+landing_page: https://www.comune.druento.to.it/Menu?IDDettaglio=299306
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.druento.to.it/portals/2196/SiscomArchivio/8/GC-2025-00054_001.PDF.P7M
+        declared_format: null
+      - url: https://www.comune.druento.to.it/portals/2196/SiscomArchivio/8/GC-2024-00153_001.PDF1.P7M
+        declared_format: null
+      - url: https://www.comune.druento.to.it/portals/2196/SiscomArchivio/8/A3-2025-00133-00027_001.PDF.P7M
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

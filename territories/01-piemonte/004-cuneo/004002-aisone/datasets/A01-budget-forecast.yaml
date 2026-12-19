@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Aisone"
+landing_page: https://www.comune.aisone.cn.it/Menu?IDDettaglio=123258
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.aisone.cn.it/portals/1391/SiscomArchivio/8/Previsionale%202027_2029.zip
+        declared_format: ZIP
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.aisone.cn.it/portals/1391/SiscomArchivio/8/Allegato%207%20-%20ControlloCongruitaFinaleChiusura_BilancioPrevisione.PDF
+        declared_format: PDF
+      - url: https://www.comune.aisone.cn.it/portals/1391/SiscomArchivio/8/Testo%20Delibera_014.PDF
+        declared_format: PDF
+      - url: https://www.comune.aisone.cn.it/portals/1391/SiscomArchivio/8/Allegato%203%20-%20StampaBilancioPrevisione118%20-%20Entrate19112025-193956.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.aisone.cn.it/portals/1391/SiscomArchivio/8/Allegato%203%20-%20StampaBilancioPrevisione118%20-%20Spese30112024-200617.PDF
+        declared_format: PDF
+      - url: https://www.comune.aisone.cn.it/portals/1391/SiscomArchivio/8/Allegato%202%20-%20StampaBilancioPrevisione118%20-%20Entrate30112024-200604.PDF
+        declared_format: PDF
+      - url: https://www.comune.aisone.cn.it/portals/1391/SiscomArchivio/8/Testo%20Delibera25.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

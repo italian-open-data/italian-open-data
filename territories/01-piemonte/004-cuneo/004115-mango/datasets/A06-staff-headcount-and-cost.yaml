@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Mango"
+landing_page: https://www.comune.mango.cn.it/Menu?IDDettaglio=252202
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/Mango_Conto%20Annuale%20certificato%20ann%20rif%202025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/CONTO%20ANNUALE%202024.pdf
+        declared_format: PDF
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/_2024-000320-1.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/D1-2023-00015.DOC
+        declared_format: DOC
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/GC-2023-00021-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/GC-2023-00021-A2.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

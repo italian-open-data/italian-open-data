@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: missing
+holder: "Comune di Acceglio"
+landing_page: https://www.comune.acceglio.cn.it/Menu?IDDettaglio=233926
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "The section exists in 'Amministrazione trasparente' (platform siscom) but lists no publication. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

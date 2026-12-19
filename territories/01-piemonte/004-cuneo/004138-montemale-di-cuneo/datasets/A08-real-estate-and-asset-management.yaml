@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Montemale di Cuneo"
+landing_page: https://www.comune.montemale.cn.it/Menu?IDDettaglio=292449
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montemale.cn.it/portals/2171/SiscomArchivio/8/cc-2024-00028.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.montemale.cn.it/portals/2171/SiscomArchivio/8/cc-2023-00002.pdf
+        declared_format: PDF
+      - url: https://www.comune.montemale.cn.it/portals/2171/SiscomArchivio/8/cc-2023-00015.pdf
+        declared_format: PDF
+      - url: https://www.comune.montemale.cn.it/portals/2171/SiscomArchivio/8/PRCC-2023-00051-A1.PDF
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.montemale.cn.it/portals/2171/SiscomArchivio/8/2022-000006-1.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

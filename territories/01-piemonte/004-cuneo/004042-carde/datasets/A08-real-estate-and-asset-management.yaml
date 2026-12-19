@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Carde'"
+landing_page: https://www.comune.carde.cn.it/Menu?IDDettaglio=261786
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/CC-2023-00025.pdf
+        declared_format: PDF
+      - url: https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/PRCC-2023-00094-A1anno%202023.pdf
+        declared_format: PDF
+      - url: https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/PRCC-2023-00094-A2anno2023.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/CC-2022-00034.pdf
+        declared_format: PDF
+      - url: https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/PRCC-2022-00101-A1anno2022.pdf
+        declared_format: PDF
+      - url: https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/PRCC-2022-00101-A2anno2022.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

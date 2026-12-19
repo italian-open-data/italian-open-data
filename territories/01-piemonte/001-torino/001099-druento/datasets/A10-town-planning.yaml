@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Druento"
+landing_page: https://www.comune.druento.to.it/Menu?IDDettaglio=299305
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.druento.to.it/portals/2196/SiscomArchivio/8/310995-3-Comunicazione_Adozione_Decreto_Mappe_PGRA_Comuni_CMTO_Prov_001.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.druento.to.it/portals/2196/SiscomArchivio/8/310995-3-Comunicazione_Adozione_Decreto_Mappe_PGRA_Comuni_CMTO_Prov.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.druento.to.it/portals/2196/SiscomArchivio/8/310995-4-DSG_4_19012026_adozione_mappe.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Adapter note: only the 12 most recent of 17 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di San Secondo di Pinerolo"
+landing_page: https://www.comune.sansecondodipinerolo.to.it/Menu?IDDettaglio=250030
+license: null
+documented: false
+editions:
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.sansecondodipinerolo.to.it/portals/1910/SiscomArchivio/8/Entrate%20conto%202015.csv
+        declared_format: CSV
+      - url: https://www.comune.sansecondodipinerolo.to.it/portals/1910/SiscomArchivio/8/Spese%20conto%202015.csv
+        declared_format: CSV
+  - period: "2014"
+    distributions:
+      - url: https://www.comune.sansecondodipinerolo.to.it/portals/1910/SiscomArchivio/8/entra_rend_2014_dpcm_22_09_14.xls
+        declared_format: XLS
+      - url: https://www.comune.sansecondodipinerolo.to.it/portals/1910/SiscomArchivio/8/spese_rend_2014_dpcm_22_09_14.xls
+        declared_format: XLS
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

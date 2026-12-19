@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: published
+holder: "Comune di Borgo D'Ale"
+landing_page: https://comune.borgodale.vc.it/Menu?IDDettaglio=210633
+license: null
+documented: false
+editions:
+  - period: "2025-Q2"
+    distributions:
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/4%20-%20APRILE%202025%20-%20BORGO.pdf
+        declared_format: PDF
+  - period: "2025-Q1"
+    distributions:
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/1%20-%20GENNAIO%202025%20-%20BORGO.pdf
+        declared_format: PDF
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/2%20-%20FEBBRAIO%202025%20-%20BORGO.pdf
+        declared_format: PDF
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/3%20-%20MARZO%202025%20-%20BORGO.pdf
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/10%20-%20OTTOBRE%202024%20-%20BORGO.pdf
+        declared_format: PDF
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/11%20-%20NOVEMBRE%202024%20-%20BORGO.pdf
+        declared_format: PDF
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/12%20-%20DICEMBRE%202024%20-%20BORGO.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

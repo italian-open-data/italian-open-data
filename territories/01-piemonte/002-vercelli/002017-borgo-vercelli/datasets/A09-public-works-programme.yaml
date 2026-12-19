@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Borgo Vercelli"
+landing_page: https://www.comune.borgovercelli.vc.it/Menu?IDDettaglio=314742
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/oopp2026.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/oopp2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/oopp2024.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Carde'"
+landing_page: https://www.comune.carde.cn.it/Menu?IDDettaglio=261784
+license: null
+documented: false
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/CC-2021-00009_approvazione_Bilancio_Previsione_2021_2023_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/PRCC-2021-00026-A2.pdf
+        declared_format: PDF
+      - url: https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/PRCC-2021-00026-A3.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

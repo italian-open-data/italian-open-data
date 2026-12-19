@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A03 · Payments data (Dati sui pagamenti)
+# Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
+# Field reference: CONTRIBUTING.md
+expected: A03
+status: published
+holder: "Comune di Balangero"
+landing_page: https://www.comune.balangero.to.it/Menu?IDDettaglio=266244
+license: null
+documented: false
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.balangero.to.it/portals/2061/SiscomArchivio/8/Pagamenti2026%20-%20Comune%20di%20Balangero%202TRIM.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.balangero.to.it/portals/2061/SiscomArchivio/8/Pagamenti2026%20-%20Comune%20di%20Balangero%201TRIM.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.balangero.to.it/portals/2061/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Balangero%204%20TRIM.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A03 · Payments data (Dati sui pagamenti)
+# Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
+# Field reference: CONTRIBUTING.md
+expected: A03
+status: published
+holder: "Comune di Pezzolo Valle Uzzone"
+landing_page: https://www.comune.pezzolovalleuzzone.cn.it/Menu?IDDettaglio=245298
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/art.4-bis-20260701-20260930.csv
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/art.4-bis-20260401-20260630.csv
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/art.4-bis-20260101-20260331.csv
+        declared_format: CSV
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

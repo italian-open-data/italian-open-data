@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Ronsecco"
+landing_page: https://www.comune.ronsecco.vc.it/Menu?IDDettaglio=231788
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/DGC%20n%2051-2023%20-%20Patrimonio%20comunale.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Allegato%20-%20elenco%20immobili_002.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Allegato%20-%20elenco%20immobili_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Inventario2022.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Inventario al 31.12.2021'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

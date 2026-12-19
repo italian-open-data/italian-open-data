@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Mezzenile"
+landing_page: https://www.comune.mezzenile.to.it/Menu?IDDettaglio=212710
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.mezzenile.to.it/portals/1778/SiscomArchivio/8/PIAO%202026.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.mezzenile.to.it/portals/1778/SiscomArchivio/8/PIAO%202025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.mezzenile.to.it/portals/1778/SiscomArchivio/8/_GC-2024-00006_DELIBERA_PIAO_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.mezzenile.to.it/portals/1778/SiscomArchivio/8/_GC-2024-00006-A1_PIAO.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

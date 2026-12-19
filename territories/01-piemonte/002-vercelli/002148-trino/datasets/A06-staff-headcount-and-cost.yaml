@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Trino"
+landing_page: https://www.comune.trino.vc.it/Menu?IDDettaglio=216859
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.trino.vc.it/portals/1801/SiscomArchivio/8/Delibera%20GC%20n%20138%20del%2017092026.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.trino.vc.it/portals/1801/SiscomArchivio/8/Delibera%20Giunta%20Comunale%20n%20164%20del%2005122024%20Approvazione%20aggiornamento%20Piano%20Azione%20Positive%20PAP%20triennio%202025-2027.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.trino.vc.it/portals/1801/SiscomArchivio/8/Allegati%20alla%20Delibera%20Giunta%20Comunale%20n%20136-2024%20%20n%201%20-%20%20n%202%20-%20parere%20Revisore_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.trino.vc.it/portals/1801/SiscomArchivio/8/Delibera%20Giunta%20Comunale%20n%20136%20del%2017102024%20-%20Prima%20modifica%20del%20Piao%202024-2026_002.PDF
+        declared_format: PDF
+      - url: https://www.comune.trino.vc.it/portals/1801/SiscomArchivio/8/Piano%20Integrato%20Attivit%20e%20Organizzazione%202024-2026_002.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 17 more publications whose title gives no period, e.g. 'delibera giunta comunale n. 122 del 08.07.2019 collocamento in pensione Lazzarini'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

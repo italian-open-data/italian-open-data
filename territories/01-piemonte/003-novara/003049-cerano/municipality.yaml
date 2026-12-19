@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-19; website from IndicePA (AgID), population from ISTAT.
+istat_code: "003049"
+name: "Cerano"
+province:
+  istat_code: "003"
+  name: "Novara"
+  code: "NO"
+region:
+  istat_code: "01"
+  name: "Piemonte"
+size_class: small
+population: { value: 6995, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.cerano.no.it/
+transparency_section: https://comune.cerano.no.it/amm_trasp/
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

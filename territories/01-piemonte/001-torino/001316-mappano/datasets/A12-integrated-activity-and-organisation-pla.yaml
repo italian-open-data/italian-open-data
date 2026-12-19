@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Mappano"
+landing_page: https://www.comune.mappano.to.it/Menu?IDDettaglio=284874
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.mappano.to.it/portals/2110/SiscomArchivio/8/PIAO%20AGGIORNATO%20DGC%2053_06_05_26.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.mappano.to.it/portals/2110/SiscomArchivio/8/All%202_Disciplina%20prevenzcorruzione%20e%20trasparenza_PIAO%202024-2026_Mappano.pdf
+        declared_format: PDF
+      - url: https://www.comune.mappano.to.it/portals/2110/SiscomArchivio/8/All%202%20A_Piano%20dei%20rischi_PIAO%202024-2026_Mappano.pdf
+        declared_format: PDF
+      - url: https://www.comune.mappano.to.it/portals/2110/SiscomArchivio/8/All%202%20B%20Mappa%20Trasparenza%202024_PIAO%202024-2026_Mappano.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.mappano.to.it/portals/2110/SiscomArchivio/8/All%202%20B_Mappa%20trasparenza%202023_PIAO%202024-2026_Mappano.pdf
+        declared_format: PDF
+      - url: https://www.comune.mappano.to.it/portals/2110/SiscomArchivio/8/All2_Disciplinaprevenzcorruzioneetrasparenza_PIAO23-25-Mappano.pdf
+        declared_format: PDF
+      - url: https://www.comune.mappano.to.it/portals/2110/SiscomArchivio/8/All2A_Pianodeirischi_PIAO23-25_Mappano.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

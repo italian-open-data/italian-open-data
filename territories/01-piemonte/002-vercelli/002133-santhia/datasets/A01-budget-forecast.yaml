@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Santhia'"
+landing_page: https://www.comune.santhia.vc.it/Menu?IDDettaglio=226716
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.santhia.vc.it/portals/1866/SiscomArchivio/8/StampaBilancioPrevisione118%20-%202026-28.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.santhia.vc.it/portals/1866/SiscomArchivio/8/DUP2025-2027.PDF
+        declared_format: PDF
+      - url: https://www.comune.santhia.vc.it/portals/1866/SiscomArchivio/8/bilancio%2025-27%20Entrate%20Spese%20Quadro%20Gen%20Riass.pdf
+        declared_format: PDF
+      - url: https://www.comune.santhia.vc.it/portals/1866/SiscomArchivio/8/verbale%200324%20Parere%20Bilancio%20Previsione%202025-2027%20firmato.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.santhia.vc.it/portals/1866/SiscomArchivio/8/BILANCIO%20DI%20PREVISIONE%202024-26.pdf
+        declared_format: PDF
+      - url: https://www.comune.santhia.vc.it/portals/1866/SiscomArchivio/8/BILANCIO%20DI%20PREVISIONE%202024-26%20EQUILIBRI.pdf
+        declared_format: PDF
+      - url: https://www.comune.santhia.vc.it/portals/1866/SiscomArchivio/8/DUP2024-2026_001.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'EQUILIBRI BILANCIO PREVISIONE 26-28'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

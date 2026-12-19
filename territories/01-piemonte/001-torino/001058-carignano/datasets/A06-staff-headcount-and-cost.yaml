@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Carignano"
+landing_page: https://www.comune.carignano.to.it/Menu?IDDettaglio=251757
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/modello_2025_C_1612_1_RALN%201.pdf
+        declared_format: PDF
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Costo_personale%202025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/modello_2024_C_1612_1_RALN%201.pdf
+        declared_format: PDF
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Costo_personale%202024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Determina%20226%20-%202023.pdf
+        declared_format: PDF
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/modello_2023_C_1612_1_RALN%206.pdf
+        declared_format: PDF
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Costo_personale%202023.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

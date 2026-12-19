@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Villarbasse"
+landing_page: https://www.comune.villarbasse.to.it/Menu?IDDettaglio=252882
+license: null
+documented: false
+editions:
+  - period: "2002"
+    distributions:
+      - url: https://www.comune.villarbasse.to.it/portals/2002/SiscomArchivio/8/patrimonioimmobiliaresito.xls
+        declared_format: XLS
+      - url: https://www.comune.villarbasse.to.it/portals/2002/SiscomArchivio/8/patrimonioimmobiliaresito.pdf
+        declared_format: PDF
+      - url: https://www.comune.villarbasse.to.it/portals/2002/SiscomArchivio/8/Modello_elenco_ex_art48_co3_lett-c_CAM.csv
+        declared_format: CSV
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

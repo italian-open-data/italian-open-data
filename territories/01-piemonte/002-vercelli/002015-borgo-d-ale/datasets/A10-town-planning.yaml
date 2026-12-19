@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Borgo D'Ale"
+landing_page: https://comune.borgodale.vc.it/Menu?IDDettaglio=210612
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/Planimetria%20generale%20del%20territorio.pdf
+        declared_format: PDF
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/Quadro%20di%20unione%20%20Piano%20Regolatore%20Generale%20Comunale%20PRGC.pdf
+        declared_format: PDF
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/Norme%20e%20tecniche%20di%20attuazione.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

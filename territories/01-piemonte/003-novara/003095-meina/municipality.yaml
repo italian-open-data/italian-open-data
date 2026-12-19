@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-19; website from IndicePA (AgID), population from ISTAT.
+istat_code: "003095"
+name: "Meina"
+province:
+  istat_code: "003"
+  name: "Novara"
+  code: "NO"
+region:
+  istat_code: "01"
+  name: "Piemonte"
+size_class: small
+population: { value: 2340, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.meina.no.it/
+transparency_section: https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200259c
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

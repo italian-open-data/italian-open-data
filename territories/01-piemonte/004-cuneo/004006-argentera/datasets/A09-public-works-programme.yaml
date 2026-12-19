@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Argentera"
+landing_page: https://www.comune.argentera.cn.it/Menu?IDDettaglio=210584
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.argentera.cn.it/portals/1769/SiscomArchivio/8/Argentera%20piano%20triennale%20oo%20pp%202025%202027.pdf
+        declared_format: PDF
+      - url: https://www.comune.argentera.cn.it/portals/1769/SiscomArchivio/8/Argentera%20piano%20triennale%202025%202027.pdf
+        declared_format: PDF
+      - url: https://www.comune.argentera.cn.it/portals/1769/SiscomArchivio/8/Argentera%20DCC%203%20del%2005_04_23%20VarOOPP5_27.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.argentera.cn.it/portals/1769/SiscomArchivio/8/Argentera%20piano%20triennale%20oo%20pp%202024%202026.pdf
+        declared_format: PDF
+      - url: https://www.comune.argentera.cn.it/portals/1769/SiscomArchivio/8/ESECUTIVO%20-%20ARGENTERA%20-%20ASFALTI%202024.zip
+        declared_format: ZIP
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.argentera.cn.it/portals/1769/SiscomArchivio/8/oopp23.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 14 more publications whose title gives no period, e.g. 'Revisione generale Seggiovia Pied Del Beu - Progetto Fattiibilità tecnica'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

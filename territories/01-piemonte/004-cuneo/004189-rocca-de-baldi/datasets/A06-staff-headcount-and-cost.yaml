@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Rocca De Baldi"
+landing_page: https://www.comune.roccadebaldi.cn.it/Menu?IDDettaglio=111058
+license: null
+documented: false
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.roccadebaldi.cn.it/portals/1323/SiscomArchivio/8/GC-2022-00052-A2.pdf
+        declared_format: PDF
+      - url: https://www.comune.roccadebaldi.cn.it/portals/1323/SiscomArchivio/8/PIAO2022-2024_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.roccadebaldi.cn.it/portals/1323/SiscomArchivio/8/GC-2022-00081_001.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.roccadebaldi.cn.it/portals/1323/SiscomArchivio/8/CONTOANNUALE2021.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.roccadebaldi.cn.it/portals/1323/SiscomArchivio/8/CONTOANNUALE2020.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

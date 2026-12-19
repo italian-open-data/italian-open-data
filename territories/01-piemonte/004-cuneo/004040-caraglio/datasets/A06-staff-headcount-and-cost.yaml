@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Caraglio"
+landing_page: https://www.comune.caraglio.cn.it/Menu?IDDettaglio=173889
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.caraglio.cn.it/portals/1652/SiscomArchivio/8/modello_2025_C_1568_1_RALN_001.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.caraglio.cn.it/portals/1652/SiscomArchivio/8/modello_2023_C_1568_1_RALN%20definitivo%20certificato%20in%20data%207-11-25.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.caraglio.cn.it/portals/1652/SiscomArchivio/8/PROVVEDIMENTO%20INQUADRAMENTO.pdf
+        declared_format: PDF
+      - url: https://www.comune.caraglio.cn.it/portals/1652/SiscomArchivio/8/modello_2022_C_1568_1_RALN%20-%20DA%20PUBBLICARE%20SU%20SITO.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

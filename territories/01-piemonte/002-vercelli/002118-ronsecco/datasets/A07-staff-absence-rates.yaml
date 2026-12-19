@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: published
+holder: "Comune di Ronsecco"
+landing_page: https://www.comune.ronsecco.vc.it/Menu?IDDettaglio=231756
+license: null
+documented: false
+editions:
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Tassi%20presenza%20assenza%201%20trim%2025_001.doc
+        declared_format: DOC
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Tassi%20presenza%20assenza%204%20trim%2024_001.doc
+        declared_format: DOC
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Tassi%20presenza%20assenza%203%20trim%2024_001.doc
+        declared_format: DOC
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

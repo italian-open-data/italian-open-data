@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Pertengo"
+landing_page: https://www.comune.pertengo.vc.it/Menu?IDDettaglio=360778
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pertengo.vc.it/portals/2316/SiscomArchivio/8/PIAO_2026-2028pertengo.pdf
+        declared_format: PDF
+      - url: https://www.comune.pertengo.vc.it/portals/2316/SiscomArchivio/8/AllegatoA-Mappaturaanalisidelrischioemisure.pdf
+        declared_format: PDF
+      - url: https://www.comune.pertengo.vc.it/portals/2316/SiscomArchivio/8/AllegatoB-Obblighidipubblicazione.xls
+        declared_format: XLS
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pertengo.vc.it/portals/2316/SiscomArchivio/8/PIAOpertengoDEFINITIVO2025-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.pertengo.vc.it/portals/2316/SiscomArchivio/8/GC-2025-00013_002.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pertengo.vc.it/portals/2316/SiscomArchivio/8/GC36-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.pertengo.vc.it/portals/2316/SiscomArchivio/8/PIAO2024-2026.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

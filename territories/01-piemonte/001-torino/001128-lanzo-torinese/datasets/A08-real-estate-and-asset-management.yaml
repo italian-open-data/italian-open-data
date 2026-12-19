@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Lanzo Torinese"
+landing_page: https://www.comune.lanzotorinese.to.it/Menu?IDDettaglio=224213
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.lanzotorinese.to.it/portals/1840/SiscomArchivio/8/_PRCC-2024-00022-A1_001.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.lanzotorinese.to.it/portals/1840/SiscomArchivio/8/Elenco_Inventario_modello_a_-_uso_pubblico_per_natura.pdf
+        declared_format: PDF
+      - url: https://www.comune.lanzotorinese.to.it/portals/1840/SiscomArchivio/8/Elenco_Inventario_modello_b_-_patrimoniali_indisponibili.pdf
+        declared_format: PDF
+      - url: https://www.comune.lanzotorinese.to.it/portals/1840/SiscomArchivio/8/Elenco_Inventario_modello_c_-_patrimoniali_disponibili.pdf
+        declared_format: PDF
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.lanzotorinese.to.it/portals/1840/SiscomArchivio/8/PATRIMONIO_IMMOBILIARE_2015.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

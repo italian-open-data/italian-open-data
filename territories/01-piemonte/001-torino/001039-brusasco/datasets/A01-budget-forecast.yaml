@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Brusasco"
+landing_page: https://www.comune.brusasco.to.it/Menu?IDDettaglio=266478
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.brusasco.to.it/portals/2067/SiscomArchivio/8/Deliberazione%20C.C.%20-%20Approvazione%20DUP%202024_2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.brusasco.to.it/portals/2067/SiscomArchivio/8/Deliberazione%20G.C.%20approvazione%20DUP%202024_2026%20-%20Presentazione%20al%20Consiglio.pdf
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.brusasco.to.it/portals/2067/SiscomArchivio/8/Nota%20Agg%20DUP%202018_2020.zip
+        declared_format: ZIP
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Adapter note: only the 12 most recent of 20 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

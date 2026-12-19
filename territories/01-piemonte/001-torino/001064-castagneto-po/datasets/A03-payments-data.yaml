@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A03 · Payments data (Dati sui pagamenti)
+# Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
+# Field reference: CONTRIBUTING.md
+expected: A03
+status: published
+holder: "Comune di Castagneto Po"
+landing_page: https://www.comune.castagnetopo.to.it/Menu?IDDettaglio=107377
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/Pagamenti%202026%20-%203%20Trim.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/Pagamenti2026-Comune%20di%20Castagneto%20Po.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/Dati%20pagamenti%201%20trim%202026.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

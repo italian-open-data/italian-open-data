@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Gattinara"
+landing_page: https://www.comune.gattinara.vc.it/Menu?IDDettaglio=285833
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.gattinara.vc.it/portals/2139/SiscomArchivio/8/Parere%20Revisore_bilancio%20preventivo_2024-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.gattinara.vc.it/portals/2139/SiscomArchivio/8/Parere%20Revisore_DUP.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.gattinara.vc.it/portals/2139/SiscomArchivio/8/verbale_preventivo_2022.pdf
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.gattinara.vc.it/portals/2139/SiscomArchivio/8/10GATTINARA%20PARERE%20BILANCIO%20DI%20PREVISIONE%202019%202021.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

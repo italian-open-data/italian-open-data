@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Brusasco"
+landing_page: https://www.comune.brusasco.to.it/Menu?IDDettaglio=266439
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.brusasco.to.it/portals/2067/SiscomArchivio/8/29%20-%20Allegato_PIAO%202024_2026.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.brusasco.to.it/portals/2067/SiscomArchivio/8/64%20-%20Allegato_PIAO%202023_2025.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.brusasco.to.it/portals/2067/SiscomArchivio/8/Deliberazione%20di%20approvazione%20PIAO%202022_2024_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.brusasco.to.it/portals/2067/SiscomArchivio/8/PIAO%202022_2024_002.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 14 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

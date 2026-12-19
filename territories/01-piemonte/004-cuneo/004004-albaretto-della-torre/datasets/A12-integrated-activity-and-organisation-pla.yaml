@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Albaretto della Torre"
+landing_page: https://www.comune.albarettodellatorre.cn.it/Menu?IDDettaglio=263659
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.albarettodellatorre.cn.it/portals/2049/SiscomArchivio/8/Albaretto%20PIAO%2020232025.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

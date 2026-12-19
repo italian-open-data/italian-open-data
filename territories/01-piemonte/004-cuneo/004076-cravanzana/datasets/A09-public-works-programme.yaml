@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Cravanzana"
+landing_page: https://www.comune.cravanzana.cn.it/Menu?IDDettaglio=267028
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.cravanzana.cn.it/portals/2069/SiscomArchivio/8/Cravanzana%20DGC%2031%20del%2016_07_26%20OOPP27_29.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cravanzana.cn.it/portals/2069/SiscomArchivio/8/CravanzanaDGC19del22_05_23IntegrPianoOpPubbliche23_25Allegati.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.cravanzana.cn.it/portals/2069/SiscomArchivio/8/CravanzanaDGC10del17_08_2022ApprVarProg22_24OperePubbliche.PDF
+        declared_format: PDF
+      - url: https://www.comune.cravanzana.cn.it/portals/2069/SiscomArchivio/8/CravanzanaDGC10del17_08_2022VarProg22_24OperePubbliche.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 9 more publications whose title gives no period, e.g. 'Riqualificazione/messa sicurezza impianti elettrici palazzo comunale - Contr colonnine ricarica auto'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

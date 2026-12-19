@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Trino"
+landing_page: https://www.comune.trino.vc.it/Menu?IDDettaglio=216884
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.trino.vc.it/portals/1801/SiscomArchivio/8/DUP2026-2028%20NOTA%20DI%20VARIAZIONE.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.trino.vc.it/portals/1801/SiscomArchivio/8/DUP2024-2026%20definitivo.PDF
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.trino.vc.it/portals/1801/SiscomArchivio/8/DUP%202021-2023%20sett2020.pdf
+        declared_format: PDF
+      - url: https://www.comune.trino.vc.it/portals/1801/SiscomArchivio/8/DUP%202021-2023%20in%20appr%20Bil%20marzo%202021.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

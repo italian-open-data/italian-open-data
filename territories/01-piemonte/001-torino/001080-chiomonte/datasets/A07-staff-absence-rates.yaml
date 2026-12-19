@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: published
+holder: "Comune di Chiomonte"
+landing_page: https://www.comune.chiomonte.to.it/Menu?IDDettaglio=280686
+license: null
+documented: false
+editions:
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/dicembre-2022.pdf
+        declared_format: PDF
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/novembre-2022.pdf
+        declared_format: PDF
+  - period: "2022-Q3"
+    distributions:
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/settembre-2022.pdf
+        declared_format: PDF
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/agosto-2022.pdf
+        declared_format: PDF
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/luglio-2022.pdf
+        declared_format: PDF
+  - period: "2022-Q2"
+    distributions:
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/giugno-2022.pdf
+        declared_format: PDF
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/maggio-2022.pdf
+        declared_format: PDF
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/aprile-2022.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

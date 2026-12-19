@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Casanova Elvo"
+landing_page: https://www.comune.casanovaelvo.vc.it/Menu?IDDettaglio=254638
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.casanovaelvo.vc.it/portals/2010/SiscomArchivio/8/DGC_3-2024_con%20allegati_A-B-C-D-E-F-G_PIAO%202024-26.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.casanovaelvo.vc.it/portals/2010/SiscomArchivio/8/PIAO_DGC_28_2023ALLEGATI_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Adapter note: only the 12 most recent of 13 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

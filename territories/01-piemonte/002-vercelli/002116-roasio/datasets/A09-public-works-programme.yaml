@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Roasio"
+landing_page: https://www.comune.roasio.vc.it/Menu?IDDettaglio=241021
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.roasio.vc.it/portals/1950/SiscomArchivio/8/avviso%20adozione%20modifica%20al%20programma%20triennale%2025-27%20e%20annualit%202025.pdf
+        declared_format: PDF
+      - url: https://www.comune.roasio.vc.it/portals/1950/SiscomArchivio/8/SCHEDA%20A%20MODIFICA%20SCHEDE%20OOPP%202025-2027.xlsx
+        declared_format: XLSX
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.roasio.vc.it/portals/1950/SiscomArchivio/8/PROGRAMMATRIENNALEOOPP2023-2025MODIFICATO.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.roasio.vc.it/portals/1950/SiscomArchivio/8/ProgrammatriennaleLLPP23-25.pdf
+        declared_format: PDF
+      - url: https://www.comune.roasio.vc.it/portals/1950/SiscomArchivio/8/Programmabiennalefornitureeservizi23-24.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.roasio.vc.it/portals/1950/SiscomArchivio/8/Roasio_20210527_084133.pdf
+        declared_format: PDF
+      - url: https://www.comune.roasio.vc.it/portals/1950/SiscomArchivio/8/definitivoMODIFICAPROGRAMMATRIENNALEOOPP2021-2023.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.roasio.vc.it/portals/1950/SiscomArchivio/8/programma-biennale-degli-acquisti-di-forniture-e-servizi2021-2022.xlsx
+        declared_format: XLSX
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'PROGRAMMA TRIENNALE OO'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

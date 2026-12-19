@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Palazzolo Vercellese"
+landing_page: https://www.comune.palazzolovercellese.vc.it/Menu?IDDettaglio=277994
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.palazzolovercellese.vc.it/portals/2150/SiscomArchivio/8/Patrimonio%20da%20inventario%20al%2031122025%20-%20Palazzolo%20Vercellese.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.palazzolovercellese.vc.it/portals/2150/SiscomArchivio/8/RIEPILOGO%20BENI%20STATO%20PATRIMONIALE%202024.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. 5 more publications whose title gives no period, e.g. 'Patrimonio da inventario al 31122023 - Palazzolo Vercellese'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

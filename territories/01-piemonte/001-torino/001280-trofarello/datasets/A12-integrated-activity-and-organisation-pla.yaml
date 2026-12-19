@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Trofarello"
+landing_page: https://www.comune.trofarello.to.it/Menu?IDDettaglio=294870
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.trofarello.to.it/portals/2114/SiscomArchivio/8/DGC%20n%2061%20del%2026032026%20-%20Approvazione%20PIAO%2026-28.PDF
+        declared_format: PDF
+      - url: https://www.comune.trofarello.to.it/portals/2114/SiscomArchivio/8/Allegato%20A%20Piao%2026-28%20senza%20obiettivi.pdf
+        declared_format: PDF
+      - url: https://www.comune.trofarello.to.it/portals/2114/SiscomArchivio/8/231%20Allegato%20Unico%20piano%20rischi_PIAO%2026-28_Trofarello.XLS
+        declared_format: XLS
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.trofarello.to.it/portals/2114/SiscomArchivio/8/Piao%202025-27_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.trofarello.to.it/portals/2114/SiscomArchivio/8/Sottosezione%20Trasparenza%20allegata%20al%20PIAO%202025-27_003.pdf
+        declared_format: PDF
+      - url: https://www.comune.trofarello.to.it/portals/2114/SiscomArchivio/8/Piao%202025-27.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.trofarello.to.it/portals/2114/SiscomArchivio/8/PIAO_2024-2026%20OPEN%20PER%20PUBBLICAZIONE_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.trofarello.to.it/portals/2114/SiscomArchivio/8/DGC%20approvazione%20PIAO%202024-2026_002.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 14 more publications whose title gives no period, e.g. 'All. 2 disciplina per la prevenz.corruzione e trasp_PIAO 23-25_Trofarello_con data_003'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Ronsecco"
+landing_page: https://www.comune.ronsecco.vc.it/Menu?IDDettaglio=231786
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Nota%20di%20aggiornamento%20DUP_2026_2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/CC-2025-00034-A1.zip
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Allegato1_Bilancio.XLS
+        declared_format: XLS
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Allegato4_Bilancio.XLS
+        declared_format: XLS
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Allegati%20A-I%20Bilancio%202024-2026.zip
+        declared_format: ZIP
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Allegato1_Bilancio%201.XLS
+        declared_format: XLS
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Allegato4_Bilancio%201.XLS
+        declared_format: XLS
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

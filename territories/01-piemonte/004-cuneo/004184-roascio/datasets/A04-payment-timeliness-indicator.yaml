@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Roascio"
+landing_page: https://www.comune.roascio.cn.it/Menu?IDDettaglio=292839
+license: null
+documented: false
+editions:
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.roascio.cn.it/portals/2172/SiscomArchivio/8/INDICATORE%20TEMPESTIVITA%20PAGAMENTI%204%20TRIMESTRE%202024.pdf
+        declared_format: PDF
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.roascio.cn.it/portals/2172/SiscomArchivio/8/3%20TRIM%202024%20TEMPESTIVITA%20PAGAMENTI.pdf
+        declared_format: PDF
+  - period: "2024-Q2"
+    distributions:
+      - url: https://www.comune.roascio.cn.it/portals/2172/SiscomArchivio/8/2%20TRIM%202024%20TEMPESTIVITA%20PAGAMENTI.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

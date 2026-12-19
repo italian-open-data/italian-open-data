@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Bibiana"
+landing_page: https://www.comune.bibiana.to.it/Menu?IDDettaglio=166993
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bibiana.to.it/portals/1604/SiscomArchivio/8/Bilancio_2025-2027_documenti_principali.zip
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bibiana.to.it/portals/1604/SiscomArchivio/8/bilancio%20e%20allegati%202024-2026_001.zip
+        declared_format: ZIP
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.bibiana.to.it/portals/1604/SiscomArchivio/8/bilancio2021ENTRATA.pdf
+        declared_format: PDF
+      - url: https://www.comune.bibiana.to.it/portals/1604/SiscomArchivio/8/bilancio2021SPESA.pdf
+        declared_format: PDF
+      - url: https://www.comune.bibiana.to.it/portals/1604/SiscomArchivio/8/bilancio2021-2023allegati.zip
+        declared_format: ZIP
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

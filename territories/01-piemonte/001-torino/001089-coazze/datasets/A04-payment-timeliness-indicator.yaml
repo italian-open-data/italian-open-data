@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Coazze"
+landing_page: https://www.comune.coazze.to.it/Menu?IDDettaglio=234563
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.coazze.to.it/portals/1904/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim1_003.xls
+        declared_format: XLS
+      - url: https://www.comune.coazze.to.it/portals/1904/SiscomArchivio/8/Indicatore1trimestre2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.coazze.to.it/portals/1904/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim2_002.xls
+        declared_format: XLS
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.coazze.to.it/portals/1904/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim1_002.xls
+        declared_format: XLS
+      - url: https://www.comune.coazze.to.it/portals/1904/SiscomArchivio/8/Indicatore1trimestre2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.coazze.to.it/portals/1904/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim2_001.xls
+        declared_format: XLS
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.coazze.to.it/portals/1904/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim1_001.xls
+        declared_format: XLS
+      - url: https://www.comune.coazze.to.it/portals/1904/SiscomArchivio/8/Indicatore1trimestre2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.coazze.to.it/portals/1904/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim2.xls
+        declared_format: XLS
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Bernezzo"
+landing_page: https://www.comune.bernezzo.cn.it/Menu?IDDettaglio=106977
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.bernezzo.cn.it/portals/1258/SiscomArchivio/8/FS004791500472026001_TRIENNALE%20FORNITURE%20E%20SERVIZI%202026-2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.bernezzo.cn.it/portals/1258/SiscomArchivio/8/LP004791500472026001_TRIENNALE%20LAVORI%20PUBBLICI%202026-2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bernezzo.cn.it/portals/1258/SiscomArchivio/8/FS004791500472025001_TRIENNALE%20SERVIZI%20FORNITURE%202025_27.pdf
+        declared_format: PDF
+      - url: https://www.comune.bernezzo.cn.it/portals/1258/SiscomArchivio/8/LP004791500472025001_TRIENNALE%20LAVORI%202025_27.pdf
+        declared_format: PDF
+      - url: https://www.comune.bernezzo.cn.it/portals/1258/SiscomArchivio/8/CC-2025-00034%20Approvazione%20DUP%202026_2028.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bernezzo.cn.it/portals/1258/SiscomArchivio/8/TRIENNALE%20LAVORI%202024-26%20AGOSTO%202023%20LP004791500472024001.pdf
+        declared_format: PDF
+      - url: https://www.comune.bernezzo.cn.it/portals/1258/SiscomArchivio/8/TRIENNALE%20LAVORI%202024-26%20OTTOBRE%202023%20LP004791500472024002.pdf
+        declared_format: PDF
+      - url: https://www.comune.bernezzo.cn.it/portals/1258/SiscomArchivio/8/CC-2024-00048%20Approvazione%20DUP%202025_2027.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

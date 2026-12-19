@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di La Cassa"
+landing_page: https://www.comune.la-cassa.to.it/Menu?IDDettaglio=225961
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.la-cassa.to.it/portals/1856/SiscomArchivio/8/PIAO%202026-2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.la-cassa.to.it/portals/1856/SiscomArchivio/8/All%20A-Pesatura%20degli%20obiettivi%20di%20Performance%202026.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.la-cassa.to.it/portals/1856/SiscomArchivio/8/SEZIONE%203%20%20ORGANIZZAZIONE%20E%20CAPITALE%20UMANO%20-%20PERSONALE_001.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.la-cassa.to.it/portals/1856/SiscomArchivio/8/Allegato%206%20Fabbisgono%20personale%20e%20formazione%20LA%20CASSA%2024-26_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 19 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

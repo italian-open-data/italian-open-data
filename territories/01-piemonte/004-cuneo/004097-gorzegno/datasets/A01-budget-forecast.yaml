@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Gorzegno"
+landing_page: https://www.comune.gorzegno.cn.it/Menu?IDDettaglio=253445
+license: null
+documented: false
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.gorzegno.cn.it/portals/2004/SiscomArchivio/8/2022-000028-27.PDF
+        declared_format: PDF
+      - url: https://www.comune.gorzegno.cn.it/portals/2004/SiscomArchivio/8/2022-000028-11.pdf
+        declared_format: PDF
+      - url: https://www.comune.gorzegno.cn.it/portals/2004/SiscomArchivio/8/2022-000028-33.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.gorzegno.cn.it/portals/2004/SiscomArchivio/8/entrate2021.pdf
+        declared_format: PDF
+      - url: https://www.comune.gorzegno.cn.it/portals/2004/SiscomArchivio/8/quadrogeneraleriassuntivo2021.pdf
+        declared_format: PDF
+      - url: https://www.comune.gorzegno.cn.it/portals/2004/SiscomArchivio/8/spese2021.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

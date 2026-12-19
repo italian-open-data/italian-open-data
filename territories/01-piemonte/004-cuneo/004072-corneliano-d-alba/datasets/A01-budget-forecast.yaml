@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Corneliano d'Alba"
+landing_page: https://www.comunecornelianodalba.it/Menu?IDDettaglio=357478
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comunecornelianodalba.it/portals/2307/SiscomArchivio/8/CornelianoDCC47del18_12_25BilPrev26_28Nota.pdf
+        declared_format: PDF
+      - url: https://www.comunecornelianodalba.it/portals/2307/SiscomArchivio/8/CornelianoDCC47del18_12_25BilPrev26_28Equilibri.pdf
+        declared_format: PDF
+      - url: https://www.comunecornelianodalba.it/portals/2307/SiscomArchivio/8/CornelianoDCC47del18_12_25BilPrev26_28Quadro.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comunecornelianodalba.it/portals/2307/SiscomArchivio/8/CornelianoDGC88del13_11_24ApprBilPrev25_27.PDF
+        declared_format: PDF
+      - url: https://www.comunecornelianodalba.it/portals/2307/SiscomArchivio/8/CornelianoDCC60del18_12_2024ApprBilPrev25_27.pdf
+        declared_format: PDF
+      - url: https://www.comunecornelianodalba.it/portals/2307/SiscomArchivio/8/CornelianoDCC60del18_12_2024BilPrev25_27Nota.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comunecornelianodalba.it/portals/2307/SiscomArchivio/8/previsionale2024.zip
+        declared_format: ZIP
+      - url: https://www.comunecornelianodalba.it/portals/2307/SiscomArchivio/8/2024-000012-1.PDF
+        declared_format: PDF
+      - url: https://www.comunecornelianodalba.it/portals/2307/SiscomArchivio/8/CornelianoDGC86del15_11_23ApprBilPrev24_26.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

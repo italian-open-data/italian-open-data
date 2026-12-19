@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A03 · Payments data (Dati sui pagamenti)
+# Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
+# Field reference: CONTRIBUTING.md
+expected: A03
+status: published
+holder: "Comune di Cumiana"
+landing_page: https://www.comune.cumiana.to.it/Menu?IDDettaglio=263125
+license: null
+documented: false
+editions:
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.cumiana.to.it/portals/2047/SiscomArchivio/8/Pagamenti2025-terzo%20trimestre.CSV
+        declared_format: CSV
+      - url: https://www.comune.cumiana.to.it/portals/2047/SiscomArchivio/8/Pagamenti2025-gennaio_settembre_2025.CSV
+        declared_format: CSV
+      - url: https://www.comune.cumiana.to.it/portals/2047/SiscomArchivio/8/Pagamenti2025-terzo%20trimestre%20dm%2025%2009%202024.CSV
+        declared_format: CSV
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.cumiana.to.it/portals/2047/SiscomArchivio/8/PagamentiSECONDO%20TRIM%202025-Comune%20di%20Cumiana%20DELIBERA%20ANAC%20495%202024.CSV
+        declared_format: CSV
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.cumiana.to.it/portals/2047/SiscomArchivio/8/PAGAMENTI.csv
+        declared_format: CSV
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

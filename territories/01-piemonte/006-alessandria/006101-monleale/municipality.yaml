@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-19; website from IndicePA (AgID), population from ISTAT.
+istat_code: "006101"
+name: "Monleale"
+province:
+  istat_code: "006"
+  name: "Alessandria"
+  code: "AL"
+region:
+  istat_code: "01"
+  name: "Piemonte"
+size_class: small
+population: { value: 552, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.monleale.al.it/
+transparency_section: http://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_piemonte/_monleale/
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

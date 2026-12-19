@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A03 · Payments data (Dati sui pagamenti)
+# Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
+# Field reference: CONTRIBUTING.md
+expected: A03
+status: published
+holder: "Comune di Cervere"
+landing_page: https://www.comune.cervere.cn.it/Menu?IDDettaglio=265540
+license: null
+documented: false
+editions:
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.cervere.cn.it/portals/2062/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim4.xls
+        declared_format: XLS
+      - url: https://www.comune.cervere.cn.it/portals/2062/SiscomArchivio/8/Pagamenti2023-ComunediCervere_001.CSV
+        declared_format: CSV
+  - period: "2023-Q3"
+    distributions:
+      - url: https://www.comune.cervere.cn.it/portals/2062/SiscomArchivio/8/Pagamenti2023-ComunediCervere.CSV
+        declared_format: CSV
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 1 more publications whose title gives no period, e.g. 'art.4-bis-latest.csv'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

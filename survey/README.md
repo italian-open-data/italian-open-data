@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-19 02:58 UTC · 2928 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-19 08:26 UTC · 4236 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,61 +10,757 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 1435 | 49 % |
-| Unknown platform: to study | 276 | 9 % |
-| No 'Amministrazione trasparente' link found | 112 | 4 % |
-| robots.txt forbids automated access | 681 | 23 % |
-| Website unreachable | 424 | 14 % |
+| Known transparency platform | 2047 | 48 % |
+| Unknown platform: to study | 781 | 18 % |
+| No 'Amministrazione trasparente' link found | 116 | 3 % |
+| robots.txt forbids automated access | 760 | 18 % |
+| Website unreachable | 532 | 13 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| Halley Informatica (`halley`) | 999 | planned |
-| *not recognised* | 920 | – |
-| Maggioli JCityGov (`maggioli-jcitygov`) | 193 | available |
-| APKAPPA Hypersic (`apkappa-hypersic`) | 181 | available |
-| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 158 | none |
+| *not recognised* | 1542 | – |
+| Halley Informatica (`halley`) | 1134 | planned |
+| Siscom (`siscom`) | 528 | available |
+| Maggioli JCityGov (`maggioli-jcitygov`) | 221 | available |
+| APKAPPA Hypersic (`apkappa-hypersic`) | 195 | available |
+| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 167 | none |
 | Asmenet (ASMEL consortium), AV2 Framework (`asmenet-av2`) | 95 | available |
-| Siscom (`siscom`) | 64 | available |
-| Tinn Vision TraspAmm (`tinnvision-traspamm`) | 59 | none |
-| ComuneWeb (comuneweb.it) (`comuneweb`) | 56 | none |
+| Tinn Vision TraspAmm (`tinnvision-traspamm`) | 60 | none |
+| ComuneWeb (comuneweb.it) (`comuneweb`) | 57 | none |
+| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 46 | none |
 | Parsec 3.26 (`parsec326`) | 42 | available |
-| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 34 | none |
 | DG eGov PA (`dg-egov`) | 20 | none |
-| WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 19 | available |
+| WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 20 | available |
 | OpenCity Italia (OpenContent) (`opencity`) | 17 | none |
-| PA33 / Enti33 (`pa33`) | 14 | none |
-| Italsoft Nuvola PA (`italsoft-nuvolapa`) | 12 | none |
-| ISWEB (PAT, Portale Amministrazione Trasparente) (`isweb`) | 10 | none |
+| PA33 / Enti33 (`pa33`) | 15 | none |
+| ISWEB (PAT, Portale Amministrazione Trasparente) (`isweb`) | 13 | none |
+| Italsoft Nuvola PA (`italsoft-nuvolapa`) | 13 | none |
+| eTrasparenza (`etrasparenza`) | 10 | none |
+| Traspare (`traspare`) | 10 | available |
 | OnlinePA (`onlinepa`) | 8 | none |
 | ConTrasparenza (`contrasparenza`) | 7 | none |
-| eTrasparenza (`etrasparenza`) | 7 | none |
+| Maggioli (Sipal, older portal) (`maggioli-sipal`) | 6 | planned |
 | WordPress with the "Amministrazione Trasparente" plugin (WPGov) (`wordpress-wpgov-trasparenza`) | 5 | none |
 | Intradata (`intradata`) | 4 | none |
-| Maggioli (Sipal, older portal) (`maggioli-sipal`) | 2 | planned |
 | Akropolis (`akropolis`) | 1 | none |
-| Traspare (`traspare`) | 1 | available |
 
 ## Institutional websites: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 1262 | – |
-| Halley Informatica (hosted website) (`halley`) | 511 | planned |
-| Municipium (Maggioli) (`municipium`) | 382 | planned |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 381 | planned |
-| WordPress (other theme) (`wordpress`) | 222 | none |
-| OpenCity Italia (OpenContent) (`opencity`) | 100 | none |
-| Joomla (`joomla`) | 30 | none |
-| Drupal (`drupal`) | 28 | none |
-| Siscom (`siscom`) | 9 | planned |
+| *not recognised* | 2205 | – |
+| Halley Informatica (hosted website) (`halley`) | 577 | planned |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 501 | planned |
+| Municipium (Maggioli) (`municipium`) | 466 | planned |
+| WordPress (other theme) (`wordpress`) | 261 | none |
+| OpenCity Italia (OpenContent) (`opencity`) | 107 | none |
+| Siscom (`siscom`) | 42 | planned |
+| Drupal (`drupal`) | 41 | none |
+| Joomla (`joomla`) | 33 | none |
 | Parsec 3.26 (WordPress, AGID theme) (`parsec326`) | 3 | planned |
 
 ## To study (unknown platform or problems)
 
 | ISTAT | Municipality | Result | Transparency page | Hint | Problem |
 |---|---|---|---|---|---|
+| 001001 | Aglie' | unknown platform | [www.comune.aglie.to.it](https://www.comune.aglie.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001002 | Airasca | unknown platform | [www.comune.airasca.to.it](https://www.comune.airasca.to.it/servizi/amministrazione-trasparente) | www.comune.airasca.to.it | – |
+| 001003 | Ala di Stura | no transparency link | – | server: aruba-proxy | no link to 'Amministrazione trasparente' on the home page |
+| 001004 | Albiano d'Ivrea | unknown platform | [www.comune.albianodivrea.to.it](https://www.comune.albianodivrea.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001006 | Almese | unknown platform | [comune.almese.to.it](https://comune.almese.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001007 | Alpette | unknown platform | [www.comune.alpette.to.it](https://www.comune.alpette.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001008 | Alpignano | robots blocked | [alpignano.halleyegov.it](https://alpignano.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 001009 | Andezeno | unknown platform | [www.comune.andezeno.to.it](https://www.comune.andezeno.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001012 | Arignano | unknown platform | [comune.arignano.to.it](https://comune.arignano.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001014 | Azeglio | unknown platform | [www.comune.azeglio.to.it](https://www.comune.azeglio.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001015 | Bairo | unknown platform | [comune.bairo.to.it](https://comune.bairo.to.it/amministrazione-trasparente) | comune.bairo.to.it | – |
+| 001017 | Baldissero Canavese | unknown platform | [www.comune.baldisserocanavese.to.it](https://www.comune.baldisserocanavese.to.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001018 | Baldissero Torinese | unknown platform | [comune.baldisserotorinese.to.it](https://comune.baldisserotorinese.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001021 | Barbania | unknown platform | [www.comune.barbania.to.it](https://www.comune.barbania.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001022 | Bardonecchia | unknown platform | [comune.bardonecchia.to.it](https://comune.bardonecchia.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001023 | Barone Canavese | unknown platform | [www.comune.barone.to.it](https://www.comune.barone.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001027 | Bollengo | unknown platform | [www.comune.bollengo.to.it](https://www.comune.bollengo.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001029 | Borgiallo | unknown platform | [www.comune.borgiallo.to.it](https://www.comune.borgiallo.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001030 | Borgofranco D'Ivrea | unknown platform | [www.comune.borgofranco.to.it](https://www.comune.borgofranco.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001031 | Borgomasino | unknown platform | [www.comune.borgomasino.to.it](https://www.comune.borgomasino.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001032 | Borgone Susa | unknown platform | [www.comune.borgonesusa.to.it](https://www.comune.borgonesusa.to.it/amministrazione-trasparente/) | Divi Child Theme v.1.0.0 | – |
+| 001033 | Bosconero | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 001035 | Bricherasio | unknown platform | [www.comune.bricherasio.to.it](https://www.comune.bricherasio.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001036 | Brosso | unknown platform | [www.comune.brosso.to.it](https://www.comune.brosso.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001038 | Bruino | unknown platform | [comune.bruino.to.it](https://comune.bruino.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001041 | Buriasco | unknown platform | [comune.buriasco.to.it](https://comune.buriasco.to.it/servizi/amministrazione-trasparente) | comune.buriasco.to.it | – |
+| 001042 | Burolo | unknown platform | [www.comune.burolo.to.it](https://www.comune.burolo.to.it/pagina/trasparenza) | Bolt | – |
+| 001043 | Busano | unknown platform | [www.comune.busano.to.it](https://www.comune.busano.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001044 | Bussoleno | unknown platform | [www.comune.bussoleno.to.it](https://www.comune.bussoleno.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001045 | Buttigliera Alta | unknown platform | [www.comune.buttiglieraalta.to.it](https://www.comune.buttiglieraalta.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001046 | Cafasse | unknown platform | [comune.cafasse.to.it](https://comune.cafasse.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001047 | Caluso | unknown platform | [comune.caluso.to.it](https://comune.caluso.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001048 | Cambiano | unknown platform | [comune.cambiano.to.it](https://comune.cambiano.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001049 | Campiglione Fenile | unknown platform | [comune.campiglionefenile.to.it](https://comune.campiglionefenile.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001050 | Candia Canavese | unknown platform | [www.comune.candia.to.it](https://www.comune.candia.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001052 | Canischio | unknown platform | [www.comune.canischio.to.it](https://www.comune.canischio.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001053 | Cantalupa | unknown platform | [www.comune.cantalupa.to.it](https://www.comune.cantalupa.to.it/servizi/amministrazione-trasparente) | www.comune.cantalupa.to.it | – |
+| 001054 | Cantoira | unknown platform | [www.comune.cantoira.to.it](https://www.comune.cantoira.to.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001055 | Caprie | unknown platform | [www.comune.caprie.to.it](https://www.comune.caprie.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001056 | Caravino | unknown platform | [comune.caravino.to.it](https://comune.caravino.to.it/amministrazione-trasparente) | comune.caravino.to.it | – |
+| 001057 | Carema | unknown platform | [www.comune.carema.to.it](https://www.comune.carema.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001060 | Casalborgone | unknown platform | [www.comune.casalborgone.to.it](https://www.comune.casalborgone.to.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001061 | Cascinette di Ivrea | unknown platform | [www.comune.cascinette.to.it](https://www.comune.cascinette.to.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001062 | Caselette | unknown platform | [www.comune.caselette.to.it](https://www.comune.caselette.to.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001066 | Castellamonte | unknown platform | [www.comune.castellamonte.to.it](https://www.comune.castellamonte.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001067 | Castelnuovo Nigra | unknown platform | [comune.castelnuovonigra.to.it](https://comune.castelnuovonigra.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001069 | Cavagnolo | unknown platform | [comune.cavagnolo.to.it](https://comune.cavagnolo.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001071 | Cercenasco | unknown platform | [www.comune.cercenasco.to.it](https://www.comune.cercenasco.to.it/servizi/amministrazione-trasparente) | www.comune.cercenasco.to.it | – |
+| 001073 | Ceresole Reale | unknown platform | [www.comune.ceresolereale.to.it](https://www.comune.ceresolereale.to.it/it-it/amministrazione/amministrazione-trasparente) | www.comune.ceresolereale.to.it | transparency page: HTTP 404 |
+| 001077 | Chiaverano | unknown platform | [comune.chiaverano.to.it](https://comune.chiaverano.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001079 | Chiesanuova | unknown platform | [www.comune.chiesanuova.to.it](https://www.comune.chiesanuova.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001081 | Chiusa di San Michele | unknown platform | [www.comune.chiusadisanmichele.to.it](https://www.comune.chiusadisanmichele.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001083 | Ciconio | unknown platform | [www.comune.ciconio.to.it](https://www.comune.ciconio.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001084 | Cintano | unknown platform | [www.comune.cintano.to.it](https://www.comune.cintano.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001088 | Coassolo Torinese | unknown platform | [www.comune.coassolo.to.it](https://www.comune.coassolo.to.it/Dettaglioargomenti?IDCategoria=5483) | www.comune.coassolo.to.it | – |
+| 001090 | Collegno | website unreachable | – | server: CloudFront | website: HTTP 403 |
+| 001091 | Colleretto Castelnuovo | unknown platform | [www.comune.collerettocastelnuovo.to.it](https://www.comune.collerettocastelnuovo.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001092 | Colleretto Giacosa | unknown platform | [www.comune.collerettogiacosa.to.it](https://www.comune.collerettogiacosa.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001093 | Condove | unknown platform | [www.comune.condove.to.it](https://www.comune.condove.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001094 | Corio | unknown platform | [comune.corio.to.it](https://comune.corio.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001095 | Cossano Canavese | unknown platform | [www.comune.cossano.to.it](https://www.comune.cossano.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001096 | Cuceglio | unknown platform | [www.comune.cuceglio.to.it](https://www.comune.cuceglio.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001098 | Cuorgne' | unknown platform | [www.comune.cuorgne.to.it](https://www.comune.cuorgne.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001100 | Exilles | unknown platform | [comune.exilles.to.it](https://comune.exilles.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001102 | Feletto | unknown platform | [www.comune.feletto.to.it](https://www.comune.feletto.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001103 | Fenestrelle | unknown platform | [www.comune.fenestrelle.to.it](https://www.comune.fenestrelle.to.it/servizi/amministrazione-trasparente) | www.comune.fenestrelle.to.it | – |
+| 001104 | Fiano | unknown platform | [www.comune.fiano.to.it](https://www.comune.fiano.to.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001105 | Fiorano Canavese | unknown platform | [www.comune.fioranocanavese.to.it](https://www.comune.fioranocanavese.to.it/pagina/trasparenza) | Bolt | – |
+| 001106 | Foglizzo | unknown platform | [www.comune.foglizzo.to.it](https://www.comune.foglizzo.to.it/pagina/trasparenza) | Bolt | – |
+| 001107 | Forno Canavese | unknown platform | [www.comune.fornocanavese.to.it](https://www.comune.fornocanavese.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001108 | Frassinetto | unknown platform | [www.comune.frassinetto.to.it](https://www.comune.frassinetto.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001109 | Front Canavese | unknown platform | [www.comune.front.to.it](https://www.comune.front.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001110 | Frossasco | unknown platform | [amministrazionetrasparente.comune.frossasco.to.it](https://amministrazionetrasparente.comune.frossasco.to.it/) | amministrazionetrasparente.comune.frossasco.to.it | transparency page: HTTP 302 |
+| 001111 | Garzigliana | unknown platform | [www.comune.garzigliana.to.it](https://www.comune.garzigliana.to.it/servizi/amministrazione-trasparente) | www.comune.garzigliana.to.it | – |
+| 001113 | Germagnano | unknown platform | [www.comune.germagnano.to.it](https://www.comune.germagnano.to.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001114 | Giaglione | unknown platform | [www.comune.giaglione.to.it](https://www.comune.giaglione.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001115 | Giaveno | unknown platform | [www.comune.giaveno.to.it](https://www.comune.giaveno.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001116 | Givoletto | unknown platform | [www.comune.givoletto.to.it](https://www.comune.givoletto.to.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001117 | Gravere | unknown platform | [www.comune.gravere.to.it](https://www.comune.gravere.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001118 | Groscavallo | unknown platform | [siti2.siscom.eu](https://siti2.siscom.eu/cmspnrr/Menu?IDDettaglio=217127) | siti2.siscom.eu | transparency page: HTTP 302 |
+| 001119 | Grosso | unknown platform | [www.comune.grosso.to.it](https://www.comune.grosso.to.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001121 | Ingria | unknown platform | [www.comune.ingria.to.it](https://www.comune.ingria.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001123 | Isolabella | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 001124 | Issiglio | unknown platform | [www.comune.issiglio.to.it](https://www.comune.issiglio.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001125 | Ivrea | website unreachable | – | server: CloudFront | website: HTTP 403 |
+| 001127 | La Loggia | unknown platform | [www.comune.laloggia.to.it](https://www.comune.laloggia.to.it/servizi/amministrazione-trasparente) | www.comune.laloggia.to.it | – |
+| 001130 | Leini' | unknown platform | [trasparenza.comune.leini.to.it](https://trasparenza.comune.leini.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001132 | Lessolo | unknown platform | [www.comune.lessolo.to.it](https://www.comune.lessolo.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001133 | Levone | unknown platform | [www.comune.levone.to.it](https://www.comune.levone.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001134 | Locana | unknown platform | [www.comune.locana.to.it](https://www.comune.locana.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001135 | Lombardore | unknown platform | [comune.lombardore.to.it](https://comune.lombardore.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001137 | Loranze' | website unreachable | – | – | website: the address does not exist (DNS) |
+| 001139 | Luserna San Giovanni | unknown platform | [www.comune.luserna.to.it](https://www.comune.luserna.to.it/servizi/amministrazione-trasparente) | www.comune.luserna.to.it | – |
+| 001140 | Lusernetta | unknown platform | [www.comune.lusernetta.to.it](https://www.comune.lusernetta.to.it/servizi/amministrazione-trasparente) | www.comune.lusernetta.to.it | – |
+| 001141 | Lusiglie' | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 001142 | Macello | website unreachable | – | – | website: no answer within 25 s |
+| 001143 | Maglione | unknown platform | [www.comune.maglione.to.it](https://www.comune.maglione.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001145 | Massello | unknown platform | [www.comune.massello.to.it](https://www.comune.massello.to.it/servizi/amministrazione-trasparente) | www.comune.massello.to.it | – |
+| 001146 | Mathi | unknown platform | [comune.mathi.to.it](https://comune.mathi.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001148 | Mazze' | unknown platform | [comune.mazze.to.it](https://comune.mazze.to.it/amministrazione-trasparente) | comune.mazze.to.it | – |
+| 001150 | Mercenasco | unknown platform | [www.comune.mercenasco.to.it](https://www.comune.mercenasco.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001153 | Mombello di Torino | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 001154 | Mompantero | unknown platform | [www.comune.mompantero.to.it](https://www.comune.mompantero.to.it/uffici-e-procedimenti/trasparenza-valutazione-merito/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001157 | Moncenisio | unknown platform | [comune.moncenisio.to.it](https://comune.moncenisio.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001158 | Montaldo Torinese | unknown platform | [www.comune.montaldotorinese.to.it](https://www.comune.montaldotorinese.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001161 | Montanaro | unknown platform | [www.comune.montanaro.to.it](https://www.comune.montanaro.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001162 | Monteu da Po | unknown platform | [www.comune.monteudapo.to.it](https://www.comune.monteudapo.to.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001163 | Moriondo Torinese | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 001164 | Nichelino | unknown platform | [comune.nichelino.to.it](https://comune.nichelino.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001165 | Noasca | unknown platform | [www.comune.noasca.to.it](https://www.comune.noasca.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001166 | Nole | unknown platform | [www.comune.nole.to.it](https://www.comune.nole.to.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001167 | Nomaglio | unknown platform | [www.comune.nomaglio.to.it](https://www.comune.nomaglio.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001169 | Novalesa | unknown platform | [www.comune.novalesa.to.it](https://www.comune.novalesa.to.it/Amministrazione-Trasparente) | www.comune.novalesa.to.it | – |
+| 001170 | Oglianico | unknown platform | [www.comune.oglianico.to.it](https://www.comune.oglianico.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001173 | Osasco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 001176 | Ozegna | unknown platform | [comune.ozegna.to.it](https://comune.ozegna.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001177 | Palazzo Canavese | unknown platform | [www.comune.palazzocanavese.to.it](https://www.comune.palazzocanavese.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001179 | Parella | unknown platform | [www.comune.parella.to.it](https://www.comune.parella.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001180 | Pavarolo | unknown platform | [www.comune.pavarolo.to.it](https://www.comune.pavarolo.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001185 | Perosa Canavese | unknown platform | [www.comune.perosa-canavese.to.it](https://www.comune.perosa-canavese.to.it/pagina/trasparenza) | Bolt | – |
+| 001186 | Perrero | unknown platform | [www.comune.perrero.to.it](https://www.comune.perrero.to.it/servizi/amministrazione-trasparente) | www.comune.perrero.to.it | – |
+| 001187 | Pertusio | unknown platform | [www.comune.pertusio.to.it](https://www.comune.pertusio.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001190 | Pinasca | unknown platform | [comune.pinasca.to.it](https://comune.pinasca.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001192 | Pino Torinese | robots blocked | [pinotorinese.halleyegov.it](https://pinotorinese.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 001195 | Piscina | unknown platform | [www.comune.piscina.to.it](https://www.comune.piscina.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001196 | Piverone | unknown platform | [www.comune.piverone.to.it](https://www.comune.piverone.to.it/amministrazione-trasparente) | www.comune.piverone.to.it | – |
+| 001197 | Poirino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 001198 | Pomaretto | unknown platform | [www.comune.pomaretto.to.it](https://www.comune.pomaretto.to.it/servizi/amministrazione-trasparente) | www.comune.pomaretto.to.it | – |
+| 001199 | Pont Canavese | unknown platform | [www.comune.pontcanavese.to.it](https://www.comune.pontcanavese.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001200 | Porte | unknown platform | [www.comune.porte.to.it](https://www.comune.porte.to.it/servizi/amministrazione-trasparente) | www.comune.porte.to.it | – |
+| 001202 | Prali | unknown platform | [www.comune.prali.to.it](https://www.comune.prali.to.it/servizi/amministrazione-trasparente) | www.comune.prali.to.it | – |
+| 001203 | Pralormo | unknown platform | [www.comune.pralormo.to.it](https://www.comune.pralormo.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001204 | Pramollo | unknown platform | [www.comune.pramollo.to.it](https://www.comune.pramollo.to.it/servizi/amministrazione-trasparente) | www.comune.pramollo.to.it | – |
+| 001206 | Prascorsano | unknown platform | [www.comune.prascorsano.to.it](https://www.comune.prascorsano.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001207 | Pratiglione | unknown platform | [www.comune.pratiglione.to.it](https://www.comune.pratiglione.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001208 | Quagliuzzo | unknown platform | [www.comune.quagliuzzo.to.it](https://www.comune.quagliuzzo.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001209 | Quassolo | unknown platform | [www.comune.quassolo.to.it](https://www.comune.quassolo.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001210 | Quincinetto | unknown platform | [www.comune.quincinetto.to.it](https://www.comune.quincinetto.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001211 | Reano | unknown platform | [www.comune.reano.to.it](https://www.comune.reano.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001212 | Ribordone | unknown platform | [www.comune.ribordone.to.it](https://www.comune.ribordone.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001215 | Riva presso Chieri | unknown platform | [trasparenza.gismaster.it](https://trasparenza.gismaster.it/riva-presso-chieri) | trasparenza.gismaster.it | – |
+| 001216 | Rivara | unknown platform | [www.comune.rivara.to.it](https://www.comune.rivara.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001217 | Rivarolo Canavese | unknown platform | [www.rivarolocanavese.it](https://www.rivarolocanavese.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001218 | Rivarossa | unknown platform | [www.comune.rivarossa.to.it](https://www.comune.rivarossa.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001219 | Rivoli | unknown platform | [secure.comune.rivoli.to.it](https://secure.comune.rivoli.to.it/L190/) | secure.comune.rivoli.to.it | – |
+| 001221 | Rocca Canavese | unknown platform | [www.comune.roccacanavese.to.it](https://www.comune.roccacanavese.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001223 | Romano Canavese | unknown platform | [comune.romanocanavese.to.it](https://comune.romanocanavese.to.it/amministrazione-trasparente) | comune.romanocanavese.to.it | – |
+| 001224 | Ronco Canavese | unknown platform | [www.comune.roncocanavese.to.it](https://www.comune.roncocanavese.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001225 | Rondissone | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 001228 | Rosta | unknown platform | [www.comune.rosta.to.it](https://www.comune.rosta.to.it/uffici-e-procedimenti/trasparenza-valutazione-merito/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001230 | Rueglio | unknown platform | [www.comune.rueglio.to.it](https://www.comune.rueglio.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001231 | Salassa | unknown platform | [www.comune.salassa.to.it](https://www.comune.salassa.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001232 | Salbertrand | unknown platform | [comune.salbertrand.to.it](https://comune.salbertrand.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001233 | Salerano Canavese | unknown platform | [www.comune.saleranocanavese.to.it](https://www.comune.saleranocanavese.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001234 | Salza di Pinerolo | unknown platform | [www.comune.salzadipinerolo.to.it](https://www.comune.salzadipinerolo.to.it/servizi/amministrazione-trasparente) | www.comune.salzadipinerolo.to.it | – |
+| 001236 | San Benigno Canavese | unknown platform | [comune.sanbenignocanavese.to.it](https://comune.sanbenignocanavese.to.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 001237 | San Carlo Canavese | unknown platform | [comune.sancarlocanavese.to.it](https://comune.sancarlocanavese.to.it/amministrazione-trasparente) | comune.sancarlocanavese.to.it | – |
+| 001238 | San Colombano Belmonte | unknown platform | [www.comune.sancolombanobelmonte.to.it](https://www.comune.sancolombanobelmonte.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001240 | San Francesco al Campo | unknown platform | [www.comune.sanfrancescoalcampo.to.it](https://www.comune.sanfrancescoalcampo.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001241 | Sangano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 001244 | San Giorgio Canavese | unknown platform | [webapp.italiae.affariregionali.it](https://webapp.italiae.affariregionali.it/02143040018/dashboard) | webapp.italiae.affariregionali.it | transparency page: no answer within 25 s |
+| 001246 | San Giusto Canavese | unknown platform | [comune.sangiustocanavese.to.it](https://comune.sangiustocanavese.to.it/amministrazione-trasparente) | comune.sangiustocanavese.to.it | – |
+| 001247 | San Martino Canavese | unknown platform | [comune.sanmartinocanavese.to.it](https://comune.sanmartinocanavese.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001248 | San Maurizio Canavese | unknown platform | [www.comune.sanmauriziocanavese.to.it](https://www.comune.sanmauriziocanavese.to.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001251 | San Ponso | unknown platform | [www.comune.sanponso.to.it](https://www.comune.sanponso.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001256 | Sant'Antonino di Susa | unknown platform | [www.comune.santantoninodisusa.to.it](https://www.comune.santantoninodisusa.to.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001260 | Scalenghe | unknown platform | [www.comune.scalenghe.to.it](https://www.comune.scalenghe.to.it/servizi/amministrazione-trasparente) | www.comune.scalenghe.to.it | – |
+| 001261 | Scarmagno | unknown platform | [www.comune.scarmagno.to.it](https://www.comune.scarmagno.to.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001262 | Sciolze | unknown platform | [www.comune.sciolze.to.it](https://www.comune.sciolze.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001264 | Settimo Rottaro | unknown platform | [www.comune.settimorottaro.to.it](https://www.comune.settimorottaro.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001266 | Settimo Vittone | unknown platform | [www.comune.settimovittone.to.it](https://www.comune.settimovittone.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001267 | Sparone | unknown platform | [www.comune.sparone.to.it](https://www.comune.sparone.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001268 | Strambinello | unknown platform | [www.comune.strambinello.to.it](https://www.comune.strambinello.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001269 | Strambino | unknown platform | [www.comune.strambino.to.it](https://www.comune.strambino.to.it/pagina/trasparenza) | Bolt | – |
+| 001270 | Susa | unknown platform | [www.comune.susa.to.it](https://www.comune.susa.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001271 | Tavagnasco | unknown platform | [www.comune.tavagnasco.to.it](https://www.comune.tavagnasco.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001272 | Torino | unknown platform | [trasparenza.comune.torino.it](https://trasparenza.comune.torino.it/) | Drupal 10 (https://www.drupal.org) | – |
+| 001273 | Torrazza Piemonte | unknown platform | [www.comune.torrazzapiemonte.to.it](https://www.comune.torrazzapiemonte.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001274 | Torre Canavese | no transparency link | – | server: cloudflare | no link to 'Amministrazione trasparente' on the home page |
+| 001275 | Torre Pellice | unknown platform | [www.comune.torrepellice.to.it](https://www.comune.torrepellice.to.it/servizi/amministrazione-trasparente) | www.comune.torrepellice.to.it | – |
+| 001278 | Traversella | unknown platform | [comune.traversella.to.it](https://comune.traversella.to.it/amministrazione-trasparente) | comune.traversella.to.it | – |
+| 001283 | Vaie | unknown platform | [www.comune.vaie.to.it](https://www.comune.vaie.to.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001284 | Val della Torre | unknown platform | [www.comune.valdellatorre.to.it](https://www.comune.valdellatorre.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001285 | Valgioie | unknown platform | [www.comune.valgioie.to.it](https://www.comune.valgioie.to.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001286 | Vallo Torinese | no transparency link | – | server: Apache/2.4.58 (Brainy ISP - Sasha Bury) OpenSSL/3.0.13 | no link to 'Amministrazione trasparente' on the home page |
+| 001287 | Valperga | unknown platform | [www.comune.valperga.to.it](https://www.comune.valperga.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001288 | Valprato Soana | unknown platform | [comune.valpratosoana.to.it](https://comune.valpratosoana.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001289 | Varisella | unknown platform | [www.comune.varisella.to.it](https://www.comune.varisella.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001290 | Vauda Canavese | unknown platform | [www.comune.vaudacanavese.to.it](https://www.comune.vaudacanavese.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001291 | Venaus | unknown platform | [www.comune.venaus.to.it](https://www.comune.venaus.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001293 | Verolengo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 001296 | Vialfre' | unknown platform | [www.comune.vialfre.to.it](https://www.comune.vialfre.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001298 | Vidracco | unknown platform | [www.comune.vidracco.to.it](https://www.comune.vidracco.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001299 | Vigone | unknown platform | [www.comune.vigone.to.it](https://www.comune.vigone.to.it/servizi/amministrazione-trasparente) | www.comune.vigone.to.it | – |
+| 001300 | Villafranca Piemonte | unknown platform | [www.comune.villafrancapiemonte.to.it](https://www.comune.villafrancapiemonte.to.it/servizi/amministrazione-trasparente) | www.comune.villafrancapiemonte.to.it | – |
+| 001301 | Villanova Canavese | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 001305 | Villar Focchiardo | unknown platform | [www.comune.villarfocchiardo.to.it](https://www.comune.villarfocchiardo.to.it/Amministrazione-Trasparente) | www.comune.villarfocchiardo.to.it | – |
+| 001311 | Vische | unknown platform | [www.comune.vische.to.it](https://www.comune.vische.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001312 | Vistrorio | unknown platform | [www.comune.vistrorio.to.it](https://www.comune.vistrorio.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001314 | Volpiano | unknown platform | [www.comune.volpiano.to.it](https://www.comune.volpiano.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001315 | Volvera | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 001317 | Val di Chy | unknown platform | [www.comune.valdichy.to.it](https://www.comune.valdichy.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 001318 | Valchiusa | unknown platform | [www.comune.valchiusa.to.it](https://www.comune.valchiusa.to.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 002003 | Albano Vercellese | unknown platform | [comune.albanovercellese.vc.it](https://comune.albanovercellese.vc.it/amministrazione-trasparente) | comune.albanovercellese.vc.it | – |
+| 002007 | Asigliano Vercellese | unknown platform | [www.comune.asiglianovercellese.vc.it](https://www.comune.asiglianovercellese.vc.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 002008 | Balmuccia | unknown platform | [www.comune.balmuccia.vc.it](https://www.comune.balmuccia.vc.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 002009 | Balocco | website unreachable | – | server: Microsoft-IIS/10.0 | website: HTTP 302 |
+| 002014 | Boccioleto | unknown platform | [www.comune.boccioleto.vc.it](https://www.comune.boccioleto.vc.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 002025 | Campertogno | unknown platform | [www.comune.campertogno.vc.it](https://www.comune.campertogno.vc.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 002029 | Carcoforo | unknown platform | [www.comune.carcoforo.vc.it](https://www.comune.carcoforo.vc.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 002032 | Carisio | unknown platform | [comune.carisio.vc.it](https://comune.carisio.vc.it/amministrazione-trasparente) | comune.carisio.vc.it | – |
+| 002035 | San Giacomo Vercellese | unknown platform | [www.comune.sangiacomovercellese.vc.it](https://www.comune.sangiacomovercellese.vc.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 002043 | Civiasco | unknown platform | [comune.civiasco.vc.it](https://comune.civiasco.vc.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 002045 | Collobiano | unknown platform | [comune.collobiano.vc.it](https://comune.collobiano.vc.it/amministrazione-trasparente) | comune.collobiano.vc.it | – |
+| 002054 | Desana | unknown platform | [comune.desana.vc.it](https://comune.desana.vc.it/amministrazione-trasparente) | comune.desana.vc.it | – |
+| 002058 | Fontanetto Po | unknown platform | [www.comune.fontanettopo.vc.it](https://www.comune.fontanettopo.vc.it/servizi/amministrazione-trasparente) | www.comune.fontanettopo.vc.it | – |
+| 002062 | Ghislarengo | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 002070 | Lignana | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 002071 | Livorno Ferraris | unknown platform | [www.comune.livornoferraris.vc.it](https://www.comune.livornoferraris.vc.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 002072 | Lozzolo | unknown platform | [www.comune.lozzolo.vc.it](https://www.comune.lozzolo.vc.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 002079 | Moncrivello | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 002082 | Motta De' Conti | unknown platform | [www.comune.mottadeconti.vc.it](https://www.comune.mottadeconti.vc.it/amministraz-trasp/) | WordPress 7.1.4 | – |
+| 002089 | Oldenico | unknown platform | [comune.oldenico.vc.it](https://comune.oldenico.vc.it/documenti/2527005/amministrazione-trasparente) | comune.oldenico.vc.it | – |
+| 002096 | Pila | unknown platform | [www.comune.pila.vc.it](https://www.comune.pila.vc.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 002097 | Piode | unknown platform | [www.comune.piode.vc.it](https://www.comune.piode.vc.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 002108 | Quinto Vercellese | unknown platform | [comune.quintovercellese.vc.it](https://comune.quintovercellese.vc.it/amministrazione-trasparente) | comune.quintovercellese.vc.it | – |
+| 002113 | Rimella | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 002115 | Rive | unknown platform | [www.comune.rive.vc.it](https://www.comune.rive.vc.it/amministrazione-trasparente) | www.comune.rive.vc.it | – |
+| 002121 | Rossa | unknown platform | [www.comune.rossa.vc.it](https://www.comune.rossa.vc.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 002127 | Sali Vercellese | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 002128 | Saluggia | unknown platform | [comune.saluggia.vc.it](https://comune.saluggia.vc.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 002131 | San Germano Vercellese | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 002142 | Stroppiana | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 002147 | Tricerro | unknown platform | [comune.tricerro.vc.it](https://comune.tricerro.vc.it/amministrazione-trasparente) | comune.tricerro.vc.it | – |
+| 002158 | Vercelli | robots blocked | [trasparenza.comune.vercelli.it](https://trasparenza.comune.vercelli.it/) | trasparenza.comune.vercelli.it | transparency page: robots.txt forbids automated access |
+| 002163 | Villarboit | unknown platform | [comune.villarboit.vc.it](https://comune.villarboit.vc.it/amministrazione-trasparente) | comune.villarboit.vc.it | – |
+| 002170 | Alto Sermenza | unknown platform | [www.comune.altosermenza.vc.it](https://www.comune.altosermenza.vc.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003002 | Ameno | unknown platform | [www.comune.ameno.novara.it](https://www.comune.ameno.novara.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003006 | Armeno | unknown platform | [www.comune.armeno.no.it](https://www.comune.armeno.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003008 | Arona | unknown platform | [comune.arona.no.it](https://comune.arona.no.it/amministrazione-trasparente/) | comune.arona.no.it | – |
+| 003012 | Barengo | unknown platform | [www.comune.barengo.no.it](https://www.comune.barengo.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003016 | Bellinzago Novarese | unknown platform | [www.comune.bellinzago.no.it](https://www.comune.bellinzago.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003018 | Biandrate | unknown platform | [www.comune.biandrate.no.it](https://www.comune.biandrate.no.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003021 | Bogogno | unknown platform | [atbogogno.diaphanum.it](https://atbogogno.diaphanum.it/amministrazione-trasparente) | atbogogno.diaphanum.it | – |
+| 003023 | Borgolavezzaro | unknown platform | [www.comune.borgolavezzaro.no.it](https://www.comune.borgolavezzaro.no.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003024 | Borgomanero | unknown platform | [trasparenza.comune.borgomanero.no.it](https://trasparenza.comune.borgomanero.no.it/) | trasparenza.comune.borgomanero.no.it | – |
+| 003025 | Borgo Ticino | website unreachable | – | – | website: the address does not exist (DNS) |
+| 003027 | Briona | unknown platform | [www.comune.briona.no.it](https://www.comune.briona.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003030 | Caltignaga | unknown platform | [www.comune.caltignaga.no.it](https://www.comune.caltignaga.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003032 | Cameri | unknown platform | [amministrazionetrasparente.comune.cameri.no.it](https://amministrazionetrasparente.comune.cameri.no.it/Menu) | amministrazionetrasparente.comune.cameri.no.it | transparency page: HTTP 302 |
+| 003036 | Carpignano Sesia | unknown platform | [www.comune.carpignanosesia.no.it](https://www.comune.carpignanosesia.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003037 | Casalbeltrame | unknown platform | [www.comune.casalbeltrame.no.it](https://www.comune.casalbeltrame.no.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003040 | Casalino | unknown platform | [www.comune.casalino.no.it](https://www.comune.casalino.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003041 | Casalvolone | unknown platform | [www.comune.casalvolone.no.it](https://www.comune.casalvolone.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003044 | Cavaglietto | unknown platform | [www.comune.cavaglietto.no.it](https://www.comune.cavaglietto.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003045 | Cavaglio d'Agogna | unknown platform | [www.comune.cavagliodagogna.no.it](https://www.comune.cavagliodagogna.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003047 | Cavallirio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 003049 | Cerano | unknown platform | [comune.cerano.no.it](https://comune.cerano.no.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 003051 | Colazza | unknown platform | [www.comune.colazza.no.it](https://www.comune.colazza.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003055 | Cressa | unknown platform | [www.comune.cressa.no.it](https://www.comune.cressa.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003065 | Fara Novarese | unknown platform | [www.comune.faranovarese.no.it](https://www.comune.faranovarese.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003068 | Galliate | unknown platform | [comune.galliate.no.it](https://comune.galliate.no.it/amministrazione-trasparente) | comune.galliate.no.it | – |
+| 003069 | Garbagna Novarese | unknown platform | [www.comune.garbagna.no.it](https://www.comune.garbagna.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003070 | Gargallo | unknown platform | [comune.gargallo.no.it](https://comune.gargallo.no.it/amministrazione/amministrazione-trasparente/) | All in One SEO (AIOSEO) 5.0.7 | – |
+| 003073 | Ghemme | unknown platform | [comune.ghemme.novara.it](https://comune.ghemme.novara.it/amministrazione-trasparente) | comune.ghemme.novara.it | – |
+| 003077 | Granozzo con Monticello | unknown platform | [www.comune.granozzoconmonticello.no.it](https://www.comune.granozzoconmonticello.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003079 | Grignasco | unknown platform | [www.comune.grignasco.no.it](https://www.comune.grignasco.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003083 | Landiona | unknown platform | [www.comune.landiona.no.it](https://www.comune.landiona.no.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003084 | Lesa | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200259b) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 003088 | Maggiora | unknown platform | [comune.maggiora.no.it](https://comune.maggiora.no.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 003090 | Mandello Vitta | unknown platform | [comune.mandellovitta.no.it](https://comune.mandellovitta.no.it/amministrazione-trasparente) | comune.mandellovitta.no.it | – |
+| 003091 | Marano Ticino | unknown platform | [www.comune.maranoticino.no.it](https://www.comune.maranoticino.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003093 | Massino Visconti | unknown platform | [www.comune.massinovisconti.no.it](https://www.comune.massinovisconti.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003095 | Meina | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200259c) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
+| 003097 | Mezzomerico | unknown platform | [www.comune.mezzomerico.no.it](https://www.comune.mezzomerico.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003100 | Momo | unknown platform | [www.comune.momo.no.it](https://www.comune.momo.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003103 | Nebbiuno | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 003104 | Nibbiola | unknown platform | [www.comune.nibbiola.no.it](https://www.comune.nibbiola.no.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003108 | Oleggio | unknown platform | [www.comune.oleggio.no.it](https://www.comune.oleggio.no.it/amministrazione-trasparente) | www.comune.oleggio.no.it | – |
+| 003116 | Pettenasco | unknown platform | [www.comune.pettenasco.no.it](https://www.comune.pettenasco.no.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003120 | Pogno | unknown platform | [www.comune.pogno.no.it](https://www.comune.pogno.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003129 | Recetto | unknown platform | [comune.recetto.no.it](https://comune.recetto.no.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 003130 | Romagnano Sesia | unknown platform | [www.comune.romagnano-sesia.no.it](https://www.comune.romagnano-sesia.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003133 | San Maurizio d'Opaglio | unknown platform | [www.comune.sanmauriziodopaglio.no.it](https://www.comune.sanmauriziodopaglio.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003134 | San Nazzaro Sesia | unknown platform | [www.comune.sannazzarosesia.no.it](https://www.comune.sannazzarosesia.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003139 | Sizzano | unknown platform | [www.comune.sizzano.no.it](https://www.comune.sizzano.no.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003140 | Soriso | unknown platform | [www.comune.soriso.no.it](https://www.comune.soriso.no.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003141 | Sozzago | unknown platform | [www.comune.sozzago.no.it](https://www.comune.sozzago.no.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003143 | Suno | unknown platform | [www.comune.suno.no.it](https://www.comune.suno.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003144 | Terdobbiate | unknown platform | [www.comune.terdobbiate.no.it](https://www.comune.terdobbiate.no.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003146 | Tornaco | unknown platform | [www.comune.tornaco.no.it](https://www.comune.tornaco.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003154 | Varallo Pombia | unknown platform | [www.comune.varallopombia.no.it](https://www.comune.varallopombia.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003158 | Vespolate | unknown platform | [www.comune.vespolate.no.it](https://www.comune.vespolate.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003159 | Vicolungo | unknown platform | [www.comune.vicolungo.no.it](https://www.comune.vicolungo.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003164 | Vinzaglio | unknown platform | [www.comune.vinzaglio.no.it](https://www.comune.vinzaglio.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 003166 | Gattico-Veruno | unknown platform | [www.comune.gattico-veruno.no.it](https://www.comune.gattico-veruno.no.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 004003 | Alba | unknown platform | [website.pa-online.it](https://website.pa-online.it/alba-trasparenza/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004005 | Alto | unknown platform | [www.comune.alto.cn.it](https://www.comune.alto.cn.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 004010 | Baldissero D'Alba | unknown platform | [www.baldisserodalba.org](https://www.baldisserodalba.org/servizi/amministrazione-trasparente) | www.baldisserodalba.org | – |
+| 004011 | Barbaresco | unknown platform | [www.comune.barbaresco.cn.it](https://www.comune.barbaresco.cn.it/ita/trasparenza_amministrativa.asp) | http://www.leonardoweb.eu | – |
+| 004015 | Battifollo | unknown platform | [comune.battifollo.cn.it](https://comune.battifollo.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004017 | Bellino | unknown platform | [www.comune.bellino.cn.it](https://www.comune.bellino.cn.it/servizi/amministrazione-trasparente) | www.comune.bellino.cn.it | – |
+| 004019 | Bene Vagienna | unknown platform | [comune.benevagienna.cn.it](https://comune.benevagienna.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004025 | Borgo San Dalmazzo | unknown platform | [www.comune.borgosandalmazzo.cn.it](https://www.comune.borgosandalmazzo.cn.it/servizi/amministrazione-trasparente) | www.comune.borgosandalmazzo.cn.it | – |
+| 004026 | Bosia | unknown platform | [www.comune.bosia.cn.it](https://www.comune.bosia.cn.it/Home/Menu?IDVoceMenu=107456) | www.comune.bosia.cn.it | transparency page: HTTP 302 |
+| 004027 | Bossolasco | unknown platform | [www.comune.bossolasco.cn.it](https://www.comune.bossolasco.cn.it/Home/Menu?IDVoceMenu=127093) | www.comune.bossolasco.cn.it | transparency page: HTTP 302 |
+| 004030 | Briaglia | unknown platform | [comune.briaglia.cn.it](https://comune.briaglia.cn.it/amministrazione-trasparente) | comune.briaglia.cn.it | – |
+| 004031 | Briga Alta | unknown platform | [comune.brigaalta.cn.it](https://comune.brigaalta.cn.it/trasparenza/) | WordPress 7.2 | – |
+| 004033 | Brossasco | unknown platform | [www.comune.brossasco.cn.it](https://www.comune.brossasco.cn.it/servizi/amministrazione-trasparente) | www.comune.brossasco.cn.it | – |
+| 004034 | Busca | unknown platform | [amministrazionetrasparente.comune.busca.cn.it](https://amministrazionetrasparente.comune.busca.cn.it/) | amministrazionetrasparente.comune.busca.cn.it | transparency page: HTTP 302 |
+| 004045 | Casalgrasso | unknown platform | [comune.casalgrasso.cn.it](https://comune.casalgrasso.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004049 | Castelletto Stura | unknown platform | [www.comune.castellettostura.cn.it](https://www.comune.castellettostura.cn.it/servizi/amministrazione-trasparente) | www.comune.castellettostura.cn.it | – |
+| 004050 | Castelletto Uzzone | unknown platform | [www.comune.castelletto-uzzone.cn.it](http://www.comune.castelletto-uzzone.cn.it/Home/Menu?IDVoceMenu=121029) | www.comune.castelletto-uzzone.cn.it | transparency page: HTTP 302 |
+| 004052 | Castellino Tanaro | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 004053 | Castelmagno | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 004056 | Castiglione Tinella | unknown platform | [comune.castiglionetinella.cn.it](https://comune.castiglionetinella.cn.it/amministrazione-trasparente/) | WordPress 7.1.5 | – |
+| 004059 | Cavallermaggiore | unknown platform | [comune.cavallermaggiore.cn.it](https://comune.cavallermaggiore.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004062 | Ceresole d'Alba | unknown platform | [www.comune.ceresoledalba.cn.it](https://www.comune.ceresoledalba.cn.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 004067 | Cherasco | unknown platform | [www.comune.cherasco.cn.it](https://www.comune.cherasco.cn.it/servizi/amministrazione-trasparente) | www.comune.cherasco.cn.it | – |
+| 004070 | Cissone | unknown platform | [www.comune.cissone.cn.it](https://www.comune.cissone.cn.it/Home/Menu?IDVoceMenu=131559) | www.comune.cissone.cn.it | transparency page: HTTP 302 |
+| 004073 | Cortemilia | unknown platform | [www.comune.cortemilia.cn.it](http://www.comune.cortemilia.cn.it/Home/Menu?IDVoceMenu=119313) | www.comune.cortemilia.cn.it | transparency page: HTTP 302 |
+| 004075 | Costigliole Saluzzo | unknown platform | [www.comune.costigliolesaluzzo.cn.it](https://www.comune.costigliolesaluzzo.cn.it/servizi/amministrazione-trasparente) | www.comune.costigliolesaluzzo.cn.it | – |
+| 004077 | Crissolo | unknown platform | [www.comune.crissolo.cn.it](https://www.comune.crissolo.cn.it/servizi/amministrazione-trasparente) | www.comune.crissolo.cn.it | – |
+| 004080 | Diano d'Alba | unknown platform | [www.comune.dianodalba.cn.it](https://www.comune.dianodalba.cn.it/servizi/amministrazione-trasparente) | www.comune.dianodalba.cn.it | – |
+| 004081 | Dogliani | unknown platform | [comune.dogliani.cn.it](https://comune.dogliani.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004082 | Dronero | unknown platform | [comune.dronero.cn.it](https://comune.dronero.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004084 | Entracque | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 004086 | Farigliano | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 004091 | Frabosa Sottana | unknown platform | [www.comune.frabosa-sottana.cn.it](https://www.comune.frabosa-sottana.cn.it/amministrazione-trasparente) | www.comune.frabosa-sottana.cn.it | – |
+| 004092 | Frassino | unknown platform | [www.comune.frassino.cn.it](https://www.comune.frassino.cn.it/servizi/amministrazione-trasparente) | www.comune.frassino.cn.it | – |
+| 004094 | Gambasca | unknown platform | [www.comune.gambasca.cn.it](https://www.comune.gambasca.cn.it/servizi/amministrazione-trasparente) | www.comune.gambasca.cn.it | – |
+| 004095 | Garessio | unknown platform | [www.comune.garessio.cn.it](https://www.comune.garessio.cn.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 004096 | Genola | unknown platform | [comune.genola.cn.it](https://comune.genola.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004101 | Guarene | unknown platform | [www.guarene.it](https://www.guarene.it/servizi/amministrazione-trasparente) | www.guarene.it | – |
+| 004103 | Isasca | unknown platform | [www.comune.isasca.cn.it](https://www.comune.isasca.cn.it/servizi/amministrazione-trasparente) | www.comune.isasca.cn.it | – |
+| 004104 | Lagnasco | unknown platform | [www.comune.lagnasco.cn.it](https://www.comune.lagnasco.cn.it/servizi/amministrazione-trasparente) | www.comune.lagnasco.cn.it | – |
+| 004106 | Lequio Berria | unknown platform | [www.comune.lequioberria.cn.it](http://www.comune.lequioberria.cn.it/Home/Menu?IDVoceMenu=129053) | www.comune.lequioberria.cn.it | transparency page: HTTP 302 |
+| 004107 | Lequio Tanaro | unknown platform | [comune.lequiotanaro.cn.it](https://comune.lequiotanaro.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004111 | Lisio | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 004113 | Magliano Alfieri | unknown platform | [www.comune.maglianoalfieri.cn.it](https://www.comune.maglianoalfieri.cn.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 004116 | Manta | unknown platform | [www.comune.manta.cn.it](https://www.comune.manta.cn.it/servizi/amministrazione-trasparente) | www.comune.manta.cn.it | – |
+| 004117 | Marene | unknown platform | [www.comune.marene.cn.it](https://www.comune.marene.cn.it/servizi/amministrazione-trasparente) | www.comune.marene.cn.it | – |
+| 004118 | Margarita | unknown platform | [comune.margarita.cn.it](https://comune.margarita.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004121 | Martiniana Po | unknown platform | [www.comune.martinianapo.cn.it](https://www.comune.martinianapo.cn.it/servizi/amministrazione-trasparente) | www.comune.martinianapo.cn.it | – |
+| 004122 | Melle | unknown platform | [www.comune.melle.cn.it](https://www.comune.melle.cn.it/servizi/amministrazione-trasparente) | www.comune.melle.cn.it | – |
+| 004124 | Mombarcaro | unknown platform | [www.comune.mombarcaro.cn.it](https://www.comune.mombarcaro.cn.it/Home/Menu?IDVoceMenu=125257) | www.comune.mombarcaro.cn.it | transparency page: HTTP 302 |
+| 004128 | Monasterolo di Savigliano | unknown platform | [www.comune.monasterolodisavigliano.cn.it](https://www.comune.monasterolodisavigliano.cn.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 004134 | Montaldo di Mondovi | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 004136 | Montanera | unknown platform | [www.comune.montanera.cn.it](https://www.comune.montanera.cn.it/servizi/amministrazione-trasparente) | www.comune.montanera.cn.it | – |
+| 004140 | Monteu Roero | unknown platform | [www.comunemonteuroero.cn.it](https://www.comunemonteuroero.cn.it/ita/trasparenza_amministrativa.asp) | http://www.leonardoweb.eu | – |
+| 004141 | Montezemolo | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 004142 | Monticello D'Alba | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 004143 | Moretta | unknown platform | [www.comune.moretta.cn.it](https://www.comune.moretta.cn.it/servizi/amministrazione-trasparente) | www.comune.moretta.cn.it | – |
+| 004144 | Morozzo | unknown platform | [www.comune.morozzo.cn.it](https://www.comune.morozzo.cn.it/servizi/amministrazione-trasparente) | www.comune.morozzo.cn.it | – |
+| 004145 | Murazzano | unknown platform | [www.comune.murazzano.cn.it](http://www.comune.murazzano.cn.it/Home/Menu?IDVoceMenu=157442) | www.comune.murazzano.cn.it | transparency page: HTTP 302 |
+| 004146 | Murello | unknown platform | [comune.murello.cn.it](https://comune.murello.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004148 | Neive | unknown platform | [comune.neive.cn.it](https://comune.neive.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004153 | Nucetto | unknown platform | [www.comune.nucetto.cn.it](https://www.comune.nucetto.cn.it/servizi/amministrazione-trasparente) | www.comune.nucetto.cn.it | – |
+| 004154 | Oncino | unknown platform | [comune.oncino.cn.it](https://comune.oncino.cn.it/amministrazione-trasparente) | comune.oncino.cn.it | – |
+| 004155 | Ormea | unknown platform | [www.comune.ormea.cn.it](https://www.comune.ormea.cn.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 004156 | Ostana | unknown platform | [www.comune.ostana.cn.it](https://www.comune.ostana.cn.it/trasparenza/amministrazione-trasparente/) | www.comune.ostana.cn.it | – |
+| 004157 | Paesana | unknown platform | [www.paesana.it](https://www.paesana.it/ita/trasparenza_amministrativa.asp) | http://www.leonardoweb.eu | – |
+| 004158 | Pagno | unknown platform | [www.comune.pagno.cn.it](https://www.comune.pagno.cn.it/servizi/amministrazione-trasparente) | www.comune.pagno.cn.it | – |
+| 004159 | Pamparato | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 004162 | Perlo | unknown platform | [www.comune.perlo.cn.it](https://www.comune.perlo.cn.it/servizi/amministrazione-trasparente) | www.comune.perlo.cn.it | – |
+| 004166 | Piasco | unknown platform | [www.comune.piasco.cn.it](https://www.comune.piasco.cn.it/ita/trasparenza_amministrativa.asp) | http://www.leonardoweb.eu | – |
+| 004172 | Pontechianale | unknown platform | [comune.pontechianale.cn.it](https://comune.pontechianale.cn.it/amministrazione-trasparente) | comune.pontechianale.cn.it | – |
+| 004173 | Pradleves | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 004176 | Priocca | unknown platform | [www.comune.priocca.cn.it](https://www.comune.priocca.cn.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 004179 | Racconigi | unknown platform | [www.comune.racconigi.cn.it](https://www.comune.racconigi.cn.it/servizi/amministrazione-trasparente) | www.comune.racconigi.cn.it | – |
+| 004180 | Revello | unknown platform | [comune.revello.cn.it](https://comune.revello.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004181 | Rifreddo | unknown platform | [www.comune.rifreddo.cn.it](https://www.comune.rifreddo.cn.it/servizi/amministrazione-trasparente) | www.comune.rifreddo.cn.it | – |
+| 004186 | Roburent | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 004187 | Roccabruna | unknown platform | [www.comune.roccabruna.cn.it](https://www.comune.roccabruna.cn.it/servizi/amministrazione-trasparente) | www.comune.roccabruna.cn.it | – |
+| 004188 | Rocca Ciglie' | unknown platform | [www.comune.roccaciglie.cn.it](https://www.comune.roccaciglie.cn.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 004190 | Roccaforte Mondovi' | unknown platform | [www.comune.roccafortemondovi.cn.it](https://www.comune.roccafortemondovi.cn.it/servizi/amministrazione-trasparente) | www.comune.roccafortemondovi.cn.it | – |
+| 004192 | Roccavione | unknown platform | [www.comune.roccavione.cn.it](https://www.comune.roccavione.cn.it/servizi/amministrazione-trasparente) | www.comune.roccavione.cn.it | – |
+| 004197 | Rossana | unknown platform | [www.comune.rossana.cn.it](https://www.comune.rossana.cn.it/servizi/amministrazione-trasparente) | www.comune.rossana.cn.it | – |
+| 004201 | Saliceto | website unreachable | – | – | website: the address does not exist (DNS) |
+| 004202 | Salmour | unknown platform | [comune.salmour.cn.it](https://comune.salmour.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004205 | Sampeyre | unknown platform | [www.comune.sampeyre.cn.it](https://www.comune.sampeyre.cn.it/servizi/amministrazione-trasparente) | www.comune.sampeyre.cn.it | – |
+| 004207 | San Damiano Macra | unknown platform | [comune.sandamianomacra.cn.it](https://comune.sandamianomacra.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004209 | Sanfront | unknown platform | [www.comune.sanfront.cn.it](https://www.comune.sanfront.cn.it/servizi/amministrazione-trasparente) | www.comune.sanfront.cn.it | – |
+| 004210 | San Michele Mondovi' | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
+| 004211 | Sant'Albano Stura | unknown platform | [comune.santalbanostura.cn.it](https://comune.santalbanostura.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004212 | Santa Vittoria d' Alba | unknown platform | [www.comune.santavittoriadalba.cn.it](https://www.comune.santavittoriadalba.cn.it/servizi/amministrazione-trasparente) | www.comune.santavittoriadalba.cn.it | – |
+| 004213 | Santo Stefano Belbo | website unreachable | – | server: Microsoft-IIS/10.0 | website: HTTP 302 |
+| 004215 | Savigliano | unknown platform | [comune.savigliano.cn.it](https://comune.savigliano.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 004217 | Scarnafigi | unknown platform | [www.comune.scarnafigi.cn.it](https://www.comune.scarnafigi.cn.it/servizi/amministrazione-trasparente) | www.comune.scarnafigi.cn.it | – |
+| 004219 | Serravalle Langhe | website unreachable | – | server: Microsoft-IIS/10.0 | website: HTTP 302 |
+| 004222 | Sommariva del Bosco | unknown platform | [www.comune.sommarivadelbosco.cn.it](https://www.comune.sommarivadelbosco.cn.it/servizi/amministrazione-trasparente) | www.comune.sommarivadelbosco.cn.it | – |
+| 004223 | Sommariva Perno | unknown platform | [www.comune.sommarivaperno.cn.it](https://www.comune.sommarivaperno.cn.it/servizi/amministrazione-trasparente) | www.comune.sommarivaperno.cn.it | – |
+| 004226 | Torre Bormida | unknown platform | [www.comune.torrebormida.cn.it](https://www.comune.torrebormida.cn.it/Home/Menu?IDVoceMenu=138717) | www.comune.torrebormida.cn.it | transparency page: HTTP 302 |
+| 004228 | Torre San Giorgio | unknown platform | [amministrazionetrasparente.comune.torresangiorgio.cn.it](https://amministrazionetrasparente.comune.torresangiorgio.cn.it/) | amministrazionetrasparente.comune.torresangiorgio.cn.it | transparency page: HTTP 302 |
+| 004230 | Treiso | unknown platform | [comune.treiso.cn.it](https://comune.treiso.cn.it/documenti/2555792/amministrazione-trasparente) | comune.treiso.cn.it | – |
+| 004231 | Trezzo Tinella | unknown platform | [www.comune.trezzotinella.cn.it](https://www.comune.trezzotinella.cn.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 004232 | Trinita' | unknown platform | [www.comune.trinita.cn.it](https://www.comune.trinita.cn.it/servizi/amministrazione-trasparente) | www.comune.trinita.cn.it | – |
+| 004234 | Valgrana | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 004237 | Venasca | unknown platform | [www.comune.venasca.cn.it](https://www.comune.venasca.cn.it/servizi/amministrazione-trasparente) | www.comune.venasca.cn.it | – |
+| 004238 | Verduno | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 004240 | Verzuolo | unknown platform | [www.comune.verzuolo.cn.it](https://www.comune.verzuolo.cn.it/servizi/amministrazione-trasparente) | www.comune.verzuolo.cn.it | – |
+| 004241 | Vezza d'Alba | website unreachable | – | – | no usable website address in IndicePA |
+| 004242 | Vicoforte | unknown platform | [www.comune.vicoforte.cn.it](https://www.comune.vicoforte.cn.it/servizi/amministrazione-trasparente) | www.comune.vicoforte.cn.it | – |
+| 004244 | Villafalletto | unknown platform | [www.comune.villafalletto.cn.it](https://www.comune.villafalletto.cn.it/ita/trasparenza_amministrativa.asp) | http://www.leonardoweb.eu | – |
+| 004245 | Villanova Mondovi | unknown platform | [www.comune.villanova-mondovi.cn.it](https://www.comune.villanova-mondovi.cn.it/servizi/amministrazione-trasparente) | www.comune.villanova-mondovi.cn.it | – |
+| 004249 | Viola | website unreachable | – | – | website: TLS/certificate error (Authentication failed, see inner exception.) |
+| 004250 | Vottignasco | unknown platform | [www.comune.vottignasco.cn.it](https://www.comune.vottignasco.cn.it/ita/trasparenza_amministrativa.asp) | http://www.leonardoweb.eu | – |
+| 005001 | Agliano Terme | unknown platform | [amministrazionetrasparente.comune.aglianoterme.at.it](https://amministrazionetrasparente.comune.aglianoterme.at.it/) | amministrazionetrasparente.comune.aglianoterme.at.it | transparency page: HTTP 302 |
+| 005002 | Albugnano | unknown platform | [website.pa-online.it](https://website.pa-online.it/albugnano/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 005003 | Antignano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 005005 | Asti | unknown platform | [trasparenza.comune.asti.it](https://trasparenza.comune.asti.it/) | Drupal 10 (https://www.drupal.org) | – |
+| 005007 | Baldichieri d'Asti | robots blocked | [www.studiok.it](http://www.studiok.it/trasparenza/baldichieridasti/) | www.studiok.it | transparency page: robots.txt forbids automated access |
+| 005008 | Belveglio | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 005011 | Bubbio | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/bubbio/?jjj=1519203100967) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 005013 | Calamandrana | unknown platform | [amministrazionetrasparente.comune.calamandrana.at.it](https://amministrazionetrasparente.comune.calamandrana.at.it/) | amministrazionetrasparente.comune.calamandrana.at.it | transparency page: HTTP 302 |
+| 005021 | Cassinasco | website unreachable | – | server: Web | website: HTTP 500 |
+| 005022 | Castagnole delle Lanze | unknown platform | [www.comunecastagnolelanze.it](https://www.comunecastagnolelanze.it/index2.php?option=com_content&view=categories&id=8&Itemid=128) | Joomla! - Open Source Content Management | – |
+| 005028 | Castello di Annone | unknown platform | [www.comune.castellodiannone.at.it](https://www.comune.castellodiannone.at.it/Home/Menu?IDVoceMenu=137947) | www.comune.castellodiannone.at.it | transparency page: HTTP 302 |
+| 005029 | Castelnuovo Belbo | unknown platform | [amministrazionetrasparente.comune.castelnuovobelbo.at.it](http://amministrazionetrasparente.comune.castelnuovobelbo.at.it/) | amministrazionetrasparente.comune.castelnuovobelbo.at.it | transparency page: HTTP 302 |
+| 005041 | Coazzolo | unknown platform | [amministrazionetrasparente.comune.coazzolo.at.it](https://amministrazionetrasparente.comune.coazzolo.at.it/) | amministrazionetrasparente.comune.coazzolo.at.it | transparency page: HTTP 302 |
+| 005042 | Cocconato | unknown platform | [www.comune.cocconato.at.it](https://www.comune.cocconato.at.it/servizi/amministrazione-trasparente) | www.comune.cocconato.at.it | – |
+| 005044 | Corsione | unknown platform | [www.comune.corsione.at.it](https://www.comune.corsione.at.it/it/page/35730) | www.comune.corsione.at.it | – |
+| 005048 | Cortiglione | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 005056 | Grana | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 005058 | Incisa Scapaccino | unknown platform | [amministrazionetrasparente.comune.incisascapaccino.at.it](https://amministrazionetrasparente.comune.incisascapaccino.at.it/) | amministrazionetrasparente.comune.incisascapaccino.at.it | transparency page: HTTP 302 |
+| 005069 | Moncalvo | unknown platform | [amministrazionetrasparente.comune.moncalvo.at.it](https://amministrazionetrasparente.comune.moncalvo.at.it/) | amministrazionetrasparente.comune.moncalvo.at.it | transparency page: HTTP 302 |
+| 005071 | Mongardino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 005082 | Passerano Marmorito | website unreachable | – | – | website: the address does not exist (DNS) |
+| 005092 | Robella | unknown platform | [website.pa-online.it](https://website.pa-online.it/robella/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 005103 | Scurzolengo | website unreachable | – | – | website: the address does not exist (DNS) |
+| 005105 | Sessame | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/sessame/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 005106 | Settime | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 005109 | Tonco | unknown platform | [amministrazionetrasparente.comune.tonco.at.it](https://amministrazionetrasparente.comune.tonco.at.it/) | amministrazionetrasparente.comune.tonco.at.it | transparency page: HTTP 302 |
+| 005111 | Vaglio Serra | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/vaglioserra/index.php) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 005117 | Villafranca D'Asti | robots blocked | [villafrancadasti.halleyegov.it](https://villafrancadasti.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 005118 | Villanova D'Asti | unknown platform | [amministrazionetrasparente.comune.villanova.at.it](https://amministrazionetrasparente.comune.villanova.at.it/) | amministrazionetrasparente.comune.villanova.at.it | transparency page: HTTP 302 |
+| 005119 | Villa San Secondo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 006002 | Albera Ligure | unknown platform | [www.comune.alberaligure.al.it](https://www.comune.alberaligure.al.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006004 | Alfiano Natta | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 006005 | Alice Bel Colle | unknown platform | [www.comune.alicebelcolle.al.it](https://www.comune.alicebelcolle.al.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006008 | Alzano Scrivia | unknown platform | [www.comune.alzanoscrivia.al.it](https://www.comune.alzanoscrivia.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006009 | Arquata Scrivia | website unreachable | – | server: Apache | website: HTTP 403 |
+| 006010 | Avolasca | unknown platform | [comune.avolasca.al.it](https://comune.avolasca.al.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 006012 | Basaluzzo | unknown platform | [comune.basaluzzo.al.it](https://comune.basaluzzo.al.it/amministrazione-trasparente/) | comune.basaluzzo.al.it | – |
+| 006016 | Berzano di Tortona | website unreachable | – | – | website: the address does not exist (DNS) |
+| 006018 | Borghetto di Borbera | unknown platform | [www.comune.borghettodiborbera.al.it](https://www.comune.borghettodiborbera.al.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006020 | Borgo San Martino | unknown platform | [comune.borgosanmartino.al.it](https://comune.borgosanmartino.al.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 006024 | Brignano Frascata | unknown platform | [www.comune.brignanofrascata.al.it](https://www.comune.brignanofrascata.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006025 | Cabella Ligure | unknown platform | [comune.cabellaligure.al.it](https://comune.cabellaligure.al.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 006026 | Camagna Monferrato | robots blocked | [www.studiok.it](http://www.studiok.it/trasparenza/camagnamonferrato/) | www.studiok.it | transparency page: robots.txt forbids automated access |
+| 006028 | Cantalupo Ligure | unknown platform | [www.comune.cantalupoligure.al.it](https://www.comune.cantalupoligure.al.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006029 | Capriata D'Orba | unknown platform | [trasparenza.apkappa.it](http://trasparenza.apkappa.it/capriatadorba/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 006032 | Carezzano | website unreachable | – | – | no usable website address in IndicePA |
+| 006034 | Carrega Ligure | unknown platform | [www.comune.carregaligure.al.it](https://www.comune.carregaligure.al.it/wordpress/category/amministrazione-trasparente/) | WordPress 6.0.19 | – |
+| 006035 | Carrosio | robots blocked | [carrosio.halleyegov.it](https://carrosio.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 006036 | Cartosio | unknown platform | [www.comune.cartosio.al.it](https://www.comune.cartosio.al.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006040 | Casalnoceto | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/casalnoceto/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 006045 | Castellania Coppi | unknown platform | [www.comune.castellania.al.it](https://www.comune.castellania.al.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006046 | Castellar Guidobono | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 006047 | Castellazzo Bormida | unknown platform | [www.comune.castellazzobormida.al.it](https://www.comune.castellazzobormida.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006052 | Castelnuovo Bormida | unknown platform | [www.comune.castelnuovobormida.al.it](https://www.comune.castelnuovobormida.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006058 | Cerreto Grue | unknown platform | [www.comune.cerretogrue.al.it](https://www.comune.cerretogrue.al.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006062 | Costa Vescovato | unknown platform | [www.comune.costavescovato.al.it](https://www.comune.costavescovato.al.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006065 | Denice | website unreachable | – | – | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) |
+| 006067 | Fabbrica Curone | unknown platform | [www.comune.fabbricacurone.al.it](https://www.comune.fabbricacurone.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006069 | Fraconalto | unknown platform | [trasparenza.gismaster.it](https://trasparenza.gismaster.it/fraconalto) | trasparenza.gismaster.it | – |
+| 006074 | Fresonara | unknown platform | [trasparenza.apkappa.it](http://trasparenza.apkappa.it/fresonara/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 006075 | Frugarolo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 006077 | Gabiano | unknown platform | [www.comune.gabiano.al.it](https://www.comune.gabiano.al.it/pagina/trasparenza) | Bolt | – |
+| 006079 | Garbagna | unknown platform | [www.comune.garbagna.al.it](https://www.comune.garbagna.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006081 | Gavi | unknown platform | [www.comune.gavi.al.it](https://www.comune.gavi.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006083 | Gremiasco | unknown platform | [trasparenza.apkappa.it](http://trasparenza.apkappa.it/gremiasco/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 006086 | Guazzora | unknown platform | [amministrazionetrasparente.comune.guazzora.al.it](https://amministrazionetrasparente.comune.guazzora.al.it/) | amministrazionetrasparente.comune.guazzora.al.it | transparency page: HTTP 302 |
+| 006088 | Lerma | unknown platform | [trasparenza.apkappa.it](http://trasparenza.apkappa.it/lerma/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 006096 | Molino Dei Torti | unknown platform | [comune.molinodeitorti.al.it](https://comune.molinodeitorti.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006102 | Montacuto | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/montacuto/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 006105 | Montecastello | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 006107 | Montegioco | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/montegioco/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 006110 | Morbello | unknown platform | [www.comune.morbello.al.it](https://www.comune.morbello.al.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006114 | Novi Ligure | unknown platform | [www.comune.noviligure.al.it](https://www.comune.noviligure.al.it/it/menu/370719) | www.comune.noviligure.al.it | – |
+| 006121 | Ovada | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 006122 | Oviglio | unknown platform | [www.comune.oviglio.al.it](https://www.comune.oviglio.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006128 | Pecetto di Valenza | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 006131 | Pomaro Monferrato | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 006132 | Pontecurone | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 006133 | Pontestura | unknown platform | [www.comune.pontestura.al.it](https://www.comune.pontestura.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006134 | Ponti | unknown platform | [www.comune.ponti.al.it](https://www.comune.ponti.al.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006138 | Pozzolo Formigaro | unknown platform | [trasparenza.comune.pozzoloformigaro.al.it](https://trasparenza.comune.pozzoloformigaro.al.it/) | Joomla! - Open Source Content Management | – |
+| 006140 | Predosa | unknown platform | [comune.predosa.al.it](https://comune.predosa.al.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 006141 | Quargnento | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/quargnento/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 006142 | Quattordio | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/quattordio/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 006146 | Roccaforte Ligure | unknown platform | [www.comune.roccaforteligure.al.it](https://www.comune.roccaforteligure.al.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006147 | Rocca Grimalda | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 006148 | Rocchetta Ligure | unknown platform | [www.comune.rocchettaligure.al.it](https://www.comune.rocchettaligure.al.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006149 | Rosignano Monferrato | unknown platform | [www.comune.rosignanomonferrato.al.it](https://www.comune.rosignanomonferrato.al.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006150 | Sala Monferrato | unknown platform | [amministrazionetrasparente.comune.salamonferrato.al.it](https://amministrazionetrasparente.comune.salamonferrato.al.it/) | amministrazionetrasparente.comune.salamonferrato.al.it | transparency page: HTTP 302 |
+| 006151 | Sale | unknown platform | [www.comune.sale.al.it](https://www.comune.sale.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006154 | San Salvatore Monferrato | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 006155 | San Sebastiano Curone | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/sansebastianocurone/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 006156 | Sant' Agata Fossili | unknown platform | [comune.santagatafossili.al.it](https://comune.santagatafossili.al.it/amministrazione-trasparente/) | comune.santagatafossili.al.it | – |
+| 006158 | Sarezzano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 006162 | Silvano D'Orba | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 006163 | Solero | unknown platform | [www.comune.solero.al.it](https://www.comune.solero.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006168 | Strevi | unknown platform | [www.comune.strevi.al.it](https://www.comune.strevi.al.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006173 | Ticineto | unknown platform | [www.comune.ticineto.al.it](https://www.comune.ticineto.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006177 | Valenza | unknown platform | [www.comune.valenza.al.it](https://www.comune.valenza.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006179 | Vignale Monferrato | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 006181 | Viguzzolo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 006182 | Villadeati | unknown platform | [www.comune.villadeati.al.it](http://www.comune.villadeati.al.it/Home/Menu?IDVoceMenu=147525) | www.comune.villadeati.al.it | transparency page: HTTP 302 |
+| 006183 | Villalvernia | unknown platform | [www.comune.villalvernia.al.it](https://www.comune.villalvernia.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006185 | Villanova Monferrato | unknown platform | [www.comune.villanovamonferrato.al.it](https://www.comune.villanovamonferrato.al.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006186 | Villaromagnano | unknown platform | [www.comune.villaromagnano.al.it](https://www.comune.villaromagnano.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006188 | Volpedo | unknown platform | [www.comune.volpedo.al.it](https://www.comune.volpedo.al.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006190 | Voltaggio | unknown platform | [comune.voltaggio.al.it](https://comune.voltaggio.al.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 006191 | Cassano Spinola | unknown platform | [www.comune.cassanospinola.al.it](https://www.comune.cassanospinola.al.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 006193 | Lu e Cuccaro Monferrato | website unreachable | – | – | no usable website address in IndicePA |
+| 007001 | Allein | website unreachable | – | – | website: no answer within 25 s |
+| 007002 | Antey-Saint-Andre' | unknown platform | [www.comune.antey-st-andre.ao.it](https://www.comune.antey-st-andre.ao.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 007003 | Aosta | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/AOSTA) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007004 | Arnad | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/ARNAD) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007005 | Arvier | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/ARVIER) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007006 | Avise | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/avise) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007007 | Ayas | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/Ayas) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007008 | Aymavilles | website unreachable | – | – | website: no answer within 25 s |
+| 007009 | Bard | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/BARD) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007010 | Bionaz | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/BIONAZ) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007011 | Brissogne | website unreachable | – | – | website: no answer within 25 s |
+| 007012 | Brusson | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/BRUSSON) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007013 | Challand-Saint-Anselme | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/CHALLAND-SAINT-ANSELME) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007014 | Challand Saint Victor | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/CHALLAND-SAINT-VICTOR) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007015 | Chambave | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/Chambave) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007016 | Chamois | unknown platform | [www.comune.chamois.ao.it](https://www.comune.chamois.ao.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 007017 | Champdepraz | website unreachable | – | – | website: no answer within 25 s |
+| 007018 | Champorcher | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/Champorcher) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007019 | Charvensod | website unreachable | – | – | website: no answer within 25 s |
+| 007020 | Chatillon | website unreachable | – | – | website: The response ended prematurely. (ResponseEnded) |
+| 007021 | Cogne | website unreachable | – | – | website: no answer within 25 s |
+| 007022 | Courmayeur | website unreachable | – | – | website: no answer within 25 s |
+| 007023 | Donnas | website unreachable | – | – | website: no answer within 25 s |
+| 007024 | Doues | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/Doues) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007025 | Emarese | website unreachable | – | – | website: no answer within 25 s |
+| 007026 | Etroubles | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/Etroubles) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007027 | Fenis | website unreachable | – | – | website: no answer within 25 s |
+| 007028 | Fontainemore | unknown platform | [www.comune.fontainemore.ao.it](https://www.comune.fontainemore.ao.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 007029 | Gaby | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/Gaby) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007030 | Gignod | website unreachable | – | – | website: no answer within 25 s |
+| 007031 | Gressan | website unreachable | – | – | website: no answer within 25 s |
+| 007032 | Gressoney-la-trinite' | unknown platform | [www.comune.gressoneylatrinite.ao.it](https://www.comune.gressoneylatrinite.ao.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 007033 | Gressoney-Saint-Jean | unknown platform | [www.comune.gressoneystjean.ao.it](https://www.comune.gressoneystjean.ao.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 007034 | Hone | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/Hone) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007035 | Introd | website unreachable | – | – | website: no answer within 25 s |
+| 007036 | Issime | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/Issime) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007037 | Issogne | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/issogne/) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007038 | Jovencan | website unreachable | – | – | website: no answer within 25 s |
+| 007039 | La Magdeleine | unknown platform | [www.comune.la-magdeleine.ao.it](https://www.comune.la-magdeleine.ao.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 007040 | La Salle | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/La-Salle) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007041 | La Thuile | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/la-thuile) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007042 | Lillianes | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/Lillianes) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007043 | Montjovet | website unreachable | – | – | website: no answer within 25 s |
+| 007044 | Morgex | website unreachable | – | – | website: no answer within 25 s |
+| 007045 | Nus | website unreachable | – | – | website: no answer within 25 s |
+| 007046 | Ollomont | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/Ollomont) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007047 | Oyace | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/Oyace) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007048 | Perloz | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/Perloz) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007049 | Pollein | website unreachable | – | – | website: no answer within 25 s |
+| 007050 | Pontboset | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/Pontboset) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007051 | Pontey | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/Pontey) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007052 | Pont-Saint-Martin | website unreachable | – | – | website: no answer within 25 s |
+| 007053 | Pre'-saint-didier | website unreachable | – | – | website: no answer within 25 s |
+| 007054 | Quart | website unreachable | – | – | website: no answer within 25 s |
+| 007055 | Rhemes-notre-dame | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/Rhemes-Notre-Dame) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007056 | Rhemes-Saint-Georges | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/Rhemes-Saint-Georges) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007057 | Roisan | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/Roisan) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007058 | Saint-Christophe | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/Saint-Christophe) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007059 | Saint-denis | website unreachable | – | – | website: no answer within 25 s |
+| 007060 | Saint-Marcel | website unreachable | – | – | website: no answer within 25 s |
+| 007061 | Saint-nicolas | website unreachable | – | – | website: no answer within 25 s |
+| 007062 | Saint-Oyen | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/Saint-Oyen) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007063 | Saint-Pierre | website unreachable | – | – | website: no answer within 25 s |
+| 007064 | Saint Rhemy en Bosses | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/Saint-Rhemy-En-Bosses) | trasparenza.partout.it | transparency page: no answer within 25 s |
+| 007065 | Saint-vincent | website unreachable | – | – | website: connection refused or reset (Connection refused) |
+| 007066 | Sarre | website unreachable | – | – | website: no answer within 25 s |
+| 007067 | Torgnon | unknown platform | [www.comune.torgnon.ao.it](https://www.comune.torgnon.ao.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 007068 | Valgrisenche | website unreachable | – | – | website: no answer within 25 s |
+| 007069 | Valpelline | website unreachable | – | – | website: no answer within 25 s |
+| 007070 | Valsavarenche | website unreachable | – | – | website: no answer within 25 s |
+| 007071 | Valtournenche | website unreachable | – | – | website: no answer within 25 s |
+| 007072 | Verrayes | website unreachable | – | – | website: no answer within 25 s |
+| 007073 | Verres | website unreachable | – | – | website: no answer within 25 s |
+| 007074 | Villeneuve | website unreachable | – | – | website: no answer within 25 s |
+| 008002 | Apricale | website unreachable | – | – | no usable website address in IndicePA |
+| 008005 | Aurigo | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 008008 | Bordighera | unknown platform | [trasparenza.bordighera.it](https://trasparenza.bordighera.it/) | trasparenza.bordighera.it | – |
+| 008010 | Borgomaro | unknown platform | [atborgomaro.diaphanum.it](https://atborgomaro.diaphanum.it/amministrazione-trasparente) | atborgomaro.diaphanum.it | transparency page: HTTP 500 |
+| 008019 | Chiusanico | unknown platform | [atchiusanico.diaphanum.it](https://atchiusanico.diaphanum.it/amministrazione-trasparente) | atchiusanico.diaphanum.it | – |
+| 008025 | Diano Arentino | unknown platform | [atdianoarentino.diaphanum.it](https://atdianoarentino.diaphanum.it/amministrazione-trasparente) | atdianoarentino.diaphanum.it | – |
+| 008026 | Diano Castello | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 008027 | Diano Marina | unknown platform | [atdianomarina.diaphanum.it](https://atdianomarina.diaphanum.it/amministrazione-trasparente) | atdianomarina.diaphanum.it | – |
+| 008028 | Diano San Pietro | unknown platform | [dianosanpietro.diaphanum.it](https://dianosanpietro.diaphanum.it/AmministrazioneTrasparente) | dianosanpietro.diaphanum.it | transparency page: HTTP 403 |
+| 008029 | Dolceacqua | website unreachable | – | – | website: the address does not exist (DNS) |
+| 008030 | Dolcedo | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 008032 | Isolabona | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 008033 | Lucinasco | unknown platform | [atlucinasco.diaphanum.it](https://atlucinasco.diaphanum.it/amministrazione-trasparente) | atlucinasco.diaphanum.it | – |
+| 008034 | Mendatica | unknown platform | [comune.mendatica.im.it](https://comune.mendatica.im.it/documenti/2688478/amministrazione-trasparente) | comune.mendatica.im.it | – |
+| 008039 | Ospedaletti | unknown platform | [www.comune.ospedaletti.im.it](https://www.comune.ospedaletti.im.it/amministrazione-trasparente-ospedaletti/) | WordPress 7.1.5 | – |
+| 008041 | Pietrabruna | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 008042 | Pieve di Teco | website unreachable | – | server: aruba-proxy | website: HTTP 301 |
+| 008044 | Pompeiana | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 008046 | Pornassio | unknown platform | [www.trasparenzaonline.info](http://www.trasparenzaonline.info/site/go907.asp?v=2684EC) | www.trasparenzaonline.info | – |
+| 008048 | Ranzo | unknown platform | [ranzo.diaphanum.it](https://ranzo.diaphanum.it/AmministrazioneTrasparente) | ranzo.diaphanum.it | transparency page: HTTP 403 |
+| 008050 | Riva Ligure | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 008051 | Rocchetta Nervina | no transparency link | – | server: aruba-proxy | no link to 'Amministrazione trasparente' on the home page |
+| 008053 | San Biagio della Cima | unknown platform | [comune.sanbiagiodellacima.im.it](https://comune.sanbiagiodellacima.im.it/trasparenza/) | WordPress 7.2 | – |
+| 009001 | Alassio | unknown platform | [www.comune.alassio.sv.it](https://www.comune.alassio.sv.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 009004 | Albisola Superiore | unknown platform | [comune.albisola-superiore.sv.it](https://comune.albisola-superiore.sv.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 009005 | Altare | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 009006 | Andora | unknown platform | [www.comune.andora.sv.it](https://www.comune.andora.sv.it/it/page/amministrazione-trasparente-comune) | www.comune.andora.sv.it | – |
+| 009007 | Arnasco | website unreachable | – | server: BitNinja-WafPro | website: HTTP 301 |
+| 009009 | Bardineto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 009010 | Bergeggi | unknown platform | [comune.bergeggi.sv.it](https://comune.bergeggi.sv.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 009011 | Boissano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 009012 | Borghetto Santo Spirito | unknown platform | [trasparenza.comune.borghettosantospirito.sv.it](https://trasparenza.comune.borghettosantospirito.sv.it/amministrazione-trasparente) | trasparenza.comune.borghettosantospirito.sv.it | – |
+| 009013 | Borgio Verezzi | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 009017 | Calizzano | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 009018 | Carcare | robots blocked | [carcare.halleyegov.it](https://carcare.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 009023 | Cengio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 009024 | Ceriale | unknown platform | [atceriale.diaphanum.it](https://atceriale.diaphanum.it/amministrazione-trasparente) | atceriale.diaphanum.it | – |
+| 009027 | Dego | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 009028 | Erli | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 009029 | Finale Ligure | unknown platform | [atfinaleligure.diaphanum.it](https://atfinaleligure.diaphanum.it/amministrazione-trasparente) | atfinaleligure.diaphanum.it | – |
+| 009030 | Garlenda | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 009031 | Giustenice | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 009033 | Laigueglia | unknown platform | [trasparenza.comune.laigueglia.sv.it](https://trasparenza.comune.laigueglia.sv.it/) | Joomla! - Open Source Content Management | – |
+| 009034 | Loano | unknown platform | [comune.loano.sv.it](https://comune.loano.sv.it/it/page/trasparenza-amministrativa) | comune.loano.sv.it | – |
+| 009038 | Millesimo | unknown platform | [at.hitekinformatica.it](https://at.hitekinformatica.it/?ente=KSIDS017) | at.hitekinformatica.it | – |
+| 009039 | Mioglia | robots blocked | [mioglia.halleyegov.it](https://mioglia.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 009040 | Murialdo | website unreachable | – | server: aruba-proxy | website: HTTP 302 |
+| 009044 | Orco Feglino | unknown platform | [comune.orcofeglino.sv.it](https://comune.orcofeglino.sv.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 009045 | Ortovero | unknown platform | [amministrazionetrasparente.comune.ortovero.sv.it](https://amministrazionetrasparente.comune.ortovero.sv.it/) | amministrazionetrasparente.comune.ortovero.sv.it | transparency page: HTTP 302 |
+| 009046 | Osiglia | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
+| 009047 | Pallare | website unreachable | – | – | website: no answer within 25 s |
+| 009049 | Pietra Ligure | unknown platform | [comune.pietraligure.sv.it](https://comune.pietraligure.sv.it/documento/tipologia/documento-amministrazione-trasparente/) | WordPress 7.2 | – |
+| 009052 | Quiliano | unknown platform | [www.comune.quiliano.sv.it](https://www.comune.quiliano.sv.it/index.php/servizi-online/1132-amministrazione-trasparente) | Joomla! - Open Source Content Management | – |
+| 009053 | Rialto | unknown platform | [atrialto.diaphanum.it](https://atrialto.diaphanum.it/amministrazione-trasparente) | atrialto.diaphanum.it | – |
+| 009056 | Savona | unknown platform | [documentale.comune.savona.it](https://documentale.comune.savona.it/L190/) | documentale.comune.savona.it | – |
+| 009057 | Spotorno | unknown platform | [comune.spotorno.sv.it](https://comune.spotorno.sv.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 009058 | Stella | website unreachable | – | server: LiteSpeed | website: HTTP 301 |
+| 009059 | Stellanello | unknown platform | [stellanello.diaphanum.it](https://stellanello.diaphanum.it/AmministrazioneTrasparente) | stellanello.diaphanum.it | transparency page: HTTP 403 |
+| 009060 | Testico | robots blocked | [testico.halleyegov.it](https://testico.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 009061 | Toirano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 009065 | Varazze | robots blocked | – | – | website: robots.txt forbids automated access |
+| 009066 | Vendone | unknown platform | [amministrazionetrasparente.comune.vendone.sv.it](https://amministrazionetrasparente.comune.vendone.sv.it/) | amministrazionetrasparente.comune.vendone.sv.it | transparency page: HTTP 302 |
+| 009069 | Zuccarello | website unreachable | – | server: BitNinja-WafPro | website: HTTP 403 |
+| 010001 | Arenzano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010002 | Avegno | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010003 | Bargagli | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010004 | Bogliasco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010005 | Borzonasca | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010006 | Busalla | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 010007 | Camogli | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010009 | Campomorone | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010010 | Carasco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010011 | Casarza Ligure | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010012 | Casella | robots blocked | [www.studiok.it](http://www.studiok.it/trasparenza/casella/) | www.studiok.it | transparency page: robots.txt forbids automated access |
+| 010013 | Castiglione Chiavarese | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010016 | Cicagna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010017 | Cogoleto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010018 | Cogorno | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010020 | Crocefieschi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010023 | Favale di Malvaro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010024 | Fontanigorda | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010025 | Genova | unknown platform | [smart.comune.genova.it](https://smart.comune.genova.it/amministrazionetrasparente) | Drupal 7 (https://www.drupal.org) | – |
+| 010026 | Gorreto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010027 | Isola del Cantone | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/isoladelcantone/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 010028 | Lavagna | unknown platform | [atlavagna.diaphanum.it](https://atlavagna.diaphanum.it/amministrazione-trasparente) | atlavagna.diaphanum.it | – |
+| 010030 | Lorsica | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010032 | Masone | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010034 | Mezzanego | website unreachable | – | server: Apache | website: HTTP 301 |
+| 010035 | Mignanego | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010036 | Moconesi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010037 | Moneglia | robots blocked | – | – | website: robots.txt forbids automated access |
+| 010038 | Montebruno | robots blocked | [montebruno.halleyegov.it](https://montebruno.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 010039 | Montoggio | unknown platform | [www.comunemontoggioge.it](https://www.comunemontoggioge.it/amministrazione-trasparente/) | WordPress 7.1.5 | – |
+| 010042 | Orero | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010043 | Pieve Ligure | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010044 | Portofino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010047 | Recco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010048 | Rezzoaglio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010050 | Rondanina | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 010051 | Rossiglione | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010056 | Santo Stefano D'Aveto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010059 | Sestri Levante | unknown platform | [atsestrilevante.diaphanum.it](https://atsestrilevante.diaphanum.it/amministrazione-trasparente) | atsestrilevante.diaphanum.it | – |
+| 010063 | Tribogna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010064 | Uscio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 010065 | Valbrevenna | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/valbrevenna/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 010066 | Vobbia | website unreachable | – | server: Apache | website: HTTP 403 |
 | 056002 | Arlena di Castro | website unreachable | – | – | no usable website address in IndicePA |
 | 056004 | Barbarano Romano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 056007 | Blera | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
@@ -1563,6 +2259,1314 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | ISTAT | Municipality | Website | Website platform | Transparency platform | Adapter |
 |---|---|---|---|---|---|
+| 001001 | Aglie' | [www.comune.aglie.to.it](https://www.comune.aglie.to.it/it-it/home) | – | – | – |
+| 001002 | Airasca | [www.comune.airasca.to.it](https://www.comune.airasca.to.it/) | – | – | – |
+| 001003 | Ala di Stura | [www.comunealadistura.it](https://www.comunealadistura.it/) | – | – | – |
+| 001004 | Albiano d'Ivrea | [www.comune.albianodivrea.to.it](https://www.comune.albianodivrea.to.it/it-it/home) | – | – | – |
+| 001006 | Almese | [comune.almese.to.it](https://comune.almese.to.it/) | wordpress-agid | – | – |
+| 001007 | Alpette | [www.comune.alpette.to.it](https://www.comune.alpette.to.it/it-it/home) | – | – | – |
+| 001008 | Alpignano | [www.comune.alpignano.to.it](https://www.comune.alpignano.to.it/it-it/home) | – | halley | planned |
+| 001009 | Andezeno | [www.comune.andezeno.to.it](https://www.comune.andezeno.to.it/it-it/home) | – | – | – |
+| 001010 | Andrate | [www.comune.andrate.to.it](https://www.comune.andrate.to.it/) | – | siscom | available |
+| 001011 | Angrogna | [www.comune.angrogna.to.it](https://www.comune.angrogna.to.it/) | siscom | siscom | available |
+| 001012 | Arignano | [comune.arignano.to.it](https://comune.arignano.to.it/) | wordpress-agid | – | – |
+| 001013 | Avigliana | [www.comune.avigliana.to.it](https://www.comune.avigliana.to.it/it-it/home) | – | maggioli-jcitygov | available |
+| 001014 | Azeglio | [www.comune.azeglio.to.it](https://www.comune.azeglio.to.it/it-it/home) | – | – | – |
+| 001015 | Bairo | [comune.bairo.to.it](https://comune.bairo.to.it/) | – | – | – |
+| 001016 | Balangero | [www.comune.balangero.to.it](https://www.comune.balangero.to.it/) | – | siscom | available |
+| 001017 | Baldissero Canavese | [www.comune.baldisserocanavese.to.it](https://www.comune.baldisserocanavese.to.it/it-it/home) | – | – | – |
+| 001018 | Baldissero Torinese | [comune.baldisserotorinese.to.it](https://comune.baldisserotorinese.to.it/) | wordpress-agid | – | – |
+| 001019 | Balme | [www.comune.balme.to.it](https://www.comune.balme.to.it/) | – | siscom | available |
+| 001020 | Banchette | [www.comune.banchette.to.it](https://www.comune.banchette.to.it/it-it/home) | – | siscom | available |
+| 001021 | Barbania | [www.comune.barbania.to.it](https://www.comune.barbania.to.it/it-it/home) | – | – | – |
+| 001022 | Bardonecchia | [comune.bardonecchia.to.it](https://comune.bardonecchia.to.it/) | wordpress-agid | – | – |
+| 001023 | Barone Canavese | [www.comune.barone.to.it](https://www.comune.barone.to.it/it-it/home) | – | – | – |
+| 001024 | Beinasco | [comune.beinasco.to.it](https://comune.beinasco.to.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 001025 | Bibiana | [www.comune.bibiana.to.it](https://www.comune.bibiana.to.it/) | – | siscom | available |
+| 001026 | Bobbio Pellice | [www.comune.bobbiopellice.to.it](https://www.comune.bobbiopellice.to.it/) | – | siscom | available |
+| 001027 | Bollengo | [www.comune.bollengo.to.it](https://www.comune.bollengo.to.it/it-it/home) | – | – | – |
+| 001028 | Borgaro Torinese | [www.comune.borgaro-torinese.to.it](https://www.comune.borgaro-torinese.to.it/) | wordpress-agid | halley | planned |
+| 001029 | Borgiallo | [www.comune.borgiallo.to.it](https://www.comune.borgiallo.to.it/it-it/home) | – | – | – |
+| 001030 | Borgofranco D'Ivrea | [www.comune.borgofranco.to.it](https://www.comune.borgofranco.to.it/it-it/home) | – | – | – |
+| 001031 | Borgomasino | [www.comune.borgomasino.to.it](https://www.comune.borgomasino.to.it/it-it/home) | – | – | – |
+| 001032 | Borgone Susa | [www.comune.borgonesusa.to.it](https://www.comune.borgonesusa.to.it/) | wordpress | – | – |
+| 001033 | Bosconero | [www.bosconerocanavese.it](https://www.bosconerocanavese.it/) | – | – | – |
+| 001034 | Brandizzo | [www.comune.brandizzo.to.it](https://www.comune.brandizzo.to.it/it-it/home) | – | traspare | available |
+| 001035 | Bricherasio | [www.comune.bricherasio.to.it](https://www.comune.bricherasio.to.it/it-it/home) | – | – | – |
+| 001036 | Brosso | [www.comune.brosso.to.it](https://www.comune.brosso.to.it/it-it/home) | – | – | – |
+| 001037 | Brozolo | [comune.brozolo.to.it](https://comune.brozolo.to.it/) | wordpress-agid | halley | planned |
+| 001038 | Bruino | [comune.bruino.to.it](https://comune.bruino.to.it/) | wordpress-agid | – | – |
+| 001039 | Brusasco | [www.comune.brusasco.to.it](https://www.comune.brusasco.to.it/) | – | siscom | available |
+| 001040 | Bruzolo | [www.comune.bruzolo.to.it](https://www.comune.bruzolo.to.it/) | – | siscom | available |
+| 001041 | Buriasco | [comune.buriasco.to.it](https://comune.buriasco.to.it/) | – | – | – |
+| 001042 | Burolo | [www.comune.burolo.to.it](https://www.comune.burolo.to.it/) | – | – | – |
+| 001043 | Busano | [www.comune.busano.to.it](https://www.comune.busano.to.it/it-it/home) | – | – | – |
+| 001044 | Bussoleno | [www.comune.bussoleno.to.it](https://www.comune.bussoleno.to.it/it-it/home) | – | – | – |
+| 001045 | Buttigliera Alta | [www.comune.buttiglieraalta.to.it](https://www.comune.buttiglieraalta.to.it/it-it/home) | – | – | – |
+| 001046 | Cafasse | [comune.cafasse.to.it](https://comune.cafasse.to.it/) | wordpress-agid | – | – |
+| 001047 | Caluso | [comune.caluso.to.it](https://comune.caluso.to.it/) | wordpress-agid | – | – |
+| 001048 | Cambiano | [comune.cambiano.to.it](https://comune.cambiano.to.it/) | wordpress-agid | – | – |
+| 001049 | Campiglione Fenile | [comune.campiglionefenile.to.it](https://comune.campiglionefenile.to.it/) | wordpress-agid | – | – |
+| 001050 | Candia Canavese | [www.comune.candia.to.it](https://www.comune.candia.to.it/it-it/home) | – | – | – |
+| 001051 | Candiolo | [www.comune.candiolo.torino.it](https://www.comune.candiolo.torino.it/) | municipium | wordpress-agid | available |
+| 001052 | Canischio | [www.comune.canischio.to.it](https://www.comune.canischio.to.it/it-it/home) | – | – | – |
+| 001053 | Cantalupa | [www.comune.cantalupa.to.it](https://www.comune.cantalupa.to.it/) | – | – | – |
+| 001054 | Cantoira | [www.comune.cantoira.to.it](https://www.comune.cantoira.to.it/it-it/home) | – | – | – |
+| 001055 | Caprie | [www.comune.caprie.to.it](https://www.comune.caprie.to.it/it-it/home) | – | – | – |
+| 001056 | Caravino | [comune.caravino.to.it](https://comune.caravino.to.it/) | – | – | – |
+| 001057 | Carema | [www.comune.carema.to.it](https://www.comune.carema.to.it/it-it/home) | – | – | – |
+| 001058 | Carignano | [www.comune.carignano.to.it](https://www.comune.carignano.to.it/) | – | siscom | available |
+| 001059 | Carmagnola | [www.comune.carmagnola.to.it](https://www.comune.carmagnola.to.it/) | – | isweb | none |
+| 001060 | Casalborgone | [www.comune.casalborgone.to.it](https://www.comune.casalborgone.to.it/it-it/home) | – | – | – |
+| 001061 | Cascinette di Ivrea | [www.comune.cascinette.to.it](https://www.comune.cascinette.to.it/it-it/home) | – | – | – |
+| 001062 | Caselette | [www.comune.caselette.to.it](https://www.comune.caselette.to.it/it-it/home) | – | – | – |
+| 001063 | Caselle Torinese | [www.comune.caselle-torinese.to.it](https://www.comune.caselle-torinese.to.it/it) | municipium | maggioli-jcitygov | available |
+| 001064 | Castagneto Po | [www.comune.castagnetopo.to.it](https://www.comune.castagnetopo.to.it/) | – | siscom | available |
+| 001065 | Castagnole Piemonte | [www.comune.castagnolepiemonte.to.it](https://www.comune.castagnolepiemonte.to.it/) | – | siscom | available |
+| 001066 | Castellamonte | [www.comune.castellamonte.to.it](https://www.comune.castellamonte.to.it/it-it/home) | – | – | – |
+| 001067 | Castelnuovo Nigra | [comune.castelnuovonigra.to.it](https://comune.castelnuovonigra.to.it/it-it/home) | – | – | – |
+| 001068 | Castiglione Torinese | [www.comune.castiglionetorinese.to.it](https://www.comune.castiglionetorinese.to.it/) | – | siscom | available |
+| 001069 | Cavagnolo | [comune.cavagnolo.to.it](https://comune.cavagnolo.to.it/) | wordpress-agid | – | – |
+| 001070 | Cavour | [www.comune.cavour.to.it](https://www.comune.cavour.to.it/) | – | siscom | available |
+| 001071 | Cercenasco | [www.comune.cercenasco.to.it](https://www.comune.cercenasco.to.it/) | – | – | – |
+| 001072 | Ceres | [www.comune.ceres.to.it](https://www.comune.ceres.to.it/) | – | siscom | available |
+| 001073 | Ceresole Reale | [comune.ceresolereale.to.it](https://comune.ceresolereale.to.it/) | – | – | – |
+| 001074 | Cesana Torinese | [www.comune.cesana.to.it](https://www.comune.cesana.to.it/it-it/home) | – | siscom | available |
+| 001075 | Chialamberto | [www.comune.chialamberto.to.it](https://www.comune.chialamberto.to.it/it-it/home) | – | soluzionipa-openweb | none |
+| 001076 | Chianocco | [www.comune.chianocco.to.it](https://www.comune.chianocco.to.it/) | opencity | halley | planned |
+| 001077 | Chiaverano | [comune.chiaverano.to.it](https://comune.chiaverano.to.it/it-it/home) | – | – | – |
+| 001078 | Chieri | [www.comune.chieri.to.it](https://www.comune.chieri.to.it/it) | municipium | maggioli-jcitygov | available |
+| 001079 | Chiesanuova | [www.comune.chiesanuova.to.it](https://www.comune.chiesanuova.to.it/it-it/home) | – | – | – |
+| 001080 | Chiomonte | [www.comune.chiomonte.to.it](https://www.comune.chiomonte.to.it/) | – | siscom | available |
+| 001081 | Chiusa di San Michele | [www.comune.chiusadisanmichele.to.it](https://www.comune.chiusadisanmichele.to.it/it-it/home) | – | – | – |
+| 001082 | Chivasso | [www.comune.chivasso.to.it](https://www.comune.chivasso.to.it/it) | municipium | maggioli-jcitygov | available |
+| 001083 | Ciconio | [www.comune.ciconio.to.it](https://www.comune.ciconio.to.it/it-it/home) | – | – | – |
+| 001084 | Cintano | [www.comune.cintano.to.it](https://www.comune.cintano.to.it/it-it/home) | – | – | – |
+| 001085 | Cinzano | [www.comune.cinzano.to.it](https://www.comune.cinzano.to.it/) | – | siscom | available |
+| 001086 | Cirie' | [www.comune.cirie.to.it](https://www.comune.cirie.to.it/it) | municipium | traspare | available |
+| 001087 | Claviere | [www.comune.claviere.to.it](https://www.comune.claviere.to.it/it-it/home) | – | siscom | available |
+| 001088 | Coassolo Torinese | [www.comune.coassolo.to.it](https://www.comune.coassolo.to.it/) | – | – | – |
+| 001089 | Coazze | [www.comune.coazze.to.it](https://www.comune.coazze.to.it/) | – | siscom | available |
+| 001090 | Collegno | [www.comune.collegno.to.it](https://www.comune.collegno.to.it/) | – | – | – |
+| 001091 | Colleretto Castelnuovo | [www.comune.collerettocastelnuovo.to.it](https://www.comune.collerettocastelnuovo.to.it/it-it/home) | – | – | – |
+| 001092 | Colleretto Giacosa | [www.comune.collerettogiacosa.to.it](https://www.comune.collerettogiacosa.to.it/it-it/home) | – | – | – |
+| 001093 | Condove | [www.comune.condove.to.it](https://www.comune.condove.to.it/it-it/home) | – | – | – |
+| 001094 | Corio | [comune.corio.to.it](https://comune.corio.to.it/) | wordpress-agid | – | – |
+| 001095 | Cossano Canavese | [www.comune.cossano.to.it](https://www.comune.cossano.to.it/it-it/home) | – | – | – |
+| 001096 | Cuceglio | [www.comune.cuceglio.to.it](https://www.comune.cuceglio.to.it/it-it/home) | – | – | – |
+| 001097 | Cumiana | [www.comune.cumiana.to.it](https://www.comune.cumiana.to.it/) | – | siscom | available |
+| 001098 | Cuorgne' | [www.comune.cuorgne.to.it](https://www.comune.cuorgne.to.it/it-it/home) | – | – | – |
+| 001099 | Druento | [www.comune.druento.to.it](https://www.comune.druento.to.it/) | – | siscom | available |
+| 001100 | Exilles | [comune.exilles.to.it](https://comune.exilles.to.it/) | wordpress-agid | – | – |
+| 001101 | Favria | [comune.favria.to.it](https://comune.favria.to.it/) | – | traspare | available |
+| 001102 | Feletto | [www.comune.feletto.to.it](https://www.comune.feletto.to.it/it-it/home) | – | – | – |
+| 001103 | Fenestrelle | [www.comune.fenestrelle.to.it](https://www.comune.fenestrelle.to.it/) | – | – | – |
+| 001104 | Fiano | [www.comune.fiano.to.it](https://www.comune.fiano.to.it/it-it/home) | – | – | – |
+| 001105 | Fiorano Canavese | [www.comune.fioranocanavese.to.it](https://www.comune.fioranocanavese.to.it/) | – | – | – |
+| 001106 | Foglizzo | [www.comune.foglizzo.to.it](https://www.comune.foglizzo.to.it/) | – | – | – |
+| 001107 | Forno Canavese | [www.comune.fornocanavese.to.it](https://www.comune.fornocanavese.to.it/it-it/home) | – | – | – |
+| 001108 | Frassinetto | [www.comune.frassinetto.to.it](https://www.comune.frassinetto.to.it/it-it/home) | – | – | – |
+| 001109 | Front Canavese | [www.comune.front.to.it](https://www.comune.front.to.it/it-it/home) | – | – | – |
+| 001110 | Frossasco | [www.comune.frossasco.to.it](https://www.comune.frossasco.to.it/) | – | – | – |
+| 001111 | Garzigliana | [www.comune.garzigliana.to.it](https://www.comune.garzigliana.to.it/) | – | – | – |
+| 001112 | Gassino Torinese | [www.comune.gassino.to.it](https://www.comune.gassino.to.it/) | wordpress | maggioli-jcitygov | available |
+| 001113 | Germagnano | [www.comune.germagnano.to.it](https://www.comune.germagnano.to.it/it-it/home) | – | – | – |
+| 001114 | Giaglione | [www.comune.giaglione.to.it](https://www.comune.giaglione.to.it/it-it/home) | – | – | – |
+| 001115 | Giaveno | [www.comune.giaveno.to.it](https://www.comune.giaveno.to.it/it-it/home) | – | – | – |
+| 001116 | Givoletto | [www.comune.givoletto.to.it](https://www.comune.givoletto.to.it/it-it/home) | – | – | – |
+| 001117 | Gravere | [www.comune.gravere.to.it](https://www.comune.gravere.to.it/it-it/home) | – | – | – |
+| 001118 | Groscavallo | [www.comune.groscavallo.to.it](https://www.comune.groscavallo.to.it/) | – | – | – |
+| 001119 | Grosso | [www.comune.grosso.to.it](https://www.comune.grosso.to.it/it-it/home) | – | – | – |
+| 001120 | Grugliasco | [www.comune.grugliasco.to.it](https://www.comune.grugliasco.to.it/it) | municipium | maggioli-jcitygov | available |
+| 001121 | Ingria | [www.comune.ingria.to.it](https://www.comune.ingria.to.it/it-it/home) | – | – | – |
+| 001122 | Inverso Pinasca | [www.comune.inversopinasca.to.it](https://www.comune.inversopinasca.to.it/) | – | siscom | available |
+| 001123 | Isolabella | [comune.isolabella.to.it](https://comune.isolabella.to.it/) | – | – | – |
+| 001124 | Issiglio | [www.comune.issiglio.to.it](https://www.comune.issiglio.to.it/it-it/home) | – | – | – |
+| 001125 | Ivrea | [www.comune.ivrea.to.it](https://www.comune.ivrea.to.it/) | – | – | – |
+| 001126 | La Cassa | [www.comune.la-cassa.to.it](https://www.comune.la-cassa.to.it/) | – | siscom | available |
+| 001127 | La Loggia | [www.comune.laloggia.to.it](https://www.comune.laloggia.to.it/) | – | – | – |
+| 001128 | Lanzo Torinese | [www.comune.lanzotorinese.to.it](https://www.comune.lanzotorinese.to.it/) | – | siscom | available |
+| 001129 | Lauriano | [www.comune.lauriano.to.it](https://www.comune.lauriano.to.it/) | – | siscom | available |
+| 001130 | Leini' | [www.comune.leini.to.it](https://www.comune.leini.to.it/) | drupal | – | – |
+| 001131 | Lemie | [www.comune.lemie.to.it](https://www.comune.lemie.to.it/) | – | siscom | available |
+| 001132 | Lessolo | [www.comune.lessolo.to.it](https://www.comune.lessolo.to.it/it-it/home) | – | – | – |
+| 001133 | Levone | [www.comune.levone.to.it](https://www.comune.levone.to.it/it-it/home) | – | – | – |
+| 001134 | Locana | [www.comune.locana.to.it](https://www.comune.locana.to.it/it-it/home) | – | – | – |
+| 001135 | Lombardore | [comune.lombardore.to.it](https://comune.lombardore.to.it/) | wordpress-agid | – | – |
+| 001136 | Lombriasco | [www.comune.lombriasco.to.it](https://www.comune.lombriasco.to.it/) | – | siscom | available |
+| 001137 | Loranze' | [www.comuneloranze.to.it](https://www.comuneloranze.to.it/) | – | – | – |
+| 001139 | Luserna San Giovanni | [www.comune.luserna.to.it](https://www.comune.luserna.to.it/) | – | – | – |
+| 001140 | Lusernetta | [www.comune.lusernetta.to.it](https://www.comune.lusernetta.to.it/) | – | – | – |
+| 001141 | Lusiglie' | [www.comune.lusiglie.to.it](https://www.comune.lusiglie.to.it/) | halley | halley | planned |
+| 001142 | Macello | [comune.macello.to.it](https://comune.macello.to.it/) | – | – | – |
+| 001143 | Maglione | [www.comune.maglione.to.it](https://www.comune.maglione.to.it/it-it/home) | – | – | – |
+| 001144 | Marentino | [www.comune.marentino.to.it](https://www.comune.marentino.to.it/) | – | siscom | available |
+| 001145 | Massello | [www.comune.massello.to.it](https://www.comune.massello.to.it/) | – | – | – |
+| 001146 | Mathi | [comune.mathi.to.it](https://comune.mathi.to.it/) | wordpress-agid | – | – |
+| 001147 | Mattie | [www.comune.mattie.to.it](https://www.comune.mattie.to.it/) | wordpress | halley | planned |
+| 001148 | Mazze' | [www.comune.mazze.to.it](https://www.comune.mazze.to.it/) | – | – | – |
+| 001149 | Meana di Susa | [www.comune.meanadisusa.to.it](https://www.comune.meanadisusa.to.it/it-it/home) | – | halley | planned |
+| 001150 | Mercenasco | [www.comune.mercenasco.to.it](https://www.comune.mercenasco.to.it/it-it/home) | – | – | – |
+| 001152 | Mezzenile | [www.comune.mezzenile.to.it](https://www.comune.mezzenile.to.it/) | – | siscom | available |
+| 001153 | Mombello di Torino | [www.comune.mombelloditorino.to.it](https://www.comune.mombelloditorino.to.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 001154 | Mompantero | [www.comune.mompantero.to.it](https://www.comune.mompantero.to.it/) | wordpress | – | – |
+| 001155 | Monastero di Lanzo | [www.comune.monasterodilanzo.to.it](https://www.comune.monasterodilanzo.to.it/) | siscom | siscom | available |
+| 001156 | Moncalieri | [www.comune.moncalieri.to.it](https://www.comune.moncalieri.to.it/) | drupal | maggioli-jcitygov | available |
+| 001157 | Moncenisio | [comune.moncenisio.to.it](https://comune.moncenisio.to.it/) | wordpress-agid | – | – |
+| 001158 | Montaldo Torinese | [www.comune.montaldotorinese.to.it](https://www.comune.montaldotorinese.to.it/it-it/home) | – | – | – |
+| 001159 | Montalenghe | [www.comune.montalenghe.to.it](https://www.comune.montalenghe.to.it/it-it/home) | – | halley | planned |
+| 001160 | Montalto Dora | [www.comune.montalto-dora.to.it](https://www.comune.montalto-dora.to.it/it-it/home) | – | soluzionipa-openweb | none |
+| 001161 | Montanaro | [www.comune.montanaro.to.it](https://www.comune.montanaro.to.it/it-it/home) | – | – | – |
+| 001162 | Monteu da Po | [www.comune.monteudapo.to.it](https://www.comune.monteudapo.to.it/it-it/home) | – | – | – |
+| 001163 | Moriondo Torinese | [www.comune.moriondo.to.it](https://www.comune.moriondo.to.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 001164 | Nichelino | [comune.nichelino.to.it](https://comune.nichelino.to.it/) | wordpress-agid | – | – |
+| 001165 | Noasca | [www.comune.noasca.to.it](https://www.comune.noasca.to.it/it-it/home) | – | – | – |
+| 001166 | Nole | [www.comune.nole.to.it](https://www.comune.nole.to.it/it-it/home) | – | – | – |
+| 001167 | Nomaglio | [www.comune.nomaglio.to.it](https://www.comune.nomaglio.to.it/it-it/home) | – | – | – |
+| 001168 | None | [www.comune.none.to.it](https://www.comune.none.to.it/) | – | siscom | available |
+| 001169 | Novalesa | [www.comune.novalesa.to.it](https://www.comune.novalesa.to.it/) | opencity | – | – |
+| 001170 | Oglianico | [www.comune.oglianico.to.it](https://www.comune.oglianico.to.it/it-it/home) | – | – | – |
+| 001171 | Orbassano | [comune.orbassano.to.it](https://comune.orbassano.to.it/it) | municipium | maggioli-jcitygov | available |
+| 001172 | Orio Canavese | [www.comune.oriocanavese.to.it](https://www.comune.oriocanavese.to.it/it-it/home) | – | halley | planned |
+| 001173 | Osasco | [www.comune.osasco.to.it](https://www.comune.osasco.to.it/) | halley | halley | planned |
+| 001174 | Osasio | [www.comune.osasio.to.it](https://www.comune.osasio.to.it/) | – | siscom | available |
+| 001175 | Oulx | [comune.oulx.to.it](https://comune.oulx.to.it/) | wordpress-agid | apkappa-hypersic | available |
+| 001176 | Ozegna | [comune.ozegna.to.it](https://comune.ozegna.to.it/) | wordpress-agid | – | – |
+| 001177 | Palazzo Canavese | [www.comune.palazzocanavese.to.it](https://www.comune.palazzocanavese.to.it/it-it/home) | – | – | – |
+| 001178 | Pancalieri | [www.comune.pancalieri.to.it](https://www.comune.pancalieri.to.it/) | – | siscom | available |
+| 001179 | Parella | [www.comune.parella.to.it](https://www.comune.parella.to.it/it-it/home) | – | – | – |
+| 001180 | Pavarolo | [www.comune.pavarolo.to.it](https://www.comune.pavarolo.to.it/it-it/home) | – | – | – |
+| 001181 | Pavone Canavese | [www.comune.pavone.to.it](https://www.comune.pavone.to.it/it-it/home) | – | siscom | available |
+| 001183 | Pecetto Torinese | [www.comune.pecetto.to.it](https://www.comune.pecetto.to.it/it-it/home) | – | siscom | available |
+| 001184 | Perosa Argentina | [www.comune.perosaargentina.to.it](https://www.comune.perosaargentina.to.it/) | – | maggioli-jcitygov | available |
+| 001185 | Perosa Canavese | [www.comune.perosa-canavese.to.it](https://www.comune.perosa-canavese.to.it/) | – | – | – |
+| 001186 | Perrero | [www.comune.perrero.to.it](https://www.comune.perrero.to.it/) | – | – | – |
+| 001187 | Pertusio | [www.comune.pertusio.to.it](https://www.comune.pertusio.to.it/it-it/home) | – | – | – |
+| 001188 | Pessinetto | [www.comune.pessinetto.to.it](https://www.comune.pessinetto.to.it/it-it/home) | – | traspare | available |
+| 001189 | Pianezza | [www.comune.pianezza.to.it](https://www.comune.pianezza.to.it/it-it/home) | – | maggioli-sipal | planned |
+| 001190 | Pinasca | [comune.pinasca.to.it](https://comune.pinasca.to.it/) | wordpress-agid | – | – |
+| 001191 | Pinerolo | [www.comune.pinerolo.to.it](https://www.comune.pinerolo.to.it/) | drupal | maggioli-jcitygov | available |
+| 001192 | Pino Torinese | [comune.pinotorinese.to.it](https://comune.pinotorinese.to.it/) | wordpress-agid | halley | planned |
+| 001193 | Piobesi Torinese | [www.comune.piobesi.to.it](https://www.comune.piobesi.to.it/) | – | siscom | available |
+| 001194 | Piossasco | [www.comune.piossasco.to.it](https://www.comune.piossasco.to.it/) | drupal | maggioli-jcitygov | available |
+| 001195 | Piscina | [www.comune.piscina.to.it](https://www.comune.piscina.to.it/it-it/home) | – | – | – |
+| 001196 | Piverone | [www.comune.piverone.to.it](https://www.comune.piverone.to.it/) | – | – | – |
+| 001197 | Poirino | [www.comune.poirino.to.it](https://www.comune.poirino.to.it/) | halley | halley | planned |
+| 001198 | Pomaretto | [www.comune.pomaretto.to.it](https://www.comune.pomaretto.to.it/) | – | – | – |
+| 001199 | Pont Canavese | [www.comune.pontcanavese.to.it](https://www.comune.pontcanavese.to.it/it-it/home) | – | – | – |
+| 001200 | Porte | [www.comune.porte.to.it](https://www.comune.porte.to.it/) | – | – | – |
+| 001201 | Pragelato | [www.comune.pragelato.to.it](https://www.comune.pragelato.to.it/it-it/home) | – | siscom | available |
+| 001202 | Prali | [www.comune.prali.to.it](https://www.comune.prali.to.it/) | – | – | – |
+| 001203 | Pralormo | [www.comune.pralormo.to.it](https://www.comune.pralormo.to.it/it-it/home) | – | – | – |
+| 001204 | Pramollo | [www.comune.pramollo.to.it](https://www.comune.pramollo.to.it/) | – | – | – |
+| 001205 | Prarostino | [www.comune.prarostino.to.it](https://www.comune.prarostino.to.it/) | – | siscom | available |
+| 001206 | Prascorsano | [www.comune.prascorsano.to.it](https://www.comune.prascorsano.to.it/it-it/home) | – | – | – |
+| 001207 | Pratiglione | [www.comune.pratiglione.to.it](https://www.comune.pratiglione.to.it/it-it/home) | – | – | – |
+| 001208 | Quagliuzzo | [www.comune.quagliuzzo.to.it](https://www.comune.quagliuzzo.to.it/it-it/home) | – | – | – |
+| 001209 | Quassolo | [www.comune.quassolo.to.it](https://www.comune.quassolo.to.it/it-it/home) | – | – | – |
+| 001210 | Quincinetto | [www.comune.quincinetto.to.it](https://www.comune.quincinetto.to.it/it-it/home) | – | – | – |
+| 001211 | Reano | [www.comune.reano.to.it](https://www.comune.reano.to.it/it-it/home) | – | – | – |
+| 001212 | Ribordone | [www.comune.ribordone.to.it](https://www.comune.ribordone.to.it/it-it/home) | – | – | – |
+| 001213 | Rivalba | [www.comune.rivalba.to.it](https://www.comune.rivalba.to.it/) | – | siscom | available |
+| 001214 | Rivalta di Torino | [www.comune.rivalta.to.it](https://www.comune.rivalta.to.it/) | drupal | apkappa-hypersic | available |
+| 001215 | Riva presso Chieri | [comune.rivapressochieri.to.it](https://comune.rivapressochieri.to.it/) | wordpress-agid | – | – |
+| 001216 | Rivara | [www.comune.rivara.to.it](https://www.comune.rivara.to.it/it-it/home) | – | – | – |
+| 001217 | Rivarolo Canavese | [www.rivarolocanavese.it](https://www.rivarolocanavese.it/it-it/home) | – | – | – |
+| 001218 | Rivarossa | [www.comune.rivarossa.to.it](https://www.comune.rivarossa.to.it/it-it/home) | – | – | – |
+| 001219 | Rivoli | [www.comune.rivoli.to.it](https://www.comune.rivoli.to.it/) | opencity | – | – |
+| 001220 | Robassomero | [www.comune.robassomero.to.it](https://www.comune.robassomero.to.it/) | – | siscom | available |
+| 001221 | Rocca Canavese | [www.comune.roccacanavese.to.it](https://www.comune.roccacanavese.to.it/it-it/home) | – | – | – |
+| 001222 | Roletto | [www.comune.roletto.to.it](https://www.comune.roletto.to.it/) | – | siscom | available |
+| 001223 | Romano Canavese | [comune.romanocanavese.to.it](https://comune.romanocanavese.to.it/) | – | – | – |
+| 001224 | Ronco Canavese | [www.comune.roncocanavese.to.it](https://www.comune.roncocanavese.to.it/it-it/home) | – | – | – |
+| 001225 | Rondissone | [www.comune.rondissone.to.it](https://www.comune.rondissone.to.it/) | halley | halley | planned |
+| 001226 | Rora' | [www.comune.rora.to.it](https://www.comune.rora.to.it/) | – | siscom | available |
+| 001227 | Roure | [www.comune.roure.to.it](https://www.comune.roure.to.it/hh/index.php) | – | halley | planned |
+| 001228 | Rosta | [www.comune.rosta.to.it](https://www.comune.rosta.to.it/) | wordpress | – | – |
+| 001229 | Rubiana | [www.comune.rubiana.to.it](https://www.comune.rubiana.to.it/) | – | siscom | available |
+| 001230 | Rueglio | [www.comune.rueglio.to.it](https://www.comune.rueglio.to.it/it-it/home) | – | – | – |
+| 001231 | Salassa | [www.comune.salassa.to.it](https://www.comune.salassa.to.it/it-it/home) | – | – | – |
+| 001232 | Salbertrand | [comune.salbertrand.to.it](https://comune.salbertrand.to.it/) | wordpress-agid | – | – |
+| 001233 | Salerano Canavese | [www.comune.saleranocanavese.to.it](https://www.comune.saleranocanavese.to.it/it-it/home) | – | – | – |
+| 001234 | Salza di Pinerolo | [www.comune.salzadipinerolo.to.it](https://www.comune.salzadipinerolo.to.it/) | – | – | – |
+| 001235 | Samone | [www.comune.samone.to.it](https://www.comune.samone.to.it/it-it/home) | – | siscom | available |
+| 001236 | San Benigno Canavese | [comune.sanbenignocanavese.to.it](https://comune.sanbenignocanavese.to.it/) | wordpress-agid | – | – |
+| 001237 | San Carlo Canavese | [comune.sancarlocanavese.to.it](https://comune.sancarlocanavese.to.it/) | – | – | – |
+| 001238 | San Colombano Belmonte | [www.comune.sancolombanobelmonte.to.it](https://www.comune.sancolombanobelmonte.to.it/it-it/home) | – | – | – |
+| 001239 | San Didero | [www.comune.sandidero.to.it](https://www.comune.sandidero.to.it/) | wordpress | soluzionipa-openweb | none |
+| 001240 | San Francesco al Campo | [www.comune.sanfrancescoalcampo.to.it](https://www.comune.sanfrancescoalcampo.to.it/it-it/home) | – | – | – |
+| 001241 | Sangano | [www.comune.sangano.to.it](https://www.comune.sangano.to.it/) | halley | halley | planned |
+| 001242 | San Germano Chisone | [www.comune.sangermanochisone.to.it](https://www.comune.sangermanochisone.to.it/) | – | siscom | available |
+| 001243 | San Gillio | [www.comune.sangillio.to.it](https://www.comune.sangillio.to.it/) | – | siscom | available |
+| 001244 | San Giorgio Canavese | [www.comune.sangiorgiocanavese.to.it](https://www.comune.sangiorgiocanavese.to.it/it-it/home) | – | – | – |
+| 001245 | San Giorio di Susa | [www.comune.sangioriodisusa.to.it](https://www.comune.sangioriodisusa.to.it/) | – | siscom | available |
+| 001246 | San Giusto Canavese | [comune.sangiustocanavese.to.it](https://comune.sangiustocanavese.to.it/) | – | – | – |
+| 001247 | San Martino Canavese | [comune.sanmartinocanavese.to.it](https://comune.sanmartinocanavese.to.it/it-it/home) | – | – | – |
+| 001248 | San Maurizio Canavese | [www.comune.sanmauriziocanavese.to.it](https://www.comune.sanmauriziocanavese.to.it/it-it/home) | – | – | – |
+| 001249 | San Mauro Torinese | [comune.sanmaurotorinese.to.it](https://comune.sanmaurotorinese.to.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 001250 | San Pietro Val Lemina | [www.comune.sanpietrovallemina.to.it](https://www.comune.sanpietrovallemina.to.it/) | – | siscom | available |
+| 001251 | San Ponso | [www.comune.sanponso.to.it](https://www.comune.sanponso.to.it/it-it/home) | – | – | – |
+| 001252 | San Raffaele Cimena | [www.comune.sanraffaelecimena.to.it](https://www.comune.sanraffaelecimena.to.it/) | – | siscom | available |
+| 001253 | San Sebastiano da Po | [www.comune.sansebastianodapo.to.it](https://www.comune.sansebastianodapo.to.it/) | – | siscom | available |
+| 001254 | San Secondo di Pinerolo | [www.comune.sansecondodipinerolo.to.it](https://www.comune.sansecondodipinerolo.to.it/) | – | siscom | available |
+| 001255 | Sant'Ambrogio di Torino | [www.comune.santambrogioditorino.to.it](https://www.comune.santambrogioditorino.to.it/) | siscom | siscom | available |
+| 001256 | Sant'Antonino di Susa | [www.comune.santantoninodisusa.to.it](https://www.comune.santantoninodisusa.to.it/it-it/home) | – | – | – |
+| 001257 | Santena | [www.comune.santena.to.it](https://www.comune.santena.to.it/) | – | siscom | available |
+| 001258 | Sauze di Cesana | [www.comune.sauzedicesana.to.it](https://www.comune.sauzedicesana.to.it/it-it/home) | – | siscom | available |
+| 001259 | Sauze d'Oulx | [www.comune.sauzedoulx.to.it](https://www.comune.sauzedoulx.to.it/it-it/home) | – | siscom | available |
+| 001260 | Scalenghe | [www.comune.scalenghe.to.it](https://www.comune.scalenghe.to.it/) | – | – | – |
+| 001261 | Scarmagno | [www.comune.scarmagno.to.it](https://www.comune.scarmagno.to.it/it-it/home) | – | – | – |
+| 001262 | Sciolze | [www.comune.sciolze.to.it](https://www.comune.sciolze.to.it/it-it/home) | – | – | – |
+| 001263 | Sestriere | [www.comune.sestriere.to.it](https://www.comune.sestriere.to.it/it-it/home) | – | siscom | available |
+| 001264 | Settimo Rottaro | [www.comune.settimorottaro.to.it](https://www.comune.settimorottaro.to.it/it-it/home) | – | – | – |
+| 001265 | Settimo Torinese | [www.comune.settimo-torinese.to.it](https://www.comune.settimo-torinese.to.it/it) | municipium | maggioli-jcitygov | available |
+| 001266 | Settimo Vittone | [www.comune.settimovittone.to.it](https://www.comune.settimovittone.to.it/it-it/home) | – | – | – |
+| 001267 | Sparone | [www.comune.sparone.to.it](https://www.comune.sparone.to.it/it-it/home) | – | – | – |
+| 001268 | Strambinello | [www.comune.strambinello.to.it](https://www.comune.strambinello.to.it/it-it/home) | – | – | – |
+| 001269 | Strambino | [www.comune.strambino.to.it](https://www.comune.strambino.to.it/) | – | – | – |
+| 001270 | Susa | [www.comune.susa.to.it](https://www.comune.susa.to.it/it-it/home) | – | – | – |
+| 001271 | Tavagnasco | [www.comune.tavagnasco.to.it](https://www.comune.tavagnasco.to.it/it-it/home) | – | – | – |
+| 001272 | Torino | [www.comune.torino.it](https://www.comune.torino.it/) | drupal | – | – |
+| 001273 | Torrazza Piemonte | [www.comune.torrazzapiemonte.to.it](https://www.comune.torrazzapiemonte.to.it/it-it/home) | – | – | – |
+| 001274 | Torre Canavese | [torrecanavese.piemonte.it](https://torrecanavese.piemonte.it/) | – | – | – |
+| 001275 | Torre Pellice | [www.comune.torrepellice.to.it](https://www.comune.torrepellice.to.it/) | – | – | – |
+| 001276 | Trana | [www.comune.trana.to.it](https://www.comune.trana.to.it/) | siscom | siscom | available |
+| 001278 | Traversella | [comune.traversella.to.it](https://comune.traversella.to.it/) | – | – | – |
+| 001279 | Traves | [www.comune.traves.to.it](https://www.comune.traves.to.it/) | – | siscom | available |
+| 001280 | Trofarello | [www.comune.trofarello.to.it](https://www.comune.trofarello.to.it/) | – | siscom | available |
+| 001281 | Usseaux | [www.comune.usseaux.to.it](https://www.comune.usseaux.to.it/it-it/home) | – | siscom | available |
+| 001282 | Usseglio | [www.comune.usseglio.to.it](https://www.comune.usseglio.to.it/) | – | siscom | available |
+| 001283 | Vaie | [www.comune.vaie.to.it](https://www.comune.vaie.to.it/it-it/home) | – | – | – |
+| 001284 | Val della Torre | [www.comune.valdellatorre.to.it](https://www.comune.valdellatorre.to.it/it-it/home) | – | – | – |
+| 001285 | Valgioie | [www.comune.valgioie.to.it](https://www.comune.valgioie.to.it/it-it/home) | – | – | – |
+| 001286 | Vallo Torinese | [www.vallo-torinese.it](https://www.vallo-torinese.it/) | – | – | – |
+| 001287 | Valperga | [www.comune.valperga.to.it](https://www.comune.valperga.to.it/it-it/home) | – | – | – |
+| 001288 | Valprato Soana | [comune.valpratosoana.to.it](https://comune.valpratosoana.to.it/it-it/home) | – | – | – |
+| 001289 | Varisella | [www.comune.varisella.to.it](https://www.comune.varisella.to.it/it-it/home) | – | – | – |
+| 001290 | Vauda Canavese | [www.comune.vaudacanavese.to.it](https://www.comune.vaudacanavese.to.it/it-it/home) | – | – | – |
+| 001291 | Venaus | [www.comune.venaus.to.it](https://www.comune.venaus.to.it/it-it/home) | – | – | – |
+| 001292 | Venaria Reale | [www.comune.venariareale.to.it](https://www.comune.venariareale.to.it/it) | municipium | maggioli-jcitygov | available |
+| 001293 | Verolengo | [www.comuneverolengo.it](https://www.comuneverolengo.it/) | halley | halley | planned |
+| 001294 | Verrua Savoia | [www.comune.verruasavoia.to.it](https://www.comune.verruasavoia.to.it/) | – | siscom | available |
+| 001295 | Vestigne' | [www.comune.vestigne.to.it](https://www.comune.vestigne.to.it/it) | municipium | apkappa-hypersic | available |
+| 001296 | Vialfre' | [www.comune.vialfre.to.it](https://www.comune.vialfre.to.it/it-it/home) | – | – | – |
+| 001298 | Vidracco | [www.comune.vidracco.to.it](https://www.comune.vidracco.to.it/it-it/home) | – | – | – |
+| 001299 | Vigone | [www.comune.vigone.to.it](https://www.comune.vigone.to.it/) | – | – | – |
+| 001300 | Villafranca Piemonte | [www.comune.villafrancapiemonte.to.it](https://www.comune.villafrancapiemonte.to.it/) | – | – | – |
+| 001301 | Villanova Canavese | [www.comune.villanovacanavese.to.it](https://www.comune.villanovacanavese.to.it/) | halley | halley | planned |
+| 001302 | Villarbasse | [www.comune.villarbasse.to.it](https://www.comune.villarbasse.to.it/) | – | siscom | available |
+| 001303 | Villar Dora | [www.comune.villardora.to.it](https://www.comune.villardora.to.it/) | – | siscom | available |
+| 001304 | Villareggia | [www.comune.villareggia.to.it](https://www.comune.villareggia.to.it/) | – | siscom | available |
+| 001305 | Villar Focchiardo | [www.comune.villarfocchiardo.to.it](https://www.comune.villarfocchiardo.to.it/) | opencity | – | – |
+| 001306 | Villar Pellice | [www.comunevillarpellice.it](https://www.comunevillarpellice.it/) | siscom | siscom | available |
+| 001307 | Villar Perosa | [www.comune.villarperosa.to.it](https://www.comune.villarperosa.to.it/) | – | maggioli-jcitygov | available |
+| 001308 | Villastellone | [www.comune.villastellone.to.it](https://www.comune.villastellone.to.it/) | – | siscom | available |
+| 001309 | Vinovo | [www.comune.vinovo.to.it](https://www.comune.vinovo.to.it/it-it/home) | – | maggioli-jcitygov | available |
+| 001310 | Virle Piemonte | [www.comune.virlepiemonte.to.it](https://www.comune.virlepiemonte.to.it/) | – | siscom | available |
+| 001311 | Vische | [www.comune.vische.to.it](https://www.comune.vische.to.it/it-it/home) | – | – | – |
+| 001312 | Vistrorio | [www.comune.vistrorio.to.it](https://www.comune.vistrorio.to.it/it-it/home) | – | – | – |
+| 001313 | Viu' | [www.comune.viu.to.it](https://www.comune.viu.to.it/) | – | siscom | available |
+| 001314 | Volpiano | [www.comune.volpiano.to.it](https://www.comune.volpiano.to.it/it-it/home) | – | – | – |
+| 001315 | Volvera | [www.comune.volvera.to.it](https://www.comune.volvera.to.it/) | halley | halley | planned |
+| 001316 | Mappano | [www.comune.mappano.to.it](https://www.comune.mappano.to.it/) | – | siscom | available |
+| 001317 | Val di Chy | [www.comune.valdichy.to.it](https://www.comune.valdichy.to.it/it-it/home) | – | – | – |
+| 001318 | Valchiusa | [www.comune.valchiusa.to.it](https://www.comune.valchiusa.to.it/it-it/home) | – | – | – |
+| 002002 | Alagna Valsesia | [www.comune.alagnavalsesia.vc.it](https://www.comune.alagnavalsesia.vc.it/) | – | halley | planned |
+| 002003 | Albano Vercellese | [comune.albanovercellese.vc.it](https://comune.albanovercellese.vc.it/) | – | – | – |
+| 002004 | Alice Castello | [www.comune.alicecastello.vc.it](https://www.comune.alicecastello.vc.it/) | – | siscom | available |
+| 002006 | Arborio | [www.comune.arborio.vc.it](https://www.comune.arborio.vc.it/) | – | siscom | available |
+| 002007 | Asigliano Vercellese | [www.comune.asiglianovercellese.vc.it](https://www.comune.asiglianovercellese.vc.it/it-it/home) | – | – | – |
+| 002008 | Balmuccia | [www.comune.balmuccia.vc.it](https://www.comune.balmuccia.vc.it/it-it/home) | – | – | – |
+| 002009 | Balocco | [www.comunedibalocco.it](https://www.comunedibalocco.it/) | – | – | – |
+| 002011 | Bianze' | [www.comune.bianze.vc.it](https://www.comune.bianze.vc.it/) | – | siscom | available |
+| 002014 | Boccioleto | [www.comune.boccioleto.vc.it](https://www.comune.boccioleto.vc.it/it-it/home) | – | – | – |
+| 002015 | Borgo D'Ale | [comune.borgodale.vc.it](https://comune.borgodale.vc.it/) | – | siscom | available |
+| 002016 | Borgosesia | [www.comune.borgosesia.vc.it](https://www.comune.borgosesia.vc.it/) | siscom | siscom | available |
+| 002017 | Borgo Vercelli | [www.comune.borgovercelli.vc.it](https://www.comune.borgovercelli.vc.it/) | – | siscom | available |
+| 002021 | Buronzo | [www.comune.buronzo.vc.it](https://www.comune.buronzo.vc.it/) | – | siscom | available |
+| 002025 | Campertogno | [www.comune.campertogno.vc.it](https://www.comune.campertogno.vc.it/it-it/home) | – | – | – |
+| 002029 | Carcoforo | [www.comune.carcoforo.vc.it](https://www.comune.carcoforo.vc.it/it-it/home) | – | – | – |
+| 002030 | Caresana | [www.comune.caresana.vc.it](https://www.comune.caresana.vc.it/) | – | siscom | available |
+| 002031 | Caresanablot | [www.comune.caresanablot.vc.it](https://www.comune.caresanablot.vc.it/) | – | siscom | available |
+| 002032 | Carisio | [comune.carisio.vc.it](https://comune.carisio.vc.it/) | – | – | – |
+| 002033 | Casanova Elvo | [www.comune.casanovaelvo.vc.it](https://www.comune.casanovaelvo.vc.it/) | – | siscom | available |
+| 002035 | San Giacomo Vercellese | [www.comune.sangiacomovercellese.vc.it](https://www.comune.sangiacomovercellese.vc.it/it-it/home) | – | – | – |
+| 002041 | Cervatto | [www.comune.cervatto.vc.it](https://www.comune.cervatto.vc.it/) | – | siscom | available |
+| 002042 | Cigliano | [www.cigliano.net](https://www.cigliano.net/) | – | siscom | available |
+| 002043 | Civiasco | [comune.civiasco.vc.it](https://comune.civiasco.vc.it/it-it/home) | – | – | – |
+| 002045 | Collobiano | [comune.collobiano.vc.it](https://comune.collobiano.vc.it/) | – | – | – |
+| 002047 | Costanzana | [www.comune.costanzana.vc.it](https://www.comune.costanzana.vc.it/) | – | siscom | available |
+| 002048 | Cravagliana | [www.comune.cravagliana.vc.it](https://www.comune.cravagliana.vc.it/) | – | siscom | available |
+| 002049 | Crescentino | [www.comune.crescentino.vc.it](https://www.comune.crescentino.vc.it/) | – | siscom | available |
+| 002052 | Crova | [www.comune.crova.vc.it](https://www.comune.crova.vc.it/) | – | siscom | available |
+| 002054 | Desana | [comune.desana.vc.it](https://comune.desana.vc.it/) | – | – | – |
+| 002057 | Fobello | [www.comune.fobello.vc.it](https://www.comune.fobello.vc.it/) | – | siscom | available |
+| 002058 | Fontanetto Po | [www.comune.fontanettopo.vc.it](https://www.comune.fontanettopo.vc.it/) | – | – | – |
+| 002059 | Formigliana | [www.comune.formigliana.vc.it](https://www.comune.formigliana.vc.it/) | – | siscom | available |
+| 002061 | Gattinara | [www.comune.gattinara.vc.it](https://www.comune.gattinara.vc.it/) | – | siscom | available |
+| 002062 | Ghislarengo | [www.comune.ghislarengo.vc.it](https://www.comune.ghislarengo.vc.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 002065 | Greggio | [www.comune.greggio.vc.it](https://www.comune.greggio.vc.it/it-it/home) | – | traspare | available |
+| 002066 | Guardabosone | [www.comune.guardabosone.vc.it](https://www.comune.guardabosone.vc.it/it-it/home) | – | halley | planned |
+| 002067 | Lamporo | [www.comune.lamporo.vc.it](https://www.comune.lamporo.vc.it/home.html) | – | halley | planned |
+| 002068 | Lenta | [www.comune.lenta.vc.it](https://www.comune.lenta.vc.it/) | – | siscom | available |
+| 002070 | Lignana | [www.comune.lignana.vc.it](https://www.comune.lignana.vc.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 002071 | Livorno Ferraris | [www.comune.livornoferraris.vc.it](https://www.comune.livornoferraris.vc.it/it-it/home) | – | – | – |
+| 002072 | Lozzolo | [www.comune.lozzolo.vc.it](https://www.comune.lozzolo.vc.it/it-it/home) | – | – | – |
+| 002078 | Mollia | [www.comune.mollia.vc.it](https://www.comune.mollia.vc.it/) | – | siscom | available |
+| 002079 | Moncrivello | [www.comune.moncrivello.vc.it](https://www.comune.moncrivello.vc.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 002082 | Motta De' Conti | [www.comune.mottadeconti.vc.it](https://www.comune.mottadeconti.vc.it/) | wordpress-agid | – | – |
+| 002088 | Olcenengo | [www.comune.olcenengo.vc.it](https://www.comune.olcenengo.vc.it/) | – | siscom | available |
+| 002089 | Oldenico | [comune.oldenico.vc.it](https://comune.oldenico.vc.it/) | – | – | – |
+| 002090 | Palazzolo Vercellese | [www.comune.palazzolovercellese.vc.it](https://www.comune.palazzolovercellese.vc.it/) | – | siscom | available |
+| 002091 | Pertengo | [www.comune.pertengo.vc.it](https://www.comune.pertengo.vc.it/) | – | siscom | available |
+| 002093 | Pezzana | [www.comune.pezzana.vc.it](https://www.comune.pezzana.vc.it/) | – | siscom | available |
+| 002096 | Pila | [www.comune.pila.vc.it](https://www.comune.pila.vc.it/it-it/home) | – | – | – |
+| 002097 | Piode | [www.comune.piode.vc.it](https://www.comune.piode.vc.it/it-it/home) | – | – | – |
+| 002102 | Postua | [www.comune.postua.vc.it](https://www.comune.postua.vc.it/it-it/home) | – | halley | planned |
+| 002104 | Prarolo | [www.comune.prarolo.vc.it](https://www.comune.prarolo.vc.it/) | – | siscom | available |
+| 002107 | Quarona | [www.comune.quarona.vc.it](https://www.comune.quarona.vc.it/) | – | siscom | available |
+| 002108 | Quinto Vercellese | [comune.quintovercellese.vc.it](https://comune.quintovercellese.vc.it/) | – | – | – |
+| 002110 | Rassa | [www.comune.rassa.vc.it](https://www.comune.rassa.vc.it/it-it/home) | – | siscom | available |
+| 002113 | Rimella | [www.comune.rimella.vc.it](https://www.comune.rimella.vc.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 002115 | Rive | [www.comune.rive.vc.it](https://www.comune.rive.vc.it/) | – | – | – |
+| 002116 | Roasio | [www.comune.roasio.vc.it](https://www.comune.roasio.vc.it/) | – | siscom | available |
+| 002118 | Ronsecco | [www.comune.ronsecco.vc.it](https://www.comune.ronsecco.vc.it/) | – | siscom | available |
+| 002121 | Rossa | [www.comune.rossa.vc.it](https://www.comune.rossa.vc.it/it-it/home) | – | – | – |
+| 002122 | Rovasenda | [www.comune.rovasenda.vc.it](https://www.comune.rovasenda.vc.it/) | – | siscom | available |
+| 002126 | Salasco | [www.comune.salasco.vc.it](https://www.comune.salasco.vc.it/) | – | siscom | available |
+| 002127 | Sali Vercellese | [www.comune.salivercellese.vc.it](https://www.comune.salivercellese.vc.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 002128 | Saluggia | [comune.saluggia.vc.it](https://comune.saluggia.vc.it/) | wordpress-agid | – | – |
+| 002131 | San Germano Vercellese | [www.comune.sangermanovercellese.vc.it](https://www.comune.sangermanovercellese.vc.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 002133 | Santhia' | [www.comune.santhia.vc.it](https://www.comune.santhia.vc.it/) | – | siscom | available |
+| 002134 | Scopa | [www.comune.scopa.vc.it](https://www.comune.scopa.vc.it/) | – | siscom | available |
+| 002135 | Scopello | [www.comune.scopello.vc.it](https://www.comune.scopello.vc.it/) | – | siscom | available |
+| 002137 | Serravalle Sesia | [www.comune.serravallesesia.vc.it](https://www.comune.serravallesesia.vc.it/) | – | siscom | available |
+| 002142 | Stroppiana | [www.comune.stroppiana.vc.it](https://www.comune.stroppiana.vc.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 002147 | Tricerro | [comune.tricerro.vc.it](https://comune.tricerro.vc.it/) | – | – | – |
+| 002148 | Trino | [www.comune.trino.vc.it](https://www.comune.trino.vc.it/) | siscom | siscom | available |
+| 002150 | Tronzano Vercellese | [www.comune.tronzanovercellese.vc.it](https://www.comune.tronzanovercellese.vc.it/) | – | siscom | available |
+| 002152 | Valduggia | [www.comune.valduggia.vc.it](https://www.comune.valduggia.vc.it/) | – | siscom | available |
+| 002156 | Varallo | [www.comune.varallo.vc.it](https://www.comune.varallo.vc.it/) | – | siscom | available |
+| 002158 | Vercelli | [www.comune.vercelli.it](https://www.comune.vercelli.it/) | drupal | – | – |
+| 002163 | Villarboit | [comune.villarboit.vc.it](https://comune.villarboit.vc.it/) | – | – | – |
+| 002164 | Villata | [www.comune.villata.vc.it](https://www.comune.villata.vc.it/) | – | siscom | available |
+| 002166 | Vocca | [www.comune.vocca.vc.it](https://www.comune.vocca.vc.it/) | – | siscom | available |
+| 002170 | Alto Sermenza | [www.comune.altosermenza.vc.it](https://www.comune.altosermenza.vc.it/it-it/home) | – | – | – |
+| 002171 | Cellioconbreia | [www.comune.cellioconbreia.vc.it](https://www.comune.cellioconbreia.vc.it/) | – | siscom | available |
+| 003001 | Agrate Conturbia | [www.comune.agrateconturbia.no.it](https://www.comune.agrateconturbia.no.it/it-it/home) | – | halley | planned |
+| 003002 | Ameno | [www.comune.ameno.novara.it](https://www.comune.ameno.novara.it/it-it/home) | – | – | – |
+| 003006 | Armeno | [www.comune.armeno.no.it](https://www.comune.armeno.no.it/it-it/home) | – | – | – |
+| 003008 | Arona | [comune.arona.no.it](https://comune.arona.no.it/) | wordpress-agid | – | – |
+| 003012 | Barengo | [www.comune.barengo.no.it](https://www.comune.barengo.no.it/it-it/home) | – | – | – |
+| 003016 | Bellinzago Novarese | [www.comune.bellinzago.no.it](https://www.comune.bellinzago.no.it/it-it/home) | – | – | – |
+| 003018 | Biandrate | [www.comune.biandrate.no.it](https://www.comune.biandrate.no.it/it-it/home) | – | – | – |
+| 003019 | Boca | [www.comune.boca.no.it](https://www.comune.boca.no.it/it-it/home) | – | halley | planned |
+| 003021 | Bogogno | [www.comune.bogogno.no.it](https://www.comune.bogogno.no.it/it-it/home) | – | – | – |
+| 003022 | Bolzano Novarese | [www.comune.bolzanonovarese.no.it](https://www.comune.bolzanonovarese.no.it/) | – | siscom | available |
+| 003023 | Borgolavezzaro | [www.comune.borgolavezzaro.no.it](https://www.comune.borgolavezzaro.no.it/it-it/home) | – | – | – |
+| 003024 | Borgomanero | [www.comune.borgomanero.no.it](https://www.comune.borgomanero.no.it/) | drupal | – | – |
+| 003025 | Borgo Ticino | [www.comuneborgoticino.no.it](https://www.comuneborgoticino.no.it/) | – | – | – |
+| 003026 | Briga Novarese | [www.comune.briga-novarese.no.it](https://www.comune.briga-novarese.no.it/) | – | siscom | available |
+| 003027 | Briona | [www.comune.briona.no.it](https://www.comune.briona.no.it/it-it/home) | – | – | – |
+| 003030 | Caltignaga | [www.comune.caltignaga.no.it](https://www.comune.caltignaga.no.it/it-it/home) | – | – | – |
+| 003032 | Cameri | [comune.cameri.no.it](https://comune.cameri.no.it/) | wordpress | – | – |
+| 003036 | Carpignano Sesia | [www.comune.carpignanosesia.no.it](https://www.comune.carpignanosesia.no.it/it-it/home) | – | – | – |
+| 003037 | Casalbeltrame | [www.comune.casalbeltrame.no.it](https://www.comune.casalbeltrame.no.it/it-it/home) | – | – | – |
+| 003039 | Casaleggio Novara | [www.comune.casaleggionovara.no.it](https://www.comune.casaleggionovara.no.it/it-it/home) | – | traspare | available |
+| 003040 | Casalino | [www.comune.casalino.no.it](https://www.comune.casalino.no.it/it-it/home) | – | – | – |
+| 003041 | Casalvolone | [www.comune.casalvolone.no.it](https://www.comune.casalvolone.no.it/it-it/home) | – | – | – |
+| 003042 | Castellazzo Novarese | [www.comune.castellazzonovarese.no.it](https://www.comune.castellazzonovarese.no.it/it-it/home) | – | traspare | available |
+| 003043 | Castelletto sopra Ticino | [www.comune.castellettosopraticino.no.it](https://www.comune.castellettosopraticino.no.it/it-it/home) | – | halley | planned |
+| 003044 | Cavaglietto | [www.comune.cavaglietto.no.it](https://www.comune.cavaglietto.no.it/it-it/home) | – | – | – |
+| 003045 | Cavaglio d'Agogna | [www.comune.cavagliodagogna.no.it](https://www.comune.cavagliodagogna.no.it/it-it/home) | – | – | – |
+| 003047 | Cavallirio | [comune.cavallirio.novara.it](https://comune.cavallirio.novara.it/) | halley | halley | planned |
+| 003049 | Cerano | [comune.cerano.no.it](https://comune.cerano.no.it/) | wordpress-agid | – | – |
+| 003051 | Colazza | [www.comune.colazza.no.it](https://www.comune.colazza.no.it/it-it/home) | – | – | – |
+| 003052 | Comignago | [www.comune.comignago.no.it](https://www.comune.comignago.no.it/) | – | siscom | available |
+| 003055 | Cressa | [www.comune.cressa.no.it](https://www.comune.cressa.no.it/it-it/home) | – | – | – |
+| 003058 | Cureggio | [www.comune.cureggio.no.it](https://www.comune.cureggio.no.it/it-it/home) | – | halley | planned |
+| 003060 | Divignano | [www.comune.divignano.no.it](https://www.comune.divignano.no.it/) | – | siscom | available |
+| 003062 | Dormelletto | [www.comune.dormelletto.no.it](https://www.comune.dormelletto.no.it/) | – | siscom | available |
+| 003065 | Fara Novarese | [www.comune.faranovarese.no.it](https://www.comune.faranovarese.no.it/it-it/home) | – | – | – |
+| 003066 | Fontaneto D'Agogna | [www.comune.fontaneto.no.it](https://www.comune.fontaneto.no.it/it-it/home) | – | halley | planned |
+| 003068 | Galliate | [comune.galliate.no.it](https://comune.galliate.no.it/) | – | – | – |
+| 003069 | Garbagna Novarese | [www.comune.garbagna.no.it](https://www.comune.garbagna.no.it/it-it/home) | – | – | – |
+| 003070 | Gargallo | [comune.gargallo.no.it](https://comune.gargallo.no.it/) | wordpress-agid | – | – |
+| 003073 | Ghemme | [comune.ghemme.novara.it](https://comune.ghemme.novara.it/) | – | – | – |
+| 003076 | Gozzano | [www.comune.gozzano.no.it](https://www.comune.gozzano.no.it/) | – | siscom | available |
+| 003077 | Granozzo con Monticello | [www.comune.granozzoconmonticello.no.it](https://www.comune.granozzoconmonticello.no.it/it-it/home) | – | – | – |
+| 003079 | Grignasco | [www.comune.grignasco.no.it](https://www.comune.grignasco.no.it/it-it/home) | – | – | – |
+| 003082 | Invorio | [www.comune.invorio.no.it](https://www.comune.invorio.no.it/it-it/home) | – | siscom | available |
+| 003083 | Landiona | [www.comune.landiona.no.it](https://www.comune.landiona.no.it/it-it/home) | – | – | – |
+| 003084 | Lesa | [www.comune.lesa.no.it](https://www.comune.lesa.no.it/) | wordpress-agid | – | – |
+| 003088 | Maggiora | [comune.maggiora.no.it](https://comune.maggiora.no.it/) | wordpress-agid | – | – |
+| 003090 | Mandello Vitta | [comune.mandellovitta.no.it](https://comune.mandellovitta.no.it/) | – | – | – |
+| 003091 | Marano Ticino | [www.comune.maranoticino.no.it](https://www.comune.maranoticino.no.it/it-it/home) | – | – | – |
+| 003093 | Massino Visconti | [www.comune.massinovisconti.no.it](https://www.comune.massinovisconti.no.it/it-it/home) | – | – | – |
+| 003095 | Meina | [www.comune.meina.no.it](https://www.comune.meina.no.it/) | wordpress-agid | – | – |
+| 003097 | Mezzomerico | [www.comune.mezzomerico.no.it](https://www.comune.mezzomerico.no.it/it-it/home) | – | – | – |
+| 003098 | Miasino | [www.comune.miasino.no.it](https://www.comune.miasino.no.it/) | – | siscom | available |
+| 003100 | Momo | [www.comune.momo.no.it](https://www.comune.momo.no.it/it-it/home) | – | – | – |
+| 003103 | Nebbiuno | [www.comune.nebbiuno.no.it](https://www.comune.nebbiuno.no.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 003104 | Nibbiola | [www.comune.nibbiola.no.it](https://www.comune.nibbiola.no.it/it-it/home) | – | – | – |
+| 003106 | Novara | [www.comune.novara.it](https://www.comune.novara.it/) | drupal | maggioli-jcitygov | available |
+| 003108 | Oleggio | [www.comune.oleggio.no.it](https://www.comune.oleggio.no.it/) | – | – | – |
+| 003109 | Oleggio Castello | [www.comune.oleggiocastello.no.it](https://www.comune.oleggiocastello.no.it/) | – | siscom | available |
+| 003112 | Orta San Giulio | [www.comune.ortasangiulio.no.it](https://www.comune.ortasangiulio.no.it/) | – | siscom | available |
+| 003114 | Paruzzaro | [www.comune.paruzzaro.no.it](https://www.comune.paruzzaro.no.it/) | – | siscom | available |
+| 003115 | Pella | [www.comune.pella.no.it](https://www.comune.pella.no.it/) | – | siscom | available |
+| 003116 | Pettenasco | [www.comune.pettenasco.no.it](https://www.comune.pettenasco.no.it/it-it/home) | – | – | – |
+| 003119 | Pisano | [www.comune.pisano.novara.it](https://www.comune.pisano.novara.it/) | – | siscom | available |
+| 003120 | Pogno | [www.comune.pogno.no.it](https://www.comune.pogno.no.it/it-it/home) | – | – | – |
+| 003121 | Pombia | [www.comune.pombia.no.it](https://www.comune.pombia.no.it/) | opencity | siscom | available |
+| 003122 | Prato Sesia | [www.comune.prato-sesia.no.it](https://www.comune.prato-sesia.no.it/hh/index.php) | – | halley | planned |
+| 003129 | Recetto | [comune.recetto.no.it](https://comune.recetto.no.it/) | wordpress-agid | – | – |
+| 003130 | Romagnano Sesia | [www.comune.romagnano-sesia.no.it](https://www.comune.romagnano-sesia.no.it/it-it/home) | – | – | – |
+| 003131 | Romentino | [www.comune.romentino.no.it](https://www.comune.romentino.no.it/it-it/home) | – | halley | planned |
+| 003133 | San Maurizio d'Opaglio | [www.comune.sanmauriziodopaglio.no.it](https://www.comune.sanmauriziodopaglio.no.it/it-it/home) | – | – | – |
+| 003134 | San Nazzaro Sesia | [www.comune.sannazzarosesia.no.it](https://www.comune.sannazzarosesia.no.it/it-it/home) | – | – | – |
+| 003135 | San Pietro Mosezzo | [www.comune.sanpietromosezzo.no.it](https://www.comune.sanpietromosezzo.no.it/it-it/home) | – | halley | planned |
+| 003138 | Sillavengo | [www.comune.sillavengo.no.it](https://www.comune.sillavengo.no.it/it-it/home) | – | traspare | available |
+| 003139 | Sizzano | [www.comune.sizzano.no.it](https://www.comune.sizzano.no.it/it-it/home) | – | – | – |
+| 003140 | Soriso | [www.comune.soriso.no.it](https://www.comune.soriso.no.it/it-it/home) | – | – | – |
+| 003141 | Sozzago | [www.comune.sozzago.no.it](https://www.comune.sozzago.no.it/it-it/home) | – | – | – |
+| 003143 | Suno | [www.comune.suno.no.it](https://www.comune.suno.no.it/it-it/home) | – | – | – |
+| 003144 | Terdobbiate | [www.comune.terdobbiate.no.it](https://www.comune.terdobbiate.no.it/it-it/home) | – | – | – |
+| 003146 | Tornaco | [www.comune.tornaco.no.it](https://www.comune.tornaco.no.it/it-it/home) | – | – | – |
+| 003149 | Trecate | [www.comune.trecate.no.it](https://www.comune.trecate.no.it/it) | municipium | apkappa-hypersic | available |
+| 003153 | Vaprio D'Agogna | [www.comune.vapriodagogna.no.it](https://www.comune.vapriodagogna.no.it/it-it/home) | – | halley | planned |
+| 003154 | Varallo Pombia | [www.comune.varallopombia.no.it](https://www.comune.varallopombia.no.it/it-it/home) | – | – | – |
+| 003158 | Vespolate | [www.comune.vespolate.no.it](https://www.comune.vespolate.no.it/it-it/home) | – | – | – |
+| 003159 | Vicolungo | [www.comune.vicolungo.no.it](https://www.comune.vicolungo.no.it/it-it/home) | – | – | – |
+| 003164 | Vinzaglio | [www.comune.vinzaglio.no.it](https://www.comune.vinzaglio.no.it/it-it/home) | – | – | – |
+| 003166 | Gattico-Veruno | [www.comune.gattico-veruno.no.it](https://www.comune.gattico-veruno.no.it/it-it/home) | – | – | – |
+| 004001 | Acceglio | [www.comune.acceglio.cn.it](https://www.comune.acceglio.cn.it/) | – | siscom | available |
+| 004002 | Aisone | [www.comune.aisone.cn.it](https://www.comune.aisone.cn.it/) | – | siscom | available |
+| 004003 | Alba | [www.comune.alba.cn.it](https://www.comune.alba.cn.it/it) | municipium | – | – |
+| 004004 | Albaretto della Torre | [www.comune.albarettodellatorre.cn.it](https://www.comune.albarettodellatorre.cn.it/) | siscom | siscom | available |
+| 004005 | Alto | [www.comune.alto.cn.it](https://www.comune.alto.cn.it/it-it/home) | – | – | – |
+| 004006 | Argentera | [www.comune.argentera.cn.it](https://www.comune.argentera.cn.it/) | – | siscom | available |
+| 004007 | Arguello | [www.comune.arguello.cn.it](https://www.comune.arguello.cn.it/) | – | siscom | available |
+| 004008 | Bagnasco | [www.comune.bagnasco.cn.it](https://www.comune.bagnasco.cn.it/) | – | siscom | available |
+| 004009 | Bagnolo Piemonte | [www.comune.bagnolo.cn.it](https://www.comune.bagnolo.cn.it/) | wordpress-agid | halley | planned |
+| 004010 | Baldissero D'Alba | [www.baldisserodalba.org](https://www.baldisserodalba.org/) | – | – | – |
+| 004011 | Barbaresco | [www.comune.barbaresco.cn.it](https://www.comune.barbaresco.cn.it/) | – | – | – |
+| 004012 | Barge | [www.comune.barge.cn.it](https://www.comune.barge.cn.it/it) | municipium | maggioli-jcitygov | available |
+| 004013 | Barolo | [www.comune.barolo.cn.it](https://www.comune.barolo.cn.it/) | – | siscom | available |
+| 004014 | Bastia Mondovi | [www.comune.bastiamondovi.cn.it](https://www.comune.bastiamondovi.cn.it/) | – | siscom | available |
+| 004015 | Battifollo | [comune.battifollo.cn.it](https://comune.battifollo.cn.it/) | wordpress-agid | – | – |
+| 004016 | Beinette | [www.comune.beinette.cn.it](https://www.comune.beinette.cn.it/) | – | siscom | available |
+| 004017 | Bellino | [www.comune.bellino.cn.it](https://www.comune.bellino.cn.it/) | – | – | – |
+| 004018 | Belvedere Langhe | [www.comune.belvederelanghe.cn.it](https://www.comune.belvederelanghe.cn.it/) | – | siscom | available |
+| 004019 | Bene Vagienna | [comune.benevagienna.cn.it](https://comune.benevagienna.cn.it/) | wordpress-agid | – | – |
+| 004020 | Benevello | [www.comune.benevello.cn.it](https://www.comune.benevello.cn.it/) | – | siscom | available |
+| 004021 | Bergolo | [www.comune.bergolo.cn.it](https://www.comune.bergolo.cn.it/) | – | siscom | available |
+| 004022 | Bernezzo | [www.comune.bernezzo.cn.it](https://www.comune.bernezzo.cn.it/) | – | siscom | available |
+| 004023 | Bonvicino | [www.comune.bonvicino.cn.it](https://www.comune.bonvicino.cn.it/) | – | siscom | available |
+| 004024 | Borgomale | [www.comune.borgomale.cn.it](https://www.comune.borgomale.cn.it/) | – | siscom | available |
+| 004025 | Borgo San Dalmazzo | [www.comune.borgosandalmazzo.cn.it](https://www.comune.borgosandalmazzo.cn.it/) | – | – | – |
+| 004026 | Bosia | [www.comune.bosia.cn.it](https://www.comune.bosia.cn.it/) | – | – | – |
+| 004027 | Bossolasco | [www.comune.bossolasco.cn.it](https://www.comune.bossolasco.cn.it/) | – | – | – |
+| 004028 | Boves | [www.comune.boves.cn.it](https://www.comune.boves.cn.it/) | – | siscom | available |
+| 004029 | Bra | [www.comune.bra.cn.it](https://www.comune.bra.cn.it/it) | municipium | maggioli-jcitygov | available |
+| 004030 | Briaglia | [comune.briaglia.cn.it](https://comune.briaglia.cn.it/) | – | – | – |
+| 004031 | Briga Alta | [comune.brigaalta.cn.it](https://comune.brigaalta.cn.it/) | wordpress-agid | – | – |
+| 004032 | Brondello | [www.comune.brondello.cn.it](https://www.comune.brondello.cn.it/) | – | siscom | available |
+| 004033 | Brossasco | [www.comune.brossasco.cn.it](https://www.comune.brossasco.cn.it/) | – | – | – |
+| 004034 | Busca | [www.comune.busca.cn.it](https://www.comune.busca.cn.it/) | – | – | – |
+| 004035 | Camerana | [www.comune.camerana.cn.it](https://www.comune.camerana.cn.it/) | – | siscom | available |
+| 004037 | Canale | [www.comune.canale.cn.it](https://www.comune.canale.cn.it/it) | municipium | siscom | available |
+| 004038 | Canosio | [www.comune.canosio.cn.it](https://www.comune.canosio.cn.it/) | – | siscom | available |
+| 004039 | Caprauna | [www.comune.caprauna.cn.it](https://www.comune.caprauna.cn.it/) | – | siscom | available |
+| 004040 | Caraglio | [www.comune.caraglio.cn.it](https://www.comune.caraglio.cn.it/) | – | siscom | available |
+| 004041 | Caramagna Piemonte | [www.comune.caramagnapiemonte.cn.it](https://www.comune.caramagnapiemonte.cn.it/) | – | siscom | available |
+| 004042 | Carde' | [www.comune.carde.cn.it](https://www.comune.carde.cn.it/) | – | siscom | available |
+| 004043 | Carru | [www.comune.carru.cn.it](https://www.comune.carru.cn.it/) | – | siscom | available |
+| 004044 | Cartignano | [www.comune.cartignano.cn.it](https://www.comune.cartignano.cn.it/) | – | siscom | available |
+| 004045 | Casalgrasso | [comune.casalgrasso.cn.it](https://comune.casalgrasso.cn.it/) | wordpress-agid | – | – |
+| 004046 | Castagnito | [www.comune.castagnito.cn.it](https://www.comune.castagnito.cn.it/) | siscom | siscom | available |
+| 004047 | Casteldelfino | [www.comune.casteldelfino.cn.it](https://www.comune.casteldelfino.cn.it/) | – | siscom | available |
+| 004049 | Castelletto Stura | [www.comune.castellettostura.cn.it](https://www.comune.castellettostura.cn.it/) | – | – | – |
+| 004050 | Castelletto Uzzone | [www.comune.castelletto-uzzone.cn.it](https://www.comune.castelletto-uzzone.cn.it/) | – | – | – |
+| 004051 | Castellinaldo | [www.comune.castellinaldo.cn.it](https://www.comune.castellinaldo.cn.it/) | – | siscom | available |
+| 004052 | Castellino Tanaro | [www.comune.castellinotanaro.cn.it](https://www.comune.castellinotanaro.cn.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 004053 | Castelmagno | [www.comune.castelmagno.cn.it](https://www.comune.castelmagno.cn.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 004054 | Castelnuovo di Ceva | [www.comune.castelnuovodiceva.cn.it](https://www.comune.castelnuovodiceva.cn.it/) | – | siscom | available |
+| 004055 | Castiglione Falletto | [www.comune.castiglionefalletto.cn.it](https://www.comune.castiglionefalletto.cn.it/) | – | siscom | available |
+| 004056 | Castiglione Tinella | [comune.castiglionetinella.cn.it](https://comune.castiglionetinella.cn.it/) | wordpress | – | – |
+| 004057 | Castino | [www.comune.castino.cn.it](https://www.comune.castino.cn.it/) | – | siscom | available |
+| 004058 | Cavallerleone | [www.comunecavallerleone.it](https://www.comunecavallerleone.it/) | – | siscom | available |
+| 004059 | Cavallermaggiore | [comune.cavallermaggiore.cn.it](https://comune.cavallermaggiore.cn.it/) | wordpress-agid | – | – |
+| 004060 | Celle di Macra | [www.comune.celledimacra.cn.it](https://www.comune.celledimacra.cn.it/) | – | siscom | available |
+| 004061 | Centallo | [www.comune.centallo.cn.it](https://www.comune.centallo.cn.it/) | – | siscom | available |
+| 004062 | Ceresole d'Alba | [www.comune.ceresoledalba.cn.it](https://www.comune.ceresoledalba.cn.it/it-it/home) | – | – | – |
+| 004063 | Cerretto Langhe | [www.comune.cerrettolanghe.cn.it](https://www.comune.cerrettolanghe.cn.it/) | – | siscom | available |
+| 004064 | Cervasca | [www.comune.cervasca.cn.it](https://www.comune.cervasca.cn.it/) | – | siscom | available |
+| 004065 | Cervere | [www.comune.cervere.cn.it](https://www.comune.cervere.cn.it/) | – | siscom | available |
+| 004066 | Ceva | [www.comune.ceva.cn.it](https://www.comune.ceva.cn.it/) | – | siscom | available |
+| 004067 | Cherasco | [www.comune.cherasco.cn.it](https://www.comune.cherasco.cn.it/) | – | – | – |
+| 004068 | Chiusa di Pesio | [www.comune.chiusadipesio.cn.it](https://www.comune.chiusadipesio.cn.it/) | – | siscom | available |
+| 004069 | Ciglie' | [www.comune.ciglie.cn.it](https://www.comune.ciglie.cn.it/) | siscom | siscom | available |
+| 004070 | Cissone | [www.comune.cissone.cn.it](https://www.comune.cissone.cn.it/) | – | – | – |
+| 004071 | Clavesana | [www.comune.clavesana.cn.it](https://www.comune.clavesana.cn.it/) | – | siscom | available |
+| 004072 | Corneliano d'Alba | [www.comunecornelianodalba.it](https://www.comunecornelianodalba.it/) | siscom | siscom | available |
+| 004073 | Cortemilia | [www.comune.cortemilia.cn.it](https://www.comune.cortemilia.cn.it/) | – | – | – |
+| 004074 | Cossano Belbo | [www.comune.cossanobelbo.cn.it](https://www.comune.cossanobelbo.cn.it/) | – | siscom | available |
+| 004075 | Costigliole Saluzzo | [www.comune.costigliolesaluzzo.cn.it](https://www.comune.costigliolesaluzzo.cn.it/) | – | – | – |
+| 004076 | Cravanzana | [www.comune.cravanzana.cn.it](https://www.comune.cravanzana.cn.it/) | – | siscom | available |
+| 004077 | Crissolo | [www.comune.crissolo.cn.it](https://www.comune.crissolo.cn.it/) | wordpress | – | – |
+| 004078 | Cuneo | [www.comune.cuneo.it](https://www.comune.cuneo.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 004079 | Demonte | [www.comune.demonte.cn.it](https://www.comune.demonte.cn.it/) | – | siscom | available |
+| 004080 | Diano d'Alba | [www.comune.dianodalba.cn.it](https://www.comune.dianodalba.cn.it/) | – | – | – |
+| 004081 | Dogliani | [comune.dogliani.cn.it](https://comune.dogliani.cn.it/) | wordpress-agid | – | – |
+| 004082 | Dronero | [comune.dronero.cn.it](https://comune.dronero.cn.it/) | wordpress-agid | – | – |
+| 004083 | Elva | [www.comune.elva.cn.it](https://www.comune.elva.cn.it/) | – | siscom | available |
+| 004084 | Entracque | [www.comune.entracque.cn.it](https://www.comune.entracque.cn.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 004085 | Envie | [www.comune.envie.cn.it](https://www.comune.envie.cn.it/) | wordpress | siscom | available |
+| 004086 | Farigliano | [www.comune.farigliano.cn.it](https://www.comune.farigliano.cn.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 004087 | Faule | [www.comune.faule.cn.it](https://www.comune.faule.cn.it/) | – | siscom | available |
+| 004088 | Feisoglio | [www.comune.feisoglio.cn.it](https://www.comune.feisoglio.cn.it/) | – | siscom | available |
+| 004089 | Fossano | [comune.fossano.cn.it](https://comune.fossano.cn.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 004090 | Frabosa Soprana | [www.comune.frabosasoprana.cn.it](https://www.comune.frabosasoprana.cn.it/) | – | siscom | available |
+| 004091 | Frabosa Sottana | [www.comune.frabosa-sottana.cn.it](https://www.comune.frabosa-sottana.cn.it/) | – | – | – |
+| 004092 | Frassino | [www.comune.frassino.cn.it](https://www.comune.frassino.cn.it/) | – | – | – |
+| 004093 | Gaiola | [www.comune.gaiola.cn.it](https://www.comune.gaiola.cn.it/) | – | siscom | available |
+| 004094 | Gambasca | [www.comune.gambasca.cn.it](https://www.comune.gambasca.cn.it/) | – | – | – |
+| 004095 | Garessio | [www.comune.garessio.cn.it](https://www.comune.garessio.cn.it/it-it/home) | – | – | – |
+| 004096 | Genola | [comune.genola.cn.it](https://comune.genola.cn.it/) | wordpress-agid | – | – |
+| 004097 | Gorzegno | [www.comune.gorzegno.cn.it](https://www.comune.gorzegno.cn.it/) | – | siscom | available |
+| 004098 | Gottasecca | [www.comune.gottasecca.cn.it](https://www.comune.gottasecca.cn.it/) | – | siscom | available |
+| 004099 | Govone | [www.comune.govone.cn.it](https://www.comune.govone.cn.it/) | – | siscom | available |
+| 004100 | Grinzane Cavour | [www.comune.grinzanecavour.cn.it](https://www.comune.grinzanecavour.cn.it/) | – | siscom | available |
+| 004101 | Guarene | [www.guarene.it](https://www.guarene.it/) | – | – | – |
+| 004102 | Igliano | [www.comune.igliano.cn.it](https://www.comune.igliano.cn.it/) | – | siscom | available |
+| 004103 | Isasca | [www.comune.isasca.cn.it](https://www.comune.isasca.cn.it/) | – | – | – |
+| 004104 | Lagnasco | [www.comune.lagnasco.cn.it](https://www.comune.lagnasco.cn.it/) | – | – | – |
+| 004105 | La Morra | [www.comune.lamorra.cn.it](https://www.comune.lamorra.cn.it/) | – | siscom | available |
+| 004106 | Lequio Berria | [www.comune.lequioberria.cn.it](https://www.comune.lequioberria.cn.it/) | – | – | – |
+| 004107 | Lequio Tanaro | [comune.lequiotanaro.cn.it](https://comune.lequiotanaro.cn.it/) | wordpress-agid | – | – |
+| 004108 | Lesegno | [www.comune.lesegno.cn.it](https://www.comune.lesegno.cn.it/) | – | siscom | available |
+| 004109 | Levice | [www.comune.levice.cn.it](https://www.comune.levice.cn.it/) | – | siscom | available |
+| 004110 | Limone Piemonte | [www.comunelimonepiemonte.it](https://www.comunelimonepiemonte.it/) | – | traspare | available |
+| 004111 | Lisio | [www.comune.lisio.cn.it](https://www.comune.lisio.cn.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 004112 | Macra | [www.comune.macra.cn.it](https://www.comune.macra.cn.it/) | – | siscom | available |
+| 004113 | Magliano Alfieri | [www.comune.maglianoalfieri.cn.it](https://www.comune.maglianoalfieri.cn.it/it-it/home) | – | – | – |
+| 004114 | Magliano Alpi | [www.comune.maglianoalpi.cn.it](https://www.comune.maglianoalpi.cn.it/) | – | siscom | available |
+| 004115 | Mango | [www.comune.mango.cn.it](https://www.comune.mango.cn.it/) | – | siscom | available |
+| 004116 | Manta | [www.comune.manta.cn.it](https://www.comune.manta.cn.it/) | – | – | – |
+| 004117 | Marene | [www.comune.marene.cn.it](https://www.comune.marene.cn.it/) | – | – | – |
+| 004118 | Margarita | [comune.margarita.cn.it](https://comune.margarita.cn.it/) | wordpress-agid | – | – |
+| 004119 | Marmora | [www.comune.marmora.cn.it](https://www.comune.marmora.cn.it/) | – | siscom | available |
+| 004120 | Marsaglia | [www.comune.marsaglia.cn.it](https://www.comune.marsaglia.cn.it/) | – | siscom | available |
+| 004121 | Martiniana Po | [www.comune.martinianapo.cn.it](https://www.comune.martinianapo.cn.it/) | – | – | – |
+| 004122 | Melle | [www.comune.melle.cn.it](https://www.comune.melle.cn.it/) | – | – | – |
+| 004123 | Moiola | [www.comune.moiola.cn.it](https://www.comune.moiola.cn.it/) | – | siscom | available |
+| 004124 | Mombarcaro | [www.comune.mombarcaro.cn.it](https://www.comune.mombarcaro.cn.it/) | – | – | – |
+| 004125 | Mombasiglio | [www.comune.mombasiglio.cn.it](https://www.comune.mombasiglio.cn.it/) | – | siscom | available |
+| 004126 | Monastero di Vasco | [www.comune.monasterodivasco.cn.it](https://www.comune.monasterodivasco.cn.it/) | – | siscom | available |
+| 004127 | Monasterolo Casotto | [www.comune.monasterolocasotto.cn.it](https://www.comune.monasterolocasotto.cn.it/) | – | siscom | available |
+| 004128 | Monasterolo di Savigliano | [www.comune.monasterolodisavigliano.cn.it](https://www.comune.monasterolodisavigliano.cn.it/it-it/home) | – | – | – |
+| 004129 | Monchiero | [www.comune.monchiero.cn.it](https://www.comune.monchiero.cn.it/) | – | siscom | available |
+| 004130 | Mondovi | [www.comune.mondovi.cn.it](https://www.comune.mondovi.cn.it/) | – | maggioli-sipal | planned |
+| 004131 | Monesiglio | [www.comune.monesiglio.cn.it](https://www.comune.monesiglio.cn.it/) | – | siscom | available |
+| 004132 | Monforte d'Alba | [www.comune.monforte.cn.it](https://www.comune.monforte.cn.it/) | – | siscom | available |
+| 004133 | Monta' | [www.comune.monta.cn.it](https://www.comune.monta.cn.it/) | wordpress | maggioli-jcitygov | available |
+| 004134 | Montaldo di Mondovi | [www.comune.montaldodimondovi.cn.it](https://www.comune.montaldodimondovi.cn.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 004135 | Montaldo Roero | [www.comune.montaldoroero.cn.it](https://www.comune.montaldoroero.cn.it/it-it/home) | – | halley | planned |
+| 004136 | Montanera | [www.comune.montanera.cn.it](https://www.comune.montanera.cn.it/) | – | – | – |
+| 004137 | Montelupo Albese | [www.comune.montelupoalbese.cn.it](https://www.comune.montelupoalbese.cn.it/) | – | siscom | available |
+| 004138 | Montemale di Cuneo | [www.comune.montemale.cn.it](https://www.comune.montemale.cn.it/) | – | siscom | available |
+| 004139 | Monterosso Grana | [www.comune.monterossograna.cn.it](https://www.comune.monterossograna.cn.it/) | – | siscom | available |
+| 004140 | Monteu Roero | [www.comunemonteuroero.cn.it](https://www.comunemonteuroero.cn.it/) | – | – | – |
+| 004141 | Montezemolo | [www.comune.montezemolo.cn.it](https://www.comune.montezemolo.cn.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 004142 | Monticello D'Alba | [www.comune.monticellodalba.cn.it](https://www.comune.monticellodalba.cn.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 004143 | Moretta | [www.comune.moretta.cn.it](https://www.comune.moretta.cn.it/) | – | – | – |
+| 004144 | Morozzo | [www.comune.morozzo.cn.it](https://www.comune.morozzo.cn.it/) | – | – | – |
+| 004145 | Murazzano | [www.comune.murazzano.cn.it](https://www.comune.murazzano.cn.it/) | – | – | – |
+| 004146 | Murello | [comune.murello.cn.it](https://comune.murello.cn.it/) | wordpress-agid | – | – |
+| 004147 | Narzole | [www.comune.narzole.cn.it](https://www.comune.narzole.cn.it/) | – | siscom | available |
+| 004148 | Neive | [comune.neive.cn.it](https://comune.neive.cn.it/) | wordpress-agid | – | – |
+| 004149 | Neviglie | [www.comune.neviglie.cn.it](https://www.comune.neviglie.cn.it/) | – | siscom | available |
+| 004150 | Niella Belbo | [www.comune.niellabelbo.cn.it](https://www.comune.niellabelbo.cn.it/) | siscom | siscom | available |
+| 004151 | Niella Tanaro | [www.comune.niellatanaro.cn.it](https://www.comune.niellatanaro.cn.it/) | – | siscom | available |
+| 004152 | Novello | [www.comune.novello.cn.it](https://www.comune.novello.cn.it/) | – | siscom | available |
+| 004153 | Nucetto | [www.comune.nucetto.cn.it](https://www.comune.nucetto.cn.it/) | – | – | – |
+| 004154 | Oncino | [www.comune.oncino.cn.it](https://www.comune.oncino.cn.it/) | – | – | – |
+| 004155 | Ormea | [www.comune.ormea.cn.it](https://www.comune.ormea.cn.it/it-it/home) | – | – | – |
+| 004156 | Ostana | [www.comune.ostana.cn.it](https://www.comune.ostana.cn.it/) | – | – | – |
+| 004157 | Paesana | [www.paesana.it](https://www.paesana.it/) | wordpress | – | – |
+| 004158 | Pagno | [www.comune.pagno.cn.it](https://www.comune.pagno.cn.it/) | – | – | – |
+| 004159 | Pamparato | [www.comune.pamparato.cn.it](https://www.comune.pamparato.cn.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 004160 | Paroldo | [www.comune.paroldo.cn.it](https://www.comune.paroldo.cn.it/) | – | siscom | available |
+| 004161 | Perletto | [www.comune.perletto.cn.it](https://www.comune.perletto.cn.it/) | – | siscom | available |
+| 004162 | Perlo | [www.comune.perlo.cn.it](https://www.comune.perlo.cn.it/) | – | – | – |
+| 004163 | Peveragno | [comune.peveragno.cn.it](https://comune.peveragno.cn.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 004164 | Pezzolo Valle Uzzone | [www.comune.pezzolovalleuzzone.cn.it](https://www.comune.pezzolovalleuzzone.cn.it/) | – | siscom | available |
+| 004165 | Pianfei | [www.comune.pianfei.cn.it](https://www.comune.pianfei.cn.it/) | – | siscom | available |
+| 004166 | Piasco | [www.comune.piasco.cn.it](https://www.comune.piasco.cn.it/) | – | – | – |
+| 004167 | Pietraporzio | [www.comune.pietraporzio.cn.it](https://www.comune.pietraporzio.cn.it/) | – | siscom | available |
+| 004168 | Piobesi D'Alba | [www.comune.piobesidalba.cn.it](https://www.comune.piobesidalba.cn.it/) | siscom | siscom | available |
+| 004169 | Piozzo | [www.comune.piozzo.cn.it](https://www.comune.piozzo.cn.it/) | – | siscom | available |
+| 004170 | Pocapaglia | [www.comune.pocapaglia.cn.it](https://www.comune.pocapaglia.cn.it/) | – | siscom | available |
+| 004171 | Polonghera | [www.comune.polonghera.cn.it](https://www.comune.polonghera.cn.it/) | – | siscom | available |
+| 004172 | Pontechianale | [comune.pontechianale.cn.it](https://comune.pontechianale.cn.it/) | – | – | – |
+| 004173 | Pradleves | [www.comune.pradleves.cn.it](https://www.comune.pradleves.cn.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 004174 | Prazzo | [www.comune.prazzo.cn.it](https://www.comune.prazzo.cn.it/) | – | siscom | available |
+| 004175 | Priero | [www.comune.priero.cn.it](https://www.comune.priero.cn.it/) | – | siscom | available |
+| 004176 | Priocca | [www.comune.priocca.cn.it](https://www.comune.priocca.cn.it/it-it/home) | – | – | – |
+| 004177 | Priola | [www.comune.priola.cn.it](https://www.comune.priola.cn.it/) | – | siscom | available |
+| 004178 | Prunetto | [www.comune.prunetto.cn.it](https://www.comune.prunetto.cn.it/) | – | siscom | available |
+| 004179 | Racconigi | [www.comune.racconigi.cn.it](https://www.comune.racconigi.cn.it/) | – | – | – |
+| 004180 | Revello | [comune.revello.cn.it](https://comune.revello.cn.it/) | wordpress-agid | – | – |
+| 004181 | Rifreddo | [www.comune.rifreddo.cn.it](https://www.comune.rifreddo.cn.it/) | wordpress | – | – |
+| 004182 | Rittana | [www.comune.rittana.cn.it](https://www.comune.rittana.cn.it/) | – | siscom | available |
+| 004183 | Roaschia | [www.comune.roaschia.cn.it](https://www.comune.roaschia.cn.it/) | siscom | siscom | available |
+| 004184 | Roascio | [www.comune.roascio.cn.it](https://www.comune.roascio.cn.it/) | – | siscom | available |
+| 004185 | Robilante | [www.comune.robilante.cn.it](https://www.comune.robilante.cn.it/) | siscom | siscom | available |
+| 004186 | Roburent | [www.comune.roburent.cn.it](https://www.comune.roburent.cn.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 004187 | Roccabruna | [www.comune.roccabruna.cn.it](https://www.comune.roccabruna.cn.it/) | – | – | – |
+| 004188 | Rocca Ciglie' | [www.comune.roccaciglie.cn.it](https://www.comune.roccaciglie.cn.it/it-it/home) | – | – | – |
+| 004189 | Rocca De Baldi | [www.comune.roccadebaldi.cn.it](https://www.comune.roccadebaldi.cn.it/) | – | siscom | available |
+| 004190 | Roccaforte Mondovi' | [www.comune.roccafortemondovi.cn.it](https://www.comune.roccafortemondovi.cn.it/) | – | – | – |
+| 004191 | Roccasparvera | [www.comune.roccasparvera.cn.it](https://www.comune.roccasparvera.cn.it/) | – | siscom | available |
+| 004192 | Roccavione | [www.comune.roccavione.cn.it](https://www.comune.roccavione.cn.it/) | – | – | – |
+| 004193 | Rocchetta Belbo | [www.comune.rocchetta-belbo.cn.it](https://www.comune.rocchetta-belbo.cn.it/) | – | siscom | available |
+| 004194 | Roddi | [www.comune.roddi.cn.it](https://www.comune.roddi.cn.it/) | – | siscom | available |
+| 004195 | Roddino | [www.comune.roddino.cn.it](https://www.comune.roddino.cn.it/) | – | siscom | available |
+| 004196 | Rodello | [www.comune.rodello.cn.it](https://www.comune.rodello.cn.it/) | siscom | siscom | available |
+| 004197 | Rossana | [www.comune.rossana.cn.it](https://www.comune.rossana.cn.it/) | – | – | – |
+| 004198 | Ruffia | [www.comune.ruffia.cn.it](https://www.comune.ruffia.cn.it/) | – | siscom | available |
+| 004199 | Sale Delle Langhe | [www.comune.saledellelanghe.cn.it](https://www.comune.saledellelanghe.cn.it/) | – | siscom | available |
+| 004200 | Sale San Giovanni | [www.comune.salesangiovanni.cn.it](https://www.comune.salesangiovanni.cn.it/) | – | siscom | available |
+| 004201 | Saliceto | [www.comunesaliceto.it](https://www.comunesaliceto.it/) | – | – | – |
+| 004202 | Salmour | [comune.salmour.cn.it](https://comune.salmour.cn.it/) | wordpress-agid | – | – |
+| 004203 | Saluzzo | [comune.saluzzo.cn.it](https://comune.saluzzo.cn.it/) | wordpress-agid | maggioli-sipal | planned |
+| 004204 | Sambuco | [www.comune.sambuco.cn.it](https://www.comune.sambuco.cn.it/) | – | halley | planned |
+| 004205 | Sampeyre | [www.comune.sampeyre.cn.it](https://www.comune.sampeyre.cn.it/) | – | – | – |
+| 004206 | San Benedetto Belbo | [www.comune.sanbenedettobelbo.cn.it](https://www.comune.sanbenedettobelbo.cn.it/) | siscom | siscom | available |
+| 004207 | San Damiano Macra | [comune.sandamianomacra.cn.it](https://comune.sandamianomacra.cn.it/) | wordpress-agid | – | – |
+| 004208 | Sanfre' | [www.comune.sanfre.cn.it](https://www.comune.sanfre.cn.it/) | siscom | siscom | available |
+| 004209 | Sanfront | [www.comune.sanfront.cn.it](https://www.comune.sanfront.cn.it/) | – | – | – |
+| 004210 | San Michele Mondovi' | [www.comunesanmichelemondovi.it](https://www.comunesanmichelemondovi.it/) | – | – | – |
+| 004211 | Sant'Albano Stura | [comune.santalbanostura.cn.it](https://comune.santalbanostura.cn.it/) | wordpress-agid | – | – |
+| 004212 | Santa Vittoria d' Alba | [www.comune.santavittoriadalba.cn.it](https://www.comune.santavittoriadalba.cn.it/) | – | – | – |
+| 004213 | Santo Stefano Belbo | [www.santostefanobelbo.it](https://www.santostefanobelbo.it/) | – | – | – |
+| 004214 | Santo Stefano Roero | [www.comune.santo-stefano-roero.cn.it](https://www.comune.santo-stefano-roero.cn.it/it-it/home) | – | soluzionipa-openweb | none |
+| 004215 | Savigliano | [comune.savigliano.cn.it](https://comune.savigliano.cn.it/) | wordpress-agid | – | – |
+| 004216 | Scagnello | [www.comune.scagnello.cn.it](https://www.comune.scagnello.cn.it/) | – | siscom | available |
+| 004217 | Scarnafigi | [www.comune.scarnafigi.cn.it](https://www.comune.scarnafigi.cn.it/) | – | – | – |
+| 004218 | Serralunga D'Alba | [www.comune.serralungadalba.cn.it](https://www.comune.serralungadalba.cn.it/) | – | siscom | available |
+| 004219 | Serravalle Langhe | [www.serravalle-langhe.com](https://www.serravalle-langhe.com/) | – | – | – |
+| 004220 | Sinio | [www.comune.sinio.cn.it](https://www.comune.sinio.cn.it/) | siscom | siscom | available |
+| 004221 | Somano | [www.comune.somano.cn.it](https://www.comune.somano.cn.it/) | siscom | siscom | available |
+| 004222 | Sommariva del Bosco | [www.comune.sommarivadelbosco.cn.it](https://www.comune.sommarivadelbosco.cn.it/) | – | – | – |
+| 004223 | Sommariva Perno | [www.comune.sommarivaperno.cn.it](https://www.comune.sommarivaperno.cn.it/) | – | – | – |
+| 004224 | Stroppo | [www.comune.stroppo.cn.it](https://www.comune.stroppo.cn.it/) | – | siscom | available |
+| 004225 | Tarantasca | [www.comune.tarantasca.cn.it](https://www.comune.tarantasca.cn.it/) | – | siscom | available |
+| 004226 | Torre Bormida | [www.comune.torrebormida.cn.it](https://www.comune.torrebormida.cn.it/) | – | – | – |
+| 004227 | Torre Mondovi | [www.comune.torremondovi.cn.it](https://www.comune.torremondovi.cn.it/) | – | siscom | available |
+| 004228 | Torre San Giorgio | [www.comune.torresangiorgio.cn.it](https://www.comune.torresangiorgio.cn.it/) | – | – | – |
+| 004229 | Torresina | [www.comune.torresina.cn.it](https://www.comune.torresina.cn.it/) | – | siscom | available |
+| 004230 | Treiso | [comune.treiso.cn.it](https://comune.treiso.cn.it/) | – | – | – |
+| 004231 | Trezzo Tinella | [www.comune.trezzotinella.cn.it](https://www.comune.trezzotinella.cn.it/it-it/home) | – | – | – |
+| 004232 | Trinita' | [www.comune.trinita.cn.it](https://www.comune.trinita.cn.it/) | – | – | – |
+| 004233 | Valdieri | [www.comune.valdieri.cn.it](https://www.comune.valdieri.cn.it/) | siscom | siscom | available |
+| 004234 | Valgrana | [www.comune.valgrana.cn.it](https://www.comune.valgrana.cn.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 004235 | Valloriate | [www.comune.valloriate.cn.it](https://www.comune.valloriate.cn.it/) | – | siscom | available |
+| 004237 | Venasca | [www.comune.venasca.cn.it](https://www.comune.venasca.cn.it/) | – | – | – |
+| 004238 | Verduno | [www.comune.verduno.cn.it](https://www.comune.verduno.cn.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 004239 | Vernante | [www.comune.vernante.cn.it](https://www.comune.vernante.cn.it/) | – | siscom | available |
+| 004240 | Verzuolo | [www.comune.verzuolo.cn.it](https://www.comune.verzuolo.cn.it/) | – | – | – |
+| 004241 | Vezza d'Alba | – | – | – | – |
+| 004242 | Vicoforte | [www.comune.vicoforte.cn.it](https://www.comune.vicoforte.cn.it/) | – | – | – |
+| 004243 | Vignolo | [www.comune.vignolo.cn.it](https://www.comune.vignolo.cn.it/) | – | siscom | available |
+| 004244 | Villafalletto | [www.comune.villafalletto.cn.it](https://www.comune.villafalletto.cn.it/) | – | – | – |
+| 004245 | Villanova Mondovi | [www.comune.villanova-mondovi.cn.it](https://www.comune.villanova-mondovi.cn.it/) | – | – | – |
+| 004246 | Villanova Solaro | [www.comune.villanovasolaro.cn.it](https://www.comune.villanovasolaro.cn.it/) | – | siscom | available |
+| 004247 | Villar San Costanzo | [www.comune.villarsancostanzo.cn.it](https://www.comune.villarsancostanzo.cn.it/) | – | siscom | available |
+| 004248 | Vinadio | [www.comune.vinadio.cn.it](https://www.comune.vinadio.cn.it/) | – | siscom | available |
+| 004249 | Viola | [comune.viola.cn](https://comune.viola.cn/) | – | – | – |
+| 004250 | Vottignasco | [www.comune.vottignasco.cn.it](https://www.comune.vottignasco.cn.it/) | – | – | – |
+| 005001 | Agliano Terme | [www.comune.aglianoterme.at.it](https://www.comune.aglianoterme.at.it/it) | municipium | – | – |
+| 005002 | Albugnano | [www.comune.albugnano.at.it](https://www.comune.albugnano.at.it/) | – | – | – |
+| 005003 | Antignano | [www.comune.antignano.at.it](https://www.comune.antignano.at.it/) | halley | halley | planned |
+| 005004 | Aramengo | [www.comune.aramengo.at.it](https://www.comune.aramengo.at.it/) | – | siscom | available |
+| 005005 | Asti | [www.comune.asti.it](https://www.comune.asti.it/) | drupal | – | – |
+| 005006 | Azzano D'Asti | [www.comune.azzanodasti.at.it](https://www.comune.azzanodasti.at.it/) | municipium | siscom | available |
+| 005007 | Baldichieri d'Asti | [www.comune.baldichieridasti.at.it](https://www.comune.baldichieridasti.at.it/it) | municipium | – | – |
+| 005008 | Belveglio | [www.comune.belveglio.at.it](https://www.comune.belveglio.at.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 005009 | Berzano di San Pietro | [www.comune.berzanosanpietro.at.it](https://www.comune.berzanosanpietro.at.it/) | – | siscom | available |
+| 005010 | Bruno | [www.comune.bruno.at.it](https://www.comune.bruno.at.it/it) | municipium | siscom | available |
+| 005011 | Bubbio | [comune.bubbio.at.it](https://comune.bubbio.at.it/) | wordpress-agid | – | – |
+| 005012 | Buttigliera D'Asti | [www.comune.buttigliera.at.it](https://www.comune.buttigliera.at.it/) | – | siscom | available |
+| 005013 | Calamandrana | [www.comune.calamandrana.at.it](https://www.comune.calamandrana.at.it/it) | municipium | – | – |
+| 005014 | CALLIANO MONFERRATO | [www.comune.calliano.at.it](https://www.comune.calliano.at.it/) | – | siscom | available |
+| 005015 | Calosso | [www.comune.calosso.at.it](https://www.comune.calosso.at.it/) | – | siscom | available |
+| 005016 | Camerano Casasco | [www.comune.camerano.at.it](https://www.comune.camerano.at.it/) | – | siscom | available |
+| 005017 | Canelli | [www.comune.canelli.at.it](https://www.comune.canelli.at.it/it) | municipium | siscom | available |
+| 005018 | Cantarana | [www.comune.cantarana.at.it](https://www.comune.cantarana.at.it/) | – | siscom | available |
+| 005019 | Capriglio | [www.comune.capriglio.at.it](https://www.comune.capriglio.at.it/) | – | siscom | available |
+| 005020 | CASORZO MONFERRATO | [www.comune.casorzo.at.it](https://www.comune.casorzo.at.it/) | – | siscom | available |
+| 005021 | Cassinasco | [www.comune.cassinasco.at.it](https://www.comune.cassinasco.at.it/) | – | – | – |
+| 005022 | Castagnole delle Lanze | [www.comune.castagnoledellelanze.at.it](https://www.comune.castagnoledellelanze.at.it/it) | municipium | – | – |
+| 005023 | Castagnole Monferrato | [www.comune.castagnolemonferrato.at.it](https://www.comune.castagnolemonferrato.at.it/) | – | siscom | available |
+| 005024 | Castel Boglione | [www.comune.castelboglione.at.it](https://www.comune.castelboglione.at.it/) | – | siscom | available |
+| 005025 | Castell'Alfero | [www.comune.castellalfero.at.it](https://www.comune.castellalfero.at.it/it) | municipium | siscom | available |
+| 005026 | Castellero | [www.comune.castellero.at.it](https://www.comune.castellero.at.it/) | – | siscom | available |
+| 005027 | Castelletto Molina | [www.comune.castellettomolina.at.it](https://www.comune.castellettomolina.at.it/) | – | siscom | available |
+| 005028 | Castello di Annone | [www.comune.castellodiannone.at.it](https://www.comune.castellodiannone.at.it/) | – | – | – |
+| 005029 | Castelnuovo Belbo | [comune.castelnuovobelbo.at.it](https://comune.castelnuovobelbo.at.it/) | wordpress-agid | – | – |
+| 005030 | Castelnuovo Calcea | [www.comune.castelnuovocalcea.at.it](https://www.comune.castelnuovocalcea.at.it/it) | municipium | siscom | available |
+| 005031 | Castelnuovo Don Bosco | [www.comune.castelnuovodonbosco.at.it](https://www.comune.castelnuovodonbosco.at.it/it) | municipium | siscom | available |
+| 005032 | Castel Rocchero | [www.comune.castelrocchero.at.it](https://www.comune.castelrocchero.at.it/) | – | siscom | available |
+| 005033 | Cellarengo | [www.comune.cellarengo.at.it](https://www.comune.cellarengo.at.it/) | – | siscom | available |
+| 005034 | Celle Enomondo | [www.comune.celleenomondo.at.it](https://www.comune.celleenomondo.at.it/it) | municipium | siscom | available |
+| 005035 | Cerreto D'Asti | [www.comune.cerreto.asti.it](https://www.comune.cerreto.asti.it/) | – | siscom | available |
+| 005036 | Cerro Tanaro | [www.comune.cerrotanaro.at.it](https://www.comune.cerrotanaro.at.it/it) | municipium | siscom | available |
+| 005037 | Cessole | [www.comune.cessole.at.it](https://www.comune.cessole.at.it/) | – | siscom | available |
+| 005038 | Chiusano D'Asti | [www.comune.chiusanodasti.at.it](https://www.comune.chiusanodasti.at.it/) | – | siscom | available |
+| 005039 | Cinaglio | [www.comune.cinaglio.at.it](https://www.comune.cinaglio.at.it/) | – | siscom | available |
+| 005040 | Cisterna d'Asti | [www.comune.cisterna.at.it](https://www.comune.cisterna.at.it/) | – | siscom | available |
+| 005041 | Coazzolo | [www.comune.coazzolo.at.it](https://www.comune.coazzolo.at.it/it) | municipium | – | – |
+| 005042 | Cocconato | [www.comune.cocconato.at.it](https://www.comune.cocconato.at.it/) | – | – | – |
+| 005044 | Corsione | [www.comune.corsione.at.it](https://www.comune.corsione.at.it/it) | municipium | – | – |
+| 005045 | Cortandone | [www.comune.cortandone.at.it](https://www.comune.cortandone.at.it/) | – | siscom | available |
+| 005046 | Cortanze | [www.comune.cortanze.at.it](https://www.comune.cortanze.at.it/) | – | siscom | available |
+| 005047 | Cortazzone | [www.comune.cortazzone.at.it](https://www.comune.cortazzone.at.it/) | – | siscom | available |
+| 005048 | Cortiglione | [www.comune.cortiglione.at.it](https://www.comune.cortiglione.at.it/) | halley | halley | planned |
+| 005049 | Cossombrato | [www.comune.cossombrato.at.it](https://www.comune.cossombrato.at.it/) | – | siscom | available |
+| 005050 | Costigliole D'Asti | [www.comune.costigliole.at.it](https://www.comune.costigliole.at.it/) | – | siscom | available |
+| 005051 | Cunico | [www.comune.cunico.at.it](https://www.comune.cunico.at.it/) | – | siscom | available |
+| 005052 | Dusino San Michele | [comune.dusinosanmichele.at.it](https://comune.dusinosanmichele.at.it/) | wordpress-agid | halley | planned |
+| 005053 | Ferrere | [comune.ferrere.at.it](https://comune.ferrere.at.it/) | municipium | siscom | available |
+| 005054 | Fontanile | [www.comune.fontanile.at.it](https://www.comune.fontanile.at.it/) | – | siscom | available |
+| 005055 | Frinco | [www.comune.frinco.at.it](https://www.comune.frinco.at.it/) | – | siscom | available |
+| 005056 | Grana | [www.comune.granamonferrato.at.it](https://www.comune.granamonferrato.at.it/) | halley | halley | planned |
+| 005057 | Grazzano Badoglio | [www.comune.grazzanobadoglio.at.it](https://www.comune.grazzanobadoglio.at.it/) | – | siscom | available |
+| 005058 | Incisa Scapaccino | [www.comune.incisascapaccino.at.it](https://www.comune.incisascapaccino.at.it/it) | municipium | – | – |
+| 005059 | Isola D'Asti | [www.comune.isoladasti.at.it](https://www.comune.isoladasti.at.it/) | – | siscom | available |
+| 005060 | Loazzolo | [www.comune.loazzolo.at.it](https://www.comune.loazzolo.at.it/) | – | siscom | available |
+| 005061 | Maranzana | [www.comune.maranzana.at.it](https://www.comune.maranzana.at.it/it) | municipium | siscom | available |
+| 005062 | Maretto | [www.comune.maretto.at.it](https://www.comune.maretto.at.it/) | – | siscom | available |
+| 005063 | Moasca | [www.comune.moasca.at.it](https://www.comune.moasca.at.it/) | – | siscom | available |
+| 005064 | Mombaldone | [www.comune.mombaldone.at.it](https://www.comune.mombaldone.at.it/) | – | siscom | available |
+| 005065 | Mombaruzzo | [www.comune.mombaruzzo.at.it](https://www.comune.mombaruzzo.at.it/) | siscom | siscom | available |
+| 005066 | Mombercelli | [www.comune.mombercelli.at.it](https://www.comune.mombercelli.at.it/it) | municipium | siscom | available |
+| 005067 | Monale | [www.comune.monale.at.it](https://www.comune.monale.at.it/) | – | siscom | available |
+| 005068 | Monastero Bormida | [www.comune.monasterobormida.at.it](https://www.comune.monasterobormida.at.it/) | – | siscom | available |
+| 005069 | Moncalvo | [www.comune.moncalvo.at.it](https://www.comune.moncalvo.at.it/it) | municipium | – | – |
+| 005070 | Moncucco Torinese | [www.comune.moncucco.asti.it](https://www.comune.moncucco.asti.it/) | – | siscom | available |
+| 005071 | Mongardino | [www.comune.mongardino.at.it](https://www.comune.mongardino.at.it/) | halley | halley | planned |
+| 005072 | Montabone | [www.comune.montabone.at.it](https://www.comune.montabone.at.it/) | – | siscom | available |
+| 005073 | Montafia | [www.comune.montafia.asti.it](https://www.comune.montafia.asti.it/) | – | siscom | available |
+| 005074 | Montaldo Scarampi | [www.comune.montaldoscarampi.at.it](https://www.comune.montaldoscarampi.at.it/) | – | siscom | available |
+| 005075 | Montechiaro D'Asti | [www.comune.montechiarodasti.at.it](https://www.comune.montechiarodasti.at.it/) | – | siscom | available |
+| 005076 | Montegrosso d'Asti | [comune.montegrossodasti.at.it](https://comune.montegrossodasti.at.it/) | siscom | siscom | available |
+| 005077 | Montemagno | [www.comune.montemagno.at.it](https://www.comune.montemagno.at.it/it) | municipium | siscom | available |
+| 005080 | Nizza Monferrato | [www.comune.nizza.at.it](https://www.comune.nizza.at.it/it) | municipium | halley | planned |
+| 005081 | Olmo Gentile | [www.comune.olmogentile.at.it](https://www.comune.olmogentile.at.it/) | – | siscom | available |
+| 005082 | Passerano Marmorito | [www.comune.passeranomarmorito.it](https://www.comune.passeranomarmorito.it/) | – | – | – |
+| 005083 | Penango | [www.comune.penango.at.it](https://www.comune.penango.at.it/) | – | siscom | available |
+| 005084 | Piea | [www.comune.piea.at.it](https://www.comune.piea.at.it/) | – | siscom | available |
+| 005085 | Pino D'Asti | [www.comune.pinodasti.at.it](https://www.comune.pinodasti.at.it/) | – | siscom | available |
+| 005086 | Piova' Massaia | [www.comune.piovamassaia.at.it](https://www.comune.piovamassaia.at.it/) | – | siscom | available |
+| 005087 | Portacomaro | [www.comune.portacomaro.at.it](https://www.comune.portacomaro.at.it/) | siscom | siscom | available |
+| 005088 | Quaranti | [www.comune.quaranti.at.it](https://www.comune.quaranti.at.it/) | siscom | siscom | available |
+| 005089 | Refrancore | [www.comune.refrancore.at.it](https://www.comune.refrancore.at.it/) | – | siscom | available |
+| 005090 | Revigliasco d'Asti | [www.comune.revigliasco.asti.it](https://www.comune.revigliasco.asti.it/it) | municipium | siscom | available |
+| 005091 | Roatto | [www.comune.roatto.at.it](https://www.comune.roatto.at.it/) | – | siscom | available |
+| 005092 | Robella | [www.comune.robella.at.it](https://www.comune.robella.at.it/) | – | – | – |
+| 005093 | Rocca d'Arazzo | [www.comune.roccadarazzo.at.it](https://www.comune.roccadarazzo.at.it/it) | municipium | siscom | available |
+| 005094 | Roccaverano | [www.comune.roccaverano.at.it](https://www.comune.roccaverano.at.it/) | – | siscom | available |
+| 005095 | Rocchetta Palafea | [www.comune.rocchettapalafea.at.it](https://www.comune.rocchettapalafea.at.it/) | – | siscom | available |
+| 005096 | Rocchetta Tanaro | [www.comune.rocchettatanaro.at.it](https://www.comune.rocchettatanaro.at.it/it) | municipium | siscom | available |
+| 005097 | San Damiano D'Asti | [www.comune.sandamiano.at.it](https://www.comune.sandamiano.at.it/it) | municipium | siscom | available |
+| 005098 | San Giorgio Scarampi | [www.comune.sangiorgioscarampi.at.it](https://www.comune.sangiorgioscarampi.at.it/) | siscom | siscom | available |
+| 005099 | San Martino Alfieri | [www.comune.sanmartinoalfieri.at.it](https://www.comune.sanmartinoalfieri.at.it/) | – | siscom | available |
+| 005100 | San Marzano Oliveto | [www.comune.sanmarzanooliveto.at.it](https://www.comune.sanmarzanooliveto.at.it/it) | municipium | siscom | available |
+| 005101 | San Paolo Solbrito | [www.comune.sanpaolosolbrito.at.it](https://www.comune.sanpaolosolbrito.at.it/) | – | siscom | available |
+| 005103 | Scurzolengo | [www.comune.scorzolengo.at.it](https://www.comune.scorzolengo.at.it/) | – | – | – |
+| 005104 | Serole | [www.comune.serole.at.it](https://www.comune.serole.at.it/) | – | siscom | available |
+| 005105 | Sessame | [comune.sessame.at.it](https://comune.sessame.at.it/) | wordpress-agid | – | – |
+| 005106 | Settime | [www.comune.settime.at.it](https://www.comune.settime.at.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 005107 | Soglio | [www.comune.soglio.at.it](https://www.comune.soglio.at.it/) | – | siscom | available |
+| 005108 | Tigliole | [www.comune.tigliole.at.it](https://www.comune.tigliole.at.it/it) | municipium | halley | planned |
+| 005109 | Tonco | [www.comune.tonco.at.it](https://www.comune.tonco.at.it/it) | municipium | – | – |
+| 005111 | Vaglio Serra | [comune.vaglioserra.at.it](https://comune.vaglioserra.at.it/) | municipium | – | – |
+| 005112 | Valfenera | [comune.valfenera.at.it](https://comune.valfenera.at.it/) | municipium | siscom | available |
+| 005113 | Vesime | [www.comune.vesime.at.it](https://www.comune.vesime.at.it/) | – | siscom | available |
+| 005114 | Viale | [www.comune.viale.at.it](https://www.comune.viale.at.it/) | – | siscom | available |
+| 005115 | Viarigi | [www.comune.viarigi.at.it](https://www.comune.viarigi.at.it/it) | municipium | halley | planned |
+| 005116 | Vigliano D'Asti | [www.comune.vigliano.at.it](https://www.comune.vigliano.at.it/) | – | siscom | available |
+| 005117 | Villafranca D'Asti | [www.comune.villafrancadasti.at.it](https://www.comune.villafrancadasti.at.it/it) | municipium | halley | planned |
+| 005118 | Villanova D'Asti | [www.comune.villanova.at.it](https://www.comune.villanova.at.it/it) | municipium | – | – |
+| 005119 | Villa San Secondo | [www.comune.villasansecondo.at.it](https://www.comune.villasansecondo.at.it/) | halley | halley | planned |
+| 005120 | Vinchio | [www.comune.vinchio.at.it](https://www.comune.vinchio.at.it/it) | municipium | siscom | available |
+| 005121 | Montiglio Monferrato | [www.comune.montigliomonferrato.at.it](https://www.comune.montigliomonferrato.at.it/) | siscom | siscom | available |
+| 005122 | MORANSENGO-TONENGO | [www.comune.moransengotonengo.at.it](https://www.comune.moransengotonengo.at.it/) | – | siscom | available |
+| 006001 | Acqui Terme | [www.comune.acquiterme.al.it](https://www.comune.acquiterme.al.it/) | – | siscom | available |
+| 006002 | Albera Ligure | [www.comune.alberaligure.al.it](https://www.comune.alberaligure.al.it/it-it/home) | – | – | – |
+| 006003 | Alessandria | [www.comune.alessandria.it](https://www.comune.alessandria.it/) | drupal | apkappa-hypersic | available |
+| 006004 | Alfiano Natta | [www.comune.alfianonatta.al.it](https://www.comune.alfianonatta.al.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 006005 | Alice Bel Colle | [www.comune.alicebelcolle.al.it](https://www.comune.alicebelcolle.al.it/it-it/home) | – | – | – |
+| 006007 | Altavilla Monferrato | [www.comune.altavillamonferrato.al.it](https://www.comune.altavillamonferrato.al.it/) | – | siscom | available |
+| 006008 | Alzano Scrivia | [www.comune.alzanoscrivia.al.it](https://www.comune.alzanoscrivia.al.it/it-it/home) | – | – | – |
+| 006009 | Arquata Scrivia | [comune.arquatascrivia.al.it](https://comune.arquatascrivia.al.it/) | – | – | – |
+| 006010 | Avolasca | [comune.avolasca.al.it](https://comune.avolasca.al.it/) | wordpress-agid | – | – |
+| 006011 | Balzola | [comune.balzola.al.it](https://comune.balzola.al.it/it-it/home) | – | tinnvision-traspamm | none |
+| 006012 | Basaluzzo | [comune.basaluzzo.al.it](https://comune.basaluzzo.al.it/) | wordpress | – | – |
+| 006013 | Bassignana | [www.comune.bassignana.al.it](https://www.comune.bassignana.al.it/) | – | siscom | available |
+| 006014 | Belforte Monferrato | [www.comune.belfortemonferrato.al.it](https://www.comune.belfortemonferrato.al.it/) | – | siscom | available |
+| 006015 | Bergamasco | [www.comune.bergamasco.al.it](https://www.comune.bergamasco.al.it/) | – | siscom | available |
+| 006016 | Berzano di Tortona | [www.comuneberzanoditortona.al.it](https://www.comuneberzanoditortona.al.it/) | – | – | – |
+| 006017 | Bistagno | [www.comune.bistagno.al.it](https://www.comune.bistagno.al.it/) | – | siscom | available |
+| 006018 | Borghetto di Borbera | [www.comune.borghettodiborbera.al.it](https://www.comune.borghettodiborbera.al.it/it-it/home) | – | – | – |
+| 006019 | Borgoratto Alessandrino | [www.comune.borgoratto.al.it](https://www.comune.borgoratto.al.it/) | – | siscom | available |
+| 006020 | Borgo San Martino | [comune.borgosanmartino.al.it](https://comune.borgosanmartino.al.it/) | wordpress-agid | – | – |
+| 006021 | Bosco Marengo | [www.comune.boscomarengo.al.it](https://www.comune.boscomarengo.al.it/it-it/home) | – | apkappa-hypersic | available |
+| 006022 | Bosio | [www.comune.bosio.al.it](https://www.comune.bosio.al.it/) | – | siscom | available |
+| 006023 | Bozzole | [www.comune.bozzole.al.it](https://www.comune.bozzole.al.it/) | – | siscom | available |
+| 006024 | Brignano Frascata | [www.comune.brignanofrascata.al.it](https://www.comune.brignanofrascata.al.it/it-it/home) | – | – | – |
+| 006025 | Cabella Ligure | [comune.cabellaligure.al.it](https://comune.cabellaligure.al.it/) | wordpress-agid | – | – |
+| 006026 | Camagna Monferrato | [comune.camagnamonferrato.al.it](https://comune.camagnamonferrato.al.it/) | wordpress-agid | – | – |
+| 006027 | Camino | [www.comune.camino.al.it](https://www.comune.camino.al.it/) | – | siscom | available |
+| 006028 | Cantalupo Ligure | [www.comune.cantalupoligure.al.it](https://www.comune.cantalupoligure.al.it/it-it/home) | – | – | – |
+| 006029 | Capriata D'Orba | [comune.capriatadorba.al.it](https://comune.capriatadorba.al.it/) | wordpress | – | – |
+| 006030 | Carbonara Scrivia | [www.comune.carbonarascrivia.al.it](https://www.comune.carbonarascrivia.al.it/it-it/home) | – | apkappa-hypersic | available |
+| 006031 | Carentino | [www.comune.carentino.al.it](https://www.comune.carentino.al.it/) | – | siscom | available |
+| 006032 | Carezzano | – | – | – | – |
+| 006033 | Carpeneto | [www.comune.carpeneto.al.it](https://www.comune.carpeneto.al.it/) | – | siscom | available |
+| 006034 | Carrega Ligure | [www.comune.carregaligure.al.it](https://www.comune.carregaligure.al.it/wordpress/) | wordpress | – | – |
+| 006035 | Carrosio | [comune.carrosio.al.it](https://comune.carrosio.al.it/) | wordpress-agid | halley | planned |
+| 006036 | Cartosio | [www.comune.cartosio.al.it](https://www.comune.cartosio.al.it/it-it/home) | – | – | – |
+| 006037 | Casal Cermelli | [www.comune.casalcermelli.al.it](https://www.comune.casalcermelli.al.it/) | – | siscom | available |
+| 006038 | Casaleggio Boiro | [www.comune.casaleggioboiro.al.it](https://www.comune.casaleggioboiro.al.it/) | – | siscom | available |
+| 006039 | Casale Monferrato | [comune.casale-monferrato.al.it](https://comune.casale-monferrato.al.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 006040 | Casalnoceto | [comune.casalnoceto.al.it](https://comune.casalnoceto.al.it/) | wordpress-agid | – | – |
+| 006041 | Casasco | [www.comune.casasco.al.it](https://www.comune.casasco.al.it/) | – | siscom | available |
+| 006043 | Cassine | [www.comune.cassine.al.it](https://www.comune.cassine.al.it/it-it/home) | – | soluzionipa-openweb | none |
+| 006044 | Cassinelle | [www.comune.cassinelle.al.it](https://www.comune.cassinelle.al.it/) | – | siscom | available |
+| 006045 | Castellania Coppi | [www.comune.castellania.al.it](https://www.comune.castellania.al.it/it-it/home) | – | – | – |
+| 006046 | Castellar Guidobono | [www.comune.castellarguidobono.al.it](https://www.comune.castellarguidobono.al.it/) | halley | halley | planned |
+| 006047 | Castellazzo Bormida | [www.comune.castellazzobormida.al.it](https://www.comune.castellazzobormida.al.it/it-it/home) | – | – | – |
+| 006048 | Castelletto D'Erro | [www.comune.castellettoderro.al.it](https://www.comune.castellettoderro.al.it/) | – | siscom | available |
+| 006049 | Castelletto D'Orba | [www.comune.castellettodorba.al.it](https://www.comune.castellettodorba.al.it/) | – | siscom | available |
+| 006050 | Castelletto Merli | [www.comune.castellettomerli.al.it](https://www.comune.castellettomerli.al.it/) | siscom | siscom | available |
+| 006051 | Castelletto Monferrato | [www.comune.castellettomonferrato.al.it](https://www.comune.castellettomonferrato.al.it/it) | municipium | siscom | available |
+| 006052 | Castelnuovo Bormida | [www.comune.castelnuovobormida.al.it](https://www.comune.castelnuovobormida.al.it/it-it/home) | – | – | – |
+| 006053 | Castelnuovo Scrivia | [www.comune.castelnuovoscrivia.al.it](https://www.comune.castelnuovoscrivia.al.it/it) | municipium | apkappa-hypersic | available |
+| 006054 | Castelspina | [www.comune.castelspina.al.it](https://www.comune.castelspina.al.it/) | – | siscom | available |
+| 006055 | Cavatore | [www.comune.cavatore.al.it](https://www.comune.cavatore.al.it/) | – | siscom | available |
+| 006056 | Cella Monte | [www.comune.cellamonte.al.it](https://www.comune.cellamonte.al.it/) | siscom | siscom | available |
+| 006057 | Cereseto | [www.comune.cereseto.al.it](https://www.comune.cereseto.al.it/) | – | siscom | available |
+| 006058 | Cerreto Grue | [www.comune.cerretogrue.al.it](https://www.comune.cerretogrue.al.it/it-it/home) | – | – | – |
+| 006059 | CERRINA MONFERRATO | [www.comune.cerrina.al.it](https://www.comune.cerrina.al.it/it) | municipium | siscom | available |
+| 006060 | Coniolo | [www.comune.coniolo.al.it](https://www.comune.coniolo.al.it/it-it/home) | – | soluzionipa-openweb | none |
+| 006061 | Conzano | [www.comune.conzano.al.it](https://www.comune.conzano.al.it/) | – | siscom | available |
+| 006062 | Costa Vescovato | [www.comune.costavescovato.al.it](https://www.comune.costavescovato.al.it/it-it/home) | – | – | – |
+| 006063 | Cremolino | [www.comune.cremolino.al.it](https://www.comune.cremolino.al.it/) | – | siscom | available |
+| 006065 | Denice | [www.comunedenice.it](https://www.comunedenice.it/) | – | – | – |
+| 006066 | Dernice | [www.comune.dernice.al.it](https://www.comune.dernice.al.it/) | – | siscom | available |
+| 006067 | Fabbrica Curone | [www.comune.fabbricacurone.al.it](https://www.comune.fabbricacurone.al.it/it-it/home) | – | – | – |
+| 006068 | Felizzano | [www.comune.felizzano.al.it](https://www.comune.felizzano.al.it/) | – | siscom | available |
+| 006069 | Fraconalto | [comune.fraconalto.al.it](https://comune.fraconalto.al.it/) | wordpress-agid | – | – |
+| 006070 | Francavilla Bisio | [www.comune.francavillabisio.al.it](https://www.comune.francavillabisio.al.it/) | – | siscom | available |
+| 006071 | Frascaro | [www.comune.frascaro.al.it](https://www.comune.frascaro.al.it/) | – | siscom | available |
+| 006072 | Frassinello Monferrato | [www.comune.frassinellomonferrato.al.it](https://www.comune.frassinellomonferrato.al.it/) | – | siscom | available |
+| 006073 | Frassineto Po | [www.comune.frassinetopo.al.it](https://www.comune.frassinetopo.al.it/) | – | siscom | available |
+| 006074 | Fresonara | [comune.fresonara.al.it](https://comune.fresonara.al.it/) | wordpress | – | – |
+| 006075 | Frugarolo | [www.comune.frugarolo.al.it](https://www.comune.frugarolo.al.it/) | halley | halley | planned |
+| 006076 | Fubine Monferrato | [www.comune.fubinemonferrato.al.it](https://www.comune.fubinemonferrato.al.it/) | – | siscom | available |
+| 006077 | Gabiano | [comune.gabiano.al.it](https://comune.gabiano.al.it/) | – | – | – |
+| 006078 | Gamalero | [www.comune.gamalero.al.it](https://www.comune.gamalero.al.it/) | – | siscom | available |
+| 006079 | Garbagna | [www.comune.garbagna.al.it](https://www.comune.garbagna.al.it/it-it/home) | – | – | – |
+| 006081 | Gavi | [www.comune.gavi.al.it](https://www.comune.gavi.al.it/it-it/home) | – | – | – |
+| 006082 | Giarole | [www.comune.giarole.al.it](https://www.comune.giarole.al.it/) | – | siscom | available |
+| 006083 | Gremiasco | [comune.gremiasco.al.it](https://comune.gremiasco.al.it/) | wordpress-agid | – | – |
+| 006084 | Grognardo | [www.comune.grognardo.al.it](https://www.comune.grognardo.al.it/) | – | siscom | available |
+| 006085 | Grondona | [www.comune.grondona.al.it](https://www.comune.grondona.al.it/) | – | siscom | available |
+| 006086 | Guazzora | [www.comune.guazzora.al.it](https://www.comune.guazzora.al.it/it-it/home) | – | – | – |
+| 006087 | Isola Sant'Antonio | [comune.isolasantantonio.al.it](https://comune.isolasantantonio.al.it/) | wordpress-agid | apkappa-hypersic | available |
+| 006088 | Lerma | [comune.lerma.al.it](https://comune.lerma.al.it/) | wordpress | – | – |
+| 006090 | Malvicino | [www.comune.malvicino.al.it](https://www.comune.malvicino.al.it/) | – | siscom | available |
+| 006091 | Masio | [www.comune.masio.al.it](https://www.comune.masio.al.it/) | – | siscom | available |
+| 006092 | Melazzo | [www.comune.melazzo.al.it](https://www.comune.melazzo.al.it/) | – | siscom | available |
+| 006093 | Merana | [www.comune.merana.al.it](https://www.comune.merana.al.it/) | – | siscom | available |
+| 006094 | Mirabello Monferrato | [www.comune.mirabellomonferrato.al.it](https://www.comune.mirabellomonferrato.al.it/) | – | siscom | available |
+| 006095 | Molare | [www.comune.molare.al.it](https://www.comune.molare.al.it/) | – | siscom | available |
+| 006096 | Molino Dei Torti | [comune.molinodeitorti.al.it](https://comune.molinodeitorti.al.it/it-it/home) | – | – | – |
+| 006097 | Mombello Monferrato | [www.comune.mombellomonferrato.al.it](https://www.comune.mombellomonferrato.al.it/) | – | siscom | available |
+| 006098 | Momperone | [www.comune.momperone.al.it](https://www.comune.momperone.al.it/) | – | siscom | available |
+| 006099 | Moncestino | [www.comune.moncestino.al.it](https://www.comune.moncestino.al.it/) | siscom | siscom | available |
+| 006100 | Mongiardino Ligure | [comune.mongiardinoligure.al.it](https://comune.mongiardinoligure.al.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 006101 | Monleale | [comune.monleale.al.it](https://comune.monleale.al.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 006102 | Montacuto | [comune.montacuto.al.it](https://comune.montacuto.al.it/) | wordpress-agid | – | – |
+| 006103 | Montaldeo | [www.comune.montaldeo.al.it](https://www.comune.montaldeo.al.it/) | – | siscom | available |
+| 006104 | Montaldo Bormida | [www.comune.montaldobormida.al.it](https://www.comune.montaldobormida.al.it/) | – | siscom | available |
+| 006105 | Montecastello | [www.comune.montecastello.al.it](https://www.comune.montecastello.al.it/) | halley | halley | planned |
+| 006106 | Montechiaro d'Acqui | [www.comune.montechiarodacqui.al.it](https://www.comune.montechiarodacqui.al.it/) | – | siscom | available |
+| 006107 | Montegioco | [comune.montegioco.al.it](https://comune.montegioco.al.it/) | wordpress | – | – |
+| 006108 | Montemarzino | [www.comune.montemarzino.al.it](https://www.comune.montemarzino.al.it/it-it/home) | – | halley | planned |
+| 006109 | Morano Sul Po | [www.comune.moranosulpo.al.it](https://www.comune.moranosulpo.al.it/it-it/home) | – | halley | planned |
+| 006110 | Morbello | [www.comune.morbello.al.it](https://www.comune.morbello.al.it/it-it/home) | – | – | – |
+| 006111 | Mornese | [www.comune.mornese.al.it](https://www.comune.mornese.al.it/) | – | siscom | available |
+| 006112 | Morsasco | [www.comune.morsasco.al.it](https://www.comune.morsasco.al.it/) | – | siscom | available |
+| 006113 | Murisengo | [www.comune.murisengo.al.it](https://www.comune.murisengo.al.it/) | – | siscom | available |
+| 006114 | Novi Ligure | [www.comune.noviligure.al.it](https://www.comune.noviligure.al.it/it) | municipium | – | – |
+| 006115 | Occimiano | [www.comune.occimiano.al.it](https://www.comune.occimiano.al.it/) | – | siscom | available |
+| 006116 | Odalengo Grande | [www.comune.odalengogrande.al.it](https://www.comune.odalengogrande.al.it/) | – | siscom | available |
+| 006117 | Odalengo Piccolo | [www.comune.odalengopiccolo.al.it](https://www.comune.odalengopiccolo.al.it/) | – | siscom | available |
+| 006118 | Olivola | [www.comune.olivola.al.it](https://www.comune.olivola.al.it/it) | municipium | halley | planned |
+| 006119 | Orsara Bormida | [www.comune.orsarabormida.al.it](https://www.comune.orsarabormida.al.it/) | – | siscom | available |
+| 006120 | Ottiglio | [www.comune.ottiglio.al.it](https://www.comune.ottiglio.al.it/) | – | siscom | available |
+| 006121 | Ovada | [www.comune.ovada.al.it](https://www.comune.ovada.al.it/) | halley | halley | planned |
+| 006122 | Oviglio | [www.comune.oviglio.al.it](https://www.comune.oviglio.al.it/it-it/home) | – | – | – |
+| 006123 | Ozzano Monferrato | [www.comune.ozzanomonferrato.al.it](https://www.comune.ozzanomonferrato.al.it/it) | municipium | halley | planned |
+| 006124 | Paderna | [www.comune.paderna.al.it](https://www.comune.paderna.al.it/it-it/home) | – | halley | planned |
+| 006125 | Pareto | [www.comune.pareto.al.it](https://www.comune.pareto.al.it/) | – | siscom | available |
+| 006126 | Parodi Ligure | [www.comune.parodiligure.al.it](https://www.comune.parodiligure.al.it/it-it/home) | – | halley | planned |
+| 006127 | Pasturana | [comune.pasturana.al.it](https://comune.pasturana.al.it/) | wordpress-agid | halley | planned |
+| 006128 | Pecetto di Valenza | [www.comune.pecettodivalenza.al.it](https://www.comune.pecettodivalenza.al.it/) | halley | halley | planned |
+| 006129 | Pietra Marazzi | [www.comune.pietramarazzi.al.it](https://www.comune.pietramarazzi.al.it/) | – | siscom | available |
+| 006131 | Pomaro Monferrato | [www.comune.pomaromonferrato.al.it](https://www.comune.pomaromonferrato.al.it/) | halley | halley | planned |
+| 006132 | Pontecurone | [www.comune.pontecurone.al.it](https://www.comune.pontecurone.al.it/) | halley | halley | planned |
+| 006133 | Pontestura | [www.comune.pontestura.al.it](https://www.comune.pontestura.al.it/it-it/home) | – | – | – |
+| 006134 | Ponti | [www.comune.ponti.al.it](https://www.comune.ponti.al.it/it-it/home) | – | – | – |
+| 006135 | Ponzano Monferrato | [www.comune.ponzanomonferrato.al.it](https://www.comune.ponzanomonferrato.al.it/) | – | siscom | available |
+| 006136 | Ponzone | [www.comune.ponzone.al.it](https://www.comune.ponzone.al.it/) | – | siscom | available |
+| 006137 | Pozzol Groppo | [www.comune.pozzolgroppo.al.it](https://www.comune.pozzolgroppo.al.it/) | – | siscom | available |
+| 006138 | Pozzolo Formigaro | [www.comune.pozzoloformigaro.al.it](https://www.comune.pozzoloformigaro.al.it/) | wordpress-agid | – | – |
+| 006139 | Prasco | [www.comune.prasco.al.it](https://www.comune.prasco.al.it/) | – | siscom | available |
+| 006140 | Predosa | [comune.predosa.al.it](https://comune.predosa.al.it/) | wordpress-agid | – | – |
+| 006141 | Quargnento | [www.comune.quargnento.al.it](https://www.comune.quargnento.al.it/it) | municipium | – | – |
+| 006142 | Quattordio | [www.comune.quattordio.al.it](https://www.comune.quattordio.al.it/it) | municipium | – | – |
+| 006143 | Ricaldone | [www.comune.ricaldone.al.it](https://www.comune.ricaldone.al.it/) | – | siscom | available |
+| 006144 | Rivalta Bormida | [www.comune.rivalta.al.it](https://www.comune.rivalta.al.it/) | – | siscom | available |
+| 006145 | Rivarone | [www.comune.rivarone.al.it](https://www.comune.rivarone.al.it/) | – | siscom | available |
+| 006146 | Roccaforte Ligure | [www.comune.roccaforteligure.al.it](https://www.comune.roccaforteligure.al.it/it-it/home) | – | – | – |
+| 006147 | Rocca Grimalda | [www.comune.roccagrimalda.al.it](https://www.comune.roccagrimalda.al.it/) | halley | halley | planned |
+| 006148 | Rocchetta Ligure | [www.comune.rocchettaligure.al.it](https://www.comune.rocchettaligure.al.it/it-it/home) | – | – | – |
+| 006149 | Rosignano Monferrato | [www.comune.rosignanomonferrato.al.it](https://www.comune.rosignanomonferrato.al.it/it-it/home) | – | – | – |
+| 006150 | Sala Monferrato | [www.comune.salamonferrato.al.it](https://www.comune.salamonferrato.al.it/it) | municipium | – | – |
+| 006151 | Sale | [www.comune.sale.al.it](https://www.comune.sale.al.it/it-it/home) | – | – | – |
+| 006152 | San Cristoforo | [comune.sancristoforo.al.it](https://comune.sancristoforo.al.it/) | wordpress-agid | apkappa-hypersic | available |
+| 006153 | San Giorgio Monferrato | [www.comune.sangiorgiomonferrato.al.it](https://www.comune.sangiorgiomonferrato.al.it/) | – | siscom | available |
+| 006154 | San Salvatore Monferrato | [www.comune.sansalvatoremonferrato.al.it](https://www.comune.sansalvatoremonferrato.al.it/) | halley | halley | planned |
+| 006155 | San Sebastiano Curone | [www.comune.sansebastianocurone.al.it](https://www.comune.sansebastianocurone.al.it/it-it/home) | – | – | – |
+| 006156 | Sant' Agata Fossili | [comune.santagatafossili.al.it](https://comune.santagatafossili.al.it/) | wordpress | – | – |
+| 006157 | Sardigliano | [www.comune.sardigliano.al.it](https://www.comune.sardigliano.al.it/) | – | siscom | available |
+| 006158 | Sarezzano | [www.comune.sarezzano.al.it](https://www.comune.sarezzano.al.it/) | halley | halley | planned |
+| 006159 | Serralunga di Crea | [www.comune.serralungadicrea.al.it](https://www.comune.serralungadicrea.al.it/) | – | siscom | available |
+| 006160 | Serravalle Scrivia | [comune.serravalle-scrivia.al.it](https://comune.serravalle-scrivia.al.it/) | wordpress-agid | apkappa-hypersic | available |
+| 006161 | Sezzadio | [www.comune.sezzadio.al.it](https://www.comune.sezzadio.al.it/) | – | siscom | available |
+| 006162 | Silvano D'Orba | [www.comune.silvanodorba.al.it](https://www.comune.silvanodorba.al.it/) | – | – | – |
+| 006163 | Solero | [www.comune.solero.al.it](https://www.comune.solero.al.it/it-it/home) | – | – | – |
+| 006164 | Solonghello | [www.comune.solonghello.al.it](https://www.comune.solonghello.al.it/) | – | siscom | available |
+| 006165 | Spigno Monferrato | [www.comune.spignomonferrato.al.it](https://www.comune.spignomonferrato.al.it/) | – | siscom | available |
+| 006166 | Spineto Scrivia | [www.comune.spinetoscrivia.al.it](https://www.comune.spinetoscrivia.al.it/) | – | siscom | available |
+| 006167 | Stazzano | [comune.stazzano.al.it](https://comune.stazzano.al.it/) | wordpress-agid | apkappa-hypersic | available |
+| 006168 | Strevi | [www.comune.strevi.al.it](https://www.comune.strevi.al.it/it-it/home) | – | – | – |
+| 006169 | Tagliolo Monferrato | [www.comune.tagliolomonferrato.al.it](https://www.comune.tagliolomonferrato.al.it/) | – | siscom | available |
+| 006170 | Tassarolo | [comune.tassarolo.al.it](https://comune.tassarolo.al.it/) | wordpress-agid | apkappa-hypersic | available |
+| 006171 | Terruggia | [www.comune.terruggia.al.it](https://www.comune.terruggia.al.it/it) | municipium | halley | planned |
+| 006172 | Terzo | [www.comune.terzo.al.it](https://www.comune.terzo.al.it/) | – | siscom | available |
+| 006173 | Ticineto | [www.comune.ticineto.al.it](https://www.comune.ticineto.al.it/it-it/home) | – | – | – |
+| 006174 | Tortona | [www.comune.tortona.al.it](https://www.comune.tortona.al.it/) | – | soluzionipa-openweb | none |
+| 006175 | Treville | [www.comune.treville.al.it](https://www.comune.treville.al.it/) | – | siscom | available |
+| 006176 | Trisobbio | [www.comune.trisobbio.al.it](https://www.comune.trisobbio.al.it/) | – | siscom | available |
+| 006177 | Valenza | [www.comune.valenza.al.it](https://www.comune.valenza.al.it/it-it/home) | – | – | – |
+| 006178 | Valmacca | [www.comune.valmacca.al.it](https://www.comune.valmacca.al.it/) | – | siscom | available |
+| 006179 | Vignale Monferrato | [www.comune.vignalemonferrato.al.it](https://www.comune.vignalemonferrato.al.it/) | halley | halley | planned |
+| 006180 | Vignole Borbera | [www.comune.vignoleborbera.al.it](https://www.comune.vignoleborbera.al.it/) | – | siscom | available |
+| 006181 | Viguzzolo | [www.comune.viguzzolo.al.it](https://www.comune.viguzzolo.al.it/) | halley | halley | planned |
+| 006182 | Villadeati | [www.comune.villadeati.al.it](https://www.comune.villadeati.al.it/) | – | – | – |
+| 006183 | Villalvernia | [www.comune.villalvernia.al.it](https://www.comune.villalvernia.al.it/it-it/home) | – | – | – |
+| 006184 | Villamiroglio | [www.comune.villamiroglio.al.it](https://www.comune.villamiroglio.al.it/) | – | siscom | available |
+| 006185 | Villanova Monferrato | [www.comune.villanovamonferrato.al.it](https://www.comune.villanovamonferrato.al.it/it-it/home) | – | – | – |
+| 006186 | Villaromagnano | [www.comune.villaromagnano.al.it](https://www.comune.villaromagnano.al.it/it-it/home) | – | – | – |
+| 006187 | Visone | [www.comune.visone.al.it](https://www.comune.visone.al.it/) | – | siscom | available |
+| 006188 | Volpedo | [www.comune.volpedo.al.it](https://www.comune.volpedo.al.it/it-it/home) | – | – | – |
+| 006189 | Volpeglino | [comune.volpeglino.al.it](https://comune.volpeglino.al.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 006190 | Voltaggio | [comune.voltaggio.al.it](https://comune.voltaggio.al.it/) | wordpress-agid | – | – |
+| 006191 | Cassano Spinola | [www.comune.cassanospinola.al.it](https://www.comune.cassanospinola.al.it/it-it/home) | – | – | – |
+| 006192 | Alluvioni Piovera | [www.comune.alluvionipiovera.al.it](https://www.comune.alluvionipiovera.al.it/) | – | siscom | available |
+| 006193 | Lu e Cuccaro Monferrato | – | – | – | – |
+| 007001 | Allein | [comune.allein.ao.it](https://comune.allein.ao.it/) | – | – | – |
+| 007002 | Antey-Saint-Andre' | [www.comune.antey-st-andre.ao.it](https://www.comune.antey-st-andre.ao.it/it-it/home) | – | – | – |
+| 007003 | Aosta | [www.comune.aosta.it](https://www.comune.aosta.it/it) | municipium | – | – |
+| 007004 | Arnad | [www.comune.arnad.ao.it](https://www.comune.arnad.ao.it/it-it/home) | – | – | – |
+| 007005 | Arvier | [arvier.eu](https://arvier.eu/) | wordpress | – | – |
+| 007006 | Avise | [www.comune.avise.ao.it](https://www.comune.avise.ao.it/it-it/home) | – | – | – |
+| 007007 | Ayas | [www.comune.ayas.ao.it](https://www.comune.ayas.ao.it/it-it/home) | – | – | – |
+| 007008 | Aymavilles | [www.comune.aymavilles.ao.it](https://www.comune.aymavilles.ao.it/) | – | – | – |
+| 007009 | Bard | [www.comune.bard.ao.it](https://www.comune.bard.ao.it/it-it/home) | – | – | – |
+| 007010 | Bionaz | [comune.bionaz.ao.it](https://comune.bionaz.ao.it/) | wordpress-agid | – | – |
+| 007011 | Brissogne | [comune.brissogne.ao.it](https://comune.brissogne.ao.it/) | – | – | – |
+| 007012 | Brusson | [www.comune.brusson.ao.it](https://www.comune.brusson.ao.it/it-it/home) | – | – | – |
+| 007013 | Challand-Saint-Anselme | [www.comune.challand-st-anselme.ao.it](https://www.comune.challand-st-anselme.ao.it/it-it/home) | – | – | – |
+| 007014 | Challand Saint Victor | [www.comune.challand-st-victor.ao.it](https://www.comune.challand-st-victor.ao.it/it-it/home) | – | – | – |
+| 007015 | Chambave | [www.comune.chambave.ao.it](https://www.comune.chambave.ao.it/it-it/home) | – | – | – |
+| 007016 | Chamois | [www.comune.chamois.ao.it](https://www.comune.chamois.ao.it/it-it/home) | – | – | – |
+| 007017 | Champdepraz | [www.comune.champdepraz.ao.it](https://www.comune.champdepraz.ao.it/) | – | – | – |
+| 007018 | Champorcher | [www.comune.champorcher.ao.it](https://www.comune.champorcher.ao.it/it-it/home) | – | – | – |
+| 007019 | Charvensod | [www.comune.charvensod.ao.it](https://www.comune.charvensod.ao.it/) | – | – | – |
+| 007020 | Chatillon | [www.comune.chatillon.ao.it](https://www.comune.chatillon.ao.it/) | – | – | – |
+| 007021 | Cogne | [www.comune.cogne.ao.it](https://www.comune.cogne.ao.it/) | – | – | – |
+| 007022 | Courmayeur | [www.comune.courmayeur.ao.it](https://www.comune.courmayeur.ao.it/) | – | – | – |
+| 007023 | Donnas | [www.comune.donnas.ao.it](https://www.comune.donnas.ao.it/) | – | – | – |
+| 007024 | Doues | [comune.doues.ao.it](https://comune.doues.ao.it/) | wordpress | – | – |
+| 007025 | Emarese | [www.comune.emarese.ao.it](https://www.comune.emarese.ao.it/) | – | – | – |
+| 007026 | Etroubles | [www.comune.etroubles.ao.it](https://www.comune.etroubles.ao.it/it-it/home) | – | – | – |
+| 007027 | Fenis | [www.comune.fenis.ao.it](https://www.comune.fenis.ao.it/) | – | – | – |
+| 007028 | Fontainemore | [www.comune.fontainemore.ao.it](https://www.comune.fontainemore.ao.it/it-it/home) | – | – | – |
+| 007029 | Gaby | [www.comune.gaby.ao.it](https://www.comune.gaby.ao.it/it-it/home) | – | – | – |
+| 007030 | Gignod | [comune.gignod.ao.it](https://comune.gignod.ao.it/) | – | – | – |
+| 007031 | Gressan | [www.comune.gressan.ao.it](https://www.comune.gressan.ao.it/) | – | – | – |
+| 007032 | Gressoney-la-trinite' | [www.comune.gressoneylatrinite.ao.it](https://www.comune.gressoneylatrinite.ao.it/it-it/home) | – | – | – |
+| 007033 | Gressoney-Saint-Jean | [www.comune.gressoneystjean.ao.it](https://www.comune.gressoneystjean.ao.it/it-it/home) | – | – | – |
+| 007034 | Hone | [www.comune.hone.ao.it](https://www.comune.hone.ao.it/it-it/home) | – | – | – |
+| 007035 | Introd | [www.comune.introd.ao.it](https://www.comune.introd.ao.it/) | – | – | – |
+| 007036 | Issime | [www.comune.issime.ao.it](https://www.comune.issime.ao.it/it-it/home) | – | – | – |
+| 007037 | Issogne | [www.comune.issogne.ao.it](https://www.comune.issogne.ao.it/it-it/home) | – | – | – |
+| 007038 | Jovencan | [www.comune.jovencan.ao.it](https://www.comune.jovencan.ao.it/) | – | – | – |
+| 007039 | La Magdeleine | [www.comune.la-magdeleine.ao.it](https://www.comune.la-magdeleine.ao.it/it-it/home) | – | – | – |
+| 007040 | La Salle | [www.comune.lasalle.ao.it](https://www.comune.lasalle.ao.it/it-it/home) | – | – | – |
+| 007041 | La Thuile | [www.comune.la-thuile.ao.it](https://www.comune.la-thuile.ao.it/it) | municipium | – | – |
+| 007042 | Lillianes | [www.comune.lillianes.ao.it](https://www.comune.lillianes.ao.it/it-it/home) | – | – | – |
+| 007043 | Montjovet | [www.comune.montjovet.ao.it](https://www.comune.montjovet.ao.it/) | – | – | – |
+| 007044 | Morgex | [www.comune.morgex.ao.it](https://www.comune.morgex.ao.it/) | – | – | – |
+| 007045 | Nus | [www.comune.nus.ao.it](https://www.comune.nus.ao.it/) | – | – | – |
+| 007046 | Ollomont | [comune.ollomont.ao.it](https://comune.ollomont.ao.it/) | wordpress-agid | – | – |
+| 007047 | Oyace | [www.comune.oyace.ao.it](https://www.comune.oyace.ao.it/) | wordpress | – | – |
+| 007048 | Perloz | [www.comune.perloz.ao.it](https://www.comune.perloz.ao.it/it-it/home) | – | – | – |
+| 007049 | Pollein | [www.comune.pollein.ao.it](https://www.comune.pollein.ao.it/) | – | – | – |
+| 007050 | Pontboset | [www.comune.pontboset.ao.it](https://www.comune.pontboset.ao.it/it-it/home) | – | – | – |
+| 007051 | Pontey | [www.comune.pontey.ao.it](https://www.comune.pontey.ao.it/it-it/home) | – | – | – |
+| 007052 | Pont-Saint-Martin | [www.comune.pontsaintmartin.ao.it](https://www.comune.pontsaintmartin.ao.it/) | – | – | – |
+| 007053 | Pre'-saint-didier | [www.comune.pre-saint-didier.ao.it](https://www.comune.pre-saint-didier.ao.it/) | – | – | – |
+| 007054 | Quart | [comune.quart.ao.it](https://comune.quart.ao.it/) | – | – | – |
+| 007055 | Rhemes-notre-dame | [comune.rhemes-notre-dame.ao.it](https://comune.rhemes-notre-dame.ao.it/) | wordpress-agid | – | – |
+| 007056 | Rhemes-Saint-Georges | [comune.rhemes-st-georges.ao.it](https://comune.rhemes-st-georges.ao.it/) | wordpress-agid | – | – |
+| 007057 | Roisan | [www.comune.roisan.ao.it](https://www.comune.roisan.ao.it/) | wordpress | – | – |
+| 007058 | Saint-Christophe | [comune.saint-christophe.ao.it](https://comune.saint-christophe.ao.it/) | wordpress-agid | – | – |
+| 007059 | Saint-denis | [www.comune.saintdenis.ao.it](https://www.comune.saintdenis.ao.it/) | – | – | – |
+| 007060 | Saint-Marcel | [www.comune.saintmarcel.ao.it](https://www.comune.saintmarcel.ao.it/) | – | – | – |
+| 007061 | Saint-nicolas | [www.comune.saint-nicolas.ao.it](https://www.comune.saint-nicolas.ao.it/) | – | – | – |
+| 007062 | Saint-Oyen | [www.comune.saintoyen.ao.it](https://www.comune.saintoyen.ao.it/it-it/home) | – | – | – |
+| 007063 | Saint-Pierre | [www.comune.saint-pierre.ao.it](https://www.comune.saint-pierre.ao.it/) | – | – | – |
+| 007064 | Saint Rhemy en Bosses | [www.comune.saintrhemyenbosses.ao.it](https://www.comune.saintrhemyenbosses.ao.it/it-it/home) | – | – | – |
+| 007065 | Saint-vincent | [www.comune.saint-vincent.ao.it](https://www.comune.saint-vincent.ao.it/) | – | – | – |
+| 007066 | Sarre | [www.comune.sarre.ao.it](https://www.comune.sarre.ao.it/) | – | – | – |
+| 007067 | Torgnon | [www.comune.torgnon.ao.it](https://www.comune.torgnon.ao.it/it-it/home) | – | – | – |
+| 007068 | Valgrisenche | [www.comune.valgrisenche.ao.it](https://www.comune.valgrisenche.ao.it/) | – | – | – |
+| 007069 | Valpelline | [www.comune.valpelline.ao.it](https://www.comune.valpelline.ao.it/) | – | – | – |
+| 007070 | Valsavarenche | [www.comune.valsavarenche.ao.it](https://www.comune.valsavarenche.ao.it/) | – | – | – |
+| 007071 | Valtournenche | [www.comune.valtournenche.ao.it](https://www.comune.valtournenche.ao.it/) | – | – | – |
+| 007072 | Verrayes | [www.comune.verrayes.ao.it](https://www.comune.verrayes.ao.it/) | – | – | – |
+| 007073 | Verres | [www.comune.verres.ao.it](https://www.comune.verres.ao.it/) | – | – | – |
+| 007074 | Villeneuve | [www.comune.villeneuve.ao.it](https://www.comune.villeneuve.ao.it/) | – | – | – |
+| 008001 | Airole | [comune.airole.im.it](https://comune.airole.im.it/) | – | siscom | available |
+| 008002 | Apricale | – | – | – | – |
+| 008003 | Aquila D'Arroscia | [www.comune.aquiladarroscia.im.it](https://www.comune.aquiladarroscia.im.it/) | – | siscom | available |
+| 008004 | Armo | [www.comune.armo.im.it](https://www.comune.armo.im.it/) | – | siscom | available |
+| 008005 | Aurigo | [comune.aurigo.im.it](https://comune.aurigo.im.it/) | – | – | – |
+| 008006 | Badalucco | [www.comune.badalucco.im.it](https://www.comune.badalucco.im.it/) | – | siscom | available |
+| 008007 | Bajardo | [comune.bajardo.im.it](https://comune.bajardo.im.it/) | – | siscom | available |
+| 008008 | Bordighera | [www.comune.bordighera.im.it](https://www.comune.bordighera.im.it/) | opencity | – | – |
+| 008009 | Borghetto d'Arroscia | [www.comune.borghettodarroscia.im.it](https://www.comune.borghettodarroscia.im.it/it) | municipium | siscom | available |
+| 008010 | Borgomaro | [comune.borgomaro.im.it](https://comune.borgomaro.im.it/) | – | – | – |
+| 008011 | Camporosso | [comune.camporosso.im.it](https://comune.camporosso.im.it/) | wordpress-agid | halley | planned |
+| 008012 | Caravonica | [www.comune.caravonica.im.it](https://www.comune.caravonica.im.it/) | – | siscom | available |
+| 008014 | Castellaro | [www.comune.castellaro.im.it](https://www.comune.castellaro.im.it/) | – | siscom | available |
+| 008015 | Castel Vittorio | [www.comune.castelvittorio.im.it](https://www.comune.castelvittorio.im.it/) | – | siscom | available |
+| 008016 | Ceriana | [www.comune.ceriana.im.it](https://www.comune.ceriana.im.it/it-it/home) | – | siscom | available |
+| 008017 | Cervo | [www.comune.cervo.im.it](https://www.comune.cervo.im.it/) | – | comuneweb | none |
+| 008018 | Cesio | [www.comune.cesio.im.it](https://www.comune.cesio.im.it/) | – | siscom | available |
+| 008019 | Chiusanico | [www.comune.chiusanico.im.it](https://www.comune.chiusanico.im.it/) | wordpress | – | – |
+| 008020 | Chiusavecchia | [www.comune.chiusavecchia.im.it](https://www.comune.chiusavecchia.im.it/it-it/home) | – | siscom | available |
+| 008021 | Cipressa | [www.comune.cipressa.im.it](https://www.comune.cipressa.im.it/) | – | siscom | available |
+| 008022 | Civezza | [www.comune.civezza.im.it](https://www.comune.civezza.im.it/) | – | siscom | available |
+| 008023 | Cosio D'Arroscia | [www.comune.cosiodarroscia.im.it](https://www.comune.cosiodarroscia.im.it/) | siscom | siscom | available |
+| 008024 | Costarainera | [www.comune.costarainera.im.it](https://www.comune.costarainera.im.it/) | siscom | siscom | available |
+| 008025 | Diano Arentino | [www.comune.dianoarentino.im.it](https://www.comune.dianoarentino.im.it/it) | municipium | – | – |
+| 008026 | Diano Castello | [www.comunedianocastello.it](https://www.comunedianocastello.it/) | – | – | – |
+| 008027 | Diano Marina | [www.comune.dianomarina.im.it](https://www.comune.dianomarina.im.it/) | drupal | – | – |
+| 008028 | Diano San Pietro | [www.comune.dianosanpietro.im.it](https://www.comune.dianosanpietro.im.it/it) | municipium | – | – |
+| 008029 | Dolceacqua | [www.dolceacqua.im.it](https://www.dolceacqua.im.it/) | – | – | – |
+| 008030 | Dolcedo | [www.comune.dolcedo.im.it](https://www.comune.dolcedo.im.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 008031 | Imperia | [www.comune.imperia.it](https://www.comune.imperia.it/it) | municipium | isweb | none |
+| 008032 | Isolabona | [www.comuneisolabona.it](https://www.comuneisolabona.it/) | – | – | – |
+| 008033 | Lucinasco | [www.comune.lucinasco.im.it](https://www.comune.lucinasco.im.it/) | – | – | – |
+| 008034 | Mendatica | [comune.mendatica.im.it](https://comune.mendatica.im.it/) | – | – | – |
+| 008035 | Molini di Triora | [www.comune.moliniditriora.im.it](https://www.comune.moliniditriora.im.it/) | – | siscom | available |
+| 008037 | Montegrosso Pian Latte | [comune.montegrossopianlatte.im.it](https://comune.montegrossopianlatte.im.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 008038 | Olivetta San Michele | [www.comune.olivettasanmichele.im.it](https://www.comune.olivettasanmichele.im.it/) | – | siscom | available |
+| 008039 | Ospedaletti | [www.comune.ospedaletti.im.it](https://www.comune.ospedaletti.im.it/) | wordpress | – | – |
+| 008040 | Perinaldo | [www.comune.perinaldo.im.it](https://www.comune.perinaldo.im.it/) | – | siscom | available |
+| 008041 | Pietrabruna | [www.comunepietrabruna.it](https://www.comunepietrabruna.it/) | – | – | – |
+| 008042 | Pieve di Teco | [www.comune.pievediteco.im.it](https://www.comune.pievediteco.im.it/) | – | – | – |
+| 008043 | Pigna | [www.comune.pigna.im.it](https://www.comune.pigna.im.it/) | – | siscom | available |
+| 008044 | Pompeiana | [www.comunedipompeiana.net](https://www.comunedipompeiana.net/) | – | – | – |
+| 008045 | Pontedassio | [www.comune.pontedassio.im.it](https://www.comune.pontedassio.im.it/it) | municipium | maggioli-jcitygov | available |
+| 008046 | Pornassio | [www.comune.pornassio.im.it](https://www.comune.pornassio.im.it/) | wordpress | – | – |
+| 008047 | Prela' | [www.comune.prela.im.it](https://www.comune.prela.im.it/) | – | siscom | available |
+| 008048 | Ranzo | [www.comune.ranzo.im.it](https://www.comune.ranzo.im.it/it) | municipium | – | – |
+| 008049 | Rezzo | [www.comune.rezzo.im.it](https://www.comune.rezzo.im.it/) | – | siscom | available |
+| 008050 | Riva Ligure | [www.comunedirivaligure.it](https://www.comunedirivaligure.it/) | – | – | – |
+| 008051 | Rocchetta Nervina | [www.rocchettanervina.com](https://www.rocchettanervina.com/) | wordpress | – | – |
+| 008052 | San Bartolomeo Al Mare | [www.comune.sanbartolomeoalmare.im.it](https://www.comune.sanbartolomeoalmare.im.it/) | wordpress | pa33 | none |
+| 008053 | San Biagio della Cima | [comune.sanbiagiodellacima.im.it](https://comune.sanbiagiodellacima.im.it/) | wordpress-agid | – | – |
+| 008054 | San Lorenzo al Mare | [www.comune.sanlorenzoalmare.im.it](https://www.comune.sanlorenzoalmare.im.it/) | – | siscom | available |
+| 008055 | Sanremo | [www.comune.sanremo.im.it](https://www.comune.sanremo.im.it/it) | municipium | etrasparenza | none |
+| 008056 | Santo Stefano al Mare | [www.comune.santostefanoalmare.im.it](https://www.comune.santostefanoalmare.im.it/) | – | siscom | available |
+| 008057 | Seborga | [www.comune.seborga.im.it](https://www.comune.seborga.im.it/) | – | siscom | available |
+| 008058 | Soldano | [www.comune.soldano.im.it](https://www.comune.soldano.im.it/) | – | siscom | available |
+| 008059 | Taggia | [www.comune.taggia.im.it](https://www.comune.taggia.im.it/) | – | siscom | available |
+| 008060 | Terzorio | [www.comune.terzorio.im.it](https://www.comune.terzorio.im.it/) | – | siscom | available |
+| 008061 | Triora | [www.comune.triora.im.it](https://www.comune.triora.im.it/) | – | siscom | available |
+| 008062 | Vallebona | [www.comune.vallebona.im.it](https://www.comune.vallebona.im.it/) | – | siscom | available |
+| 008063 | Vallecrosia al mare | [www.comune.vallecrosia.im.it](https://www.comune.vallecrosia.im.it/) | – | siscom | available |
+| 008064 | Vasia | [www.comune.vasia.im.it](https://www.comune.vasia.im.it/) | siscom | siscom | available |
+| 008065 | Ventimiglia | [www.comune.ventimiglia.im.it](https://www.comune.ventimiglia.im.it/it-it/home) | – | maggioli-jcitygov | available |
+| 008066 | Vessalico | [www.comune.vessalico.im.it](https://www.comune.vessalico.im.it/) | – | siscom | available |
+| 008067 | Villa Faraldi | [www.comune.villa-faraldi.im.it](https://www.comune.villa-faraldi.im.it/) | – | siscom | available |
+| 008068 | Montalto Carpasio | [www.comune.montaltocarpasio.im.it](https://www.comune.montaltocarpasio.im.it/) | – | siscom | available |
+| 009001 | Alassio | [www.comune.alassio.sv.it](https://www.comune.alassio.sv.it/it-it/home) | municipium | – | – |
+| 009002 | Albenga | [www.comune.albenga.sv.it](https://www.comune.albenga.sv.it/) | wordpress | maggioli-jcitygov | available |
+| 009003 | Albissola Marina | [www.comune.albissolamarina.sv.it](https://www.comune.albissolamarina.sv.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 009004 | Albisola Superiore | [comune.albisola-superiore.sv.it](https://comune.albisola-superiore.sv.it/) | wordpress-agid | – | – |
+| 009005 | Altare | [www.comune.altare.sv.it](https://www.comune.altare.sv.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 009006 | Andora | [www.comune.andora.sv.it](https://www.comune.andora.sv.it/it) | municipium | – | – |
+| 009007 | Arnasco | [www.comunearnasco.it](https://www.comunearnasco.it/) | – | – | – |
+| 009008 | Balestrino | [www.comune.balestrino.sv.it](https://www.comune.balestrino.sv.it/) | – | siscom | available |
+| 009009 | Bardineto | [www.comune.bardineto.sv.it](https://www.comune.bardineto.sv.it/) | halley | halley | planned |
+| 009010 | Bergeggi | [comune.bergeggi.sv.it](https://comune.bergeggi.sv.it/) | wordpress-agid | – | – |
+| 009011 | Boissano | [www.comune.boissano.sv.it](https://www.comune.boissano.sv.it/) | halley | halley | planned |
+| 009012 | Borghetto Santo Spirito | [comune.borghettosantospirito.sv.it](https://comune.borghettosantospirito.sv.it/) | wordpress | – | – |
+| 009013 | Borgio Verezzi | [www.comune.borgioverezzi.sv.it](https://www.comune.borgioverezzi.sv.it/) | – | – | – |
+| 009014 | Bormida | [www.comune.bormida.sv.it](https://www.comune.bormida.sv.it/) | – | siscom | available |
+| 009015 | Cairo Montenotte | [comune.cairomontenotte.sv.it](https://comune.cairomontenotte.sv.it/it) | municipium | maggioli-jcitygov | available |
+| 009016 | Calice Ligure | [www.comune.calice-ligure.sv.it](https://www.comune.calice-ligure.sv.it/) | – | siscom | available |
+| 009017 | Calizzano | [www.comunedicalizzano.it](https://www.comunedicalizzano.it/) | halley | halley | planned |
+| 009018 | Carcare | [comune.carcare.sv.it](https://comune.carcare.sv.it/) | wordpress-agid | halley | planned |
+| 009019 | Casanova Lerrone | [www.comune.casanovalerrone.sv.it](https://www.comune.casanovalerrone.sv.it/) | – | siscom | available |
+| 009020 | Castelbianco | [www.comune.castelbianco.sv.it](https://www.comune.castelbianco.sv.it/it) | municipium | gazzetta-amministrativa | none |
+| 009021 | Castelvecchio di Rocca Barbena | [www.comune.castelvecchio.sv.it](https://www.comune.castelvecchio.sv.it/it) | municipium | gazzetta-amministrativa | none |
+| 009022 | Celle Ligure | [www.comune.celle.sv.it](https://www.comune.celle.sv.it/) | opencity | halley | planned |
+| 009023 | Cengio | [www.comune.cengio.sv.it](https://www.comune.cengio.sv.it/) | halley | halley | planned |
+| 009024 | Ceriale | [www.comune.ceriale.sv.it](https://www.comune.ceriale.sv.it/) | wordpress | – | – |
+| 009025 | Cisano sul Neva | [comune.cisanosulneva.sv.it](https://comune.cisanosulneva.sv.it/) | wordpress | gazzetta-amministrativa | none |
+| 009026 | Cosseria | [www.comune.cosseria.sv.it](https://www.comune.cosseria.sv.it/) | – | siscom | available |
+| 009027 | Dego | [www.comune.dego.sv.it](https://www.comune.dego.sv.it/) | halley | halley | planned |
+| 009028 | Erli | [www.comune.erli.sv.it](https://www.comune.erli.sv.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 009029 | Finale Ligure | [www.comune.finaleligure.sv.it](https://www.comune.finaleligure.sv.it/it) | municipium | – | – |
+| 009030 | Garlenda | [www.comune.garlenda.sv.it](https://www.comune.garlenda.sv.it/) | halley | halley | planned |
+| 009031 | Giustenice | [comune.giustenice.sv.it](https://comune.giustenice.sv.it/) | halley | halley | planned |
+| 009032 | Giusvalla | [comune.giusvalla.sv.it](https://comune.giusvalla.sv.it/) | – | halley | planned |
+| 009033 | Laigueglia | [www.comune.laigueglia.sv.it](https://www.comune.laigueglia.sv.it/) | wordpress-agid | – | – |
+| 009034 | Loano | [comune.loano.sv.it](https://comune.loano.sv.it/it) | municipium | – | – |
+| 009035 | Magliolo | [www.comune.magliolo.sv.it](https://www.comune.magliolo.sv.it/) | joomla | halley | planned |
+| 009036 | Mallare | [www.comune.mallare.sv.it](https://www.comune.mallare.sv.it/) | – | siscom | available |
+| 009037 | Massimino | [www.comune.massimino.sv.it](https://www.comune.massimino.sv.it/) | – | siscom | available |
+| 009038 | Millesimo | [comune.millesimo.sv.it](https://comune.millesimo.sv.it/) | wordpress-agid | – | – |
+| 009039 | Mioglia | [www.comune.mioglia.sv.it](https://www.comune.mioglia.sv.it/) | – | halley | planned |
+| 009040 | Murialdo | [www.comunemurialdo.it](https://www.comunemurialdo.it/) | – | – | – |
+| 009041 | Nasino | [comune.nasino.sv.it](https://comune.nasino.sv.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 009042 | Noli | [www.comune.noli.sv.it](https://www.comune.noli.sv.it/it) | – | gazzetta-amministrativa | none |
+| 009043 | Onzo | [www.comune.onzo.sv.it](https://www.comune.onzo.sv.it/) | – | siscom | available |
+| 009044 | Orco Feglino | [comune.orcofeglino.sv.it](https://comune.orcofeglino.sv.it/) | wordpress-agid | – | – |
+| 009045 | Ortovero | [www.comune.ortovero.sv.it](https://www.comune.ortovero.sv.it/it) | municipium | – | – |
+| 009046 | Osiglia | [www.comuneosiglia.it](https://www.comuneosiglia.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
+| 009047 | Pallare | [www.comunedipallare.it](https://www.comunedipallare.it/) | – | – | – |
+| 009048 | Piana Crixia | [www.comune.pianacrixia.sv.it](https://www.comune.pianacrixia.sv.it/) | wordpress | gazzetta-amministrativa | none |
+| 009049 | Pietra Ligure | [comune.pietraligure.sv.it](https://comune.pietraligure.sv.it/) | wordpress | – | – |
+| 009050 | Plodio | [www.comune.plodio.sv.it](https://www.comune.plodio.sv.it/) | – | siscom | available |
+| 009051 | Pontinvrea | [www.comune.pontinvrea.sv.it](https://www.comune.pontinvrea.sv.it/) | – | siscom | available |
+| 009052 | Quiliano | [www.comune.quiliano.sv.it](https://www.comune.quiliano.sv.it/) | joomla | – | – |
+| 009053 | Rialto | [www.comune.rialto.sv.it](https://www.comune.rialto.sv.it/it) | municipium | – | – |
+| 009054 | Roccavignale | [www.comune.roccavignale.sv.it](https://www.comune.roccavignale.sv.it/) | – | siscom | available |
+| 009055 | Sassello | [www.comune.sassello.sv.it](https://www.comune.sassello.sv.it/hh/index.php) | – | halley | planned |
+| 009056 | Savona | [www.comune.savona.it](https://www.comune.savona.it/it) | municipium | – | – |
+| 009057 | Spotorno | [comune.spotorno.sv.it](https://comune.spotorno.sv.it/) | wordpress-agid | – | – |
+| 009058 | Stella | [www.comune.stella.sv.it](https://www.comune.stella.sv.it/) | – | – | – |
+| 009059 | Stellanello | [comune.stellanello.sv.it](https://comune.stellanello.sv.it/) | wordpress-agid | – | – |
+| 009060 | Testico | [www.comune.testico.sv.it](https://www.comune.testico.sv.it/) | wordpress-agid | halley | planned |
+| 009061 | Toirano | [www.comune.toirano.sv.it](https://www.comune.toirano.sv.it/) | halley | halley | planned |
+| 009062 | Tovo San Giacomo | [comune.tovo-san-giacomo.sv.it](https://comune.tovo-san-giacomo.sv.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 009063 | Urbe | [www.comune.urbe.sv.it](https://www.comune.urbe.sv.it/hh/index.php) | – | halley | planned |
+| 009064 | Vado Ligure | [comune.vado-ligure.sv.it](https://comune.vado-ligure.sv.it/) | wordpress | maggioli-sipal | planned |
+| 009065 | Varazze | [www.comune.varazze.sv.it](https://www.comune.varazze.sv.it/) | – | – | – |
+| 009066 | Vendone | [www.comune.vendone.sv.it](https://www.comune.vendone.sv.it/it) | municipium | – | – |
+| 009067 | Vezzi Portio | [comune.vezzi-portio.sv.it](https://comune.vezzi-portio.sv.it/) | – | halley | planned |
+| 009068 | Villanova D'Albenga | [www.comune.villanovadalbenga.sv.it](https://www.comune.villanovadalbenga.sv.it/) | – | siscom | available |
+| 009069 | Zuccarello | [www.comunezuccarello.it](https://www.comunezuccarello.it/) | – | – | – |
+| 010001 | Arenzano | [www.comune.arenzano.ge.it](https://www.comune.arenzano.ge.it/) | halley | halley | planned |
+| 010002 | Avegno | [www.comune.avegno.ge.it](https://www.comune.avegno.ge.it/) | halley | halley | planned |
+| 010003 | Bargagli | [www.comune.bargagli.ge.it](https://www.comune.bargagli.ge.it/) | halley | halley | planned |
+| 010004 | Bogliasco | [comune.bogliasco.ge.it](https://comune.bogliasco.ge.it/) | halley | halley | planned |
+| 010005 | Borzonasca | [www.comune.borzonasca.ge.it](https://www.comune.borzonasca.ge.it/) | halley | halley | planned |
+| 010006 | Busalla | [www.comune.busalla.ge.it](https://www.comune.busalla.ge.it/) | halley | halley | planned |
+| 010007 | Camogli | [www.comune.camogli.ge.it](https://www.comune.camogli.ge.it/) | halley | halley | planned |
+| 010008 | Campo Ligure | [comune.campo-ligure.ge.it](https://comune.campo-ligure.ge.it/) | wordpress | halley | planned |
+| 010009 | Campomorone | [www.comune.campomorone.ge.it](https://www.comune.campomorone.ge.it/) | halley | halley | planned |
+| 010010 | Carasco | [www.comune.carasco.ge.it](https://www.comune.carasco.ge.it/c010010/hh/index.php) | halley | halley | planned |
+| 010011 | Casarza Ligure | [www.comune.casarza-ligure.ge.it](https://www.comune.casarza-ligure.ge.it/) | halley | halley | planned |
+| 010012 | Casella | [comune.casella.ge.it](https://comune.casella.ge.it/) | wordpress-agid | – | – |
+| 010013 | Castiglione Chiavarese | [www.comune.castiglione-chiavarese.ge.it](https://www.comune.castiglione-chiavarese.ge.it/) | halley | halley | planned |
+| 010014 | Ceranesi | [www.comune.ceranesi.ge.it](https://www.comune.ceranesi.ge.it/hh/index.php) | – | halley | planned |
+| 010015 | Chiavari | [www.comune.chiavari.ge.it](https://www.comune.chiavari.ge.it/it) | municipium | etrasparenza | none |
+| 010016 | Cicagna | [www.comune.cicagna.ge.it](https://www.comune.cicagna.ge.it/) | halley | halley | planned |
+| 010017 | Cogoleto | [www.comune.cogoleto.ge.it](https://www.comune.cogoleto.ge.it/) | halley | halley | planned |
+| 010018 | Cogorno | [www.comune.cogorno.ge.it](https://www.comune.cogorno.ge.it/) | halley | halley | planned |
+| 010019 | Coreglia Ligure | [www.comune.coreglialigure.ge.it](https://www.comune.coreglialigure.ge.it/) | wordpress-agid | halley | planned |
+| 010020 | Crocefieschi | [www.comune.crocefieschi.ge.it](https://www.comune.crocefieschi.ge.it/) | halley | halley | planned |
+| 010021 | Davagna | [comune.davagna.ge.it](https://comune.davagna.ge.it/) | wordpress-agid | halley | planned |
+| 010022 | Fascia | [comune.fascia.ge.it](https://comune.fascia.ge.it/) | wordpress-agid | halley | planned |
+| 010023 | Favale di Malvaro | [www.comune.favaledimalvaro.ge.it](https://www.comune.favaledimalvaro.ge.it/) | halley | halley | planned |
+| 010024 | Fontanigorda | [comune.fontanigorda.ge.it](https://comune.fontanigorda.ge.it/) | halley | halley | planned |
+| 010025 | Genova | [www.comune.genova.it](https://www.comune.genova.it/) | drupal | – | – |
+| 010026 | Gorreto | [www.comune.gorreto.ge.it](https://www.comune.gorreto.ge.it/) | halley | halley | planned |
+| 010027 | Isola del Cantone | [www.comune.isoladelcantone.ge.it](https://www.comune.isoladelcantone.ge.it/it) | municipium | – | – |
+| 010028 | Lavagna | [comune.lavagna.ge.it](https://comune.lavagna.ge.it/) | wordpress-agid | – | – |
+| 010029 | Leivi | [www.comune.leivi.ge.it](https://www.comune.leivi.ge.it/it) | municipium | halley | planned |
+| 010030 | Lorsica | [www.comune.lorsica.ge.it](https://www.comune.lorsica.ge.it/) | halley | halley | planned |
+| 010031 | Lumarzo | [comune.lumarzo.genova.it](https://comune.lumarzo.genova.it/) | wordpress-agid | halley | planned |
+| 010032 | Masone | [www.comune.masone.ge.it](https://www.comune.masone.ge.it/) | halley | halley | planned |
+| 010033 | Mele | [comune.mele.ge.it](https://comune.mele.ge.it/) | wordpress-agid | halley | planned |
+| 010034 | Mezzanego | [comunemezzanego.it](https://comunemezzanego.it/) | – | – | – |
+| 010035 | Mignanego | [www.comune.mignanego.ge.it](https://www.comune.mignanego.ge.it/) | halley | halley | planned |
+| 010036 | Moconesi | [www.comune.moconesi.ge.it](https://www.comune.moconesi.ge.it/) | halley | halley | planned |
+| 010037 | Moneglia | [www.comune.moneglia.ge.it](https://www.comune.moneglia.ge.it/) | – | – | – |
+| 010038 | Montebruno | [comune.montebruno.ge.it](https://comune.montebruno.ge.it/) | wordpress-agid | halley | planned |
+| 010039 | Montoggio | [www.comunemontoggioge.it](https://www.comunemontoggioge.it/) | wordpress | – | – |
+| 010040 | Ne | [comune.ne.ge.it](https://comune.ne.ge.it/) | wordpress-agid | apkappa-hypersic | available |
+| 010041 | Neirone | [www.comune.neirone.ge.it](https://www.comune.neirone.ge.it/hh/index.php) | – | halley | planned |
+| 010042 | Orero | [www.comune.orero.ge.it](https://www.comune.orero.ge.it/) | halley | halley | planned |
+| 010043 | Pieve Ligure | [www.comune.pieveligure.ge.it](https://www.comune.pieveligure.ge.it/) | halley | halley | planned |
+| 010044 | Portofino | [www.comune.portofino.genova.it](https://www.comune.portofino.genova.it/) | halley | halley | planned |
+| 010045 | Propata | [comune.propata.ge.it](https://comune.propata.ge.it/) | wordpress-agid | halley | planned |
+| 010046 | Rapallo | [www.comune.rapallo.ge.it](https://www.comune.rapallo.ge.it/) | – | isweb | none |
+| 010047 | Recco | [www.comune.recco.ge.it](https://www.comune.recco.ge.it/) | halley | halley | planned |
+| 010048 | Rezzoaglio | [www.comune.rezzoaglio.ge.it](https://www.comune.rezzoaglio.ge.it/) | halley | halley | planned |
+| 010049 | Ronco Scrivia | [comune.roncoscrivia.ge.it](https://comune.roncoscrivia.ge.it/) | wordpress-agid | halley | planned |
+| 010050 | Rondanina | [www.comune.rondanina.ge.it](https://www.comune.rondanina.ge.it/) | halley | halley | planned |
+| 010051 | Rossiglione | [www.comune.rossiglione.ge.it](https://www.comune.rossiglione.ge.it/) | halley | halley | planned |
+| 010052 | Rovegno | [www.comune.rovegno.ge.it](https://www.comune.rovegno.ge.it/hh/index.php) | – | halley | planned |
+| 010053 | San Colombano Certenoli | [www.comune.sancolombanocertenoli.ge.it](https://www.comune.sancolombanocertenoli.ge.it/) | wordpress-agid | halley | planned |
+| 010054 | Santa Margherita Ligure | [www.comune.santa-margherita-ligure.ge.it](https://www.comune.santa-margherita-ligure.ge.it/it) | municipium | maggioli-jcitygov | available |
+| 010055 | Sant'Olcese | [www.comune.santolcese.ge.it](https://www.comune.santolcese.ge.it/) | – | etrasparenza | none |
+| 010056 | Santo Stefano D'Aveto | [www.comune.santostefanodaveto.ge.it](https://www.comune.santostefanodaveto.ge.it/) | halley | halley | planned |
+| 010057 | Savignone | [www.comunesavignonege.it](https://www.comunesavignonege.it/welcomepage/) | wordpress | halley | planned |
+| 010058 | Serra Ricco | [comune.serraricco.ge.it](https://comune.serraricco.ge.it/) | wordpress-agid | italsoft-nuvolapa | none |
+| 010059 | Sestri Levante | [www.comune.sestri-levante.ge.it](https://www.comune.sestri-levante.ge.it/) | wordpress-agid | – | – |
+| 010060 | Sori | [www.comune.sori.ge.it](https://www.comune.sori.ge.it/) | joomla | halley | planned |
+| 010061 | Tiglieto | [comune.tiglieto.ge.it](https://comune.tiglieto.ge.it/) | wordpress-agid | halley | planned |
+| 010062 | Torriglia | [www.comune.torriglia.ge.it](https://www.comune.torriglia.ge.it/hh/index.php) | – | halley | planned |
+| 010063 | Tribogna | [www.comune.tribogna.ge.it](https://www.comune.tribogna.ge.it/) | halley | halley | planned |
+| 010064 | Uscio | [www.comune.uscio.ge.it](https://www.comune.uscio.ge.it/) | halley | halley | planned |
+| 010065 | Valbrevenna | [comune.valbrevenna.ge.it](https://comune.valbrevenna.ge.it/) | wordpress-agid | – | – |
+| 010066 | Vobbia | [comune.vobbia.ge.it](https://comune.vobbia.ge.it/) | – | – | – |
+| 010067 | Zoagli | [www.comune.zoagli.ge.it](https://www.comune.zoagli.ge.it/it) | municipium | halley | planned |
 | 056001 | Acquapendente | [www.comune.acquapendente.vt.it](https://www.comune.acquapendente.vt.it/it) | municipium | maggioli-jcitygov | available |
 | 056002 | Arlena di Castro | – | – | – | – |
 | 056003 | Bagnoregio | [www.comune.bagnoregio.vt.it](https://www.comune.bagnoregio.vt.it/it) | municipium | halley | planned |

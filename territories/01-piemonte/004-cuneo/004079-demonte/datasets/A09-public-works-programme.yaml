@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Demonte"
+landing_page: https://www.comune.demonte.cn.it/Menu?IDDettaglio=106478
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.demonte.cn.it/portals/1259/SiscomArchivio/8/LP800019300412026002%20definitivo%20aggiornamento%20DUP.pdf
+        declared_format: PDF
+      - url: https://www.comune.demonte.cn.it/portals/1259/SiscomArchivio/8/FS800019300412026002.pdf
+        declared_format: PDF
+      - url: https://www.comune.demonte.cn.it/portals/1259/SiscomArchivio/8/CC-2025-00032.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.demonte.cn.it/portals/1259/SiscomArchivio/8/LP800019300412025002.pdf
+        declared_format: PDF
+      - url: https://www.comune.demonte.cn.it/portals/1259/SiscomArchivio/8/FS800019300412025001.pdf
+        declared_format: PDF
+      - url: https://www.comune.demonte.cn.it/portals/1259/SiscomArchivio/8/CC-2024-00027.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.demonte.cn.it/portals/1259/SiscomArchivio/8/LP800019300412024001.pdf
+        declared_format: PDF
+      - url: https://www.comune.demonte.cn.it/portals/1259/SiscomArchivio/8/FS800019300412024001.pdf
+        declared_format: PDF
+      - url: https://www.comune.demonte.cn.it/portals/1259/SiscomArchivio/8/CC-2023-00033.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

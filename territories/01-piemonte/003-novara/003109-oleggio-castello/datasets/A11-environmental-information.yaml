@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A11 · Environmental information (Informazioni ambientali)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
+# Field reference: CONTRIBUTING.md
+expected: A11
+status: published
+holder: "Comune di Oleggio Castello"
+landing_page: https://www.comune.oleggiocastello.no.it/Menu?IDDettaglio=282942
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.oleggiocastello.no.it/portals/2108/SiscomArchivio/8/CC_N_%2014_del_25-07-2026_PEF20262029.PDF
+        declared_format: PDF
+      - url: https://www.comune.oleggiocastello.no.it/portals/2108/SiscomArchivio/8/CC_N_%208_del_30-04-2024_PEF20242025.PDF
+        declared_format: PDF
+      - url: https://www.comune.oleggiocastello.no.it/portals/2108/SiscomArchivio/8/CC_N_%207_del_28-04-2025TariffeTARIAnno2025.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

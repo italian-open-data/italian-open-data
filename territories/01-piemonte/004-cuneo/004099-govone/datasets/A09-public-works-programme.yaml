@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Govone"
+landing_page: https://www.comune.govone.cn.it/Menu?IDDettaglio=234745
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.govone.cn.it/portals/1906/SiscomArchivio/8/_2025-000696-2.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.govone.cn.it/portals/1906/SiscomArchivio/8/cc-2025-00019.pdf
+        declared_format: PDF
+      - url: https://www.comune.govone.cn.it/portals/1906/SiscomArchivio/8/PRCC-2025-00001-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.govone.cn.it/portals/1906/SiscomArchivio/8/PRCC-2025-00001-A2.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.govone.cn.it/portals/1906/SiscomArchivio/8/PG-2023-00026-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.govone.cn.it/portals/1906/SiscomArchivio/8/PG-2023-00026-A2.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'TRIENNALE MOD BILANCIO'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

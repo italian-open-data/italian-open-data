@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Roddino"
+landing_page: https://www.comune.roddino.cn.it/Menu?IDDettaglio=272906
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.roddino.cn.it/portals/2100/SiscomArchivio/8/Roddino%20DCC%2011%20del%2028_04_2026%20ApprRendiconto2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.roddino.cn.it/portals/2100/SiscomArchivio/8/Roddino%20DGC%2034%20del%2002_04_26%20ApprRelRendiconto25.pdf
+        declared_format: PDF
+      - url: https://www.comune.roddino.cn.it/portals/2100/SiscomArchivio/8/Roddino%20DCC%2011%20del%2028_04_2026%20Rendiconto2025Entrate.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.roddino.cn.it/portals/2100/SiscomArchivio/8/Roddino%20DCC%206%20del%2022_04_25%20ApprRendiconto24.pdf
+        declared_format: PDF
+      - url: https://www.comune.roddino.cn.it/portals/2100/SiscomArchivio/8/Roddino%20DCC%206%20del%2022_04_25%20Rendiconto24Entr_Spese.pdf
+        declared_format: PDF
+      - url: https://www.comune.roddino.cn.it/portals/2100/SiscomArchivio/8/Roddino%20DGC%2018%20del%2002_04_25%20Rendiconto24Relazione.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.roddino.cn.it/portals/2100/SiscomArchivio/8/Roddino%20DCC%202%20del%2016_04_24%20ApprRendiconto23.pdf
+        declared_format: PDF
+      - url: https://www.comune.roddino.cn.it/portals/2100/SiscomArchivio/8/Roddino%20DCC%202%20del%2016_04_24%20Rendiconto23SpeseRappr.pdf
+        declared_format: PDF
+      - url: https://www.comune.roddino.cn.it/portals/2100/SiscomArchivio/8/Roddino%20DCC%202%20del%2016_04_24%20Rendiconto23Entrate.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A11 · Environmental information (Informazioni ambientali)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
+# Field reference: CONTRIBUTING.md
+expected: A11
+status: published
+holder: "Comune di Argentera"
+landing_page: https://www.comune.argentera.cn.it/Menu?IDDettaglio=210524
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.argentera.cn.it/portals/1769/SiscomArchivio/8/Argentera%20DCC%205%20del%2005_04_25%20PresaAttoPEF24_25.PDF
+        declared_format: PDF
+      - url: https://www.comune.argentera.cn.it/portals/1769/SiscomArchivio/8/Argentera%20DCC%205%20del%2005_04_25%20PresaAttoPEF24_25CalcoloTARI.pdf
+        declared_format: PDF
+      - url: https://www.comune.argentera.cn.it/portals/1769/SiscomArchivio/8/AVVIO%20NUOVO%20SERVIZIO%20DI%20RACCOLTA%20RIFIUTI%20ORGANICI%202025.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di San Pietro Val Lemina"
+landing_page: https://www.comune.sanpietrovallemina.to.it/Menu?IDDettaglio=248175
+license: null
+documented: false
+editions:
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.sanpietrovallemina.to.it/portals/1976/SiscomArchivio/8/schede_triennale.pdf
+        declared_format: PDF
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.sanpietrovallemina.to.it/portals/1976/SiscomArchivio/8/GC-2014-00054.pdf
+        declared_format: PDF
+      - url: https://www.comune.sanpietrovallemina.to.it/portals/1976/SiscomArchivio/8/Schede_ALL_PianoTriennale2015_2017.pdf
+        declared_format: PDF
+  - period: "2014"
+    distributions:
+      - url: https://www.comune.sanpietrovallemina.to.it/portals/1976/SiscomArchivio/8/ELENCODEILAVORIDAESEGUIREINECONOMIANELL.pdf
+        declared_format: PDF
+      - url: https://www.comune.sanpietrovallemina.to.it/portals/1976/SiscomArchivio/8/progr_OOPP_2014_2016.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'ADOZIONE PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

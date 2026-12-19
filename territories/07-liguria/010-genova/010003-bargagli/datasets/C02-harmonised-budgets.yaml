@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# C02 · Harmonised budgets (Bilanci armonizzati)
+# Frequency: annual · priority: high
+# Typical source: MEF - BDAP / OpenBDAP
+# Field reference: CONTRIBUTING.md
+expected: C02
+status: to_verify
+holder: null
+landing_page: null
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: null
+  verified_on: null
+  notes: null

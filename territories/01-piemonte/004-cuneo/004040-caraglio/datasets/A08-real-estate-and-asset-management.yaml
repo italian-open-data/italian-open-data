@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Caraglio"
+landing_page: https://www.comune.caraglio.cn.it/Menu?IDDettaglio=173915
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.caraglio.cn.it/portals/1652/SiscomArchivio/8/Piano%20alienazioni%20e%20valorizzazione%20CC%20%2044-2025%20DUP%202026-2028.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.caraglio.cn.it/portals/1652/SiscomArchivio/8/Elenco%20immobili%20anno%202024_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.caraglio.cn.it/portals/1652/SiscomArchivio/8/Piano%20alienazioni%20e%20valorizzazione%20CC%2074-2024%20DUP%202025-2027.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.caraglio.cn.it/portals/1652/SiscomArchivio/8/TERRENI%20E%20FABBRICATI%20COMUNALI.pdf
+        declared_format: PDF
+      - url: https://www.comune.caraglio.cn.it/portals/1652/SiscomArchivio/8/gc-2023-00024.pdf
+        declared_format: PDF
+      - url: https://www.comune.caraglio.cn.it/portals/1652/SiscomArchivio/8/gc-2023-00024%20allegato%201.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 7 more publications whose title gives no period, e.g. 'Allegato 1_001'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

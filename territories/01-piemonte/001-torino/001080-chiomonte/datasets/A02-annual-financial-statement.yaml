@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Chiomonte"
+landing_page: https://www.comune.chiomonte.to.it/Menu?IDDettaglio=280709
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/Allegati%20Rendiconto%202024.zip
+        declared_format: ZIP
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/Relazione%20Revisore%20Rendiconto%202024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/ALLEGATI_002.zip
+        declared_format: ZIP
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/relaizione%20revisore%20rendiconto%202023.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/Stampe-Rendiconto-2022-e-Siope.pdf
+        declared_format: PDF
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/RelazioneRendiconto118_2022-1.pdf
+        declared_format: PDF
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/Parere-Revisore-Rendiconto-2022-1.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'STAMPE RENDICONTO'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

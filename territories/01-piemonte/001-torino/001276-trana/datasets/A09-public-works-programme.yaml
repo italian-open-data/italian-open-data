@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Trana"
+landing_page: https://www.comune.trana.to.it/Menu?IDDettaglio=222701
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.trana.to.it/portals/1812/SiscomArchivio/8/Progr%20trienn%20lav%20pubblici%202025-2026-2027.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.trana.to.it/portals/1812/SiscomArchivio/8/DCC-23-2021.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. 3 more publications whose title gives no period, e.g. 'DGC-69_18-12-20_Appr_Prog_LLPP'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

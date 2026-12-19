@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Gozzano"
+landing_page: https://www.comune.gozzano.no.it/Menu?IDDettaglio=289476
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.gozzano.no.it/portals/2137/SiscomArchivio/8/CC-2025-00036-dup_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.gozzano.no.it/portals/2137/SiscomArchivio/8/CC-2025-00004_merged_002.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

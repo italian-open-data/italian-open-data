@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-19; website from IndicePA (AgID), population from ISTAT.
+istat_code: "006034"
+name: "Carrega Ligure"
+province:
+  istat_code: "006"
+  name: "Alessandria"
+  code: "AL"
+region:
+  istat_code: "01"
+  name: "Piemonte"
+size_class: small
+population: { value: 76, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.carregaligure.al.it/wordpress/
+transparency_section: https://www.comune.carregaligure.al.it/wordpress/category/amministrazione-trasparente/
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: published
+holder: "Comune di San Raffaele Cimena"
+landing_page: https://www.comune.sanraffaelecimena.to.it/Menu?IDDettaglio=219839
+license: null
+documented: false
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.sanraffaelecimena.to.it/portals/1824/SiscomArchivio/8/TrasparenzaPresenzeAssenze2026.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.sanraffaelecimena.to.it/portals/1824/SiscomArchivio/8/tassi%20assenza%204%20trimestre%202025.pdf
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.sanraffaelecimena.to.it/portals/1824/SiscomArchivio/8/Tassi%20assenza%203%20trimestre%202025.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

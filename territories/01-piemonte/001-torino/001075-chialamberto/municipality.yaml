@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-19; website from IndicePA (AgID), population from ISTAT.
+istat_code: "001075"
+name: "Chialamberto"
+province:
+  istat_code: "001"
+  name: "Torino"
+  code: "TO"
+region:
+  istat_code: "01"
+  name: "Piemonte"
+size_class: small
+population: { value: 336, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.chialamberto.to.it/it-it/home
+transparency_section: http://hosting.soluzionipa.it/chialamberto/benefici/index.php?search_benefici%5Btipo%5D=12&search_benefici%5Bmodalita%5D=&search_benefici%5Bufficio%5D=&search_benefici%5Bdata_1%5D=&search_benefici%5Bdata_2%5D=&search_benefici%5Bbeneficiario%5D=&submit=Cerca
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

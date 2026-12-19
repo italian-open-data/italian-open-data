@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Cerretto Langhe"
+landing_page: https://www.comune.cerrettolanghe.cn.it/Menu?IDDettaglio=272564
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cerrettolanghe.cn.it/portals/2092/SiscomArchivio/8/Rendiconto%202023.zip
+        declared_format: ZIP
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.cerrettolanghe.cn.it/portals/2092/SiscomArchivio/8/Rendiconto2021.zip
+        declared_format: ZIP
+      - url: https://www.comune.cerrettolanghe.cn.it/portals/2092/SiscomArchivio/8/2022-000140-7.PDF
+        declared_format: PDF
+      - url: https://www.comune.cerrettolanghe.cn.it/portals/2092/SiscomArchivio/8/2022-000243-1.PDF
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.cerrettolanghe.cn.it/portals/2092/SiscomArchivio/8/2021-000251-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.cerrettolanghe.cn.it/portals/2092/SiscomArchivio/8/Rendiconto2020.zip
+        declared_format: ZIP
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

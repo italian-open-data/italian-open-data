@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Santhia'"
+landing_page: https://www.comune.santhia.vc.it/Menu?IDDettaglio=226693
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.santhia.vc.it/portals/1866/SiscomArchivio/8/ipt%203trim%202026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.santhia.vc.it/portals/1866/SiscomArchivio/8/itp%202%20trim%202026.pdf
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.santhia.vc.it/portals/1866/SiscomArchivio/8/ipt%202-25.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 4 more publications whose title gives no period, e.g. 'itp1 trim26'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

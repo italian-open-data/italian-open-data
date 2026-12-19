@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Villastellone"
+landing_page: https://www.comune.villastellone.to.it/Menu?IDDettaglio=307543
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.villastellone.to.it/portals/2215/SiscomArchivio/8/monitoraggio_beni_confiscati_aggiornamento11-05-2026.xlsx
+        declared_format: XLSX
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.villastellone.to.it/portals/2215/SiscomArchivio/8/documentounicodiprogrammazione2024-2026estrattopianoalienazionievalorizzazionipatrimonioimmobiliare.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.villastellone.to.it/portals/2215/SiscomArchivio/8/ELENCOBENICONFISCATIAGGTO04082023.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.villastellone.to.it/portals/2215/SiscomArchivio/8/documentounicodiprogrammazione2023-2025estrattopianoalienazionievalorizzazionipatrimonioimmobiliare.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 11 more publications whose title gives no period, e.g. 'Avviso elenco beni immobili comunali'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

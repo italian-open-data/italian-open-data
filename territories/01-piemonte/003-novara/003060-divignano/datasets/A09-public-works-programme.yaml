@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Divignano"
+landing_page: https://www.comune.divignano.no.it/Menu?IDDettaglio=220746
+license: null
+documented: false
+editions:
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.divignano.no.it/portals/1807/SiscomArchivio/8/Approvazione%20programma%20triennale%20dei%20lavori%20pubblici%202020-2022.pdf
+        declared_format: PDF
+      - url: https://www.comune.divignano.no.it/portals/1807/SiscomArchivio/8/Approvazione%20programma%20triennale%20dei%20lavori%20pubblici%202020-2022_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.divignano.no.it/portals/1807/SiscomArchivio/8/Approvazione%20modifica%20programma%20biennale%20degli%20acquisti%20di%20forniture%20e%20servizi%202020-2022.pdf
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.divignano.no.it/portals/1807/SiscomArchivio/8/Programma%20triennale%20dei%20lavori%20pubblici%20e%20biennale%20degli%20acquisti%20di%20beni%20e%20servizi%20-%20Anni%202019-2020-2021.pdf
+        declared_format: PDF
+      - url: https://www.comune.divignano.no.it/portals/1807/SiscomArchivio/8/Modifica%20programma%20triennale%20dei%20lavori%20pubblici%202019-2020.pdf
+        declared_format: PDF
+      - url: https://www.comune.divignano.no.it/portals/1807/SiscomArchivio/8/Programma%20triennale%20dei%20lavori%20pubblici%20e%20biennale%20degli%20acquisti%20di%20beni%20e%20servizi%20-%20Anni%202019-2020-2021_001.pdf
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.divignano.no.it/portals/1807/SiscomArchivio/8/Approvazione%20programma%20biennale%20degli%20acquisti%20di%20beni%20e%20servizi%20-%20Anni%202018-2019.pdf
+        declared_format: PDF
+      - url: https://www.comune.divignano.no.it/portals/1807/SiscomArchivio/8/Approvazione%20programma%20biennale%20degli%20acquisti%20di%20beni%20e%20servizi%20-%20Anni%202018-2019_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

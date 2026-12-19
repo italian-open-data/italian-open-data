@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Olcenengo"
+landing_page: https://www.comune.olcenengo.vc.it/Menu?IDDettaglio=274837
+license: null
+documented: false
+editions:
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.olcenengo.vc.it/portals/2107/SiscomArchivio/8/Quartotrimestre2023.doc
+        declared_format: DOC
+  - period: "2023-Q3"
+    distributions:
+      - url: https://www.comune.olcenengo.vc.it/portals/2107/SiscomArchivio/8/Terzotrimestre2023.doc
+        declared_format: DOC
+  - period: "2023-Q2"
+    distributions:
+      - url: https://www.comune.olcenengo.vc.it/portals/2107/SiscomArchivio/8/Secondotrimestre2023.doc
+        declared_format: DOC
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Tempestività dei Pagamenti - Elenco Mandati senza Fatture - Periodo 01/01/2019 - 31/12/2019'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

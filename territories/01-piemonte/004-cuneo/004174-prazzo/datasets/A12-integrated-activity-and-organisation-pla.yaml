@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Prazzo"
+landing_page: https://www.comune.prazzo.cn.it/Menu?IDDettaglio=226070
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.prazzo.cn.it/portals/1860/SiscomArchivio/8/DG_7_2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.prazzo.cn.it/portals/1860/SiscomArchivio/8/PIAO_2026_2028.PDF
+        declared_format: PDF
+      - url: https://www.comune.prazzo.cn.it/portals/1860/SiscomArchivio/8/Allegato%202_1%20-%20Piano%20dei%20Rischi%202026.xlsx
+        declared_format: XLSX
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.prazzo.cn.it/portals/1860/SiscomArchivio/8/DG_14_2025_001.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.prazzo.cn.it/portals/1860/SiscomArchivio/8/PIAO_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.prazzo.cn.it/portals/1860/SiscomArchivio/8/DG_21_24_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.prazzo.cn.it/portals/1860/SiscomArchivio/8/PIAO_2024_2026_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

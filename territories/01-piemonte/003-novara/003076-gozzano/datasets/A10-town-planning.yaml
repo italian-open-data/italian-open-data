@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Gozzano"
+landing_page: https://www.comune.gozzano.no.it/Menu?IDDettaglio=289415
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.gozzano.no.it/portals/2137/SiscomArchivio/8/CC-2025-00040.PDF
+        declared_format: PDF
+      - url: https://www.comune.gozzano.no.it/portals/2137/SiscomArchivio/8/168263-22-Relazione_illustrativa_-_elementi_essenziali.pdf
+        declared_format: PDF
+      - url: https://www.comune.gozzano.no.it/portals/2137/SiscomArchivio/8/Segnalazione%20Certificata%20per%20lAgibilit%202018-2023.xls
+        declared_format: XLS
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

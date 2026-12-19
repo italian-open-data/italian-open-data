@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Roccasparvera"
+landing_page: https://www.comune.roccasparvera.cn.it/Menu?IDDettaglio=312547
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/Roccasparvera%20DGC%2015%20del%2006_03_26%20ApprRendiconto25.PDF
+        declared_format: PDF
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/Roccasparvera%20DGC%2015%20del%2006_03_26%20Rendiconto25Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/Roccasparvera%20DGC%2015%20del%2006_03_26%20Rendiconto25Spese.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/RoccasparveraDCC6del15_04_25ApprRendiconto24.PDF
+        declared_format: PDF
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/RoccasparveraDCC6del15_04_25Rendiconto24Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/RoccasparveraDCC6del15_04_25Rendiconto24Spese.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/RoccasparveraDCC22del24_04_24ApprRendiconto23.pdf
+        declared_format: PDF
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/RoccasparveraDCC22del24_04_24Rendiconto23Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/RoccasparveraDCC22del24_04_24Rendiconto23Spese.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Pisano"
+landing_page: https://www.comune.pisano.novara.it/Menu?IDDettaglio=235223
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pisano.novara.it/portals/1914/SiscomArchivio/8/GC-2026-00014_001.PDF.P7M
+        declared_format: null
+      - url: https://www.comune.pisano.novara.it/portals/1914/SiscomArchivio/8/PRGC-2026-00017-A1_001.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pisano.novara.it/portals/1914/SiscomArchivio/8/PIAO%202025%202027_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.pisano.novara.it/portals/1914/SiscomArchivio/8/Misure_correttive.pdf
+        declared_format: PDF
+      - url: https://www.comune.pisano.novara.it/portals/1914/SiscomArchivio/8/Processi_e_rischi.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pisano.novara.it/portals/1914/SiscomArchivio/8/_PRGC-2024-00017-A1_003.PDF
+        declared_format: PDF
+      - url: https://www.comune.pisano.novara.it/portals/1914/SiscomArchivio/8/_PRGC-2024-00017-A2_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.pisano.novara.it/portals/1914/SiscomArchivio/8/_PRGC-2024-00017-A3_002.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 21 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

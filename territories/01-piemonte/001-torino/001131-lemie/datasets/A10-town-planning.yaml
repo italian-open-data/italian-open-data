@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Lemie"
+landing_page: https://www.comune.lemie.to.it/Menu?IDDettaglio=211349
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.lemie.to.it/portals/1773/SiscomArchivio/8/PROGETTO%20PRELIMINARE%20DELLA%20VARIANTE%20STRUTTURALE%20N1%20DI%20ADEGUAMENTO%20AL%20PAI%20DEL%20PRGC%20DEL%20COMUNE%20DI%20LEMIE.zip
+        declared_format: ZIP
+      - url: https://www.comune.lemie.to.it/portals/1773/SiscomArchivio/8/PATRIMONIO%20ARCHITETTONICO%20del%20GAL%20Valli%20di%20Lanzo%20Ceronda%20e%20Casternone%20VOLUME%20I.pdf
+        declared_format: PDF
+      - url: https://www.comune.lemie.to.it/portals/1773/SiscomArchivio/8/PATRIMONIO%20ARCHITETTONICO%20del%20GAL%20Valli%20di%20Lanzo%20Ceronda%20e%20Casternone%20VOLUME%20II.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

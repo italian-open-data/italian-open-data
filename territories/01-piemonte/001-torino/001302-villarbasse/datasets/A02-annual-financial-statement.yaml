@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Villarbasse"
+landing_page: https://www.comune.villarbasse.to.it/Menu?IDDettaglio=252880
+license: null
+documented: false
+editions:
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.villarbasse.to.it/portals/2002/SiscomArchivio/8/ContodelBilancio2019_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.villarbasse.to.it/portals/2002/SiscomArchivio/8/RelazionedellaGCalRendiconto2019_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.villarbasse.to.it/portals/2002/SiscomArchivio/8/Relazione_Rendiconto_della_gestione_2019_002.docx.p7m
+        declared_format: null
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.villarbasse.to.it/portals/2002/SiscomArchivio/8/contodelbilancio2018.pdf
+        declared_format: PDF
+      - url: https://www.comune.villarbasse.to.it/portals/2002/SiscomArchivio/8/relazionedellagcalrendiconto2018.pdf
+        declared_format: PDF
+      - url: https://www.comune.villarbasse.to.it/portals/2002/SiscomArchivio/8/relazionerevisorerendiconto2018.pdf
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.villarbasse.to.it/portals/2002/SiscomArchivio/8/CONTOCONSUNTIVO2017_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.villarbasse.to.it/portals/2002/SiscomArchivio/8/Rendiconto2017-RelazionedellaGiuntacomunale_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.villarbasse.to.it/portals/2002/SiscomArchivio/8/Villarbasse-Relazionerevisorerendiconto2017_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

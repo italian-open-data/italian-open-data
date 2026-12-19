@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Canale"
+landing_page: https://amministrazionetrasparente.comune.canale.cn.it/Menu?IDDettaglio=331679
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.canale.cn.it/portals/20039/SiscomArchivio/8/dotazioni%20organiche.PDF
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.canale.cn.it/portals/20039/SiscomArchivio/8/GC-2025-00137-A4.PDF
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.canale.cn.it/portals/20039/SiscomArchivio/8/GC_N_%20202_del_27-10-2025_Copia.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.canale.cn.it/portals/20039/SiscomArchivio/8/conto%20annuale%202024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.canale.cn.it/portals/20039/SiscomArchivio/8/sistemi%20di%20classificazione.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

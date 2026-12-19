@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A11 · Environmental information (Informazioni ambientali)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
+# Field reference: CONTRIBUTING.md
+expected: A11
+status: published
+holder: "Comune di Carde'"
+landing_page: https://www.comune.carde.cn.it/Menu?IDDettaglio=261723
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/Link%20utili%20per%20cittadini%20e%20pubbliche%20amministrazioni.pdf
+        declared_format: PDF
+      - url: https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/_2026-000240-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/_2026-000379-1.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

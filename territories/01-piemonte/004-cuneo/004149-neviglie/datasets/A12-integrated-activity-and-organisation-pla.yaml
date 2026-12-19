@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Neviglie"
+landing_page: https://www.comune.neviglie.cn.it/Menu?IDDettaglio=233197
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.neviglie.cn.it/portals/1898/SiscomArchivio/8/PIAO%202026%202027%202028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.neviglie.cn.it/portals/1898/SiscomArchivio/8/PIAO%202025%202026%202027.pdf
+        declared_format: PDF
+      - url: https://www.comune.neviglie.cn.it/portals/1898/SiscomArchivio/8/PIAO%202025%202026%202027.doc
+        declared_format: DOC
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.neviglie.cn.it/portals/1898/SiscomArchivio/8/PIAO%202024%202025%202026%20NEVIGLIE.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 32 more publications whose title gives no period, e.g. 'PIAO ALLEGATO 2'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Bobbio Pellice"
+landing_page: https://www.comune.bobbiopellice.to.it/Menu?IDDettaglio=333664
+license: null
+documented: false
+editions:
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.bobbiopellice.to.it/portals/2268/SiscomArchivio/8/RelazionePrevisionaleProgrammatica2015-2016-2017.pdf
+        declared_format: PDF
+      - url: https://www.comune.bobbiopellice.to.it/portals/2268/SiscomArchivio/8/BilanciodiPrevisione2015.pdf
+        declared_format: PDF
+  - period: "2014"
+    distributions:
+      - url: https://www.comune.bobbiopellice.to.it/portals/2268/SiscomArchivio/8/RelazionePrevisionaleProgrammatica2014-2015-2016.pdf
+        declared_format: PDF
+      - url: https://www.comune.bobbiopellice.to.it/portals/2268/SiscomArchivio/8/BilanciodiPrevisione2014.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

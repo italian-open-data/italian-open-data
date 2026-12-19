@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Cavour"
+landing_page: https://www.comune.cavour.to.it/Menu?IDDettaglio=232636
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.cavour.to.it/portals/1895/SiscomArchivio/8/Relazione%20Geomorfologica%20-Relazione_definitiva.pdf
+        declared_format: PDF
+      - url: https://www.comune.cavour.to.it/portals/1895/SiscomArchivio/8/TAVOLA_4.pdf
+        declared_format: PDF
+      - url: https://www.comune.cavour.to.it/portals/1895/SiscomArchivio/8/ALL_3_TAB_AREA.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Adapter note: only the 12 most recent of 22 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Pezzana"
+landing_page: https://www.comune.pezzana.vc.it/Menu?IDDettaglio=269389
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pezzana.vc.it/portals/2082/SiscomArchivio/8/PIAO%202026-2028_001.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pezzana.vc.it/portals/2082/SiscomArchivio/8/Pezzana%20-%20PIAO%202025%20-%20A4_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.pezzana.vc.it/portals/2082/SiscomArchivio/8/_GC-2025-00016_001.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pezzana.vc.it/portals/2082/SiscomArchivio/8/CONTO%20ANNUALE_%20anno%202024.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'deliberazione GC n 26 del 27.04'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

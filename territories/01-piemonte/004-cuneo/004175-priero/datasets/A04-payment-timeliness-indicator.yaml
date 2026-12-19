@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Priero"
+landing_page: https://www.comune.priero.cn.it/Menu?IDDettaglio=273621
+license: null
+documented: false
+editions:
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.priero.cn.it/portals/2103/SiscomArchivio/8/CertificazioneTempiPagamentoTrim32024.xls
+        declared_format: XLS
+  - period: "2024-Q2"
+    distributions:
+      - url: https://www.comune.priero.cn.it/portals/2103/SiscomArchivio/8/PrieroCertificazioneTempiPagamentoTrim22024.xls
+        declared_format: XLS
+  - period: "2024-Q1"
+    distributions:
+      - url: https://www.comune.priero.cn.it/portals/2103/SiscomArchivio/8/PrieroCertificazioneTempiPagamentoTrim12024.xls
+        declared_format: XLS
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Indicatore tempestività pagamenti'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

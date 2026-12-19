@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Carde'"
+landing_page: https://www.comune.carde.cn.it/Menu?IDDettaglio=261722
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/01Elencoelaborati.pdf
+        declared_format: PDF
+      - url: https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/02_All1_1_Vas.pdf
+        declared_format: PDF
+      - url: https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/03_All3_1_Relazione_Illustrativa.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Adapter note: only the 12 most recent of 19 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

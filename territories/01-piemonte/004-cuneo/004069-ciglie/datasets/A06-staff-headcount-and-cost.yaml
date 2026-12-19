@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Ciglie'"
+landing_page: https://www.comune.ciglie.cn.it/Menu?IDDettaglio=311382
+license: null
+documented: false
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.ciglie.cn.it/portals/2224/SiscomArchivio/8/CONTOANNUALE2021.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.ciglie.cn.it/portals/2224/SiscomArchivio/8/ContoAnnualeanno2020.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Borgo D'Ale"
+landing_page: https://comune.borgodale.vc.it/Menu?IDDettaglio=210631
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/Sezione%20struttura%20organizzativa%20-%20PIAO%202025-2027.pdf
+        declared_format: PDF
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/Piano%20triennale%20dei%20fabbisogni%20di%20personale%20-%20PIAO%202025-2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/BORGO%20DALE_signed_001.pdf
+        declared_format: PDF
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/Sezione%20struttura%20organizzativa%20-%20PIAO%202024-2026.pdf
+        declared_format: PDF
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/Piano%20triennale%20dei%20fabbisogni%20di%20personale%20-%20PIAO%202024-2026.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/Conto%20annuale%20personale%202023.pdf
+        declared_format: PDF
+      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/Organizzazione%20e%20capitale%20umano%20%20Struttura%20organizzativa%20-%20Sezione%203%20PIAO%202023-2025.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

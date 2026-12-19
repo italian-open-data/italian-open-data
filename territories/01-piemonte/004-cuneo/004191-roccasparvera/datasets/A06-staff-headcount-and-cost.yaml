@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Roccasparvera"
+landing_page: https://www.comune.roccasparvera.cn.it/Menu?IDDettaglio=312522
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/Roccasparvera%20DGC%2010%20del%2019_02_25%20PIAO26_28.pdf
+        declared_format: PDF
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/Roccasparvera%20DGC%2010%20del%2019_02_25%20ApprPIAO26_28.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/PIAO2025-2027-Approvazione.PDF
+        declared_format: PDF
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/PIAO2025-2027_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/PIAO2025-2027-Disciplinadellaprevenzionedellacorruzioneeditrasparenza.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/RoccasparveraDGC21del15_04_24ApprPIAO24_26.pdf
+        declared_format: PDF
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/RoccasparveraDGC21del15_04_24PIAO24_26.pdf
+        declared_format: PDF
+      - url: https://www.comune.roccasparvera.cn.it/portals/2228/SiscomArchivio/8/RoccasparveraDGC21del15_04_24PIAO24_26Anticorruzione.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

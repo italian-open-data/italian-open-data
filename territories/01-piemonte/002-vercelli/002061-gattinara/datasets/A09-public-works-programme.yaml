@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Gattinara"
+landing_page: https://www.comune.gattinara.vc.it/Menu?IDDettaglio=287950
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.gattinara.vc.it/portals/2139/SiscomArchivio/8/BilancioPreventivo-2025-Nota%20di%20Aggiornamento%20DUP%20Documento%20Unico%20di%20Programmazione.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.gattinara.vc.it/portals/2139/SiscomArchivio/8/PROGRAMMA%20TRIENNALE%20OPERE%20PUBBLICHE%202023-2025.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.gattinara.vc.it/portals/2139/SiscomArchivio/8/PROGRAMMA%20TRIENNALE%20OPERE%20PUBBLICHE%202021-2023.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 14 more publications whose title gives no period, e.g. 'PROGRAMMA BIENNALE DEGLI ACQUISTI DI FORNITURE'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

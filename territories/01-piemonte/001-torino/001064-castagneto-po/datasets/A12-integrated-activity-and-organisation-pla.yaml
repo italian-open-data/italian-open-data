@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Castagneto Po"
+landing_page: https://www.comune.castagnetopo.to.it/Menu?IDDettaglio=107354
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/PIAO%202026_003.zip
+        declared_format: ZIP
+      - url: https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/ilovepdf_merged%2049_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/PIAO%202026_002.zip
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/PIAO_completo%20con%20gli%20allegati_004.pdf
+        declared_format: PDF
+      - url: https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/PIAO_completo%20con%20gli%20allegati_003.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/GC-2024-00009_con%20pareri.pdf
+        declared_format: PDF
+      - url: https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/PIAO_2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/PIAO_2024%20RIVISTO2_59.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'ALLEGATO B_ PIAO_Conferma PIANO DELLE AZIONI POSITIVE'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

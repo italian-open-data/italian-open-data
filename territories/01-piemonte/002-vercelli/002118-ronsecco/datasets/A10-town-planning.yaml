@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Ronsecco"
+landing_page: https://www.comune.ronsecco.vc.it/Menu?IDDettaglio=231737
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Norme-tecniche-di-attuazione.pdf
+        declared_format: PDF
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Relazione-tecnica-illustrativa.pdf
+        declared_format: PDF
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Tav-1a-Progetto-15000.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

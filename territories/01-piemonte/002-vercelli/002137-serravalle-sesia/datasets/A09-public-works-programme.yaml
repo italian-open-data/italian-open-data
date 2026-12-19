@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Serravalle Sesia"
+landing_page: https://www.comune.serravallesesia.vc.it/Menu?IDDettaglio=96020
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.serravallesesia.vc.it/portals/1239/SiscomArchivio/8/Triennale_beni_servizi_2026_2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.serravallesesia.vc.it/portals/1239/SiscomArchivio/8/Programma%20triennale%20opere%20pubbliche%202025_27_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.serravallesesia.vc.it/portals/1239/SiscomArchivio/8/DEL%20CC%205%20PIANO%20TRIENNALE%20LAVORI%20E%20SERVIZI%20%202025_27.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.serravallesesia.vc.it/portals/1239/SiscomArchivio/8/PROGRAMMA%20TRIENNALE%20LAV%20PUBBLICI%202023_25_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 9 more publications whose title gives no period, e.g. 'deliberazione CC n.39 - 18.12.2019 · ATTI RELATIVI ALLA PROGRAMMAZIONE DI OPERE PUBBLICHE'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

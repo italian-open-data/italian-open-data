@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A11 · Environmental information (Informazioni ambientali)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
+# Field reference: CONTRIBUTING.md
+expected: A11
+status: published
+holder: "Comune di Gaiola"
+landing_page: https://www.comune.gaiola.cn.it/Menu?IDDettaglio=136920
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.gaiola.cn.it/portals/1467/SiscomArchivio/8/cc-2024-00017.pdf
+        declared_format: PDF
+      - url: https://www.comune.gaiola.cn.it/portals/1467/SiscomArchivio/8/PRCC-2024-00064-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.gaiola.cn.it/portals/1467/SiscomArchivio/8/cc-2025-00008.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

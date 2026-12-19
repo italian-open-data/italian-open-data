@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Levice"
+landing_page: https://www.comune.levice.cn.it/Menu?IDDettaglio=156544
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.levice.cn.it/portals/1553/SiscomArchivio/8/alienazioni2026.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.levice.cn.it/portals/1553/SiscomArchivio/8/alienazioni2025.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.levice.cn.it/portals/1553/SiscomArchivio/8/alienazioni2023.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Patrimonio immobiliare al 31/12/2023'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

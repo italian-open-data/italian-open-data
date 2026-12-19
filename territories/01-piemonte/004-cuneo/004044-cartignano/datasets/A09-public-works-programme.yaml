@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Cartignano"
+landing_page: https://www.comune.cartignano.cn.it/Menu?IDDettaglio=268219
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cartignano.cn.it/portals/2073/SiscomArchivio/8/_CC-2024-00023_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.cartignano.cn.it/portals/2073/SiscomArchivio/8/_GC-2024-00020_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.cartignano.cn.it/portals/2073/SiscomArchivio/8/_GC-2024-00020-A1.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cartignano.cn.it/portals/2073/SiscomArchivio/8/DELIBERA_GC_25.pdf
+        declared_format: PDF
+      - url: https://www.comune.cartignano.cn.it/portals/2073/SiscomArchivio/8/GC-2023-00008-A2.pdf
+        declared_format: PDF
+      - url: https://www.comune.cartignano.cn.it/portals/2073/SiscomArchivio/8/CC-2016-00025.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.cartignano.cn.it/portals/2073/SiscomArchivio/8/GC-2022-00004_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.cartignano.cn.it/portals/2073/SiscomArchivio/8/allegato_260120221622_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.cartignano.cn.it/portals/2073/SiscomArchivio/8/GC-2022-00012.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: published
+holder: "Comune di Santena"
+landing_page: https://www.comune.santena.to.it/Menu?IDDettaglio=237889
+license: null
+documented: false
+editions:
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.santena.to.it/portals/1925/SiscomArchivio/8/1%20GENNAIO%202025.pdf
+        declared_format: PDF
+      - url: https://www.comune.santena.to.it/portals/1925/SiscomArchivio/8/2%20FEBBRAIO%202025.pdf
+        declared_format: PDF
+      - url: https://www.comune.santena.to.it/portals/1925/SiscomArchivio/8/3%20MARZO%202025.pdf
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.santena.to.it/portals/1925/SiscomArchivio/8/10%20OTTOBRE%202024_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.santena.to.it/portals/1925/SiscomArchivio/8/11%20NOVEMBRE%202024_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.santena.to.it/portals/1925/SiscomArchivio/8/12%20DICEMBRE%202024_001.pdf
+        declared_format: PDF
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.santena.to.it/portals/1925/SiscomArchivio/8/7%20LUGLIO%202024_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.santena.to.it/portals/1925/SiscomArchivio/8/8%20AGOSTO%202024_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.santena.to.it/portals/1925/SiscomArchivio/8/9%20SETTEMBRE%202024_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

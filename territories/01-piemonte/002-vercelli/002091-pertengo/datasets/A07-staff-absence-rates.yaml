@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: published
+holder: "Comune di Pertengo"
+landing_page: https://www.comune.pertengo.vc.it/Menu?IDDettaglio=360792
+license: null
+documented: false
+editions:
+  - period: "2018-Q4"
+    distributions:
+      - url: https://www.comune.pertengo.vc.it/portals/2316/SiscomArchivio/8/OTTOBRE2018.pdf
+        declared_format: PDF
+  - period: "2018-Q3"
+    distributions:
+      - url: https://www.comune.pertengo.vc.it/portals/2316/SiscomArchivio/8/LUGLIO2018.pdf
+        declared_format: PDF
+      - url: https://www.comune.pertengo.vc.it/portals/2316/SiscomArchivio/8/AGOSTO2018.pdf
+        declared_format: PDF
+      - url: https://www.comune.pertengo.vc.it/portals/2316/SiscomArchivio/8/SETTEMBRE2018.pdf
+        declared_format: PDF
+  - period: "2018-Q2"
+    distributions:
+      - url: https://www.comune.pertengo.vc.it/portals/2316/SiscomArchivio/8/APRILE2018.pdf
+        declared_format: PDF
+      - url: https://www.comune.pertengo.vc.it/portals/2316/SiscomArchivio/8/MAGGIO2018.pdf
+        declared_format: PDF
+      - url: https://www.comune.pertengo.vc.it/portals/2316/SiscomArchivio/8/GIUGNO2018.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

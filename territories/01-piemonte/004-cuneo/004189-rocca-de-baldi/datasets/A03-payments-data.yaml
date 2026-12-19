@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A03 · Payments data (Dati sui pagamenti)
+# Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
+# Field reference: CONTRIBUTING.md
+expected: A03
+status: published
+holder: "Comune di Rocca De Baldi"
+landing_page: https://www.comune.roccadebaldi.cn.it/Menu?IDDettaglio=111112
+license: null
+documented: false
+editions:
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.roccadebaldi.cn.it/portals/1323/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Rocca%20de%20Baldi.CSV
+        declared_format: CSV
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.roccadebaldi.cn.it/portals/1323/SiscomArchivio/8/Pagamenti%20IV%20trimestre%202024-Comune%20di%20Rocca%20de%20Baldi.csv
+        declared_format: CSV
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.roccadebaldi.cn.it/portals/1323/SiscomArchivio/8/Pagamenti2024-Comune%20di%20Rocca%20de%20Baldi_002.CSV
+        declared_format: CSV
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

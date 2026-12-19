@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Prunetto"
+landing_page: https://www.comune.prunetto.cn.it/Menu?IDDettaglio=160981
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.prunetto.cn.it/portals/1578/SiscomArchivio/8/2023-000011-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.prunetto.cn.it/portals/1578/SiscomArchivio/8/2023-000011-6.PDF
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.prunetto.cn.it/portals/1578/SiscomArchivio/8/2022-000070-5.PDF
+        declared_format: PDF
+      - url: https://www.comune.prunetto.cn.it/portals/1578/SiscomArchivio/8/2022-000070-6.PDF
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.prunetto.cn.it/portals/1578/SiscomArchivio/8/bilanciodiprevisione2021-2023.zip
+        declared_format: ZIP
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

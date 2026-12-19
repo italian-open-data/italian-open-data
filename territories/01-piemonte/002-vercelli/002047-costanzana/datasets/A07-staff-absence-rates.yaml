@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: published
+holder: "Comune di Costanzana"
+landing_page: https://www.comune.costanzana.vc.it/Menu?IDDettaglio=269864
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.costanzana.vc.it/portals/2084/SiscomArchivio/8/Presenze_Assenze%20-%203%20trimestre%202026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.costanzana.vc.it/portals/2084/SiscomArchivio/8/Presenze_Assenze%20-%202%20trimestre%202026.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.costanzana.vc.it/portals/2084/SiscomArchivio/8/PRESENZE%20E%20ASSENZE%20DEL%20PERSONALE%20-%201%20trim.%202026.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

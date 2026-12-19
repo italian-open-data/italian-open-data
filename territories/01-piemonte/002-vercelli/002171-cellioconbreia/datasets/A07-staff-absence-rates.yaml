@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: published
+holder: "Comune di Cellioconbreia"
+landing_page: https://www.comune.cellioconbreia.vc.it/Menu?IDDettaglio=222751
+license: null
+documented: false
+editions:
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.cellioconbreia.vc.it/portals/1806/SiscomArchivio/8/GIORNI%20ASSENZA%202023%202024%202025.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 1 more publications whose title gives no period, e.g. 'GIORNI MEDIA ASSENZA ULTIMO TRIENNIO'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

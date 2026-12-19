@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A11 · Environmental information (Informazioni ambientali)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
+# Field reference: CONTRIBUTING.md
+expected: A11
+status: published
+holder: "Comune di Arborio"
+landing_page: https://www.comune.arborio.vc.it/Menu?IDDettaglio=248832
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://covevar.it/portals/2181/SiscomArchivio/8/Carta%20dei%20servizi%20-%20Comuni%20aderenti%20al%20Consorzio.pdf
+        declared_format: PDF
+      - url: https://www.comune.arborio.vc.it/portals/1983/SiscomArchivio/8/Modulo%20Reclamo%20Igiene%20Ambientale_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.arborio.vc.it/portals/1983/SiscomArchivio/8/Regolamento%20sui%20servizi%20di%20gestione%20dei%20rifiuti%20urbani.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

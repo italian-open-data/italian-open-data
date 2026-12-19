@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-19; website from IndicePA (AgID), population from ISTAT.
+istat_code: "008031"
+name: "Imperia"
+province:
+  istat_code: "008"
+  name: "Imperia"
+  code: "IM"
+region:
+  istat_code: "07"
+  name: "Liguria"
+size_class: medium
+population: { value: 42594, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.imperia.it/it
+transparency_section: https://www.isweb.it/pagina83_amministrazione-trasparente-a-riuso.html
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

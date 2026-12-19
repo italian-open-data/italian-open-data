@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Angrogna"
+landing_page: https://www.comune.angrogna.to.it/Menu?IDDettaglio=283134
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.angrogna.to.it/portals/2109/SiscomArchivio/8/notadiaggiornamento.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.angrogna.to.it/portals/2109/SiscomArchivio/8/programmazionetriennale.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.angrogna.to.it/portals/2109/SiscomArchivio/8/CC-2023-00033.pdf.p7m
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.angrogna.to.it/portals/2109/SiscomArchivio/8/DUP2023-2025%20aggiornato.pdf
+        declared_format: PDF
+      - url: https://www.comune.angrogna.to.it/portals/2109/SiscomArchivio/8/DUP2023-2025%20aggiornato.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.angrogna.to.it/portals/2109/SiscomArchivio/8/Elenco%20Biennale%20Servizi%20e%20Forniture%202023-2024%20aggiornato.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.angrogna.to.it/portals/2109/SiscomArchivio/8/DUP2022-2024.PDF
+        declared_format: PDF
+      - url: https://www.comune.angrogna.to.it/portals/2109/SiscomArchivio/8/DUP2022-2024.PDF.p7m
+        declared_format: null
+      - url: https://www.comune.angrogna.to.it/portals/2109/SiscomArchivio/8/Nota%20Integrativa%20al%20Bilancio%20di%20Previsione%202022-2024.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 13 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

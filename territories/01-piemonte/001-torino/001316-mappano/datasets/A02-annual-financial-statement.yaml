@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Mappano"
+landing_page: https://www.comune.mappano.to.it/Menu?IDDettaglio=284912
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.mappano.to.it/portals/2110/SiscomArchivio/8/RENDICONTO%202025_001.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.mappano.to.it/portals/2110/SiscomArchivio/8/DCC%2011%202025%20RENDICONTO_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.mappano.to.it/portals/2110/SiscomArchivio/8/Relazione%20Revisore%20Bilancio%20Consolidato%202025_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.mappano.to.it/portals/2110/SiscomArchivio/8/2%20RELAZIONE%20GIUNTA%20CON%20ALLEGATI_001.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.mappano.to.it/portals/2110/SiscomArchivio/8/DCC%2011%202025%20RENDICONTO_002.PDF
+        declared_format: PDF
+      - url: https://www.comune.mappano.to.it/portals/2110/SiscomArchivio/8/ALLEGATI%20RENDICONTO_001.zip
+        declared_format: ZIP
+      - url: https://www.comune.mappano.to.it/portals/2110/SiscomArchivio/8/DCC%2011%202024%20Consuntivo%202023.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 16 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

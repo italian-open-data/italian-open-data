@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A11 · Environmental information (Informazioni ambientali)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
+# Field reference: CONTRIBUTING.md
+expected: A11
+status: published
+holder: "Comune di Tronzano Vercellese"
+landing_page: https://www.comune.tronzanovercellese.vc.it/Menu?IDDettaglio=143605
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.tronzanovercellese.vc.it/portals/1433/SiscomArchivio/8/DE%20MAIO%20-%20Allegato_tecnico_001.doc
+        declared_format: DOC
+      - url: https://www.comune.tronzanovercellese.vc.it/portals/1433/SiscomArchivio/8/TZ29%20pozzo%20campo%20sportivo.pdf
+        declared_format: PDF
+      - url: https://www.comune.tronzanovercellese.vc.it/portals/1433/SiscomArchivio/8/TZ30%20pozzo%20Comune_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Adapter note: only the 12 most recent of 16 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

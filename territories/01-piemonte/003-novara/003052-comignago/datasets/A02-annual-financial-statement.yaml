@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Comignago"
+landing_page: https://www.comune.comignago.no.it/Menu?IDDettaglio=258012
+license: null
+documented: false
+editions:
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/ALL_TODGM10CONTOCONSUNTIVOENTRATE2015.pdf
+        declared_format: PDF
+      - url: https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/ALL_TODGM10CONTOCONSUNTIVOSPESE2015.pdf
+        declared_format: PDF
+      - url: https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/DEL03-APPR_CONTOCONSUNTIVO2015.pdf
+        declared_format: PDF
+  - period: "2014"
+    distributions:
+      - url: https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/CONSUNTIVOENTRATA2014.pdf
+        declared_format: PDF
+      - url: https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/CONSUNTIVOSPESA2014.pdf
+        declared_format: PDF
+      - url: https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/DEL05-APPROV_RENDICONTO2014.pdf
+        declared_format: PDF
+  - period: "2013"
+    distributions:
+      - url: https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/CONSUNTIVO2013ENTRATE.pdf
+        declared_format: PDF
+      - url: https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/CONTOCONSUNTIVO2013SPESE.pdf
+        declared_format: PDF
+      - url: https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/DEL04-APPROVAZIONECONTOCONSUNTIVO2013.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

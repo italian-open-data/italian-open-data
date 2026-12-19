@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Santena"
+landing_page: https://www.comune.santena.to.it/Menu?IDDettaglio=237873
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.santena.to.it/portals/1925/SiscomArchivio/8/ilovepdf_merged%2032.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.santena.to.it/portals/1925/SiscomArchivio/8/PIANO%20PERFORMANCE%20E%20VERBALE%20OIV%202025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.santena.to.it/portals/1925/SiscomArchivio/8/All1%20-%20Piano%20Performance%20Obiettivi_PIAO%2024-26%20SantenaVERS2.doc
+        declared_format: DOC
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 14 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

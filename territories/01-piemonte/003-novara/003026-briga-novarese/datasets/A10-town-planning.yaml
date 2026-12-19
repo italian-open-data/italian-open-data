@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Briga Novarese"
+landing_page: https://www.comune.briga-novarese.no.it/Menu?IDDettaglio=238135
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.briga-novarese.no.it/portals/1934/SiscomArchivio/8/briga%20-%20n%20di%20a%20approvate%20dgr.pdf
+        declared_format: PDF
+      - url: https://www.comune.briga-novarese.no.it/portals/1934/SiscomArchivio/8/tav%203pb%20-%20briga%20prg%20dgr.pdf
+        declared_format: PDF
+      - url: https://www.comune.briga-novarese.no.it/portals/1934/SiscomArchivio/8/tav%202p%20-%20briga%20prg%20dgr.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

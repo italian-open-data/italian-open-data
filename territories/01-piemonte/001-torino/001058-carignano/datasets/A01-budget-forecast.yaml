@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Carignano"
+landing_page: https://www.comune.carignano.to.it/Menu?IDDettaglio=251782
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/TestiBilancio%201.zip
+        declared_format: ZIP
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Verbale%20n%2039%20-%20Bilancio%202026-2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Sezione%20operativa%202026-2028_001.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Bilancio%20triennale%202025-2027.zip
+        declared_format: ZIP
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Verbale%20n%2039%20-%20BILANCIO%20DI%20PREVISIONE%202025-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Delibera%20CC%20n%2045%20-%20Approvazione%20del%20documento%20unico%20di%20programmazione%202025-2027.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/022320231266_CITTA_DI_CARIGNANO.zip
+        declared_format: ZIP
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/DUP%202023-2025-%20PARERE%20REVISORE%20DEI%20CONTI.pdf
+        declared_format: PDF
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/DUP%202023-2025%20PROGRAMMA%20BIENNALE%20DEGLI%20ACQUISTI.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 25 more publications whose title gives no period, e.g. 'Bilancio triennale 20-22 Parere del revisore · Bilancio preventivo'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Palazzolo Vercellese"
+landing_page: https://www.comune.palazzolovercellese.vc.it/Menu?IDDettaglio=277945
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.palazzolovercellese.vc.it/portals/2150/SiscomArchivio/8/DELIBERA_CC_2_PRGC.pdf
+        declared_format: PDF
+      - url: https://www.comune.palazzolovercellese.vc.it/portals/2150/SiscomArchivio/8/ACUSTICI_PP.zip
+        declared_format: ZIP
+      - url: https://www.comune.palazzolovercellese.vc.it/portals/2150/SiscomArchivio/8/3AT1-Schedebeniinteressestoricoartisticoedocumentario.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

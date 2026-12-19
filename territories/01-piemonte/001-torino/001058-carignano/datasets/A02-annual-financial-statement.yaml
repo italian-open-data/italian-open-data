@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Carignano"
+landing_page: https://www.comune.carignano.to.it/Menu?IDDettaglio=251782
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Deliberazione%20CC%20n%2018%20del%2030-04-2026%20-%20Approvazione%20rendiconto%20anno%202025.PDF
+        declared_format: PDF
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Spese%20di%20rappresentanza%20anno%202025.pdf
+        declared_format: PDF
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Verbale%20n%2012%20-%20Relazione%20al%20rendiconto%202025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Deliberazione%20CC%20n%205%20del%2010-04-2025%20-%20Approvazione%20rendiconto%20anno%202024.PDF
+        declared_format: PDF
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Prospetto%20rendicontazione%20spese%20di%20rappresentanza%20-%20Anno%202024_001.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Verbale%20n%208%20-%20Relazione%20al%20rendiconto%202024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Delibera%20CC%20n%2013%20del%2026-%2004-%202023%20Approvazione%20conto%20consuntivo%20anno%202022.pdf
+        declared_format: PDF
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Deliberazione%20CC%20N%2013%20del%2024-04-2024%20-%20Approvazione%20Consuntivo%20Anno%202023.pdf
+        declared_format: PDF
+      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Spese%20di%20Rappresentanza%20-%20Anno%202023.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 9 more publications whose title gives no period, e.g. 'delibera CC N 06 del 18-03-2019 · Bilancio consuntivo'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

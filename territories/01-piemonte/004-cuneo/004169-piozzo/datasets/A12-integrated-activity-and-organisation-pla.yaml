@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Piozzo"
+landing_page: https://www.comune.piozzo.cn.it/Menu?IDDettaglio=270397
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.piozzo.cn.it/portals/2088/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_PIOZZO.docx
+        declared_format: DOCX
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.piozzo.cn.it/portals/2088/SiscomArchivio/8/PIOZZO%20PIAO%202026_2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.piozzo.cn.it/portals/2088/SiscomArchivio/8/Allegato%201%20-%20PIOZZO%20PIAO%202026_2028_002.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.piozzo.cn.it/portals/2088/SiscomArchivio/8/PIAO%202025_2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.piozzo.cn.it/portals/2088/SiscomArchivio/8/PIAO%202025_2027_002.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

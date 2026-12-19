@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Barolo"
+landing_page: https://www.comune.barolo.cn.it/Menu?IDDettaglio=271321
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/PIAO%202026.pdf
+        declared_format: PDF
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/Barolo_a_mappatura_processi%201.pdf
+        declared_format: PDF
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/Barolo_B_analisi_rischio.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027%20Barolo_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027%20Barolo.docx
+        declared_format: DOCX
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/Barolo%20DGC%203%20del%2028_01_25%20ApprPIAO25_27.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/AvvisopubblicoaggiornamentoPIAO2024-2026Barolo.pdf
+        declared_format: PDF
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/Moduloproposteeosservazioni-PIAO2024-2026Barolo.docx
+        declared_format: DOCX
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/BaroloDGC4del30_01_24ApprPIAO24_26.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

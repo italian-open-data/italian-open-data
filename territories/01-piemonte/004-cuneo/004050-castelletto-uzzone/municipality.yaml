@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-19; website from IndicePA (AgID), population from ISTAT.
+istat_code: "004050"
+name: "Castelletto Uzzone"
+province:
+  istat_code: "004"
+  name: "Cuneo"
+  code: "CN"
+region:
+  istat_code: "01"
+  name: "Piemonte"
+size_class: small
+population: { value: 277, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.castelletto-uzzone.cn.it/
+transparency_section: http://www.comune.castelletto-uzzone.cn.it/Home/Menu?IDVoceMenu=121029
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Rora'"
+landing_page: https://www.comune.rora.to.it/Menu?IDDettaglio=259332
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.rora.to.it/portals/2025/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_bozza_Ror.pdf
+        declared_format: PDF
+      - url: https://www.comune.rora.to.it/portals/2025/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_bozza_Ror.docx
+        declared_format: DOCX
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.rora.to.it/portals/2025/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028_Ror.pdf
+        declared_format: PDF
+      - url: https://www.comune.rora.to.it/portals/2025/SiscomArchivio/8/Ror%20DGC%2026%20del%2031_03_26%20ApprPIAO26_28.pdf
+        declared_format: PDF
+      - url: https://www.comune.rora.to.it/portals/2025/SiscomArchivio/8/Ror%20DGC%2026%20del%2031_03_26%20PIAO26_28.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.rora.to.it/portals/2025/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_Ror.docx
+        declared_format: DOCX
+      - url: https://www.comune.rora.to.it/portals/2025/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027%20Ror.pdf
+        declared_format: PDF
+      - url: https://www.comune.rora.to.it/portals/2025/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027%20Rora.docx
+        declared_format: DOCX
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

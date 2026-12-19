@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Cravanzana"
+landing_page: https://www.comune.cravanzana.cn.it/Menu?IDDettaglio=266998
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.cravanzana.cn.it/portals/2069/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_bozza_Cravanzana.pdf
+        declared_format: PDF
+      - url: https://www.comune.cravanzana.cn.it/portals/2069/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_bozza_Cravanzana.docx
+        declared_format: DOCX
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cravanzana.cn.it/portals/2069/SiscomArchivio/8/PIAO%202026-%202028%20GC-2026-00016-A7.PDF
+        declared_format: PDF
+      - url: https://www.comune.cravanzana.cn.it/portals/2069/SiscomArchivio/8/Delibera%20approvazione%20PIAO%202026-2028.PDF.P7M
+        declared_format: null
+      - url: https://www.comune.cravanzana.cn.it/portals/2069/SiscomArchivio/8/GC-2026-00016-A1.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cravanzana.cn.it/portals/2069/SiscomArchivio/8/Cravanzana%20DGC%2010%20del%2027_03_25%20ApprPIAO25_27.pdf
+        declared_format: PDF
+      - url: https://www.comune.cravanzana.cn.it/portals/2069/SiscomArchivio/8/Cravanzana%20DGC%2010%20del%2027_03_25%20PIAO25_27.pdf
+        declared_format: PDF
+      - url: https://www.comune.cravanzana.cn.it/portals/2069/SiscomArchivio/8/Cravanzana%20DGC%2010%20del%2027_03_25%20PIAO25_27CapacitaAssunzionali.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

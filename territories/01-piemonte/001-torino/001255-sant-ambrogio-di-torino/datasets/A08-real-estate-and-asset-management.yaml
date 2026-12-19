@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Sant'Ambrogio di Torino"
+landing_page: https://www.comune.santambrogioditorino.to.it/Menu.aspx?IDDettaglio=151100
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.santambrogioditorino.to.it/portals/1499/SiscomArchivio/8/Elenco_Mappali_Beni21-09-2026_175203_21092026170903.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.santambrogioditorino.to.it/portals/1499/SiscomArchivio/8/Elenco_Mappali_Beni21-09-2026_175118_21092026170918.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.santambrogioditorino.to.it/portals/1499/SiscomArchivio/8/Elenco_Mappali_Beni21-09-2026_175029_21092026170929.xlsx
+        declared_format: XLSX
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.santambrogioditorino.to.it/portals/1499/SiscomArchivio/8/Elenco_Mappali_Beni21-09-2026_174851_21092026170951.xlsx
+        declared_format: XLSX
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.santambrogioditorino.to.it/portals/1499/SiscomArchivio/8/Elenco_Mappali_Beni21-09-2026_175029_21092026170929.xlsx
+        declared_format: XLSX
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Mango"
+landing_page: https://www.comune.mango.cn.it/Menu?IDDettaglio=252227
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/CC-2024-00007.PDF
+        declared_format: PDF
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/PARERE%20DEL%20REVISORE%20RENDICONTO.pdf
+        declared_format: PDF
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/ALLEGATO%20V%20-%20OBIETTIVO%20DI%20SERVIZIO%20ASILO%20NIDO.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/ALLEGATO%20A%20-%20CONTO%20DEL%20BILANCIO%20GESTIONE%20DELLE%20ENTRATE.pdf
+        declared_format: PDF
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/ALLEGATO%20B%20-%20CONTO%20DEL%20BILANCIO%20GESTIONE%20DELLE%20SPESE.pdf
+        declared_format: PDF
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/ALLEGATO%20C%20-%20STATO%20PATRIMONIALE%20SEMPLIFICATO%20ATTIVO.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/Relazione%20rendiconto%20della%20gestione%202021.pdf
+        declared_format: PDF
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/RELAZIONE%20AL%20RENDICONTO%20DELLA%20GESTIONE%202021%20-%20giunta.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

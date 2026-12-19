@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A03 · Payments data (Dati sui pagamenti)
+# Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
+# Field reference: CONTRIBUTING.md
+expected: A03
+status: published
+holder: "Comune di Celle di Macra"
+landing_page: https://www.comune.celledimacra.cn.it/Menu?IDDettaglio=260776
+license: null
+documented: false
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.celledimacra.cn.it/portals/2035/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Celle%20Macra.CSV
+        declared_format: CSV
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.celledimacra.cn.it/portals/2035/SiscomArchivio/8/Pagamenti2024-Comune%20di%20Celle%20Macra_001.CSV
+        declared_format: CSV
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.celledimacra.cn.it/portals/2035/SiscomArchivio/8/Pagamenti2022-ComunediCelleMacra.CSV
+        declared_format: CSV
+      - url: https://www.comune.celledimacra.cn.it/portals/2035/SiscomArchivio/8/Tempimedidipagamento2022Celle.xls
+        declared_format: XLS
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 1 more publications whose title gives no period, e.g. 'PAGAMENTI I SEM 26'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

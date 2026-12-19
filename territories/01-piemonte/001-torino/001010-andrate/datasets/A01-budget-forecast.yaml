@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Andrate"
+landing_page: https://www.comune.andrate.to.it/Menu?IDDettaglio=220276
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.andrate.to.it/portals/1826/SiscomArchivio/8/ANDRATE%20DUPS%202023-2025.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.andrate.to.it/portals/1826/SiscomArchivio/8/ANDRATE%20DUPS%202022-2024.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.andrate.to.it/portals/1826/SiscomArchivio/8/schema%20DUPS_COMUNI.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 16 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

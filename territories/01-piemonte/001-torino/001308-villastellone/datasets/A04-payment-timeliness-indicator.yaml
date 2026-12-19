@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Villastellone"
+landing_page: https://www.comune.villastellone.to.it/Menu?IDDettaglio=307549
+license: null
+documented: false
+editions:
+  - period: "2019-Q1"
+    distributions:
+      - url: https://www.comune.villastellone.to.it/portals/2215/SiscomArchivio/8/CertificazioneDebiti_Imprese_Itrimestre2019.pdf
+        declared_format: PDF
+  - period: "2017-Q2"
+    distributions:
+      - url: https://www.comune.villastellone.to.it/portals/2215/SiscomArchivio/8/CertificazioneDebiti_Imprese_Art29_IITRIMESTRE2017.xls
+        declared_format: XLS
+  - period: "2017-Q1"
+    distributions:
+      - url: https://www.comune.villastellone.to.it/portals/2215/SiscomArchivio/8/CopiadiCertificazioneDebiti_Imprese_Art29.xls
+        declared_format: XLS
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

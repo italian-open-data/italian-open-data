@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Albaretto della Torre"
+landing_page: https://www.comune.albarettodellatorre.cn.it/Menu?IDDettaglio=263698
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.albarettodellatorre.cn.it/portals/2049/SiscomArchivio/8/2023-000040-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.albarettodellatorre.cn.it/portals/2049/SiscomArchivio/8/Bilanciopreventivo2023_2025.zip
+        declared_format: ZIP
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.albarettodellatorre.cn.it/portals/2049/SiscomArchivio/8/Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.albarettodellatorre.cn.it/portals/2049/SiscomArchivio/8/EquilibridiBilancio.pdf
+        declared_format: PDF
+      - url: https://www.comune.albarettodellatorre.cn.it/portals/2049/SiscomArchivio/8/QuadroGeneraleRiassuntivo.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.albarettodellatorre.cn.it/portals/2049/SiscomArchivio/8/AlbarettoTDCC38del28_12_2020ApprBilPrev21_23.pdf
+        declared_format: PDF
+      - url: https://www.comune.albarettodellatorre.cn.it/portals/2049/SiscomArchivio/8/AlbarettoTDCC38del28_12_2020BilPrev21_23entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.albarettodellatorre.cn.it/portals/2049/SiscomArchivio/8/AlbarettoTDCC38del28_12_2020BilPrev21_23Notaintegrativa.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

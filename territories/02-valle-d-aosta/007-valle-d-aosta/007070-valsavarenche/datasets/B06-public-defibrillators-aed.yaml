@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# B06 · Public defibrillators (AED) (Defibrillatori (DAE) pubblici)
+# Frequency: current · priority: medium
+# Field reference: CONTRIBUTING.md
+expected: B06
+status: to_verify
+holder: null
+landing_page: null
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: null
+  verified_on: null
+  notes: null

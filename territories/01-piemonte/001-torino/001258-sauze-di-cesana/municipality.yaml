@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` on 2026-12-19; website from IndicePA (AgID), population from ISTAT.
+istat_code: "001258"
+name: "Sauze di Cesana"
+province:
+  istat_code: "001"
+  name: "Torino"
+  code: "TO"
+region:
+  istat_code: "01"
+  name: "Piemonte"
+size_class: small
+population: { value: 227, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.sauzedicesana.to.it/it-it/home
+transparency_section: https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10099
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

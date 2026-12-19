@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Caresanablot"
+landing_page: https://www.comune.caresanablot.vc.it/Menu?IDDettaglio=279392
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/GC_N_%2041_del_28-05-2025.zip
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/GC_N_%2070_del_28-06-2024.zip
+        declared_format: ZIP
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/DGC-30_2023.pdf
+        declared_format: PDF
+      - url: https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/DGC-30_2023---Allegato-A.pdf
+        declared_format: PDF
+      - url: https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/DGC-30_2023---Allegato-B.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

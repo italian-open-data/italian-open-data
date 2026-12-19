@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Albaretto della Torre"
+landing_page: https://www.comune.albarettodellatorre.cn.it/Menu?IDDettaglio=263698
+license: null
+documented: false
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.albarettodellatorre.cn.it/portals/2049/SiscomArchivio/8/2023-000092-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.albarettodellatorre.cn.it/portals/2049/SiscomArchivio/8/Rendiconto2022.ZIP
+        declared_format: ZIP
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.albarettodellatorre.cn.it/portals/2049/SiscomArchivio/8/2022-000094-8.PDF
+        declared_format: PDF
+      - url: https://www.comune.albarettodellatorre.cn.it/portals/2049/SiscomArchivio/8/2022-000094-10.PDF
+        declared_format: PDF
+      - url: https://www.comune.albarettodellatorre.cn.it/portals/2049/SiscomArchivio/8/2022-000094-7.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

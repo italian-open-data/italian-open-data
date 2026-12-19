@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Castiglione Torinese"
+landing_page: https://www.comune.castiglionetorinese.to.it/Menu?IDDettaglio=240161
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.castiglionetorinese.to.it/portals/1948/SiscomArchivio/8/programma%20triennale%20lavori%202027_2029.pdf
+        declared_format: PDF
+      - url: https://www.comune.castiglionetorinese.to.it/portals/1948/SiscomArchivio/8/programma%20triennale%20beni%20e%20servizi%202027_2029.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.castiglionetorinese.to.it/portals/1948/SiscomArchivio/8/programma%20triennale%20lavori%202026_2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.castiglionetorinese.to.it/portals/1948/SiscomArchivio/8/programma%20triennale%20acquisti%202026_2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.castiglionetorinese.to.it/portals/1948/SiscomArchivio/8/Programma%20triennale%20dei%20lavori%20pubblici%202025_2027_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 13 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Barolo"
+landing_page: https://www.comune.barolo.cn.it/Menu?IDDettaglio=271303
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/PIAO%202026.pdf
+        declared_format: PDF
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/Barolo_a_mappatura_processi%201.pdf
+        declared_format: PDF
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/Barolo_B_analisi_rischio.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/Barolo%20DGC%203%20del%2028_01_25%20ApprPIAO25_27.pdf
+        declared_format: PDF
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/GC-2025-00003-A4_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/Barolo%20DGC%203%20del%2028_01_25%20PIAO25_27DiscPrevCorr.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/BaroloDGC4del30_01_24ApprPIAO24_26.pdf
+        declared_format: PDF
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/BaroloDGC4del30_01_24PIAO24_26.pdf
+        declared_format: PDF
+      - url: https://www.comune.barolo.cn.it/portals/2093/SiscomArchivio/8/Barolo%20DGC%2051%20del%2001_10_24%20ModPIAO24_26.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

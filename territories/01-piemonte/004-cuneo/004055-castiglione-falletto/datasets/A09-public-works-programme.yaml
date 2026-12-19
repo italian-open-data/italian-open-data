@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Castiglione Falletto"
+landing_page: https://www.comune.castiglionefalletto.cn.it/Menu?IDDettaglio=275147
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.castiglionefalletto.cn.it/portals/2115/SiscomArchivio/8/_2026-000353-2.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.castiglionefalletto.cn.it/portals/2115/SiscomArchivio/8/_2026-000353-1.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.castiglionefalletto.cn.it/portals/2115/SiscomArchivio/8/_2025-000184-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.castiglionefalletto.cn.it/portals/2115/SiscomArchivio/8/_2025-000184-2.pdf
+        declared_format: PDF
+      - url: https://www.comune.castiglionefalletto.cn.it/portals/2115/SiscomArchivio/8/cc-2025-00022.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

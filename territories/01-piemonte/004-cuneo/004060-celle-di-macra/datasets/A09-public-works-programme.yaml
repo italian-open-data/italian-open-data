@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Celle di Macra"
+landing_page: https://www.comune.celledimacra.cn.it/Menu?IDDettaglio=260784
+license: null
+documented: false
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.celledimacra.cn.it/portals/2035/SiscomArchivio/8/GC-2022-00004-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.celledimacra.cn.it/portals/2035/SiscomArchivio/8/GC-2022-00004.pdf
+        declared_format: PDF
+      - url: https://www.comune.celledimacra.cn.it/portals/2035/SiscomArchivio/8/GC-2022-00017_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. 1 more publications whose title gives no period, e.g. 'Aggiornamento 1'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

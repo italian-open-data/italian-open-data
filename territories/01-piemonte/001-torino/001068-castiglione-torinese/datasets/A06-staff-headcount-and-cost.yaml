@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Castiglione Torinese"
+landing_page: https://www.comune.castiglionetorinese.to.it/Menu?IDDettaglio=240130
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.castiglionetorinese.to.it/portals/1948/SiscomArchivio/8/modello_2024_C_2033_1_RALN_certifcato14-8-25.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.castiglionetorinese.to.it/portals/1948/SiscomArchivio/8/modello_2023_C_2033_1_RALN_certificato.pdf
+        declared_format: PDF
+      - url: https://www.comune.castiglionetorinese.to.it/portals/1948/SiscomArchivio/8/DeliberaN177del27-12-2022_INTEGRAZIONEPTFP2023_2025.PDF
+        declared_format: PDF
+      - url: https://www.comune.castiglionetorinese.to.it/portals/1948/SiscomArchivio/8/DeliberaN159del29-11-2022_PTFP2023_2025.PDF
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.castiglionetorinese.to.it/portals/1948/SiscomArchivio/8/modello_2022_C_2033_1_RALN_CERTIFICATO_19-10-2023.pdf
+        declared_format: PDF
+      - url: https://www.comune.castiglionetorinese.to.it/portals/1948/SiscomArchivio/8/DeliberaGC76modificaPTFP2022_2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.castiglionetorinese.to.it/portals/1948/SiscomArchivio/8/DeliberaN50del14-04-2022_INTEGRAZIONEPTFP2022_2024.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Chiomonte"
+landing_page: https://www.comune.chiomonte.to.it/Menu?IDDettaglio=280665
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/guida_tipologie_edilizie1.pdf
+        declared_format: PDF
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/Parte%20territorio%20comunale%20-%20TAV%208B%20PAI.pdf
+        declared_format: PDF
+      - url: https://www.comune.chiomonte.to.it/portals/2133/SiscomArchivio/8/Parte%20territorio%20comunale%20-%20TAV%208A%20PAI.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

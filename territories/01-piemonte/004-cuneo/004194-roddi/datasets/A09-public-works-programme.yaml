@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Roddi"
+landing_page: https://www.comune.roddi.cn.it/Menu?IDDettaglio=271003
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.roddi.cn.it/portals/2090/SiscomArchivio/8/Roddi%20avviso%20programma%20triennale27_29.pdf
+        declared_format: PDF
+      - url: https://www.comune.roddi.cn.it/portals/2090/SiscomArchivio/8/Roddi%20DGC%2083%20del%2028_10_26%20Programma%20triennale27_29Schede.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.roddi.cn.it/portals/2090/SiscomArchivio/8/Roddi%20DCC%2033%20del%2019_12_25%20OOPP26_28.pdf
+        declared_format: PDF
+      - url: https://www.comune.roddi.cn.it/portals/2090/SiscomArchivio/8/Roddi%20DGC%2061%20del%2002_09_26%20ProgrOOPP26_28Schede.pdf
+        declared_format: PDF
+      - url: https://www.comune.roddi.cn.it/portals/2090/SiscomArchivio/8/Roddi%20Programma_triennale%2026_28.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.roddi.cn.it/portals/2090/SiscomArchivio/8/Programma%20triennale%20OOPP.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 15 more publications whose title gives no period, e.g. 'Lavori efficientamento energetico scuola primaria - Progetto esecutivo'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

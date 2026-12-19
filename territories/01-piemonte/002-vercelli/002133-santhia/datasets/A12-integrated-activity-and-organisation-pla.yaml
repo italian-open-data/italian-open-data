@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Santhia'"
+landing_page: https://www.comune.santhia.vc.it/Menu?IDDettaglio=226683
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.santhia.vc.it/portals/1866/SiscomArchivio/8/PIAO%202023%202025.pdf
+        declared_format: PDF
+      - url: https://www.comune.santhia.vc.it/portals/1866/SiscomArchivio/8/ALLEGATO_1_002.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. 4 more publications whose title gives no period, e.g. 'ALLEGATO 4 PIAO'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Ceva"
+landing_page: https://www.comune.ceva.cn.it/Menu?IDDettaglio=234416
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.ceva.cn.it/portals/1903/SiscomArchivio/8/Piano%20colore.pdf
+        declared_format: PDF
+      - url: https://www.comune.ceva.cn.it/portals/1903/SiscomArchivio/8/Domanda%20assegnazione%20lotti.pdf
+        declared_format: PDF
+      - url: https://www.comune.ceva.cn.it/portals/1903/SiscomArchivio/8/Estratto%20zoonizzazione%20PIP.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

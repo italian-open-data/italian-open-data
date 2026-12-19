@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Borgosesia"
+landing_page: https://www.comune.borgosesia.vc.it/Menu?IDDettaglio=285219
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.borgosesia.vc.it/portals/2164/SiscomArchivio/8/PIAO%202025%20Allegato%20C%202027_001.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.borgosesia.vc.it/portals/2164/SiscomArchivio/8/PIAO%202026%20sezione%2033_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.borgosesia.vc.it/portals/2164/SiscomArchivio/8/Prospetto%202026_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.borgosesia.vc.it/portals/2164/SiscomArchivio/8/_576942-2-PIAO_2026_prima_modi.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.borgosesia.vc.it/portals/2164/SiscomArchivio/8/Sezione%2033.pdf
+        declared_format: PDF
+      - url: https://www.comune.borgosesia.vc.it/portals/2164/SiscomArchivio/8/PIAO%202025%20allegato%20A%202025_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.borgosesia.vc.it/portals/2164/SiscomArchivio/8/Calcolo_spesa_personale_2026ALLEGATOE_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

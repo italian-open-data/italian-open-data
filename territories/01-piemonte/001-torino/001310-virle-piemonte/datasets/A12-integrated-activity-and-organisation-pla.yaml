@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Virle Piemonte"
+landing_page: https://www.comune.virlepiemonte.to.it/Menu?IDDettaglio=107099
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.virlepiemonte.to.it/portals/1299/SiscomArchivio/8/Piano%20della%20Performance%202026_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.virlepiemonte.to.it/portals/1299/SiscomArchivio/8/PIAO_2026_2028_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.virlepiemonte.to.it/portals/1299/SiscomArchivio/8/DGC-2026-022_approvazione_PIAO_2026-2028_002.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.virlepiemonte.to.it/portals/1299/SiscomArchivio/8/GC-2025-018_PIANO_aggiornamento_2025_002.PDF
+        declared_format: PDF
+      - url: https://www.comune.virlepiemonte.to.it/portals/1299/SiscomArchivio/8/Piano%20obiettivi%202025%2018062025.pdf
+        declared_format: PDF
+      - url: https://www.comune.virlepiemonte.to.it/portals/1299/SiscomArchivio/8/DGC-2025-032_approvazione%20Piano%20degli%20Obiettivi%202025.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.virlepiemonte.to.it/portals/1299/SiscomArchivio/8/PIAO%202024-2026%20aggiornamento%202025_completo_003.pdf
+        declared_format: PDF
+      - url: https://www.comune.virlepiemonte.to.it/portals/1299/SiscomArchivio/8/PIAO_2024_2026_003.pdf
+        declared_format: PDF
+      - url: https://www.comune.virlepiemonte.to.it/portals/1299/SiscomArchivio/8/PIAO%202024-2026%20aggiornamento%202025_completo_002.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

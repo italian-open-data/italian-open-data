@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Canosio"
+landing_page: https://www.comune.canosio.cn.it/Menu?IDDettaglio=259517
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.canosio.cn.it/portals/2026/SiscomArchivio/8/patrimoniopdf.xlsx
+        declared_format: XLSX
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.canosio.cn.it/portals/2026/SiscomArchivio/8/File_Patrimonio_Immobiliare_Art30_DL33-2013_28-05-2025%2017_37_19.xls
+        declared_format: XLS
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.canosio.cn.it/portals/2026/SiscomArchivio/8/patrimonio2023.xls
+        declared_format: XLS
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

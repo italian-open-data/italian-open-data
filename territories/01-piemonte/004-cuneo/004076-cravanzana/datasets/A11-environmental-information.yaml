@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A11 · Environmental information (Informazioni ambientali)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
+# Field reference: CONTRIBUTING.md
+expected: A11
+status: published
+holder: "Comune di Cravanzana"
+landing_page: https://www.comune.cravanzana.cn.it/Menu?IDDettaglio=266960
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.cravanzana.cn.it/portals/2069/SiscomArchivio/8/Cravanzana%20DCC%205%20del%2029_04_24%20PAESC.PDF
+        declared_format: PDF
+      - url: https://www.comune.cravanzana.cn.it/portals/2069/SiscomArchivio/8/CravanzanaDCS6del20_05_22ApprPEF22_25.PDF
+        declared_format: PDF
+      - url: https://www.comune.cravanzana.cn.it/portals/2069/SiscomArchivio/8/CravanzanaDCS6del20_05_22PEF22_25PDF.xlsx
+        declared_format: XLSX
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

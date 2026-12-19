@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Ronsecco"
+landing_page: https://www.comune.ronsecco.vc.it/Menu?IDDettaglio=231786
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Deliberazione%20approvazione%20rendiconto%202025%20CC-2026-00006.PDF
+        declared_format: PDF
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Allegati%20rendiconto%202025%20%20-%20CC-2026-00006-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Relazione%20al%20rendiconto%202025%20-%20CC-2026-00006-A2.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/_CC-2025-00005.PDF
+        declared_format: PDF
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/CC-2025-00005%20-%20Allegati%20rendiconto%202024.zip
+        declared_format: ZIP
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Allegato2_Rendiconto.XLS
+        declared_format: XLS
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Rendiconto%202023%20-%20Deliberazione%20CC%20n%203%20e%20allegati.pdf
+        declared_format: PDF
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Allegato2_Rendiconto_001.XLS
+        declared_format: XLS
+      - url: https://www.comune.ronsecco.vc.it/portals/1891/SiscomArchivio/8/Allegato4_Rendiconto_001.XLS
+        declared_format: XLS
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

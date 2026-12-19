@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Viu'"
+landing_page: https://www.comune.viu.to.it/Menu?IDDettaglio=212379
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.viu.to.it/portals/1775/SiscomArchivio/8/1a_-_classificazione_acustica_da_prgc_vigente_-_fase_iv_-_planimetria_generale.pdf
+        declared_format: PDF
+      - url: https://www.comune.viu.to.it/portals/1775/SiscomArchivio/8/1b_-_classificazione_acustica_da_prgc_vigente_-_fase_iv_-_planimetria_nuclei_abitati_1.pdf
+        declared_format: PDF
+      - url: https://www.comune.viu.to.it/portals/1775/SiscomArchivio/8/1c_-_classificazione_acustica_da_prgc_vigente_-_fase_iv_-_planimetria_nuclei_abitati_2.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

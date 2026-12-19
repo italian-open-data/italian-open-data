@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di San Sebastiano da Po"
+landing_page: https://www.comune.sansebastianodapo.to.it/Menu?IDDettaglio=268030
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sansebastianodapo.to.it/portals/2080/SiscomArchivio/8/GC-2026-00040_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.sansebastianodapo.to.it/portals/2080/SiscomArchivio/8/piao%202026%202028_001.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sansebastianodapo.to.it/portals/2080/SiscomArchivio/8/GC-2025-00023_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.sansebastianodapo.to.it/portals/2080/SiscomArchivio/8/piao.doc
+        declared_format: DOC
+      - url: https://www.comune.sansebastianodapo.to.it/portals/2080/SiscomArchivio/8/allegato%2033%20Fabbisogno%20di%20personale%20DOTAZIONE%20ORGANICA%202025.xlsx
+        declared_format: XLSX
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sansebastianodapo.to.it/portals/2080/SiscomArchivio/8/GC%20N%2029%20del%2015-04-2024%20-%20PIANO%20INTEGRATO%20DI%20ATTIVITA%20E%20ORGANIZZAZIONE%20PIAO%202024-2026%20OBIETTIVI%20DI_002.PDF
+        declared_format: PDF
+      - url: https://www.comune.sansebastianodapo.to.it/portals/2080/SiscomArchivio/8/Allegato%201%20-%20PIAO%202024-2026_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.sansebastianodapo.to.it/portals/2080/SiscomArchivio/8/modello_2024_C_6641_1_RALN%206_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 10 more publications whose title gives no period, e.g. 'ORGANIGRAMMA'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

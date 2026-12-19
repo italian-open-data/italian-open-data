@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-19; website from IndicePA (AgID), population from ISTAT.
+istat_code: "004176"
+name: "Priocca"
+province:
+  istat_code: "004"
+  name: "Cuneo"
+  code: "CN"
+region:
+  istat_code: "01"
+  name: "Piemonte"
+size_class: small
+population: { value: 2016, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.priocca.cn.it/it-it/home
+transparency_section: https://www.comune.priocca.cn.it/it-it/amministrazione-trasparente
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

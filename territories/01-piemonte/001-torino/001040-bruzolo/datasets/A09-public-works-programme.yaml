@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Bruzolo"
+landing_page: https://www.comune.bruzolo.to.it/Menu?IDDettaglio=338234
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.bruzolo.to.it/portals/2278/SiscomArchivio/8/CC-2023-00005%20APPROVAZ%20DUP.pdf
+        declared_format: PDF
+      - url: https://www.comune.bruzolo.to.it/portals/2278/SiscomArchivio/8/CC-2023-00005-ALLEGATO%20DUP.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.bruzolo.to.it/portals/2278/SiscomArchivio/8/CC-2022-00006%20APPROVAZIONE%20DUP.pdf
+        declared_format: PDF
+      - url: https://www.comune.bruzolo.to.it/portals/2278/SiscomArchivio/8/CC-2022-00006-ALLEGATO%20DUP.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.bruzolo.to.it/portals/2278/SiscomArchivio/8/CC-2021-00009-A1_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.bruzolo.to.it/portals/2278/SiscomArchivio/8/CC-2021-00009_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

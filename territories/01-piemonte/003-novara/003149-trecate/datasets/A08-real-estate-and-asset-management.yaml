@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Trecate"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmstrecate/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=116
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstrecate/portale/trasparenza/getfile.aspx?ref=5493
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstrecate/portale/trasparenza/getfile.aspx?ref=4038
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstrecate/portale/trasparenza/getfile.aspx?ref=4039
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstrecate/portale/trasparenza/getfile.aspx?ref=4040
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstrecate/portale/trasparenza/getfile.aspx?ref=3081
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstrecate/portale/trasparenza/getfile.aspx?ref=3082
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstrecate/portale/trasparenza/getfile.aspx?ref=3083
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

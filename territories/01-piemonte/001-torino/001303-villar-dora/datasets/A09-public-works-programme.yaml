@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Villar Dora"
+landing_page: https://www.comune.villardora.to.it/Menu?IDDettaglio=237840
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.villardora.to.it/portals/1924/SiscomArchivio/8/LP860022100102026001.pdf
+        declared_format: PDF
+      - url: https://www.comune.villardora.to.it/portals/1924/SiscomArchivio/8/CC-2026-00010.PDF.P7M
+        declared_format: null
+      - url: https://www.comune.villardora.to.it/portals/1924/SiscomArchivio/8/PRCC-2026-00012-A2.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.villardora.to.it/portals/1924/SiscomArchivio/8/_GC-2025-00078.PDF
+        declared_format: PDF
+      - url: https://www.comune.villardora.to.it/portals/1924/SiscomArchivio/8/GC-2025-00078.PDF.P7M
+        declared_format: null
+      - url: https://www.comune.villardora.to.it/portals/1924/SiscomArchivio/8/DUP_CC-2024-00046.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.villardora.to.it/portals/1924/SiscomArchivio/8/DUP_CC-2023-00052.PDF
+        declared_format: PDF
+      - url: https://www.comune.villardora.to.it/portals/1924/SiscomArchivio/8/_PRCC-2023-00056-A1.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
