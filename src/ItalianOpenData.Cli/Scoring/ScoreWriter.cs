@@ -11,49 +11,68 @@ public static class ScoreWriter
     public static readonly IReadOnlyList<string> HistoryHeader = ["date", "istat_code", "method_version", "metric", "value"];
 
     /// <summary>
-    /// Writes the scores, unless only the time would change: a run that read nothing new leaves the file, and the
-    /// pages built from it, as they were (no commit). Scores keeps the earlier time in that case.
+    /// Writes the scores, one file per province (scores/latest/072.json…). A province whose scores would differ only
+    /// by the time is left as it was, so a run that read nothing new changes no file and no page built from it (no
+    /// commit); Scores then keeps the earlier time.
     /// </summary>
     public static bool WriteLatest(string root, ScoresFile scores)
     {
         var path = Path.Combine(root, RepoPaths.ScoresLatestFile);
-        if (ReadLatest(root) is { } previous)
+        var previous = ReadLatest(root);
+        var changed = JsonShards.Write(path, Parts(scores), AppJsonContext.Default.ScoresFile, (s => s.GeneratedAt, (s, t) => s.GeneratedAt = t!.Value));
+        if (!changed && previous is not null)
         {
-            var generatedAt = scores.GeneratedAt;
             scores.GeneratedAt = previous.GeneratedAt;
-            if (JsonSerializer.Serialize(scores, AppJsonContext.Default.ScoresFile) == JsonSerializer.Serialize(previous, AppJsonContext.Default.ScoresFile))
-            {
-                return false;
-            }
-
-            scores.GeneratedAt = generatedAt;
         }
 
-        Directory.CreateDirectory(Path.GetDirectoryName(path)!);
-        File.WriteAllText(path, JsonSerializer.Serialize(scores, AppJsonContext.Default.ScoresFile) + "\n", new UTF8Encoding(false));
-        return true;
+        return changed;
     }
+
+    /// <summary>The scores split by province (the first three digits of the ISTAT code), each with the file's header.</summary>
+    public static IEnumerable<KeyValuePair<string, ScoresFile>> Parts(ScoresFile scores) =>
+        scores.Municipalities
+            .GroupBy(m => m.IstatCode[..3], StringComparer.Ordinal)
+            .OrderBy(g => g.Key, StringComparer.Ordinal)
+            .Select(g => KeyValuePair.Create(g.Key, new ScoresFile
+            {
+                MethodVersion = scores.MethodVersion,
+                CatalogVersion = scores.CatalogVersion,
+                GeneratedAt = scores.GeneratedAt,
+                ReferenceDate = scores.ReferenceDate,
+                LinksCheckedAt = scores.LinksCheckedAt,
+                Municipalities = g.OrderBy(m => m.IstatCode, StringComparer.Ordinal).ToList(),
+            }));
 
     public static ScoresFile? ReadLatest(string root)
     {
-        var path = Path.Combine(root, RepoPaths.ScoresLatestFile);
-        if (!File.Exists(path))
+        var parts = JsonShards.Read(Path.Combine(root, RepoPaths.ScoresLatestFile), AppJsonContext.Default.ScoresFile);
+        if (parts.Count == 0)
         {
             return null;
         }
 
-        using var stream = File.OpenRead(path);
-        return JsonSerializer.Deserialize(stream, AppJsonContext.Default.ScoresFile);
+        var newest = parts.MaxBy(p => p.GeneratedAt)!;
+        return new ScoresFile
+        {
+            MethodVersion = newest.MethodVersion,
+            CatalogVersion = newest.CatalogVersion,
+            GeneratedAt = newest.GeneratedAt,
+            ReferenceDate = newest.ReferenceDate,
+            LinksCheckedAt = parts.Max(p => p.LinksCheckedAt),
+            Municipalities = parts.SelectMany(p => p.Municipalities).OrderBy(m => m.IstatCode, StringComparer.Ordinal).ToList(),
+        };
     }
 
     /// <summary>
-    /// scores/history.csv, in long format (one metric per row) so that new metrics or categories never
-    /// break the file. A second run on the same day replaces that day's rows.
+    /// The score history, one file per day (scores/history/2026-12-19.csv), in long format (one metric per row) so
+    /// that new metrics or categories never break a file. A second run on the same day replaces that day's rows.
+    /// The old single file, scores/history.csv, is split into days the first time.
     /// </summary>
     public static void AppendHistory(string root, ScoresFile scores)
     {
-        var path = Path.Combine(root, RepoPaths.ScoresHistoryFile);
+        SplitLegacyHistory(root);
         var date = scores.ReferenceDate.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+        var path = HistoryFile(root, date);
         var rows = new List<string[]>();
         if (File.Exists(path))
         {
@@ -82,6 +101,39 @@ public static class ScoreWriter
             }
         }
 
+        WriteHistory(path, rows);
+    }
+
+    public static string HistoryFile(string root, string date) => Path.Combine(root, RepoPaths.ScoresHistoryDir, date + ".csv");
+
+    /// <summary>Every day of the history, oldest first.</summary>
+    public static IReadOnlyList<string> HistoryFiles(string root)
+    {
+        var folder = Path.Combine(root, RepoPaths.ScoresHistoryDir);
+        return Directory.Exists(folder) ? Directory.EnumerateFiles(folder, "*.csv").Order(StringComparer.Ordinal).ToList() : [];
+    }
+
+    private static void SplitLegacyHistory(string root)
+    {
+        var legacy = Path.Combine(root, RepoPaths.ScoresHistoryFile);
+        if (!File.Exists(legacy))
+        {
+            return;
+        }
+
+        foreach (var day in Csv.Parse(File.ReadAllText(legacy)).Skip(1).Where(r => r.Length >= 5).GroupBy(r => r[0], StringComparer.Ordinal))
+        {
+            var path = HistoryFile(root, day.Key);
+            var rows = File.Exists(path) ? Csv.Parse(File.ReadAllText(path)).Skip(1).ToList() : [];
+            rows.AddRange(day);
+            WriteHistory(path, rows);
+        }
+
+        File.Delete(legacy);
+    }
+
+    private static void WriteHistory(string path, IEnumerable<string[]> rows)
+    {
         var builder = new StringBuilder();
         builder.Append(Csv.Line(HistoryHeader)).Append('\n');
         foreach (var row in rows)

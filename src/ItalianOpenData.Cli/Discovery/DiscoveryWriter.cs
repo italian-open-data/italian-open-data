@@ -12,17 +12,39 @@ public static class DiscoveryWriter
     public const string LatestFile = "discoveries/latest.json";
     public const string ReportFile = "discoveries/README.md";
 
+    /// <summary>Read from discoveries/latest/, one file per province (see JsonShards).</summary>
     public static DiscoveryFile Load(string root)
     {
-        var path = Path.Combine(root, LatestFile);
-        if (!File.Exists(path))
+        var parts = JsonShards.Read(Path.Combine(root, LatestFile), AppJsonContext.Default.DiscoveryFile);
+        if (parts.Count == 0)
         {
             return new DiscoveryFile();
         }
 
-        using var stream = File.OpenRead(path);
-        return JsonSerializer.Deserialize(stream, AppJsonContext.Default.DiscoveryFile) ?? new DiscoveryFile();
+        var newest = parts.MaxBy(p => p.UpdatedAt)!;
+        return new DiscoveryFile
+        {
+            SchemaVersion = newest.SchemaVersion,
+            UpdatedAt = newest.UpdatedAt,
+            SectionsVersion = newest.SectionsVersion,
+            Municipalities = parts.SelectMany(p => p.Municipalities).OrderBy(m => m.IstatCode, StringComparer.Ordinal).ToList(),
+        };
     }
+
+    public static bool Exists(string root) => JsonShards.Exists(Path.Combine(root, LatestFile));
+
+    /// <summary>The discoveries split by province (the first three digits of the ISTAT code), each with the file's header.</summary>
+    public static IEnumerable<KeyValuePair<string, DiscoveryFile>> Parts(DiscoveryFile file) =>
+        file.Municipalities
+            .GroupBy(m => m.IstatCode[..3], StringComparer.Ordinal)
+            .OrderBy(g => g.Key, StringComparer.Ordinal)
+            .Select(g => KeyValuePair.Create(g.Key, new DiscoveryFile
+            {
+                SchemaVersion = file.SchemaVersion,
+                UpdatedAt = file.UpdatedAt,
+                SectionsVersion = file.SectionsVersion,
+                Municipalities = g.OrderBy(m => m.IstatCode, StringComparer.Ordinal).ToList(),
+            }));
 
     /// <summary>Replaces the entries of the municipalities just discovered and keeps the others.</summary>
     public static DiscoveryFile Merge(DiscoveryFile previous, IReadOnlyList<MunicipalityDiscovery> results, string sectionsVersion, DateTimeOffset now)
@@ -44,12 +66,9 @@ public static class DiscoveryWriter
         };
     }
 
-    public static void Save(string root, DiscoveryFile file)
-    {
-        var path = Path.Combine(root, LatestFile);
-        Directory.CreateDirectory(Path.GetDirectoryName(path)!);
-        File.WriteAllText(path, JsonSerializer.Serialize(file, AppJsonContext.Default.DiscoveryFile) + "\n", new UTF8Encoding(false));
-    }
+    /// <summary>Writes one file per province; a province where only the time would change is left as it was.</summary>
+    public static void Save(string root, DiscoveryFile file) =>
+        JsonShards.Write(Path.Combine(root, LatestFile), Parts(file), AppJsonContext.Default.DiscoveryFile, (f => f.UpdatedAt, (f, t) => f.UpdatedAt = t!.Value));
 
     public static void WriteReport(string root, DiscoveryFile file, Catalog catalog) =>
         File.WriteAllText(Path.Combine(root, ReportFile), Report(file, catalog), new UTF8Encoding(false));

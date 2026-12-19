@@ -5,7 +5,7 @@ using ItalianOpenData.Util;
 namespace ItalianOpenData.Checks;
 
 /// <summary>
-/// observations/YYYY/MM.csv: one row per checked reference, per run. Rows are only ever appended,
+/// observations/YYYY/MM/DD.csv (until 2026-12-19, observations/YYYY/MM.csv): one row per checked reference, per run. Rows are only ever appended,
 /// so the files are the complete history of what every URL looked like over time.
 /// </summary>
 public static class ObservationLog
@@ -17,7 +17,7 @@ public static class ObservationLog
     ];
 
     public static string PathFor(string root, DateTimeOffset checkedAt) =>
-        Path.Combine(root, RepoPaths.ObservationsDir, checkedAt.UtcDateTime.ToString("yyyy", CultureInfo.InvariantCulture), checkedAt.UtcDateTime.ToString("MM", CultureInfo.InvariantCulture) + ".csv");
+        Path.Combine(root, RepoPaths.ObservationsDir, checkedAt.UtcDateTime.ToString("yyyy", CultureInfo.InvariantCulture), checkedAt.UtcDateTime.ToString("MM", CultureInfo.InvariantCulture), checkedAt.UtcDateTime.ToString("dd", CultureInfo.InvariantCulture) + ".csv");
 
     public static string Append(string root, CheckResult result, StateFile previous, string catalogVersion)
     {

@@ -169,7 +169,7 @@ public class CheckerTests
             var path = ObservationLog.Append(root, result, new StateFile(), "0.1");
             ObservationLog.Append(root, result, new StateFile(), "0.1");
 
-            Assert.EndsWith(Path.Combine("observations", "2026", "12.csv"), path, StringComparison.Ordinal);
+            Assert.EndsWith(Path.Combine("observations", "2026", "12", "21.csv"), path, StringComparison.Ordinal);
             var rows = ItalianOpenData.Util.Csv.Parse(File.ReadAllText(path));
             Assert.Equal(ObservationLog.Header, rows[0]);
             Assert.Equal(5, rows.Count); // header written once, 2 rows per run

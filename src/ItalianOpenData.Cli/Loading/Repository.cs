@@ -31,9 +31,15 @@ public static class RepoPaths
     public const string CatalogFile = "catalog/expected.yaml";
     public const string TerritoriesDir = "territories";
     public const string ObservationsDir = "observations";
+    /// <summary>Read and written as parts in state/latest/ (see JsonShards); the single file is the old form.</summary>
     public const string StateFile = "state/latest.json";
+
+    /// <summary>Read and written as parts in scores/latest/, one per province; the single file is the old form.</summary>
     public const string ScoresLatestFile = "scores/latest.json";
+
+    /// <summary>The old single history file, split into scores/history/ (one file per day) at the first run.</summary>
     public const string ScoresHistoryFile = "scores/history.csv";
+    public const string ScoresHistoryDir = "scores/history";
     public const string SiteDir = "site";
     public const string MunicipalityFile = "municipality.yaml";
     public const string DatasetsDir = "datasets";

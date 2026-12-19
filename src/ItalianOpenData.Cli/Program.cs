@@ -21,19 +21,19 @@ const string Usage = """
     Commands:
       validate               Check the catalog, municipalities and dataset records
       scaffold <istat-code>  Create a 'to_verify' record for every catalog entry a municipality lacks
-      check                  Check every link; append to observations/ and update state/latest.json
-      score                  Compute scores/latest.json and scores/history.csv
+      check                  Check every link; append to observations/ and update state/latest/
+      score                  Compute scores/latest/ (one file per province) and scores/history/ (one per day)
       report                 Write the README.md of every municipality and territories/README.md
       site                   Build the statistics site into site/
       run                    validate, check, score, report and site, in this order
       survey                 Recognise the software platforms of municipalities (list from IndicePA);
                              writes survey/latest.json and survey/README.md; with no option, every
                              province already in the index
-      apply                  Turn discoveries/latest.json into records (new municipalities included), marked
+      apply                  Turn discoveries/latest/ into records (new municipalities included), marked
                              'verified_by: iod-discover' until a person reviews them; every surveyed
                              municipality without a folder gets one, with 'to_verify' records
       discover               Read the transparency sections of surveyed municipalities whose platform has
-                             an adapter; writes proposals to discoveries/latest.json and discoveries/README.md
+                             an adapter; writes proposals to discoveries/latest/ and discoveries/README.md
 
     Options:
       --root <dir>       Repository root (default: found from the current folder)
@@ -468,7 +468,7 @@ async Task<int> RunDiscover()
     var merged = DiscoveryWriter.Merge(DiscoveryWriter.Load(root), results, sections.Version, now);
     DiscoveryWriter.Save(root, merged);
     DiscoveryWriter.WriteReport(root, merged, repository.Catalog);
-    Console.WriteLine($"discover: written {DiscoveryWriter.LatestFile} and {DiscoveryWriter.ReportFile}");
+    Console.WriteLine($"discover: written {JsonShards.FolderOf(DiscoveryWriter.LatestFile)}/ and {DiscoveryWriter.ReportFile}");
     return 0;
 }
 
@@ -497,7 +497,7 @@ async Task<int> RunApply()
         .ToList();
     if (discoveries.Municipalities.Count == 0 && surveyed.Count == 0)
     {
-        Console.Error.WriteLine($"error: nothing to apply in {DiscoveryWriter.LatestFile}: run 'iod discover' first");
+        Console.Error.WriteLine($"error: nothing to apply in {JsonShards.FolderOf(DiscoveryWriter.LatestFile)}/: run 'iod discover' first");
         return 3;
     }
 
@@ -579,7 +579,7 @@ bool Report()
     var scores = ScoreWriter.ReadLatest(root);
     if (scores is null)
     {
-        Console.Error.WriteLine($"error: {RepoPaths.ScoresLatestFile} not found: run 'iod score' first");
+        Console.Error.WriteLine($"error: {JsonShards.FolderOf(RepoPaths.ScoresLatestFile)}/ not found: run 'iod score' first");
         return false;
     }
 
@@ -593,7 +593,7 @@ bool Site()
     var scores = ScoreWriter.ReadLatest(root);
     if (scores is null)
     {
-        Console.Error.WriteLine($"error: {RepoPaths.ScoresLatestFile} not found: run 'iod score' first");
+        Console.Error.WriteLine($"error: {JsonShards.FolderOf(RepoPaths.ScoresLatestFile)}/ not found: run 'iod score' first");
         return false;
     }
 
@@ -607,7 +607,7 @@ bool Site()
         RepositoryLoader.Load(root, quiet),
         state,
         survey,
-        File.Exists(Path.Combine(root, DiscoveryWriter.LatestFile)) ? DiscoveryWriter.Load(root) : null,
+        DiscoveryWriter.Exists(root) ? DiscoveryWriter.Load(root) : null,
         File.Exists(Path.Combine(root, PlatformCatalog.FileName)) ? PlatformCatalog.Load(root, quiet) : null,
         RepositoryUrl());
     var written = SiteGenerator.Write(root, aggregates, input);

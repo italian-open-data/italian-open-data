@@ -86,9 +86,9 @@ italian-open-data/
 │       ├── municipality.yaml
 │       ├── README.md                              GENERATO: report del comune
 │       └── datasets/A01-budget-forecast.yaml …    un file per ogni voce del catalogo
-├── observations/2026/12.csv                       GENERATO, solo aggiunte
-├── state/latest.json                              GENERATO, riscritto
-├── scores/latest.json · scores/history.csv        GENERATI
+├── observations/2026/12/19.csv                    GENERATO, solo aggiunte, un file per giorno
+├── state/latest/0.json … f.json                   GENERATO, riscritto (URL in 16 parti)
+├── scores/latest/072.json · scores/history/2026-12-19.csv   GENERATI (uno per provincia · uno per giorno)
 ├── src/ItalianOpenData.Cli/                       lo strumento `iod` (C#, Native AOT)
 ├── tests/ItalianOpenData.Tests/
 └── .github/workflows/ci.yml · update.yml · site.yml
@@ -108,7 +108,7 @@ Ogni informazione ha due date diverse, che teniamo separate:
    terzo trimestre 2026). Sta **dentro** la scheda, come elenco di `editions` (`"2024"`,
    `"2024-S1"`, `"2024-Q3"`, `"2024-11"`, `current`).
 2. **Data di rilevazione**: quando abbiamo controllato e cosa abbiamo trovato. Sta nel **registro
-   delle osservazioni**, diviso per anno e mese (`observations/2026/12.csv`) perché i file restino piccoli.
+   delle osservazioni**, diviso per giorno (`observations/2026/12/19.csv`) perché i file restino piccoli.
 
 ### 5.3 Copiare un dato (eccezione)
 
@@ -212,8 +212,9 @@ interesse generale, senza dover leggere le schede una per una:
 - lo stato dei link: esito dell'ultimo controllo;
 - i dati che mancano più spesso;
 - l'andamento dell'Indice di Pubblicazione nel tempo;
-- i dati scaricabili: `aggregates.json`, `scores.json`, `history.csv`, `links.json`, `survey.json`,
-  `discoveries.json` (CC BY 4.0).
+- i dati scaricabili: `aggregates.json` e `survey.json`; punteggi, storia, link e scoperte sono collegati nel
+  repository, dove sono divisi per provincia o per giorno (nessun file dell'indice può superare i 100 MB di
+  GitHub, né il sito l'1 GB di GitHub Pages) (CC BY 4.0).
 
 Accanto, pagine che rendono leggibile tutto ciò che abbiamo senza aprire JSON o YAML:
 
@@ -223,7 +224,7 @@ Accanto, pagine che rendono leggibile tutto ciò che abbiamo senza aprire JSON o
   classe dimensionale, dove si perdono i punti, i formati e i buoni esempi (regole in
   [METODOLOGIA.md](METODOLOGIA.md#classifiche));
 - **il censimento delle piattaforme** (`survey/latest.json`), con un filtro;
-- **le scoperte** (`discoveries/latest.json`): l'ultimo periodo trovato per ogni dataset e i dettagli;
+- **le scoperte** (`discoveries/latest/`, un file per provincia): l'ultimo periodo trovato per ogni dataset e i dettagli;
   i titoli delle pubblicazioni che nominano persone non sono mai mostrati, solo il loro numero;
 - **i link non funzionanti**: ogni link fallito all'ultimo controllo, con la data da cui fallisce.
 

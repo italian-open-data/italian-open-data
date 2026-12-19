@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Text.Json;
 using ItalianOpenData.Util;
 
@@ -109,25 +110,44 @@ public sealed class StateFile
 
     public SortedDictionary<string, UrlState> Urls { get; set; } = new(StringComparer.Ordinal);
 
+    /// <summary>
+    /// Read from the parts in state/latest/ (<paramref name="path"/> without ".json"), the URLs spread over 16 files
+    /// by a hash; the single file while there are no parts.
+    /// </summary>
     public static StateFile Load(string path)
     {
-        if (!File.Exists(path))
+        var parts = JsonShards.Read(path, AppJsonContext.Default.StateFile);
+        var state = new StateFile { UpdatedAt = parts.Max(p => p.UpdatedAt) };
+        foreach (var part in parts)
         {
-            return new StateFile();
+            state.SchemaVersion = part.SchemaVersion;
+            foreach (var (url, value) in part.Urls)
+            {
+                state.Urls[url] = value;
+            }
         }
 
-        using var stream = File.OpenRead(path);
-        var state = JsonSerializer.Deserialize(stream, AppJsonContext.Default.StateFile) ?? new StateFile();
-
-        // Rebuild with an ordinal comparer: the deserializer uses the default one.
-        state.Urls = new SortedDictionary<string, UrlState>(state.Urls, StringComparer.Ordinal);
         return state;
     }
 
-    public void Save(string path)
+    /// <summary>The URLs split in 16 parts by a hash of the URL, each with the file's header.</summary>
+    public IEnumerable<KeyValuePair<string, StateFile>> Parts()
     {
-        Directory.CreateDirectory(Path.GetDirectoryName(path)!);
-        var json = JsonSerializer.Serialize(this, AppJsonContext.Default.StateFile);
-        File.WriteAllText(path, json + "\n");
+        var parts = new SortedDictionary<string, StateFile>(StringComparer.Ordinal);
+        for (var i = 0; i < 16; i++)
+        {
+            parts[i.ToString("x", CultureInfo.InvariantCulture)] = new StateFile { SchemaVersion = SchemaVersion, UpdatedAt = UpdatedAt };
+        }
+
+        foreach (var (url, value) in Urls)
+        {
+            parts[JsonShards.HashKey(url)].Urls[url] = value;
+        }
+
+        return parts;
     }
+
+    /// <summary>Writes the parts; one where only the time would change is left as it was.</summary>
+    public void Save(string path) =>
+        JsonShards.Write(path, Parts(), AppJsonContext.Default.StateFile, (s => s.UpdatedAt, (s, t) => s.UpdatedAt = t));
 }

@@ -105,8 +105,9 @@ public sealed class Aggregates
         aggregates.MunicipalityScores.AddRange(scores.Municipalities.Select(m => new MunicipalitySummary(
             m.IstatCode, m.Name, m.Province, m.SizeClass, m.PublicationIndex, m.CoverageIndex, m.CensusProgress, m.LinksWorking, m.LinksTotal, m.Access)));
 
-        var historyPath = Path.Combine(root, RepoPaths.ScoresHistoryFile);
-        if (File.Exists(historyPath))
+        // The trend chart is drawn only for a few municipalities: past that, the history is not read at all.
+        var historyFiles = scores.Municipalities.Count <= MaxTrendMunicipalities ? ScoreWriter.HistoryFiles(root) : [];
+        foreach (var historyPath in historyFiles)
         {
             foreach (var row in Csv.Parse(File.ReadAllText(historyPath)).Skip(1))
             {
@@ -121,6 +122,9 @@ public sealed class Aggregates
 
         return aggregates;
     }
+
+    /// <summary>The most municipalities the trend chart draws (one colour each).</summary>
+    public const int MaxTrendMunicipalities = 8;
 
     private static void Increment(SortedDictionary<string, int> counts, string key) =>
         counts[key] = counts.GetValueOrDefault(key) + 1;

@@ -84,9 +84,9 @@ italian-open-data/
 │       ├── municipality.yaml
 │       ├── README.md                              GENERATED report
 │       └── datasets/A01-budget-forecast.yaml …    one file per catalog entry
-├── observations/2026/12.csv                       GENERATED, append-only
-├── state/latest.json                              GENERATED, rewritten
-├── scores/latest.json · scores/history.csv        GENERATED
+├── observations/2026/12/19.csv                    GENERATED, append-only, one file per day
+├── state/latest/0.json … f.json                   GENERATED, rewritten (URLs in 16 parts)
+├── scores/latest/072.json · scores/history/2026-12-19.csv   GENERATED (one per province · one per day)
 ├── src/ItalianOpenData.Cli/                       the `iod` tool (C#, Native AOT)
 ├── tests/ItalianOpenData.Tests/
 └── .github/workflows/ci.yml · update.yml · site.yml
@@ -106,7 +106,7 @@ Every piece of information has two different dates, kept apart:
    **inside** the dataset record, as a list of `editions` (`"2024"`, `"2024-S1"`, `"2024-Q3"`,
    `"2024-11"`, `current`).
 2. **Check date**: when we looked and what we found. It goes in the **observation log**, split by
-   year and month (`observations/2026/12.csv`) so files stay small.
+   day (`observations/2026/12/19.csv`) so files stay small.
 
 ### 5.3 Copying data (exception)
 
@@ -204,8 +204,9 @@ so nobody has to read records one by one:
 - link health: results of the last check;
 - the datasets most often missing;
 - the Publication Index over time;
-- downloads: `aggregates.json`, `scores.json`, `history.csv`, `links.json`, `survey.json`,
-  `discoveries.json` (CC BY 4.0).
+- downloads: `aggregates.json` and `survey.json`; scores, history, links and discoveries are linked in the
+  repository, where they are split by province or day (no file of the index may pass GitHub's 100 MB, nor the
+  site GitHub Pages' 1 GB) (CC BY 4.0).
 
 Alongside it, pages that make everything we hold readable without opening JSON or YAML:
 
@@ -215,7 +216,7 @@ Alongside it, pages that make everything we hold readable without opening JSON o
   class, where the points are lost, formats and the good examples (rules in
   [METHODOLOGY.md](METHODOLOGY.md#rankings));
 - **the platform survey** (`survey/latest.json`), with a filter;
-- **the discoveries** (`discoveries/latest.json`): the latest period found for every dataset, and the
+- **the discoveries** (`discoveries/latest/`, one file per province): the latest period found for every dataset, and the
   details; titles of publications that name people are never shown, only their number;
 - **broken links**: every link that failed at the last check, with since when.
 

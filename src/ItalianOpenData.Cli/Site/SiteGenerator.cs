@@ -53,6 +53,7 @@ public static class SiteGenerator
         void Save(string relative, string content)
         {
             var path = Path.Combine(site, relative);
+            Directory.CreateDirectory(Path.GetDirectoryName(path)!);
             File.WriteAllText(path, content, utf8);
             written.Add(RepoPaths.Relative(root, path));
         }
@@ -80,26 +81,19 @@ public static class SiteGenerator
         Save(".nojekyll", "");
 
         Save("data/aggregates.json", JsonSerializer.Serialize(aggregates, AppJsonContext.Default.Aggregates) + "\n");
-        Save("data/scores.json", JsonSerializer.Serialize(input.Scores, AppJsonContext.Default.ScoresFile) + "\n");
-        Save("data/links.json", JsonSerializer.Serialize(input.State, AppJsonContext.Default.StateFile) + "\n");
+        // Scores, links, discoveries and history are not copied here: with all of Italy they would take the site past
+        // what GitHub Pages accepts (1 GB). The download list points to them in the repository.
         if (input.Survey is not null)
         {
             Save("data/survey.json", JsonSerializer.Serialize(input.Survey, AppJsonContext.Default.SurveyFile) + "\n");
         }
 
-        if (input.Discoveries is not null)
-        {
-            Save("data/discoveries.json", JsonSerializer.Serialize(input.Discoveries, AppJsonContext.Default.DiscoveryFile) + "\n");
-        }
-
-        var history = Path.Combine(root, RepoPaths.ScoresHistoryFile);
-        if (File.Exists(history))
-        {
-            Save("data/history.csv", File.ReadAllText(history));
-        }
-
         return written;
     }
+
+    /// <summary>A folder of the repository, as a link when its address is known.</summary>
+    internal static string Repo(string? repositoryUrl, string folder) =>
+        repositoryUrl is null ? $"<code>{folder}/</code>" : $"<a href=\"{E(repositoryUrl)}/tree/main/{folder}\"><code>{folder}/</code></a>";
 
     public static string Page(Aggregates a, string? repositoryUrl, Catalog? catalog = null)
     {
@@ -220,11 +214,11 @@ public static class SiteGenerator
         // Data and footer
         b.Append($"<section class=\"card\"><h2>{L.T("Download the data", "Scarica i dati")}</h2><p>{L.T("Everything on this page is open data (CC BY 4.0):", "Tutto ciò che è in questa pagina è un dato aperto (CC BY 4.0):")}</p><ul>");
         b.Append($"<li><a href=\"{data}aggregates.json\">aggregates.json</a> — {L.T("the statistics on this page", "le statistiche di questa pagina")}</li>");
-        b.Append($"<li><a href=\"{data}scores.json\">scores.json</a> — {L.T("every score, dataset by dataset, with the actions that would raise it", "ogni punteggio, dato per dato, con le azioni che lo alzerebbero")}</li>");
-        b.Append($"<li><a href=\"{data}history.csv\">history.csv</a> — {L.T("every index over time", "ogni indice nel tempo")}</li>");
-        b.Append($"<li><a href=\"{data}links.json\">links.json</a> — {L.T("the last check of every link: outcome, format found, size, since when it fails", "l'ultimo controllo di ogni link: esito, formato trovato, dimensione, da quando non funziona")}</li>");
+        b.Append($"<li>{Repo(repositoryUrl, "scores/latest")} — {L.T("every score, dataset by dataset, with the actions that would raise it; one file per province, by its ISTAT code", "ogni punteggio, dato per dato, con le azioni che lo alzerebbero; un file per provincia, col suo codice ISTAT")}</li>");
+        b.Append($"<li>{Repo(repositoryUrl, "scores/history")} — {L.T("every index over time, one file per day", "ogni indice nel tempo, un file per giorno")}</li>");
+        b.Append($"<li>{Repo(repositoryUrl, "state/latest")} — {L.T("the last check of every link: outcome, format found, size, since when it fails", "l'ultimo controllo di ogni link: esito, formato trovato, dimensione, da quando non funziona")}</li>");
         b.Append($"<li><a href=\"{data}survey.json\">survey.json</a> — {L.T("the platform of every municipality", "la piattaforma di ogni comune")} (<a href=\"survey.html\">{L.T("as a page", "come pagina")}</a>)</li>");
-        b.Append($"<li><a href=\"{data}discoveries.json\">discoveries.json</a> — {L.T("what the adapters found", "cosa hanno trovato gli adattatori")} (<a href=\"discoveries.html\">{L.T("as a page", "come pagina")}</a>)</li>");
+        b.Append($"<li>{Repo(repositoryUrl, "discoveries/latest")} — {L.T("what the adapters found, one file per province", "cosa hanno trovato gli adattatori, un file per provincia")} (<a href=\"discoveries.html\">{L.T("as a page", "come pagina")}</a>)</li>");
         if (repositoryUrl is not null)
         {
             b.Append($"<li><a href=\"{E(repositoryUrl)}\">{L.T("The repository", "Il repository")}</a> — {L.T("catalog, records, the full log of observations and the source code", "catalogo, schede, il registro completo delle osservazioni e il codice sorgente")}</li>");
@@ -248,7 +242,7 @@ public static class SiteGenerator
         var ordered = a.MunicipalityScores.OrderBy(m => m.IstatCode, StringComparer.Ordinal).ToList();
         if (ordered.Count > Series.Length)
         {
-            b.Append($"<p class=\"empty\">{L.T("Too many municipalities for one chart: see", "Troppi comuni per un solo grafico: vedi")} <a href=\"{L.Shared("")}data/history.csv\">history.csv</a>.</p>");
+            b.Append($"<p class=\"empty\">{L.T("Too many municipalities for one chart: the history is in the repository, one file per day (scores/history/).", "Troppi comuni per un solo grafico: la storia è nel repository, un file per giorno (scores/history/).")}</p>");
             return;
         }
 
