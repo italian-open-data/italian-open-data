@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Siris"
+landing_page: https://www.comune.siris.or.it/Menu?IDDettaglio=280433
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500191_018000_iRelazionesullaGestione2025def.pdf
+        declared_format: PDF
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500191_020000_lVerbale_n_4_del_16_04_2026_Relazione_rendiconto_2.pdf
+        declared_format: PDF
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/RENDICONTO%202025%20-%20TRASPARENZA.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500087_019000_iRelazionesullaGestione2024def.pdf
+        declared_format: PDF
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/Consuntivo%202024%20-%20Riepilogo%20trasparenza.pdf
+        declared_format: PDF
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/PROSPETTO%20SPESE%20DI%20RAPPRESENTANZA%202024_signed_signed%201-signed.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000000038_019000_iRelazionesullaGestione2023siris.pdf
+        declared_format: PDF
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/PROSPETTO%20SPESE%20DI%20RAPPRESENTANZA%202023_signed_signed-signed.pdf
+        declared_format: PDF
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/RELAZIONE%20REVISORE%20RENDICONTO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 17 more publications whose title gives no period, e.g. 'Stato patrimoniale al 31.12 · Bilancio consuntivo'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

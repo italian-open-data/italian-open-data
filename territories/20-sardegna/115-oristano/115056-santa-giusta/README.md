@@ -6,9 +6,9 @@ ISTAT 115056 · Province of Oristano · Sardegna · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 33.3 % | 0 / 38 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 02:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,7 +16,80 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 0, high priority
+- Publish "Grants, subsidies and economic benefits" as CSV.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Publish "Environmental information" as CSV.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A03 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Santa%20Giusta%205.xlsx> | blocked_by_robots | 2026-12-19 |
+| A03 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Santa%20Giusta%20III%20trimeste.pdf> | blocked_by_robots | 2026-12-19 |
+| A03 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Santa%20Giusta%206.pdf> | blocked_by_robots | 2026-12-19 |
+| A04 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/indice%20tempestivit%20pagamenti%20fatture%20II%20trim%2025-signed.pdf> | blocked_by_robots | 2026-12-19 |
+| A04 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/indice%20tempestivit%20pagamenti%20III%20trimestre%202025-signed.pdf> | blocked_by_robots | 2026-12-19 |
+| A04 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/indice%20tempestivit%20pagamenti%20fatture%201%20Trim%202026_signed.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/Fabbisognopersonale2023_2025.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/GC-2023-00049.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/GC-2023-00063.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/Binder1.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/Costo%20Personale%20Tempo%20Indeterminato%202025%201.pdf> | blocked_by_robots | 2026-12-19 |
+| A07 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/LUGLIO%20AGOSTO%20SETTEMBRE%202025.pdf> | blocked_by_robots | 2026-12-19 |
+| A07 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/OTTOBRE%20NOVEMBRE%20DICEMBRE%202025.pdf> | blocked_by_robots | 2026-12-19 |
+| A07 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/gennaio%20febbraio%20marzo%202026.pdf> | blocked_by_robots | 2026-12-19 |
+| A08 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/Immobili_CF-00072260953_Anno-2020.csv> | blocked_by_robots | 2026-12-19 |
+| A08 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/Immobili_CF-00072260953_Anno-2021.csv> | blocked_by_robots | 2026-12-19 |
+| A08 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/Immobili_CF-00072260953_Anno-2022.csv> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PRCC-2022-00021-A2.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/CC-2022-00021.PDF.P7M> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PRCC-2022-00021-A1.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/CC-2023-00015.PDF.P7M> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PRCC-2023-00018-A1.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PRCC-2023-00018-A2.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/_CC-2024-00001.PDF> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/_PRCC-2024-00009-A1.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/_PRCC-2024-00009-A2.pdf> | blocked_by_robots | 2026-12-19 |
+| A10 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/Tav_13.pdf> | blocked_by_robots | 2026-12-19 |
+| A10 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/CC-2021-00027.pdf> | blocked_by_robots | 2026-12-19 |
+| A10 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PRCC-2021-00030-A1NTA.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO2024-2026SantaGiusta-sezRischicorruttivitrasparenza.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO_2024-26-rischi_corruttivi_trasparenza_All1-mappatura_processi.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO_2024-26-rischi_corruttivi_trasparenza_All2-catalogo_rischi.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO_2025-27_Santa_Giusta-sez_rischi_corruttivi_trasparenza.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO_2025-27_S_Giusta-all_B_mappatura_processi_001.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO_2025-27_SGiusta-all_C-catalogo_rischi_001.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO%202026-28%20Santa%20Giusta%20stralcio%20RISCHI%20CORRUTTIVI%20TRASPARENZA.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO_2026-28_SGiusta-all_B_mappatura_processi_001.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO_2026-28_SGiusta-All_C-catalogo_rischi_002.pdf> | blocked_by_robots | 2026-12-19 |
+
 
 ## All datasets
 
@@ -24,16 +97,16 @@ Nothing to report yet: no dataset of this municipality has been researched.
 |---|---|---|---|---|---|---|---|
 | A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 5 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +128,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A01, A02, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

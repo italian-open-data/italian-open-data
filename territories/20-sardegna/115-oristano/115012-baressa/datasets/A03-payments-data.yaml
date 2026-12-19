@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Baressa"
+landing_page: https://www.comune.baressa.or.it/Menu?IDDettaglio=277904
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/II%20TRIMESTRE%202026.CSV
+        declared_format: CSV
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/II%20TRIMESTRE%202026.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/I%20TRIMESTRE%202026.CSV
+        declared_format: CSV
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/I%20TRIMESTRE%202026.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/IV%20TRIMESTRE%202025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

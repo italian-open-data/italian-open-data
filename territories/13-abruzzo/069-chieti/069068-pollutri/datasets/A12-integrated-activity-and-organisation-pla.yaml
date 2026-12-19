@@ -3,14 +3,22 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pollutri"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmspollutri/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspollutri/portale/trasparenza/getfile.aspx?ref=21
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspollutri/portale/trasparenza/getfile.aspx?ref=22
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspollutri/portale/trasparenza/getfile.aspx?ref=23
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 1 periods are listed. 1 more publications whose title gives no period, e.g. 'Non sono stati adottati regolamenti, e si rimanda al P.I.A.O. · REGOLAMENTO PER LA PREVENZIONE E LA REPRESSIONE DELLA CORRUZIONE E DELL'ILLEGALITA''. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

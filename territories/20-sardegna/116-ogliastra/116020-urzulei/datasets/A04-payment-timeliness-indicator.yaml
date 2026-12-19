@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Urzulei"
+landing_page: https://amministrazionetrasparente.comune.urzulei.nu.it/Menu?IDDettaglio=319366
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/primo%20trimestre%202026_signed.pdf
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/indicatore%20tempestivit%20III%20trimestre%202025_signed.pdf
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/indicatore%20tempestivit%20II%20trimestre%202025_signed.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/debiti%20II%20trimestre%202025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'debiti III trimestre'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

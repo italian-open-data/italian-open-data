@@ -6,9 +6,9 @@ ISTAT 115050 · Province of Oristano · Sardegna · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 8.3 | 8.3 % | 40 % | 1 / 50 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 02:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,116 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Testo%20Delibera%20Firmata_003.PDF.P7M> | blocked_by_robots | 2026-12-19 |
+| A01 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/BILANCIO%20DI%20PREVISIONE%202025-2027%20-%20APPROVAZIONE.PDF> | blocked_by_robots | 2026-12-19 |
+| A01 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Allegato%205%20-%20Allegato%203%20Gruppo%20Arriora.pdf> | blocked_by_robots | 2026-12-19 |
+| A01 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Spese.PDF> | blocked_by_robots | 2026-12-19 |
+| A01 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/RiepilogoGeneraleSpeseTitoli.PDF> | blocked_by_robots | 2026-12-19 |
+| A01 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/RiepilogoGeneraleSpeseMissioni.PDF> | blocked_by_robots | 2026-12-19 |
+| A01 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/AllegatoC_FondoCreditiDubbiaEsigibilit_Esercizio2027.PDF> | blocked_by_robots | 2026-12-19 |
+| A01 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/AllegatoB_FondoPluriennaleVincolato_Esercizio2027.PDF> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Testo%20Delibera%20Firmata.PDF.P7M> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/APPROVAZIONE%20DEL%20RENDICONTO%20DELLA%20GESTIONE%20DELLESERCIZIO%20FINANZIARIO%202023.PDF> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Allegato%202%20-%20parere%20revisore%20rendiconto%202023.pdf> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Testo%20Delibera%20Firmata_001.PDF.P7M> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/DELIBERAZIONE%20CC%2018%20DEL%2030072025.PDF> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Allegato%204%20-%20Allegato%202.PDF> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/SPESE%20DI%20RAPPRESENTANZA%20SOSTENUTE%20NELLANNO%202025.pdf> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Attestazione%20pubblicazione%20albo%20pretorio.PDF> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Attestazione%20tempestivit%20dei%20pagamenti.pdf> | blocked_by_robots | 2026-12-19 |
+| A03 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Pagamenti2023-Comune%20di%20Riola%20Sardo.CSV> | blocked_by_robots | 2026-12-19 |
+| A03 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Pagamenti2024-Comune%20di%20Riola%20Sardo.CSV> | blocked_by_robots | 2026-12-19 |
+| A03 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Riola%20Sardo_001.CSV> | blocked_by_robots | 2026-12-19 |
+| A04 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/ind.%20temp.%20pag.%201%20trim%202026.pdf> | blocked_by_robots | 2026-12-19 |
+| A04 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/ind.%20temp.%20pag.%202%20trim%202026.pdf> | blocked_by_robots | 2026-12-19 |
+| A04 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/ind.%20temp.%20pag.%203%20trim%202026.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Deliberazione%20GC%2068-2023%20di%20approvazione%20del%20Piano%20del%20Fabbisogno%20del%20Personale%202022-2024.PDF> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/modello_2023_C_5976_1_RALN1.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/modello_2024_C_5976_1_RALN.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/PIAO%202026-2028_002.pdf> | blocked_by_robots | 2026-12-19 |
+| A07 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Tassi%20di%20Assenza%201%20Trimestre%202026.pdf> | blocked_by_robots | 2026-12-19 |
+| A07 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Tassi%20di%20Assenza%202%20Trimestre%202026.pdf> | blocked_by_robots | 2026-12-19 |
+| A07 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Tassi%20di%20Assenza%203%20Trimestre%202026.pdf> | blocked_by_robots | 2026-12-19 |
+| A08 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/_SE-2025-00160-00003%20APPROVAZIONE%20DELLO%20SCHEMA%20DI%20AVVISO%20FINALIZZATO%20ALLA%20CONCESSIONE.PDF> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/del-GC-6-2017-Adozione-del-programma-triennale-dei-lavori-pubblici-2017-2019-ed-elenco-annuale.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/del-GC-commiss-54-2017-Adozione-programma-triennale-opere-pubbliche-2018-2020.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/scheda-2017.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/del-GC-20-2018-Variazione-n1-al-programma-triennale-delle-opere-pubb-2018-20-e-piano-annuale-2018.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/scheda-2018.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/variaz-piano-op-pubb-2018-1.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/del-GC-10-del-30012019-adoz-progrmma-tiernnale-lavori-pubblici-2019-21.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/scheda-programma-triennale-lavori-pubblici-2019-2021.pdf> | blocked_by_robots | 2026-12-19 |
+| A10 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/PRGC-2025-00004-A1.pdf> | blocked_by_robots | 2026-12-19 |
+| A10 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/GC-2025-00004.PDF> | blocked_by_robots | 2026-12-19 |
+| A11 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/DATI-RSU-UNIONE-FENICI-2018-COSIR-Riola-Sardo.pdf> | blocked_by_robots | 2026-12-19 |
+| A11 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/documento_di_sintesi_ambiente_in_italia_2009.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/deliberazione%20GC-48_2024-approvazione%20PIAO%202024-2026.PDF> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Allegato%201%20-%20PIAO%2020252027_001.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Delibera%20GC%20Approvazione%20PIAO%202025-2027.PDF> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Modifica%20Allegato%20B-%20Inegrazione%20sottosezione%2023-%20Rischi%20corrutivi%20e%20trasparenza%20del%20PIAO%202026-2028_001.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Allegato%20B%20PIAO%202026-2028%20-%20Piano%20triennale%20prevenzione%20della%20corruzione%20e%20della%20trasparenza_002.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/Allegato%20B%20PIAO%202026-2028%20-%20Piano%20triennale%20prevenzione%20della%20corruzione%20e%20della%20trasparenza.pdf> | blocked_by_robots | 2026-12-19 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2025 | 2025 | HTML | 1 / 1 | 75 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 4 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 2 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 2 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +147,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+18 datasets still have to be researched: B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

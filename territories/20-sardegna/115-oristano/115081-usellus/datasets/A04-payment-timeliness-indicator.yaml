@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Usellus"
+landing_page: https://www.comune.usellus.or.it/Menu?IDDettaglio=210441
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.usellus.or.it/portals/1768/SiscomArchivio/8/ComunicazioneStockDebitiCommercialiTrim3_2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.usellus.or.it/portals/1768/SiscomArchivio/8/Indicatore%20Tempestivit%20pagamenti%203%20Trimestre%202026_signed.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.usellus.or.it/portals/1768/SiscomArchivio/8/ComunicazioneStockDebitiCommercialiTrim2_2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.usellus.or.it/portals/1768/SiscomArchivio/8/Indicatore%20Tempestivit%20pagamenti%202%20Trimestre%202026_signed.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.usellus.or.it/portals/1768/SiscomArchivio/8/ComunicazioneStockDebitiCommercialiTrim1.pdf
+        declared_format: PDF
+      - url: https://www.comune.usellus.or.it/portals/1768/SiscomArchivio/8/Indicatore%20Tempestivit%20pagamenti%201%20Trimestre%202026_signed.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

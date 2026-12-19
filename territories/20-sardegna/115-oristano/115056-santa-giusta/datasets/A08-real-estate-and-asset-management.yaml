@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Santa Giusta"
+landing_page: https://www.comune.santagiusta.or.it/Menu?IDDettaglio=305841
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/Immobili_CF-00072260953_Anno-2022.csv
+        declared_format: CSV
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/Immobili_CF-00072260953_Anno-2021.csv
+        declared_format: CSV
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/Immobili_CF-00072260953_Anno-2020.csv
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

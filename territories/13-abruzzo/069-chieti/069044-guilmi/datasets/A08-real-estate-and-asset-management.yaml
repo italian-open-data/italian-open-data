@@ -5,12 +5,12 @@
 expected: A08
 status: to_verify
 holder: null
-landing_page: null
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsguilmi/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=116
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Publications found, but their titles give no period (e.g. 'Patrimonio immobiliare'): set the periods by hand. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

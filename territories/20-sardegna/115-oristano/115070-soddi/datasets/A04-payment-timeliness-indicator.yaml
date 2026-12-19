@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Soddi'"
+landing_page: https://www.comune.soddi.or.it/Menu?IDDettaglio=283534
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.soddi.or.it/portals/2154/SiscomArchivio/8/Stock%20debito1trim2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.soddi.or.it/portals/2154/SiscomArchivio/8/Stock%20debito3trim2026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.soddi.or.it/portals/2154/SiscomArchivio/8/Stock%20debito%202trim2026.pdf
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.soddi.or.it/portals/2154/SiscomArchivio/8/Stock%20debito%203%20trim2025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

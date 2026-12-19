@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Riola Sardo"
+landing_page: https://www.comune.riolasardo.or.it/Menu?IDDettaglio=234923
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/del-GC-10-del-30012019-adoz-progrmma-tiernnale-lavori-pubblici-2019-21.pdf
+        declared_format: PDF
+      - url: https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/scheda-programma-triennale-lavori-pubblici-2019-2021.pdf
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/del-GC-20-2018-Variazione-n1-al-programma-triennale-delle-opere-pubb-2018-20-e-piano-annuale-2018.pdf
+        declared_format: PDF
+      - url: https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/scheda-2018.pdf
+        declared_format: PDF
+      - url: https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/variaz-piano-op-pubb-2018-1.pdf
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/del-GC-6-2017-Adozione-del-programma-triennale-dei-lavori-pubblici-2017-2019-ed-elenco-annuale.pdf
+        declared_format: PDF
+      - url: https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/del-GC-commiss-54-2017-Adozione-programma-triennale-opere-pubbliche-2018-2020.pdf
+        declared_format: PDF
+      - url: https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/scheda-2017.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

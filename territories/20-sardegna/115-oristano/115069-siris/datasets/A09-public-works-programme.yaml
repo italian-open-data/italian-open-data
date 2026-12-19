@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Siris"
+landing_page: https://www.comune.siris.or.it/Menu?IDDettaglio=280444
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500215_001000_LP000741809512026001.pdf
+        declared_format: PDF
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/D000500128_016000_OCN_500128.pdf
+        declared_format: PDF
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/DUPS%202026-2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500150_001000_LP000741809512025001.pdf
+        declared_format: PDF
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500029_001000_P000500026_001000_DUP2025-2027daallegarealladelibera.pdf
+        declared_format: PDF
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/D000500028_020000_OCN_500028.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/PRCC-2023-00020-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/D000000132_000005_CC-2023-00020.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Delibera CC n. 15 del 27/07/2026'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

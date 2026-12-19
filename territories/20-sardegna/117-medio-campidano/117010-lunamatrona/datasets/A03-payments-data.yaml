@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lunamatrona"
+landing_page: https://www.comune.lunamatrona.ca.it/Menu?IDDettaglio=352569
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.lunamatrona.ca.it/portals/2300/SiscomArchivio/8/1776060486367_pagamenti2026-comune_di_lunamatrona.csv
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.lunamatrona.ca.it/portals/2300/SiscomArchivio/8/1769074108197_pagamenti2025-comune_di_lunamatrona_x1x.xls
+        declared_format: XLS
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.lunamatrona.ca.it/portals/2300/SiscomArchivio/8/1761206042835_pagamenti_3_trimestre_2025-comune_di_lunamatrona.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sini"
+landing_page: https://www.comune.sini.oristano.it/Menu?IDDettaglio=278277
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sini.oristano.it/portals/2113/SiscomArchivio/8/programma%20triennale%20opere%20e%20acquisti%202024%202026.xls
+        declared_format: XLS
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.sini.oristano.it/portals/2113/SiscomArchivio/8/2023-2025.zip
+        declared_format: ZIP
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.sini.oristano.it/portals/2113/SiscomArchivio/8/2022-2024.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

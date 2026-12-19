@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lunamatrona"
+landing_page: https://www.comune.lunamatrona.ca.it/Menu?IDDettaglio=352557
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.lunamatrona.ca.it/portals/2300/SiscomArchivio/8/1781849878925_cc-2026-00010_delibera.pdf
+        declared_format: PDF
+      - url: https://www.comune.lunamatrona.ca.it/portals/2300/SiscomArchivio/8/1781849949271_parere_rsf.pdf
+        declared_format: PDF
+      - url: https://www.comune.lunamatrona.ca.it/portals/2300/SiscomArchivio/8/1781849965499_relazione.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.lunamatrona.ca.it/portals/2300/SiscomArchivio/8/1745925117546_1_stampa_conto_del_bilancio_-_gestione_delle_entratex27032025-104743x.pdf
+        declared_format: PDF
+      - url: https://www.comune.lunamatrona.ca.it/portals/2300/SiscomArchivio/8/1745925117751_2_stampa_conto_del_bilancio_-_riepilogo_generale_delle_entratex27032025-104755x.pdf
+        declared_format: PDF
+      - url: https://www.comune.lunamatrona.ca.it/portals/2300/SiscomArchivio/8/1745925117941_3_stampa_conto_del_bilancio_-_gestione_delle_spesex27032025-104804x.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.lunamatrona.ca.it/portals/2300/SiscomArchivio/8/1715154673047_1_-_conto_di_bilancio_-_gestione_entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.lunamatrona.ca.it/portals/2300/SiscomArchivio/8/1715154715407_3_-_conto_di_bilancio_-_gestione_spese.pdf
+        declared_format: PDF
+      - url: https://www.comune.lunamatrona.ca.it/portals/2300/SiscomArchivio/8/1715154756291_2_-_conto_di_bilancio_-_riepilogo_generale_entrate.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 20 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

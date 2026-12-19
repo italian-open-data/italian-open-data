@@ -3,14 +3,22 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Arbus"
+landing_page: https://servizi.comune.arbus.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=45
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://servizi.comune.arbus.su.it/portale/trasparenza/getfile.aspx?ref=193
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://servizi.comune.arbus.su.it/portale/trasparenza/getfile.aspx?ref=26
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 2 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

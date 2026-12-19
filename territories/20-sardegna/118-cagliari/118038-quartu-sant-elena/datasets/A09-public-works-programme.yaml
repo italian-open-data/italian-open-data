@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Quartu Sant'Elena"
+landing_page: https://servizi.comune.quartu.ca.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=269
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizi.comune.quartu.ca.it/portale/trasparenza/getfile.aspx?ref=8746
+        declared_format: null
+      - url: https://servizi.comune.quartu.ca.it/portale/trasparenza/getfile.aspx?ref=8747
+        declared_format: null
+      - url: https://servizi.comune.quartu.ca.it/portale/trasparenza/getfile.aspx?ref=9096
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://servizi.comune.quartu.ca.it/portale/trasparenza/getfile.aspx?ref=8055
+        declared_format: null
+      - url: https://servizi.comune.quartu.ca.it/portale/trasparenza/getfile.aspx?ref=8056
+        declared_format: null
+      - url: https://servizi.comune.quartu.ca.it/portale/trasparenza/getfile.aspx?ref=7414
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 2 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

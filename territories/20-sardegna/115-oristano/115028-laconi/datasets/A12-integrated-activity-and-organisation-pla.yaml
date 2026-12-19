@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Laconi"
+landing_page: https://www.comune.laconi.or.it/Menu?IDDettaglio=295422
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.laconi.or.it/portals/2182/SiscomArchivio/8/_GC-2025-00011.PDF
+        declared_format: PDF
+      - url: https://www.comune.laconi.or.it/portals/2182/SiscomArchivio/8/PIAO%202025-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.laconi.or.it/portals/2182/SiscomArchivio/8/Delibera%20GC%20n%2064%20del%202025.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.laconi.or.it/portals/2182/SiscomArchivio/8/Modello%20proposte-osservazioni.pdf
+        declared_format: PDF
+      - url: https://www.comune.laconi.or.it/portals/2182/SiscomArchivio/8/Informativa%20privacy.pdf
+        declared_format: PDF
+      - url: https://www.comune.laconi.or.it/portals/2182/SiscomArchivio/8/_GC-2024-00015.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.laconi.or.it/portals/2182/SiscomArchivio/8/PIAO2023-2025.PDF
+        declared_format: PDF
+      - url: https://www.comune.laconi.or.it/portals/2182/SiscomArchivio/8/_GC-2023-00067_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.laconi.or.it/portals/2182/SiscomArchivio/8/_GC-2023-00067.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 13 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

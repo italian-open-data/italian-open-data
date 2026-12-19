@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Baressa"
+landing_page: https://www.comune.baressa.or.it/Menu?IDDettaglio=277867
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/Piano%20Integrato%20di%20Attivit%20ed%20Organizzazione%20PIAO%202026%202028%20VERSIONE%202.pdf
+        declared_format: PDF
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/PIAO_2026_2028.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/Conto%20annuale%20del%20personale%202025%20dati%20relativi%20al%202024.pdf
+        declared_format: PDF
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/PIAO%202025_2027.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/Conto%20annuale%20del%20personale%202024%20dati%20relativi%20al%202023.pdf
+        declared_format: PDF
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/Piano%20Integrato%20di%20Attivit%20ed%20Organizzazione%20PIAO%202024%202026_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

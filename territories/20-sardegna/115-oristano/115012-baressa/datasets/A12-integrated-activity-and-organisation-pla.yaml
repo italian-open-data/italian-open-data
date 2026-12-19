@@ -3,14 +3,32 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Baressa"
+landing_page: https://www.comune.baressa.or.it/Menu?IDDettaglio=277853
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/PIAO%202026-2028%20_VERSIONE%202.pdf
+        declared_format: PDF
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/PIAO%202026-2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/ALLEGATO%20A%20%20piao-%20mappatura%20dei%20processi.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/PIAO%202025_2027_001.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/Piano%20Integrato%20di%20Attivit%20ed%20Organizzazione%20PIAO%202023-2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.baressa.or.it/portals/2147/SiscomArchivio/8/Piano%20Integrato%20di%20Attivit%20ed%20Organizzazione%20PIAO%202023-2025_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 14 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

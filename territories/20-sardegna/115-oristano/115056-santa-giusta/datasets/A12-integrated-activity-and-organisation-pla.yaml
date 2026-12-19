@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Santa Giusta"
+landing_page: https://www.comune.santagiusta.or.it/Menu?IDDettaglio=305800
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO%202026-28%20Santa%20Giusta%20stralcio%20RISCHI%20CORRUTTIVI%20TRASPARENZA.pdf
+        declared_format: PDF
+      - url: https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO_2026-28_SGiusta-all_B_mappatura_processi_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO_2026-28_SGiusta-All_C-catalogo_rischi_002.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO_2025-27_Santa_Giusta-sez_rischi_corruttivi_trasparenza.pdf
+        declared_format: PDF
+      - url: https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO_2025-27_S_Giusta-all_B_mappatura_processi_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO_2025-27_SGiusta-all_C-catalogo_rischi_001.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO2024-2026SantaGiusta-sezRischicorruttivitrasparenza.pdf
+        declared_format: PDF
+      - url: https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO_2024-26-rischi_corruttivi_trasparenza_All1-mappatura_processi.pdf
+        declared_format: PDF
+      - url: https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/PIAO_2024-26-rischi_corruttivi_trasparenza_All2-catalogo_rischi.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 15 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

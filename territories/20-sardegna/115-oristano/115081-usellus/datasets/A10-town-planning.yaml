@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Usellus"
+landing_page: https://www.comune.usellus.or.it/Menu?IDDettaglio=210383
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.usellus.or.it/portals/1768/SiscomArchivio/8/elenco_elaborati_di_piano_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.usellus.or.it/portals/1768/SiscomArchivio/8/all00%20relazione%20generale_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.usellus.or.it/portals/1768/SiscomArchivio/8/all01%20norme%20tecniche%20di%20attuazione_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

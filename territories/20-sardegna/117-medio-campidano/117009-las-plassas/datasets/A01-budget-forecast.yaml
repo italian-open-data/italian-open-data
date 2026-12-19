@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Las Plassas"
+landing_page: https://www.comune.lasplassas.su.it/Menu?IDDettaglio=228904
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.lasplassas.su.it/portals/1881/SiscomArchivio/8/DELIBERAZIONE%20DEL%20CONSIGLIO%20COMUNALE.PDF
+        declared_format: PDF
+      - url: https://www.comune.lasplassas.su.it/portals/1881/SiscomArchivio/8/NOTA%20INTEGRATIVA%202025-2027_.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.lasplassas.su.it/portals/1881/SiscomArchivio/8/DELIBERA%20DI%20APPROVAZIONE.PDF
+        declared_format: PDF
+      - url: https://www.comune.lasplassas.su.it/portals/1881/SiscomArchivio/8/NOTA%20INTEGRATIVA%202024-2026_DEF.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.lasplassas.su.it/portals/1881/SiscomArchivio/8/AllegatialBilancio-Allegaton9_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.lasplassas.su.it/portals/1881/SiscomArchivio/8/BilanciodiPrevisione-Allegaton9_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.lasplassas.su.it/portals/1881/SiscomArchivio/8/Allegaton12_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 17 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

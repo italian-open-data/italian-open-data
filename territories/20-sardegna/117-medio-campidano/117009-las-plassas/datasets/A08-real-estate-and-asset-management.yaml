@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Las Plassas"
+landing_page: https://www.comune.lasplassas.su.it/Menu?IDDettaglio=228906
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.lasplassas.su.it/portals/1881/SiscomArchivio/8/Elenco_Inventario_modello_a_-_uso_pubblico_per_natura23062023-164230.PDF
+        declared_format: PDF
+      - url: https://www.comune.lasplassas.su.it/portals/1881/SiscomArchivio/8/Elenco_Inventario_modello_b_-_patrimoniali_indisponibili23062023-163554.PDF
+        declared_format: PDF
+      - url: https://www.comune.lasplassas.su.it/portals/1881/SiscomArchivio/8/Elenco_Inventario_modello_c_-_patrimoniali_disponibili23062023-164248.PDF
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.lasplassas.su.it/portals/1881/SiscomArchivio/8/Elenco_Inventario_modello_a_-_uso_pubblico_per_natura23062023-173900.PDF
+        declared_format: PDF
+      - url: https://www.comune.lasplassas.su.it/portals/1881/SiscomArchivio/8/Elenco_Inventario_modello_b_-_patrimoniali_indisponibili23062023-173933.PDF
+        declared_format: PDF
+      - url: https://www.comune.lasplassas.su.it/portals/1881/SiscomArchivio/8/Elenco_Inventario_modello_c_-_patrimoniali_disponibili23062023-173953.PDF
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.lasplassas.su.it/portals/1881/SiscomArchivio/8/ModelloA.pdf
+        declared_format: PDF
+      - url: https://www.comune.lasplassas.su.it/portals/1881/SiscomArchivio/8/ModelloB.pdf
+        declared_format: PDF
+      - url: https://www.comune.lasplassas.su.it/portals/1881/SiscomArchivio/8/ModelloC.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

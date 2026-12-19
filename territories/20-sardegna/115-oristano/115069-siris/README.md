@@ -6,9 +6,9 @@ ISTAT 115069 · Province of Oristano · Sardegna · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 40 % | 0 / 56 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 02:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,121 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 0, high priority
+- Publish "Grants, subsidies and economic benefits" as CSV.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/BIlancio%20di%20previsione%202024-2026-%20Entrate%20e%20spese.pdf> | blocked_by_robots | 2026-12-19 |
+| A01 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/Equilibri%20di%20bilancio.pdf> | blocked_by_robots | 2026-12-19 |
+| A01 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/BILANCIO%20DI%20PREVISIONE%202024-2026.pdf> | blocked_by_robots | 2026-12-19 |
+| A01 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/Bilancio%20di%20previsione%202025-2027%20entrate-spese%20sintentico.pdf> | blocked_by_robots | 2026-12-19 |
+| A01 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/Verbale%20n%20%209%20del%2005_12_2024%20Parere_Bilancio_Previsione_2025-2027-signed.pdf> | blocked_by_robots | 2026-12-19 |
+| A01 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500043_003000_A3QUADRODEGLIEQULIBRIBILANCIO2025-2027.pdf> | blocked_by_robots | 2026-12-19 |
+| A01 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/bilancio%20sintentico.pdf> | blocked_by_robots | 2026-12-19 |
+| A01 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500155_018000_IRelazionerevisoreBilancio_Previsione_2026-2028-signed.pdf> | blocked_by_robots | 2026-12-19 |
+| A01 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500155_007000_A3EQUILIBRIBILANCIO2026-2028.pdf> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000000038_019000_iRelazionesullaGestione2023siris.pdf> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/PROSPETTO%20SPESE%20DI%20RAPPRESENTANZA%202023_signed_signed-signed.pdf> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/RELAZIONE%20REVISORE%20RENDICONTO.pdf> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500087_019000_iRelazionesullaGestione2024def.pdf> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/Consuntivo%202024%20-%20Riepilogo%20trasparenza.pdf> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/PROSPETTO%20SPESE%20DI%20RAPPRESENTANZA%202024_signed_signed%201-signed.pdf> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500191_018000_iRelazionesullaGestione2025def.pdf> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500191_020000_lVerbale_n_4_del_16_04_2026_Relazione_rendiconto_2.pdf> | blocked_by_robots | 2026-12-19 |
+| A02 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/RENDICONTO%202025%20-%20TRASPARENZA.pdf> | blocked_by_robots | 2026-12-19 |
+| A03 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/pagamenti%20I%20trimestre%202026.pdf> | blocked_by_robots | 2026-12-19 |
+| A03 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/pagamenti%20II%20trimestre%202026.pdf> | blocked_by_robots | 2026-12-19 |
+| A03 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/Dati%20sui%20pagamenti%20III%20trimestre%202026.pdf> | blocked_by_robots | 2026-12-19 |
+| A04 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/TEMPESTIVIT%20PAGAMENTI%20I%20TRIM%202026_signed.pdf> | blocked_by_robots | 2026-12-19 |
+| A04 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/TEMPESTIVIT%20PAGAMENTI%20II%20TRIM%202026_signed.pdf> | blocked_by_robots | 2026-12-19 |
+| A04 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/TEMPESTIVIT%20PAGAMENTI%20III%20TRIM%202026_signed.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/CONTO%20ANNULA%202024%20modello_2024_C_7122_1_RALN%202%20certificato.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/COSTO%20PERSONALE%20INDETERMINATO%202024.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000000010_005000_PIAO_SIRIS_2024_2026.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500119_012000_PIAOSIRIS202520271aggiornamento.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/PIAO%20Siris%202025-2027.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/Allegato%20A%20Mappatura%20processi%20e%20catalogo%20rischi.XLSX> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500161_014000_PIAO.pdf> | blocked_by_robots | 2026-12-19 |
+| A07 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/4%20trimestre%202025.pdf> | blocked_by_robots | 2026-12-19 |
+| A07 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/I%20trimestre.pdf> | blocked_by_robots | 2026-12-19 |
+| A07 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/II%20E%20III%20trimestre.pdf> | blocked_by_robots | 2026-12-19 |
+| A08 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/BeniImmobili-Fabbricati_CF-00074180951_Anno-2023.xlsx> | blocked_by_robots | 2026-12-19 |
+| A08 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/BeniImmobili-Terreni_CF-00074180951_Anno-2023.xlsx> | blocked_by_robots | 2026-12-19 |
+| A08 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/BeniImmobili-Fabbricati_CF-00074180951_Anno-2025.xlsx> | blocked_by_robots | 2026-12-19 |
+| A08 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/BeniImmobili-Terreni_CF-00074180951_Anno-2025.xlsx> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/PRCC-2023-00020-A1.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/D000000132_000005_CC-2023-00020.PDF> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500150_001000_LP000741809512025001.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500029_001000_P000500026_001000_DUP2025-2027daallegarealladelibera.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/D000500028_020000_OCN_500028.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500215_001000_LP000741809512026001.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/D000500128_016000_OCN_500128.pdf> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/DUPS%202026-2028.pdf> | blocked_by_robots | 2026-12-19 |
+| A10 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/07%20STUDIO%20DI%20COMPATIBILITA%20GEOLOGICA.zip> | blocked_by_robots | 2026-12-19 |
+| A10 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/06%20STUDIO%20DI%20COMPATIBILITA%20IDRAULICA.zip> | blocked_by_robots | 2026-12-19 |
+| A10 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/05%20PROGETTO%20DI%20PIANO.zip> | blocked_by_robots | 2026-12-19 |
+| A11 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/DOCUMENTODISCOPINGSirisDEFINITIVO30_06_2016.pdf> | blocked_by_robots | 2026-12-19 |
+| A11 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/RelazioneIllustrativa-NormediAttuazione.pdf> | blocked_by_robots | 2026-12-19 |
+| A11 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/05Planimetriacartaemergenza.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000000010_005000_PIAO_SIRIS_2024_2026.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500119_012000_PIAOSIRIS202520271aggiornamento.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/PIAO%20Siris%202025-2027.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.siris.or.it/portals/2106/SiscomArchivio/8/P000500161_014000_PIAO.pdf> | blocked_by_robots | 2026-12-19 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 7 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 4 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +152,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+18 datasets still have to be researched: B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

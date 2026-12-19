@@ -6,9 +6,9 @@ ISTAT 078140 · Province of Cosenza · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 35 | 70 % | 33.3 % | 24 / 25 |
+| 40.4 | 80 % | 33.3 % | 25 / 25 |
 
-Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 02:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,8 +16,8 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 0, high priority
-- None of the links works: fix or replace them.
+**A01 · Budget forecast** — score 40, high priority
+- Also publish it in a machine-readable format (CSV).
 - Publish the 2026 edition (due since 2026-05).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
@@ -69,18 +69,11 @@ Method v0.2 · reference date 2026-12-18 · links checked 2026-12-18 22:04 UTC �
 - Describe the content and the date of the last update on the landing page.
 
 
-## Links that do not work
-
-| Dataset | Link | Problem | Since |
-|---|---|---|---|
-| A01 | <http://trasparenzaserradaiello.asmenet.it/index.php?action=index&p=378&event=vediallegato&id=463&seq=fileupload&allegato=fileupload&bid=698> | timeout | 2026-12-18 |
-
-
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 1 | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2022 | 2026 | PDF-TEXT | 1 / 1 | 40 |
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2022 | 2025 | PDF-TEXT | 1 / 1 | 40 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2023-Q4 | 2026-Q3 | PDF-TEXT | 4 / 4 | 40 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2023-Q4 | 2026-Q3 | PDF-TEXT | 3 / 3 | 40 |

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Borore"
+landing_page: https://servizi.comune.borore.nu.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=257
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q2"
+    distributions:
+      - url: https://servizi.comune.borore.nu.it/portale/trasparenza/getfile.aspx?ref=8055
+        declared_format: null
+  - period: "2025-Q1"
+    distributions:
+      - url: https://servizi.comune.borore.nu.it/portale/trasparenza/getfile.aspx?ref=8010
+        declared_format: null
+  - period: "2024-Q4"
+    distributions:
+      - url: https://servizi.comune.borore.nu.it/portale/trasparenza/getfile.aspx?ref=7804
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'DETERMINA Impegno / Accertamento Nr.297 del: 29/05/2026 · Fascicolo documentale'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

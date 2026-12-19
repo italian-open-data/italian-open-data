@@ -3,14 +3,18 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Riola Sardo"
+landing_page: https://www.comune.riolasardo.or.it/Menu?IDDettaglio=234908
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.riolasardo.or.it/portals/1908/SiscomArchivio/8/_SE-2025-00160-00003%20APPROVAZIONE%20DELLO%20SCHEMA%20DI%20AVVISO%20FINALIZZATO%20ALLA%20CONCESSIONE.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. 7 more publications whose title gives no period, e.g. 'inventario beni immobili'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

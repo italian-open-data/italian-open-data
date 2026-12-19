@@ -3,14 +3,28 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Tonara"
+landing_page: https://servizi.comune.tonara.nu.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizi.comune.tonara.nu.it/portale/trasparenza/getfile.aspx?ref=1462
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://servizi.comune.tonara.nu.it/portale/trasparenza/getfile.aspx?ref=978
+        declared_format: null
+      - url: https://servizi.comune.tonara.nu.it/portale/trasparenza/getfile.aspx?ref=977
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizi.comune.tonara.nu.it/portale/trasparenza/getfile.aspx?ref=312
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Il Piano per la Prevenzione della corruzione e della Trasparenza è confluito nel Piano integrato di attività e organizzazione (PIAO), introdotto dall'articolo 6 del decreto-legge 9 giugno 2021, n. 80 (convertito in legge 6 agosto 2021, n. 113). Link alla seguente sezione: Piano triennale per la prevenzione della corruzione e della trasparenza · PIANO TRIENNALE DELLA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

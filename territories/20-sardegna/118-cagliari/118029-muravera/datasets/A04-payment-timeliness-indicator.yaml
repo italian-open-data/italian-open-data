@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Muravera"
+landing_page: https://servizionline.comunedimuravera.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=122
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023-Q4"
+    distributions:
+      - url: https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=3333
+        declared_format: null
+      - url: https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=2336
+        declared_format: null
+      - url: https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=3334
+        declared_format: null
+  - period: "2023-Q3"
+    distributions:
+      - url: https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=3332
+        declared_format: null
+      - url: https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=2335
+        declared_format: null
+      - url: https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=2022
+        declared_format: null
+  - period: "2023-Q2"
+    distributions:
+      - url: https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=3331
+        declared_format: null
+      - url: https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=2334
+        declared_format: null
+      - url: https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=1871
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
