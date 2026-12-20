@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Camino"
+landing_page: https://www.comune.camino.al.it/Menu?IDDettaglio=222608
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/2%20TRIM%202026%20EXPORT_TEMPI_PONDERATI_2026_II_Trim_C_B482%202.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/2%20trim%20ITP%20AREA%20RGS.png
+        declared_format: null
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/1%20%20Indicatore%20trimestrale%202026%20%20di%20tempestivit%20dei%20pagamenti%20-%20File%20Word.doc
+        declared_format: DOC
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/1%20trim%202026%20EXPORT_TEMPI_PONDERATI_2026_I_Trim_C_B482%203.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/ITP%20SU%20AREA%20RGS%201%20trim%202026.png
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

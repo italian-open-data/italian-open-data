@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Costigliole D'Asti"
+landing_page: https://www.comune.costigliole.at.it/Menu?IDDettaglio=351588
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.costigliole.at.it/portals/2298/SiscomArchivio/8/CostiglioleDGC94del27_07_22ApprPianoFabbPers23_25.PDF
+        declared_format: PDF
+      - url: https://www.comune.costigliole.at.it/portals/2298/SiscomArchivio/8/CostiglioleDGC94del27_07_22PianoFabbPers23_25DotOrganica.pdf
+        declared_format: PDF
+      - url: https://www.comune.costigliole.at.it/portals/2298/SiscomArchivio/8/CostiglioleDGC94del27_07_22PianoFabbPers23_25DotOrganica_001.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.costigliole.at.it/portals/2298/SiscomArchivio/8/CostiglioleDGC12del18_02_22ApprPianoFabbPersonale22_24.PDF
+        declared_format: PDF
+      - url: https://www.comune.costigliole.at.it/portals/2298/SiscomArchivio/8/CostiglioleDGC12del18_02_22PianoFabbPersonale22_24.PDF
+        declared_format: PDF
+      - url: https://www.comune.costigliole.at.it/portals/2298/SiscomArchivio/8/CostiglioleDGC127del22_09_22AggPianoFabbPers22_24.PDF
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.costigliole.at.it/portals/2298/SiscomArchivio/8/modello_2021_C_2667_1_RALN.pdf
+        declared_format: PDF
+      - url: https://www.comune.costigliole.at.it/portals/2298/SiscomArchivio/8/CostiglioleDGC10del16_02_2021ApprAggPianoFabbPers21_23.PDF
+        declared_format: PDF
+      - url: https://www.comune.costigliole.at.it/portals/2298/SiscomArchivio/8/CostiglioleDGC10del16_02_2021AggPianoFabbPers21_23Assunzioni2021.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

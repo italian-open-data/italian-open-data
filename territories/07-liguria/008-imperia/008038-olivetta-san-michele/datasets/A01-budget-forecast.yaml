@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Olivetta San Michele"
+landing_page: https://www.comune.olivettasanmichele.im.it/Menu?IDDettaglio=292067
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.olivettasanmichele.im.it/portals/2170/SiscomArchivio/8/2025-000215-5%20Bilancio%20di%20previsione%202026-2028%20Olivetta%20San%20Michele.pdf
+        declared_format: PDF
+      - url: https://www.comune.olivettasanmichele.im.it/portals/2170/SiscomArchivio/8/2025-000215-4%20nota%20integrativa%20olivetta.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.olivettasanmichele.im.it/portals/2170/SiscomArchivio/8/QUADROGENERALERIASSUNTIVOBilancioprevisione24-26.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.olivettasanmichele.im.it/portals/2170/SiscomArchivio/8/bilanciopreventivo23.pdf
+        declared_format: PDF
+      - url: https://www.comune.olivettasanmichele.im.it/portals/2170/SiscomArchivio/8/notaintegrartivabilancio23.pdf
+        declared_format: PDF
+      - url: https://www.comune.olivettasanmichele.im.it/portals/2170/SiscomArchivio/8/notaintegrativabilancio232.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 4 more publications whose title gives no period, e.g. 'Nota integrativa al bilancio di previsione 24-26'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

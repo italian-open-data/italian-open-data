@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Refrancore"
+landing_page: https://www.comune.refrancore.at.it/Menu?IDDettaglio=260580
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.refrancore.at.it/portals/2040/SiscomArchivio/8/2023-000090-1.pdf
+        declared_format: PDF
+      - url: https://www.comune.refrancore.at.it/portals/2040/SiscomArchivio/8/Bilanciodiprevisione2023_2025.zip
+        declared_format: ZIP
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.refrancore.at.it/portals/2040/SiscomArchivio/8/2022-000066-3.pdf
+        declared_format: PDF
+      - url: https://www.comune.refrancore.at.it/portals/2040/SiscomArchivio/8/2022-000066-17.pdf
+        declared_format: PDF
+      - url: https://www.comune.refrancore.at.it/portals/2040/SiscomArchivio/8/2022-000066-4.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.refrancore.at.it/portals/2040/SiscomArchivio/8/RefrancoreDCC4del04_03_2021ApprBilPrev21_23.pdf
+        declared_format: PDF
+      - url: https://www.comune.refrancore.at.it/portals/2040/SiscomArchivio/8/RefrancoreDCC4del04_03_2021BilPrev21_23Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.refrancore.at.it/portals/2040/SiscomArchivio/8/RefrancoreDCC4del04_03_2021BilPrev21_23NotaIntegfrativa.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

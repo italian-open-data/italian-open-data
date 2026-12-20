@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montegrosso d'Asti"
+landing_page: https://comune.montegrossodasti.at.it/Menu?IDDettaglio=199647
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/Tassi%20di%20assenza%202025.pdf
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/Tassi%20di%20assenza%202024.pdf
+        declared_format: PDF
+  - period: "2023-Q4"
+    distributions:
+      - url: https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/DICEMBRE_2023.pdf
+        declared_format: PDF
+      - url: https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/NOVEMBRE_2023.pdf
+        declared_format: PDF
+      - url: https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/OTTOBRE_2023.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

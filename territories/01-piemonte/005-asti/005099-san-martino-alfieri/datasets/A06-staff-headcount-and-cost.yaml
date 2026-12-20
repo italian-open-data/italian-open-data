@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Martino Alfieri"
+landing_page: https://www.comune.sanmartinoalfieri.at.it/Menu?IDDettaglio=138399
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/SC-2024-00012.pdf
+        declared_format: PDF
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/CONTO%20ANNUALE%202023.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/modello_2022_C_6526_1_RALN.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/modello_2021_C_6526_1_RALN%201.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

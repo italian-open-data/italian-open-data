@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Taggia"
+landing_page: https://www.comune.taggia.im.it/Menu?IDDettaglio=301159
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.taggia.im.it/portals/2166/SiscomArchivio/8/2025-003424-10%20Allegato%201%20-%20Scheda_A.pdf
+        declared_format: PDF
+      - url: https://www.comune.taggia.im.it/portals/2166/SiscomArchivio/8/2025-003424-11%20Allegato%202%20-%20Scheda_B.pdf
+        declared_format: PDF
+      - url: https://www.comune.taggia.im.it/portals/2166/SiscomArchivio/8/2025-003424-12%20Allegato%203%20-%20Scheda_C.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.taggia.im.it/portals/2166/SiscomArchivio/8/avvisoosservazioniprogrammaoperepubbliche.pdf
+        declared_format: PDF
+      - url: https://www.comune.taggia.im.it/portals/2166/SiscomArchivio/8/_2024-003200-10TRIENNALE2025_2027.PDF
+        declared_format: PDF
+      - url: https://www.comune.taggia.im.it/portals/2166/SiscomArchivio/8/2025-003417-1%20adozione%20pllpp.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.taggia.im.it/portals/2166/SiscomArchivio/8/_2024-000999-7programma.PDF
+        declared_format: PDF
+      - url: https://www.comune.taggia.im.it/portals/2166/SiscomArchivio/8/avvisodeliberaoperepubbliche_001.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.taggia.im.it/portals/2166/SiscomArchivio/8/2023-003401-9ProgrammaTriennaledelleOperePubbliche.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Avviso Osservazioni'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

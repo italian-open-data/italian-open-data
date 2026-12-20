@@ -3,14 +3,18 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mombaldone"
+landing_page: https://www.comune.mombaldone.at.it/Menu?IDDettaglio=262248
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.mombaldone.at.it/portals/2056/SiscomArchivio/8/Comunicazione%20Sindaco%20Finanziamento%2040000%20-%20Legge%20bilancio%202019.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. 1 more publications whose title gives no period, e.g. 'Decreto Ministero dellInterno del 10-01-2019 - Contributo Comuni inferiori 20000 abitanti'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

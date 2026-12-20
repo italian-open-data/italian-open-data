@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Capriglio"
+landing_page: https://www.comune.capriglio.at.it/Menu?IDDettaglio=244292
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_bozza_Capriglio.pdf
+        declared_format: PDF
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_bozza_Capriglio.docx
+        declared_format: DOCX
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Capriglio%20PRGC-2026-00013-A2%20PIAO26_28.pdf
+        declared_format: PDF
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028_Capriglio.pdf
+        declared_format: PDF
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_Capriglio.docx
+        declared_format: DOCX
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Capriglio%20Contoannuale25.pdf
+        declared_format: PDF
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Capriglio%20DGC%2041%20del%2015_11_24%20EccedenzaPersonale.PDF
+        declared_format: PDF
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Capriglio%20DGC%2012%20del%2028_03_25%20ApprPIAO25_27.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

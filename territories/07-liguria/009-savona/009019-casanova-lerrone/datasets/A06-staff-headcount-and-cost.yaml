@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casanova Lerrone"
+landing_page: https://www.comune.casanovalerrone.sv.it/Menu?IDDettaglio=250769
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.casanovalerrone.sv.it/portals/1984/SiscomArchivio/8/modello_2024_C_1739_1_RALNpdf.p7m
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.casanovalerrone.sv.it/portals/1984/SiscomArchivio/8/modello_2023_C_1739_1_RALNpdf.p7m
+        declared_format: null
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.casanovalerrone.sv.it/portals/1984/SiscomArchivio/8/modello_2022_C_1739_1_RALNpdf1.p7m
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

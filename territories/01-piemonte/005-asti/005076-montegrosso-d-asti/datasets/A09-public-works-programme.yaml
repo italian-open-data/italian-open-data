@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montegrosso d'Asti"
+landing_page: https://comune.montegrossodasti.at.it/Menu?IDDettaglio=199687
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/LP820001500502026001.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/LP820001500502024001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Treville"
+landing_page: https://www.comune.treville.al.it/Menu?IDDettaglio=294470
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.treville.al.it/portals/2177/SiscomArchivio/8/DUP_2027_2029_001.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.treville.al.it/portals/2177/SiscomArchivio/8/DUP_2026_2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.treville.al.it/portals/2177/SiscomArchivio/8/NOTA%20DI%20AGGIORNAMENTO%20AL%20DUP_2026_2028.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.treville.al.it/portals/2177/SiscomArchivio/8/ALLEGATIBILANCIO22-24.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

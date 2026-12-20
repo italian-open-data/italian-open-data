@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mallare"
+landing_page: https://www.comune.mallare.sv.it/Menu?IDDettaglio=314883
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.mallare.sv.it/portals/2234/SiscomArchivio/8/VERBALE%20N%2053%20Relazione_rendiconto_2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.mallare.sv.it/portals/2234/SiscomArchivio/8/DCC17del290425Approvazionerendiconto2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.mallare.sv.it/portals/2234/SiscomArchivio/8/Verbalen26ParereRevisorerendiconto2024.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.mallare.sv.it/portals/2234/SiscomArchivio/8/Allegato10_StatoPatrimoniale_Semplificato_003.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.mallare.sv.it/portals/2234/SiscomArchivio/8/ilovepdf_merged4.pdf
+        declared_format: PDF
+      - url: https://www.comune.mallare.sv.it/portals/2234/SiscomArchivio/8/Allegato10_StatoPatrimoniale_Semplificato_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.mallare.sv.it/portals/2234/SiscomArchivio/8/ParereRevisore_002.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'allegati al rendiconto'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

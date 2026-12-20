@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Tarantasca"
+landing_page: https://www.comune.tarantasca.cn.it/Menu?IDDettaglio=313260
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.tarantasca.cn.it/portals/2230/SiscomArchivio/8/T20_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.tarantasca.cn.it/portals/2230/SiscomArchivio/8/T19_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.tarantasca.cn.it/portals/2230/SiscomArchivio/8/T18_001.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.tarantasca.cn.it/portals/2230/SiscomArchivio/8/Conto%20annuale%202023.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.tarantasca.cn.it/portals/2230/SiscomArchivio/8/Conto%20annuale%202022_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

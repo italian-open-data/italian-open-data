@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Buscate"
+landing_page: https://www.comune.buscate.mi.it/Menu?IDDettaglio=269231
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.buscate.mi.it/portals/2097/SiscomArchivio/8/PIANO%20ATTUATIVO%20IN%20VARIANTE%20AL%20PIANO%20DELLE%20REGOLE%20E%20AL%20PIANO%20-%20Avviso%20Avvio%20del%20Procedimento.pdf
+        declared_format: PDF
+      - url: https://www.comune.buscate.mi.it/portals/2097/SiscomArchivio/8/AMBITO%20DI%20TRASFORMAZIONE%20AT01%20-%20Avviso%20Avvio%20del%20Procedimento.pdf
+        declared_format: PDF
+      - url: https://www.comune.buscate.mi.it/portals/2097/SiscomArchivio/8/PIANO%20ATTUATIVO%20IN%20VARIANTE%20AMBITO%20PP03%20-%20Avviso%20Avvio%20del%20Procedimento.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

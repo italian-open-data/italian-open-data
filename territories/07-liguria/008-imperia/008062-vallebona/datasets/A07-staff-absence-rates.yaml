@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vallebona"
+landing_page: https://www.comune.vallebona.im.it/Menu?IDDettaglio=227049
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.vallebona.im.it/portals/1858/SiscomArchivio/8/Tassi%20Assenza%20I%20Trim%202025.pdf
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.vallebona.im.it/portals/1858/SiscomArchivio/8/Tassi%20Assenza%20IV%20Trim%202024.pdf
+        declared_format: PDF
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.vallebona.im.it/portals/1858/SiscomArchivio/8/54440-1-Tassi_Assenza_III_Trimestre_2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'tassi assenze personale IV trimestre Vallebona'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

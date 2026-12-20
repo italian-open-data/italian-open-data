@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montechiaro D'Asti"
+landing_page: https://www.comune.montechiarodasti.at.it/Menu?IDDettaglio=136632
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montechiarodasti.at.it/portals/1466/SiscomArchivio/8/ALL%20DCC%20382024%20%20DUP%202025-2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montechiarodasti.at.it/portals/1466/SiscomArchivio/8/DGC%20N%2090%20SCHEMA%20BILANCIO%20DI%20PREVISIONE%202024-2026.PDF
+        declared_format: PDF
+      - url: https://www.comune.montechiarodasti.at.it/portals/1466/SiscomArchivio/8/ALLEGATO%20GC%2090%20SCHEMA%20BILANCIO%20DI%20PREVISIONE%202024-2026.PDF
+        declared_format: PDF
+      - url: https://www.comune.montechiarodasti.at.it/portals/1466/SiscomArchivio/8/ALL%20DCC%2038-2024%20%20PARERE%20DUP%202025-2027.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.montechiarodasti.at.it/portals/1466/SiscomArchivio/8/bilancio.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

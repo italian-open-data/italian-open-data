@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Penango"
+landing_page: https://www.comune.penango.at.it/Menu?IDDettaglio=337164
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2024%2015112021%20dups%2022_24%20bilancio%2022_24.pdf
+        declared_format: PDF
+      - url: https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2024%2015112021%20ALLEGATI%20BILANCIO%20E%20DUPS%2022%2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2024%2015112021%20PAREREBILPENANGO2224.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2006%2031032021%20Parere_Bilancio_Previsione_2021-2023penango%20copia.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2006%2007052020%20VERBALE%20REVISORE%20n.%203%20del%2023.04.2020%20-%20Parere%20Bilancio%20Previsione%202020%202022.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'CC 06 07052020 BILANCIO DI PREVISIONE 20 22 ALLEGATI'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

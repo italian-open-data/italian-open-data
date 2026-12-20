@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montiglio Monferrato"
+landing_page: https://www.comune.montigliomonferrato.at.it/Menu?IDDettaglio=232520
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.montigliomonferrato.at.it/portals/1894/SiscomArchivio/8/Montiglio%20DGC%2043%20del%2017_06_26%20OOPP27_29.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montigliomonferrato.at.it/portals/1894/SiscomArchivio/8/Montiglio%20DGC%2079%20del%2006_12_24%20PianoOOPP25_27.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montigliomonferrato.at.it/portals/1894/SiscomArchivio/8/Montiglio%20DGC%2064%20del%2010_12_23%20ProgOOPP24_26.pdf
+        declared_format: PDF
+      - url: https://www.comune.montigliomonferrato.at.it/portals/1894/SiscomArchivio/8/Montiglio%20DGC%2058%20del%2024_10_24%20VarProgrOOPP24_26Schede.pdf
+        declared_format: PDF
+      - url: https://www.comune.montigliomonferrato.at.it/portals/1894/SiscomArchivio/8/Montiglio%20DGC%2078%20del%2006_12_24%20VarProgrOOPPSchede.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 15 more publications whose title gives no period, e.g. 'Piccole manutenzioni straordinarie strade comunali frazioni - Progetto definitivo/esecutivo'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

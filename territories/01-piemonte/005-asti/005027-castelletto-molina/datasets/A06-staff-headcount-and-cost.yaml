@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castelletto Molina"
+landing_page: https://www.comune.castellettomolina.at.it/Menu?IDDettaglio=242149
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.castellettomolina.at.it/portals/1917/SiscomArchivio/8/2022-000191-1.pdf
+        declared_format: PDF
+      - url: https://www.comune.castellettomolina.at.it/portals/1917/SiscomArchivio/8/modello_2022_C_1914_1_RALN.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.castellettomolina.at.it/portals/1917/SiscomArchivio/8/modello_2021_C_1914_1_RALN%203.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.castellettomolina.at.it/portals/1917/SiscomArchivio/8/modello_2020_C_1914_1_RALN.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

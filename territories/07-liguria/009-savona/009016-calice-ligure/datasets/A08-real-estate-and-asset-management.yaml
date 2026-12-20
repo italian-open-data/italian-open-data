@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Calice Ligure"
+landing_page: https://www.comune.calice-ligure.sv.it/Menu?IDDettaglio=239580
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.calice-ligure.sv.it/portals/1946/SiscomArchivio/8/Beniimmobili-fabbricati_agg_2020.pdf
+        declared_format: PDF
+      - url: https://www.comune.calice-ligure.sv.it/portals/1946/SiscomArchivio/8/Beniimmobili-terreni_agg_2020.pdf
+        declared_format: PDF
+  - period: "2012"
+    distributions:
+      - url: https://www.comune.calice-ligure.sv.it/portals/1946/SiscomArchivio/8/CONTODELPATRIMONIO2012.pdf
+        declared_format: PDF
+  - period: "2011"
+    distributions:
+      - url: https://www.comune.calice-ligure.sv.it/portals/1946/SiscomArchivio/8/CONTODELPATRIMONIO2011.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'proprietà comunali TERRENI_file x pubblicazione'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

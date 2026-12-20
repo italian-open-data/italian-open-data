@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Camerano Casasco"
+landing_page: https://www.comune.camerano.at.it/Menu?IDDettaglio=235529
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.camerano.at.it/portals/1921/SiscomArchivio/8/Rendiconto%202024_001.zip
+        declared_format: ZIP
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.camerano.at.it/portals/1921/SiscomArchivio/8/Rendiconto%202023.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sinio"
+landing_page: https://www.comune.sinio.cn.it/Menu?IDDettaglio=231021
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_bozza_Sinio.docx
+        declared_format: DOCX
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_bozza_Sinio.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028.docx
+        declared_format: DOCX
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%2026%20del%2024_03_26%20ApprPIAO26_28.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027%20Sinio.pdf
+        declared_format: PDF
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027%20Sinio.docx
+        declared_format: DOCX
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%205%20del%2029_01_25%20ApprPIAO25_27.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 6 more publications whose title gives no period, e.g. 'Nuovi profili professionali - Approvazione'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

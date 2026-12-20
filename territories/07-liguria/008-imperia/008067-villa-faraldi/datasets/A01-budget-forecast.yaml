@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villa Faraldi"
+landing_page: https://www.comune.villa-faraldi.im.it/Menu?IDDettaglio=274361
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.villa-faraldi.im.it/portals/2121/SiscomArchivio/8/_2025-000012-2%20BilancioPrevisione118%20-%20Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.villa-faraldi.im.it/portals/2121/SiscomArchivio/8/_2025-000012-3%20BilancioPrevisione118%20-%20Spese.pdf
+        declared_format: PDF
+      - url: https://www.comune.villa-faraldi.im.it/portals/2121/SiscomArchivio/8/_2025-000012-4%20BilancioPrevisione118%20-%20QuadroGeneraleRiassuntivo.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.villa-faraldi.im.it/portals/2121/SiscomArchivio/8/bilancio%20di%20previsione%20finanziario%202024-%202026%20-%20spesa.pdf
+        declared_format: PDF
+      - url: https://www.comune.villa-faraldi.im.it/portals/2121/SiscomArchivio/8/bilancio%20di%20previsione%20finanziario%202024-%202026%20-%20quadro%20generale.pdf
+        declared_format: PDF
+      - url: https://www.comune.villa-faraldi.im.it/portals/2121/SiscomArchivio/8/Approvazione%20bilancio%20di%20previsione%20finanziario%202024-%202026.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.villa-faraldi.im.it/portals/2121/SiscomArchivio/8/bilancio%20previsione%202023-25.pdf
+        declared_format: PDF
+      - url: https://www.comune.villa-faraldi.im.it/portals/2121/SiscomArchivio/8/bilancio%20previsione%202023-25%20spese.pdf
+        declared_format: PDF
+      - url: https://www.comune.villa-faraldi.im.it/portals/2121/SiscomArchivio/8/bilancio%20previsione%202023-25%20quadro%20generale.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'bilancio di previsione entrate'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

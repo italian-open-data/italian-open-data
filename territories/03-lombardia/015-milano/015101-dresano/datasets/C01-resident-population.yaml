@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# C01 · Resident population (Popolazione residente)
+# Frequency: annual · priority: high
+# Typical source: ISTAT
+# Field reference: CONTRIBUTING.md
+expected: C01
+status: to_verify
+holder: null
+landing_page: null
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: null
+  verified_on: null
+  notes: null

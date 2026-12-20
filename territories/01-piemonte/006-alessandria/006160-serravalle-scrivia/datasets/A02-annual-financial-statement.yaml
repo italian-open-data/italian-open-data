@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Serravalle Scrivia"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsserravalles/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=110
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsserravalles/portale/trasparenza/getfile.aspx?ref=253
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsserravalles/portale/trasparenza/getfile.aspx?ref=254
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsserravalles/portale/trasparenza/getfile.aspx?ref=1240
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsserravalles/portale/trasparenza/getfile.aspx?ref=1241
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsserravalles/portale/trasparenza/getfile.aspx?ref=1242
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsserravalles/portale/trasparenza/getfile.aspx?ref=1212
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsserravalles/portale/trasparenza/getfile.aspx?ref=1213
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsserravalles/portale/trasparenza/getfile.aspx?ref=1214
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

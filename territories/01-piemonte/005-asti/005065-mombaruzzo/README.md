@@ -6,9 +6,9 @@ ISTAT 005065 · Province of Asti · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 9.8 | 10 % | 33.3 % | 1 / 56 |
 
-Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 01:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,116 @@ Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DGC%2059%20del%2002_12_23%20Appr%20BilPrev24_26.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DCC%2042%20del%2029_12_23%20ApprBilPrev24_26.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20BilPrev24_26%20Entrate.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DGC%2072%20del%2016_11_24%20ApprBilPrev25_27.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DGC%2072%20del%2016_11_24%20BilPrev25_27Entrate.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DGC%2072%20del%2016_11_24%20BilPrev25_27Spese.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DGC%2060%20del%2015_11_25%20ApprBilPrev26_28.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DCC%2025%20del%2016_12_25%20ApprBilPrev26_28.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DGC%2060%20del%2015_11_25%20BilPrev26_28Entrate.PDF> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DGC%2026%20del%2013_04_24%20ApprRendiconto23.PDF> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DGC%2026%20del%2013_04_24%20Rendiconto23Entrate.PDF> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DGC%2026%20del%2013_04_24%20Rendiconto23Spese.PDF> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DCC%206%20del%2030_04_25%20ApprRendiconto24.PDF> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DCC%206%20del%2030_04_25%20Rendiconto24Entrate.PDF> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DCC%206%20del%2030_04_25%20Rendiconto24Spese.PDF> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DCC%204%20del%2030_04_26%20Rendiconto25Entrate.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DCC%204%20del%2030_04_26%20Rendiconto25Spese.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DCC%204%20del%2030_04_26%20ApprRendiconto25.PDF> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Pagamenti2023-Comune%20di%20Mombaruzzo_001.csv> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Pagamenti2024-Comune%20di%20Mombaruzzo.CSV> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Mombaruzzo%20al%204102025.CSV> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/conto%20annuale%202023%20C4389.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/delibera%20piao%2023_25%20Mombaruzzo.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/PIAO%2023_25%20Mombaruzzo.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/PIAO%202024-2026.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DGC%2067%20del%2019_10_24%20ApprVarPIAO24_26.PDF> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DGC%2067%20del%2019_10_24%20VarPIAO24_26.PDF> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/delibera%20approvazione%20piao%202025-2027.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/piao%202025-2027.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027%20Mombaruzzo.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/4%20trim%202023.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/1%20semestre%202024.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/2%20semestre.xlsx> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/gennaio%20febbraio%202025.xlsx> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/da%20marzo%20a%20maggio.xlsx> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DGC%2041%20del%2021_07_23%20DUPS24_26OperePubbliche.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Delibera%20approvazione%20decreto%20Mangiaplastica_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Determina%20affidamento%20ditta%20Eurven_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/DUP_2025_2027%20nota%20aggiornamento%202.doc> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/APPROVAZIONE%20RIPARTO%20DEFINITIVO.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/delibera%20APPROVAZIONE%20COMUNE%20CAPOFILA.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/DUP_2026_2028_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/MODIFICHE%20FORMALI%20PRGC.PDF> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/PRGC%20MOMBARUZZO.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/PRGC%20MOMBARUZZO%20SCHEDE%20TECNICHE%20DINTERVENTO.pdf> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DGC%2035%20del%2001_06_23%20CartaQualit.pdf> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Approvazione%20PEF%202021.pdf> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Piano%20finanziario%20TARI%202021.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/delibera%20piao%2023_25%20Mombaruzzo.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/PIAO%2023_25%20Mombaruzzo.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/PIAO%202024-2026.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DGC%2067%20del%2019_10_24%20ApprVarPIAO24_26.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/Mombaruzzo%20DGC%2067%20del%2019_10_24%20VarPIAO24_26.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/delibera%20approvazione%20piao%202025-2027.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/piao%202025-2027.pdf> | blocked_by_robots | 2026-12-20 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2025 | 2025 | HTML | 1 / 1 | 75 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 5 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 7 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 7 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +147,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A04, A08, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

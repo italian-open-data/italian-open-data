@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Olmo Gentile"
+landing_page: https://www.comune.olmogentile.at.it/Menu?IDDettaglio=173149
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.olmogentile.at.it/portals/1653/SiscomArchivio/8/Tempestivita%20Pagamenti%202026_001.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.olmogentile.at.it/portals/1653/SiscomArchivio/8/Tempestivita%20Pagamenti%202025.pdf
+        declared_format: PDF
+      - url: https://www.comune.olmogentile.at.it/portals/1653/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Olmo%20Gentile.CSV
+        declared_format: CSV
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.olmogentile.at.it/portals/1653/SiscomArchivio/8/Tempestivita%20Pagamenti%202024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

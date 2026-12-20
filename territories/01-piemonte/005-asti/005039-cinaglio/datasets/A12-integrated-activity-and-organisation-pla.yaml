@@ -3,14 +3,20 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cinaglio"
+landing_page: https://www.comune.cinaglio.at.it/Menu?IDDettaglio=255019
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.cinaglio.at.it/portals/2012/SiscomArchivio/8/PIAO_2022_conallegati_003.pdf
+        declared_format: PDF
+      - url: https://www.comune.cinaglio.at.it/portals/2012/SiscomArchivio/8/PIAO_2022_conallegati_002.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

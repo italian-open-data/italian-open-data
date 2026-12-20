@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Lonate Ceppino"
+landing_page: https://comune.lonateceppino.va.it/Menu?IDDettaglio=242904
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://comune.lonateceppino.va.it/portals/1957/SiscomArchivio/8/Piano%20Governo%20Territorio%20PGT%20-%200%20-%20Approvazione%20su%20BURL.pdf
+        declared_format: PDF
+      - url: https://comune.lonateceppino.va.it/portals/1957/SiscomArchivio/8/01-documento-di-scooping.pdf
+        declared_format: PDF
+      - url: https://comune.lonateceppino.va.it/portals/1957/SiscomArchivio/8/02-rapporto-ambientale.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

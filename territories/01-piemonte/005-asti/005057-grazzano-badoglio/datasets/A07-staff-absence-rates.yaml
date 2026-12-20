@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Grazzano Badoglio"
+landing_page: https://www.comune.grazzanobadoglio.at.it/Menu?IDDettaglio=277383
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2016-Q4"
+    distributions:
+      - url: https://www.comune.grazzanobadoglio.at.it/portals/2036/SiscomArchivio/8/complessivo_2016.pdf
+        declared_format: PDF
+  - period: "2015-Q4"
+    distributions:
+      - url: https://www.comune.grazzanobadoglio.at.it/portals/2036/SiscomArchivio/8/complessivo_2015.pdf
+        declared_format: PDF
+  - period: "2014-Q4"
+    distributions:
+      - url: https://www.comune.grazzanobadoglio.at.it/portals/2036/SiscomArchivio/8/complessivo_2014.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

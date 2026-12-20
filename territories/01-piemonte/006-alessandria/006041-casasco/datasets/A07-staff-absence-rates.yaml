@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casasco"
+landing_page: https://www.comune.casasco.al.it/Menu?IDDettaglio=218013
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.casasco.al.it/portals/1815/SiscomArchivio/8/TASSI%20DI%20ASSENZA%20DEL%20PERSONALE%202024.pdf
+        declared_format: PDF
+  - period: "2015-Q4"
+    distributions:
+      - url: https://www.comune.casasco.al.it/portals/1815/SiscomArchivio/8/TASSIDIASSENZADELPERSONALE2015.doc
+        declared_format: DOC
+  - period: "2014-Q4"
+    distributions:
+      - url: https://www.comune.casasco.al.it/portals/1815/SiscomArchivio/8/TASSIDIASSENZADELPERSONALE2014.doc
+        declared_format: DOC
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 1 more publications whose title gives no period, e.g. 'Tabella tassi di assenza'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

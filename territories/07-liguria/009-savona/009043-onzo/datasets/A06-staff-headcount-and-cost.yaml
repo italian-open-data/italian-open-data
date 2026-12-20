@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Onzo"
+landing_page: https://www.comune.onzo.sv.it/Menu?IDDettaglio=276447
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.onzo.sv.it/portals/2127/SiscomArchivio/8/piano%20triennale%20fabbisogno%20persoanle%201.pdf
+        declared_format: PDF
+      - url: https://www.comune.onzo.sv.it/portals/2127/SiscomArchivio/8/piano%20triennale%20fabbisogno%20personale.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.onzo.sv.it/portals/2127/SiscomArchivio/8/ANNO%202022_001.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.onzo.sv.it/portals/2127/SiscomArchivio/8/ANNO%202021_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

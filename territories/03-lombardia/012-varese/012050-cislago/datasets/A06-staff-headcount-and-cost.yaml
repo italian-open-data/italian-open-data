@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Cislago"
+landing_page: https://amministrazionetrasparente.comune.cislago.va.it/Menu?IDDettaglio=321213
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/CONTO%20ANNUALE%20CERTIFICATO%202026%20dati%20rilevati%20anno%202025.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/PIAO%202026-2028_001.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/GC-2026-00023%201_001.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/CONTO%20ANNUALE%20CERTIFICATO%202025%20dati%20rilevati%20anno%202024.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/SCHEMAPIAO2025-2027.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/ALLEGATO2PIAOSEZIONEANTICORRUZIONE.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/PIAO2024-2026.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/gc-2024-00053_completa.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/gc-2024-00009_COMPLETA_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 9 more publications whose title gives no period, e.g. 'Organigramma comune cislago AL 01092026'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

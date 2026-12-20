@@ -3,14 +3,20 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Trisobbio"
+landing_page: https://www.comune.trisobbio.al.it/Menu?IDDettaglio=249144
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.trisobbio.al.it/portals/1979/SiscomArchivio/8/PIAO%202024-2026_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.trisobbio.al.it/portals/1979/SiscomArchivio/8/Delibera%20GC%20approvazione%20PIAO%202024-2026_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

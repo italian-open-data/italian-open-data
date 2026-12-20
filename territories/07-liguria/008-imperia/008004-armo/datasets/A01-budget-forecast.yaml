@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Armo"
+landing_page: https://www.comune.armo.im.it/Menu?IDDettaglio=221657
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/1_ALLEGATI_BILANCIO_2026_2028.zip
+        declared_format: ZIP
+      - url: https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/Nota_integrativa_bilancio_armonizzato_2026_2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/Verbale_n_27_Parere_Bilancio_Previsione_2026-2028-signed-signed.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/Bilancio_2025_2027.zip
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/ENTRATE.pdf
+        declared_format: PDF
+      - url: https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/SPESA.pdf
+        declared_format: PDF
+      - url: https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/QUADRO%20GENERALE%20RIASSUNTIVO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 13 subsections read. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castel Boglione"
+landing_page: https://www.comune.castelboglione.at.it/Menu?IDDettaglio=274978
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.castelboglione.at.it/portals/2112/SiscomArchivio/8/_ITP_Castel_Boglione.pdf
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.castelboglione.at.it/portals/2112/SiscomArchivio/8/_Castel_Boglione_-_ITP_II_trimestre.pdf
+        declared_format: PDF
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.castelboglione.at.it/portals/2112/SiscomArchivio/8/_DOC060525-001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

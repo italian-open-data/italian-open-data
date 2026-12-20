@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montabone"
+landing_page: https://www.comune.montabone.at.it/Menu?IDDettaglio=246620
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.montabone.at.it/portals/1915/SiscomArchivio/8/Montabone%20DCC%206%20del%2007_05_24%20Var2PRGC.pdf
+        declared_format: PDF
+      - url: https://www.comune.montabone.at.it/portals/1915/SiscomArchivio/8/MontaboneDGC35del25_10_22Var2PropTecnProgDef.PDF
+        declared_format: PDF
+      - url: https://www.comune.montabone.at.it/portals/1915/SiscomArchivio/8/MontaboneDCC24VarianteStrutturale2PRGCProgPrel.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

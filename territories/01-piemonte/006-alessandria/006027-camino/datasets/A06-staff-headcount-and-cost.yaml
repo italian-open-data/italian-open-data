@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Camino"
+landing_page: https://www.comune.camino.al.it/Menu?IDDettaglio=222569
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/PIAO%202026%20-%202028_001.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/PIAO%202025-2027_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/modello_2025_C_1369_1_RALN%202.pdf
+        declared_format: PDF
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/relazione%202025%20certificata.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/modello_2024_C_1369_1_RALN%202.pdf
+        declared_format: PDF
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/Relazione%20annuale%202024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Gorla Maggiore"
+landing_page: https://www.comune.gorlamaggiore.va.it/Menu?IDDettaglio=314021
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.gorlamaggiore.va.it/portals/2232/SiscomArchivio/8/NormeTecnichediAttuazione.pdf
+        declared_format: PDF
+      - url: https://www.comune.gorlamaggiore.va.it/portals/2232/SiscomArchivio/8/Viabilit%C3%A0.pdf
+        declared_format: PDF
+      - url: https://www.comune.gorlamaggiore.va.it/portals/2232/SiscomArchivio/8/CentroSoricoModalitaIntervento.jpg
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

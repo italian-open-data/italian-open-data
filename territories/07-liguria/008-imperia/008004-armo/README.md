@@ -6,9 +6,9 @@ ISTAT 008004 · Province of Imperia · Liguria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 6.8 | 9.1 % | 36.7 % | 1 / 30 |
 
-Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 01:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,23 +16,93 @@ Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 58.7, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2025 edition (due since 2026-03).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Publish "Environmental information" as CSV.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Publish "Staff absence rates" as CSV.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/ENTRATE.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/SPESA.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/QUADRO%20GENERALE%20RIASSUNTIVO.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/Bilancio_2025_2027.zip> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/1_ALLEGATI_BILANCIO_2026_2028.zip> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/Nota_integrativa_bilancio_armonizzato_2026_2028.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/Verbale_n_27_Parere_Bilancio_Previsione_2026-2028-signed-signed.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/Quadro_Generale_Riassuntivo.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/Allegato10_RisultatoAmministrazione_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/Allegato10_VerificaEquilibri_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/Allegati_Rendiconto_2024.zip> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/Nota%20integrativa%20al%20rendiconto%202024.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/RelazioneRendiconto118.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/ALLEGATI_RENDICONTO_2025.zip> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/Nota%20integrativa%20al%20rendiconto%202025.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/RelazioneRendiconto118_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/Pagamenti2023-Comune%20di%20Armo.CSV> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/Pagamenti2024-Comune%20di%20Armo.CSV> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Armo.CSV> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/TEMPI_PAGAMENTI_IV_TRIM_2025_E_ANNUALE.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/TEMPI_PAGAMENTI_I_TRIM_2026.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/TEMPI_PAGAMENTI_II_TRIM_2026.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/GC_37_FABBISOGNO%20PERSONALE_2022_2024.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/GC-2022-00052.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/GC_N_%2037_del_10-11-2025_Copia.PDF> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/GC_06_Alienazione_immobili.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/GC-2022-00004.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/CC_07_Contributo_stato_2019_messa_in_sicurezza_comunicaz_sindaco.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.armo.im.it/portals/1831/SiscomArchivio/8/DELIBERA_APPROVAZIONE_PRG_CC_10_1998.pdf> | blocked_by_robots | 2026-12-20 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 7 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2024 | 2025 | HTML | 1 / 1 | 58.7 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 2 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 1 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 1 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
@@ -55,5 +125,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

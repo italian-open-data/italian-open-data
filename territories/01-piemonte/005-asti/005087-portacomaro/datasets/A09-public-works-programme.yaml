@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Portacomaro"
+landing_page: https://www.comune.portacomaro.at.it/Menu?IDDettaglio=232350
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/Portacomaro%20DGC%2060%20del%2017_11_25%20ApprProgOOPP26_28.PDF
+        declared_format: PDF
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/Portacomaro%20DGC%2060%20del%2017_11_25%20ProgOOPP26_28AllA.xls
+        declared_format: XLS
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/Portacomaro%20DGC%2060%20del%2017_11_25%20ProgOOPP26_28AllB.xls
+        declared_format: XLS
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/Portacomaro%20DGC%2014%20del%2012_03_24%20MessaSicStrade.pdf
+        declared_format: PDF
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/Portacomaro%20DGC%2014%20del%2012_03_24%20MessaSicStradeComputoMetrico.pdf
+        declared_format: PDF
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/Portacomaro%20DGC%2014%20del%2012_03_24%20MessaSicStradeCronoprogramma.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/PortacomaroDGC40del26_07_22Progr23_25LavoriPubblici.pdf
+        declared_format: PDF
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/PortacomaroDCC15del01_08_23PianoOpPubbl23_25Agg.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 8 more publications whose title gives no period, e.g. 'Manutenzione straordinaria strada comunale Paniale - Approvazione progetto -'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

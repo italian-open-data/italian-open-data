@@ -6,9 +6,9 @@ ISTAT 008060 · Province of Imperia · Liguria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 36.7 % | 0 / 40 |
 
-Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 01:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,23 +16,101 @@ Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 0, high priority
+- Publish "Grants, subsidies and economic benefits" as CSV.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/CC-2023-00008_approvazionebilancio2023_2025.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/_2024-000381-3%20BilancioPrevisione%202025-2027.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/_2024-000381-26%20DL118_Nota_Integrativa.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/DL118_NOTA_INTEGRATIVA_completa.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/CC-2022-00012-DeliberaCC12_2022Approvazionerendiconto2021eallegati.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/_2025-000099-1%20rendiconto%202024.PDF> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Terzorio%204%201.CSV> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/Pagamenti2026-Comune%20di%20Terzorio_1%20TRIM.CSV> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/Pagamenti2026-Comune%20di%20Terzorio.CSV> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/EXPORT_TEMPI_PONDERATI_2026_I_Trim_C_L146.xlsx> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/ELENCO_IMPORTI_UO_C_L146_2026_I_Trim.xlsx> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/EXPORT_TEMPI_PONDERATI_2026_II_Trim_C_L146.xlsx> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/EXPORT_DEBITO_SCADUTO_NON_PAGATO_2026_II_Trim_C_L146.xlsx> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/366-7-EXPORT_TEMPI_PONDERATI_2026_III_Trim_C_L146.xlsx> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/366-6-EXPORT_DEBITO_SCADUTO_NON_PAGATO_2026_III_Trim_C_L146_1.xlsx> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/366-5-ELENCO_IMPORTI_UO_C_L146_2026_III_Trim.xlsx> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/Conto%20annuale%202022.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/Stralciodup2022-2024-Programmazionepersonale.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/DUP2023-2025.PDF> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/2023_C_7422_1_RALN_T15.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/modello_2023_C_7422_1_RALN.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/2024_C_7422_1_RALN_T15.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/modello_2024_C_7422_1_RALN%202.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/TrasparenzaPresenzeAssenze%202%20trim%202024.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/TrasparenzaPresenzeAssenze%203%20trim%202024.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/TrasparenzaPresenzeAssenze%204%20trim%202024.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/DUP2023-2025.PDF> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/patrimonio%20immobiliare.xlsx> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/CC-2023-00021_acqisto%20aree%20F4_mapp_623.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/DUP2024-2026%201.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/2025-000172-1%20Acquisizione%20aree.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/DUP2023-2025.PDF> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/DUP2024-2026%201.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/_2024-000380-2%20Documento%20Unico%20di%20Programmazione.PDF> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/CC-2020-00018.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/DOCUMENTAZIONEFOTOGRAFICA.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/QTELUGLIO2020ALLDEL.pdf> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/_2026-000222-1%20pef.PDF> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/CC_N_%207_del_22-04-2025_Originale.PDF> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/CC-2024-00006-A2.xlsx> | blocked_by_robots | 2026-12-20 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 2 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 7 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 7 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 5 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 3 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
@@ -55,5 +133,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

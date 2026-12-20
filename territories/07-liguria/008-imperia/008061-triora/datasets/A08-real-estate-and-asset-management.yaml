@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Triora"
+landing_page: https://www.comune.triora.im.it/Menu?IDDettaglio=229766
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.triora.im.it/portals/1880/SiscomArchivio/8/2026-000195-1%20piano%20alienazioni%20variazione.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.triora.im.it/portals/1880/SiscomArchivio/8/_2025-000334-1acquisizione%20patrimonio%20indisponibile%20ex%20albergo%20redentore.PDF
+        declared_format: PDF
+      - url: https://www.comune.triora.im.it/portals/1880/SiscomArchivio/8/2025-000617-1%20Piano%20alienazioni%202026-2028.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.triora.im.it/portals/1880/SiscomArchivio/8/GC-2023-00068.PDF
+        declared_format: PDF
+      - url: https://www.comune.triora.im.it/portals/1880/SiscomArchivio/8/piano%20triennale%202024-2026%20del%20piano%20di%20valorizzazione%20immobili.pdf
+        declared_format: PDF
+      - url: https://www.comune.triora.im.it/portals/1880/SiscomArchivio/8/2024-000258-2.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

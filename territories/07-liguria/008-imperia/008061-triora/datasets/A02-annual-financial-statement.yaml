@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Triora"
+landing_page: https://www.comune.triora.im.it/Menu?IDDettaglio=229799
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.triora.im.it/portals/1880/SiscomArchivio/8/_2025-000300-1%20Rendiconto%20esercizio%20anno%202024.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.triora.im.it/portals/1880/SiscomArchivio/8/Rendiconto%202023%20approvazione.PDF
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.triora.im.it/portals/1880/SiscomArchivio/8/2023-000437-1.pdf
+        declared_format: PDF
+      - url: https://www.comune.triora.im.it/portals/1880/SiscomArchivio/8/RendicontoSiopeSpesaEsercizio2022.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Prospetto dimostrativo rendiconto 23'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

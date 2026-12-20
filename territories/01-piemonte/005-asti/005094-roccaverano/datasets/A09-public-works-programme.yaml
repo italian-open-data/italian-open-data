@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Roccaverano"
+landing_page: https://www.comune.roccaverano.at.it/Menu?IDDettaglio=171909
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.roccaverano.at.it/portals/1644/SiscomArchivio/8/Roccaverano%20DGC%2070%20del%2010_11_25%20NotaAggDUPS26_28ProgOOPP.pdf
+        declared_format: PDF
+      - url: https://www.comune.roccaverano.at.it/portals/1644/SiscomArchivio/8/Roccaverano%20DGC%2051%20del%2008_09_25%20PianoOOPP26_28Agg.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.roccaverano.at.it/portals/1644/SiscomArchivio/8/Roccaverano%20DCC%206%20del%2018_04_24%20Contributo50000.PDF
+        declared_format: PDF
+      - url: https://www.comune.roccaverano.at.it/portals/1644/SiscomArchivio/8/Roccaverano%20DCC%205%20del%2018_04_24%20Contributo5858987.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.roccaverano.at.it/portals/1644/SiscomArchivio/8/Roccaverano%20DGC%2010%20del%2006_03_23%20MassaSicurezzaStrade23.PDF
+        declared_format: PDF
+      - url: https://www.comune.roccaverano.at.it/portals/1644/SiscomArchivio/8/Roccaverano%20DGC%2011%20del%2006_03_23%20MassaSicurezzaStrade23.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 26 more publications whose title gives no period, e.g. 'Lavori consolidamento Strada comunale Diotti - Progetto esecutivo'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

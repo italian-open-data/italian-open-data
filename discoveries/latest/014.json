@@ -1,0 +1,1543 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-19T22:58:22+00:00",
+  "sections_version": "0.1",
+  "municipalities": [
+    {
+      "istat_code": "014009",
+      "name": "Bormio",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://bormio.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-20T00:55:01+00:00",
+      "problem": "transparency root: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "014037",
+      "name": "Livigno",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-20T00:55:05+00:00",
+      "problem": "transparency root: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "014045",
+      "name": "Morbegno",
+      "platform": "apkappa-hypersic",
+      "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
+      "discovered_at": "2026-12-20T00:55:21+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=103"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Grafici Bilancio di Previsione 2026 - 2028",
+                  "published_on": "2026-01-22",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3391",
+                      "name": "2026 Entrate correnti tipologia"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3392",
+                      "name": "2026 Entrate correnti tipologia"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3393",
+                      "name": "2026 Spese capitale macroaggregato"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3394",
+                      "name": "2026 Spese capitale missioni"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3395",
+                      "name": "2026 Spese correnti macroaggregato"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3396",
+                      "name": "2026 Spese correnti missioni"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di Previsione 2026 - 2028",
+                  "published_on": "2026-01-22",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3384",
+                      "name": "Bilancio previsione 2026 2028"
+                    }
+                  ]
+                },
+                {
+                  "title": "Nota Integrativa Bilancio di Previsione 2026-2028",
+                  "published_on": "2026-01-22",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3383",
+                      "name": "Nota integrativa bilancio 2026 2028"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio previsione entrate 2026-2028 - DPCM del 22 settembre 2014 \u00B7 Bilancio di Previsione 2026 - 2028",
+                  "published_on": "2026-01-22",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3382",
+                      "name": "Allegato 1 Bilancio Previsione 2026-2028 entrate"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio previsione spese 2026-2028 - DPCM del 22 settembre 2014 \u00B7 Bilancio di Previsione 2026 - 2028",
+                  "published_on": "2026-01-22",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3381",
+                      "name": "Allegato 1 Bilancio Previsione 2026-2028 spese"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 2,
+              "items": [
+                {
+                  "title": "Grafici Bilancio di Previsione 2025 - 2027",
+                  "published_on": "2026-01-22",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3187",
+                      "name": "Spese correnti per Macroaggregato 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3188",
+                      "name": "Spese correnti per Missione 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3189",
+                      "name": "Spese in conto capitale per Macroaggregato 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3190",
+                      "name": "Spese in conto capitale per Missione 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3191",
+                      "name": "Entrate correnti per tipologia 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3192",
+                      "name": "Entrate in conto capitale per tipologia 2025"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di Previsione 2025 - 2027",
+                  "published_on": "2025-01-29",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3032",
+                      "name": "2_Bilancio_previsione_2025_2027"
+                    }
+                  ]
+                },
+                {
+                  "title": "Nota Integrativa Bilancio di Previsione 2025-2027",
+                  "published_on": "2025-01-29",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3033",
+                      "name": "4_Nota_integrativa_bilancio_2025_2027"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio previsione entrate 2025-2027 - DPCM del 22 settembre 2014 \u00B7 Bilancio di Previsione 2025 - 2027",
+                  "published_on": "2025-01-29",
+                  "documents": []
+                },
+                {
+                  "title": "Bilancio previsione spese 2025-2027 - DPCM del 22 settembre 2014 \u00B7 Bilancio di Previsione 2025 - 2027",
+                  "published_on": "2025-01-29",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 5,
+              "items": [
+                {
+                  "title": "Grafici Bilancio di Previsione 2024-2026",
+                  "published_on": "2026-01-22",
+                  "documents": []
+                },
+                {
+                  "title": "Bilancio di Previsione 2024-2026",
+                  "published_on": "2024-01-16",
+                  "documents": []
+                },
+                {
+                  "title": "Nota Integrativa Bilancio di Previsione 2024-2026",
+                  "published_on": "2024-01-16",
+                  "documents": []
+                },
+                {
+                  "title": "Bilancio previsione entrate 2024-2026 - DPCM del 22 settembre 2014 \u00B7 Bilancio di Previsione 2024 - 2026",
+                  "published_on": "2024-01-16",
+                  "documents": []
+                },
+                {
+                  "title": "Bilancio previsione spese 2024-2026 - DPCM del 22 settembre 2014 \u00B7 Bilancio di Previsione 2024 - 2026",
+                  "published_on": "2024-01-16",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=103"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 7,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Grafici Conto del Bilancio 2025 \u00B7 Rendiconto della gestione 2025",
+                  "published_on": "2026-06-05",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3457",
+                      "name": "Entrate correnti per tipologia 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3458",
+                      "name": "Entrate conto capitale per tipologia 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3459",
+                      "name": "Spese conto capitale per missione 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3460",
+                      "name": "Spese conto capitale per macroaggregato 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3461",
+                      "name": "Spese correnti per missione 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3462",
+                      "name": "Spese correnti per macroaggregato 2025"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto del bilancio 2025 \u00B7 Rendiconto della gestione 2025",
+                  "published_on": "2026-06-05",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3456",
+                      "name": "Conto del bilancio 2025"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto economico 2025 \u00B7 Rendiconto della gestione 2025",
+                  "published_on": "2026-06-05",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3455",
+                      "name": "Conto economico 2025"
+                    }
+                  ]
+                },
+                {
+                  "title": "Stato patrimoniale 2025 \u00B7 Rendiconto della gestione 2025",
+                  "published_on": "2026-06-05",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3454",
+                      "name": "Stato patrimoniale 2025"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione Giunta Comunale gestione 2025 \u00B7 Rendiconto della gestione 2025",
+                  "published_on": "2026-06-05",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3453",
+                      "name": "Relazione giunta gestione 2025"
+                    }
+                  ]
+                },
+                {
+                  "title": "Sintesi entrate rendioconto 2025 \u00B7 Rendiconto della gestione 2025",
+                  "published_on": "2026-06-05",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3452",
+                      "name": "Sintesi entrate rendiconto 2025"
+                    }
+                  ]
+                },
+                {
+                  "title": "Sintesi spese rendiconto 2025 \u00B7 Rendiconto della gestione 2025",
+                  "published_on": "2026-06-05",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3451",
+                      "name": "Sintesi spese rendiconto 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 7,
+              "files_not_loaded": 6,
+              "items": [
+                {
+                  "title": "Grafici Conto del Bilancio 2024 \u00B7 Rendiconto della gestione 2024",
+                  "published_on": "2026-01-22",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3195",
+                      "name": "Bilancio consuntivo 2024 - Spese correnti per macroaggregato"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3196",
+                      "name": "Bilancio consuntivo 2024 - Spese correnti per missione"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3197",
+                      "name": "Bilancio consuntivo 2024 - Spese capitale per missione"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3198",
+                      "name": "Bilancio consuntivo 2024 - Spese capitale per macroaggregato"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto del bilancio 2024 \u00B7 Rendiconto della gestione 2024",
+                  "published_on": "2025-05-29",
+                  "documents": []
+                },
+                {
+                  "title": "Conto economico 2024 \u00B7 Rendiconto della gestione 2024",
+                  "published_on": "2025-05-29",
+                  "documents": []
+                },
+                {
+                  "title": "Stato patrimoniale 2024 \u00B7 Rendiconto della gestione 2024",
+                  "published_on": "2025-05-29",
+                  "documents": []
+                },
+                {
+                  "title": "Relazione Giunta Comunale gestione 2024 \u00B7 Rendiconto della gestione 2024",
+                  "published_on": "2025-05-29",
+                  "documents": []
+                },
+                {
+                  "title": "Sintesi entrate rendioconto 2024 \u00B7 Rendiconto della gestione 2024",
+                  "published_on": "2025-05-29",
+                  "documents": []
+                },
+                {
+                  "title": "Sintesi spese rendiconto 2024 \u00B7 Rendiconto della gestione 2024",
+                  "published_on": "2025-05-29",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 6,
+              "files_not_loaded": 6,
+              "items": [
+                {
+                  "title": "Conto del Bilancio 2023 \u00B7 Rendiconto della gestione 2023",
+                  "published_on": "2024-05-24",
+                  "documents": []
+                },
+                {
+                  "title": "Conto Economico 2023 \u00B7 Rendiconto della gestione 2023",
+                  "published_on": "2024-05-24",
+                  "documents": []
+                },
+                {
+                  "title": "Stato Patrimoniale 2023 \u00B7 Rendiconto della gestione 2023",
+                  "published_on": "2024-05-24",
+                  "documents": []
+                },
+                {
+                  "title": "Relazione Giunta comunale sulla gestione 2023 \u00B7 Rendiconto della gestione 2023",
+                  "published_on": "2024-05-24",
+                  "documents": []
+                },
+                {
+                  "title": "Sintesi entrate rendiconto 2023 \u00B7 Rendiconto della gestione 2023",
+                  "published_on": "2024-05-24",
+                  "documents": []
+                },
+                {
+                  "title": "Sintesi spese rendiconto 2023 \u00B7 Rendiconto della gestione 2023",
+                  "published_on": "2024-05-24",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=120"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati_sui_pagamenti_3_trim_2026",
+                  "published_on": "2026-10-23",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3591",
+                      "name": "3 trim 2026 Dati sui pagamenti"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati_sui_pagamenti_2_trim_2026",
+                  "published_on": "2026-07-07",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3549",
+                      "name": "2 trim 2026 Dati sui pagamenti"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati_sui_pagamenti_1_trim_2026",
+                  "published_on": "2026-04-13",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3431",
+                      "name": "1 trim 2026 Dati sui pagamenti"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=123"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore tempestivit\u00E0 pagamenti \u00B7 2026",
+                  "published_on": "2026-07-07",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3590",
+                      "name": "3 trim 2026 Indicatore tempestivita pagamenti"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3551",
+                      "name": "2 trim 2026 Indicatore tempestivita pagamenti"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3550",
+                      "name": "1 trim 2026 Indicatore tempestivita pagamenti"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore tempestivit\u00E0 pagamenti \u00B7 2025",
+                  "published_on": "2025-05-28",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3346",
+                      "name": "Anno 2025 Indicatore tempestivita pagamenti"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3345",
+                      "name": "4 trim 2025 Indicatore tempestivita pagamenti"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3276",
+                      "name": "3 trim 2025 Indicatore tempestivita pagamenti"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3210",
+                      "name": "2 trim 2025 Indicatore tempestivita pagamenti"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3149",
+                      "name": "1 trim 2025 Indicatore tempestivita pagamenti"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "4_trim_2024_Indicatore_tempestivita_pagamenti.pdf",
+                  "published_on": "2025-01-30",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3045",
+                      "name": "4_trim_2024_Indicatore_tempestivita_pagamenti"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=100"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 15,
+              "files_not_loaded": 8,
+              "items": []
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 31,
+              "files_not_loaded": 31,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 8,
+          "withheld_formats": [
+            "2026",
+            "?"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026/2028 \u00B7 Costo personale a tempo indeterminato",
+                  "published_on": "2026-01-29",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3576",
+                      "name": "Delibera approvazione PIAO 2026_2028"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3577",
+                      "name": "PIAO 2026_2028"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3578",
+                      "name": "Delibera approvazione aggiornamento PIAO 2026/2028"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3579",
+                      "name": "Aggiornamento PIAO 2026-2028"
+                    }
+                  ]
+                },
+                {
+                  "title": "Costo personale a tempo indeterminato \u00B7 2026",
+                  "published_on": "2026-11-30",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale 2025 \u00B7 Conto annuale del personale",
+                  "published_on": "2026-07-27",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3559",
+                      "name": "modello 2025 C 4720 1 RALN"
+                    }
+                  ]
+                },
+                {
+                  "title": "2025 \u00B7 Costo personale a tempo indeterminato",
+                  "published_on": "2025-02-03",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3178",
+                      "name": "Aggiornamento PIAO 2025_2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3179",
+                      "name": "PIAO 2025_2027_1\u00B0 aggiornamento"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale 2024 \u00B7 Conto annuale del personale",
+                  "published_on": "2025-07-21",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3564",
+                      "name": "modello 2024 C 4720 1 RALN consuntivato"
+                    }
+                  ]
+                },
+                {
+                  "title": "2024 \u00B7 Costo personale a tempo indeterminato",
+                  "published_on": "2024-02-05",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=2701",
+                      "name": "Delibera adozione PIAO 2024-2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=2700",
+                      "name": "Organizzazione e capitale umano_PIAO 2024_2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=2705",
+                      "name": "Delibera adozione PIAO 2024-2026 - modifica e integrazione allegati sottosez 2.2",
+                      "format": "2"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=2852",
+                      "name": "Delibera 1\u00B0 Aggiornamento sottosezione 3.3 _Piao 2024_2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=2853",
+                      "name": "1\u00B0 aggiornamento sottosezione 3.3 -Allegato"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=2854",
+                      "name": "Delibera 2\u00B0 Aggiornamento sottosezione 3.3 _Piao 2024_2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=2855",
+                      "name": "2\u00B0 aggiornamento sottosezione 3.3 -Allegato"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=2924",
+                      "name": "PIAO 2024-2026 III aggiornamento sottosezione 3 - Delibera"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=2925",
+                      "name": "Sotto sezione 3.3 del PIAO 2024_2026 III Aggiornamento"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=45"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza 2026",
+                  "published_on": "2026-04-01",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3424",
+                      "name": "01_Tassi di assenza trimestrali I trimestre 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3552",
+                      "name": "02_Tassi di assenza trimestrali II trimestre 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3584",
+                      "name": "03_Tassi di assenza trimestrali III trimestre 2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza 2025",
+                  "published_on": "2025-04-09",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3103",
+                      "name": "01_Tassi di assenza trimestrali I trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3268",
+                      "name": "02_Tassi di assenza trimestrali II trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3269",
+                      "name": "03_Tassi di assenza trimestrali III trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3350",
+                      "name": "04_Tassi di assenza trimestrali IV trimestre 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza 2024",
+                  "published_on": "2024-05-14",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=2742",
+                      "name": "01_Tassi di assenza trimestrali I trimestre"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=2866",
+                      "name": "02_Tassi di assenza trimestrali II trimestre"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=2926",
+                      "name": "03_Tassi di assenza trimestrali III trimestre"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3029",
+                      "name": "04_Tassi di assenza trimestrali IV trimestre"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=106"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare 2026",
+                  "published_on": "2026-11-27",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3635",
+                      "name": "BENI IMMOBILI COMUNALI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3636",
+                      "name": "BENI IMMOBILI COMUNALI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3637",
+                      "name": "BENI IMMOBILI COMUNALI"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare 2025",
+                  "published_on": "2025-06-03",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3170",
+                      "name": "BENI IMMOBILI COMUNALI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3171",
+                      "name": "BENI IMMOBILI COMUNALI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3172",
+                      "name": "BENI IMMOBILI COMUNALI"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare 2024",
+                  "published_on": "2024-05-14",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=2744",
+                      "name": "BENI_IMMOBILI_COMUNALI.ods",
+                      "format": "ODS"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=2745",
+                      "name": "BENI_IMMOBILI_COMUNALI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=2746",
+                      "name": "BENI_IMMOBILI_COMUNALI.xlsx",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=164",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=129"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE OPERE E LAVORI 2026-2028",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3485",
+                      "name": "20251202 DGC-253 Adozione TriennaleLLPP 2026-2028"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3487",
+                      "name": "Primo aggiornamento"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3488",
+                      "name": "Secondo aggiornamento"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3489",
+                      "name": "Terzo aggiornamento"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Delibera GC 239-2025 (Approvazione) \u00B7 Programma Triennale degli acquisti di forniture e servizi 2026-2028",
+                  "published_on": "2026-06-08",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3477",
+                      "name": "Del GC 239 25-11-2025"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale 2025-2027 \u00B7 Programma triennale opere e lavori 2025-2027",
+                  "published_on": "2025-05-28",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3135",
+                      "name": "Approvazione programma"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3136",
+                      "name": "Primo aggiornamento"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3137",
+                      "name": "Secondo aggiornamento"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=3138",
+                      "name": "Terzo aggiornamento"
+                    }
+                  ]
+                },
+                {
+                  "title": "Adozione programma triennale LLPP 2025/2027 \u00B7 Fascicolo documentale",
+                  "published_on": "2024-11-21",
+                  "documents": []
+                },
+                {
+                  "title": "Adozione programma triennale LLPP 2025/2027 \u00B7 Fascicolo documentale",
+                  "published_on": "2024-11-21",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/getfile.aspx?ref=2958",
+                      "name": "20241112_DGC-189_Adozione_TriennaleLLPP_2025-2027_con_Allegato.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 2,
+              "items": [
+                {
+                  "title": "Delibera GC 209-2024 (Approvazione) \u00B7 Programma Triennale degli acquisti di forniture e servizi 2025-2027",
+                  "documents": []
+                },
+                {
+                  "title": "Programma triennale opere e lavori 2024-2026",
+                  "published_on": "2025-05-28",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Collegamento agli atti di programmazione \u00B7 Fascicolo documentale",
+            "DELIBERA DELLA GIUNTA COMUNALE N 33 DEL 04-03-2021 \u00B7 Fascicolo documentale",
+            "DELIBERA DELLA GIUNTA COMUNALE N 97 DEL 06-05-2021 \u00B7 Fascicolo documentale",
+            "DELIBERA DELLA GIUNTA COMUNALE N 142 DEL 15-07-2021 \u00B7 Fascicolo documentale",
+            "DELIBERA DELLA GIUNTA COMUNALE N 178 DEL 09-09-2021 \u00B7 Fascicolo documentale",
+            "DELIBERA DELLA GIUNTA COMUNALE N 236 DEL 25-11-2021 \u00B7 Fascicolo documentale",
+            "Deliberazione della giunta comunale N. 41 del 23-02-2023 \u00B7 Fascicolo documentale"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=131"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 31,
+              "files_not_loaded": 23,
+              "items": [
+                {
+                  "title": "ATTUALE PGT \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2025-08-25",
+                  "documents": []
+                },
+                {
+                  "title": "PIANI TERRITORIALI DI COORDINAMENTO PROVINCIALE (PTCP) \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2021-02-18",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO PAESAGGISTICO REGIONALE (PPR) \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2021-02-18",
+                  "documents": []
+                },
+                {
+                  "title": "PARCO LOCALE DI INTERESSE SOVRACOMUNALE DELLA BOSCA \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2021-02-18",
+                  "documents": []
+                },
+                {
+                  "title": "PROGRAMMA INTEGRATO DI INTERVENTO AREA EX MARTINELLI \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2021-02-18",
+                  "documents": []
+                },
+                {
+                  "title": "NUOVO DOCUMENTO DI POLIZIA IDRAULICA \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2021-02-19",
+                  "documents": []
+                },
+                {
+                  "title": "BONUS FACCIATE - ASSIMILAZIONE ZONE A E ZONE B \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2021-03-29",
+                  "documents": []
+                },
+                {
+                  "title": "AVVISO DI AVVIO DELLA PROCEDURA DI VARIANTE ALLE NORME TECNICHE DI ATTUAZIONE DEL PLIS DELLA BOSCA \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2021-03-29",
+                  "documents": []
+                },
+                {
+                  "title": "RETTIFICA COMPONENTE GEOLOGICA, IDROGEOLOGICA E SISMICA DEL PGT IN LOCALITA\u0027 SELVAPIANA \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2022-02-09",
+                  "documents": []
+                },
+                {
+                  "title": "AVVISO DI DEPOSITO ADOZIONE DELLA VARIANTE ALLE NORME TECNICHE DI ATTUAZIONE DEL PLIS DELLA BOSCA \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2022-03-01",
+                  "documents": []
+                },
+                {
+                  "title": "CATASTO DEI SOPRASSUOLI PERCORSI DAL FUOCO \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2022-04-13",
+                  "documents": []
+                },
+                {
+                  "title": "AVVISO DI DEPOSITO APPROVAZIONE DEFINITIVA DELLA VARIANTE ALLE NORME TECNICHE DEL PLIS DELLA BOSCA \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2022-04-14",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO STRALCIO PER L\u0027ASSETTO IDROGEOLOGICO DEL BACINO DEL FIUME PO (PAI-PO) E DELLE MAPPE DELLA PERICOLOSITA\u0027 E DEL RISCHIO DI ALLUVIONE DEL PGRA \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2023-01-12",
+                  "documents": []
+                },
+                {
+                  "title": "AVVISO DI DEPOSITO DEL RAPPORTO PRELIMINARE PER LA VERIFICA DI ASSOGGETTABILITA\u0027 A V.A.S. SULLA PROPOSTA DI VARIANTE PARZIALE AL PIANO DEI SERVIZI E AL PIANO DELLE REGOLE - 2023 \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2023-03-06",
+                  "documents": []
+                },
+                {
+                  "title": "DECRETO DI NON ASSOGGETTABILITA\u0027 A V.A.S. SULLA VARIANTE PARZIALE AL PIANO DELLE REGOLE E AL PIANO DEI SERVIZI - 2023 \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2023-04-21",
+                  "documents": []
+                },
+                {
+                  "title": "VARIANTE PARZIALE DEL PIANO DELLE REGOLE E DEL PIANO DEI SERVIZI 2023 \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2023-04-24",
+                  "documents": []
+                },
+                {
+                  "title": "AVVISO DI AVVIO DEL PROCEDIMENTO DI VERIFICA DI ASSOGGETTABILITA\u0027 A VAS E DELL\u0027ITER DI ADOZIONE E APPROVAZIONE DEL PIANO STRALCIO DEL PII EX AREA MARTINELLI \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2023-08-03",
+                  "documents": []
+                },
+                {
+                  "title": "AVVISO DI DEPOSITO DEL RAPPORTO PRELIMINARE PER LA VERIFICA DI ASSOGGETTABILITA\u0027 A VAS SULLA PROPOSTA DI PIANO STRALCIO DEL PII EX AREA MARTINELLI \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2023-08-11",
+                  "documents": []
+                },
+                {
+                  "title": "DECRETO DI NON ASSOGGETTABILITA\u0027 A V.A.S. SULLA PROPOSTA DI PIANO STRALCIO DEL P.I.I. EX AREA MARTINELLI \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2023-10-11",
+                  "documents": []
+                },
+                {
+                  "title": "ADOZIONE PIANO STRALCIO DEL PII EX AREA MARTINELLI E RELATIVA ADOZIONE VARIANTE AL PIANO DEI SERVIZI DI PGT \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2024-02-20",
+                  "documents": []
+                },
+                {
+                  "title": "APPROVAZIONE PIANO STRALCIO DEL PII EX AREA MARTINELLI E RELATIVA APPROVAZIONE VARIANTE AL PIANO DEI SERVIZI DI PGT \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2024-04-12",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO GENERALE DEL TRAFFICO URBANO (P.G.T.U) \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2024-10-11",
+                  "documents": []
+                },
+                {
+                  "title": "AVVISO PUBBLICO ESPLORATIVO PER EVENTUALI PROPOSTE DI PARTENARIATO PUBBLICOPRIVATO\u2013RELATIVE AL RECUPERO FUNZIONALE DELL\u2019EX COMPLESSO CONVENTUALE DI S. ANTONIO. \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2025-03-13",
+                  "documents": []
+                },
+                {
+                  "title": "AVVISO DI AVVIO DEL PROCEDIMENTO RELATIVO ALLA REVISIONE DEL PIANO DI GESTIONE DEL PARCO LOCALE DI INTERESSE SOVRACOMUNALE (PLIS) DELLA BOSCA E DEL PROCESSO DI VERIFICA DI ASSOGGETTABILIT\u00C0 ALLA VALUTAZIONE AMBIENTALE STRATEGICA (VAS) \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2025-04-03",
+                  "documents": []
+                },
+                {
+                  "title": "NUOVO PARCHEGGIO PUBBLICO NP44 IN VIA SAN MARTINO \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2025-09-17",
+                  "documents": []
+                },
+                {
+                  "title": "MODIFICA AL PIANO DEI SERVIZI: RIQUALIFICAZIONE STADIO COMUNALE A. TOCCALLI \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2025-09-17",
+                  "documents": []
+                },
+                {
+                  "title": "PROCEDURA DI VAS - FASE DI CONSULTAZIONE PRELIMINARE (SCOPING) - Documento di Piano \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2025-11-24",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO DI ELIMINAZIONE DELLE BARRIERE ARCHITETTONICHE (PEBA) \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2026-08-28",
+                  "documents": []
+                },
+                {
+                  "title": "VARIANTE PUNTUALE AL PIANO DELLE REGOLE E AL PIANO DEI SERVIZI DEL PGT VIGENTE PER LA DISCIPLINA DEGLI USI TEMPORANEI DELLE AREE ASSOGGETTATE A DESTINAZIONE PUBBLICA \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2026-09-02",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO DI GOVERNO DEL TERRITORIO (PGT) - SCARICABILE SUL SITO DI REGIONE LOMBARDIA \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
+                  "published_on": "2020-12-17",
+                  "documents": []
+                },
+                {
+                  "title": "DOCUMENTI RELATIVI A PIANIFICAZIONE E GOVERNO DEL TERRITORIO SUL SITO DEL COMUNE DI MORBEGNO",
+                  "published_on": "2020-12-16",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=132",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=148"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 27,
+              "files_not_loaded": 25,
+              "items": [
+                {
+                  "title": "ADOZIONE DELLA SINTESI NON TECNICA DEL PIANO D\u0027AZIONE DI VIA FORESTALE \u00B7 INFORMAZIONI AMBIENTALI",
+                  "published_on": "2024-02-26",
+                  "documents": []
+                },
+                {
+                  "title": "ISPRA - Istituto Superiore per la Protezione e la Ricerca Ambientale \u00B7 STATO DELL\u0027AMBIENTE",
+                  "published_on": "2021-02-15",
+                  "documents": []
+                },
+                {
+                  "title": "ARPA LOMBARDIA - Temi ambientali \u00B7 STATO DELL\u0027AMBIENTE",
+                  "published_on": "2021-02-15",
+                  "documents": []
+                },
+                {
+                  "title": "COMUNITA\u0027 MONTANA VALTELLINA DI MORBEGNO \u00B7 STATO DELL\u0027AMBIENTE",
+                  "published_on": "2021-02-15",
+                  "documents": []
+                },
+                {
+                  "title": "PROVINCIA DI SONDRIO - Ambiente \u00B7 STATO DELL\u0027AMBIENTE",
+                  "published_on": "2021-02-15",
+                  "documents": []
+                },
+                {
+                  "title": "SECAM - Servizio idrico integrato - qualit\u00E0 del\u0027acqua \u00B7 STATO DELL\u0027AMBIENTE",
+                  "documents": []
+                },
+                {
+                  "title": "Riscontro sulla qualit\u00E0 e potabilit\u00E0 dell\u0027acqua \u00B7 STATO DELL\u0027AMBIENTE",
+                  "published_on": "2026-07-27",
+                  "documents": []
+                },
+                {
+                  "title": "ACQUE SOTTERRANEE \u00B7 FATTORI INQUINANTI",
+                  "published_on": "2021-02-16",
+                  "documents": []
+                },
+                {
+                  "title": "RIFIUTI \u00B7 FATTORI INQUINANTI",
+                  "published_on": "2021-02-16",
+                  "documents": []
+                },
+                {
+                  "title": "BONIFICHE \u00B7 FATTORI INQUINANTI",
+                  "published_on": "2022-03-21",
+                  "documents": []
+                },
+                {
+                  "title": "CAMPI ELETTROMAGNETICI \u00B7 FATTORI INQUINANTI",
+                  "published_on": "2020-12-17",
+                  "documents": []
+                },
+                {
+                  "title": "RUMORE \u00B7 FATTORI INQUINANTI",
+                  "published_on": "2020-12-17",
+                  "documents": []
+                },
+                {
+                  "title": "ARIA \u00B7 FATTORI INQUINANTI",
+                  "published_on": "2020-12-17",
+                  "documents": []
+                },
+                {
+                  "title": "ACQUA \u00B7 FATTORI INQUINANTI",
+                  "published_on": "2020-12-17",
+                  "documents": []
+                },
+                {
+                  "title": "NUOVO DOCUMENTO DI POLIZIA IDRAULICA \u00B7 MISURE INCIDENTI SULL\u0027AMBIENTE E RELATIVE ANALISI DI IMPATTO",
+                  "published_on": "2020-12-17",
+                  "documents": []
+                },
+                {
+                  "title": "ACCORDI AMBIENTALI \u00B7 MISURE INCIDENTI SULL\u0027AMBIENTE E RELATIVE ANALISI DI IMPATTO",
+                  "published_on": "2021-02-17",
+                  "documents": []
+                },
+                {
+                  "title": "DISPOSIZIONI LEGISLATIVE \u00B7 MISURE INCIDENTI SULL\u0027AMBIENTE E RELATIVE ANALISI DI IMPATTO",
+                  "published_on": "2021-02-17",
+                  "documents": []
+                },
+                {
+                  "title": "REALIZZAZIONE DI UN IMPIANTO TECNOLOGICO DI COMUNICAZIONE ELETTRONICHE COMPRENSIVO DI UNA STRUTTURA PORTA ANTENNE - VIA DEL FOSS (SEZ. 2 FOGLIO 3 PARTICELLA 20) - INDIZIONE CONFERENZA DEI SERVIZI. \u00B7 MISURE INCIDENTI SULL\u0027AMBIENTE E RELATIVE ANALISI DI IMPATTO",
+                  "published_on": "2022-05-02",
+                  "documents": []
+                },
+                {
+                  "title": "PAES - Piano d\u2019Azione per l\u2019Energia Sostenibile \u00B7 MISURE INCIDENTI SULL\u0027AMBIENTE E RELATIVE ANALISI DI IMPATTO",
+                  "published_on": "2020-12-17",
+                  "documents": []
+                },
+                {
+                  "title": "REGIONE LOMBARDIA - Pianificazione di bacino \u00B7 MISURE INCIDENTI SULL\u0027AMBIENTE E RELATIVE ANALISI DI IMPATTO",
+                  "published_on": "2020-12-17",
+                  "documents": []
+                },
+                {
+                  "title": "PROTEZIONE CIVILE \u00B7 MISURE A PROTEZIONE DELL\u0027AMBIENTE E RELATIVE ANALISI DI IMPATTO",
+                  "published_on": "2021-02-16",
+                  "documents": []
+                },
+                {
+                  "title": "REGIONE LOMBARDIA - Tutela ambientale \u00B7 MISURE A PROTEZIONE DELL\u0027AMBIENTE E RELATIVE ANALISI DI IMPATTO",
+                  "published_on": "2020-12-17",
+                  "documents": []
+                },
+                {
+                  "title": "MINISTERO DELL\u0027AMBIENTE - Stato dell\u0027ambiente \u00B7 RELAZIONE SULLO STATO DELL\u0027AMBIENTE DEL MINISTERO DELL\u0027AMBIENTE E DELLA TUTELA DEL TERRITORIO",
+                  "published_on": "2020-12-17",
+                  "documents": []
+                },
+                {
+                  "title": "Arbovirus 2024 \u00B7 PREVENZIONE E CONTROLLO",
+                  "published_on": "2024-05-16",
+                  "documents": []
+                },
+                {
+                  "title": "Arbovirus 2025 \u00B7 PREVENZIONE E CONTROLLO",
+                  "published_on": "2025-05-15",
+                  "documents": []
+                },
+                {
+                  "title": "Orti sociali (urbani, collettivi e scolastici) \u00B7 PREVENZIONE E CONTROLLO",
+                  "published_on": "2026-02-17",
+                  "documents": []
+                },
+                {
+                  "title": "ADOZIONE DELLA SINTESI NON TECNICA DEL PIANO D\u0027AZIONE DI VIA FORESTALE \u00B7 INFORMAZIONI AMBIENTALI",
+                  "published_on": "2024-02-26",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=136",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmorbegno/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=55"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 1,
+              "items": [
+                {
+                  "title": "PIAO 2026-2028 \u00B7 Piani triennali di prevenzione della corruzione e per la trasparenza",
+                  "published_on": "2026-02-02",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 1,
+              "items": [
+                {
+                  "title": "PIAO 2025-2027 \u00B7 Piani triennali di prevenzione della corruzione e per la trasparenza",
+                  "published_on": "2025-02-03",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 1,
+              "items": [
+                {
+                  "title": "PIAO 2024/2026",
+                  "published_on": "2024-02-05",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
+      "istat_code": "014060",
+      "name": "Sondalo",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://sondalo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-20T00:55:31+00:00",
+      "problem": "transparency root: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "014071",
+      "name": "Valdidentro",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://valdidentro.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-20T00:55:35+00:00",
+      "problem": "transparency root: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "014072",
+      "name": "Valdisotto",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://valdisotto.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-20T00:56:01+00:00",
+      "problem": "transparency root: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "014073",
+      "name": "Valfurva",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://valfurva.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-20T00:56:05+00:00",
+      "problem": "transparency root: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1,
+      "datasets": []
+    }
+  ]
+}

@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Badalucco"
+landing_page: https://www.comune.badalucco.im.it/Menu?IDDettaglio=241467
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.badalucco.im.it/portals/1952/SiscomArchivio/8/_2025-000277-2%20PIANO%20OOPP.pdf
+        declared_format: PDF
+      - url: https://www.comune.badalucco.im.it/portals/1952/SiscomArchivio/8/PROGRAMMA%20TRIENNALE%20DELLE%20OPERE%20PUBBLICHE%202024-26.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.badalucco.im.it/portals/1952/SiscomArchivio/8/operepubbliche2022-24.pdf
+        declared_format: PDF
+      - url: https://www.comune.badalucco.im.it/portals/1952/SiscomArchivio/8/approvazionedeliberaoperepubbliche22.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.badalucco.im.it/portals/1952/SiscomArchivio/8/programma-triennale-delle-opere-pubblicheCOMPILATO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

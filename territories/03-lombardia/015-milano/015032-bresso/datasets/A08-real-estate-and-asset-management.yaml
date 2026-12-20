@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Bresso"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsbresso/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=105
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsbresso/portale/trasparenza/getfile.aspx?ref=6974
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 1 periods are listed. 1 more publications whose title gives no period, e.g. 'Atti amministrativi riguardanti la sdemanializzazione del patrimonio immobiliare dell'Ente. · SDEMANIALIZZAZIONI'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-19 08:26 UTC · 4236 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-19 22:50 UTC · 5209 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,39 +10,39 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 2047 | 48 % |
-| Unknown platform: to study | 781 | 18 % |
-| No 'Amministrazione trasparente' link found | 116 | 3 % |
-| robots.txt forbids automated access | 760 | 18 % |
-| Website unreachable | 532 | 13 % |
+| Known transparency platform | 2500 | 48 % |
+| Unknown platform: to study | 925 | 18 % |
+| No 'Amministrazione trasparente' link found | 118 | 2 % |
+| robots.txt forbids automated access | 1022 | 20 % |
+| Website unreachable | 644 | 12 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 1542 | – |
-| Halley Informatica (`halley`) | 1134 | planned |
-| Siscom (`siscom`) | 528 | available |
-| Maggioli JCityGov (`maggioli-jcitygov`) | 221 | available |
-| APKAPPA Hypersic (`apkappa-hypersic`) | 195 | available |
-| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 167 | none |
+| *not recognised* | 1800 | – |
+| Halley Informatica (`halley`) | 1568 | planned |
+| Siscom (`siscom`) | 552 | available |
+| Maggioli JCityGov (`maggioli-jcitygov`) | 381 | available |
+| APKAPPA Hypersic (`apkappa-hypersic`) | 250 | available |
+| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 178 | none |
 | Asmenet (ASMEL consortium), AV2 Framework (`asmenet-av2`) | 95 | available |
+| ComuneWeb (comuneweb.it) (`comuneweb`) | 63 | none |
 | Tinn Vision TraspAmm (`tinnvision-traspamm`) | 60 | none |
-| ComuneWeb (comuneweb.it) (`comuneweb`) | 57 | none |
-| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 46 | none |
+| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 52 | none |
 | Parsec 3.26 (`parsec326`) | 42 | available |
-| DG eGov PA (`dg-egov`) | 20 | none |
-| WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 20 | available |
+| DG eGov PA (`dg-egov`) | 29 | none |
+| WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 21 | available |
 | OpenCity Italia (OpenContent) (`opencity`) | 17 | none |
 | PA33 / Enti33 (`pa33`) | 15 | none |
-| ISWEB (PAT, Portale Amministrazione Trasparente) (`isweb`) | 13 | none |
-| Italsoft Nuvola PA (`italsoft-nuvolapa`) | 13 | none |
+| ISWEB (PAT, Portale Amministrazione Trasparente) (`isweb`) | 14 | none |
+| Italsoft Nuvola PA (`italsoft-nuvolapa`) | 14 | none |
 | eTrasparenza (`etrasparenza`) | 10 | none |
 | Traspare (`traspare`) | 10 | available |
+| WordPress with the "Amministrazione Trasparente" plugin (WPGov) (`wordpress-wpgov-trasparenza`) | 10 | none |
+| Maggioli (Sipal, older portal) (`maggioli-sipal`) | 8 | planned |
 | OnlinePA (`onlinepa`) | 8 | none |
 | ConTrasparenza (`contrasparenza`) | 7 | none |
-| Maggioli (Sipal, older portal) (`maggioli-sipal`) | 6 | planned |
-| WordPress with the "Amministrazione Trasparente" plugin (WPGov) (`wordpress-wpgov-trasparenza`) | 5 | none |
 | Intradata (`intradata`) | 4 | none |
 | Akropolis (`akropolis`) | 1 | none |
 
@@ -50,15 +50,15 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 2205 | – |
-| Halley Informatica (hosted website) (`halley`) | 577 | planned |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 501 | planned |
-| Municipium (Maggioli) (`municipium`) | 466 | planned |
-| WordPress (other theme) (`wordpress`) | 261 | none |
-| OpenCity Italia (OpenContent) (`opencity`) | 107 | none |
-| Siscom (`siscom`) | 42 | planned |
-| Drupal (`drupal`) | 41 | none |
-| Joomla (`joomla`) | 33 | none |
+| *not recognised* | 2571 | – |
+| Halley Informatica (hosted website) (`halley`) | 827 | planned |
+| Municipium (Maggioli) (`municipium`) | 645 | planned |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 549 | planned |
+| WordPress (other theme) (`wordpress`) | 301 | none |
+| OpenCity Italia (OpenContent) (`opencity`) | 131 | none |
+| Drupal (`drupal`) | 98 | none |
+| Siscom (`siscom`) | 47 | planned |
+| Joomla (`joomla`) | 37 | none |
 | Parsec 3.26 (WordPress, AGID theme) (`parsec326`) | 3 | planned |
 
 ## To study (unknown platform or problems)
@@ -761,6 +761,526 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 010064 | Uscio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010065 | Valbrevenna | unknown platform | [trasparenza.apkappa.it](https://trasparenza.apkappa.it/valbrevenna/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
 | 010066 | Vobbia | website unreachable | – | server: Apache | website: HTTP 403 |
+| 011001 | Ameglia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 011002 | Arcola | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 011005 | Bonassola | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 011007 | Brugnato | unknown platform | [comune.brugnato.sp.it](https://comune.brugnato.sp.it/trasparenza/) | WordPress 7.2 | – |
+| 011008 | Calice al Cornoviglio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 011009 | Carro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 011012 | Deiva Marina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 011013 | Follo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 011014 | Framura | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 011015 | La Spezia | no transparency link | – | server: Apache | no link to 'Amministrazione trasparente' on the home page |
+| 011016 | Lerici | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 011017 | Levanto | robots blocked | [levanto.halleyegov.it](https://levanto.halleyegov.it//amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 011019 | Monterosso al Mare | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 011022 | Porto Venere | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 011023 | Ricco' del Golfo di Spezia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 011026 | Santo Stefano di Magra | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 011027 | Sarzana | unknown platform | [www.comune.sarzana.sp.it](https://www.comune.sarzana.sp.it/amministrazione-trasparente.html) | Joomla! - Open Source Content Management | – |
+| 011028 | Sesta Godano | website unreachable | – | – | website: the address does not exist (DNS) |
+| 011031 | Vezzano Ligure | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 011032 | Zignago | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012002 | Albizzate | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012004 | Arcisate | unknown platform | [servizi.comune.arcisate.va.it](https://servizi.comune.arcisate.va.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1233206&w3cbt=S) | servizi.comune.arcisate.va.it | transparency page: no answer within 25 s |
+| 012006 | Azzate | unknown platform | [www.comune.azzate.va.it](https://www.comune.azzate.va.it/amministrazione-trasparente) | www.comune.azzate.va.it | – |
+| 012012 | Besnate | unknown platform | [www.comune.besnate.va.it](https://www.comune.besnate.va.it/amministrazione-trasparente) | www.comune.besnate.va.it | – |
+| 012016 | Bodio Lomnago | unknown platform | [asp.urbi.it](http://asp.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n200892) | asp.urbi.it | transparency page: no answer within 25 s |
+| 012020 | Brezzo di Bedero | unknown platform | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1240498&w3cbt=S) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 012021 | Brinzio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012024 | Brusimpiano | unknown platform | [www.comune.brusimpiano.va.it](https://www.comune.brusimpiano.va.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 012025 | Buguggiate | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012027 | Cadegliano Viconago | unknown platform | [comune.cadeglianoviconago.va.it](https://comune.cadeglianoviconago.va.it/amministrazione-trasparente) | comune.cadeglianoviconago.va.it | – |
+| 012029 | Cairate | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012030 | Cantello | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 012036 | Casale Litta | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012037 | Casalzuigno | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012042 | Castellanza | website unreachable | – | – | website: no answer within 25 s |
+| 012043 | Castello Cabiaglio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012044 | Castelseprio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012045 | Castelveccana | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012046 | Castiglione Olona | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012048 | Cavaria con Premezzo | unknown platform | [www.comune.cavariaconpremezzo.va.it](https://www.comune.cavariaconpremezzo.va.it/amministrazione-trasparente) | www.comune.cavariaconpremezzo.va.it | – |
+| 012051 | Cittiglio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012054 | Comabbio | unknown platform | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1239370&w3cbt=S) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 012055 | Comerio | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 012056 | Cremenaga | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012057 | Crosio della Valle | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012060 | Cunardo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012062 | Cuveglio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012063 | Cuvio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012064 | Daverio | unknown platform | [www.comune.daverio.va.it](https://www.comune.daverio.va.it/amministrazione-trasparente) | www.comune.daverio.va.it | – |
+| 012069 | Ferrera di Varese | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012070 | Gallarate | unknown platform | [www.comune.gallarate.va.it](https://www.comune.gallarate.va.it/servizio/amministrazione-trasparente/) | www.comune.gallarate.va.it | – |
+| 012071 | Galliate Lombardo | unknown platform | [www.comune.galliatelombardo.va.it](https://www.comune.galliatelombardo.va.it/amministrazione-trasparente) | www.comune.galliatelombardo.va.it | – |
+| 012074 | Gemonio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012076 | Germignaga | unknown platform | [www.comune.germignaga.va.it](https://www.comune.germignaga.va.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 012077 | Golasecca | unknown platform | [www.comune.golasecca.va.it](https://www.comune.golasecca.va.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 012079 | Gorla Minore | robots blocked | [dgegovpa.it](https://dgegovpa.it/gorla/amministrazionetrasparente/amministrazionetrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
+| 012080 | Gornate Olona | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012083 | Induno Olona | unknown platform | [www.comune.induno-olona.va.it](https://www.comune.induno-olona.va.it/documenti/2638716/pagina-reindirizzamento-amministrazione) | www.comune.induno-olona.va.it | – |
+| 012084 | Ispra | website unreachable | – | – | website: no answer within 25 s |
+| 012086 | Lavena Ponte Tresa | unknown platform | [comune.lavenapontetresa.va.it](https://comune.lavenapontetresa.va.it/amministrazione-trasparente) | comune.lavenapontetresa.va.it | – |
+| 012091 | Lozza | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012093 | Luvinate | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012096 | Malnate | unknown platform | [servizionline-malnate.e-pal.it](https://servizionline-malnate.e-pal.it/L190mal/) | servizionline-malnate.e-pal.it | – |
+| 012099 | Marzio | website unreachable | – | – | website: the address does not exist (DNS) |
+| 012100 | Masciago Primo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012103 | Montegrino Valtravaglia | unknown platform | [atr.demosdata.it](https://atr.demosdata.it/012103/) | Joomla! - Open Source Content Management | – |
+| 012104 | Monvalle | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012106 | Mornago | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012107 | Oggiona con Santo Stefano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012109 | Origgio | unknown platform | [comune.origgio.va.it](https://comune.origgio.va.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 012113 | Porto Ceresio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012114 | Porto Valtravaglia | unknown platform | [comune.portovaltravaglia.va.it](https://comune.portovaltravaglia.va.it/amministrazione-trasparente) | comune.portovaltravaglia.va.it | – |
+| 012115 | Rancio Valcuvia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012116 | Ranco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012117 | Saltrio | unknown platform | [comune.saltrio.va.it](https://comune.saltrio.va.it/amministrazione-trasparente) | comune.saltrio.va.it | – |
+| 012123 | Somma Lombardo | unknown platform | [amministrazionetrasparente.comune.sommalombardo.va.it](https://amministrazionetrasparente.comune.sommalombardo.va.it/) | amministrazionetrasparente.comune.sommalombardo.va.it | transparency page: HTTP 302 |
+| 012124 | Sumirago | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012126 | Ternate | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012127 | Tradate | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012128 | Travedona Monate | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012133 | Varese | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012136 | Venegono Inferiore | unknown platform | [atr.demosdata.it](https://atr.demosdata.it/012136/) | Joomla! - Open Source Content Management | – |
+| 012138 | Vergiate | unknown platform | [sportellotelematico.comune.vergiate.va.it](https://sportellotelematico.comune.vergiate.va.it/amministrazione-trasparente/amministrazione-trasparente) | sportellotelematico.comune.vergiate.va.it | – |
+| 012140 | Vizzola Ticino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012141 | Sangiano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 012143 | Cadrezzate Con Osmate | website unreachable | – | – | no usable website address in IndicePA |
+| 012144 | BARDELLO CON MALGESSO E BREGANO | website unreachable | – | – | no usable website address in IndicePA |
+| 013003 | Albavilla | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013004 | Albese con Cassano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013006 | Alserio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013007 | Alzate Brianza | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013009 | Anzano del Parco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013010 | Appiano Gentile | unknown platform | [comune.appianogentile.co.it](https://comune.appianogentile.co.it/documenti/2734830/amministrazione-trasparente) | comune.appianogentile.co.it | transparency page: HTTP 404 |
+| 013011 | Argegno | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013012 | Arosio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013013 | Asso | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013015 | Barni | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013021 | Bene Lario | unknown platform | [www.comune.benelario.co.it](https://www.comune.benelario.co.it/trasparenza/) | www.comune.benelario.co.it | – |
+| 013024 | Bizzarone | unknown platform | [comune.bizzarone.co.it](https://comune.bizzarone.co.it/amministrazione-trasparente) | comune.bizzarone.co.it | – |
+| 013025 | Blessagno | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013026 | Blevio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013028 | Bregnano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013029 | Brenna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013034 | Bulgarograsso | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013036 | Cadorago | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013040 | Campione d'Italia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013041 | Cantu' | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013042 | Canzo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013043 | Capiago Intimiano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013044 | Carate Urio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013045 | Carbonate | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013047 | Carlazzo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013052 | Caslino D'Erba | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013053 | Casnate Con Bernate | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013058 | Castelmarte | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013063 | Cerano D'Intelvi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013065 | Cernobbio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013068 | Cirimido | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013077 | Corrido | unknown platform | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200424) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 013083 | Cremia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013085 | Cusino | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 013089 | Domaso | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013090 | Dongo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013097 | Eupilio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013098 | Faggeto Lario | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013100 | Fenegro' | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013102 | Fino Mornasco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013107 | Gera Lario | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013110 | Grandate | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013118 | Inverigo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013119 | Laglio | website unreachable | – | – | website: no answer within 25 s |
+| 013121 | Lambrugo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013123 | Lasnigo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013126 | Lezzeno | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013128 | Limido Comasco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013129 | Lipomo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013130 | Livo (CO) | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013131 | Locate Varesino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013133 | Lomazzo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013137 | Lurago Marinone | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013145 | Menaggio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013147 | Merone | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013152 | Moltrasio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013153 | Monguzzo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013155 | Montemezzo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013157 | Montorfano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013159 | Mozzate | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013160 | Musso | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013165 | Olgiate Comasco | unknown platform | [olgiate-comasco.portaletrasparenza.net](https://olgiate-comasco.portaletrasparenza.net/) | olgiate-comasco.portaletrasparenza.net | transparency page: HTTP 301 |
+| 013170 | Orsenigo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013178 | Peglio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013183 | Pianello del Lario | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013184 | Pigra | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013185 | Plesio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013186 | Pognana Lario | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013192 | Proserpio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013195 | Rezzago | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013197 | Rodero | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013201 | Rovellasca | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013202 | Rovello Porro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013206 | San Fermo della Battaglia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013216 | Sorico | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013217 | Sormano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013218 | Stazzona | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013222 | Tavernerio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013223 | Torno | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013226 | Trezzone | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013238 | Veniano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013239 | Vercana | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013242 | Vertemate con Minoprio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013249 | Gravedona Ed Uniti | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013250 | Bellagio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013252 | Tremezzina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 013256 | Uggiate con Ronago | unknown platform | [comune.uggiateconronago.co.it](https://comune.uggiateconronago.co.it/amministrazione-trasparente) | comune.uggiateconronago.co.it | – |
+| 014002 | Albosaggia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014003 | Andalo Valtellino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014004 | Aprica | unknown platform | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n200015) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 014005 | Ardenno | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014006 | Bema | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014007 | Berbenno di Valtellina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014008 | Bianzone | unknown platform | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n201006) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 014010 | Buglio in Monte | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014011 | Caiolo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014012 | Campodolcino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014013 | Caspoggio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014014 | Castello dell'Acqua | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014015 | Castione Andevenno | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014017 | Cercino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014018 | Chiavenna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014019 | Chiesa in Valmalenco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014020 | Chiuro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014021 | Cino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014022 | Civo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014023 | Colorina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014024 | Cosio Valtellino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014025 | Dazio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014026 | Delebio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014027 | Dubino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014028 | Faedo Valtellino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014029 | Forcola | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014030 | Fusine | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014031 | Gerola Alta | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014032 | Gordona | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014033 | Grosio | unknown platform | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n200014) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 014034 | Grosotto | unknown platform | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n200022) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 014035 | Madesimo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014036 | Lanzada | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014038 | Lovero | website unreachable | – | server: nginx | website: HTTP 503 |
+| 014039 | Mantello | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014040 | Mazzo di Valtellina | unknown platform | [cloud.urbi.it](https://cloud.urbi.it/urbi//progs/urp/ur1UR033.sto?DB_NAME=n200017) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 014041 | Mello | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014043 | Mese | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014044 | Montagna in Valtellina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014048 | Piantedo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014049 | Piateda | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014050 | Piuro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014051 | Poggiridenti | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014052 | Ponte In Valtellina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014053 | Postalesio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014056 | Rogolo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014057 | Samolaco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014058 | San Giacomo Filippo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014059 | Sernio | unknown platform | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n200018) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 014061 | Sondrio | unknown platform | [comune.sondrio.it](https://comune.sondrio.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
+| 014062 | Spriana | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014063 | Talamona | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014065 | Teglio | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 014066 | Tirano | unknown platform | [www.comune.tirano.so.it](https://www.comune.tirano.so.it/it/menu/267254) | www.comune.tirano.so.it | – |
+| 014067 | Torre di Santa Maria | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014068 | Tovo di Sant'Agata | unknown platform | [cloud.urbi.it](https://cloud.urbi.it/urbi//progs/urp/ur1UR033.sto?DB_NAME=n200016) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 014069 | Traona | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014070 | Tresivio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014075 | Verceia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014076 | Vervio | unknown platform | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n200019) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 014077 | Villa di Chiavenna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 014078 | Villa di Tirano | unknown platform | [cloud.urbi.it](https://cloud.urbi.it/urbi//progs/urp/ur1UR033.sto?DB_NAME=n200020) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 015007 | Arconate | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
+| 015010 | Arluno | robots blocked | [dgegovpa.it](https://dgegovpa.it/Arluno/amministrazionetrasparente/amministrazionetrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
+| 015015 | Basiglio | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 015022 | Besate | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 015026 | Boffalora Sopra Ticino | website unreachable | – | server: nginx | website: HTTP 503 |
+| 015027 | Bollate | unknown platform | [oldsite.comune.bollate.mi.it](https://oldsite.comune.bollate.mi.it/amm-trasparente/amministrazione-trasparente/) | oldsite.comune.bollate.mi.it | – |
+| 015035 | Bubbiano | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 015041 | Busto Garolfo | unknown platform | [www.comune.bustogarolfo.mi.it](https://www.comune.bustogarolfo.mi.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 015050 | Carpiano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 015051 | Carugate | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 015058 | Casorezzo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 015061 | Cassinetta di Lugagnano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 015070 | Cernusco sul Naviglio | unknown platform | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=l200130&w3cbt=S) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 015072 | Cerro Maggiore | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) |
+| 015077 | Cinisello Balsamo | unknown platform | [www.comune.cinisello-balsamo.mi.it](https://www.comune.cinisello-balsamo.mi.it/spip.php?rubrique1238) | www.comune.cinisello-balsamo.mi.it | – |
+| 015078 | Cisliano | robots blocked | [dgegovpa.it](https://dgegovpa.it/Cisliano/AmministrazioneTrasparente/AmministrazioneTrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
+| 015085 | Corbetta | unknown platform | [comune.corbetta.mi.it](https://comune.corbetta.mi.it/amministrazione-trasparente) | comune.corbetta.mi.it | – |
+| 015087 | Cornaredo | unknown platform | [servizi.comune.cornaredo.mi.it](https://servizi.comune.cornaredo.mi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n200365) | servizi.comune.cornaredo.mi.it | transparency page: no answer within 25 s |
+| 015093 | Corsico | website unreachable | – | – | website: no answer within 25 s |
+| 015096 | Cuggiono | robots blocked | [dgegovpa.it](https://dgegovpa.it/Cuggiono/amministrazionetrasparente/amministrazionetrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
+| 015097 | Cusago | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 015098 | Cusano Milanino | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
+| 015105 | Garbagnate Milanese | website unreachable | – | – | website: no answer within 25 s |
+| 015112 | Gudo Visconti | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 015113 | Inveruno | website unreachable | – | – | website: no answer within 25 s |
+| 015118 | Legnano | unknown platform | [comune.legnano.mi.it](https://comune.legnano.mi.it/amministrazione-trasparente) | comune.legnano.mi.it | – |
+| 015131 | Magnago | unknown platform | [comune.magnago.mi.it](https://comune.magnago.mi.it/amministrazione-trasparente/) | WordPress 7.1.5 | – |
+| 015146 | Milano | website unreachable | – | server: Microsoft-Azure-Application-Gateway/v2 | website: HTTP 403 |
+| 015150 | Morimondo | unknown platform | [www.comune.morimondo.mi.it](https://www.comune.morimondo.mi.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 015154 | Nerviano | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 015157 | Novate Milanese | unknown platform | [comune.novate-milanese.mi.it](https://comune.novate-milanese.mi.it/amministrazione-trasparente) | comune.novate-milanese.mi.it | – |
+| 015159 | Opera | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 015165 | Ozzero | unknown platform | [www.comune.ozzero.mi.it](https://www.comune.ozzero.mi.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 015166 | Paderno Dugnano | website unreachable | – | – | website: no answer within 25 s |
+| 015168 | Parabiago | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 015171 | Peschiera Borromeo | unknown platform | [trasparenza.comune.peschieraborromeo.mi.it](https://trasparenza.comune.peschieraborromeo.mi.it/) | trasparenza.comune.peschieraborromeo.mi.it | transparency page: anti-bot challenge page instead of content (retry later) |
+| 015182 | Rho | unknown platform | [www.comune.rho.mi.it](https://www.comune.rho.mi.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 015183 | Robecchetto con Induno | unknown platform | [comune.robecchetto-con-induno.mi.it](https://comune.robecchetto-con-induno.mi.it/documenti/2976155/pagina-reindirizzamento) | comune.robecchetto-con-induno.mi.it | – |
+| 015185 | Rodano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 015189 | Rozzano | unknown platform | [trasparenza.comune.rozzano.mi.it](https://trasparenza.comune.rozzano.mi.it/) | trasparenza.comune.rozzano.mi.it | transparency page: no answer within 25 s |
+| 015192 | San Donato Milanese | unknown platform | [www.comune.sandonatomilanese.mi.it](https://www.comune.sandonatomilanese.mi.it/amministrazione-trasparente) | www.comune.sandonatomilanese.mi.it | – |
+| 015209 | Sesto San Giovanni | unknown platform | [servizi-sestosangiovanni.e-pal.it](https://servizi-sestosangiovanni.e-pal.it/L190/) | servizi-sestosangiovanni.e-pal.it | – |
+| 015210 | Settala | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
+| 015211 | Settimo Milanese | unknown platform | [cloud.urbi.it](http://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n201744) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 015213 | Solaro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 015220 | Trezzano Sul Naviglio | unknown platform | [trezzano.e-pal.it](https://trezzano.e-pal.it/L190/) | trezzano.e-pal.it | – |
+| 015221 | Trezzo Sull'Adda | unknown platform | [www.comune.trezzosulladda.mi.it](https://www.comune.trezzosulladda.mi.it/amministrazione/amministrazione-trasparente) | Drupal 9 (https://www.drupal.org) | – |
+| 015224 | Truccazzano | unknown platform | [www.comune.truccazzano.mi.it](https://www.comune.truccazzano.mi.it/amministrazione-trasparente/) | www.comune.truccazzano.mi.it | – |
+| 015230 | Vaprio d'Adda | robots blocked | [vapriodadda.halleyegov.it](https://vapriodadda.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 015243 | Vittuone | unknown platform | [comune.vittuone.mi.it](https://comune.vittuone.mi.it/amministrazione-trasparente) | comune.vittuone.mi.it | – |
+| 015251 | Vermezzo Con Zelo | unknown platform | [www.comune.vermezzoconzelo.mi.it](https://www.comune.vermezzoconzelo.mi.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
+| 016003 | Albano Sant'Alessandro | unknown platform | [albano.e-pal.it](https://albano.e-pal.it/L190/) | albano.e-pal.it | – |
+| 016008 | Alzano Lombardo | robots blocked | [dgegovpa.it](https://dgegovpa.it/Alzano/amministrazionetrasparente/amministrazionetrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
+| 016012 | Ardesio | unknown platform | [www.comune.ardesio.bg.it](https://www.comune.ardesio.bg.it/amministrazione-trasparente) | www.comune.ardesio.bg.it | – |
+| 016013 | Arzago D'Adda | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016015 | Aviatico | unknown platform | [comune.aviatico.bg.it](https://comune.aviatico.bg.it/amministrazione-trasparente) | comune.aviatico.bg.it | – |
+| 016017 | Azzone | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016018 | Bagnatica | unknown platform | [comune.bagnatica.bg.it](https://comune.bagnatica.bg.it/amministrazione-trasparente/) | All in One SEO (AIOSEO) 5.0.7 | – |
+| 016019 | Barbata | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016021 | Barzana | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016023 | Berbenno | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016027 | Blello | website unreachable | – | – | website: no answer within 25 s |
+| 016029 | Boltiere | website unreachable | – | – | website: no answer within 25 s |
+| 016030 | Bonate Sopra | website unreachable | – | – | website: no answer within 25 s |
+| 016031 | Bonate Sotto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016032 | Borgo di Terzo | unknown platform | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200399) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 016035 | Bracca | website unreachable | – | – | website: no answer within 25 s |
+| 016036 | Branzi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016041 | Brumano | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 016042 | Brusaporto | website unreachable | – | – | website: no answer within 25 s |
+| 016043 | Calcinate | website unreachable | – | – | website: no answer within 25 s |
+| 016046 | Calusco D'Adda | unknown platform | [www.comune.caluscodadda.bg.it](https://www.comune.caluscodadda.bg.it/amministrazione/amministrazione-trasparente) | Drupal 9 (https://www.drupal.org) | – |
+| 016047 | Calvenzano | unknown platform | [comune.calvenzano.bg.it](https://comune.calvenzano.bg.it/amministrazione-trasparente/) | All in One SEO (AIOSEO) 5.0.7 | – |
+| 016048 | Camerata Cornello | website unreachable | – | – | website: no answer within 25 s |
+| 016050 | Capizzone | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016056 | Carona | website unreachable | – | – | website: no answer within 25 s |
+| 016057 | Carvico | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016058 | Casazza | website unreachable | – | – | website: no answer within 25 s |
+| 016060 | Casnigo | unknown platform | [www.comune.casnigo.bg.it](https://www.comune.casnigo.bg.it/amministrazione/amministrazione-trasparente) | Drupal 9 (https://www.drupal.org) | – |
+| 016061 | Cassiglio | website unreachable | – | – | website: no answer within 25 s |
+| 016062 | Castelli Calepio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016063 | Castel Rozzone | robots blocked | [castelrozzone.halleyegov.it](https://castelrozzone.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 016065 | Castro (BG) | unknown platform | [www.comune.castro.bg.it](https://www.comune.castro.bg.it/amministrazione/amministrazione-trasparente) | Drupal 9 (https://www.drupal.org) | – |
+| 016066 | Cavernago | website unreachable | – | – | website: no answer within 25 s |
+| 016067 | Cazzano Sant'Andrea | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016068 | Cenate Sopra | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 016069 | Cenate Sotto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016073 | Chiuduno | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016078 | Colere | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016082 | Corna Imagna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016084 | Costa di Mezzate | website unreachable | – | – | website: no answer within 25 s |
+| 016087 | Covo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016088 | Credaro | unknown platform | [www.comune.credaro.bg.it](https://www.comune.credaro.bg.it/it/documenti_pubblici/46507) | www.comune.credaro.bg.it | – |
+| 016092 | Dossena | robots blocked | [dossena.halleyegov.it](https://dossena.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 016100 | Fiorano Al Serio | website unreachable | – | – | website: no answer within 25 s |
+| 016101 | Fontanella | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016102 | Fonteno | unknown platform | [www.comune.fonteno.bg.it](https://www.comune.fonteno.bg.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.fonteno.bg.it | – |
+| 016103 | Foppolo | website unreachable | – | – | website: no answer within 25 s |
+| 016104 | Foresto Sparso | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016105 | Fornovo San Giovanni | unknown platform | [www.comune.fornovosangiovanni.bg.it](https://www.comune.fornovosangiovanni.bg.it/amministrazione/amministrazione-trasparente) | Drupal 9 (https://www.drupal.org) | – |
+| 016107 | Gandellino | unknown platform | [www.comune.gandellino.bg.it](https://www.comune.gandellino.bg.it/amministrazione/amministrazione-trasparente) | Drupal 9 (https://www.drupal.org) | – |
+| 016109 | Gandosso | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
+| 016115 | Gorle | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016116 | Gorno | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016121 | Isola di Fondra | website unreachable | – | – | website: no answer within 25 s |
+| 016123 | Lallio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016125 | Lenna | website unreachable | – | – | website: no answer within 25 s |
+| 016126 | Levate | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016127 | Locatello | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016129 | Lurano | website unreachable | – | – | website: no answer within 25 s |
+| 016130 | Luzzana | unknown platform | [cloud.urbi.it](http://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200511) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 016131 | Madone | unknown platform | [www.comune.madone.bg.it](https://www.comune.madone.bg.it/amministrazione-trasparente-esterna) | Drupal 9 (https://www.drupal.org) | – |
+| 016132 | Mapello | website unreachable | – | – | website: no answer within 25 s |
+| 016134 | Mezzoldo | website unreachable | – | – | website: no answer within 25 s |
+| 016136 | Moio De' Calvi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016137 | Monasterolo del Castello | website unreachable | – | – | website: no answer within 25 s |
+| 016139 | Montello | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016141 | Mornico al Serio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016142 | Mozzanica | robots blocked | [www.studiok.it](http://www.studiok.it/trasparenza/mozzanica/index.php?option=com_content&view=frontpage) | www.studiok.it | transparency page: robots.txt forbids automated access |
+| 016144 | Nembro | unknown platform | [www.comune.nembro.bg.it](https://www.comune.nembro.bg.it/it/page/amministrazione-trasparente) | www.comune.nembro.bg.it | – |
+| 016147 | Oltressenda Alta | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016148 | Oneta | unknown platform | [www.comune.oneta.bg.it](https://www.comune.oneta.bg.it/amministrazione-trasparente) | www.comune.oneta.bg.it | – |
+| 016151 | Ornica | website unreachable | – | – | website: no answer within 25 s |
+| 016155 | Paladina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016158 | Parre | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016159 | Parzanica | unknown platform | [trasparenza.apkappa.it](http://trasparenza.apkappa.it/parzanica/) | trasparenza.apkappa.it | transparency page: no answer within 25 s |
+| 016164 | Piazza Brembana | website unreachable | – | – | website: no answer within 25 s |
+| 016165 | Piazzatorre | website unreachable | – | – | website: no answer within 25 s |
+| 016166 | Piazzolo | website unreachable | – | – | website: no answer within 25 s |
+| 016170 | Ponte San Pietro | website unreachable | – | – | website: no answer within 25 s |
+| 016174 | Predore | unknown platform | [www.comune.predore.bg.it](https://www.comune.predore.bg.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.predore.bg.it | – |
+| 016175 | Premolo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016178 | Ranica | unknown platform | [www.comune.ranica.bg.it](https://www.comune.ranica.bg.it/it/menu/356547) | www.comune.ranica.bg.it | – |
+| 016179 | Ranzanico | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016183 | Romano di Lombardia | website unreachable | – | – | website: no answer within 25 s |
+| 016186 | Rota d'Imagna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016188 | San Giovanni Bianco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016189 | San Paolo D'Argon | website unreachable | – | – | website: no answer within 25 s |
+| 016195 | Schilpario | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016196 | Sedrina | website unreachable | – | – | website: no answer within 25 s |
+| 016197 | Selvino | unknown platform | [www.comune.selvino.bg.it](https://www.comune.selvino.bg.it/amministrazione/amministrazione-trasparente) | Drupal 9 (https://www.drupal.org) | – |
+| 016198 | Seriate | unknown platform | [comune.seriate.bg.it](https://comune.seriate.bg.it/amministrazione/amministrazione-trasparente/) | All in One SEO (AIOSEO) 5.0.7 | – |
+| 016199 | Serina | website unreachable | – | – | website: no answer within 25 s |
+| 016200 | Solto Collina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016202 | Sorisole | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016208 | Strozza | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016210 | Taleggio | unknown platform | [comune.taleggio.bg.it](https://comune.taleggio.bg.it/amministrazione/amministrazione-trasparente/) | WordPress 7.2 | – |
+| 016212 | Telgate | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016216 | Torre de' Roveri | website unreachable | – | – | website: no answer within 25 s |
+| 016217 | Torre Pallavicina | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016218 | Trescore Balneario | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016221 | Ubiale Clanezzo | website unreachable | – | – | website: no answer within 25 s |
+| 016224 | Valbrembo | unknown platform | [www.comune.valbrembo.bg.it](https://www.comune.valbrembo.bg.it/amministrazione-trasparente) | Drupal 9 (https://www.drupal.org) | – |
+| 016225 | Valgoglio | unknown platform | [comune.valgoglio.bg.it](https://comune.valgoglio.bg.it/amministrazione-trasparente) | comune.valgoglio.bg.it | – |
+| 016226 | Valleve | website unreachable | – | – | website: no answer within 25 s |
+| 016227 | Valnegra | website unreachable | – | – | website: no answer within 25 s |
+| 016229 | Valtorta | website unreachable | – | – | website: no answer within 25 s |
+| 016230 | Vedeseta | website unreachable | – | – | website: no answer within 25 s |
+| 016232 | Verdellino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016233 | Verdello | website unreachable | – | – | website: no answer within 25 s |
+| 016234 | Vertova | website unreachable | – | – | website: no answer within 25 s |
+| 016243 | Vilminore di Scalve | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016245 | Zanica | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 016246 | Zogno | website unreachable | – | – | website: no answer within 25 s |
+| 016247 | Costa Serina | website unreachable | – | – | website: no answer within 25 s |
+| 016248 | Algua | website unreachable | – | – | website: no answer within 25 s |
+| 016249 | Cornalba | website unreachable | – | – | website: no answer within 25 s |
+| 016250 | Medolago | website unreachable | – | – | website: no answer within 25 s |
+| 016252 | Sant'Omobono Terme | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 017003 | Agnosine | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017005 | Anfo | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017006 | Angolo Terme | unknown platform | [www.comune.angolo-terme.bs.it](https://www.comune.angolo-terme.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.angolo-terme.bs.it | – |
+| 017008 | Azzano Mella | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 017009 | Bagnolo Mella | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 017010 | Bagolino | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017012 | Barghe | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017014 | Bedizzole | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017015 | Berlingo | robots blocked | [berlingo.halleyegov.it](https://berlingo.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 017016 | Berzo Demo | unknown platform | [www.comune.berzo-demo.bs.it](https://www.comune.berzo-demo.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.berzo-demo.bs.it | – |
+| 017018 | Bienno | unknown platform | [www.comune.bienno.bs.it](https://www.comune.bienno.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.bienno.bs.it | – |
+| 017019 | Bione | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017020 | Borgo San Giacomo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 017021 | Borgosatollo | robots blocked | – | – | website: robots.txt forbids automated access |
+| 017023 | Botticino | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017024 | Bovegno | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 017025 | Bovezzo | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017028 | Breno | unknown platform | [www.comune.breno.bs.it](https://www.comune.breno.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.breno.bs.it | – |
+| 017029 | Brescia | unknown platform | [trasparenza.comune.brescia.it](https://trasparenza.comune.brescia.it/) | trasparenza.comune.brescia.it | transparency page: no answer within 25 s |
+| 017035 | Capo di Ponte | unknown platform | [www.comune.capo-di-ponte.bs.it](https://www.comune.capo-di-ponte.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.capo-di-ponte.bs.it | – |
+| 017036 | Capovalle | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017038 | Capriolo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 017044 | Casto | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017046 | Cazzago San Martino | unknown platform | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200468&w3cbt=S) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 017047 | Cedegolo | unknown platform | [www.comune.cedegolo.bs.it](https://www.comune.cedegolo.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.cedegolo.bs.it | – |
+| 017049 | Cerveno | unknown platform | [www.comune.cerveno.bs.it](https://www.comune.cerveno.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.cerveno.bs.it | – |
+| 017050 | Ceto | unknown platform | [www.comune.ceto.bs.it](https://www.comune.ceto.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.ceto.bs.it | – |
+| 017051 | Cevo | unknown platform | [www.comune.cevo.bs.it](https://www.comune.cevo.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.cevo.bs.it | – |
+| 017055 | Cividate Camuno | unknown platform | [www.comune.cividate-camuno.bs.it](https://www.comune.cividate-camuno.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.cividate-camuno.bs.it | – |
+| 017056 | Coccaglio | website unreachable | – | – | website: no answer within 25 s |
+| 017061 | Concesio | unknown platform | [concesio.trasparenza.apps.ckube.it](https://concesio.trasparenza.apps.ckube.it/Pages/amministrazione_trasparente_v3_0/) | concesio.trasparenza.apps.ckube.it | – |
+| 017063 | Corteno Golgi | unknown platform | [www.comune.corteno-golgi.bs.it](https://www.comune.corteno-golgi.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.corteno-golgi.bs.it | – |
+| 017065 | Darfo Boario Terme | unknown platform | [darfo.trasparenza.apps.ckube.it](https://darfo.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/) | darfo.trasparenza.apps.ckube.it | – |
+| 017068 | Edolo | unknown platform | [www.comune.edolo.bs.it](https://www.comune.edolo.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.edolo.bs.it | – |
+| 017069 | Erbusco | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
+| 017070 | Esine | unknown platform | [comune.esine.bs.it](https://comune.esine.bs.it/Pages/amministrazione_trasparente_v3_0/) | comune.esine.bs.it | – |
+| 017072 | Flero | unknown platform | [trasparenza.comune.flero.bs.it](https://trasparenza.comune.flero.bs.it/) | trasparenza.comune.flero.bs.it | transparency page: anti-bot challenge page instead of content (retry later) |
+| 017073 | Gambara | unknown platform | [asp.urbi.it](http://asp.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200705) | asp.urbi.it | transparency page: no answer within 25 s |
+| 017075 | Gardone Val Trompia | unknown platform | [servizi.comune.gardonevaltrompia.bs.it](https://servizi.comune.gardonevaltrompia.bs.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200373&w3cbt=S) | servizi.comune.gardonevaltrompia.bs.it | transparency page: no answer within 25 s |
+| 017077 | Gavardo | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017081 | Gussago | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 017082 | Idro | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017083 | Incudine | unknown platform | [www.comune.incudine.bs.it](https://www.comune.incudine.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.incudine.bs.it | – |
+| 017084 | Irma | unknown platform | [www.comune.irma.bs.it](https://www.comune.irma.bs.it/Amministrazione-Trasparente) | www.comune.irma.bs.it | – |
+| 017085 | Iseo | robots blocked | – | – | website: robots.txt forbids automated access |
+| 017086 | Isorella | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 017087 | Lavenone | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017090 | Lodrino | unknown platform | [www.comune.lodrino.bs.it](https://www.comune.lodrino.bs.it/Amministrazione-Trasparente) | www.comune.lodrino.bs.it | – |
+| 017091 | Lograto | unknown platform | [www.comune.lograto.bs.it](https://www.comune.lograto.bs.it/Amministrazione-Trasparente) | www.comune.lograto.bs.it | – |
+| 017092 | Lonato del Garda | unknown platform | [www.comune.lonato.bs.it](https://www.comune.lonato.bs.it/amministrazione/amministrazione-trasparente) | Drupal 9 (https://www.drupal.org) | – |
+| 017094 | Losine | unknown platform | [www.comune.losine.bs.it](https://www.comune.losine.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.losine.bs.it | – |
+| 017097 | Maclodio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 017098 | Magasa | website unreachable | – | – | no usable website address in IndicePA |
+| 017101 | Malonno | unknown platform | [www.comune.malonno.bs.it](https://www.comune.malonno.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.malonno.bs.it | – |
+| 017102 | Manerba del Garda | unknown platform | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200775) | cloud.urbi.it | transparency page: no answer within 25 s |
+| 017103 | Manerbio | unknown platform | [www.comune.manerbio.bs.it](https://www.comune.manerbio.bs.it/Amministrazione-Trasparente) | www.comune.manerbio.bs.it | – |
+| 017104 | Marcheno | unknown platform | [www.comune.marcheno.bs.it](https://www.comune.marcheno.bs.it/Amministrazione-Trasparente) | www.comune.marcheno.bs.it | – |
+| 017106 | Marone | unknown platform | [www.comune.marone.bs.it](https://www.comune.marone.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.marone.bs.it | – |
+| 017107 | Mazzano | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017110 | Monno | unknown platform | [www.comune.monno.bs.it](https://www.comune.monno.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.monno.bs.it | – |
+| 017115 | Mura | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017116 | Muscoline | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017118 | Niardo | unknown platform | [www.comune.niardo.bs.it](https://www.comune.niardo.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.niardo.bs.it | – |
+| 017119 | Nuvolento | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017120 | Nuvolera | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017121 | Odolo | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017123 | Ome | unknown platform | [www.comune.ome.bs.it](https://www.comune.ome.bs.it/Amministrazione-Trasparente) | www.comune.ome.bs.it | – |
+| 017124 | Ono San Pietro | unknown platform | [www.comune.ono-san-pietro.bs.it](https://www.comune.ono-san-pietro.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.ono-san-pietro.bs.it | – |
+| 017128 | Ossimo | unknown platform | [www.comune.ossimo.bs.it](https://www.comune.ossimo.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.ossimo.bs.it | – |
+| 017131 | Paisco Loveno | unknown platform | [www.comune.paisco-loveno.bs.it](https://www.comune.paisco-loveno.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.paisco-loveno.bs.it | – |
+| 017132 | Paitone | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017137 | Pavone del Mella | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 017139 | Pertica Alta | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017140 | Pertica Bassa | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017142 | Pian Camuno | unknown platform | [www.comune.piancamuno.bs.it](https://www.comune.piancamuno.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.piancamuno.bs.it | – |
+| 017143 | Pisogne | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 017144 | Polaveno | unknown platform | [www.comune.polaveno.bs.it](https://www.comune.polaveno.bs.it/Amministrazione-Trasparente) | www.comune.polaveno.bs.it | – |
+| 017145 | Polpenazze del Garda | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 017147 | Poncarale | robots blocked | [poncarale.halleyegov.it](https://poncarale.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 017148 | Ponte di Legno | unknown platform | [www.comune.ponte-di-legno.bs.it](https://www.comune.ponte-di-legno.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.ponte-di-legno.bs.it | – |
+| 017149 | Pontevico | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 017151 | Pozzolengo | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 017152 | Pralboino | unknown platform | [www.comune.pralboino.bs.it](https://www.comune.pralboino.bs.it/Amministrazione-Trasparente) | www.comune.pralboino.bs.it | – |
+| 017153 | Preseglie | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017155 | Prevalle | unknown platform | [www.comune.prevalle.bs.it](https://www.comune.prevalle.bs.it/amministrazione-trasparente) | www.comune.prevalle.bs.it | – |
+| 017157 | Provagliovalsabbia | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017159 | Quinzano d'Oglio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 017161 | Rezzato | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017164 | Roe' Volciano | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017166 | Rovato | robots blocked | [trasparenza.comune.rovato.bs.it](https://trasparenza.comune.rovato.bs.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 017168 | Sabbio Chiese | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017169 | Sale Marasino | unknown platform | [www.comune.sale-marasino.bs.it](https://www.comune.sale-marasino.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.sale-marasino.bs.it | – |
+| 017170 | Salo' | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017173 | San Zeno Naviglio | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017174 | Sarezzo | unknown platform | [comune.sarezzo.bs.it](https://comune.sarezzo.bs.it/amministrazione-trasparente) | comune.sarezzo.bs.it | – |
+| 017175 | Saviore dell'Adamello | unknown platform | [www.comune.saviore-delladamello.bs.it](https://www.comune.saviore-delladamello.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.saviore-delladamello.bs.it | – |
+| 017176 | Sellero | unknown platform | [www.comune.sellero.bs.it](https://www.comune.sellero.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.sellero.bs.it | – |
+| 017178 | Serle | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017179 | Sirmione | robots blocked | [comunedisirmione-my.sharepoint.com](https://comunedisirmione-my.sharepoint.com/:f:/g/personal/videoconferenza_sirmionebs_it/ErQ0aFRwWmVFrIvdEPs1hEsBBX8dx0uiWUKJrvcZ6xsldQ?e=J60j2R) | comunedisirmione-my.sharepoint.com | transparency page: robots.txt forbids automated access |
+| 017181 | Sonico | unknown platform | [www.comune.sonico.bs.it](https://www.comune.sonico.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.sonico.bs.it | – |
+| 017182 | Sulzano | unknown platform | [www.comune.sulzano.bs.it](https://www.comune.sulzano.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.sulzano.bs.it | – |
+| 017184 | Temu' | unknown platform | [www.comune.temu.bs.it](https://www.comune.temu.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.temu.bs.it | – |
+| 017187 | Toscolano Maderno | no transparency link | – | server: Apache | no link to 'Amministrazione trasparente' on the home page |
+| 017188 | Travagliato | robots blocked | – | – | website: robots.txt forbids automated access |
+| 017191 | Treviso Bresciano | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017192 | Urago D' Oglio | unknown platform | [www.comune.uragodoglio.bs.it](https://www.comune.uragodoglio.bs.it/documenti/2186738/amministrazione-trasparente) | www.comune.uragodoglio.bs.it | – |
+| 017193 | Vallio Terme | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017195 | Verolanuova | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 017197 | Vestone | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017198 | Vezza d'Oglio | unknown platform | [www.comune.vezza-d-oglio.bs.it](https://www.comune.vezza-d-oglio.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.vezza-d-oglio.bs.it | – |
+| 017201 | Villanuova sul Clisi | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017202 | Vione | unknown platform | [www.comune.vione.bs.it](https://www.comune.vione.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.vione.bs.it | – |
+| 017203 | Visano | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 017204 | Vobarno | website unreachable | – | server: Apache | website: anti-bot challenge page instead of content (retry later) |
+| 017205 | Zone | unknown platform | [www.comune.zone.bs.it](https://www.comune.zone.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.zone.bs.it | – |
 | 056002 | Arlena di Castro | website unreachable | – | – | no usable website address in IndicePA |
 | 056004 | Barbarano Romano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 056007 | Blera | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
@@ -3567,6 +4087,979 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 010065 | Valbrevenna | [comune.valbrevenna.ge.it](https://comune.valbrevenna.ge.it/) | wordpress-agid | – | – |
 | 010066 | Vobbia | [comune.vobbia.ge.it](https://comune.vobbia.ge.it/) | – | – | – |
 | 010067 | Zoagli | [www.comune.zoagli.ge.it](https://www.comune.zoagli.ge.it/it) | municipium | halley | planned |
+| 011001 | Ameglia | [www.comune.ameglia.sp.it](https://www.comune.ameglia.sp.it/) | halley | halley | planned |
+| 011002 | Arcola | [www.comune.arcola.sp.it](https://www.comune.arcola.sp.it/) | halley | halley | planned |
+| 011003 | Beverino | [www.comune.beverino.sp.it](https://www.comune.beverino.sp.it/hh/index.php) | wordpress | halley | planned |
+| 011004 | Bolano | [www.comune.bolano.sp.it](https://www.comune.bolano.sp.it/it) | municipium | maggioli-jcitygov | available |
+| 011005 | Bonassola | [www.comune.bonassola.sp.it](https://www.comune.bonassola.sp.it/) | halley | halley | planned |
+| 011006 | Borghetto di Vara | [www.comune.borghettodivara.sp.it](https://www.comune.borghettodivara.sp.it/it) | municipium | apkappa-hypersic | available |
+| 011007 | Brugnato | [comune.brugnato.sp.it](https://comune.brugnato.sp.it/) | wordpress-agid | – | – |
+| 011008 | Calice al Cornoviglio | [www.comune.calicealcornoviglio.sp.it](https://www.comune.calicealcornoviglio.sp.it/) | halley | halley | planned |
+| 011009 | Carro | [www.comune.carro.sp.it](https://www.comune.carro.sp.it/) | halley | halley | planned |
+| 011010 | Carrodano | [www.comune.carrodano.sp.it](https://www.comune.carrodano.sp.it/hh/index.php) | – | halley | planned |
+| 011011 | Castelnuovo Magra | [comune.castelnuovomagra.sp.it](https://comune.castelnuovomagra.sp.it/it-it/home) | – | halley | planned |
+| 011012 | Deiva Marina | [www.comune.deivamarina.sp.it](https://www.comune.deivamarina.sp.it/) | halley | halley | planned |
+| 011013 | Follo | [www.comune.follo.sp.it](https://www.comune.follo.sp.it/) | halley | halley | planned |
+| 011014 | Framura | [www.comune.framura.sp.it](https://www.comune.framura.sp.it/) | halley | halley | planned |
+| 011015 | La Spezia | [www.comune.laspezia.it](https://www.comune.laspezia.it/) | – | – | – |
+| 011016 | Lerici | [www.comune.lerici.sp.it](https://www.comune.lerici.sp.it/) | halley | halley | planned |
+| 011017 | Levanto | [comune.levanto.sp.it](https://comune.levanto.sp.it/) | wordpress-agid | halley | planned |
+| 011018 | Maissana | [www.comune.maissana.sp.it](https://www.comune.maissana.sp.it/hh/index.php) | – | halley | planned |
+| 011019 | Monterosso al Mare | [www.comune.monterosso.sp.it](https://www.comune.monterosso.sp.it/) | halley | halley | planned |
+| 011020 | Luni | [www.comune.luni.sp.it](https://www.comune.luni.sp.it/it-it/home) | – | dg-egov | none |
+| 011021 | Pignone | [www.comune.pignone.sp.it](https://www.comune.pignone.sp.it/) | wordpress-agid | halley | planned |
+| 011022 | Porto Venere | [www.comune.portovenere.sp.it](https://www.comune.portovenere.sp.it/) | halley | halley | planned |
+| 011023 | Ricco' del Golfo di Spezia | [www.comune.riccodelgolfo.sp.it](https://www.comune.riccodelgolfo.sp.it/) | halley | halley | planned |
+| 011024 | Riomaggiore | [www.comune.riomaggiore.sp.it](https://www.comune.riomaggiore.sp.it/) | wordpress | halley | planned |
+| 011025 | Rocchetta di Vara | [www.comune.rocchettadivara.sp.it](https://www.comune.rocchettadivara.sp.it/hh/index.php) | – | halley | planned |
+| 011026 | Santo Stefano di Magra | [www.comune.santostefanodimagra.sp.it](https://www.comune.santostefanodimagra.sp.it/) | halley | halley | planned |
+| 011027 | Sarzana | [www.comune.sarzana.sp.it](https://www.comune.sarzana.sp.it/) | joomla | – | – |
+| 011028 | Sesta Godano | [www.comunesestagodano.sp.it](https://www.comunesestagodano.sp.it/) | – | – | – |
+| 011029 | Varese Ligure | [www.comune.vareseligure.sp.it](https://www.comune.vareseligure.sp.it/hh/index.php) | – | halley | planned |
+| 011030 | Vernazza | [www.comune.vernazza.sp.it](https://www.comune.vernazza.sp.it/hh/index.php) | – | halley | planned |
+| 011031 | Vezzano Ligure | [www.comune.vezzanoligure.sp.it](https://www.comune.vezzanoligure.sp.it/) | halley | halley | planned |
+| 011032 | Zignago | [www.comune.zignago.sp.it](https://www.comune.zignago.sp.it/) | halley | halley | planned |
+| 012001 | Agra | [www.comune.agra.va.it](https://www.comune.agra.va.it/hh/index.php) | – | halley | planned |
+| 012002 | Albizzate | [www.comune.albizzate.va.it](https://www.comune.albizzate.va.it/) | halley | halley | planned |
+| 012003 | Angera | [comune.angera.va.it](https://comune.angera.va.it/) | – | siscom | available |
+| 012004 | Arcisate | [comune.arcisate.va.it](https://comune.arcisate.va.it/) | – | – | – |
+| 012005 | Arsago Seprio | [www.comune.arsagoseprio.va.it](https://www.comune.arsagoseprio.va.it/) | – | comuneweb | none |
+| 012006 | Azzate | [comune.azzate.va.it](https://comune.azzate.va.it/) | – | – | – |
+| 012007 | Azzio | [www.comune.azzio.va.it](https://www.comune.azzio.va.it/hh/index.php) | – | halley | planned |
+| 012008 | Barasso | [www.comune.barasso.va.it](https://www.comune.barasso.va.it/it) | municipium | apkappa-hypersic | available |
+| 012010 | Bedero Valcuvia | [www.comune.bederovalcuvia.va.it](https://www.comune.bederovalcuvia.va.it/) | – | siscom | available |
+| 012011 | Besano | [www.comune.besano.va.it](https://www.comune.besano.va.it/) | wordpress | maggioli-jcitygov | available |
+| 012012 | Besnate | [www.comune.besnate.va.it](https://www.comune.besnate.va.it/) | – | – | – |
+| 012013 | Besozzo | [www.comune.besozzo.va.it](https://www.comune.besozzo.va.it/) | – | halley | planned |
+| 012014 | Biandronno | [comune.biandronno.va.it](https://comune.biandronno.va.it/) | – | halley | planned |
+| 012015 | Bisuschio | [www.comune.bisuschio.va.it](https://www.comune.bisuschio.va.it/) | – | apkappa-hypersic | available |
+| 012016 | Bodio Lomnago | [comune.bodiolomnago.va.it](https://comune.bodiolomnago.va.it/) | – | – | – |
+| 012017 | Brebbia | [www.comune.brebbia.va.it](https://www.comune.brebbia.va.it/hh/index.php) | – | halley | planned |
+| 012019 | Brenta | [comune.brenta.va.it](https://comune.brenta.va.it/) | – | halley | planned |
+| 012020 | Brezzo di Bedero | [comune.brezzo-di-bedero.va.it](https://comune.brezzo-di-bedero.va.it/) | – | – | – |
+| 012021 | Brinzio | [www.comune.brinzio.va.it](https://www.comune.brinzio.va.it/) | halley | halley | planned |
+| 012022 | Brissago Valtravaglia | [www.comune.brissago-valtravaglia.va.it](https://www.comune.brissago-valtravaglia.va.it/) | – | siscom | available |
+| 012023 | Brunello | [www.comune.brunello.va.it](https://www.comune.brunello.va.it/hh/index.php) | – | halley | planned |
+| 012024 | Brusimpiano | [www.comune.brusimpiano.va.it](https://www.comune.brusimpiano.va.it/it-it/home) | – | – | – |
+| 012025 | Buguggiate | [www.comune.buguggiate.va.it](https://www.comune.buguggiate.va.it/) | halley | halley | planned |
+| 012026 | Busto Arsizio | [www.comune.bustoarsizio.va.it](https://www.comune.bustoarsizio.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012027 | Cadegliano Viconago | [www.comune.cadeglianoviconago.va.it](https://www.comune.cadeglianoviconago.va.it/) | – | – | – |
+| 012029 | Cairate | [www.comune.cairate.va.it](https://www.comune.cairate.va.it/) | halley | halley | planned |
+| 012030 | Cantello | [www.comune.cantello.va.it](https://www.comune.cantello.va.it/) | – | – | – |
+| 012031 | Caravate | [www.comune.caravate.va.it](https://www.comune.caravate.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012032 | Cardano Al Campo | [comune.cardanoalcampo.va.it](https://comune.cardanoalcampo.va.it/) | wordpress | soluzionipa-openweb | none |
+| 012033 | Carnago | [www.comune.carnago.va.it](https://www.comune.carnago.va.it/) | siscom | siscom | available |
+| 012034 | Caronno Pertusella | [www.comune.caronnopertusella.va.it](https://www.comune.caronnopertusella.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012035 | Caronno Varesino | [www.comune.caronnovaresino.va.it](https://www.comune.caronnovaresino.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012036 | Casale Litta | [www.comune.casalelitta.va.it](https://www.comune.casalelitta.va.it/) | halley | halley | planned |
+| 012037 | Casalzuigno | [www.comune.casalzuigno.va.it](https://www.comune.casalzuigno.va.it/) | halley | halley | planned |
+| 012038 | Casciago | [comune.casciago.va.it](https://comune.casciago.va.it/) | wordpress-agid | apkappa-hypersic | available |
+| 012039 | Casorate Sempione | [www.comune.casoratesempione.va.it](https://www.comune.casoratesempione.va.it/) | – | comuneweb | none |
+| 012040 | Cassano Magnago | [www.comune.cassanomagnago.va.it](https://www.comune.cassanomagnago.va.it/) | wordpress-agid | maggioli-jcitygov | available |
+| 012041 | Cassano Valcuvia | [www.comune.cassanovalcuvia.va.it](https://www.comune.cassanovalcuvia.va.it/hh/index.php) | – | halley | planned |
+| 012042 | Castellanza | [www.comune.castellanza.va.it](https://www.comune.castellanza.va.it/) | – | – | – |
+| 012043 | Castello Cabiaglio | [www.comune.castellocabiaglio.va.it](https://www.comune.castellocabiaglio.va.it/) | halley | halley | planned |
+| 012044 | Castelseprio | [www.comune.castelseprio.va.it](https://www.comune.castelseprio.va.it/) | halley | halley | planned |
+| 012045 | Castelveccana | [www.comune.castelveccana.va.it](https://www.comune.castelveccana.va.it/) | halley | halley | planned |
+| 012046 | Castiglione Olona | [www.comune.castiglione-olona.va.it](https://www.comune.castiglione-olona.va.it/) | halley | halley | planned |
+| 012047 | Castronno | [comune.castronno.va.it](https://comune.castronno.va.it/) | – | halley | planned |
+| 012048 | Cavaria con Premezzo | [www.comune.cavariaconpremezzo.va.it](https://www.comune.cavariaconpremezzo.va.it/) | – | – | – |
+| 012049 | Cazzago Brabbia | [www.comune.cazzagobrabbia.va.it](https://www.comune.cazzagobrabbia.va.it/hh/index.php) | – | halley | planned |
+| 012050 | Cislago | [comune.cislago.va.it](https://comune.cislago.va.it/) | – | siscom | available |
+| 012051 | Cittiglio | [www.comune.cittiglio.va.it](https://www.comune.cittiglio.va.it/) | halley | halley | planned |
+| 012052 | Clivio | [comune.clivio.va.it](https://comune.clivio.va.it/) | – | apkappa-hypersic | available |
+| 012053 | Cocquio Trevisago | [comune.cocquio-trevisago.va.it](https://comune.cocquio-trevisago.va.it/) | – | maggioli-jcitygov | available |
+| 012054 | Comabbio | [comune.comabbio.va.it](https://comune.comabbio.va.it/) | – | – | – |
+| 012055 | Comerio | [www.comune.comerio.va.it](https://www.comune.comerio.va.it/) | – | – | – |
+| 012056 | Cremenaga | [www.comune.cremenaga.va.it](https://www.comune.cremenaga.va.it/) | halley | halley | planned |
+| 012057 | Crosio della Valle | [www.comune.crosiodellavalle.va.it](https://www.comune.crosiodellavalle.va.it/) | halley | halley | planned |
+| 012058 | Cuasso al Monte | [www.comune.cuassoalmonte.va.it](https://www.comune.cuassoalmonte.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012059 | Cugliate Fabiasco | [www.comune.cugliatefabiasco.va.it](https://www.comune.cugliatefabiasco.va.it/hh/index.php) | – | halley | planned |
+| 012060 | Cunardo | [www.comune.cunardo.va.it](https://www.comune.cunardo.va.it/) | halley | halley | planned |
+| 012061 | Curiglia Con Monteviasco | [www.comune.curigliaconmonteviasco.va.it](https://www.comune.curigliaconmonteviasco.va.it/hh/index.php) | – | halley | planned |
+| 012062 | Cuveglio | [www.comune.cuveglio.va.it](https://www.comune.cuveglio.va.it/) | halley | halley | planned |
+| 012063 | Cuvio | [www.comune.cuvio.va.it](https://www.comune.cuvio.va.it/) | halley | halley | planned |
+| 012064 | Daverio | [www.comune.daverio.va.it](https://www.comune.daverio.va.it/) | – | – | – |
+| 012065 | Dumenza | [www.comune.dumenza.va.it](https://www.comune.dumenza.va.it/hh/index.php) | – | halley | planned |
+| 012066 | Duno | [www.comune.duno.va.it](https://www.comune.duno.va.it/hh/index.php) | – | halley | planned |
+| 012067 | Fagnano Olona | [comune.fagnanoolona.va.it](https://comune.fagnanoolona.va.it/) | wordpress | soluzionipa-openweb | none |
+| 012068 | Ferno | [comune.ferno.va.it](https://comune.ferno.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012069 | Ferrera di Varese | [www.comune.ferreradivarese.va.it](https://www.comune.ferreradivarese.va.it/) | halley | halley | planned |
+| 012070 | Gallarate | [www.comune.gallarate.va.it](https://www.comune.gallarate.va.it/) | wordpress-agid | – | – |
+| 012071 | Galliate Lombardo | [www.comune.galliatelombardo.va.it](https://www.comune.galliatelombardo.va.it/) | wordpress | – | – |
+| 012072 | Gavirate | [www.comune.gavirate.va.it](https://www.comune.gavirate.va.it/hh/index.php) | – | halley | planned |
+| 012073 | Gazzada Schianno | [www.comune.gazzada-schianno.va.it](https://www.comune.gazzada-schianno.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012074 | Gemonio | [comune.gemonio.va.it](https://comune.gemonio.va.it/) | halley | halley | planned |
+| 012075 | Gerenzano | [www.comune.gerenzano.va.it](https://www.comune.gerenzano.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012076 | Germignaga | [www.comune.germignaga.va.it](https://www.comune.germignaga.va.it/it-it/home) | – | – | – |
+| 012077 | Golasecca | [www.comune.golasecca.va.it](https://www.comune.golasecca.va.it/it-it/home) | – | – | – |
+| 012078 | Gorla Maggiore | [www.comune.gorlamaggiore.va.it](https://www.comune.gorlamaggiore.va.it/) | siscom | siscom | available |
+| 012079 | Gorla Minore | [comune.gorlaminore.va.it](https://comune.gorlaminore.va.it/) | – | dg-egov | none |
+| 012080 | Gornate Olona | [www.comune.gornateolona.va.it](https://www.comune.gornateolona.va.it/) | halley | halley | planned |
+| 012081 | Grantola | [www.comune.grantola.va.it](https://www.comune.grantola.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012082 | Inarzo | [comune.inarzo.va.it](https://comune.inarzo.va.it/) | – | apkappa-hypersic | available |
+| 012083 | Induno Olona | [www.comune.induno-olona.va.it](https://www.comune.induno-olona.va.it/) | – | – | – |
+| 012084 | Ispra | [www.comune.ispra.va.it](https://www.comune.ispra.va.it/) | – | – | – |
+| 012085 | Jerago con Orago | [comune.jeragoconorago.va.it](https://comune.jeragoconorago.va.it/) | wordpress-agid | apkappa-hypersic | available |
+| 012086 | Lavena Ponte Tresa | [comune.lavenapontetresa.va.it](https://comune.lavenapontetresa.va.it/) | – | – | – |
+| 012087 | Laveno Mombello | [www.comune.laveno.va.it](https://www.comune.laveno.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012088 | Leggiuno | [comune.leggiuno.va.it](https://comune.leggiuno.va.it/) | – | halley | planned |
+| 012089 | Lonate Ceppino | [comune.lonateceppino.va.it](https://comune.lonateceppino.va.it/) | – | siscom | available |
+| 012090 | Lonate Pozzolo | [www.comune.lonatepozzolo.va.it](https://www.comune.lonatepozzolo.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012091 | Lozza | [www.comune.lozza.va.it](https://www.comune.lozza.va.it/) | halley | halley | planned |
+| 012092 | Luino | [www.comune.luino.va.it](https://www.comune.luino.va.it/) | – | apkappa-hypersic | available |
+| 012093 | Luvinate | [www.comune.luvinate.va.it](https://www.comune.luvinate.va.it/) | halley | halley | planned |
+| 012096 | Malnate | [comune.malnate.va.it](https://comune.malnate.va.it/) | wordpress | – | – |
+| 012097 | Marchirolo | [www.comune.marchirolo.varese.it](https://www.comune.marchirolo.varese.it/) | – | siscom | available |
+| 012098 | Marnate | [www.comune.marnate.va.it](https://www.comune.marnate.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012099 | Marzio | [www.comunemarzio.it](https://www.comunemarzio.it/) | – | – | – |
+| 012100 | Masciago Primo | [www.comune.masciagoprimo.va.it](https://www.comune.masciagoprimo.va.it/) | halley | halley | planned |
+| 012101 | Mercallo | [www.comune.mercallo.va.it](https://www.comune.mercallo.va.it/hh/index.php) | – | halley | planned |
+| 012102 | Mesenzana | [www.comune.mesenzana.va.it](https://www.comune.mesenzana.va.it/) | – | siscom | available |
+| 012103 | Montegrino Valtravaglia | [www.comune.montegrino-valtravaglia.va.it](https://www.comune.montegrino-valtravaglia.va.it/it-it/home) | – | – | – |
+| 012104 | Monvalle | [www.comune.monvalle.va.it](https://www.comune.monvalle.va.it/) | halley | halley | planned |
+| 012105 | Morazzone | [www.comune.morazzone.va.it](https://www.comune.morazzone.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012106 | Mornago | [www.comune.mornago.va.it](https://www.comune.mornago.va.it/) | halley | halley | planned |
+| 012107 | Oggiona con Santo Stefano | [www.comune.oggionaconsantostefano.va.it](https://www.comune.oggionaconsantostefano.va.it/) | halley | halley | planned |
+| 012108 | Olgiate Olona | [comune.olgiateolona.va.it](https://comune.olgiateolona.va.it/) | – | halley | planned |
+| 012109 | Origgio | [comune.origgio.va.it](https://comune.origgio.va.it/) | municipium | – | – |
+| 012110 | Orino | [www.comune.orino.va.it](https://www.comune.orino.va.it/hh/index.php) | – | halley | planned |
+| 012113 | Porto Ceresio | [www.comune.portoceresio.va.it](https://www.comune.portoceresio.va.it/) | halley | halley | planned |
+| 012114 | Porto Valtravaglia | [comune.portovaltravaglia.va.it](https://comune.portovaltravaglia.va.it/) | – | – | – |
+| 012115 | Rancio Valcuvia | [www.comune.ranciovalcuvia.va.it](https://www.comune.ranciovalcuvia.va.it/) | halley | halley | planned |
+| 012116 | Ranco | [www.comune.ranco.va.it](https://www.comune.ranco.va.it/) | halley | halley | planned |
+| 012117 | Saltrio | [comune.saltrio.va.it](https://comune.saltrio.va.it/) | – | – | – |
+| 012118 | Samarate | [www.comune.samarate.va.it](https://www.comune.samarate.va.it/) | opencity | soluzionipa-openweb | none |
+| 012119 | Saronno | [www.comune.saronno.va.it](https://www.comune.saronno.va.it/) | – | soluzionipa-openweb | none |
+| 012120 | Sesto Calende | [www.comune.sesto-calende.va.it](https://www.comune.sesto-calende.va.it/) | – | maggioli-jcitygov | available |
+| 012121 | Solbiate Arno | [www.comune.solbiate-arno.va.it](https://www.comune.solbiate-arno.va.it/) | joomla | apkappa-hypersic | available |
+| 012122 | Solbiate Olona | [www.comune.solbiateolona.va.it](https://www.comune.solbiateolona.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012123 | Somma Lombardo | [comune.sommalombardo.va.it](https://comune.sommalombardo.va.it/) | wordpress | – | – |
+| 012124 | Sumirago | [www.comune.sumirago.va.it](https://www.comune.sumirago.va.it/) | halley | halley | planned |
+| 012125 | Taino | [www.comune.taino.va.it](https://www.comune.taino.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012126 | Ternate | [www.comune.ternate.va.it](https://www.comune.ternate.va.it/) | halley | halley | planned |
+| 012127 | Tradate | [www.comune.tradate.va.it](https://www.comune.tradate.va.it/) | halley | halley | planned |
+| 012128 | Travedona Monate | [www.comune.travedonamonate.va.it](https://www.comune.travedonamonate.va.it/) | halley | halley | planned |
+| 012129 | Tronzano Lago Maggiore | [www.comune.tronzanolagomaggiore.va.it](https://www.comune.tronzanolagomaggiore.va.it/hh/index.php) | – | halley | planned |
+| 012130 | Uboldo | [comune.uboldo.va.it](https://comune.uboldo.va.it/) | – | maggioli-jcitygov | available |
+| 012131 | Valganna | [www.comune.valganna.va.it](https://www.comune.valganna.va.it/) | – | siscom | available |
+| 012132 | Varano Borghi | [www.comune.varano-borghi.va.it](https://www.comune.varano-borghi.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012133 | Varese | [www.comune.varese.it](https://www.comune.varese.it/) | halley | halley | planned |
+| 012134 | Vedano Olona | [comune.vedano-olona.va.it](https://comune.vedano-olona.va.it/) | – | apkappa-hypersic | available |
+| 012136 | Venegono Inferiore | [www.comune.venegonoinferiore.va.it](https://www.comune.venegonoinferiore.va.it/it) | municipium | – | – |
+| 012137 | Venegono Superiore | [www.comune.venegonosuperiore.va.it](https://www.comune.venegonosuperiore.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012138 | Vergiate | [www.comune.vergiate.va.it](https://www.comune.vergiate.va.it/it) | municipium | – | – |
+| 012139 | Viggiu | [comune.viggiu.va.it](https://comune.viggiu.va.it/) | – | halley | planned |
+| 012140 | Vizzola Ticino | [www.comune.vizzolaticino.va.it](https://www.comune.vizzolaticino.va.it/) | halley | halley | planned |
+| 012141 | Sangiano | [www.comune.sangiano.va.it](https://www.comune.sangiano.va.it/) | halley | halley | planned |
+| 012142 | Maccagno con Pino e Veddasca | [www.comune.maccagnoconpinoeveddasca.va.it](https://www.comune.maccagnoconpinoeveddasca.va.it/it) | municipium | maggioli-jcitygov | available |
+| 012143 | Cadrezzate Con Osmate | – | – | – | – |
+| 012144 | BARDELLO CON MALGESSO E BREGANO | – | – | – | – |
+| 013003 | Albavilla | [www.comune.albavilla.co.it](https://www.comune.albavilla.co.it/) | halley | halley | planned |
+| 013004 | Albese con Cassano | [www.comune.albeseconcassano.co.it](https://www.comune.albeseconcassano.co.it/) | halley | halley | planned |
+| 013005 | Albiolo | [comune.albiolo.co.it](https://comune.albiolo.co.it/) | – | halley | planned |
+| 013006 | Alserio | [www.comune.alserio.co.it](https://www.comune.alserio.co.it/) | halley | halley | planned |
+| 013007 | Alzate Brianza | [www.comune.alzate-brianza.co.it](https://www.comune.alzate-brianza.co.it/) | halley | halley | planned |
+| 013009 | Anzano del Parco | [www.comune.anzano.co.it](https://www.comune.anzano.co.it/) | halley | halley | planned |
+| 013010 | Appiano Gentile | [comune.appianogentile.co.it](https://comune.appianogentile.co.it/) | – | – | – |
+| 013011 | Argegno | [www.comune.argegno.co.it](https://www.comune.argegno.co.it/) | halley | halley | planned |
+| 013012 | Arosio | [www.comune.arosio.co.it](https://www.comune.arosio.co.it/) | halley | halley | planned |
+| 013013 | Asso | [www.comune.asso.co.it](https://www.comune.asso.co.it/) | halley | halley | planned |
+| 013015 | Barni | [www.comune.barni.co.it](https://www.comune.barni.co.it/) | halley | halley | planned |
+| 013021 | Bene Lario | [www.comune.benelario.co.it](https://www.comune.benelario.co.it/) | wordpress-agid | – | – |
+| 013022 | Beregazzo Con Figliaro | [www.comune.beregazzoconfigliaro.co.it](https://www.comune.beregazzoconfigliaro.co.it/) | – | siscom | available |
+| 013023 | Binago | [comune.binago.co.it](https://comune.binago.co.it/) | – | halley | planned |
+| 013024 | Bizzarone | [comune.bizzarone.co.it](https://comune.bizzarone.co.it/) | wordpress | – | – |
+| 013025 | Blessagno | [www.comune.blessagno.co.it](https://www.comune.blessagno.co.it/) | halley | halley | planned |
+| 013026 | Blevio | [www.comune.blevio.co.it](https://www.comune.blevio.co.it/) | halley | halley | planned |
+| 013028 | Bregnano | [www.comune.bregnano.co.it](https://www.comune.bregnano.co.it/) | halley | halley | planned |
+| 013029 | Brenna | [www.comune.brenna.co.it](https://www.comune.brenna.co.it/) | halley | halley | planned |
+| 013030 | Brienno | [www.comune.brienno.co.it](https://www.comune.brienno.co.it/hh/index.php) | – | halley | planned |
+| 013032 | Brunate | [www.comune.brunate.co.it](https://www.comune.brunate.co.it/it) | municipium | maggioli-jcitygov | available |
+| 013034 | Bulgarograsso | [www.comune.bulgarograsso.co.it](https://www.comune.bulgarograsso.co.it/) | halley | halley | planned |
+| 013035 | Cabiate | [www.comune.cabiate.co.it](https://www.comune.cabiate.co.it/) | opencity | maggioli-jcitygov | available |
+| 013036 | Cadorago | [www.comune.cadorago.co.it](https://www.comune.cadorago.co.it/) | halley | halley | planned |
+| 013037 | Caglio | [www.comune.caglio.co.it](https://www.comune.caglio.co.it/hh/index.php) | – | halley | planned |
+| 013040 | Campione d'Italia | [www.comune.campione-d-italia.co.it](https://www.comune.campione-d-italia.co.it/) | halley | halley | planned |
+| 013041 | Cantu' | [www.comune.cantu.co.it](https://www.comune.cantu.co.it/) | halley | halley | planned |
+| 013042 | Canzo | [www.comune.canzo.co.it](https://www.comune.canzo.co.it/) | halley | halley | planned |
+| 013043 | Capiago Intimiano | [www.comune.capiago-intimiano.co.it](https://www.comune.capiago-intimiano.co.it/) | halley | halley | planned |
+| 013044 | Carate Urio | [www.comune.carateurio.co.it](https://www.comune.carateurio.co.it/) | halley | halley | planned |
+| 013045 | Carbonate | [www.comune.carbonate.co.it](https://www.comune.carbonate.co.it/) | halley | halley | planned |
+| 013046 | Carimate | [www.comune.carimate.co.it](https://www.comune.carimate.co.it/it) | municipium | maggioli-jcitygov | available |
+| 013047 | Carlazzo | [www.comune.carlazzo.co.it](https://www.comune.carlazzo.co.it/) | halley | halley | planned |
+| 013048 | Carugo | [www.comune.carugo.co.it](https://www.comune.carugo.co.it/it) | municipium | maggioli-jcitygov | available |
+| 013052 | Caslino D'Erba | [www.comune.caslinoderba.co.it](https://www.comune.caslinoderba.co.it/) | halley | halley | planned |
+| 013053 | Casnate Con Bernate | [www.comune.casnateconbernate.co.it](https://www.comune.casnateconbernate.co.it/) | halley | halley | planned |
+| 013055 | Cassina Rizzardi | [www.comune.cassinarizzardi.co.it](https://www.comune.cassinarizzardi.co.it/it) | municipium | apkappa-hypersic | available |
+| 013058 | Castelmarte | [www.comune.castelmarte.co.it](https://www.comune.castelmarte.co.it/) | halley | halley | planned |
+| 013059 | Castelnuovo Bozzente | [www.comune.castelnuovobozzente.co.it](https://www.comune.castelnuovobozzente.co.it/) | – | siscom | available |
+| 013062 | Cavargna | [www.comune.cavargna.co.it](https://www.comune.cavargna.co.it/) | wordpress-agid | wordpress-wpgov-trasparenza | none |
+| 013063 | Cerano D'Intelvi | [www.comune.ceranodintelvi.co.it](https://www.comune.ceranodintelvi.co.it/) | halley | halley | planned |
+| 013064 | Cermenate | [www.comune.cermenate.co.it](https://www.comune.cermenate.co.it/it) | municipium | maggioli-jcitygov | available |
+| 013065 | Cernobbio | [www.comune.cernobbio.co.it](https://www.comune.cernobbio.co.it/) | halley | halley | planned |
+| 013068 | Cirimido | [www.comune.cirimido.co.it](https://www.comune.cirimido.co.it/) | halley | halley | planned |
+| 013071 | Claino con Osteno | [comune.clainoconosteno.co.it](https://comune.clainoconosteno.co.it/) | wordpress-agid | gazzetta-amministrativa | none |
+| 013074 | Colonno | [www.comune.colonno.co.it](https://www.comune.colonno.co.it/it) | municipium | apkappa-hypersic | available |
+| 013075 | Como | [www.comune.como.it](https://www.comune.como.it/) | – | halley | planned |
+| 013077 | Corrido | [www.comune.corrido.co.it](https://www.comune.corrido.co.it/hh/index.php) | – | – | – |
+| 013083 | Cremia | [www.comune.cremia.co.it](https://www.comune.cremia.co.it/) | halley | halley | planned |
+| 013084 | Cucciago | [comune.cucciago.co.it](https://comune.cucciago.co.it/) | – | halley | planned |
+| 013085 | Cusino | [www.comune.cusino.co.it](https://www.comune.cusino.co.it/) | halley | halley | planned |
+| 013087 | Dizzasco | [www.comune.dizzasco.co.it](https://www.comune.dizzasco.co.it/hh/index.php) | – | halley | planned |
+| 013089 | Domaso | [www.comune.domaso.co.it](https://www.comune.domaso.co.it/) | halley | halley | planned |
+| 013090 | Dongo | [www.comune.dongo.co.it](https://www.comune.dongo.co.it/) | halley | halley | planned |
+| 013092 | Dosso del Liro | [www.comune.dossodelliro.co.it](https://www.comune.dossodelliro.co.it/hh/index.php) | – | halley | planned |
+| 013095 | Erba | [www.comune.erba.co.it](https://www.comune.erba.co.it/it) | municipium | maggioli-jcitygov | available |
+| 013097 | Eupilio | [www.comune.eupilio.co.it](https://www.comune.eupilio.co.it/) | halley | halley | planned |
+| 013098 | Faggeto Lario | [www.comune.faggetolario.co.it](https://www.comune.faggetolario.co.it/) | halley | halley | planned |
+| 013099 | Faloppio | [www.comune.faloppio.co.it](https://www.comune.faloppio.co.it/) | – | apkappa-hypersic | available |
+| 013100 | Fenegro' | [www.comune.fenegro.co.it](https://www.comune.fenegro.co.it/) | halley | halley | planned |
+| 013101 | Figino Serenza | [www.comune.figinoserenza.co.it](https://www.comune.figinoserenza.co.it/it) | municipium | maggioli-jcitygov | available |
+| 013102 | Fino Mornasco | [www.comune.finomornasco.co.it](https://www.comune.finomornasco.co.it/) | halley | halley | planned |
+| 013106 | Garzeno | [www.comune.garzeno.co.it](https://www.comune.garzeno.co.it/it) | municipium | maggioli-jcitygov | available |
+| 013107 | Gera Lario | [www.comune.geralario.co.it](https://www.comune.geralario.co.it/) | halley | halley | planned |
+| 013110 | Grandate | [www.comune.grandate.co.it](https://www.comune.grandate.co.it/) | halley | halley | planned |
+| 013111 | Grandola ed Uniti | [www.comune.grandolaeduniti.co.it](https://www.comune.grandolaeduniti.co.it/hh/index.php) | – | halley | planned |
+| 013113 | Griante | [www.comune.griante.co.it](https://www.comune.griante.co.it/it) | municipium | apkappa-hypersic | available |
+| 013114 | Guanzate | [comune.guanzate.co.it](https://comune.guanzate.co.it/) | – | halley | planned |
+| 013118 | Inverigo | [www.comune.inverigo.co.it](https://www.comune.inverigo.co.it/) | halley | halley | planned |
+| 013119 | Laglio | [www.comune.laglio.co.it](https://www.comune.laglio.co.it/) | – | – | – |
+| 013120 | Laino | [www.comune.laino.co.it](https://www.comune.laino.co.it/hh/index.php) | – | halley | planned |
+| 013121 | Lambrugo | [www.comune.lambrugo.co.it](https://www.comune.lambrugo.co.it/) | halley | halley | planned |
+| 013123 | Lasnigo | [www.comune.lasnigo.co.it](https://www.comune.lasnigo.co.it/) | halley | halley | planned |
+| 013126 | Lezzeno | [www.comune.lezzeno.co.it](https://www.comune.lezzeno.co.it/) | halley | halley | planned |
+| 013128 | Limido Comasco | [www.comune.limidocomasco.co.it](https://www.comune.limidocomasco.co.it/) | halley | halley | planned |
+| 013129 | Lipomo | [www.comune.lipomo.co.it](https://www.comune.lipomo.co.it/) | halley | halley | planned |
+| 013130 | Livo (CO) | [www.comune.livo.co.it](https://www.comune.livo.co.it/) | halley | halley | planned |
+| 013131 | Locate Varesino | [www.comune.locatevaresino.co.it](https://www.comune.locatevaresino.co.it/) | halley | halley | planned |
+| 013133 | Lomazzo | [www.comune.lomazzo.co.it](https://www.comune.lomazzo.co.it/) | halley | halley | planned |
+| 013134 | Longone al Segrino | [www.comune.longonealsegrino.co.it](https://www.comune.longonealsegrino.co.it/hh/index.php) | – | halley | planned |
+| 013135 | Luisago | [www.comune.luisago.co.it](https://www.comune.luisago.co.it/servizi/notizie/notizie_homepage.aspx) | – | halley | planned |
+| 013136 | Lurago D'erba | [www.comune.luragoderba.co.it](https://www.comune.luragoderba.co.it/it) | municipium | maggioli-jcitygov | available |
+| 013137 | Lurago Marinone | [www.comune.luragomarinone.co.it](https://www.comune.luragomarinone.co.it/) | halley | halley | planned |
+| 013138 | Lurate Caccivio | [www.comune.luratecaccivio.co.it](https://www.comune.luratecaccivio.co.it/it) | municipium | maggioli-jcitygov | available |
+| 013139 | Magreglio | [comune.magreglio.co.it](https://comune.magreglio.co.it/) | wordpress-agid | halley | planned |
+| 013143 | Mariano Comense | [www.comune.mariano-comense.co.it](https://www.comune.mariano-comense.co.it/it) | municipium | maggioli-jcitygov | available |
+| 013144 | Maslianico | [www.comune.maslianico.co.it](https://www.comune.maslianico.co.it/hh/index.php) | – | halley | planned |
+| 013145 | Menaggio | [www.comune.menaggio.co.it](https://www.comune.menaggio.co.it/) | halley | halley | planned |
+| 013147 | Merone | [www.comune.merone.co.it](https://www.comune.merone.co.it/) | halley | halley | planned |
+| 013152 | Moltrasio | [www.comune.moltrasio.co.it](https://www.comune.moltrasio.co.it/) | halley | halley | planned |
+| 013153 | Monguzzo | [www.comune.monguzzo.co.it](https://www.comune.monguzzo.co.it/) | halley | halley | planned |
+| 013154 | Montano Lucino | [www.comune.montanolucino.co.it](https://www.comune.montanolucino.co.it/it) | municipium | maggioli-jcitygov | available |
+| 013155 | Montemezzo | [comune.montemezzo.co.it](https://comune.montemezzo.co.it/) | halley | halley | planned |
+| 013157 | Montorfano | [www.comune.montorfano.co.it](https://www.comune.montorfano.co.it/) | halley | halley | planned |
+| 013159 | Mozzate | [www.comune.mozzate.co.it](https://www.comune.mozzate.co.it/) | halley | halley | planned |
+| 013160 | Musso | [www.comune.musso.co.it](https://www.comune.musso.co.it/) | halley | halley | planned |
+| 013161 | Nesso | [comune.nesso.co.it](https://comune.nesso.co.it/) | wordpress-agid | halley | planned |
+| 013163 | Novedrate | [www.comune.novedrate.co.it](https://www.comune.novedrate.co.it/it) | municipium | maggioli-jcitygov | available |
+| 013165 | Olgiate Comasco | [comune.olgiate-comasco.co.it](https://comune.olgiate-comasco.co.it/) | – | – | – |
+| 013169 | Oltrona di San Mamette | [www.comune.oltronadisanmamette.co.it](https://www.comune.oltronadisanmamette.co.it/hh/index.php) | – | halley | planned |
+| 013170 | Orsenigo | [www.comune.orsenigo.co.it](https://www.comune.orsenigo.co.it/) | halley | halley | planned |
+| 013178 | Peglio | [www.comune.peglio.co.it](https://www.comune.peglio.co.it/) | halley | halley | planned |
+| 013183 | Pianello del Lario | [www.comune.pianellodellario.co.it](https://www.comune.pianellodellario.co.it/) | halley | halley | planned |
+| 013184 | Pigra | [www.comune.pigra.co.it](https://www.comune.pigra.co.it/) | halley | halley | planned |
+| 013185 | Plesio | [www.comune.plesio.co.it](https://www.comune.plesio.co.it/) | halley | halley | planned |
+| 013186 | Pognana Lario | [www.comune.pognanalario.co.it](https://www.comune.pognanalario.co.it/) | halley | halley | planned |
+| 013187 | Ponna | [www.comune.ponna.co.it](https://www.comune.ponna.co.it/hh/index.php) | – | halley | planned |
+| 013188 | Ponte Lambro | [www.comune.pontelambro.co.it](https://www.comune.pontelambro.co.it/it) | municipium | maggioli-jcitygov | available |
+| 013189 | Porlezza | [www.comune.porlezza.co.it](https://www.comune.porlezza.co.it/) | wordpress-agid | halley | planned |
+| 013192 | Proserpio | [www.comune.proserpio.co.it](https://www.comune.proserpio.co.it/) | halley | halley | planned |
+| 013193 | Pusiano | [comune.pusiano.co.it](https://comune.pusiano.co.it/) | wordpress-agid | halley | planned |
+| 013195 | Rezzago | [www.comune.rezzago.co.it](https://www.comune.rezzago.co.it/) | halley | halley | planned |
+| 013197 | Rodero | [www.comune.rodero.co.it](https://www.comune.rodero.co.it/) | halley | halley | planned |
+| 013201 | Rovellasca | [www.comune.rovellasca.co.it](https://www.comune.rovellasca.co.it/) | halley | halley | planned |
+| 013202 | Rovello Porro | [www.comune.rovelloporro.co.it](https://www.comune.rovelloporro.co.it/) | halley | halley | planned |
+| 013203 | Sala Comacina | [www.comune.salacomacina.co.it](https://www.comune.salacomacina.co.it/hh/index.php) | – | halley | planned |
+| 013204 | San Bartolomeo Val Cavargna | [www.comune.sanbartolomeovalcavargna.co.it](https://www.comune.sanbartolomeovalcavargna.co.it/) | wordpress-agid | wordpress-wpgov-trasparenza | none |
+| 013206 | San Fermo della Battaglia | [www.comune.sanfermodellabattaglia.co.it](https://www.comune.sanfermodellabattaglia.co.it/) | halley | halley | planned |
+| 013207 | San Nazzaro Val Cavargna | [www.comune.sannazzarovalcavargna.co.it](https://www.comune.sannazzarovalcavargna.co.it/) | wordpress-agid | wordpress-wpgov-trasparenza | none |
+| 013211 | Schignano | [www.comune.schignano.co.it](https://www.comune.schignano.co.it/) | joomla | apkappa-hypersic | available |
+| 013212 | Senna Comasco | [comune.sennacomasco.co.it](https://comune.sennacomasco.co.it/) | – | halley | planned |
+| 013216 | Sorico | [www.comune.sorico.co.it](https://www.comune.sorico.co.it/) | halley | halley | planned |
+| 013217 | Sormano | [www.comune.sormano.co.it](https://www.comune.sormano.co.it/) | halley | halley | planned |
+| 013218 | Stazzona | [www.comune.stazzona.co.it](https://www.comune.stazzona.co.it/) | halley | halley | planned |
+| 013222 | Tavernerio | [www.comune.tavernerio.co.it](https://www.comune.tavernerio.co.it/) | halley | halley | planned |
+| 013223 | Torno | [www.comune.torno.co.it](https://www.comune.torno.co.it/) | halley | halley | planned |
+| 013226 | Trezzone | [www.comune.trezzone.co.it](https://www.comune.trezzone.co.it/) | halley | halley | planned |
+| 013227 | Turate | [www.comune.turate.co.it](https://www.comune.turate.co.it/it) | municipium | maggioli-jcitygov | available |
+| 013229 | Valbrona | [www.comune.valbrona.co.it](https://www.comune.valbrona.co.it/hh/index.php) | – | halley | planned |
+| 013232 | Valmorea | [www.comune.valmorea.co.it](https://www.comune.valmorea.co.it/it) | municipium | maggioli-jcitygov | available |
+| 013233 | Val Rezzo | [www.comune.valrezzo.co.it](https://www.comune.valrezzo.co.it/) | wordpress-agid | wordpress-wpgov-trasparenza | none |
+| 013234 | Valsolda | [www.comune.valsolda.co.it](https://www.comune.valsolda.co.it/) | wordpress-agid | wordpress-wpgov-trasparenza | none |
+| 013236 | Veleso | [comune.veleso.co.it](https://comune.veleso.co.it/) | wordpress-agid | halley | planned |
+| 013238 | Veniano | [www.comune.veniano.co.it](https://www.comune.veniano.co.it/) | halley | halley | planned |
+| 013239 | Vercana | [www.comune.vercana.co.it](https://www.comune.vercana.co.it/) | halley | halley | planned |
+| 013242 | Vertemate con Minoprio | [www.comune.vertemateconminoprio.co.it](https://www.comune.vertemateconminoprio.co.it/) | halley | halley | planned |
+| 013245 | Villa Guardia | [www.comune.villaguardia.co.it](https://www.comune.villaguardia.co.it/it) | municipium | maggioli-jcitygov | available |
+| 013246 | Zelbio | [comune.zelbio.co.it](https://comune.zelbio.co.it/) | wordpress-agid | halley | planned |
+| 013248 | San Siro | [comune.sansiro.co.it](https://comune.sansiro.co.it/) | wordpress-agid | halley | planned |
+| 013249 | Gravedona Ed Uniti | [www.comune.gravedonaeduniti.co.it](https://www.comune.gravedonaeduniti.co.it/) | halley | halley | planned |
+| 013250 | Bellagio | [www.comune.bellagio.co.it](https://www.comune.bellagio.co.it/) | halley | halley | planned |
+| 013251 | Colverde | [www.comune.colverde.co.it](https://www.comune.colverde.co.it/) | wordpress | apkappa-hypersic | available |
+| 013252 | Tremezzina | [www.comune.tremezzina.co.it](https://www.comune.tremezzina.co.it/) | halley | halley | planned |
+| 013253 | Alta Valle Intelvi | [www.comune.altavalleintelvi.co.it](https://www.comune.altavalleintelvi.co.it/hh/index.php) | – | halley | planned |
+| 013254 | Centro Valle Intelvi | [www.comune.centrovalleintelvi.co.it](https://www.comune.centrovalleintelvi.co.it/hh/index.php) | – | halley | planned |
+| 013255 | Solbiate Con Cagno | [www.comune.solbiateconcagno.co.it](https://www.comune.solbiateconcagno.co.it/) | – | halley | planned |
+| 013256 | Uggiate con Ronago | [comune.uggiateconronago.co.it](https://comune.uggiateconronago.co.it/) | – | – | – |
+| 014001 | Albaredo per San Marco | [comune.albaredopersanmarco.so.it](https://comune.albaredopersanmarco.so.it/) | wordpress-agid | halley | planned |
+| 014002 | Albosaggia | [www.comune.albosaggia.so.it](https://www.comune.albosaggia.so.it/) | halley | halley | planned |
+| 014003 | Andalo Valtellino | [www.comune.andalovaltellino.so.it](https://www.comune.andalovaltellino.so.it/) | halley | halley | planned |
+| 014004 | Aprica | [comune.aprica.so.it](https://comune.aprica.so.it/) | wordpress-agid | – | – |
+| 014005 | Ardenno | [www.comune.ardenno.so.it](https://www.comune.ardenno.so.it/) | halley | halley | planned |
+| 014006 | Bema | [www.comune.bema.so.it](https://www.comune.bema.so.it/) | halley | halley | planned |
+| 014007 | Berbenno di Valtellina | [www.comune.berbenno.so.it](https://www.comune.berbenno.so.it/) | halley | halley | planned |
+| 014008 | Bianzone | [comune.bianzone.so.it](https://comune.bianzone.so.it/) | wordpress-agid | – | – |
+| 014009 | Bormio | [www.comune.bormio.so.it](https://www.comune.bormio.so.it/it) | municipium | maggioli-jcitygov | available |
+| 014010 | Buglio in Monte | [www.comune.buglioinmonte.so.it](https://www.comune.buglioinmonte.so.it/) | halley | halley | planned |
+| 014011 | Caiolo | [www.comune.caiolo.so.it](https://www.comune.caiolo.so.it/) | halley | halley | planned |
+| 014012 | Campodolcino | [www.comune.campodolcino.so.it](https://www.comune.campodolcino.so.it/) | halley | halley | planned |
+| 014013 | Caspoggio | [www.comune.caspoggio.so.it](https://www.comune.caspoggio.so.it/) | halley | halley | planned |
+| 014014 | Castello dell'Acqua | [www.comune.castellodellacqua.so.it](https://www.comune.castellodellacqua.so.it/) | halley | halley | planned |
+| 014015 | Castione Andevenno | [www.comune.castioneandevenno.so.it](https://www.comune.castioneandevenno.so.it/) | halley | halley | planned |
+| 014016 | Cedrasco | [www.comune.cedrasco.so.it](https://www.comune.cedrasco.so.it/hh/index.php) | – | halley | planned |
+| 014017 | Cercino | [www.comune.cercino.so.it](https://www.comune.cercino.so.it/) | halley | halley | planned |
+| 014018 | Chiavenna | [www.comune.chiavenna.so.it](https://www.comune.chiavenna.so.it/) | halley | halley | planned |
+| 014019 | Chiesa in Valmalenco | [www.comune.chiesainvalmalenco.so.it](https://www.comune.chiesainvalmalenco.so.it/) | halley | halley | planned |
+| 014020 | Chiuro | [www.comune.chiuro.so.it](https://www.comune.chiuro.so.it/) | halley | halley | planned |
+| 014021 | Cino | [www.comune.cino.so.it](https://www.comune.cino.so.it/) | halley | halley | planned |
+| 014022 | Civo | [www.comune.civo.so.it](https://www.comune.civo.so.it/) | halley | halley | planned |
+| 014023 | Colorina | [www.comune.colorina.so.it](https://www.comune.colorina.so.it/) | halley | halley | planned |
+| 014024 | Cosio Valtellino | [www.comune.cosiovaltellino.so.it](https://www.comune.cosiovaltellino.so.it/) | halley | halley | planned |
+| 014025 | Dazio | [www.comune.dazio.so.it](https://www.comune.dazio.so.it/) | halley | halley | planned |
+| 014026 | Delebio | [www.comune.delebio.so.it](https://www.comune.delebio.so.it/) | halley | halley | planned |
+| 014027 | Dubino | [www.comune.dubino.so.it](https://www.comune.dubino.so.it/) | halley | halley | planned |
+| 014028 | Faedo Valtellino | [www.comune.faedovaltellino.so.it](https://www.comune.faedovaltellino.so.it/) | halley | halley | planned |
+| 014029 | Forcola | [www.comune.forcola.so.it](https://www.comune.forcola.so.it/) | halley | halley | planned |
+| 014030 | Fusine | [www.comune.fusine.so.it](https://www.comune.fusine.so.it/) | halley | halley | planned |
+| 014031 | Gerola Alta | [www.comune.gerolaalta.so.it](https://www.comune.gerolaalta.so.it/) | halley | halley | planned |
+| 014032 | Gordona | [www.comune.gordona.so.it](https://www.comune.gordona.so.it/) | halley | halley | planned |
+| 014033 | Grosio | [comune.grosio.so.it](https://comune.grosio.so.it/) | wordpress-agid | – | – |
+| 014034 | Grosotto | [comune.grosotto.so.it](https://comune.grosotto.so.it/) | wordpress-agid | – | – |
+| 014035 | Madesimo | [www.comune.madesimo.so.it](https://www.comune.madesimo.so.it/) | halley | halley | planned |
+| 014036 | Lanzada | [www.comune.lanzada.so.it](https://www.comune.lanzada.so.it/) | halley | halley | planned |
+| 014037 | Livigno | [www.comune.livigno.so.it](https://www.comune.livigno.so.it/it) | municipium | maggioli-jcitygov | available |
+| 014038 | Lovero | [comune.lovero.so.it](https://comune.lovero.so.it/) | – | – | – |
+| 014039 | Mantello | [www.comune.mantello.so.it](https://www.comune.mantello.so.it/) | halley | halley | planned |
+| 014040 | Mazzo di Valtellina | [comune.mazzo.so.it](https://comune.mazzo.so.it/) | wordpress-agid | – | – |
+| 014041 | Mello | [www.comune.mello.so.it](https://www.comune.mello.so.it/) | halley | halley | planned |
+| 014043 | Mese | [www.comune.mese.so.it](https://www.comune.mese.so.it/) | halley | halley | planned |
+| 014044 | Montagna in Valtellina | [www.comune.montagnainvaltellina.so.it](https://www.comune.montagnainvaltellina.so.it/) | halley | halley | planned |
+| 014045 | Morbegno | [www.comune.morbegno.so.it](https://www.comune.morbegno.so.it/it) | municipium | apkappa-hypersic | available |
+| 014046 | Novate Mezzola | [www.comune.novatemezzola.so.it](https://www.comune.novatemezzola.so.it/hh/index.php) | – | halley | planned |
+| 014047 | Pedesina | [www.comune.pedesina.so.it](https://www.comune.pedesina.so.it/hh/index.php) | – | halley | planned |
+| 014048 | Piantedo | [www.comune.piantedo.so.it](https://www.comune.piantedo.so.it/) | halley | halley | planned |
+| 014049 | Piateda | [www.comune.piateda.so.it](https://www.comune.piateda.so.it/) | halley | halley | planned |
+| 014050 | Piuro | [www.comune.piuro.so.it](https://www.comune.piuro.so.it/) | halley | halley | planned |
+| 014051 | Poggiridenti | [www.comune.poggiridenti.so.it](https://www.comune.poggiridenti.so.it/) | halley | halley | planned |
+| 014052 | Ponte In Valtellina | [www.comune.ponteinvaltellina.so.it](https://www.comune.ponteinvaltellina.so.it/) | halley | halley | planned |
+| 014053 | Postalesio | [www.comune.postalesio.so.it](https://www.comune.postalesio.so.it/) | halley | halley | planned |
+| 014054 | Prata Camportaccio | [www.comune.pratacamportaccio.so.it](https://www.comune.pratacamportaccio.so.it/hh/index.php) | – | halley | planned |
+| 014055 | Rasura | [comune.rasura.so.it](https://comune.rasura.so.it/) | – | halley | planned |
+| 014056 | Rogolo | [www.comune.rogolo.so.it](https://www.comune.rogolo.so.it/) | halley | halley | planned |
+| 014057 | Samolaco | [www.comune.samolaco.so.it](https://www.comune.samolaco.so.it/) | halley | halley | planned |
+| 014058 | San Giacomo Filippo | [www.comune.sangiacomofilippo.so.it](https://www.comune.sangiacomofilippo.so.it/) | halley | halley | planned |
+| 014059 | Sernio | [comune.sernio.so.it](https://comune.sernio.so.it/) | wordpress-agid | – | – |
+| 014060 | Sondalo | [www.comune.sondalo.so.it](https://www.comune.sondalo.so.it/it) | municipium | maggioli-jcitygov | available |
+| 014061 | Sondrio | [comune.sondrio.it](https://comune.sondrio.it/) | wordpress-agid | – | – |
+| 014062 | Spriana | [www.comune.spriana.so.it](https://www.comune.spriana.so.it/) | halley | halley | planned |
+| 014063 | Talamona | [www.comune.talamona.so.it](https://www.comune.talamona.so.it/) | halley | halley | planned |
+| 014064 | Tartano | [www.comune.tartano.so.it](https://www.comune.tartano.so.it/hh/index.php) | wordpress | halley | planned |
+| 014065 | Teglio | [www.comune.teglio.so.it](https://www.comune.teglio.so.it/) | – | – | – |
+| 014066 | Tirano | [www.comune.tirano.so.it](https://www.comune.tirano.so.it/it) | municipium | – | – |
+| 014067 | Torre di Santa Maria | [www.comune.torredisantamaria.so.it](https://www.comune.torredisantamaria.so.it/) | halley | halley | planned |
+| 014068 | Tovo di Sant'Agata | [comune.tovo.so.it](https://comune.tovo.so.it/) | wordpress-agid | – | – |
+| 014069 | Traona | [www.comune.traona.so.it](https://www.comune.traona.so.it/) | halley | halley | planned |
+| 014070 | Tresivio | [www.comune.tresivio.so.it](https://www.comune.tresivio.so.it/) | halley | halley | planned |
+| 014071 | Valdidentro | [www.comune.valdidentro.so.it](https://www.comune.valdidentro.so.it/it) | municipium | maggioli-jcitygov | available |
+| 014072 | Valdisotto | [www.comune.valdisotto.so.it](https://www.comune.valdisotto.so.it/it) | municipium | maggioli-jcitygov | available |
+| 014073 | Valfurva | [www.comune.valfurva.so.it](https://www.comune.valfurva.so.it/it) | municipium | maggioli-jcitygov | available |
+| 014074 | Val Masino | [www.comune.valmasino.so.it](https://www.comune.valmasino.so.it/hh/index.php) | – | halley | planned |
+| 014075 | Verceia | [www.comune.verceia.so.it](https://www.comune.verceia.so.it/) | halley | halley | planned |
+| 014076 | Vervio | [comune.vervio.so.it](https://comune.vervio.so.it/) | wordpress-agid | – | – |
+| 014077 | Villa di Chiavenna | [www.comune.villadichiavenna.so.it](https://www.comune.villadichiavenna.so.it/) | halley | halley | planned |
+| 014078 | Villa di Tirano | [comune.villaditirano.so.it](https://comune.villaditirano.so.it/) | wordpress-agid | – | – |
+| 015002 | Abbiategrasso | [www.comune.abbiategrasso.mi.it](https://www.comune.abbiategrasso.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015005 | Albairate | [www.comune.albairate.mi.it](https://www.comune.albairate.mi.it/hh/index.php) | – | halley | planned |
+| 015007 | Arconate | [www.arconate.org](https://www.arconate.org/) | – | – | – |
+| 015009 | Arese | [comune.arese.mi.it](https://comune.arese.mi.it/) | wordpress | maggioli-jcitygov | available |
+| 015010 | Arluno | [comune.arluno.mi.it](https://comune.arluno.mi.it/) | – | dg-egov | none |
+| 015011 | Assago | [www.comune.assago.mi.it](https://www.comune.assago.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015012 | Bareggio | [www.comune.bareggio.mi.it](https://www.comune.bareggio.mi.it/) | wordpress | wordpress-agid | available |
+| 015014 | Basiano | [www.unione.basianomasate.mi.it](https://www.unione.basianomasate.mi.it/site/home.xsp) | – | halley | planned |
+| 015015 | Basiglio | [www.comune.basiglio.mi.it](https://www.comune.basiglio.mi.it/) | – | – | – |
+| 015016 | Bellinzago Lombardo | [comune.bellinzagolombardo.mi.it](https://comune.bellinzagolombardo.mi.it/) | wordpress | halley | planned |
+| 015019 | Bernate Ticino | [www.comune.bernateticino.mi.it](https://www.comune.bernateticino.mi.it/) | siscom | siscom | available |
+| 015022 | Besate | [www.comune.besate.mi.it](https://www.comune.besate.mi.it/) | halley | halley | planned |
+| 015024 | Binasco | [www.comune.binasco.mi.it](https://www.comune.binasco.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015026 | Boffalora Sopra Ticino | [comune.boffalorasopraticino.mi.it](https://comune.boffalorasopraticino.mi.it/) | – | – | – |
+| 015027 | Bollate | [www.comune.bollate.mi.it](https://www.comune.bollate.mi.it/it) | municipium | – | – |
+| 015032 | Bresso | [www.comune.bresso.mi.it](https://www.comune.bresso.mi.it/it) | municipium | apkappa-hypersic | available |
+| 015035 | Bubbiano | [www.comune.bubbiano.mi.it](https://www.comune.bubbiano.mi.it/) | – | – | – |
+| 015036 | Buccinasco | [www.comune.buccinasco.mi.it](https://www.comune.buccinasco.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015038 | Buscate | [www.comune.buscate.mi.it](https://www.comune.buscate.mi.it/) | – | siscom | available |
+| 015040 | Bussero | [comune.bussero.mi.it](https://comune.bussero.mi.it/) | wordpress | apkappa-hypersic | available |
+| 015041 | Busto Garolfo | [www.comune.bustogarolfo.mi.it](https://www.comune.bustogarolfo.mi.it/it-it/home) | – | – | – |
+| 015042 | Calvignasco | [www.comune.calvignasco.mi.it](https://www.comune.calvignasco.mi.it/it-it/home) | – | halley | planned |
+| 015044 | Cambiago | [www.comune.cambiago.mi.it](https://www.comune.cambiago.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015046 | Canegrate | [comune.canegrate.mi.it](https://comune.canegrate.mi.it/) | wordpress | halley | planned |
+| 015050 | Carpiano | [www.comune.carpiano.mi.it](https://www.comune.carpiano.mi.it/) | halley | halley | planned |
+| 015051 | Carugate | [www.comune.carugate.mi.it](https://www.comune.carugate.mi.it/) | halley | halley | planned |
+| 015055 | Casarile | [www.comune.casarile.mi.it](https://www.comune.casarile.mi.it/hh/index.php) | – | halley | planned |
+| 015058 | Casorezzo | [www.comune.casorezzo.mi.it](https://www.comune.casorezzo.mi.it/) | halley | halley | planned |
+| 015059 | Cassano d'Adda | [www.comune.cassanodadda.mi.it](https://www.comune.cassanodadda.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015060 | Cassina De' Pecchi | [www.comune.cassinadepecchi.mi.it](https://www.comune.cassinadepecchi.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015061 | Cassinetta di Lugagnano | [www.comune.cassinettadilugagnano.mi.it](https://www.comune.cassinettadilugagnano.mi.it/) | halley | halley | planned |
+| 015062 | Castano Primo | [www.comune.castanoprimo.mi.it](https://www.comune.castanoprimo.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015070 | Cernusco sul Naviglio | [comune.cernuscosulnaviglio.mi.it](https://comune.cernuscosulnaviglio.mi.it/) | wordpress | – | – |
+| 015071 | Cerro al Lambro | [www.comune.cerroallambro.mi.it](https://www.comune.cerroallambro.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015072 | Cerro Maggiore | [www.cerromaggiore.org](https://www.cerromaggiore.org/) | – | – | – |
+| 015074 | Cesano Boscone | [www.comune.cesano-boscone.mi.it](https://www.comune.cesano-boscone.mi.it/) | wordpress | maggioli-jcitygov | available |
+| 015076 | Cesate | [comune.cesate.mi.it](https://comune.cesate.mi.it/) | wordpress | maggioli-jcitygov | available |
+| 015077 | Cinisello Balsamo | [www.comune.cinisello-balsamo.mi.it](https://www.comune.cinisello-balsamo.mi.it/spip.php?page=explorer8) | – | – | – |
+| 015078 | Cisliano | [www.comune.cisliano.mi.it](https://www.comune.cisliano.mi.it/) | wordpress-agid | dg-egov | none |
+| 015081 | Cologno Monzese | [www.comune.colognomonzese.mi.it](https://www.comune.colognomonzese.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015082 | Colturano | [comune.colturano.mi.it](https://comune.colturano.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015085 | Corbetta | [comune.corbetta.mi.it](https://comune.corbetta.mi.it/) | – | – | – |
+| 015086 | Cormano | [www.comune.cormano.mi.it](https://www.comune.cormano.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015087 | Cornaredo | [comune.cornaredo.mi.it](https://comune.cornaredo.mi.it/) | wordpress | – | – |
+| 015093 | Corsico | [www.comune.corsico.mi.it](https://www.comune.corsico.mi.it/) | – | – | – |
+| 015096 | Cuggiono | [comune.cuggiono.mi.it](https://comune.cuggiono.mi.it/) | – | dg-egov | none |
+| 015097 | Cusago | [www.comune.cusago.mi.it](https://www.comune.cusago.mi.it/) | halley | halley | planned |
+| 015098 | Cusano Milanino | [www.comune.cusano-milanino.mi.it](https://www.comune.cusano-milanino.mi.it/) | – | – | – |
+| 015099 | Dairago | [comune.dairago.mi.it](https://comune.dairago.mi.it/) | wordpress | comuneweb | none |
+| 015101 | Dresano | [www.comune.dresano.mi.it](https://www.comune.dresano.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015103 | Gaggiano | [www.comune.gaggiano.mi.it](https://www.comune.gaggiano.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015105 | Garbagnate Milanese | [www.comune.garbagnate-milanese.mi.it](https://www.comune.garbagnate-milanese.mi.it/) | – | – | – |
+| 015106 | Gessate | [www.comune.gessate.mi.it](https://www.comune.gessate.mi.it/it) | municipium | halley | planned |
+| 015108 | Gorgonzola | [comune.gorgonzola.mi.it](https://comune.gorgonzola.mi.it/) | wordpress | maggioli-jcitygov | available |
+| 015110 | Grezzago | [www.comune.grezzago.mi.it](https://www.comune.grezzago.mi.it/hh/index.php) | – | halley | planned |
+| 015112 | Gudo Visconti | [www.comune.gudovisconti.mi.it](https://www.comune.gudovisconti.mi.it/) | halley | halley | planned |
+| 015113 | Inveruno | [comune.inveruno.mi.it](https://comune.inveruno.mi.it/) | – | – | – |
+| 015114 | Inzago | [comune.inzago.mi.it](https://comune.inzago.mi.it/) | wordpress-agid | apkappa-hypersic | available |
+| 015115 | Lacchiarella | [www.comune.lacchiarella.mi.it](https://www.comune.lacchiarella.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015116 | Lainate | [comune.lainate.mi.it](https://comune.lainate.mi.it/) | wordpress | maggioli-jcitygov | available |
+| 015118 | Legnano | [comune.legnano.mi.it](https://comune.legnano.mi.it/) | – | – | – |
+| 015122 | Liscate | [www.comune.liscate.mi.it](https://www.comune.liscate.mi.it/) | wordpress | halley | planned |
+| 015125 | Locate di Triulzi | [www.comune.locateditriulzi.mi.it](https://www.comune.locateditriulzi.mi.it/) | – | soluzionipa-openweb | none |
+| 015130 | Magenta | [comune.magenta.mi.it](https://comune.magenta.mi.it/) | wordpress | maggioli-jcitygov | available |
+| 015131 | Magnago | [comune.magnago.mi.it](https://comune.magnago.mi.it/) | wordpress | – | – |
+| 015134 | Marcallo con Casone | [comune.marcalloconcasone.mi.it](https://comune.marcalloconcasone.mi.it/) | wordpress-agid | halley | planned |
+| 015136 | Masate | [www.unione.basianomasate.mi.it](https://www.unione.basianomasate.mi.it/site/home.xsp) | – | halley | planned |
+| 015139 | Mediglia | [www.comune.mediglia.mi.it](https://www.comune.mediglia.mi.it/) | – | comuneweb | none |
+| 015140 | Melegnano | [www.comune.melegnano.mi.it](https://www.comune.melegnano.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015142 | Melzo | [www.comune.melzo.mi.it](https://www.comune.melzo.mi.it/it) | municipium | apkappa-hypersic | available |
+| 015144 | Mesero | [www.comune.mesero.mi.it](https://www.comune.mesero.mi.it/it-it/home) | – | halley | planned |
+| 015146 | Milano | [www.comune.milano.it](https://www.comune.milano.it/) | – | – | – |
+| 015150 | Morimondo | [www.comune.morimondo.mi.it](https://www.comune.morimondo.mi.it/it-it/home) | – | – | – |
+| 015151 | Motta Visconti | [comune.mottavisconti.mi.it](https://comune.mottavisconti.mi.it/) | – | apkappa-hypersic | available |
+| 015154 | Nerviano | [www.comune.nerviano.mi.it](https://www.comune.nerviano.mi.it/) | – | – | – |
+| 015155 | Nosate | [www.comune.nosate.mi.it](https://www.comune.nosate.mi.it/) | – | siscom | available |
+| 015157 | Novate Milanese | [comune.novate-milanese.mi.it](https://comune.novate-milanese.mi.it/) | – | – | – |
+| 015158 | Noviglio | [www.comune.noviglio.mi.it](https://www.comune.noviglio.mi.it/it) | municipium | apkappa-hypersic | available |
+| 015159 | Opera | [www.comune.opera.mi.it](https://www.comune.opera.mi.it/) | halley | halley | planned |
+| 015164 | Ossona | [www.comune.ossona.mi.it](https://www.comune.ossona.mi.it/it) | municipium | apkappa-hypersic | available |
+| 015165 | Ozzero | [www.comune.ozzero.mi.it](https://www.comune.ozzero.mi.it/it-it/home) | – | – | – |
+| 015166 | Paderno Dugnano | [www.comune.paderno-dugnano.mi.it](https://www.comune.paderno-dugnano.mi.it/) | – | – | – |
+| 015167 | Pantigliate | [www.comune.pantigliate.mi.it](https://www.comune.pantigliate.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015168 | Parabiago | [www.comune.parabiago.mi.it](https://www.comune.parabiago.mi.it/) | – | – | – |
+| 015169 | Paullo | [www.comune.paullo.mi.it](https://www.comune.paullo.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015170 | Pero | [www.comune.pero.mi.it](https://www.comune.pero.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015171 | Peschiera Borromeo | [www.comune.peschieraborromeo.mi.it](https://www.comune.peschieraborromeo.mi.it/it) | municipium | – | – |
+| 015172 | Pessano Con Bornago | [www.comune.pessanoconbornago.mi.it](https://www.comune.pessanoconbornago.mi.it/it) | municipium | apkappa-hypersic | available |
+| 015173 | Pieve Emanuele | [www.comune.pieveemanuele.mi.it](https://www.comune.pieveemanuele.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015175 | Pioltello | [www.comune.pioltello.mi.it](https://www.comune.pioltello.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015176 | Pogliano Milanese | [comune.poglianomilanese.mi.it](https://comune.poglianomilanese.mi.it/) | wordpress | soluzionipa-openweb | none |
+| 015177 | Pozzo D'Adda | [www.comune.pozzodadda.mi.it](https://www.comune.pozzodadda.mi.it/) | – | halley | planned |
+| 015178 | Pozzuolo Martesana | [www.comune.pozzuolomartesana.mi.it](https://www.comune.pozzuolomartesana.mi.it/) | wordpress | halley | planned |
+| 015179 | Pregnana Milanese | [comune.pregnana.mi.it](https://comune.pregnana.mi.it/) | wordpress | halley | planned |
+| 015181 | Rescaldina | [www.comune.rescaldina.mi.it](https://www.comune.rescaldina.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015182 | Rho | [www.comune.rho.mi.it](https://www.comune.rho.mi.it/it-it/home) | – | – | – |
+| 015183 | Robecchetto con Induno | [comune.robecchetto-con-induno.mi.it](https://comune.robecchetto-con-induno.mi.it/) | – | – | – |
+| 015184 | Robecco Sul Naviglio | [www.comune.robeccosulnaviglio.mi.it](https://www.comune.robeccosulnaviglio.mi.it/hh/index.php) | – | halley | planned |
+| 015185 | Rodano | [www.comune.rodano.mi.it](https://www.comune.rodano.mi.it/) | halley | halley | planned |
+| 015188 | Rosate | [www.comune.rosate.mi.it](https://www.comune.rosate.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015189 | Rozzano | [www.comune.rozzano.mi.it](https://www.comune.rozzano.mi.it/it) | municipium | – | – |
+| 015191 | San Colombano al Lambro | [www.comune.sancolombanoallambro.mi.it](https://www.comune.sancolombanoallambro.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015192 | San Donato Milanese | [www.comune.sandonatomilanese.mi.it](https://www.comune.sandonatomilanese.mi.it/) | – | – | – |
+| 015194 | San Giorgio Su Legnano | [comune.sangiorgiosulegnano.mi.it](https://comune.sangiorgiosulegnano.mi.it/) | – | soluzionipa-openweb | none |
+| 015195 | San Giuliano Milanese | [comune.sangiulianomilanese.mi.it](https://comune.sangiulianomilanese.mi.it/) | wordpress | maggioli-jcitygov | available |
+| 015200 | Santo Stefano Ticino | [comune.santostefanoticino.mi.it](https://comune.santostefanoticino.mi.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 015201 | San Vittore Olona | [www.comune.sanvittoreolona.mi.it](https://www.comune.sanvittoreolona.mi.it/) | – | gazzetta-amministrativa | none |
+| 015202 | San Zenone al Lambro | [www.comune.sanzenoneallambro.mi.it](https://www.comune.sanzenoneallambro.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015204 | Sedriano | [comune.sedriano.mi.it](https://comune.sedriano.mi.it/) | wordpress | dg-egov | none |
+| 015205 | Segrate | [www.comune.segrate.mi.it](https://www.comune.segrate.mi.it/) | – | comuneweb | none |
+| 015206 | Senago | [comune.senago.mi.it](https://comune.senago.mi.it/) | wordpress | maggioli-jcitygov | available |
+| 015209 | Sesto San Giovanni | [www.comune.sestosangiovanni.mi.it](https://www.comune.sestosangiovanni.mi.it/) | – | – | – |
+| 015210 | Settala | [www.comune.settala.mi.it](https://www.comune.settala.mi.it/) | – | – | – |
+| 015211 | Settimo Milanese | [comune.settimomilanese.mi.it](https://comune.settimomilanese.mi.it/) | wordpress | – | – |
+| 015213 | Solaro | [www.comune.solaro.mi.it](https://www.comune.solaro.mi.it/) | halley | halley | planned |
+| 015219 | Trezzano Rosa | [www.comune.trezzanorosa.mi.it](https://www.comune.trezzanorosa.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015220 | Trezzano Sul Naviglio | [www.comune.trezzano-sul-naviglio.mi.it](https://www.comune.trezzano-sul-naviglio.mi.it/) | opencity | – | – |
+| 015221 | Trezzo Sull'Adda | [www.comune.trezzosulladda.mi.it](https://www.comune.trezzosulladda.mi.it/) | municipium | – | – |
+| 015222 | Tribiano | [www.comune.tribiano.mi.it](https://www.comune.tribiano.mi.it/it-it/home) | – | halley | planned |
+| 015224 | Truccazzano | [www.comune.truccazzano.mi.it](https://www.comune.truccazzano.mi.it/) | wordpress | – | – |
+| 015226 | Turbigo | [www.comune.turbigo.mi.it](https://www.comune.turbigo.mi.it/) | siscom | siscom | available |
+| 015229 | Vanzago | [comune.vanzago.mi.it](https://comune.vanzago.mi.it/) | wordpress | gazzetta-amministrativa | none |
+| 015230 | Vaprio d'Adda | [www.comune.vapriodadda.mi.it](https://www.comune.vapriodadda.mi.it/it) | municipium | halley | planned |
+| 015236 | Vernate | [www.comune.vernate.mi.it](https://www.comune.vernate.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015237 | Vignate | [comune.vignate.mi.it](https://comune.vignate.mi.it/) | wordpress | maggioli-jcitygov | available |
+| 015242 | Vimodrone | [comune.vimodrone.mi.it](https://comune.vimodrone.mi.it/) | wordpress | italsoft-nuvolapa | none |
+| 015243 | Vittuone | [comune.vittuone.mi.it](https://comune.vittuone.mi.it/) | – | – | – |
+| 015244 | Vizzolo Predabissi | [comune.vizzolopredabissi.mi.it](https://comune.vizzolopredabissi.mi.it/) | wordpress | maggioli-jcitygov | available |
+| 015247 | Zibido San Giacomo | [www.comune.zibidosangiacomo.mi.it](https://www.comune.zibidosangiacomo.mi.it/it) | municipium | halley | planned |
+| 015248 | Villa Cortese | [comune.villacortese.mi.it](https://comune.villacortese.mi.it/) | – | gazzetta-amministrativa | none |
+| 015249 | Vanzaghello | [comune.vanzaghello.mi.it](https://comune.vanzaghello.mi.it/) | wordpress | isweb | none |
+| 015250 | Baranzate | [www.comune.baranzate.mi.it](https://www.comune.baranzate.mi.it/it) | municipium | maggioli-jcitygov | available |
+| 015251 | Vermezzo Con Zelo | [www.comune.vermezzoconzelo.mi.it](https://www.comune.vermezzoconzelo.mi.it/it-it/home) | – | – | – |
+| 016001 | Adrara San Martino | [comune.adrarasanmartino.bg.it](https://comune.adrarasanmartino.bg.it/) | – | halley | planned |
+| 016002 | Adrara San Rocco | [www.comune.adrarasanrocco.bg.it](https://www.comune.adrarasanrocco.bg.it/it) | municipium | apkappa-hypersic | available |
+| 016003 | Albano Sant'Alessandro | [www.comune.albano.bg.it](https://www.comune.albano.bg.it/) | opencity | – | – |
+| 016004 | Albino | [www.comune.albino.bg.it](https://www.comune.albino.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016005 | Alme' | [www.comune.alme.bg.it](https://www.comune.alme.bg.it/) | drupal | halley | planned |
+| 016006 | Almenno San Bartolomeo | [www.comune.almennosanbartolomeo.bergamo.it](https://www.comune.almennosanbartolomeo.bergamo.it/) | drupal | maggioli-jcitygov | available |
+| 016007 | Almenno San Salvatore | [www.comune.almenno-san-salvatore.bg.it](https://www.comune.almenno-san-salvatore.bg.it/) | drupal | apkappa-hypersic | available |
+| 016008 | Alzano Lombardo | [www.comune.alzano.bg.it](https://www.comune.alzano.bg.it/) | drupal | dg-egov | none |
+| 016009 | Ambivere | [www.comune.ambivere.bg.it](https://www.comune.ambivere.bg.it/) | drupal | halley | planned |
+| 016010 | Antegnate | [www.comune.antegnate.bg.it](https://www.comune.antegnate.bg.it/it) | municipium | apkappa-hypersic | available |
+| 016011 | Arcene | [www.comune.arcene.bg.it](https://www.comune.arcene.bg.it/) | wordpress | maggioli-jcitygov | available |
+| 016012 | Ardesio | [www.comune.ardesio.bg.it](https://www.comune.ardesio.bg.it/) | – | – | – |
+| 016013 | Arzago D'Adda | [www.comune.arzago.bg.it](https://www.comune.arzago.bg.it/) | halley | halley | planned |
+| 016014 | Averara | [comune.averara.bg.it](https://comune.averara.bg.it/) | – | halley | planned |
+| 016015 | Aviatico | [comune.aviatico.bg.it](https://comune.aviatico.bg.it/) | – | – | – |
+| 016016 | Azzano San Paolo | [comune.azzanosanpaolo.bg.it](https://comune.azzanosanpaolo.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016017 | Azzone | [www.comune.azzone.bg.it](https://www.comune.azzone.bg.it/) | halley | halley | planned |
+| 016018 | Bagnatica | [comune.bagnatica.bg.it](https://comune.bagnatica.bg.it/) | wordpress-agid | – | – |
+| 016019 | Barbata | [www.comune.barbata.bg.it](https://www.comune.barbata.bg.it/) | halley | halley | planned |
+| 016020 | Bariano | [www.comune.bariano.bg.it](https://www.comune.bariano.bg.it/) | drupal | dg-egov | none |
+| 016021 | Barzana | [www.comune.barzana.bg.it](https://www.comune.barzana.bg.it/) | halley | halley | planned |
+| 016022 | Bedulita | [www.comune.bedulita.bg.it](https://www.comune.bedulita.bg.it/hh/index.php) | – | halley | planned |
+| 016023 | Berbenno | [www.comune.berbenno.bg.it](https://www.comune.berbenno.bg.it/) | halley | halley | planned |
+| 016024 | Bergamo | [www.comune.bergamo.it](https://www.comune.bergamo.it/) | drupal | maggioli-jcitygov | available |
+| 016025 | Berzo San Fermo | [www.comune.berzo-san-fermo.bg.it](https://www.comune.berzo-san-fermo.bg.it/it) | municipium | apkappa-hypersic | available |
+| 016026 | Bianzano | [www.comune.bianzano.bg.it](https://www.comune.bianzano.bg.it/) | – | halley | planned |
+| 016027 | Blello | [www.comune.blello.bg.it](https://www.comune.blello.bg.it/) | – | – | – |
+| 016028 | Bolgare | [www.comune.bolgare.bg.it](https://www.comune.bolgare.bg.it/) | drupal | maggioli-jcitygov | available |
+| 016029 | Boltiere | [www.comune.boltiere.bg.it](https://www.comune.boltiere.bg.it/) | – | – | – |
+| 016030 | Bonate Sopra | [www.comune.bonatesopra.bg.it](https://www.comune.bonatesopra.bg.it/) | – | – | – |
+| 016031 | Bonate Sotto | [www.comune.bonatesotto.bg.it](https://www.comune.bonatesotto.bg.it/) | halley | halley | planned |
+| 016032 | Borgo di Terzo | [comune.borgo-di-terzo.bg.it](https://comune.borgo-di-terzo.bg.it/) | – | – | – |
+| 016033 | Bossico | [www.comune.bossico.bg.it](https://www.comune.bossico.bg.it/hh/index.php) | – | halley | planned |
+| 016034 | Bottanuco | [www.comune.bottanuco.bg.it](https://www.comune.bottanuco.bg.it/) | drupal | halley | planned |
+| 016035 | Bracca | [www.comune.bracca.bg.it](https://www.comune.bracca.bg.it/) | – | – | – |
+| 016036 | Branzi | [www.comune.branzi.bg.it](https://www.comune.branzi.bg.it/) | halley | halley | planned |
+| 016037 | Brembate | [www.comune.brembate.bg.it](https://www.comune.brembate.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016038 | Brembate di Sopra | [www.comune.brembatedisopra.bg.it](https://www.comune.brembatedisopra.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016040 | Brignano Gera d'Adda | [comune.brignano.bg.it](https://comune.brignano.bg.it/) | wordpress-agid | halley | planned |
+| 016041 | Brumano | [www.comune.brumano.bg.it](https://www.comune.brumano.bg.it/) | halley | halley | planned |
+| 016042 | Brusaporto | [www.comune.brusaporto.bg.it](https://www.comune.brusaporto.bg.it/) | – | – | – |
+| 016043 | Calcinate | [www.comune.calcinate.bg.it](https://www.comune.calcinate.bg.it/) | – | – | – |
+| 016044 | Calcio | [www.comune.calcio.bg.it](https://www.comune.calcio.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016046 | Calusco D'Adda | [www.comune.caluscodadda.bg.it](https://www.comune.caluscodadda.bg.it/) | drupal | – | – |
+| 016047 | Calvenzano | [comune.calvenzano.bg.it](https://comune.calvenzano.bg.it/) | wordpress-agid | – | – |
+| 016048 | Camerata Cornello | [www.comune.cameratacornello.bg.it](https://www.comune.cameratacornello.bg.it/) | – | – | – |
+| 016049 | Canonica d'Adda | [www.comune.canonicadadda.bg.it](https://www.comune.canonicadadda.bg.it/) | drupal | halley | planned |
+| 016050 | Capizzone | [www.comune.capizzone.bg.it](https://www.comune.capizzone.bg.it/) | halley | halley | planned |
+| 016051 | Capriate San Gervasio | [www.comune.capriate-san-gervasio.bg.it](https://www.comune.capriate-san-gervasio.bg.it/) | drupal | halley | planned |
+| 016052 | Caprino Bergamasco | [www.comune.caprinobergamasco.bg.it](https://www.comune.caprinobergamasco.bg.it/) | drupal | halley | planned |
+| 016053 | Caravaggio | [www.comune.caravaggio.bg.it](https://www.comune.caravaggio.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016055 | Carobbio Degli Angeli | [www.comune.carobbio.bg.it](https://www.comune.carobbio.bg.it/hh/index.php) | – | halley | planned |
+| 016056 | Carona | [www.comune.carona.bg.it](https://www.comune.carona.bg.it/) | – | – | – |
+| 016057 | Carvico | [www.comune.carvico.bg.it](https://www.comune.carvico.bg.it/) | halley | halley | planned |
+| 016058 | Casazza | [www.comune.casazza.bg.it](https://www.comune.casazza.bg.it/) | – | – | – |
+| 016059 | Casirate D'Adda | [comune.casirate.bg.it](https://comune.casirate.bg.it/it) | municipium | apkappa-hypersic | available |
+| 016060 | Casnigo | [www.comune.casnigo.bg.it](https://www.comune.casnigo.bg.it/) | drupal | – | – |
+| 016061 | Cassiglio | [www.comune.cassiglio.bg.it](https://www.comune.cassiglio.bg.it/) | – | – | – |
+| 016062 | Castelli Calepio | [www.comune.castellicalepio.bg.it](https://www.comune.castellicalepio.bg.it/) | halley | halley | planned |
+| 016063 | Castel Rozzone | [www.comune.castelrozzone.bg.it](https://www.comune.castelrozzone.bg.it/it-it/home) | – | halley | planned |
+| 016064 | Castione della Presolana | [www.comune.castione.bg.it](https://www.comune.castione.bg.it/) | – | comuneweb | none |
+| 016065 | Castro (BG) | [www.comune.castro.bg.it](https://www.comune.castro.bg.it/) | drupal | – | – |
+| 016066 | Cavernago | [www.comune.cavernago.bg.it](https://www.comune.cavernago.bg.it/) | – | – | – |
+| 016067 | Cazzano Sant'Andrea | [www.comune.cazzano.bg.it](https://www.comune.cazzano.bg.it/) | halley | halley | planned |
+| 016068 | Cenate Sopra | [www.comune.cenatesopra.bg.it](https://www.comune.cenatesopra.bg.it/) | halley | halley | planned |
+| 016069 | Cenate Sotto | [www.comune.cenatesotto.bg.it](https://www.comune.cenatesotto.bg.it/) | halley | halley | planned |
+| 016070 | Cene | [www.comune.cene.bg.it](https://www.comune.cene.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016071 | Cerete | [www.comune.cerete.bg.it](https://www.comune.cerete.bg.it/) | – | siscom | available |
+| 016072 | Chignolo d Isola | [www.comune.chignolodisola.bg.it](https://www.comune.chignolodisola.bg.it/) | drupal | halley | planned |
+| 016073 | Chiuduno | [www.comune.chiuduno.bg.it](https://www.comune.chiuduno.bg.it/) | halley | halley | planned |
+| 016074 | Cisano Bergamasco | [www.comune.cisano.bg.it](https://www.comune.cisano.bg.it/) | drupal | halley | planned |
+| 016075 | Ciserano | [www.comune.ciserano.bg.it](https://www.comune.ciserano.bg.it/) | drupal | halley | planned |
+| 016076 | Cividate al Piano | [www.comune.cividatealpiano.bg.it](https://www.comune.cividatealpiano.bg.it/) | drupal | maggioli-jcitygov | available |
+| 016077 | Clusone | [www.comune.clusone.bg.it](https://www.comune.clusone.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016078 | Colere | [www.comune.colere.bg.it](https://www.comune.colere.bg.it/) | halley | halley | planned |
+| 016079 | Cologno al Serio | [www.comune.colognoalserio.bg.it](https://www.comune.colognoalserio.bg.it/) | drupal | halley | planned |
+| 016080 | Colzate | [www.comune.colzate.bg.it](https://www.comune.colzate.bg.it/) | drupal | halley | planned |
+| 016081 | Comun Nuovo | [www.comune.comunnuovo.bg.it](https://www.comune.comunnuovo.bg.it/it) | municipium | apkappa-hypersic | available |
+| 016082 | Corna Imagna | [www.comune.cornaimagna.bg.it](https://www.comune.cornaimagna.bg.it/) | halley | halley | planned |
+| 016083 | Cortenuova | [www.comune.cortenuova.bg.it](https://www.comune.cortenuova.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016084 | Costa di Mezzate | [www.comune.costadimezzate.bg.it](https://www.comune.costadimezzate.bg.it/) | – | – | – |
+| 016085 | Costa Valle Imagna | [www.comune.costavalleimagna.bg.it](https://www.comune.costavalleimagna.bg.it/) | drupal | halley | planned |
+| 016086 | Costa Volpino | [www.comune.costavolpino.bg.it](https://www.comune.costavolpino.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016087 | Covo | [www.comune.covo.bg.it](https://www.comune.covo.bg.it/) | halley | halley | planned |
+| 016088 | Credaro | [www.comune.credaro.bg.it](https://www.comune.credaro.bg.it/it) | municipium | – | – |
+| 016089 | Curno | [www.comune.curno.bg.it](https://www.comune.curno.bg.it/) | drupal | halley | planned |
+| 016090 | Cusio | [comune.cusio.bg.it](https://comune.cusio.bg.it/) | – | halley | planned |
+| 016091 | Dalmine | [www.comune.dalmine.bg.it](https://www.comune.dalmine.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016092 | Dossena | [www.comune.dossena.bg.it](https://www.comune.dossena.bg.it/it) | municipium | halley | planned |
+| 016093 | Endine Gaiano | [www.comune.endine-gaiano.bg.it](https://www.comune.endine-gaiano.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016094 | Entratico | [www.comune.entratico.bg.it](https://www.comune.entratico.bg.it/) | drupal | halley | planned |
+| 016096 | Fara Gera D'Adda | [www.comune.farageradadda.bg.it](https://www.comune.farageradadda.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016097 | Fara Olivana Con Sola | [www.comune.faraolivanaconsola.bg.it](https://www.comune.faraolivanaconsola.bg.it/) | – | siscom | available |
+| 016098 | Filago | [www.comune.filago.bg.it](https://www.comune.filago.bg.it/hh/index.php) | – | halley | planned |
+| 016099 | Fino del Monte | [www.comune.finodelmonte.bg.it](https://www.comune.finodelmonte.bg.it/) | – | siscom | available |
+| 016100 | Fiorano Al Serio | [www.comune.fioranoalserio.bg.it](https://www.comune.fioranoalserio.bg.it/) | – | – | – |
+| 016101 | Fontanella | [www.comune.fontanella.bg.it](https://www.comune.fontanella.bg.it/) | halley | halley | planned |
+| 016102 | Fonteno | [www.comune.fonteno.bg.it](https://www.comune.fonteno.bg.it/) | – | – | – |
+| 016103 | Foppolo | [www.comune.foppolo.bg.it](https://www.comune.foppolo.bg.it/) | – | – | – |
+| 016104 | Foresto Sparso | [www.comune.forestosparso.bg.it](https://www.comune.forestosparso.bg.it/) | halley | halley | planned |
+| 016105 | Fornovo San Giovanni | [www.comune.fornovosangiovanni.bg.it](https://www.comune.fornovosangiovanni.bg.it/) | drupal | – | – |
+| 016106 | Fuipiano Valle Imagna | [www.comune.fuipianovalleimagna.bg.it](https://www.comune.fuipianovalleimagna.bg.it/hh/index.php) | – | halley | planned |
+| 016107 | Gandellino | [www.comune.gandellino.bg.it](https://www.comune.gandellino.bg.it/) | drupal | – | – |
+| 016108 | Gandino | [www.comune.gandino.bg.it](https://www.comune.gandino.bg.it/it) | – | maggioli-jcitygov | available |
+| 016109 | Gandosso | [www.comune.gandosso.bg.it](https://www.comune.gandosso.bg.it/) | – | – | – |
+| 016110 | Gaverina Terme | [www.comune.gaverina-terme.bg.it](https://www.comune.gaverina-terme.bg.it/hh/index.php) | – | halley | planned |
+| 016111 | Gazzaniga | [www.comune.gazzaniga.bg.it](https://www.comune.gazzaniga.bg.it/) | drupal | maggioli-jcitygov | available |
+| 016113 | Ghisalba | [www.comune.ghisalba.bg.it](https://www.comune.ghisalba.bg.it/) | drupal | maggioli-jcitygov | available |
+| 016114 | Gorlago | [comune.gorlago.bg.it](https://comune.gorlago.bg.it/) | wordpress-agid | halley | planned |
+| 016115 | Gorle | [www.comune.gorle.bg.it](https://www.comune.gorle.bg.it/) | halley | halley | planned |
+| 016116 | Gorno | [www.comune.gorno.bg.it](https://www.comune.gorno.bg.it/) | halley | halley | planned |
+| 016117 | Grassobbio | [comune.grassobbio.bg.it](https://comune.grassobbio.bg.it/) | – | halley | planned |
+| 016118 | Gromo | [www.comune.gromo.bg.it](https://www.comune.gromo.bg.it/it) | municipium | apkappa-hypersic | available |
+| 016119 | Grone | [www.comune.grone.bg.it](https://www.comune.grone.bg.it/) | – | halley | planned |
+| 016120 | Grumello del Monte | [www.comune.grumellodelmonte.bg.it](https://www.comune.grumellodelmonte.bg.it/) | drupal | halley | planned |
+| 016121 | Isola di Fondra | [www.comune.isoladifondra.bg.it](https://www.comune.isoladifondra.bg.it/) | – | – | – |
+| 016122 | Isso | [www.comune.isso.bg.it](https://www.comune.isso.bg.it/hh/index.php) | – | halley | planned |
+| 016123 | Lallio | [www.comune.lallio.bg.it](https://www.comune.lallio.bg.it/) | halley | halley | planned |
+| 016124 | Leffe | [www.comune.leffe.bg.it](https://www.comune.leffe.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016125 | Lenna | [www.comune.lenna.bg.it](https://www.comune.lenna.bg.it/) | – | – | – |
+| 016126 | Levate | [www.comune.levate.bg.it](https://www.comune.levate.bg.it/) | halley | halley | planned |
+| 016127 | Locatello | [www.comune.locatello.bg.it](https://www.comune.locatello.bg.it/) | halley | halley | planned |
+| 016128 | Lovere | [www.comune.lovere.bg.it](https://www.comune.lovere.bg.it/) | drupal | soluzionipa-openweb | none |
+| 016129 | Lurano | [www.comune.lurano.bg.it](https://www.comune.lurano.bg.it/) | – | – | – |
+| 016130 | Luzzana | [comune.luzzana.bg.it](https://comune.luzzana.bg.it/) | – | – | – |
+| 016131 | Madone | [www.comune.madone.bg.it](https://www.comune.madone.bg.it/) | drupal | – | – |
+| 016132 | Mapello | [www.comune.mapello.bg.it](https://www.comune.mapello.bg.it/) | – | – | – |
+| 016133 | Martinengo | [www.comune.martinengo.bg.it](https://www.comune.martinengo.bg.it/it) | municipium | halley | planned |
+| 016134 | Mezzoldo | [www.comune.mezzoldo.bg.it](https://www.comune.mezzoldo.bg.it/) | – | – | – |
+| 016135 | Misano di Gera D'Adda | [www.comune.misano.bg.it](https://www.comune.misano.bg.it/hh/index.php) | – | halley | planned |
+| 016136 | Moio De' Calvi | [www.comune.moiodecalvi.bg.it](https://www.comune.moiodecalvi.bg.it/) | halley | halley | planned |
+| 016137 | Monasterolo del Castello | [www.comune.monasterolo-del-castello.bg.it](https://www.comune.monasterolo-del-castello.bg.it/) | – | – | – |
+| 016139 | Montello | [www.comune.montello.bg.it](https://www.comune.montello.bg.it/) | halley | halley | planned |
+| 016140 | Morengo | [www.comune.morengo.bg.it](https://www.comune.morengo.bg.it/) | drupal | apkappa-hypersic | available |
+| 016141 | Mornico al Serio | [www.comune.mornicoalserio.bg.it](https://www.comune.mornicoalserio.bg.it/) | halley | halley | planned |
+| 016142 | Mozzanica | [www.comune.mozzanica.bg.it](https://www.comune.mozzanica.bg.it/) | drupal | – | – |
+| 016143 | Mozzo | [www.comune.mozzo.bg.it](https://www.comune.mozzo.bg.it/) | drupal | halley | planned |
+| 016144 | Nembro | [www.comune.nembro.bg.it](https://www.comune.nembro.bg.it/it) | municipium | – | – |
+| 016145 | Olmo al Brembo | [www.comune.olmoalbrembo.bg.it](https://www.comune.olmoalbrembo.bg.it/it) | municipium | apkappa-hypersic | available |
+| 016146 | Oltre il Colle | [www.comune.oltreilcolle.bg.it](https://www.comune.oltreilcolle.bg.it/hh/index.php) | – | halley | planned |
+| 016147 | Oltressenda Alta | [www.comune.oltressendaalta.bg.it](https://www.comune.oltressendaalta.bg.it/) | halley | halley | planned |
+| 016148 | Oneta | [www.comune.oneta.bg.it](https://www.comune.oneta.bg.it/) | – | – | – |
+| 016149 | Onore | [www.comune.onore.bg.it](https://www.comune.onore.bg.it/) | – | siscom | available |
+| 016150 | Orio Al Serio | [www.comune.orioalserio.bg.it](https://www.comune.orioalserio.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016151 | Ornica | [www.comune.ornica.bg.it](https://www.comune.ornica.bg.it/) | – | – | – |
+| 016152 | Osio Sopra | [www.comune.osiosopra.bg.it](https://www.comune.osiosopra.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016153 | Osio Sotto | [www.comune.osiosotto.bg.it](https://www.comune.osiosotto.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016154 | Pagazzano | [www.comune.pagazzano.bg.it](https://www.comune.pagazzano.bg.it/) | drupal | dg-egov | none |
+| 016155 | Paladina | [www.comune.paladina.bg.it](https://www.comune.paladina.bg.it/) | halley | halley | planned |
+| 016156 | Palazzago | [comune.palazzago.bg.it](https://comune.palazzago.bg.it/) | wordpress-agid | halley | planned |
+| 016157 | Palosco | [www.comune.palosco.bg.it](https://www.comune.palosco.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016158 | Parre | [www.comune.parre.bg.it](https://www.comune.parre.bg.it/) | halley | halley | planned |
+| 016159 | Parzanica | [www.comune.parzanica.bg.it](https://www.comune.parzanica.bg.it/it) | municipium | – | – |
+| 016160 | Pedrengo | [www.comune.pedrengo.bg.it](https://www.comune.pedrengo.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016161 | Peia | [www.comune.peia.bg.it](https://www.comune.peia.bg.it/) | drupal | halley | planned |
+| 016162 | Pianico | [www.comune.pianico.bg.it](https://www.comune.pianico.bg.it/) | siscom | siscom | available |
+| 016163 | Piario | [www.comune.piario.bg.it](https://www.comune.piario.bg.it/) | wordpress-agid | halley | planned |
+| 016164 | Piazza Brembana | [www.comune.piazzabrembana.bg.it](https://www.comune.piazzabrembana.bg.it/) | – | – | – |
+| 016165 | Piazzatorre | [www.comune.piazzatorre.bg.it](https://www.comune.piazzatorre.bg.it/) | – | – | – |
+| 016166 | Piazzolo | [www.comune.piazzolo.bg.it](https://www.comune.piazzolo.bg.it/) | – | – | – |
+| 016167 | Pognano | [www.comune.pognano.bg.it](https://www.comune.pognano.bg.it/) | drupal | halley | planned |
+| 016168 | Ponte Nossa | [www.comune.pontenossa.bg.it](https://www.comune.pontenossa.bg.it/hh/index.php) | – | halley | planned |
+| 016169 | Ponteranica | [www.comune.ponteranica.bg.it](https://www.comune.ponteranica.bg.it/it) | municipium | gazzetta-amministrativa | none |
+| 016170 | Ponte San Pietro | [www.comune.pontesanpietro.bg.it](https://www.comune.pontesanpietro.bg.it/) | – | – | – |
+| 016171 | Pontida | [www.comune.pontida.bg.it](https://www.comune.pontida.bg.it/) | drupal | halley | planned |
+| 016172 | Pontirolo Nuovo | [www.comune.pontirolonuovo.bg.it](https://www.comune.pontirolonuovo.bg.it/it) | municipium | halley | planned |
+| 016173 | Pradalunga | [www.comune.pradalunga.bg.it](https://www.comune.pradalunga.bg.it/) | – | halley | planned |
+| 016174 | Predore | [www.comune.predore.bg.it](https://www.comune.predore.bg.it/) | – | – | – |
+| 016175 | Premolo | [www.comune.premolo.bg.it](https://www.comune.premolo.bg.it/) | halley | halley | planned |
+| 016176 | Presezzo | [www.comune.presezzo.bg.it](https://www.comune.presezzo.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016177 | Pumenengo | [www.comune.pumenengo.bg.it](https://www.comune.pumenengo.bg.it/) | – | maggioli-jcitygov | available |
+| 016178 | Ranica | [www.comune.ranica.bg.it](https://www.comune.ranica.bg.it/it) | municipium | – | – |
+| 016179 | Ranzanico | [www.comune.ranzanico.bg.it](https://www.comune.ranzanico.bg.it/) | halley | halley | planned |
+| 016180 | Riva di Solto | [www.comune.rivadisolto.bg.it](https://www.comune.rivadisolto.bg.it/) | – | siscom | available |
+| 016182 | Rogno | [www.comune.rogno.bg.it](https://www.comune.rogno.bg.it/) | – | halley | planned |
+| 016183 | Romano di Lombardia | [www.comune.romano.bg.it](https://www.comune.romano.bg.it/) | – | – | – |
+| 016184 | Roncobello | [www.comune.roncobello.bg.it](https://www.comune.roncobello.bg.it/it) | municipium | apkappa-hypersic | available |
+| 016185 | Roncola | [www.comune.roncola.bg.it](https://www.comune.roncola.bg.it/) | drupal | halley | planned |
+| 016186 | Rota d'Imagna | [www.comune.rotadimagna.bg.it](https://www.comune.rotadimagna.bg.it/) | halley | halley | planned |
+| 016187 | Rovetta | [www.comune.rovetta.bg.it](https://www.comune.rovetta.bg.it/) | – | halley | planned |
+| 016188 | San Giovanni Bianco | [www.comune.sangiovannibianco.bg.it](https://www.comune.sangiovannibianco.bg.it/) | halley | halley | planned |
+| 016189 | San Paolo D'Argon | [www.comune.sanpaolodargon.bg.it](https://www.comune.sanpaolodargon.bg.it/) | – | – | – |
+| 016190 | San Pellegrino Terme | [www.comune.sanpellegrinoterme.bg.it](https://www.comune.sanpellegrinoterme.bg.it/it) | municipium | halley | planned |
+| 016191 | Santa Brigida | [comune.santabrigida.bg.it](https://comune.santabrigida.bg.it/) | – | halley | planned |
+| 016193 | Sarnico | [www.comune.sarnico.bg.it](https://www.comune.sarnico.bg.it/it) | municipium | apkappa-hypersic | available |
+| 016194 | Scanzorosciate | [www.comune.scanzorosciate.bg.it](https://www.comune.scanzorosciate.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016195 | Schilpario | [www.comune.schilpario.bg.it](https://www.comune.schilpario.bg.it/) | halley | halley | planned |
+| 016196 | Sedrina | [www.comune.sedrina.bg.it](https://www.comune.sedrina.bg.it/) | – | – | – |
+| 016197 | Selvino | [www.comune.selvino.bg.it](https://www.comune.selvino.bg.it/) | drupal | – | – |
+| 016198 | Seriate | [comune.seriate.bg.it](https://comune.seriate.bg.it/) | wordpress-agid | – | – |
+| 016199 | Serina | [comune.serina.bg.it](https://comune.serina.bg.it/) | – | – | – |
+| 016200 | Solto Collina | [www.comune.solto-collina.bg.it](https://www.comune.solto-collina.bg.it/) | halley | halley | planned |
+| 016201 | Songavazzo | [www.comune.songavazzo.bg.it](https://www.comune.songavazzo.bg.it/) | – | siscom | available |
+| 016202 | Sorisole | [www.comune.sorisole.bg.it](https://www.comune.sorisole.bg.it/) | halley | halley | planned |
+| 016203 | Sotto il Monte Giovanni XXIII | [www.comune.sottoilmontegiovannixxiii.bg.it](https://www.comune.sottoilmontegiovannixxiii.bg.it/) | drupal | halley | planned |
+| 016204 | Sovere | [www.comune.sovere.bg.it](https://www.comune.sovere.bg.it/) | joomla | maggioli-jcitygov | available |
+| 016205 | Spinone Al  Lago | [www.comune.spinone-al-lago.bg.it](https://www.comune.spinone-al-lago.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016206 | Spirano | [www.comune.spirano.bg.it](https://www.comune.spirano.bg.it/it) | municipium | halley | planned |
+| 016207 | Stezzano | [www.comune.stezzano.bg.it](https://www.comune.stezzano.bg.it/it) | municipium | halley | planned |
+| 016208 | Strozza | [www.comune.strozza.bg.it](https://www.comune.strozza.bg.it/) | halley | halley | planned |
+| 016209 | Suisio | [www.comune.suisio.bg.it](https://www.comune.suisio.bg.it/) | drupal | halley | planned |
+| 016210 | Taleggio | [comune.taleggio.bg.it](https://comune.taleggio.bg.it/) | wordpress-agid | – | – |
+| 016211 | Tavernola Bergamasca | [www.comune.tavernola-bergamasca.bg.it](https://www.comune.tavernola-bergamasca.bg.it/it) | municipium | apkappa-hypersic | available |
+| 016212 | Telgate | [www.comune.telgate.bg.it](https://www.comune.telgate.bg.it/) | halley | halley | planned |
+| 016213 | Terno d'Isola | [www.comune.ternodisola.bg.it](https://www.comune.ternodisola.bg.it/) | drupal | halley | planned |
+| 016214 | Torre Boldone | [comune.torreboldone.bg.it](https://comune.torreboldone.bg.it/) | – | halley | planned |
+| 016215 | Torre De' Busi | [www.comune.torre-debusi.bg.it](https://www.comune.torre-debusi.bg.it/) | drupal | halley | planned |
+| 016216 | Torre de' Roveri | [www.comune.torrederoveri.bg.it](https://www.comune.torrederoveri.bg.it/) | – | – | – |
+| 016217 | Torre Pallavicina | [www.comune.torrepallavicina.bg.it](https://www.comune.torrepallavicina.bg.it/) | halley | halley | planned |
+| 016218 | Trescore Balneario | [www.comune.trescore-balneario.bg.it](https://www.comune.trescore-balneario.bg.it/) | halley | halley | planned |
+| 016219 | Treviglio | [www.comune.treviglio.bg.it](https://www.comune.treviglio.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016220 | Treviolo | [www.comune.treviolo.bg.it](https://www.comune.treviolo.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016221 | Ubiale Clanezzo | [www.comune.ubialeclanezzo.bg.it](https://www.comune.ubialeclanezzo.bg.it/) | – | – | – |
+| 016222 | Urgnano | [www.comune.urgnano.bg.it](https://www.comune.urgnano.bg.it/) | wordpress-agid | halley | planned |
+| 016223 | Valbondione | [www.comune.valbondione.bg.it](https://www.comune.valbondione.bg.it/it) | municipium | apkappa-hypersic | available |
+| 016224 | Valbrembo | [www.comune.valbrembo.bg.it](https://www.comune.valbrembo.bg.it/) | drupal | – | – |
+| 016225 | Valgoglio | [www.comune.valgoglio.bg.it](https://www.comune.valgoglio.bg.it/) | – | – | – |
+| 016226 | Valleve | [www.comune.valleve.bg.it](https://www.comune.valleve.bg.it/) | – | – | – |
+| 016227 | Valnegra | [www.comune.valnegra.bg.it](https://www.comune.valnegra.bg.it/) | – | – | – |
+| 016229 | Valtorta | [www.comune.valtorta.bg.it](https://www.comune.valtorta.bg.it/) | – | – | – |
+| 016230 | Vedeseta | [www.comune.vedeseta.bg.it](https://www.comune.vedeseta.bg.it/) | – | – | – |
+| 016232 | Verdellino | [www.comune.verdellino.bg.it](https://www.comune.verdellino.bg.it/) | halley | halley | planned |
+| 016233 | Verdello | [www.comune.verdello.bg.it](https://www.comune.verdello.bg.it/) | – | – | – |
+| 016234 | Vertova | [www.comune.vertova.bg.it](https://www.comune.vertova.bg.it/) | – | – | – |
+| 016235 | Viadanica | [www.comune.viadanica.bg.it](https://www.comune.viadanica.bg.it/it) | municipium | apkappa-hypersic | available |
+| 016236 | Vigano San Martino | [www.comune.vigano-san-martino.bg.it](https://www.comune.vigano-san-martino.bg.it/) | – | halley | planned |
+| 016237 | Vigolo | [www.comune.vigolo.bg.it](https://www.comune.vigolo.bg.it/it) | municipium | apkappa-hypersic | available |
+| 016238 | Villa D'Adda | [www.comune.villadadda.bg.it](https://www.comune.villadadda.bg.it/) | drupal | halley | planned |
+| 016239 | Villa D'Alme' | [www.comune.villadalme.bg.it](https://www.comune.villadalme.bg.it/) | drupal | halley | planned |
+| 016240 | Villa di Serio | [www.comune.villadiserio.bg.it](https://www.comune.villadiserio.bg.it/) | drupal | halley | planned |
+| 016241 | Villa D'ogna | [www.comune.villadogna.bg.it](https://www.comune.villadogna.bg.it/) | wordpress-agid | halley | planned |
+| 016242 | Villongo | [www.comune.villongo.bg.it](https://www.comune.villongo.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 016243 | Vilminore di Scalve | [www.comune.vilminore.bg.it](https://www.comune.vilminore.bg.it/) | halley | halley | planned |
+| 016244 | Zandobbio | [comune.zandobbio.bg.it](https://comune.zandobbio.bg.it/) | – | halley | planned |
+| 016245 | Zanica | [www.comune.zanica.bg.it](https://www.comune.zanica.bg.it/) | halley | halley | planned |
+| 016246 | Zogno | [www.comune.zogno.bg.it](https://www.comune.zogno.bg.it/) | – | – | – |
+| 016247 | Costa Serina | [www.comune.costaserina.bg.it](https://www.comune.costaserina.bg.it/) | – | – | – |
+| 016248 | Algua | [www.comune.algua.bg.it](https://www.comune.algua.bg.it/) | – | – | – |
+| 016249 | Cornalba | [www.comune.cornalba.bg.it](https://www.comune.cornalba.bg.it/) | – | – | – |
+| 016250 | Medolago | [www.comune.medolago.bg.it](https://www.comune.medolago.bg.it/) | – | – | – |
+| 016251 | Solza | [www.comune.solza.bg.it](https://www.comune.solza.bg.it/) | drupal | halley | planned |
+| 016252 | Sant'Omobono Terme | [www.comune.santomobonoterme.bg.it](https://www.comune.santomobonoterme.bg.it/) | halley | halley | planned |
+| 016253 | Val Brembilla | [www.comune.valbrembilla.bg.it](https://www.comune.valbrembilla.bg.it/it) | municipium | maggioli-jcitygov | available |
+| 017001 | Acquafredda | [www.comune.acquafredda.bs.it](https://www.comune.acquafredda.bs.it/) | opencity | halley | planned |
+| 017002 | Adro | [www.comune.adro.bs.it](https://www.comune.adro.bs.it/) | drupal | halley | planned |
+| 017003 | Agnosine | [www.comune.agnosine.bs.it](https://www.comune.agnosine.bs.it/) | – | – | – |
+| 017004 | Alfianello | [comune.alfianello.bs.it](https://comune.alfianello.bs.it/) | – | maggioli-jcitygov | available |
+| 017005 | Anfo | [www.comune.anfo.bs.it](https://www.comune.anfo.bs.it/) | – | – | – |
+| 017006 | Angolo Terme | [www.comune.angolo-terme.bs.it](https://www.comune.angolo-terme.bs.it/) | – | – | – |
+| 017007 | Artogne | [www.comune.artogne.bs.it](https://www.comune.artogne.bs.it/) | – | maggioli-jcitygov | available |
+| 017008 | Azzano Mella | [www.comune.azzanomella.bs.it](https://www.comune.azzanomella.bs.it/) | halley | halley | planned |
+| 017009 | Bagnolo Mella | [www.comune.bagnolomella.bs.it](https://www.comune.bagnolomella.bs.it/) | halley | halley | planned |
+| 017010 | Bagolino | [www.comune.bagolino.bs.it](https://www.comune.bagolino.bs.it/) | – | – | – |
+| 017011 | Barbariga | [www.comune.barbariga.bs.it](https://www.comune.barbariga.bs.it/it) | municipium | apkappa-hypersic | available |
+| 017012 | Barghe | [www.comune.barghe.bs.it](https://www.comune.barghe.bs.it/) | – | – | – |
+| 017013 | Bassano Bresciano | [www.comune.bassano-bresciano.bs.it](https://www.comune.bassano-bresciano.bs.it/it) | municipium | maggioli-jcitygov | available |
+| 017014 | Bedizzole | [www.comune.bedizzole.bs.it](https://www.comune.bedizzole.bs.it/) | – | – | – |
+| 017015 | Berlingo | [www.comune.berlingo.bs.it](https://www.comune.berlingo.bs.it/) | – | halley | planned |
+| 017016 | Berzo Demo | [www.comune.berzo-demo.bs.it](https://www.comune.berzo-demo.bs.it/) | – | – | – |
+| 017017 | Berzo Inferiore | [www.comune.berzo-inferiore.bs.it](https://www.comune.berzo-inferiore.bs.it/) | – | halley | planned |
+| 017018 | Bienno | [www.comune.bienno.bs.it](https://www.comune.bienno.bs.it/) | – | – | – |
+| 017019 | Bione | [www.comune.bione.bs.it](https://www.comune.bione.bs.it/) | – | – | – |
+| 017020 | Borgo San Giacomo | [www.comune.borgosangiacomo.bs.it](https://www.comune.borgosangiacomo.bs.it/) | halley | halley | planned |
+| 017021 | Borgosatollo | [www.comune.borgosatollo.bs.it](https://www.comune.borgosatollo.bs.it/) | – | – | – |
+| 017022 | Borno | [www.comune.borno.bs.it](https://www.comune.borno.bs.it/) | – | maggioli-jcitygov | available |
+| 017023 | Botticino | [www.comune.botticino.bs.it](https://www.comune.botticino.bs.it/) | – | – | – |
+| 017024 | Bovegno | [www.comune.bovegno.bs.it](https://www.comune.bovegno.bs.it/) | halley | halley | planned |
+| 017025 | Bovezzo | [www.comune.bovezzo.bs.it](https://www.comune.bovezzo.bs.it/) | – | – | – |
+| 017026 | Brandico | [www.comune.brandico.bs.it](https://www.comune.brandico.bs.it/) | – | maggioli-jcitygov | available |
+| 017027 | Braone | [www.comune.braone.bs.it](https://www.comune.braone.bs.it/) | – | halley | planned |
+| 017028 | Breno | [www.comune.breno.bs.it](https://www.comune.breno.bs.it/) | – | – | – |
+| 017029 | Brescia | [www.comune.brescia.it](https://www.comune.brescia.it/it) | municipium | – | – |
+| 017030 | Brione | [www.comune.brione.bs.it](https://www.comune.brione.bs.it/) | opencity | halley | planned |
+| 017031 | Caino | [www.comune.caino.bs.it](https://www.comune.caino.bs.it/it) | municipium | apkappa-hypersic | available |
+| 017032 | Calcinato | [www.comune.calcinato.bs.it](https://www.comune.calcinato.bs.it/it) | municipium | maggioli-jcitygov | available |
+| 017033 | Calvagese della Riviera | [www.comune.calvagesedellariviera.bs.it](https://www.comune.calvagesedellariviera.bs.it/it) | municipium | maggioli-sipal | planned |
+| 017034 | Calvisano | [www.comune.calvisano.bs.it](https://www.comune.calvisano.bs.it/) | opencity | maggioli-jcitygov | available |
+| 017035 | Capo di Ponte | [www.comune.capo-di-ponte.bs.it](https://www.comune.capo-di-ponte.bs.it/) | – | – | – |
+| 017036 | Capovalle | [www.comune.capovalle.bs.it](https://www.comune.capovalle.bs.it/) | – | – | – |
+| 017037 | Capriano del Colle | [www.comune.capriano.bs.it](https://www.comune.capriano.bs.it/) | – | apkappa-hypersic | available |
+| 017038 | Capriolo | [www.capriolo.org](https://www.capriolo.org/) | halley | halley | planned |
+| 017039 | Carpenedolo | [www.comune.carpenedolo.bs.it](https://www.comune.carpenedolo.bs.it/it) | municipium | halley | planned |
+| 017040 | Castegnato | [comune.castegnato.bs.it](https://comune.castegnato.bs.it/) | – | soluzionipa-openweb | none |
+| 017041 | Castelcovati | [www.comune.castelcovati.bs.it](https://www.comune.castelcovati.bs.it/it) | municipium | apkappa-hypersic | available |
+| 017042 | Castel Mella | [www.comune.castelmella.bs.it](https://www.comune.castelmella.bs.it/it) | municipium | maggioli-jcitygov | available |
+| 017043 | Castenedolo | [comune.castenedolo.bs.it](https://comune.castenedolo.bs.it/) | – | halley | planned |
+| 017044 | Casto | [www.comune.casto.bs.it](https://www.comune.casto.bs.it/) | – | – | – |
+| 017045 | Castrezzato | [www.comunecastrezzato.it](https://www.comunecastrezzato.it/it) | municipium | maggioli-jcitygov | available |
+| 017046 | Cazzago San Martino | [comune.cazzago.bs.it](https://comune.cazzago.bs.it/) | wordpress-agid | – | – |
+| 017047 | Cedegolo | [www.comune.cedegolo.bs.it](https://www.comune.cedegolo.bs.it/) | – | – | – |
+| 017048 | Cellatica | [www.comune.cellatica.bs.it](https://www.comune.cellatica.bs.it/) | – | halley | planned |
+| 017049 | Cerveno | [www.comune.cerveno.bs.it](https://www.comune.cerveno.bs.it/) | – | – | – |
+| 017050 | Ceto | [www.comune.ceto.bs.it](https://www.comune.ceto.bs.it/) | – | – | – |
+| 017051 | Cevo | [www.comune.cevo.bs.it](https://www.comune.cevo.bs.it/) | – | – | – |
+| 017052 | Chiari | [www.comune.chiari.brescia.it](https://www.comune.chiari.brescia.it/it) | municipium | maggioli-jcitygov | available |
+| 017053 | Cigole | [www.comune.cigole.bs.it](https://www.comune.cigole.bs.it/it) | municipium | halley | planned |
+| 017054 | Cimbergo | [www.comune.cimbergo.bs.it](https://www.comune.cimbergo.bs.it/) | – | halley | planned |
+| 017055 | Cividate Camuno | [www.comune.cividate-camuno.bs.it](https://www.comune.cividate-camuno.bs.it/) | – | – | – |
+| 017056 | Coccaglio | [www.comune.coccaglio.bs.it](https://www.comune.coccaglio.bs.it/) | – | – | – |
+| 017057 | Collebeato | [comune.collebeato.bs.it](https://comune.collebeato.bs.it/) | – | halley | planned |
+| 017058 | Collio | [www.comune.collio.bs.it](https://www.comune.collio.bs.it/it) | municipium | apkappa-hypersic | available |
+| 017059 | Cologne | [www.comune.cologne.bs.it](https://www.comune.cologne.bs.it/it) | municipium | maggioli-jcitygov | available |
+| 017060 | Comezzano Cizzago | [comune.comezzanocizzago.bs.it](https://comune.comezzanocizzago.bs.it/) | – | halley | planned |
+| 017061 | Concesio | [www.comune.concesio.brescia.it](https://www.comune.concesio.brescia.it/it) | municipium | – | – |
+| 017062 | Corte Franca | [www.comune.cortefranca.bs.it](https://www.comune.cortefranca.bs.it/) | drupal | halley | planned |
+| 017063 | Corteno Golgi | [www.comune.corteno-golgi.bs.it](https://www.comune.corteno-golgi.bs.it/) | – | – | – |
+| 017064 | Corzano | [www.comune.corzano.bs.it](https://www.comune.corzano.bs.it/) | wordpress-agid | apkappa-hypersic | available |
+| 017065 | Darfo Boario Terme | [www.comune.darfoboarioterme.bs.it](https://www.comune.darfoboarioterme.bs.it/it) | municipium | – | – |
+| 017066 | Dello | [comune.dello.bs.it](https://comune.dello.bs.it/) | – | maggioli-jcitygov | available |
+| 017067 | Desenzano del Garda | [www.comune.desenzano.brescia.it](https://www.comune.desenzano.brescia.it/) | opencity | maggioli-jcitygov | available |
+| 017068 | Edolo | [www.comune.edolo.bs.it](https://www.comune.edolo.bs.it/) | – | – | – |
+| 017069 | Erbusco | [www.comune.erbusco.bs.it](https://www.comune.erbusco.bs.it/) | – | – | – |
+| 017070 | Esine | [comune.esine.bs.it](https://comune.esine.bs.it/) | – | – | – |
+| 017071 | Fiesse | [www.comune.fiesse.bs.it](https://www.comune.fiesse.bs.it/it) | municipium | apkappa-hypersic | available |
+| 017072 | Flero | [www.comune.flero.bs.it](https://www.comune.flero.bs.it/it) | municipium | – | – |
+| 017073 | Gambara | [www.comune.gambara.bs.it](https://www.comune.gambara.bs.it/) | opencity | – | – |
+| 017074 | Gardone Riviera | [www.comune.gardoneriviera.bs.it](https://www.comune.gardoneriviera.bs.it/) | – | halley | planned |
+| 017075 | Gardone Val Trompia | [comune.gardonevaltrompia.bs.it](https://comune.gardonevaltrompia.bs.it/) | – | – | – |
+| 017076 | Gargnano | [comune.gargnano.bs.it](https://comune.gargnano.bs.it/) | – | halley | planned |
+| 017077 | Gavardo | [www.comune.gavardo.bs.it](https://www.comune.gavardo.bs.it/) | – | – | – |
+| 017078 | Ghedi | [www.comune.ghedi.brescia.it](https://www.comune.ghedi.brescia.it/it) | municipium | halley | planned |
+| 017079 | Gianico | [www.comune.gianico.bs.it](https://www.comune.gianico.bs.it/) | – | halley | planned |
+| 017080 | Gottolengo | [www.comune.gottolengo.bs.it](https://www.comune.gottolengo.bs.it/it) | municipium | maggioli-jcitygov | available |
+| 017081 | Gussago | [www.comune.gussago.bs.it](https://www.comune.gussago.bs.it/) | halley | halley | planned |
+| 017082 | Idro | [www.comune.idro.bs.it](https://www.comune.idro.bs.it/) | – | – | – |
+| 017083 | Incudine | [www.comune.incudine.bs.it](https://www.comune.incudine.bs.it/) | – | – | – |
+| 017084 | Irma | [www.comune.irma.bs.it](https://www.comune.irma.bs.it/) | opencity | – | – |
+| 017085 | Iseo | [www.comune.iseo.bs.it](https://www.comune.iseo.bs.it/) | – | – | – |
+| 017086 | Isorella | [www.comune.isorella.bs.it](https://www.comune.isorella.bs.it/) | halley | halley | planned |
+| 017087 | Lavenone | [www.comune.lavenone.bs.it](https://www.comune.lavenone.bs.it/) | – | – | – |
+| 017088 | Leno | [www.comune.leno.bs.it](https://www.comune.leno.bs.it/it) | municipium | maggioli-jcitygov | available |
+| 017089 | Limone sul Garda | [www.comune.limonesulgarda.bs.it](https://www.comune.limonesulgarda.bs.it/it) | municipium | maggioli-jcitygov | available |
+| 017090 | Lodrino | [www.comune.lodrino.bs.it](https://www.comune.lodrino.bs.it/) | opencity | – | – |
+| 017091 | Lograto | [www.comune.lograto.bs.it](https://www.comune.lograto.bs.it/) | opencity | – | – |
+| 017092 | Lonato del Garda | [www.comune.lonato.bs.it](https://www.comune.lonato.bs.it/) | drupal | – | – |
+| 017093 | Longhena | [comune.longhena.bs.it](https://comune.longhena.bs.it/) | – | maggioli-jcitygov | available |
+| 017094 | Losine | [www.comune.losine.bs.it](https://www.comune.losine.bs.it/) | – | – | – |
+| 017095 | Lozio | [www.comune.lozio.bs.it](https://www.comune.lozio.bs.it/) | – | halley | planned |
+| 017096 | Lumezzane | [www.comune.lumezzane.bs.it](https://www.comune.lumezzane.bs.it/it) | municipium | maggioli-sipal | planned |
+| 017097 | Maclodio | [www.comune.maclodio.bs.it](https://www.comune.maclodio.bs.it/) | halley | halley | planned |
+| 017098 | Magasa | – | – | – | – |
+| 017099 | Mairano | [www.comune.mairano.bs.it](https://www.comune.mairano.bs.it/) | – | maggioli-jcitygov | available |
+| 017100 | Malegno | [www.comune.malegno.bs.it](https://www.comune.malegno.bs.it/) | – | maggioli-jcitygov | available |
+| 017101 | Malonno | [www.comune.malonno.bs.it](https://www.comune.malonno.bs.it/) | – | – | – |
+| 017102 | Manerba del Garda | [comune.manerbadelgarda.bs.it](https://comune.manerbadelgarda.bs.it/) | – | – | – |
+| 017103 | Manerbio | [www.comune.manerbio.bs.it](https://www.comune.manerbio.bs.it/) | opencity | – | – |
+| 017104 | Marcheno | [www.comune.marcheno.bs.it](https://www.comune.marcheno.bs.it/) | opencity | – | – |
+| 017105 | Marmentino | [www.comune.marmentino.bs.it](https://www.comune.marmentino.bs.it/it) | municipium | apkappa-hypersic | available |
+| 017106 | Marone | [www.comune.marone.bs.it](https://www.comune.marone.bs.it/) | – | – | – |
+| 017107 | Mazzano | [www.comune.mazzano.bs.it](https://www.comune.mazzano.bs.it/) | – | – | – |
+| 017108 | Milzano | [www.comune.milzano.bs.it](https://www.comune.milzano.bs.it/it) | municipium | gazzetta-amministrativa | none |
+| 017109 | Moniga del Garda | [comune.monigadelgarda.bs.it](https://comune.monigadelgarda.bs.it/home) | – | maggioli-jcitygov | available |
+| 017110 | Monno | [www.comune.monno.bs.it](https://www.comune.monno.bs.it/) | – | – | – |
+| 017111 | Monte Isola | [www.comune.monteisola.bs.it](https://www.comune.monteisola.bs.it/) | – | maggioli-jcitygov | available |
+| 017112 | Monticelli Brusati | [www.comune.monticellibrusati.bs.it](https://www.comune.monticellibrusati.bs.it/it) | municipium | maggioli-jcitygov | available |
+| 017113 | Montichiari | [www.montichiari.it](https://www.montichiari.it/it) | municipium | maggioli-jcitygov | available |
+| 017114 | Montirone | [comune.montirone.bs.it](https://comune.montirone.bs.it/) | – | maggioli-jcitygov | available |
+| 017115 | Mura | [www.comune.mura.bs.it](https://www.comune.mura.bs.it/) | – | – | – |
+| 017116 | Muscoline | [www.comune.muscoline.bs.it](https://www.comune.muscoline.bs.it/) | – | – | – |
+| 017117 | Nave | [www.comune.nave.bs.it](https://www.comune.nave.bs.it/it) | municipium | maggioli-jcitygov | available |
+| 017118 | Niardo | [www.comune.niardo.bs.it](https://www.comune.niardo.bs.it/) | – | – | – |
+| 017119 | Nuvolento | [www.comune.nuvolento.bs.it](https://www.comune.nuvolento.bs.it/) | – | – | – |
+| 017120 | Nuvolera | [www.comune.nuvolera.bs.it](https://www.comune.nuvolera.bs.it/) | – | – | – |
+| 017121 | Odolo | [www.comune.odolo.bs.it](https://www.comune.odolo.bs.it/) | – | – | – |
+| 017122 | Offlaga | [www.comune.offlaga.bs.it](https://www.comune.offlaga.bs.it/) | opencity | maggioli-jcitygov | available |
+| 017123 | Ome | [www.comune.ome.bs.it](https://www.comune.ome.bs.it/) | opencity | – | – |
+| 017124 | Ono San Pietro | [www.comune.ono-san-pietro.bs.it](https://www.comune.ono-san-pietro.bs.it/) | – | – | – |
+| 017125 | Orzinuovi | [www.comune.orzinuovi.bs.it](https://www.comune.orzinuovi.bs.it/) | opencity | maggioli-jcitygov | available |
+| 017126 | Orzivecchi | [www.comune.orzivecchi.bs.it](https://www.comune.orzivecchi.bs.it/) | opencity | maggioli-jcitygov | available |
+| 017127 | Ospitaletto | [www.comune.ospitaletto.bs.it](https://www.comune.ospitaletto.bs.it/) | drupal | halley | planned |
+| 017128 | Ossimo | [www.comune.ossimo.bs.it](https://www.comune.ossimo.bs.it/) | – | – | – |
+| 017129 | Padenghe sul Garda | [comune.padenghesulgarda.bs.it](https://comune.padenghesulgarda.bs.it/) | – | apkappa-hypersic | available |
+| 017130 | Paderno Franciacorta | [www.comune.padernofranciacorta.bs.it](https://www.comune.padernofranciacorta.bs.it/) | – | siscom | available |
+| 017131 | Paisco Loveno | [www.comune.paisco-loveno.bs.it](https://www.comune.paisco-loveno.bs.it/) | – | – | – |
+| 017132 | Paitone | [www.comune.paitone.bs.it](https://www.comune.paitone.bs.it/) | – | – | – |
+| 017133 | Palazzolo Sull'Oglio | [www.comune.palazzolosulloglio.bs.it](https://www.comune.palazzolosulloglio.bs.it/) | drupal | halley | planned |
+| 017134 | Paratico | [comune.paratico.bs.it](https://comune.paratico.bs.it/) | – | halley | planned |
+| 017135 | Paspardo | [www.comune.paspardo.bs.it](https://www.comune.paspardo.bs.it/) | – | halley | planned |
+| 017136 | Passirano | [comune.passirano.bs.it](https://comune.passirano.bs.it/) | – | halley | planned |
+| 017137 | Pavone del Mella | [www.comune.pavone-del-mella.bs.it](https://www.comune.pavone-del-mella.bs.it/) | halley | halley | planned |
+| 017138 | San Paolo | [www.comune.sanpaolo.bs.it](https://www.comune.sanpaolo.bs.it/it) | municipium | maggioli-jcitygov | available |
+| 017139 | Pertica Alta | [www.comune.perticaalta.bs.it](https://www.comune.perticaalta.bs.it/) | – | – | – |
+| 017140 | Pertica Bassa | [www.comune.perticabassa.bs.it](https://www.comune.perticabassa.bs.it/) | – | – | – |
+| 017141 | Pezzaze | [www.comune.pezzaze.bs.it](https://www.comune.pezzaze.bs.it/it) | municipium | apkappa-hypersic | available |
+| 017142 | Pian Camuno | [www.comune.piancamuno.bs.it](https://www.comune.piancamuno.bs.it/) | – | – | – |
+| 017143 | Pisogne | [www.comune.pisogne.bs.it](https://www.comune.pisogne.bs.it/) | halley | halley | planned |
+| 017144 | Polaveno | [www.comune.polaveno.bs.it](https://www.comune.polaveno.bs.it/) | opencity | – | – |
+| 017145 | Polpenazze del Garda | [www.comune.polpenazzedelgarda.bs.it](https://www.comune.polpenazzedelgarda.bs.it/) | halley | halley | planned |
+| 017146 | Pompiano | [www.comune.pompiano.brescia.it](https://www.comune.pompiano.brescia.it/it) | municipium | maggioli-jcitygov | available |
+| 017147 | Poncarale | [www.comune.poncarale.brescia.it](https://www.comune.poncarale.brescia.it/) | opencity | halley | planned |
+| 017148 | Ponte di Legno | [www.comune.ponte-di-legno.bs.it](https://www.comune.ponte-di-legno.bs.it/) | – | – | – |
+| 017149 | Pontevico | [www.comune.pontevico.bs.it](https://www.comune.pontevico.bs.it/) | halley | halley | planned |
+| 017150 | Pontoglio | [www.comune.pontoglio.bs.it](https://www.comune.pontoglio.bs.it/) | drupal | halley | planned |
+| 017151 | Pozzolengo | [www.comune.pozzolengo.bs.it](https://www.comune.pozzolengo.bs.it/) | – | – | – |
+| 017152 | Pralboino | [www.comune.pralboino.bs.it](https://www.comune.pralboino.bs.it/) | municipium | – | – |
+| 017153 | Preseglie | [www.comune.preseglie.bs.it](https://www.comune.preseglie.bs.it/) | – | – | – |
+| 017155 | Prevalle | [www.comune.prevalle.bs.it](https://www.comune.prevalle.bs.it/) | – | – | – |
+| 017156 | Provaglio D'Iseo | [comune.provagliodiseo.bs.it](https://comune.provagliodiseo.bs.it/) | – | soluzionipa-openweb | none |
+| 017157 | Provagliovalsabbia | [www.comune.provagliovalsabbia.bs.it](https://www.comune.provagliovalsabbia.bs.it/) | – | – | – |
+| 017158 | Puegnago del Garda | [www.comune.puegnagodelgarda.bs.it](https://www.comune.puegnagodelgarda.bs.it/) | – | apkappa-hypersic | available |
+| 017159 | Quinzano d'Oglio | [www.comune.quinzanodoglio.bs.it](https://www.comune.quinzanodoglio.bs.it/) | halley | halley | planned |
+| 017160 | Remedello | [www.comune.remedello.bs.it](https://www.comune.remedello.bs.it/hh/index.php) | – | halley | planned |
+| 017161 | Rezzato | [www.comune.rezzato.bs.it](https://www.comune.rezzato.bs.it/) | – | – | – |
+| 017162 | Roccafranca | [www.comune.roccafranca.bs.it](https://www.comune.roccafranca.bs.it/it) | municipium | maggioli-jcitygov | available |
+| 017163 | Rodengo Saiano | [www.comune.rodengo-saiano.bs.it](https://www.comune.rodengo-saiano.bs.it/) | opencity | apkappa-hypersic | available |
+| 017164 | Roe' Volciano | [www.comune.roevolciano.bs.it](https://www.comune.roevolciano.bs.it/) | – | – | – |
+| 017165 | Roncadelle | [www.comune.roncadelle.bs.it](https://www.comune.roncadelle.bs.it/) | drupal | maggioli-jcitygov | available |
+| 017166 | Rovato | [www.comune.rovato.bs.it](https://www.comune.rovato.bs.it/) | – | halley | planned |
+| 017167 | Rudiano | [comune.rudiano.bs.it](https://comune.rudiano.bs.it/) | – | halley | planned |
+| 017168 | Sabbio Chiese | [www.comune.sabbio.bs.it](https://www.comune.sabbio.bs.it/) | – | – | – |
+| 017169 | Sale Marasino | [www.comune.sale-marasino.bs.it](https://www.comune.sale-marasino.bs.it/) | – | – | – |
+| 017170 | Salo' | [www.comune.salo.bs.it](https://www.comune.salo.bs.it/) | – | – | – |
+| 017171 | San Felice del Benaco | [www.comune.sanfelicedelbenaco.bs.it](https://www.comune.sanfelicedelbenaco.bs.it/) | opencity | maggioli-jcitygov | available |
+| 017172 | San Gervasio Bresciano | [www.comune.sangervasiobresciano.bs.it](https://www.comune.sangervasiobresciano.bs.it/) | – | halley | planned |
+| 017173 | San Zeno Naviglio | [www.comune.sanzenonaviglio.bs.it](https://www.comune.sanzenonaviglio.bs.it/) | – | – | – |
+| 017174 | Sarezzo | [comune.sarezzo.bs.it](https://comune.sarezzo.bs.it/) | – | – | – |
+| 017175 | Saviore dell'Adamello | [www.comune.saviore-delladamello.bs.it](https://www.comune.saviore-delladamello.bs.it/) | – | – | – |
+| 017176 | Sellero | [www.comune.sellero.bs.it](https://www.comune.sellero.bs.it/) | – | – | – |
+| 017177 | Seniga | [www.comune.seniga.bs.it](https://www.comune.seniga.bs.it/it) | municipium | apkappa-hypersic | available |
+| 017178 | Serle | [www.comune.serle.bs.it](https://www.comune.serle.bs.it/) | – | – | – |
+| 017179 | Sirmione | [www.comune.sirmione.bs.it](https://www.comune.sirmione.bs.it/it) | municipium | – | – |
+| 017180 | Soiano del Lago | [www.comune.soianodellago.bs.it](https://www.comune.soianodellago.bs.it/) | – | apkappa-hypersic | available |
+| 017181 | Sonico | [www.comune.sonico.bs.it](https://www.comune.sonico.bs.it/) | – | – | – |
+| 017182 | Sulzano | [www.comune.sulzano.bs.it](https://www.comune.sulzano.bs.it/) | – | – | – |
+| 017183 | Tavernole Sul Mella | [www.comune.tavernolesulmella.bs.it](https://www.comune.tavernolesulmella.bs.it/it) | municipium | apkappa-hypersic | available |
+| 017184 | Temu' | [www.comune.temu.bs.it](https://www.comune.temu.bs.it/) | – | – | – |
+| 017185 | Tignale | [www.comune.tignale.bs.it](https://www.comune.tignale.bs.it/) | opencity | halley | planned |
+| 017186 | Torbole Casaglia | [comune.torbole-casaglia.bs.it](https://comune.torbole-casaglia.bs.it/) | – | maggioli-jcitygov | available |
+| 017187 | Toscolano Maderno | [www.comune.toscolanomaderno.bs.it](https://www.comune.toscolanomaderno.bs.it/) | – | – | – |
+| 017188 | Travagliato | [www.comune.travagliato.bs.it](https://www.comune.travagliato.bs.it/) | – | – | – |
+| 017189 | Tremosine sul Garda | [www.comune.tremosine.bs.it](https://www.comune.tremosine.bs.it/) | – | halley | planned |
+| 017190 | Trenzano | [www.comune.trenzano.bs.it](https://www.comune.trenzano.bs.it/) | drupal | maggioli-jcitygov | available |
+| 017191 | Treviso Bresciano | [www.comune.trevisobresciano.bs.it](https://www.comune.trevisobresciano.bs.it/) | – | – | – |
+| 017192 | Urago D' Oglio | [www.comune.uragodoglio.bs.it](https://www.comune.uragodoglio.bs.it/) | – | – | – |
+| 017193 | Vallio Terme | [www.comune.vallioterme.bs.it](https://www.comune.vallioterme.bs.it/) | – | – | – |
+| 017194 | Valvestino | [comune.valvestino.bs.it](https://comune.valvestino.bs.it/) | – | halley | planned |
+| 017195 | Verolanuova | [www.comune.verolanuova.bs.it](https://www.comune.verolanuova.bs.it/) | halley | halley | planned |
+| 017196 | Verolavecchia | [www.comune.verolavecchia.bs.it](https://www.comune.verolavecchia.bs.it/it) | municipium | maggioli-jcitygov | available |
+| 017197 | Vestone | [www.comune.vestone.bs.it](https://www.comune.vestone.bs.it/) | – | – | – |
+| 017198 | Vezza d'Oglio | [www.comune.vezza-d-oglio.bs.it](https://www.comune.vezza-d-oglio.bs.it/) | – | – | – |
+| 017199 | Villa Carcina | [www.comune.villacarcina.bs.it](https://www.comune.villacarcina.bs.it/it) | municipium | maggioli-jcitygov | available |
+| 017200 | Villachiara | [www.comune.villachiara.bs.it](https://www.comune.villachiara.bs.it/) | opencity | maggioli-jcitygov | available |
+| 017201 | Villanuova sul Clisi | [www.comune.villanuova-sul-clisi.bs.it](https://www.comune.villanuova-sul-clisi.bs.it/) | – | – | – |
+| 017202 | Vione | [www.comune.vione.bs.it](https://www.comune.vione.bs.it/) | – | – | – |
+| 017203 | Visano | [www.comune.visano.bs.it](https://www.comune.visano.bs.it/) | halley | halley | planned |
+| 017204 | Vobarno | [www.comune.vobarno.bs.it](https://www.comune.vobarno.bs.it/) | – | – | – |
+| 017205 | Zone | [www.comune.zone.bs.it](https://www.comune.zone.bs.it/) | – | – | – |
+| 017206 | Piancogno | [www.comune.piancogno.bs.it](https://www.comune.piancogno.bs.it/) | – | maggioli-jcitygov | available |
 | 056001 | Acquapendente | [www.comune.acquapendente.vt.it](https://www.comune.acquapendente.vt.it/it) | municipium | maggioli-jcitygov | available |
 | 056002 | Arlena di Castro | – | – | – | – |
 | 056003 | Bagnoregio | [www.comune.bagnoregio.vt.it](https://www.comune.bagnoregio.vt.it/it) | municipium | halley | planned |

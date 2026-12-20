@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Prela'"
+landing_page: https://www.comune.prela.im.it/Menu?IDDettaglio=227342
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/2026-000012-1%20piano%20alienazioni.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/2023-000341-1piano%20alienazioni%20e%20valorizzazioni%20immobiliari.pdf
+        declared_format: PDF
+      - url: https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2024-000326-1%20piano%20alienazioni%20e%20valorizzazioni%20immobiliari.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/CC-2022-00023.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

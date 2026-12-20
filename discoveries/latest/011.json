@@ -1,0 +1,865 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-19T22:58:22+00:00",
+  "sections_version": "0.1",
+  "municipalities": [
+    {
+      "istat_code": "011004",
+      "name": "Bolano",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://bolano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-20T00:20:38+00:00",
+      "problem": "transparency root: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "011006",
+      "name": "Borghetto di Vara",
+      "platform": "apkappa-hypersic",
+      "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/trasparenzaamministrativa.aspx",
+      "discovered_at": "2026-12-20T00:20:47+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=102"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di Previsione 2026/2028",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=803",
+                      "name": "Deliberazioni di Consiglio comunale N. 9 DEL 19.03.2026",
+                      "format": "2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=804",
+                      "name": "BILANCIO DI PREVISIONE 2026/2028"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=805",
+                      "name": "NOTA INTEGRATIVA DEL BILANCIO DI PREVISIONE 2026/2028"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=806",
+                      "name": "SPESE DI INVESTIMENTO BILANCIO 2026/2028"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di Previsione 2025/2027",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=679",
+                      "name": "Bilancio di previsione 2025/2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=680",
+                      "name": "Nota integrativa bilancio di previsione 2025/2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=681",
+                      "name": "Allegato spese di investimento"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=682",
+                      "name": "Tabella PNRR - allegato bilancio 2025/2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=837",
+                      "name": "Deliberazione C.C. - Approvazione rendiconto esercizio finanziario 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=838",
+                      "name": "Rendiconto es. 2025 - Allegato A"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=839",
+                      "name": "Rendiconto es. 2025 - Allegato B"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=840",
+                      "name": "Rendiconto es. 2025 - Allegato C"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=841",
+                      "name": "Rendiconto es. 2025 - Allegato D"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=842",
+                      "name": "Rendiconto es. 2025 - Allegato E"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=843",
+                      "name": "Rendiconto es. 2025 - Allegato F"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=844",
+                      "name": "Rendiconto es. 2025 - Allegato G"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=845",
+                      "name": "Rendiconto es. 2025 - Allegato H"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=846",
+                      "name": "Risultati di gestione es. 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di Previsione 2023",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=409",
+                      "name": "Bilancio_di_Previsione_2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=487",
+                      "name": "Parere_Organo_di_Revisione_Relazione_al_Bilancio_2023_.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=488",
+                      "name": "dup_2023_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=489",
+                      "name": "nota_integrativa_bilancio_2023-_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=555",
+                      "name": "Delibera C.C. approvazione Rendiconto es. 2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=556",
+                      "name": "Rendiconto es. finanziario 2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=557",
+                      "name": "Relazione conto consuntivo"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=558",
+                      "name": "Relazione sullo stato patrimoniale"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=559",
+                      "name": "Situazione patrimoniale"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=102"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=119"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=684",
+                      "name": "Pagamenti 1\u00B0 trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=750",
+                      "name": "Pagamenti 2\u00B0 trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=757",
+                      "name": "Pagamenti 3\u00B0 trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=777",
+                      "name": "Pagamenti 4\u00B0 trimestre 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=575",
+                      "name": "Pagamenti 1\u00B0 trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=576",
+                      "name": "Pagamenti 2\u00B0 trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=591",
+                      "name": "Pagamenti 3\u00B0 trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=612",
+                      "name": "Pagamenti 4\u00B0 trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=645",
+                      "name": "Stock dei debiti anno 2024"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2023",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=405",
+                      "name": "pagamenti_1\u00B0_trimestre_2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=406",
+                      "name": "pagamenti_2\u00B0_trimestre_2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=407",
+                      "name": "pagamenti_3\u00B0_trimestre_2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=408",
+                      "name": "pagamenti_4\u00B0_trimestre_2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=474",
+                      "name": "Ammontare_complessivo_dei_debiti_e_numero_delle_imprese_creditrici__2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=597",
+                      "name": "PROSPETTO_PAGAMENTI_EFFETTUATI_DOPO_LA_SCADENZA_ANNO_2023.xlsx",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=122"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2026 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=921",
+                      "name": "Indicatore tempestivit\u00E0 dei pagamenti 2\u00B0 trimestre 2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2025 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=683",
+                      "name": "Indicatore tempestivit\u00E0 dei Pagamenti 1\u00B0 trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=751",
+                      "name": "Indicatore tempestivit\u00E0 dei Pagamenti 2\u00B0 trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=756",
+                      "name": "Indicatore tempestivit\u00E0 dei Pagamenti 3\u00B0 trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=779",
+                      "name": "Indicatore tempestivit\u00E0 dei pagamenti 4\u00B0 trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=780",
+                      "name": "Indicatore tempestivit\u00E0 dei pagamenti anno 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2024 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=520",
+                      "name": "Indicatore tempestivit\u00E0 dei Pagamenti 1\u00B0 trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=578",
+                      "name": "Indicatore tempestivit\u00E0 dei Pagamenti 2\u00B0 trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=590",
+                      "name": "Indicatore tempestivit\u00E0 dei Pagamenti 3\u00B0 trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=610",
+                      "name": "Indicatore tempestivit\u00E0 dei pagamenti 4\u00B0 trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=643",
+                      "name": "Rilevazione della tempestivit\u00E0 dei pagamenti delle transazioni commerciali annuale"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=99"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 2,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dotazione organica",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=830",
+                      "name": "P.I.A.O. 2026-2028"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dotazione organica",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=742",
+                      "name": "Delibera G.C. nr. 55 - Approvazione P.I.A.O. 2025/2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=743",
+                      "name": "P.I.A.O. 2025/2027"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dotazione organica",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=669",
+                      "name": "P.I.A.O. 2024/2026"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=45"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza trimestrali \u00B7 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=847",
+                      "name": "Tassi di assenza 1^ trimestre 2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza trimestrali \u00B7 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=792",
+                      "name": "Tassi di Assenza suddivisi in trimestri"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza trimestrali anno 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=631",
+                      "name": "1\u00B0 trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=632",
+                      "name": "2\u00B0 trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=633",
+                      "name": "3\u00B0 trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=634",
+                      "name": "4\u00B0 trimestre 2024"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=105"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=796",
+                      "name": "APPROVAZIONE DEL PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI 2026/2028"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=508",
+                      "name": "Piano delle Alienazioni e valorizzazioni immobiliari di propriet\u00E0 del Comune 2024-2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2019",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=188",
+                      "name": "MODIFICA PIANO ALIENAZIONI 2019"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=128"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Approvazione schema Programma triennale dei lavori pubblici 2025-2025 ed elenco annuale 2025 \u00B7 Atti di programmazione delle opere pubbliche",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=648",
+                      "name": "Approvazione Schema programma triennale dei lavori pubblici 2025-2027 ed elenco annuale 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=511",
+                      "name": "Approvazione Schema programma triennale dei lavori pubblici 2024-2026 ed elenco annuale 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=510",
+                      "name": "Programma triennale dei lavori pubblici 2024-2026 ed elenco annuale 2024- Allegato Delibera G.C. 18"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "approvazione programma triennale dei lavori pubblici 2023- 2025 ed elenco annuale 2023 \u00B7 Atti di programmazione delle opere pubbliche",
+                  "published_on": "2023-06-16",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=273",
+                      "name": "approvazione programma triennale dei lavori pubblici 2023- 2025 ed elenco annuale 2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=274",
+                      "name": "allegato 1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=130"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pianificazione e Governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=585",
+                      "name": "P.R.G."
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=586",
+                      "name": "Norme tecniche di attuazione del P.R.G."
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=638",
+                      "name": "Regolamento edilizio Comune Borghetto di Vara"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=131"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Informazioni ambientali ai fini istituzionali",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=705",
+                      "name": "Calendario esposizione rifiuti differenziati"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=135",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=55"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione . P.I.A.O. 2025/2027",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=746",
+                      "name": "Delibera G.C. nr. 55 - Approvazione P.I.A.O. 2025/2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=747",
+                      "name": "P.I.A.O. 2025/2027"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "P.I.A.O. 2024/2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=671",
+                      "name": "P.I.A.O. 2024/2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "P.I.A.O. 2023/2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsborghettodivara/portale/trasparenza/getfile.aspx?ref=677",
+                      "name": "P.I.A.O. 2023/2025"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    }
+  ]
+}

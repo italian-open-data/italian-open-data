@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montafia"
+landing_page: https://www.comune.montafia.asti.it/Menu?IDDettaglio=340755
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.montafia.asti.it/portals/2282/SiscomArchivio/8/modifica%20piano%20fabbisognio.pdf
+        declared_format: PDF
+      - url: https://www.comune.montafia.asti.it/portals/2282/SiscomArchivio/8/DGC50_2021%20allegato.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.montafia.asti.it/portals/2282/SiscomArchivio/8/modello_2021_C_4453_1_RALN.pdf
+        declared_format: PDF
+      - url: https://www.comune.montafia.asti.it/portals/2282/SiscomArchivio/8/delibera_giunta_n_85.pdf
+        declared_format: PDF
+      - url: https://www.comune.montafia.asti.it/portals/2282/SiscomArchivio/8/DGC50_2021.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.montafia.asti.it/portals/2282/SiscomArchivio/8/modello_2020_C_4453_1_RALN.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Dotazione organica del personale dipendente'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

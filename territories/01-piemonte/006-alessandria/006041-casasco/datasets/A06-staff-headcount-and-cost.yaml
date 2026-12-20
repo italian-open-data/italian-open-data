@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casasco"
+landing_page: https://www.comune.casasco.al.it/Menu?IDDettaglio=218019
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.casasco.al.it/portals/1815/SiscomArchivio/8/GC-2025-00005_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.casasco.al.it/portals/1815/SiscomArchivio/8/_GC-2025-00005-A1_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.casasco.al.it/portals/1815/SiscomArchivio/8/modello_2025_C_1751_1_RALNpdfp7m.p7m
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.casasco.al.it/portals/1815/SiscomArchivio/8/_GC-2025-00005-A2.PDF
+        declared_format: PDF
+      - url: https://www.comune.casasco.al.it/portals/1815/SiscomArchivio/8/Relazione_allegata_2025.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.casasco.al.it/portals/1815/SiscomArchivio/8/Conto_annuale_2025.pdf.p7m
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.casasco.al.it/portals/1815/SiscomArchivio/8/modello_2023_C_1751_1_RALN.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'PIAO'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cunico"
+landing_page: https://www.comune.cunico.at.it/Menu?IDDettaglio=255824
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.cunico.at.it/portals/2015/SiscomArchivio/8/patrimonio2018.pdf
+        declared_format: PDF
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.cunico.at.it/portals/2015/SiscomArchivio/8/risultatiImmobili(1).pdf
+        declared_format: PDF
+      - url: https://www.comune.cunico.at.it/portals/2015/SiscomArchivio/8/APPROVAZIONEPIANODELLEALIENAZIONIEVALORIZZAZIONIIMMOBILIARI.PDF
+        declared_format: PDF
+      - url: https://www.comune.cunico.at.it/portals/2015/SiscomArchivio/8/AllegatoAPPROVAZIONEPIANODELLEALIENAZIONIEVALORIZZAZIONIIMMOBILIARI.PDF
+        declared_format: PDF
+  - period: "2014"
+    distributions:
+      - url: https://www.comune.cunico.at.it/portals/2015/SiscomArchivio/8/ConsistenzaPatrimonioImmobiliareanno2014.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

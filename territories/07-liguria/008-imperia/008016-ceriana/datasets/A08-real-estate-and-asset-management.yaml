@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ceriana"
+landing_page: https://amministrazionetrasparente.comune.ceriana.im.it/Menu?IDDettaglio=331820
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.ceriana.im.it/portals/20040/SiscomArchivio/8/_2026-000219-1alienazioneterreno.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.ceriana.im.it/portals/20040/SiscomArchivio/8/_2024-000697-1Venditaproprietimmobiliare.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

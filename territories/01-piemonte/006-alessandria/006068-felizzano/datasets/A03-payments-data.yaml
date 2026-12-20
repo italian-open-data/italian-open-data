@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Felizzano"
+landing_page: https://www.comune.felizzano.al.it/Menu?IDDettaglio=276840
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q2"
+    distributions:
+      - url: https://www.comune.felizzano.al.it/portals/2131/SiscomArchivio/8/Pagamenti2024-%20II%20TRIMESTRE-Comune%20di%20Felizzano.CSV
+        declared_format: CSV
+  - period: "2024-Q1"
+    distributions:
+      - url: https://www.comune.felizzano.al.it/portals/2131/SiscomArchivio/8/Pagamenti2024-%20I%20TRIMESTRE-Comune%20di%20Felizzano.CSV
+        declared_format: CSV
+  - period: "2022-Q3"
+    distributions:
+      - url: https://www.comune.felizzano.al.it/portals/2131/SiscomArchivio/8/pagamenti_01072022_30092022.xls
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

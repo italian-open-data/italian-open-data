@@ -3,14 +3,22 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Piea"
+landing_page: https://www.comune.piea.at.it/Menu?IDDettaglio=267276
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023-Q2"
+    distributions:
+      - url: https://www.comune.piea.at.it/portals/2070/SiscomArchivio/8/IItrimestre.pdf
+        declared_format: PDF
+  - period: "2023-Q1"
+    distributions:
+      - url: https://www.comune.piea.at.it/portals/2070/SiscomArchivio/8/Itrimestre.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'Stock del debito e numero imprese creditrici al 31/12/2022'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

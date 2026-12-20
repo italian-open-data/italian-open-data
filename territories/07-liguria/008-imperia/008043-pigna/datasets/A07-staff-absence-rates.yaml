@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pigna"
+landing_page: https://www.comune.pigna.im.it/Menu?IDDettaglio=306439
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/tassidiassenza4trim2024.pdf
+        declared_format: PDF
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/tassidiassenza3trim2024docpigna.pdf
+        declared_format: PDF
+  - period: "2024-Q2"
+    distributions:
+      - url: https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/tassi%202trim%202024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

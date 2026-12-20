@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Isola D'Asti"
+landing_page: https://www.comune.isoladasti.at.it/Menu?IDDettaglio=85710
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.isoladasti.at.it/portals/1202/SiscomArchivio/8/Conto%20annuale%202024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.isoladasti.at.it/portals/1202/SiscomArchivio/8/gc-2023-00034.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladasti.at.it/portals/1202/SiscomArchivio/8/PRGC-2023-00030-A1.PDF
+        declared_format: PDF
+      - url: https://www.comune.isoladasti.at.it/portals/1202/SiscomArchivio/8/PRGC-2023-00030-A2.PDF
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.isoladasti.at.it/portals/1202/SiscomArchivio/8/2022-000059-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.isoladasti.at.it/portals/1202/SiscomArchivio/8/Conto%20annuale%202022.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vallecrosia al mare"
+landing_page: https://www.comune.vallecrosia.im.it/Menu?IDDettaglio=271703
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.vallecrosia.im.it/portals/1996/SiscomArchivio/8/Delibera%20CC-2026-00035_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.vallecrosia.im.it/portals/1996/SiscomArchivio/8/Parere%20del%20revisore_008.pdf
+        declared_format: PDF
+      - url: https://www.comune.vallecrosia.im.it/portals/1996/SiscomArchivio/8/PEF_007.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Adapter note: only the 12 most recent of 15 subsections read. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

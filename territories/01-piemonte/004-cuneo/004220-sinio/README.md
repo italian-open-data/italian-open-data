@@ -6,9 +6,9 @@ ISTAT 004220 · Province of Cuneo · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 36.7 % | 0 / 55 |
 
-Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 01:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,117 @@ Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DCC%2027%20del%2015_12_23%20BilPrev24_26Nota.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DCC%2027%20del%2015_12_23%20BilPrev24_26Allegati.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DCC%2027%20del%2015_12_23%20BilPrev24_26Entrare_Spese.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%2054%20del%2030_10_24%20ApprBilPrev25_27.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DCC%2038%20del%2016_12_25%20ApprBilPrev25_27.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%2054%20del%2030_10_24%20BilPrev25_27Entrate.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%2050%20del%2030_10_25%20ApprBilPrev26_28.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%2050%20del%2030_10_25%20BilPrev26_28Allegati.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%2050%20del%2030_10_25%20BilPrev26_28Nota.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20Rendiconto%2023%20Equilibri.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20Rendiconto%2023%20Quadro.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20Rendiconto%2023%20Spese.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DCC%205%20del%2028_04_25%20ApprRendiconto24.PDF> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%2017%20del%2001_04_25%20ApprRendiconto24.PDF> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DCC%205%20del%2028_04_25%20Rendiconto24Entrate.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DCC%202%20del%2023_04_26%20ApprRendiconto25.PDF> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DCC%202%20del%2023_04_26%20Rendiconto25Entrate.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DCC%202%20del%2023_04_26%20Rendiconto25Spese.pdf> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20Pagamenti23.csv> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20Pagamenti24.csv> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20Pagamenti25.csv> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20ITP1Trim26.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20ITP2Trim26.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20ITP3Trim26.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027%20Sinio.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027%20Sinio.docx> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%205%20del%2029_01_25%20ApprPIAO25_27.PDF> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028.docx> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%2026%20del%2024_03_26%20ApprPIAO26_28.PDF> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_bozza_Sinio.docx> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_bozza_Sinio.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio_TrasparenzaPresenzeAssenze2023.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio_TrasparenzaPresenzeAssenze2024.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/TrasparenzaPresenzeAssenze2025.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/2022-000174-3.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/2022-000174-2.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/2022-000174-1.PDF> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/SinioDGC66del28_10_22ApprPianoLavPubbl23_25Acquisti23_24.PDF> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20ProgrTrien25_27OOPP.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20AVVISOOOPP26_28.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20ProgrammaOOPP26_28.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20Programma%20acquisto%20forniture%20e%20servizi26_28.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Allegato%201%20-%20Allegato%20A%20alla%20delibera%20G.C.%20n.%20382023.PDF> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Testo%20Delibera.PDF> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20storico%20varianti%20PRGC.pdf> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%206%20nomina%20unit%20di%20crisi.pdf> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%205%20nomina%20COC.doc> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/2022-000061-1.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%205%20del%2029_01_25%20ApprPIAO25_27.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Allegato%20alla%20delibera%20GC%20n%2052025.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%2026%20del%2024_03_26%20ApprPIAO26_28.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%2026%20del%2024_03_26%20PIAO26_28.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%2026%20del%2024_03_26%20PIAO26_28PianoObiettivi.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_bozza_Sinio.docx> | blocked_by_robots | 2026-12-20 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 8 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 5 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +148,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A05, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

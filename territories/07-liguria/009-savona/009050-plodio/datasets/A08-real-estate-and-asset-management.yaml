@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Plodio"
+landing_page: https://www.comune.plodio.sv.it/Menu?IDDettaglio=329577
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.plodio.sv.it/portals/2258/SiscomArchivio/8/ContodelPatrimonioanno2015_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.plodio.sv.it/portals/2258/SiscomArchivio/8/ContodellaGestioneConsegnatariodeiBeni2015.pdf
+        declared_format: PDF
+  - period: "2014"
+    distributions:
+      - url: https://www.comune.plodio.sv.it/portals/2258/SiscomArchivio/8/ContodelPatrimonioanno2014.pdf
+        declared_format: PDF
+      - url: https://www.comune.plodio.sv.it/portals/2258/SiscomArchivio/8/ContodellaGestioneConsegnatariodeibeni2014.pdf
+        declared_format: PDF
+  - period: "2013"
+    distributions:
+      - url: https://www.comune.plodio.sv.it/portals/2258/SiscomArchivio/8/ContodellaGestioneConsegnatariodeiBeni2013.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sinio"
+landing_page: https://www.comune.sinio.cn.it/Menu?IDDettaglio=231042
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DCC%202%20del%2023_04_26%20ApprRendiconto25.PDF
+        declared_format: PDF
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DCC%202%20del%2023_04_26%20Rendiconto25Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DCC%202%20del%2023_04_26%20Rendiconto25Spese.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DCC%205%20del%2028_04_25%20ApprRendiconto24.PDF
+        declared_format: PDF
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%2017%20del%2001_04_25%20ApprRendiconto24.PDF
+        declared_format: PDF
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DCC%205%20del%2028_04_25%20Rendiconto24Entrate.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20Rendiconto%2023%20Equilibri.pdf
+        declared_format: PDF
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20Rendiconto%2023%20Quadro.pdf
+        declared_format: PDF
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20Rendiconto%2023%20Spese.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

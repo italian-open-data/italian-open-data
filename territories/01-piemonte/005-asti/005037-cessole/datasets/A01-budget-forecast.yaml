@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cessole"
+landing_page: https://www.comune.cessole.at.it/Menu?IDDettaglio=137881
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.cessole.at.it/portals/1463/SiscomArchivio/8/Cessole%20DGC%2050%20del%2010_11_26%20ApprBilPrev27_29.PDF
+        declared_format: PDF
+      - url: https://www.comune.cessole.at.it/portals/1463/SiscomArchivio/8/Cessole%20DGC%2050%20del%2010_11_26%20BilPrev27_29Entrate.PDF
+        declared_format: PDF
+      - url: https://www.comune.cessole.at.it/portals/1463/SiscomArchivio/8/Cessole%20DGC%2050%20del%2010_11_26%20BilPrev27_29Spese.PDF
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cessole.at.it/portals/1463/SiscomArchivio/8/Cessole%20DGC%2058%20del%2011_11_25%20ApprBilPrev26_28.PDF
+        declared_format: PDF
+      - url: https://www.comune.cessole.at.it/portals/1463/SiscomArchivio/8/Cessole%20DCC%2025%20del%2017_12_25%20ApprBilPrev26_28.PDF
+        declared_format: PDF
+      - url: https://www.comune.cessole.at.it/portals/1463/SiscomArchivio/8/Cessole%20DGC%2058%20del%2011_11_25%20BilPrev26_28Spese.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cessole.at.it/portals/1463/SiscomArchivio/8/Cessole%20DGC%2059%20del%2012_11_24%20ApprBilPrev25_27.PDF
+        declared_format: PDF
+      - url: https://www.comune.cessole.at.it/portals/1463/SiscomArchivio/8/Cessole%20DCC%2031%20del%2018_12_24%20ApprBilPrev25_27.PDF
+        declared_format: PDF
+      - url: https://www.comune.cessole.at.it/portals/1463/SiscomArchivio/8/Cessole%20DGC%2059%20del%2012_11_24%20BilPrev25_27Entrate.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

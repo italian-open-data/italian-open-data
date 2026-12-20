@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "017073"
+name: "Gambara"
+province:
+  istat_code: "017"
+  name: "Brescia"
+  code: "BS"
+region:
+  istat_code: "03"
+  name: "Lombardia"
+size_class: small
+population: { value: 4760, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.gambara.bs.it/
+transparency_section: http://asp.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200705
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

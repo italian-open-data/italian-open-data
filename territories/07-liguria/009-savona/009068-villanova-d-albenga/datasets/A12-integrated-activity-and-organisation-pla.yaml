@@ -3,14 +3,28 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villanova D'Albenga"
+landing_page: https://www.comune.villanovadalbenga.sv.it/Menu?IDDettaglio=279125
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.villanovadalbenga.sv.it/portals/1929/SiscomArchivio/8/02%20PIAO%202026-2028%20rev%2022%20Marzo%202026.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.villanovadalbenga.sv.it/portals/1929/SiscomArchivio/8/1710776855001_piao_2023-2025_definitivo.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.villanovadalbenga.sv.it/portals/1929/SiscomArchivio/8/1671008001539_gc-2022-00094-a1.pdf
+        declared_format: PDF
+      - url: https://www.comune.villanovadalbenga.sv.it/portals/1929/SiscomArchivio/8/1671008001388_gc-2022-00094.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

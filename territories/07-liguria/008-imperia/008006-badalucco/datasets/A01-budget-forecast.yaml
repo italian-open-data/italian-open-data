@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Badalucco"
+landing_page: https://www.comune.badalucco.im.it/Menu?IDDettaglio=241441
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.badalucco.im.it/portals/1952/SiscomArchivio/8/2026-000047-1%20Bilancio2628.PDF
+        declared_format: PDF
+      - url: https://www.comune.badalucco.im.it/portals/1952/SiscomArchivio/8/2026-000047-2%20nota%20integrativa.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.badalucco.im.it/portals/1952/SiscomArchivio/8/_2024-000871-1%20bilancio.PDF
+        declared_format: PDF
+      - url: https://www.comune.badalucco.im.it/portals/1952/SiscomArchivio/8/_2024-000871-21%20Nota%20integrativa%20al%20bilancio%20di%20previsione%202025-2026-2027.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.badalucco.im.it/portals/1952/SiscomArchivio/8/Bilancio%20Entrate%202024.pdf
+        declared_format: PDF
+      - url: https://www.comune.badalucco.im.it/portals/1952/SiscomArchivio/8/Bilancio%20Spese%202024.pdf
+        declared_format: PDF
+      - url: https://www.comune.badalucco.im.it/portals/1952/SiscomArchivio/8/Equilibri%20Bilancio%202024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

@@ -1,0 +1,1131 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-19T22:58:22+00:00",
+  "sections_version": "0.1",
+  "municipalities": [
+    {
+      "istat_code": "068015",
+      "name": "Collecorvino",
+      "platform": "wordpress-agid",
+      "transparency_url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/",
+      "discovered_at": "2026-12-19T00:57:18+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/bilancio-preventivo-e-consuntivo/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/bilancio-preventivo-e-consuntivo/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/dati-sui-pagamenti/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/indicatore-di-tempestivita-dei-pagamenti/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/atti-di-concessione/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/dotazione-organica/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/tassi-di-assenza/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/patrimonio-immobiliare/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/atti-di-programmazione-delle-opere-pubbliche/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/pianificazione-e-governo-del-territorio/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/informazioni-ambientali/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/",
+            "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/prevenzione-della-corruzione/",
+            "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/piano-della-performance/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        }
+      ]
+    },
+    {
+      "istat_code": "068025",
+      "name": "Moscufo",
+      "platform": "apkappa-hypersic",
+      "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/trasparenzaamministrativa.aspx",
+      "discovered_at": "2026-12-19T00:58:06+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=113"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11894",
+                      "name": "bilancio di previsione 2026-2028"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11525",
+                      "name": "bilancio di previsione 2025-2027"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2024 - 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11188",
+                      "name": "BILANCIO_2024-2026.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=113"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "rendiconto 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11921",
+                      "name": "RENDICONTO DI GESTIONE 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11922",
+                      "name": "RISULTATO DI AMMINISTRAZIONE 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11710",
+                      "name": "RENDICONTO 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11711",
+                      "name": "PROSPETTO RIASSUNTUVO DELLA GESTIONE FINANZIARIA 2024"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2023",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11409",
+                      "name": "Conto del bilancio esercizio 2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11410",
+                      "name": "Prospetto riassuntivo della gestione finanziaria 2023"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=130"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2026",
+                  "published_on": "2026-04-30",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11928",
+                      "name": "PAGAMENTI 1\u00B0 TRIMESTRE 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11969",
+                      "name": "PAGAMENTI 2\u00B0 TRIMESTRE"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11970",
+                      "name": "1\u00B0semestre pagamenti"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11979",
+                      "name": "pagamenti 3\u00B0 trimeste"
+                    }
+                  ]
+                },
+                {
+                  "title": "FLUSSI DI CASSA \u00B7 2026",
+                  "published_on": "2026-04-30",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11920",
+                      "name": "Flussi di cassa 1\u00B0 trimestre 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11967",
+                      "name": "3 piano dei flussi di cassa relativio al 2\u00B0 trimestre 2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI 2025",
+                  "published_on": "2025-01-01",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11709",
+                      "name": "Pagamenti 1 \u00B0 Trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11803",
+                      "name": "2\u00B0 trimestre pagamenti"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11804",
+                      "name": "1\u00B0 semestre pagamenti"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11818",
+                      "name": "pagamenti 3\u00B0 trimestre"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11892",
+                      "name": "pagamenti 4\u00B0 trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11893",
+                      "name": "pagamenti 2\u00B0 semestre 2025"
+                    }
+                  ]
+                },
+                {
+                  "title": "FLUSSI DI CASSA \u00B7 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11701",
+                      "name": "FLUSSI DI CASSA 1\u00B0 TRIMESTRE 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11802",
+                      "name": "All. flussi di cassa 2\u00B0 trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11819",
+                      "name": "3\u00B0 Flussi di cassa 3\u00B0 trimestre"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11918",
+                      "name": "4 \u00B0 FLUSSI DI CASSA con i dati del 3\u00B0 trimestre"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11454",
+                      "name": "elenco_pagamenti_2\u00B0_trimestre.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11458",
+                      "name": "Elenco_pagamenti_1\u00B0_trimestre_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11476",
+                      "name": "ELENCO_PAGAMENTI_1\u00B0_SEMESTRE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11477",
+                      "name": "ELENCO_PAGAMENTI_3\u00B0_TRIMESTRE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11685",
+                      "name": "elenco_pagamenti_4\u00B0_TRIMESTRE"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11686",
+                      "name": "ELENCO_PAGAMENTI_2\u00B0_SEMESTRE"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=133"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TEMPESTIVIT\u00E0 PAGAMENTI \u00B7 2026 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11914",
+                      "name": "TEMPESTIVITa PAGAMENTO 1\u00B0 TRIMESTRE 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11971",
+                      "name": "TEMPESTIVITa PAGAMENTI 2\u00B0 TRIMESTRE"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11980",
+                      "name": "TEMPESTIVITa PAGAMENTO 3\u00B0 TRIMESTREpdf"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "4\u00B0 trimestre _indicatore tempestivit\u00E0 pagamenti \u00B7 2025 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11887",
+                      "name": "4\u00B0 TRIMESTRE TEMPESTIVITa PAGAMENTO F"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore tempestivit\u00E0 dei pagamenti 3\u00B0 trimestre \u00B7 2025 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11816",
+                      "name": "3\u00B0 TRIMESTRE 2025 TEMPESTIVITA PAGAMENTI"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=110"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale del personale",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11863",
+                      "name": "CONTO ANNUALE 2024"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale del personale",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11862",
+                      "name": "CONTO ANNUALE 2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=104",
+                      "name": "TAB_A_2023.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale del personale",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11861",
+                      "name": "CONTO ANNUALE 2022"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=45"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA GENNAIO 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11901",
+                      "name": "TASSI ASSENZA GEN2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA GENNAIO/DICEMBRE 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11883",
+                      "name": "TASSI DI ASSENZA GEN/DIC 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA GENNAIO/DICEMBRE 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11884",
+                      "name": "TASSI DI ASSENZA GEN/DIC 2024"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=116"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "elenco beni 2024",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2023",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11455",
+                      "name": "ELENCO_BENI_IMMOBILI_2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11456",
+                      "name": "ELENCO_BENI_MOBILI_2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11457",
+                      "name": "Inventario_sintetico_e_invent._livello_6_indisponibile__2023.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Beni immobili Terreni",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11516",
+                      "name": "BeniImmobili-Terreni_CF-80014150686_Anno-2023.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2022",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11619",
+                      "name": "BENI_IMMOBILI_2022.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11620",
+                      "name": "BENI_MOBILI_2022.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11621",
+                      "name": "elenco_beni_2022.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11622",
+                      "name": "inventario_2022.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=139"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2023",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11331",
+                      "name": "PROGRAMMA TRIENNALE OPERE PUBBLICHE 2023_2025_0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2022",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11329",
+                      "name": "all.delib_.programma_llpp_e_forniture.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11330",
+                      "name": "avviso_adozione_programma_triennale_oo_pp_.docx",
+                      "format": "DOCX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=141"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano Regolatore Generale",
+                  "published_on": "2007-03-28",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11513",
+                      "name": "inquadramento_territoriale.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11495",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11496",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11497",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11498",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11499",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11500",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11501",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11502",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11503",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11504",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11505",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11506",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11507",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11508",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11509",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11510",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11511",
+                      "name": "PRG vigente"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11512",
+                      "name": "PRG vigente"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=142"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Informazioni ambientali",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11332",
+                      "name": "delidera_C.C._10_del_30.06.2021.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11333",
+                      "name": "PEF_2021_MOSCUFO.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/getfile.aspx?ref=11334",
+                      "name": "PEF_2022_2025_MOSCUFO.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=146",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=55"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
+      "istat_code": "068028",
+      "name": "Pescara",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://pescara.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-19T03:40:46+00:00",
+      "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
+      "reason": "incomplete",
+      "failures": 2,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    }
+  ]
+}

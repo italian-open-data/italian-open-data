@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castelspina"
+landing_page: https://www.comune.castelspina.al.it/Menu?IDDettaglio=230290
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.castelspina.al.it/portals/1885/SiscomArchivio/8/CC_13_2019_10042019_REGOLAMENTO%20TARI%20tariffa%20puntuale.pdf
+        declared_format: PDF
+      - url: https://www.comune.castelspina.al.it/portals/1885/SiscomArchivio/8/Delibera%20CC%206_2025%20approvazione%20tariffe%20Tari%202025.pdf
+        declared_format: PDF
+      - url: https://www.comune.castelspina.al.it/portals/1885/SiscomArchivio/8/CC4del09052022AdozionePEF2022_approvazioneTariffeescadenze_TARIP.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di MORANSENGO-TONENGO"
+landing_page: https://www.comune.moransengotonengo.at.it/Menu?IDDettaglio=268713
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.moransengotonengo.at.it/portals/2075/SiscomArchivio/8/Moransengo%20RelRendiconto24.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.moransengotonengo.at.it/portals/2075/SiscomArchivio/8/GC-2024-00008-A3.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.moransengotonengo.at.it/portals/2075/SiscomArchivio/8/2023-000068-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.moransengotonengo.at.it/portals/2075/SiscomArchivio/8/Rendiconto2022-Tonengo.zip
+        declared_format: ZIP
+      - url: https://www.comune.moransengotonengo.at.it/portals/2075/SiscomArchivio/8/2023-000069-1.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

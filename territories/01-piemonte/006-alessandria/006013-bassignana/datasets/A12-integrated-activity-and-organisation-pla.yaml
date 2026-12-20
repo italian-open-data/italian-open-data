@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bassignana"
+landing_page: https://www.comune.bassignana.al.it/Menu?IDDettaglio=249491
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.bassignana.al.it/portals/1981/SiscomArchivio/8/Piao_2026-28_sezione_fabbisogno_BASSIGNANA.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bassignana.al.it/portals/1981/SiscomArchivio/8/PIAO_2025_2027_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.bassignana.al.it/portals/1981/SiscomArchivio/8/modulo-proposte-e-osservazioni-piao-2025-2027_001.docx
+        declared_format: DOCX
+      - url: https://www.comune.bassignana.al.it/portals/1981/SiscomArchivio/8/modulo-proposte-e-osservazioni-piao-2025-2027.docx
+        declared_format: DOCX
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bassignana.al.it/portals/1981/SiscomArchivio/8/PIAO%202024-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.bassignana.al.it/portals/1981/SiscomArchivio/8/DGC%20Approvazione%20PIAO%202024-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.bassignana.al.it/portals/1981/SiscomArchivio/8/Approvazione%20PIAO%202024_2026%20-%20Allegato%20C.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

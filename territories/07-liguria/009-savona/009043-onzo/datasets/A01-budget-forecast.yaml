@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Onzo"
+landing_page: https://www.comune.onzo.sv.it/Menu?IDDettaglio=276472
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.onzo.sv.it/portals/2127/SiscomArchivio/8/StampaBilancioPrevisione118%20-%20Spese19112025-164020.pdf
+        declared_format: PDF
+      - url: https://www.comune.onzo.sv.it/portals/2127/SiscomArchivio/8/StampaBilancioPrevisione118%20-%20Entrate19112025-162126.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.onzo.sv.it/portals/2127/SiscomArchivio/8/StampaBilancioPrevisione118%20-%20Spese09102026-081232.PDF
+        declared_format: PDF
+      - url: https://www.comune.onzo.sv.it/portals/2127/SiscomArchivio/8/StampaBilancioPrevisione118%20-%20Entrate09102026-081219.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.onzo.sv.it/portals/2127/SiscomArchivio/8/bilancio%20di%20previsione%202023-2025%20entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.onzo.sv.it/portals/2127/SiscomArchivio/8/bilancio%20di%20previsione%202023%20-%202025%20spese.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bajardo"
+landing_page: https://comune.bajardo.im.it/Menu?IDDettaglio=284384
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://comune.bajardo.im.it/portals/2161/SiscomArchivio/8/2025-000240-1%20Ambiti%20urbani.PDF
+        declared_format: PDF
+      - url: https://comune.bajardo.im.it/portals/2161/SiscomArchivio/8/PUCParte1_001.zip
+        declared_format: ZIP
+      - url: https://comune.bajardo.im.it/portals/2161/SiscomArchivio/8/PUCParte2_001.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

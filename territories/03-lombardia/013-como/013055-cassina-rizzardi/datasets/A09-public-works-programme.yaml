@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Cassina Rizzardi"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmscassinarizzardi/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=128
+license: null
+documented: false
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscassinarizzardi/portale/trasparenza/getfile.aspx?ref=634
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscassinarizzardi/portale/trasparenza/getfile.aspx?ref=635
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscassinarizzardi/portale/trasparenza/getfile.aspx?ref=636
+        declared_format: PDF
+  - period: "2015"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscassinarizzardi/portale/trasparenza/getfile.aspx?ref=209
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscassinarizzardi/portale/trasparenza/getfile.aspx?ref=210
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscassinarizzardi/portale/trasparenza/getfile.aspx?ref=212
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 2 periods are listed. 7 more publications whose title gives no period, e.g. 'Dichiarazione assenza piano Triennale OOPP · Atti di programmazione delle opere pubbliche'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

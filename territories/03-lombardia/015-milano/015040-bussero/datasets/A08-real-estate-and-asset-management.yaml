@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Bussero"
+landing_page: https://portaleonline.comune.bussero.mi.it/cmsbussero/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=106
+license: null
+documented: false
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://portaleonline.comune.bussero.mi.it/cmsbussero/portale/trasparenza/getfile.aspx?ref=2385
+        declared_format: PDF
+      - url: https://portaleonline.comune.bussero.mi.it/cmsbussero/portale/trasparenza/getfile.aspx?ref=2386
+        declared_format: PDF
+      - url: https://portaleonline.comune.bussero.mi.it/cmsbussero/portale/trasparenza/getfile.aspx?ref=2387
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

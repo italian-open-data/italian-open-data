@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montiglio Monferrato"
+landing_page: https://www.comune.montigliomonferrato.at.it/Menu?IDDettaglio=232464
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.montigliomonferrato.at.it/portals/1894/SiscomArchivio/8/005%20Allegato%20PIAO%202026-2028_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.montigliomonferrato.at.it/portals/1894/SiscomArchivio/8/005%20Piao%202026%202028_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.montigliomonferrato.at.it/portals/1894/SiscomArchivio/8/Montiglio%20DGC%205%20del%2030_01_26%20ApprAggPIAO25_27.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montigliomonferrato.at.it/portals/1894/SiscomArchivio/8/005_%20Verbale%20Piao.pdf
+        declared_format: PDF
+      - url: https://www.comune.montigliomonferrato.at.it/portals/1894/SiscomArchivio/8/005_PIAO%202025.pdf
+        declared_format: PDF
+      - url: https://www.comune.montigliomonferrato.at.it/portals/1894/SiscomArchivio/8/005%20_%20ADOZIONE%20DEL%20PIANO%20INTEGRATO%20DI%20ATTIVIT%20E%20ORGANIZZAZIONE%20PIAO.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montigliomonferrato.at.it/portals/1894/SiscomArchivio/8/Montiglio%200038%20Approvazione%20piao.pdf
+        declared_format: PDF
+      - url: https://www.comune.montigliomonferrato.at.it/portals/1894/SiscomArchivio/8/Montiglio%200038%20Allegato%20PIAO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

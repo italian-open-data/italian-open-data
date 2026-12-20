@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castagnole Monferrato"
+landing_page: https://www.comune.castagnolemonferrato.at.it/Menu?IDDettaglio=315172
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/Castagnole%20Mto%20stock%20del%20debito%20002.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/Castagnole%20M%20STOCK%20DEL%20DEBITO%204%20TRIMESTRE%202025%20002.pdf
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/Castagnole%20Mto%20Stock_del%20debito%20III%20TRIMESTRE%202025%20002.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Ammontare dei debiti e imprese creditrici al 31/12/2022'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

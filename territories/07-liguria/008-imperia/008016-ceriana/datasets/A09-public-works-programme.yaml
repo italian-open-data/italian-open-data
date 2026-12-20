@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ceriana"
+landing_page: https://amministrazionetrasparente.comune.ceriana.im.it/Menu?IDDettaglio=331843
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.ceriana.im.it/portals/20040/SiscomArchivio/8/2022-000062programmatriennalelavoripubblici2022-2024.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.ceriana.im.it/portals/20040/SiscomArchivio/8/2022-000732-1aggiornamentoprogrammaoopp2022-2024.PDF
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.ceriana.im.it/portals/20040/SiscomArchivio/8/GC-2020-00054-A1programmatriennaleoopp.pdf
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.ceriana.im.it/portals/20040/SiscomArchivio/8/2019-2021.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

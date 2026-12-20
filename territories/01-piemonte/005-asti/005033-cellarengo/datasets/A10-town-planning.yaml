@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cellarengo"
+landing_page: https://www.comune.cellarengo.at.it/Menu?IDDettaglio=257370
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Norme%20Tecniche%20di%20Attuazione%20con%20Piani%20di%20Recupero_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Tavola%206P%20-%20Territorio%20-%20Sud%20Scala%201_5000.pdf
+        declared_format: PDF
+      - url: https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Tavola%207P%20-%20Territorio%20Nord%20-%20Scala%201_5000.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

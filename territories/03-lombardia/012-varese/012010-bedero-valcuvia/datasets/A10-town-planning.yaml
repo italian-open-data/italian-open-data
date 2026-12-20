@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Bedero Valcuvia"
+landing_page: https://www.comune.bederovalcuvia.va.it/Menu?IDDettaglio=359708
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.bederovalcuvia.va.it/portals/2312/SiscomArchivio/8/Piano%20delle%20Regole%20-%20Previsioni%20di%20Piano%20Tavola%2010a.pdf
+        declared_format: PDF
+      - url: https://www.comune.bederovalcuvia.va.it/portals/2312/SiscomArchivio/8/Piano%20delle%20Regole%20-%20Previsioni%20di%20piano%20Tavola%2010b.pdf
+        declared_format: PDF
+      - url: https://www.comune.bederovalcuvia.va.it/portals/2312/SiscomArchivio/8/Documento%20di%20Piano%20-%20Tavola%20Vincoli%20n.%2011.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

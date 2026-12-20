@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Visone"
+landing_page: https://www.comune.visone.al.it/Menu?IDDettaglio=303152
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/Rendiconto%202024.zip
+        declared_format: ZIP
+      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/Relazione%20rendiconto%202024.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/DCC%208-2024%20APPROVAZIONE%20RENDICONTO%20DELLA%20GESTIONE%202023.PDF
+        declared_format: PDF
+      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/Relazione%20al%20Rendiconto%20della%20gestione%202023.pdf
+        declared_format: PDF
+      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/Rendiconto%202023.zip
+        declared_format: ZIP
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/2023-000101-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/2023-000101-2.PDF
+        declared_format: PDF
+      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/Rendiconto%202022.ZIP
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

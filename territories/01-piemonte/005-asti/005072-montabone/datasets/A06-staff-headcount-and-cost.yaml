@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montabone"
+landing_page: https://www.comune.montabone.at.it/Menu?IDDettaglio=246639
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montabone.at.it/portals/1915/SiscomArchivio/8/MONTABONE_%20Certificazione%20Relazione_2026%20al%20Conto%202025-signed_signed.pdf
+        declared_format: PDF
+      - url: https://www.comune.montabone.at.it/portals/1915/SiscomArchivio/8/MONTABONE%20conto%20_2025_C_4451_1_RALN.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montabone.at.it/portals/1915/SiscomArchivio/8/Montabone%20_conto%20rif%202024_certificazione.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.montabone.at.it/portals/1915/SiscomArchivio/8/Montabone_conto%20ann%20rif%202023_certificazione.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mallare"
+landing_page: https://www.comune.mallare.sv.it/Menu?IDDettaglio=314842
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.mallare.sv.it/portals/2234/SiscomArchivio/8/piao_2026-2028-1_definitivo.pdf
+        declared_format: PDF
+      - url: https://www.comune.mallare.sv.it/portals/2234/SiscomArchivio/8/PIAO%202026-2028.zip
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.mallare.sv.it/portals/2234/SiscomArchivio/8/DGC24210325.pdf
+        declared_format: PDF
+      - url: https://www.comune.mallare.sv.it/portals/2234/SiscomArchivio/8/PIAO2025-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.mallare.sv.it/portals/2234/SiscomArchivio/8/Allegato-A-_-Misure-di-Trasparenza-2025-2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.mallare.sv.it/portals/2234/SiscomArchivio/8/DGC27del26032024.pdf
+        declared_format: PDF
+      - url: https://www.comune.mallare.sv.it/portals/2234/SiscomArchivio/8/DEFINITIVO.pdf
+        declared_format: PDF
+      - url: https://www.comune.mallare.sv.it/portals/2234/SiscomArchivio/8/DGC4422042024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

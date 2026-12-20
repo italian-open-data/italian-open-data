@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cipressa"
+landing_page: https://www.comune.cipressa.im.it/Menu?IDDettaglio=274674
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2026-000018-1%20Piano%20alienazioni-valorizzazioni%20beni%20immobili%20triennio%202026-2028.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/_2025-000020-1%20Approvazione%20piano%20alienazioni-valorizzazioni%20beni%20immobili%202025-2027.PDF
+        declared_format: PDF
+      - url: https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2025-000571-1%20acquisizione%20impianti%20pubblica%20illuminazione.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2024-000004-1pianoalienazionievalorizzazioniimmobiliari.pdf
+        declared_format: PDF
+      - url: https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/_2024-000306-1%20permuta.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

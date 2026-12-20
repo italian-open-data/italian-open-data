@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Gorla Maggiore"
+landing_page: https://www.comune.gorlamaggiore.va.it/Menu?IDDettaglio=314119
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.gorlamaggiore.va.it/portals/2232/SiscomArchivio/8/Grafico%20Bilancio%20e%20Rendiconto%20anno%202025.pdf
+        declared_format: PDF
+      - url: https://www.comune.gorlamaggiore.va.it/portals/2232/SiscomArchivio/8/Rendiconto%202025_001.zip
+        declared_format: ZIP
+      - url: https://www.comune.gorlamaggiore.va.it/portals/2232/SiscomArchivio/8/Allegati.zip
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.gorlamaggiore.va.it/portals/2232/SiscomArchivio/8/Grafico%20Bilancio%20e%20Rendiconto%20anno%202024.pdf
+        declared_format: PDF
+      - url: https://www.comune.gorlamaggiore.va.it/portals/2232/SiscomArchivio/8/ALLEGATIRENDICONTO2024.zip
+        declared_format: ZIP
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.gorlamaggiore.va.it/portals/2232/SiscomArchivio/8/Rendiconto2023persito.zip
+        declared_format: ZIP
+      - url: https://www.comune.gorlamaggiore.va.it/portals/2232/SiscomArchivio/8/DELIBERARENDICONTOERELAZIONEGCMODIFICATA.zip
+        declared_format: ZIP
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

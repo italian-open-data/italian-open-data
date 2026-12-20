@@ -5,12 +5,12 @@
 expected: A04
 status: to_verify
 holder: null
-landing_page: null
+landing_page: https://www.comune.isoladasti.at.it/Menu?IDDettaglio=360699
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "The section lists publications, but none looks like this dataset: check by hand. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

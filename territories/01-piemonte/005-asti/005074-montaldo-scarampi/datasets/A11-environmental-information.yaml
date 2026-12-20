@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montaldo Scarampi"
+landing_page: https://www.comune.montaldoscarampi.at.it/Menu?IDDettaglio=314246
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/PR-003579-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000204-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/massimapericolositgennaio2022.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

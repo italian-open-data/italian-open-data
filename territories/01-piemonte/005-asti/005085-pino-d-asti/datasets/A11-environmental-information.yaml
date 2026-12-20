@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pino D'Asti"
+landing_page: https://www.comune.pinodasti.at.it/Menu?IDDettaglio=250429
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/2022-000105-4.XLSX
+        declared_format: XLSX
+      - url: https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/2022-000105-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/PINO_DASTI_PEF_MTR2_2024_2025_SINTESI_-_AGGIORNATO_COI.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

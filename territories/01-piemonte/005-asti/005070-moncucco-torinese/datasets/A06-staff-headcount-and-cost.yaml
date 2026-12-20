@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Moncucco Torinese"
+landing_page: https://www.comune.moncucco.asti.it/Menu?IDDettaglio=258121
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/conto%20annuale%202024_dati%202023.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/Fabbisognotriennalepersonale2023_2025.pdf
+        declared_format: PDF
+  - period: "2014"
+    distributions:
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/WEB-0-MONCUCCO_TORINESE-DELIBEREGIUNTA-ALBOPRETORIO-635417920412411933--1535097492.DOC
+        declared_format: DOC
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/WEB-1-MONCUCCO_TORINESE-DELIBEREGIUNTA-ALBOPRETORIO-635417921635691901--1770121530.DOC
+        declared_format: DOC
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 4 more publications whose title gives no period, e.g. 'DGC n. 58/2016: MODIFICHE AL REGOLAMENTO DI ORGANIZZAZIONE DEI SERVIZI COMUNALI_Doc'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "016032"
+name: "Borgo di Terzo"
+province:
+  istat_code: "016"
+  name: "Bergamo"
+  code: "BG"
+region:
+  istat_code: "03"
+  name: "Lombardia"
+size_class: small
+population: { value: 1225, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.borgo-di-terzo.bg.it/
+transparency_section: https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200399
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

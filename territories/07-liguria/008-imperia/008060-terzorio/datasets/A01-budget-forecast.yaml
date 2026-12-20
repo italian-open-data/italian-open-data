@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Terzorio"
+landing_page: https://www.comune.terzorio.im.it/Menu?IDDettaglio=221898
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/DL118_NOTA_INTEGRATIVA_completa.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/_2024-000381-3%20BilancioPrevisione%202025-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/_2024-000381-26%20DL118_Nota_Integrativa.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/CC-2023-00008_approvazionebilancio2023_2025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

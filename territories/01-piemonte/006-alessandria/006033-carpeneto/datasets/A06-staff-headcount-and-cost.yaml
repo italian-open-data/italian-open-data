@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Carpeneto"
+landing_page: https://www.comune.carpeneto.al.it/Menu?IDDettaglio=225405
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.carpeneto.al.it/portals/1849/SiscomArchivio/8/PIAO2025_2027_001.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.carpeneto.al.it/portals/1849/SiscomArchivio/8/conto%20annuale%20modello_2024_C_1646_1_RALN%201.pdf.p7m
+        declared_format: null
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.carpeneto.al.it/portals/1849/SiscomArchivio/8/PIAO2022_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

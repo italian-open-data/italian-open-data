@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fontanile"
+landing_page: https://www.comune.fontanile.at.it/Menu?IDDettaglio=246183
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/INDICATORE%20ANNUALE%20DI%20TEMPESTIVITA%202023%20-%204%20trimestre_001.pdf
+        declared_format: PDF
+  - period: "2023-Q3"
+    distributions:
+      - url: https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/INDICATOREANNUALEDITEMPESTIVITA2023-3trimestre.pdf
+        declared_format: PDF
+  - period: "2023-Q2"
+    distributions:
+      - url: https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/INDICATOREANNUALEDITEMPESTIVITA2023-2trimestre.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

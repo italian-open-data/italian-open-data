@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Caravonica"
+landing_page: https://www.comune.caravonica.im.it/Menu?IDDettaglio=258805
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.caravonica.im.it/portals/1999/SiscomArchivio/8/2026-000027-2%20programma%20oopp.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.caravonica.im.it/portals/1999/SiscomArchivio/8/2025-000099-2%20schede%202025-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.caravonica.im.it/portals/1999/SiscomArchivio/8/2024-000247-2_1.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.caravonica.im.it/portals/1999/SiscomArchivio/8/Scheda%20A%20Programma%20triennale%20dei%20lavori%20pubblici%202024-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.caravonica.im.it/portals/1999/SiscomArchivio/8/Scheda%20B%20Programma%20triennale%20delle%20opere%20pubbliche%2020242026.pdf
+        declared_format: PDF
+      - url: https://www.comune.caravonica.im.it/portals/1999/SiscomArchivio/8/Scheda%20C%20Programma%20triennale%20dei%20lavori%20pubblici%2020242026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

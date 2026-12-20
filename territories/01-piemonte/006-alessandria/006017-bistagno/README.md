@@ -6,9 +6,9 @@ ISTAT 006017 · Province of Alessandria · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 36.7 % | 0 / 37 |
 
-Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 01:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,99 @@ Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 0, high priority
+- Publish "Grants, subsidies and economic benefits" as CSV.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/2024-000013-1.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/Previsionale%202024.zip> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/_2025-000007-1.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/2025-000007-3.zip> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/Previsionale%202026.zip> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/Pagamenti2024-Comune%20di%20Bistagno.CSV> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Bistagno%201.CSV> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/Pagamenti2026-Comune%20di%20Bistagno.CSV> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/SKM_C300i24031914020.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/Attestazione%20tempestivit%20dei%20pagamenti2023.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/Bistagno_conto%20annuale_rif2021_certificazione.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/2021-000315-1.PDF> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/Bistagno_conto%20annuale_rif2022_certificazione_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/2023-000137-1.PDF> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/modello_2023_C_928_1_RALN.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/tasso%20assenze%20anno%202024.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/TrasparenzaPresenzeAssenze2024.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/TrasparenzaPresenzeAssenze2025.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/BeniImmobili-Terreni_CF-00469220065_Anno-2024.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/BeniImmobili-Fabbricati_CF-00469220065_Anno-2024.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/cc-2022-00003.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/2022-000153-1.PDF> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/cc-2022-00005.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/gc-2024-00045.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/cc-2024-00025.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/gc-2024-00044.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/acquisti%20beni%20e%20servizi%202025.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/2020-000203-1.PDF> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/Regolamento.PDF> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/_NORME%20TECNICHE%20NTA%202014_DEFINITIVO.pdf> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/PEF%202021_001.zip> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/cc-2022-00015.pdf> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/PRCC-2022-00015-A1.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/2024-000110-1.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/2024-000110-2.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/DGC%209%20-%202025.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.bistagno.al.it/portals/1857/SiscomArchivio/8/_2025-000125-2.PDF> | blocked_by_robots | 2026-12-20 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 5 | 0 |
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 2 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 5 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 2 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 7 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +130,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A02, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

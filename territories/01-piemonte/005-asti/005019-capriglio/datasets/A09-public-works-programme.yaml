@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Capriglio"
+landing_page: https://www.comune.capriglio.at.it/Menu?IDDettaglio=244334
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Capriglio%20DGC%2015%20del%2022_03_24%20StradeComunali.PDF
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/CapriglioDGC22del16_06_2021LavoriViabilit2021ProgFattibilit.PDF
+        declared_format: PDF
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/CapriglioDGC23del16_06_2021LavoriViabilit2021ProgDefinitivo.PDF
+        declared_format: PDF
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/CapriglioDGC13del24_03_2021LavoriMuseoMammaMargherita.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. 8 more publications whose title gives no period, e.g. 'Messa sicurezza territorio area del tornante Via S. Giovanni -Progetto definitivo/esecutivo'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

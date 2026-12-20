@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Carentino"
+landing_page: https://www.comune.carentino.al.it/Menu?IDDettaglio=238585
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.carentino.al.it/portals/1940/SiscomArchivio/8/PIAO%202025_2027.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.carentino.al.it/portals/1940/SiscomArchivio/8/PAIO%202024_2026.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.carentino.al.it/portals/1940/SiscomArchivio/8/PIAO%202023_2025_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 16 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

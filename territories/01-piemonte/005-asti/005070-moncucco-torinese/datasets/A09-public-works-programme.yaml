@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Moncucco Torinese"
+landing_page: https://www.comune.moncucco.asti.it/Menu?IDDettaglio=258161
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/_2026-000249-7.pdf
+        declared_format: PDF
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/_2026-000249-8.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/PRGC-2025-00056-A2.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/PRGC-2024-00042-A2.pdf
+        declared_format: PDF
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/PRGC-2024-00042-A3.pdf
+        declared_format: PDF
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/3_Det_conclusiva_positiva_CdS_D4-2025-00033.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'COMUNICAZIONE DEL SINDACO'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

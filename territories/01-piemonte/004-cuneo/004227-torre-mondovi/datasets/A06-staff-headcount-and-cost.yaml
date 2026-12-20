@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torre Mondovi"
+landing_page: https://www.comune.torremondovi.cn.it/Menu?IDDettaglio=320319
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.torremondovi.cn.it/portals/2248/SiscomArchivio/8/Delibera%20approvazione%20PIAO%202026_2028_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.torremondovi.cn.it/portals/2248/SiscomArchivio/8/PIAO%202026_2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.torremondovi.cn.it/portals/2248/SiscomArchivio/8/modello_2025_C_7501_1_RALN.pdf
+        declared_format: PDF
+      - url: https://www.comune.torremondovi.cn.it/portals/2248/SiscomArchivio/8/_GC-2025-00014.PDF
+        declared_format: PDF
+      - url: https://www.comune.torremondovi.cn.it/portals/2248/SiscomArchivio/8/_GC-2025-00014-A1.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.torremondovi.cn.it/portals/2248/SiscomArchivio/8/modello_2024_C_7501_1_RALN.pdf
+        declared_format: PDF
+      - url: https://www.comune.torremondovi.cn.it/portals/2248/SiscomArchivio/8/GC-2024-00016.PDF.P7M
+        declared_format: null
+      - url: https://www.comune.torremondovi.cn.it/portals/2248/SiscomArchivio/8/_GC-2024-00016-A2.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

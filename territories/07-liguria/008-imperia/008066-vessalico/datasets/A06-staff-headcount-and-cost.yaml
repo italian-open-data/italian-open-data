@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vessalico"
+landing_page: https://www.comune.vessalico.im.it/Menu?IDDettaglio=221748
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/Costo%20del%20Personale%20Anno%202025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/GC-2024-Programma%20fabbisogno%20di%20personale.PDF
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/dlg_Delibera_17-03-2021_12-53-20.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'DOTAZIONE ORGANICA'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

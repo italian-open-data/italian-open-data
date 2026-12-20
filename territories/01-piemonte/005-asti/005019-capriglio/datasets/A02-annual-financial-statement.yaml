@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Capriglio"
+landing_page: https://www.comune.capriglio.at.it/Menu?IDDettaglio=244317
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Capriglio%20DCC%203%20del%2024_04_26%20ApprRendiconto25.PDF
+        declared_format: PDF
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Capriglio%20DCC%203%20del%2024_04_26%20Rendiconto25Quadro.PDF
+        declared_format: PDF
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Capriglio%20DCC%203%20del%2024_04_26%20Rendiconto25Equilibri.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Capriglio%20DGC%209%20del%2021_03_25%20Rendiconto24Relazione.pdf
+        declared_format: PDF
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Capriglio%20DGC%209%20del%2021_03_25%20ApprRendiconto24.pdf
+        declared_format: PDF
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Capriglio%20DGC%209%20del%2021_03_25%20Rendiconto24StatoPatrimoniale.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Capriglio%20DGC%2011%20del%2015_03_24%20ApprRendiconto23.PDF
+        declared_format: PDF
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Capriglio%20DCC%202%20del%2019_04_24%20ApprRendiconto23.pdf
+        declared_format: PDF
+      - url: https://www.comune.capriglio.at.it/portals/1920/SiscomArchivio/8/Capriglio%20DGC%2011%20del%2015_03_24%20Rendiconto23Relazione.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

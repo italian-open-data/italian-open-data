@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castagnole Monferrato"
+landing_page: https://www.comune.castagnolemonferrato.at.it/Menu?IDDettaglio=315175
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/CastagnoleMtoDGC49del29_07_22DUPS23_25-OOPP.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/CastagnoleMtoDCC14del28_04_22NotaAggDUPS22_24-OOPP.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/CastagnoleMtoDCC28del30_11_2021NotaAggDUP21_23PianoLavPubblici_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/CastagnoleMtoDGC44del09_07_2021ApprProgDefMessasinedificivari.PDF
+        declared_format: PDF
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/CastagnoleMtoDGC48del20_08_2021ApprProgEsecMessasinedificivari.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 34 more publications whose title gives no period, e.g. 'Messa sicurezza tratti stradali comunali - Progetto esecutivo'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

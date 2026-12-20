@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di CALLIANO MONFERRATO"
+landing_page: https://www.comune.calliano.at.it/Menu?IDDettaglio=251840
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.calliano.at.it/portals/1997/SiscomArchivio/8/2022-000154-2.PDF
+        declared_format: PDF
+      - url: https://www.comune.calliano.at.it/portals/1997/SiscomArchivio/8/2022-000154-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.calliano.at.it/portals/1997/SiscomArchivio/8/agosto2022revoca.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

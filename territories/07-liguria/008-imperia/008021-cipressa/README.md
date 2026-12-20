@@ -6,9 +6,9 @@ ISTAT 008021 · Province of Imperia · Liguria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 33.3 % | 0 / 35 |
 
-Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 01:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,23 +16,93 @@ Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/_2025-000024-1.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2026-000016-Bilancio%20di%20previsione.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/_2025-000320-1.PDF> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/Pagamenti2025-Comune%20di%20CipressaCSV.pdf> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Cipressa%201CSV.pdf> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Cipressa%202CSV.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2022_2CertificazioneTempiPagamentoDcpm22-9-14Trim2.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2022_3CertificazioneTempiPagamentoDcpm22-9-14Trim3.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2022_4CertificazioneTempiPagamentoDcpm22-9-14Trim4.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/Programma%20del%20fabbisogno%20di%20personale%20triennio%202023-2025%20-%20Integrazione.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/Programma%20del%20fabbisogno%20di%20personale%20triennio%202023-2025.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/_2024-000315-1%20variazione%20fabbisogni%20personale.PDF> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2024-000124-1Modificadelprogrammadifabbisognodelpersonaleperilperiodo20242026.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2024-000038-1modificapianofabbisognipersonale.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2025-000474-1%20fabbisogni%20personale%20modifica.PDF> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/_2024-000931-1%20programma%20fabbisogno%20di%20personale.PDF> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2025-000785-1%20Modifica%20programma%20triennale%20del%20fabbisogno%20del%20personale.PDF> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/Assenze_2019_C_2361.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/Assenze_2020_C_2361.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/Assenze_2021_C_2361.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2024-000004-1pianoalienazionievalorizzazioniimmobiliari.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/_2024-000306-1%20permuta.PDF> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/_2025-000020-1%20Approvazione%20piano%20alienazioni-valorizzazioni%20beni%20immobili%202025-2027.PDF> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2025-000571-1%20acquisizione%20impianti%20pubblica%20illuminazione.PDF> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2026-000018-1%20Piano%20alienazioni-valorizzazioni%20beni%20immobili%20triennio%202026-2028.PDF> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/Programma%20triennale%20dei%20lavori%20pubblici%202024-2026%20-%20Modifica.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/GC-2023-00120-A1_programmatriennaleoopp_2024-2026.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/_2024-000930-1%20programma%20oopp%20e%20acquisti.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2026-000023-1%20Programma%20lavori%20pubblici%202026.PDF> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/Approvazione_CC-2019-00016.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/PUD_Cipressa_Relazione_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/PUD_Cipressa_elaborati%20grafici.pdf> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2026-000550-1%20pef.PDF> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2022-000445-3PEF2022-2025.PDF> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/CC-2021-00017.pdf> | blocked_by_robots | 2026-12-20 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 2 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 8 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 5 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
@@ -55,5 +125,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A05, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

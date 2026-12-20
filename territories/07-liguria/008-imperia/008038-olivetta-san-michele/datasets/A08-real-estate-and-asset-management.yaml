@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Olivetta San Michele"
+landing_page: https://www.comune.olivettasanmichele.im.it/Menu?IDDettaglio=292069
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.olivettasanmichele.im.it/portals/2170/SiscomArchivio/8/2025-000212-1%20piano%20alienazioni%20e%20valorizzazioni%20immobiliari.PDF
+        declared_format: PDF
+      - url: https://www.comune.olivettasanmichele.im.it/portals/2170/SiscomArchivio/8/_2025-000089-1%20alienazione%20terreno.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.olivettasanmichele.im.it/portals/2170/SiscomArchivio/8/_2024-000263-1%20piano%20alienazioni%20e%20valorizzazioni.PDF
+        declared_format: PDF
+      - url: https://www.comune.olivettasanmichele.im.it/portals/2170/SiscomArchivio/8/_2024-000241-1autorizzazionevenditaimmobile.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.olivettasanmichele.im.it/portals/2170/SiscomArchivio/8/approvazionepianoalienazioni.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Piano delle alienazioni e delle valorizzazioni del patrimonio immobiliare'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

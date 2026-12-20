@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-19T22:58:22+00:00",
+  "sections_version": "0.1",
+  "municipalities": [
+    {
+      "istat_code": "085004",
+      "name": "Caltanissetta",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://caltanissetta.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-19T03:40:46+00:00",
+      "problem": "transparency root: HTTP 404",
+      "reason": "not_found",
+      "failures": 2,
+      "datasets": []
+    }
+  ]
+}

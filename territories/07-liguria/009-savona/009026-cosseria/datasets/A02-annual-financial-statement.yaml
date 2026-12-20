@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cosseria"
+landing_page: https://www.comune.cosseria.sv.it/Menu?IDDettaglio=295810
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cosseria.sv.it/portals/2183/SiscomArchivio/8/_2025-000204-1_DCC_9_Rendiconto.PDF
+        declared_format: PDF
+      - url: https://www.comune.cosseria.sv.it/portals/2183/SiscomArchivio/8/_2025-000204-1_DCC_9_Rendiconto_Conto%20del%20bilancio.PDF
+        declared_format: PDF
+      - url: https://www.comune.cosseria.sv.it/portals/2183/SiscomArchivio/8/_2025-000204-1_DCC_9_Rendiconto_Risultato.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cosseria.sv.it/portals/2183/SiscomArchivio/8/_2024-000196-1_Rendiconto%202023%20DCC.PDF
+        declared_format: PDF
+      - url: https://www.comune.cosseria.sv.it/portals/2183/SiscomArchivio/8/Rendiconto%202023%20Conto%20del%20bilancio.PDF
+        declared_format: PDF
+      - url: https://www.comune.cosseria.sv.it/portals/2183/SiscomArchivio/8/Rendiconto%202023%20Conto%20economico.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.cosseria.sv.it/portals/2183/SiscomArchivio/8/Rendiconto%202022%20Delibera.pdf
+        declared_format: PDF
+      - url: https://www.comune.cosseria.sv.it/portals/2183/SiscomArchivio/8/AllegatoA_relazione.pdf
+        declared_format: PDF
+      - url: https://www.comune.cosseria.sv.it/portals/2183/SiscomArchivio/8/AllegatoB_contodelbilancio.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

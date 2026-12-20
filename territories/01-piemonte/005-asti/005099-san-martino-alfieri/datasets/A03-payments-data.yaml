@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Martino Alfieri"
+landing_page: https://www.comune.sanmartinoalfieri.at.it/Menu?IDDettaglio=138436
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/art.4-bis-20260701-20260930.csv
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/Pagamenti2026-Comune%20di%20San%20Martino%20Alfieri%201.CSV
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/Pagamenti2026-Comune%20di%20San%20Martino%20Alfieri.CSV
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

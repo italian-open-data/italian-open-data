@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "017047"
+name: "Cedegolo"
+province:
+  istat_code: "017"
+  name: "Brescia"
+  code: "BS"
+region:
+  istat_code: "03"
+  name: "Lombardia"
+size_class: small
+population: { value: 1129, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.cedegolo.bs.it/
+transparency_section: https://www.comune.cedegolo.bs.it/Pages/amministrazione_trasparente_v3_0/
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

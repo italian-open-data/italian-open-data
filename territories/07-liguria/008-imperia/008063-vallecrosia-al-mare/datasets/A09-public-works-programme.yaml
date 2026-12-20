@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vallecrosia al mare"
+landing_page: https://www.comune.vallecrosia.im.it/Menu?IDDettaglio=360240
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.vallecrosia.im.it/portals/1996/SiscomArchivio/8/Vallecrosia%20-%20Programma%20triennale%202027-2029.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.vallecrosia.im.it/portals/1996/SiscomArchivio/8/Vallecrosia%20-%20Programma%20triennale%202026-2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vallecrosia.im.it/portals/1996/SiscomArchivio/8/Vallecrosia%20-%20Programma%20triennale%202025-2027.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

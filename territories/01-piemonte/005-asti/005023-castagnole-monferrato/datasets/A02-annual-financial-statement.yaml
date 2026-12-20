@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castagnole Monferrato"
+landing_page: https://www.comune.castagnolemonferrato.at.it/Menu?IDDettaglio=315158
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/Castagnole%20Mto%20DCC%206%20del%2009_04_26%20ApprRendiconto25.pdf
+        declared_format: PDF
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/Castagnole%20Mto%20DGC%2023%20del%2018_03_26%20ApprRendiconto25.pdf
+        declared_format: PDF
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/Castagnole%20Mto%20DCC%206%20del%2009_04_26%20Rendiconto25Entrate.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/CastagnoleMtoDGC19del02_04_25ApprRendiconto24.pdf
+        declared_format: PDF
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/CastagnoleMtoDCC7del28_04_25ApprRendiconto24.PDF
+        declared_format: PDF
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/CastagnoleMtoDGC19del02_04_25Rendiconto24GestioneEntrate.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/CastagnoleMtoDGC18del29_03_24Rendiconto23Quadro.pdf
+        declared_format: PDF
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/CastagnoleMtoDGC18del29_03_24ApprRendiconto23.PDF
+        declared_format: PDF
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/CastagnoleMtoDGC18del29_03_24Rendiconto23Equilibri.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

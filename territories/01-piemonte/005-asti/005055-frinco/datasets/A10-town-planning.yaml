@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Frinco"
+landing_page: https://www.comune.frinco.at.it/Menu?IDDettaglio=147754
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.frinco.at.it/portals/1491/SiscomArchivio/8/PIANO%20CLASSIFICAZIONE%20ACUSTICA.pdf
+        declared_format: PDF
+      - url: https://www.comune.frinco.at.it/portals/1491/SiscomArchivio/8/PRGI%20-%20NORME%20TECNICHE%20DI%20ATTUAZIONE%20E%20SCHEDE%20NORMATIVE%20DI%20INTERVENTO%20-%20Testo%20coordinato%20e%20aggiornato%20al%20Novembre%202012.pdf
+        declared_format: PDF
+      - url: https://www.comune.frinco.at.it/portals/1491/SiscomArchivio/8/PRGI%20-%20Planimetria%20generale%20scala%201-5000.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -3,14 +3,32 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Portacomaro"
+landing_page: https://www.comune.portacomaro.at.it/Menu?IDDettaglio=232296
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_bozza_Portacomaro.docx
+        declared_format: DOCX
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/Portacomaro%20DGC%204%20del%2009_02_26%20ApprPIAO25_28.pdf
+        declared_format: PDF
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/Portacomaro%20DGC%204%20del%2009_02_26%20PIAO25_28.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/Portacomaro%20DGC%2014%20del%2003_03_25%20ApprPIAO25_27.pdf
+        declared_format: PDF
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/_GC-2025-00014-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/Portacomaro%20DGC%2039%20del%2007_07_25%20AggPIAO.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

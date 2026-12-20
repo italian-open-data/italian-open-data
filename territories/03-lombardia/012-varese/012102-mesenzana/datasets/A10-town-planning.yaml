@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Mesenzana"
+landing_page: https://www.comune.mesenzana.va.it/Menu?IDDettaglio=307998
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.mesenzana.va.it/portals/2216/SiscomArchivio/8/prot798.pdf
+        declared_format: PDF
+      - url: https://www.comune.mesenzana.va.it/portals/2216/SiscomArchivio/8/prot798.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.mesenzana.va.it/portals/2216/SiscomArchivio/8/5698.pdf.p7m
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

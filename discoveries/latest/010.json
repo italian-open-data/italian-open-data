@@ -1,0 +1,778 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-19T22:58:22+00:00",
+  "sections_version": "0.1",
+  "municipalities": [
+    {
+      "istat_code": "010040",
+      "name": "Ne",
+      "platform": "apkappa-hypersic",
+      "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
+      "discovered_at": "2026-12-20T00:20:09+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=66"
+          ],
+          "editions": [
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio Preventivo - anno 2021",
+                  "published_on": "2021-01-01",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=475",
+                      "name": "Bilancio di previsione 2021-2023"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Bilancio Preventivo"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=66"
+          ],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio Consuntivo - anno 2022",
+                  "published_on": "2022-01-01",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=395",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=396",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=397",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=398",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=399",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=400",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=401",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=402",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=403",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=404",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=405",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=406",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=407",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=408",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=409",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=410",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=411",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=412",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=413",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=414",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=415",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=416",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=417",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=418",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=419",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=420",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=421",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=422",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=423",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=424",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=425",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=426",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=427",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=428",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=429",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=430",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=431",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=432",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=433",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=434",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=435",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=436",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=437",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=438",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=439",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=440",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=441",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=442",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=443",
+                      "name": "Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=444",
+                      "name": "Rendiconto 2022"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Bilancio Consuntivo"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=78"
+          ],
+          "editions": [],
+          "without_period": [
+            "Dati sui pagamenti",
+            "Dati sui Pagamenti"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=81"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 dei pagamenti - anno 2026",
+                  "published_on": "2026-01-01",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=516",
+                      "name": "Primo Trimestre 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=517",
+                      "name": "Secondo Trimestre 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=518",
+                      "name": "Terzo Trimestre 2026"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Indicatore di tempestivit\u00E0 dei pagamenti"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=65"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 1,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=37"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dotazione organica - anno 2026 \u00B7 Fascicolo documentale",
+                  "published_on": "2026-01-01",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=82",
+                      "name": "ALL. D) - PIANO DEI FABBISOGNI DI PERSONALE 2026 previsione assunzione 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=83",
+                      "name": "ALL. D1) - PIANO DEI FABBISOGNI DI PERSONALE 2026 previsione assunzione 2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=84",
+                      "name": "ALL. D2) - PIANO DEI FABBISOGNI DI PERSONALE 26-27"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=85",
+                      "name": "Allegato alla Delibera Sub A"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=86",
+                      "name": "Piano triennale di prevenzione della corruzione e per la trasparenza 2026-2028"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=87",
+                      "name": "Delibera di Giunta approvazione PIAO"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale del personale - anno 2025",
+                  "published_on": "2025-01-01",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=88",
+                      "name": "Tabella Conto annuale 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dotazione organica - anno 2024 \u00B7 Fascicolo documentale",
+                  "published_on": "2024-01-01",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=81",
+                      "name": "Allegato C3 Patto d\u0027Integrit\u00E0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Conto annuale del personale",
+            "Dotazione organica \u00B7 Fascicolo documentale"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=39"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza trimestrali - anno 2026",
+                  "published_on": "2026-01-01",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=106",
+                      "name": "Tassi Assenza Primo Trimestre 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=107",
+                      "name": "Tassi Assenza Secondo Trimestre 2026"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Tassi di assenza \u00B7 Tassi di assenza trimestrali"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=68"
+          ],
+          "editions": [],
+          "without_period": [
+            "Patrimonio immobiliare"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=83"
+          ],
+          "editions": [
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche - anno 2021",
+                  "published_on": "2021-01-01",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=531",
+                      "name": "Programma triennale dei lavori pubblici 2021-2023 (adottato)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=532",
+                      "name": "Programma biennale degli acquisti di forniture e servizi 2021-2022 (adottato)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Atti di programmazione delle opere pubbliche"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=18"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pianificazione e governo del territorio - anno 2021",
+                  "published_on": "2021-01-01",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=534",
+                      "name": "Delibera Giunta Comunale n.113/2021 di adozione PUO"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=535",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=536",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=537",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=538",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=539",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=540",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=541",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=542",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=543",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=544",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=545",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=546",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=547",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=548",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=549",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=550",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=551",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=552",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=553",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=554",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=555",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=556",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=557",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=558",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=559",
+                      "name": "PUO ex cava Bresa adottato con DGC n.113 del 17.11.2021",
+                      "format": "2021"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pianificazione e governo del territorio - anno 2022",
+                  "published_on": "2022-01-01",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=560",
+                      "name": "Delibera C.C. n.2 del 9.2.2022, completa di:"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=561",
+                      "name": "Avviso di pubblicazione"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/getfile.aspx?ref=533",
+                      "name": "PUO ex cava Bresa - Relazione paesaggistica"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=19"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Informazioni ambientali",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=23",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=85",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsne/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=45"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
+      "istat_code": "010054",
+      "name": "Santa Margherita Ligure",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://atsantamargherita.diaphanum.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-20T00:20:17+00:00",
+      "problem": "transparency root: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 1,
+      "datasets": []
+    }
+  ]
+}

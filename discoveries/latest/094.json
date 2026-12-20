@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-19T22:58:22+00:00",
+  "sections_version": "0.1",
+  "municipalities": [
+    {
+      "istat_code": "094023",
+      "name": "Isernia",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://isernia.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-18T10:45:11+00:00",
+      "problem": "transparency root: HTTP 404",
+      "reason": "not_found",
+      "failures": 1,
+      "datasets": []
+    }
+  ]
+}

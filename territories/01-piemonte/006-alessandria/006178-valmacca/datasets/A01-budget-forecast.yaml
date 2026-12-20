@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valmacca"
+landing_page: https://www.comune.valmacca.al.it/Menu?IDDettaglio=316650
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.valmacca.al.it/portals/2240/SiscomArchivio/8/Nota%20integrativa%20Bilancio%202026-2028%20-%20Comune%20di%20Valmacca.pdf
+        declared_format: PDF
+      - url: https://www.comune.valmacca.al.it/portals/2240/SiscomArchivio/8/VALMACCA_%20Parere_Bilancio_Previsione_2026-2028_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.valmacca.al.it/portals/2240/SiscomArchivio/8/_2026-000026-CC%20BILANCIO%202026-2028.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.valmacca.al.it/portals/2240/SiscomArchivio/8/2024-000296-allegatodeliberagiunta51_2024DUPS_2025_2027ComunediValmacca-AL.pdf
+        declared_format: PDF
+      - url: https://www.comune.valmacca.al.it/portals/2240/SiscomArchivio/8/2024-000317-2.PDF
+        declared_format: PDF
+      - url: https://www.comune.valmacca.al.it/portals/2240/SiscomArchivio/8/2024-000067-ALLEGATONOTAAGGDUPS2025_2027.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.valmacca.al.it/portals/2240/SiscomArchivio/8/2024-000296-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.valmacca.al.it/portals/2240/SiscomArchivio/8/2024-000317-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.valmacca.al.it/portals/2240/SiscomArchivio/8/2024-000067-GCNOTAAGGDUPS2025_2027.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

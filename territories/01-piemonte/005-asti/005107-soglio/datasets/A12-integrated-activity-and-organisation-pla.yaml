@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Soglio"
+landing_page: https://www.comune.soglio.at.it/Menu?IDDettaglio=274167
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.soglio.at.it/portals/2120/SiscomArchivio/8/_2026-000077-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.soglio.at.it/portals/2120/SiscomArchivio/8/_2026-000077-2.PDF
+        declared_format: PDF
+      - url: https://www.comune.soglio.at.it/portals/2120/SiscomArchivio/8/_2026-000077-3.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.soglio.at.it/portals/2120/SiscomArchivio/8/_GC-2025-00010.PDF
+        declared_format: PDF
+      - url: https://www.comune.soglio.at.it/portals/2120/SiscomArchivio/8/_GC-2025-00010-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.soglio.at.it/portals/2120/SiscomArchivio/8/_GC-2025-00010-A2.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.soglio.at.it/portals/2120/SiscomArchivio/8/Testo%20Delibera.PDF
+        declared_format: PDF
+      - url: https://www.comune.soglio.at.it/portals/2120/SiscomArchivio/8/PIAO%202024-2026%20COMUNE%20SOGLIO.PDF
+        declared_format: PDF
+      - url: https://www.comune.soglio.at.it/portals/2120/SiscomArchivio/8/ALL_%20A%20MAPPATURA%20DEI%20PROCESSI%20E%20CATALOGO%20DEI%20RISCHI.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

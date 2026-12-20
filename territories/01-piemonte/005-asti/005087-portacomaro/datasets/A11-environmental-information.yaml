@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Portacomaro"
+landing_page: https://www.comune.portacomaro.at.it/Menu?IDDettaglio=232262
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/GC-2023-00005-Allegato_002.PDF
+        declared_format: PDF
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/GC-2023-00005.pdf
+        declared_format: PDF
+      - url: https://www.comune.portacomaro.at.it/portals/1893/SiscomArchivio/8/Portacomaro%20DCC%2028%20del%2006_11_23%20PianoProtCivile.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

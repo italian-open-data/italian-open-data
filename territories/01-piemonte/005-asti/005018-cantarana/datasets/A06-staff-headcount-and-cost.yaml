@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cantarana"
+landing_page: https://www.comune.cantarana.at.it/Menu?IDDettaglio=242317
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cantarana.at.it/portals/1836/SiscomArchivio/8/sico%20conto%20ANNUALE%20CANTARANA%20certificato%20anno%202023.pdf
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.cantarana.at.it/portals/1836/SiscomArchivio/8/CANTARANAsico2020modello_2019_C_4399_1_RALNRICEVUTAINVIODEFINITIVO.pdf
+        declared_format: PDF
+      - url: https://www.comune.cantarana.at.it/portals/1836/SiscomArchivio/8/CANTARANA_SICO_RELAZIONEALCONTO2019CERTIFICATO.pdf
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.cantarana.at.it/portals/1836/SiscomArchivio/8/SICOCONTOANNUALE2018cantaranaCERTIFICATOmodello_2018_C_1496_1_RALN.pdf
+        declared_format: PDF
+      - url: https://www.comune.cantarana.at.it/portals/1836/SiscomArchivio/8/SICORELAZIONEALCONTOANNUALE2018CANTARANACERTIFICATOmanageModelliRelca.pdf
+        declared_format: PDF
+      - url: https://www.comune.cantarana.at.it/portals/1836/SiscomArchivio/8/dotazioneorganica2018CANTARANA.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

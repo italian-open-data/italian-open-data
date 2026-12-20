@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Visone"
+landing_page: https://www.comune.visone.al.it/Menu?IDDettaglio=303152
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/DUP_2026_2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/Bilancio%20di%20previsione%202025_2027.zip
+        declared_format: ZIP
+      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/Nota%20integrativa%20bil%20prev%202025_2027.PDF
+        declared_format: PDF
+      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/CC_N_%2046_del_21-12-2024_Copia.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/cc-2023-00031.pdf
+        declared_format: PDF
+      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/PRCC-2023-00039-A1.zip
+        declared_format: ZIP
+      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/PRCC-2023-00039-A2.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

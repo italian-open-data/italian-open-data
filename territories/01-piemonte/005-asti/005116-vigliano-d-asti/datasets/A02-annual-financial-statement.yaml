@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vigliano D'Asti"
+landing_page: https://www.comune.vigliano.at.it/Menu?IDDettaglio=268582
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20Rendiconto25Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20Rendiconto25Spese.pdf
+        declared_format: PDF
+      - url: https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20Rendiconto25Quadro.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20Rendiconto24Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20Rendiconto24Spese.pdf
+        declared_format: PDF
+      - url: https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20Rendiconto24Quadro.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20BilancioConsuntivo-2023-Gestione%20delle%20Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20BilancioConsuntivo-2023-Gestione%20delle%20Spese.pdf
+        declared_format: PDF
+      - url: https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20BilancioConsuntivo-2023-Quadro%20Generale%20Riassuntivo.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

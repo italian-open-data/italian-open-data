@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vignole Borbera"
+landing_page: https://www.comune.vignoleborbera.al.it/Menu?IDDettaglio=313596
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vignoleborbera.al.it/portals/2231/SiscomArchivio/8/COSTO%20DEL%20PERSONALE%20A%20TEMPO%20INDETERMINATO%20CONTO%20ANNUALE%20ANNO%202025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vignoleborbera.al.it/portals/2231/SiscomArchivio/8/COSTO%20DEL%20PERSONALE%20A%20TEMPO%20INDETERMINATO%20CONTO%20ANNUALE%20ANNO%202024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

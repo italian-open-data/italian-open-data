@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Refrancore"
+landing_page: https://www.comune.refrancore.at.it/Menu?IDDettaglio=260525
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.refrancore.at.it/portals/2040/SiscomArchivio/8/variantialPianoRegolatoreComunaledal1997al2012.zip
+        declared_format: ZIP
+      - url: https://www.comune.refrancore.at.it/portals/2040/SiscomArchivio/8/DCC7-2013_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.refrancore.at.it/portals/2040/SiscomArchivio/8/relazioneillustrativa.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

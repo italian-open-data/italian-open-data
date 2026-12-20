@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bosio"
+landing_page: https://www.comune.bosio.al.it/Menu?IDDettaglio=230235
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.bosio.al.it/portals/1884/SiscomArchivio/8/III%20trimestre%202026_signed.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.bosio.al.it/portals/1884/SiscomArchivio/8/ITP%201%20TRIMESTRE%202026_signed.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.bosio.al.it/portals/1884/SiscomArchivio/8/ITP-IVTRIM%202025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 6 more publications whose title gives no period, e.g. 'ITP IV TRIM 24'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

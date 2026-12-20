@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bozzole"
+landing_page: https://www.comune.bozzole.al.it/Menu?IDDettaglio=278141
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.bozzole.al.it/portals/2149/SiscomArchivio/8/Tempestivita%20pagamenti%203%20trim%202026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.bozzole.al.it/portals/2149/SiscomArchivio/8/Tempestivi%20pagamento%20fatture%202%20trim%202026%20BOZZOLE.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.bozzole.al.it/portals/2149/SiscomArchivio/8/Tempestivit%20pagamenti%201%20trim%202026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Immagine 289'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

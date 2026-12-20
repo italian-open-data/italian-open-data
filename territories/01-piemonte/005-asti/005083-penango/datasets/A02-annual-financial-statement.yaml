@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Penango"
+landing_page: https://www.comune.penango.at.it/Menu?IDDettaglio=337164
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/08%2028042022%20del%20Rendiconto%20per%20la%20gestione%20finanziaria%202021.pdf
+        declared_format: PDF
+      - url: https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/08%2028042022%20Rendiconto%202021.pdf
+        declared_format: PDF
+      - url: https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/08%2028042022%20Relazione_Rendiconto_della_PENANGOgestione_2021_piccoli%20comuni.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2009%2029042020%20Esame%20ed%20approvazione%20del%20rendiconto%20della%20gestione%20dellesercizio%20finanziario%202020.pdf
+        declared_format: PDF
+      - url: https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2009%2029042021%20ALLEGATI%20DELIBERA.pdf
+        declared_format: PDF
+      - url: https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2009%2029042021%20Relazione_Rendiconto_della_gestione_2020penango.pdf
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2011%2025062020%20%20RENDICONTO%202019%20e%20Allegati.pdf
+        declared_format: PDF
+      - url: https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2011%2025062020%20Verbale%20n.%207%20del%2019.06.2020%20-%20Relazione%20Rendiconto%20della%20gestione%2020....pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

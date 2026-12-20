@@ -3,14 +3,18 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ruffia"
+landing_page: https://www.comune.ruffia.cn.it/Menu?IDDettaglio=339929
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2013-Q4"
+    distributions:
+      - url: https://www.comune.ruffia.cn.it/portals/2280/SiscomArchivio/8/Tempestivit%C3%A0Pagamenti.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 2 more publications whose title gives no period, e.g. 'Delibera di Giunta Comunale n. 31 del 26.04.2010 - Tempestività dei pagamenti misure organizzative'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -3,14 +3,20 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montabone"
+landing_page: https://www.comune.montabone.at.it/Menu?IDDettaglio=246666
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.montabone.at.it/portals/1915/SiscomArchivio/8/MontaboneDGC6del21_01_2020ApprPianoValoAlieImmobiliari.PDF
+        declared_format: PDF
+      - url: https://www.comune.montabone.at.it/portals/1915/SiscomArchivio/8/MontaboneElencoimmobili2020-000031-2.XLS
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

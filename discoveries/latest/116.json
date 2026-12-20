@@ -1,0 +1,916 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-19T22:58:22+00:00",
+  "sections_version": "0.1",
+  "municipalities": [
+    {
+      "istat_code": "116020",
+      "name": "Urzulei",
+      "platform": "siscom",
+      "transparency_url": "https://amministrazionetrasparente.comune.urzulei.nu.it/Menu?IDDettaglio=319289#410111",
+      "discovered_at": "2026-12-19T01:58:44+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.urzulei.nu.it/Menu?IDDettaglio=319352"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.urzulei.nu.it/Menu?IDDettaglio=319352"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.urzulei.nu.it/Menu?IDDettaglio=319364"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2025",
+                  "published_on": "2026-01-13",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Urzulei.CSV",
+                      "name": "Pagamenti 2025",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2024",
+                  "published_on": "2025-04-16",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/Pagamenti2024-ComunediUrzulei1.xlsx",
+                      "name": "Pagamenti 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2023",
+                  "published_on": "2024-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/Pagamenti2023-ComunediUrzulei_001.CSV",
+                      "name": "Pagamenti 2023",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "ProspettoPagamentiDopoScadenza"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.urzulei.nu.it/Menu?IDDettaglio=319366"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "primo trimestre 2026_signed",
+                  "published_on": "2026-06-15",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/primo%20trimestre%202026_signed.pdf",
+                      "name": "primo trimestre 2026_signed",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "indicatore tempestivit III trimestre 2025_signed",
+                  "published_on": "2025-11-28",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/indicatore%20tempestivit%20III%20trimestre%202025_signed.pdf",
+                      "name": "indicatore tempestivit III trimestre 2025_signed",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "indicatore tempestivit II trimestre 2025_signed",
+                  "published_on": "2025-11-28",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/indicatore%20tempestivit%20II%20trimestre%202025_signed.pdf",
+                      "name": "indicatore tempestivit II trimestre 2025_signed",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "debiti II trimestre 2025",
+                  "published_on": "2025-11-28",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/debiti%20II%20trimestre%202025.pdf",
+                      "name": "debiti II trimestre 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "debiti III trimestre",
+            "debiti IV trimestre",
+            "tempestivit dei pagamenti quarto trimestre_signed"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.urzulei.nu.it/Menu?IDDettaglio=319351"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 55,
+          "withheld_formats": [
+            "PDF"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.urzulei.nu.it/Menu?IDDettaglio=319327"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale 2025 per anno 2024",
+                  "published_on": "2025-08-06",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/CONTO.pdf",
+                      "name": "Conto annuale 2025 per anno 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale 2024 per anno 2023",
+                  "published_on": "2024-11-22",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/modello_2023_C_7713_1_RALN.pdf",
+                      "name": "Conto annuale 2024 per anno 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale 2023 per anno 2022",
+                  "published_on": "2024-11-22",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/modello_2022_C_7713_1_RALN.pdf",
+                      "name": "Conto annuale 2023 per anno 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Funzionigramma Comune di Urzulei"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.urzulei.nu.it/Menu?IDDettaglio=319329"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "tassi assenza 3\u00B0trimestre 2026",
+                  "published_on": "2026-10-07",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/tassi%20assenza%203trimestre%202026.pdf",
+                      "name": "tassi assenza 3\u00B0trimestre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "tassiassenzaprimotrimestre2026_0021_002",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/tassiassenzaprimotrimestre2026_0021_002.pdf",
+                      "name": "tassiassenzaprimotrimestre2026_0021_002",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "tassi assenzasecondotrimestre 2026_0021_002",
+                  "published_on": "2026-07-21",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/tassi%20assenzasecondotrimestre%202026_0021_002.pdf",
+                      "name": "tassi assenzasecondotrimestre 2026_0021_002",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "4\u00B0 trimestre 2025",
+                  "published_on": "2026-02-09",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/tassiassenzaquartotrimestre2025_0021_002.pdf",
+                      "name": "4\u00B0 trimestre 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.urzulei.nu.it/Menu?IDDettaglio=319354"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobili 2025",
+                  "published_on": "2026-06-15",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/Patrimonio%20immobili%202025.xlsx",
+                      "name": "Patrimonio immobili 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobili 2024",
+                  "published_on": "2026-06-15",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/Patrimonio%20immobili%202024.xlsx",
+                      "name": "Patrimonio immobili 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare 2023",
+                  "published_on": "2024-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/Patrimonio2023.xls",
+                      "name": "Patrimonio immobiliare 2023",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Elenco terreni comunali all\u00271.1.2018",
+            "Elenco fabbricati comunali"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.urzulei.nu.it/Menu?IDDettaglio=319369"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "SCHEDA_E_OOPP_2025_2027_adozione_001",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/SCHEDA_E_OOPP_2025_2027_adozione_001.pdf",
+                      "name": "SCHEDA_E_OOPP_2025_2027_adozione_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "SCHEDA_A_OOPP_2025_2027_adozione_001",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/SCHEDA_A_OOPP_2025_2027_adozione_001.pdf",
+                      "name": "SCHEDA_A_OOPP_2025_2027_adozione_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "SCHEDA_D_OOPP_2025_2027_adozione_001",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/SCHEDA_D_OOPP_2025_2027_adozione_001.pdf",
+                      "name": "SCHEDA_D_OOPP_2025_2027_adozione_001",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "SCHEDA_E_OOPP_2024_2026_variazione_19032024",
+                  "published_on": "2024-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/SCHEDA_E_OOPP_2024_2026_variazione_19032024.pdf",
+                      "name": "SCHEDA_E_OOPP_2024_2026_variazione_19032024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "SCHEDA_A_OOPP_2024_2026_adozione",
+                  "published_on": "2024-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/SCHEDA_A_OOPP_2024_2026_adozione.pdf",
+                      "name": "SCHEDA_A_OOPP_2024_2026_adozione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "SCHEDA_A_OOPP_2024_2026_variaione_19032024",
+                  "published_on": "2024-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/SCHEDA_A_OOPP_2024_2026_variaione_19032024.pdf",
+                      "name": "SCHEDA_A_OOPP_2024_2026_variaione_19032024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "SCHEDA_D_OOPP_2024_2026_adozione",
+                  "published_on": "2024-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/SCHEDA_D_OOPP_2024_2026_adozione.pdf",
+                      "name": "SCHEDA_D_OOPP_2024_2026_adozione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "SCHEDA_E_OOPP_2024_2026_adozione",
+                  "published_on": "2024-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/SCHEDA_E_OOPP_2024_2026_adozione.pdf",
+                      "name": "SCHEDA_E_OOPP_2024_2026_adozione",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2023_2025_001",
+                  "published_on": "2023-06-28",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/2023_2025_001.pdf",
+                      "name": "2023_2025_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale Opere Pubbliche 2023-2025",
+                  "published_on": "2023-04-19",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/Programma.pdf",
+                      "name": "Programma triennale Opere Pubbliche 2023-2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "avviso pubblicazione programma oo",
+            "avviso pubblicazione programma oo"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.urzulei.nu.it/Menu?IDDettaglio=319307"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano_Part_Zone A \u00B7 Pianificazione e governo del territorio",
+                  "published_on": "2026-07-20",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/Piano_Part_Zone%20A.zip",
+                      "name": "Piano_Part_Zone A",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "PUC in vigore \u00B7 Pianificazione e governo del territorio",
+                  "published_on": "2026-07-20",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/PUC%20in%20vigore.zip",
+                      "name": "PUC in vigore",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.urzulei.nu.it/Menu?IDDettaglio=319308"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.urzulei.nu.it/Menu?IDDettaglio=319313",
+            "https://amministrazionetrasparente.comune.urzulei.nu.it/Menu?IDDettaglio=319375",
+            "https://amministrazionetrasparente.comune.urzulei.nu.it/Menu?IDDettaglio=319336"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "OBIETTIVI PERFORMANCE 2026_001 \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+                  "published_on": "2026-06-08",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/OBIETTIVI%20PERFORMANCE%202026_001.pdf",
+                      "name": "OBIETTIVI PERFORMANCE 2026_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+                  "published_on": "2026-06-03",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/PIAO%2020262028.PDF",
+                      "name": "PIAO 2026/2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERAZIONE N \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+                  "published_on": "2026-06-03",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/GC-2026-00050.PDF",
+                      "name": "DELIBERAZIONE N",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DELIBERA PIAO 2025/2027 \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/DeliberaPiao20252027_003.pdf",
+                      "name": "DELIBERA PIAO 2025/2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2025/2027 \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/PIAO202520271.pdf",
+                      "name": "PIAO 2025/2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 10,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DELIBERA PIAO 2024/2026 \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/dlg_00034_24-04-2024_001.pdf",
+                      "name": "DELIBERA PIAO 2024/2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2024/2026 \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/UrzuleiPIAO24_261.pdf",
+                      "name": "PIAO 2024/2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA RETTIFICA PIAO 2024/2026 \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/dlg_Delibera_19-06-2024_13-24-52_006.pdf",
+                      "name": "DELIBERA RETTIFICA PIAO 2024/2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO RETTIFICATO 2024/2026 \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/UrzuleiPIAO24_262.pdf",
+                      "name": "PIAO RETTIFICATO 2024/2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA MODIFICA PIAO 2024/2026 \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/GC-2024-00089_007.pdf",
+                      "name": "DELIBERA MODIFICA PIAO 2024/2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2024/2026 MODIFICATO \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/PiaoModificato_0011.pdf",
+                      "name": "PIAO 2024/2026 MODIFICATO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u2019 E ORGANIZZAZIONE 2024-2026",
+                  "published_on": "2025-01-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/UrzuleiPIAO24_26_005.pdf",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u2019 E ORGANIZZAZIONE 2024-2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u2019 E ORGANIZZAZIONE 2024-2026",
+                  "published_on": "2025-01-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/UrzuleiPIAO24_26_006.pdf",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u2019 E ORGANIZZAZIONE 2024-2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u2019 E ORGANIZZAZIONE 2024-2026 RETTIFICATO",
+                  "published_on": "2025-01-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/UrzuleiPIAO24_26_0021.pdf",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u2019 E ORGANIZZAZIONE 2024-2026 RETTIFICATO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u2019 E ORGANIZZAZIONE 2024-2026 MODIFICATO",
+                  "published_on": "2025-01-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.urzulei.nu.it/portals/20011/SiscomArchivio/8/PiaoModificato_006.pdf",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u2019 E ORGANIZZAZIONE 2024-2026 MODIFICATO",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Delibera Piao G.C. n. 100 del 23/11/2022 \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "Mappatura dei processi e catalogo dei rischi \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "Mappatura dei processi e catalogo dei rischi. \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "Analisi rischi \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "Misure per aree di rischio \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "Programmazione misure \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALLEGATO D Mappatura dei processi e catalogo dei rischi \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALLEGATO A Mappatura dei processi e catalogo dei rischi \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALLEGATO B Analisi dei rischi \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALLEGATO C1 Individuazione delle principali misure per aree di rischio \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALLEGATO C Individuazione e programmazione delle misure \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALLEGATO - A SEZIONE RISCHI CORRUTTIVI MAPPATURA \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALLEGATO B Analisi dei rischi. \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALLEGATO - C SEZIONE RISCHI CORRUTTIVI PROGRAMMAZIONE \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALLEGATO C1 Individuazione delle principali misure per aree di rischio. \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALLEGATO D Mappatura dei processi e catalogo dei rischi. \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALL A LIMITI DI SPESA \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALL B PIANO OCCUPAZIONALE \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALL C CALCOLO CAPACIT ASSUNZIONALE \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALL A RISCHI CORRUTTIVI MAPPATURA \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALL B RISCHI CORRUTTIVI ANALISI \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALL C INDIVIDUAZIONE E PROGRAMMAZIONE MISURE \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALL C RISCHI E MISURE \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALLD RISCHI CORRUTTIVI E AMMINISTRAZIONE TRASPARENTE \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALLD TABELLA PUBBLICAZIONI TRASPARENZA \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALL F LINEA 1 \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALLF LINEA 2 \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALL F LINEA 3 \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "ALL F LINEA 4 \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "PIANO ANTICORRUZIONE \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "PARERE PIANO DEL FABBISOGNO PERSONALE \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione",
+            "VERBALE VALIDAZIONE SEZIONE 2 sottosezione performance del PIAO 20262028 \u00B7 Piao- Piano integrato di attivit\u00E0 e organizzazione"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    }
+  ]
+}

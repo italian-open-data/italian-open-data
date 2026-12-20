@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Camino"
+landing_page: https://www.comune.camino.al.it/Menu?IDDettaglio=222606
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/pagamenti%20al%2030%20sett%202026%20art.4-bis-20210101-20260930%201.csv
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/2%20trim%202026%20Pagamenti2026-Comune%20di%20Camino.CSV
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/1%20trim%202026%20Pagamenti2026-Comune%20di%20Camino%201_001.CSV
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

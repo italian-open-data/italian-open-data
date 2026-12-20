@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Cislago"
+landing_page: https://amministrazionetrasparente.comune.cislago.va.it/Menu?IDDettaglio=321194
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/PIAO%202026-2028_002.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/GC-2026-00068%20-%20prima%20modifica%20PIAO%202026-2028PDF%20completa%20di%20allegati.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/GC-2026-00099.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/SCHEMAPIAO2025-2027.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/ALLEGATO2PIAOSEZIONEANTICORRUZIONE.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/PIAO2024-2026.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/gc-2024-00053_completa.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

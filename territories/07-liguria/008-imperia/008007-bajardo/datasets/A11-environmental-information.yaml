@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bajardo"
+landing_page: https://comune.bajardo.im.it/Menu?IDDettaglio=284385
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://comune.bajardo.im.it/portals/2161/SiscomArchivio/8/19708_051213_001.pdf
+        declared_format: PDF
+      - url: https://comune.bajardo.im.it/portals/2161/SiscomArchivio/8/PoliticaBajardo1_001.pdf
+        declared_format: PDF
+      - url: https://comune.bajardo.im.it/portals/2161/SiscomArchivio/8/_2024-000188-1%20delibera%20pef%20e%20tari.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

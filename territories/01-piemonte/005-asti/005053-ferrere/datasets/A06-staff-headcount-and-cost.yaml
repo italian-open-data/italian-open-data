@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ferrere"
+landing_page: https://amministrazionetrasparente.comune.ferrere.at.it/Menu?IDDettaglio=331279
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.ferrere.at.it/portals/20038/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_Ferrere.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.ferrere.at.it/portals/20038/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_Ferrere.docx
+        declared_format: DOCX
+  - period: "2026"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.ferrere.at.it/portals/20038/SiscomArchivio/8/AvvisopubblicoaggiornamentoPIAO2026-2028_Ferrere.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.ferrere.at.it/portals/20038/SiscomArchivio/8/Moduloproposteeosservazioni-PIAO2026-2028_Ferrere.docx
+        declared_format: DOCX
+  - period: "2025"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.ferrere.at.it/portals/20038/SiscomArchivio/8/AvvisopubblicoaggiornamentoPIAO2025-2027.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.ferrere.at.it/portals/20038/SiscomArchivio/8/Moduloproposteeosservazioni-PIAO2025-2027.docx
+        declared_format: DOCX
+      - url: https://amministrazionetrasparente.comune.ferrere.at.it/portals/20038/SiscomArchivio/8/_2025-000161-1.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Delibera Modifica Dotazione Organica'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

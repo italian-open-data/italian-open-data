@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Santo Stefano al Mare"
+landing_page: https://www.comune.santostefanoalmare.im.it/Menu?IDDettaglio=274433
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.santostefanoalmare.im.it/portals/2122/SiscomArchivio/8/_2026-000285-1%20lavori%20di%20mitigazione%20dl%20rischio%20idrogeologico.PDF
+        declared_format: PDF
+      - url: https://www.comune.santostefanoalmare.im.it/portals/2122/SiscomArchivio/8/2025-001492-1%20PUD%202024.pdf
+        declared_format: PDF
+      - url: https://www.comune.santostefanoalmare.im.it/portals/2122/SiscomArchivio/8/2024-000139pianoutilizzoareedemaniali.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

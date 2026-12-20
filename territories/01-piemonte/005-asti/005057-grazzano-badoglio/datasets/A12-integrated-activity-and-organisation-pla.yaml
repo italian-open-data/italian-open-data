@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Grazzano Badoglio"
+landing_page: https://www.comune.grazzanobadoglio.at.it/Menu?IDDettaglio=277367
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.grazzanobadoglio.at.it/portals/2036/SiscomArchivio/8/Piano%20integrato%20di%20attivita%20e%20organizzazione%202026_2028_003.pdf
+        declared_format: PDF
+      - url: https://www.comune.grazzanobadoglio.at.it/portals/2036/SiscomArchivio/8/Delibera%20GC%20n%207%20del%2028%20gennaio%202026_003.pdf
+        declared_format: PDF
+      - url: https://www.comune.grazzanobadoglio.at.it/portals/2036/SiscomArchivio/8/Piano%20integrato%20di%20attivita%20e%20organizzazione%202026_2028_002.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.grazzanobadoglio.at.it/portals/2036/SiscomArchivio/8/PIANO%20INTEGRATO%20DI%20ATTIVITA%20E%20ORGANIZZAZIONE%202025-2027%20PIAO_003.pdf
+        declared_format: PDF
+      - url: https://www.comune.grazzanobadoglio.at.it/portals/2036/SiscomArchivio/8/DELIBERA%20GC%20_7%20_DEL%2027_01_2025_003.pdf
+        declared_format: PDF
+      - url: https://www.comune.grazzanobadoglio.at.it/portals/2036/SiscomArchivio/8/PIANO%20INTEGRATO%20DI%20ATTIVITA%20E%20ORGANIZZAZIONE%202025-2027%20PIAO_002.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.grazzanobadoglio.at.it/portals/2036/SiscomArchivio/8/Pianointegratodiattiviteorganizzazione2024_2026PIAO_003.pdf
+        declared_format: PDF
+      - url: https://www.comune.grazzanobadoglio.at.it/portals/2036/SiscomArchivio/8/Pianointegratodiattiviteorganizzazione2024_2026PIAO_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.grazzanobadoglio.at.it/portals/2036/SiscomArchivio/8/DeliberazioneGC6DEL24GENNAIO2024_003.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Piano integrato di attività e organizzazione (PIAO) · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO)'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

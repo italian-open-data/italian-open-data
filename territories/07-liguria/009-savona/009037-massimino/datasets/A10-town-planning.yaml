@@ -3,14 +3,20 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Massimino"
+landing_page: https://www.comune.massimino.sv.it/Menu?IDDettaglio=310881
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.massimino.sv.it/portals/2222/SiscomArchivio/8/86-2020_002.zip
+        declared_format: ZIP
+      - url: https://www.comune.massimino.sv.it/portals/2222/SiscomArchivio/8/Norme%20di%20conformit%20adeguamento%20CTU%20Provincia%20n_722%20TESTO%20EMENDATO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

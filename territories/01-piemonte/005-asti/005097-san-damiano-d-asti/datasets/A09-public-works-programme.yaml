@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Damiano D'Asti"
+landing_page: https://amministrazionetrasparente.comune.sandamiano.at.it/Menu?IDDettaglio=351163
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.sandamiano.at.it/portals/20061/SiscomArchivio/8/SanDamianoDGC50del23_12_25ApprProgrOOPP26_28.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.sandamiano.at.it/portals/20061/SiscomArchivio/8/SanDamianoDGC50del23_12_25ProgrOOPP26_28.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.sandamiano.at.it/portals/20061/SiscomArchivio/8/SanDamianoDCC65del16_12_24PianoOOPP25_27BeniServizi25_27.PDF
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.sandamiano.at.it/portals/20061/SiscomArchivio/8/SanDamianoDCC65del16_12_24PianoOOPP25_27.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.sandamiano.at.it/portals/20061/SiscomArchivio/8/SanDamianoDGC142del23_09_2025AreeVerdi.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.sandamiano.at.it/portals/20061/SiscomArchivio/8/SanDamianoDGC205del07_11_23ApprPianoTrienOOPP.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.sandamiano.at.it/portals/20061/SiscomArchivio/8/SanDamianoDCC55del28_12_23ApprPianoLLPP.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.sandamiano.at.it/portals/20061/SiscomArchivio/8/SanDamianoDGC205del07_11_23PianoTrienOOPP.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 26 more publications whose title gives no period, e.g. 'Riqualificazione muro sostegno piazza V. Alfieri prospicente Via Lamarmora - Richiesta anticipo'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

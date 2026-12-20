@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A01 · Budget forecast (Bilancio di previsione)
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A01
+status: published
+holder: "Comune di Carnago"
+landing_page: https://www.comune.carnago.va.it/Menu.aspx?IDDettaglio=191051
+license: null
+documented: false
+editions:
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.carnago.va.it/portals/1725/SiscomArchivio/8/Parere_Organo_di_Revisione_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.carnago.va.it/portals/1725/SiscomArchivio/8/Relazione_Previsionale_e_Programmatica.pdf
+        declared_format: PDF
+      - url: https://www.comune.carnago.va.it/portals/1725/SiscomArchivio/8/Bilancio_Pluriennale_2015-2017_Spese_001.pdf
+        declared_format: PDF
+  - period: "2014"
+    distributions:
+      - url: https://www.comune.carnago.va.it/portals/1725/SiscomArchivio/8/RELAZIONE_PREVISIONALE_E_PROGRAMMATICA20142016.pdf
+        declared_format: PDF
+      - url: https://www.comune.carnago.va.it/portals/1725/SiscomArchivio/8/parere_revisore_bilancio_2014.pdf
+        declared_format: PDF
+      - url: https://www.comune.carnago.va.it/portals/1725/SiscomArchivio/8/BILANCIO_SPESA.pdf
+        declared_format: PDF
+  - period: "2013"
+    distributions:
+      - url: https://www.comune.carnago.va.it/portals/1725/SiscomArchivio/8/Bilancio_Previsione_2013-_Spese.pdf
+        declared_format: PDF
+      - url: https://www.comune.carnago.va.it/portals/1725/SiscomArchivio/8/Bilancio_Previsione_2013-_Entrate.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

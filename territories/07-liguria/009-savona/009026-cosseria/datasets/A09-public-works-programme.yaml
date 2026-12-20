@@ -3,14 +3,14 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: missing
+holder: "Comune di Cosseria"
+landing_page: https://www.comune.cosseria.sv.it/Menu?IDDettaglio=295827
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "The section exists in 'Amministrazione trasparente' (platform siscom) but lists no publication. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

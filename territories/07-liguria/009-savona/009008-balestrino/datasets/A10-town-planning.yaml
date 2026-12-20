@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Balestrino"
+landing_page: https://www.comune.balestrino.sv.it/Menu?IDDettaglio=302815
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.balestrino.sv.it/portals/2194/SiscomArchivio/8/Planimetria%20aree%20percorse%20dal%20fuoco.pdf
+        declared_format: PDF
+      - url: https://www.comune.balestrino.sv.it/portals/2194/SiscomArchivio/8/allegato1convenzione.pdf
+        declared_format: PDF
+      - url: https://www.comune.balestrino.sv.it/portals/2194/SiscomArchivio/8/allegato2convenzione.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

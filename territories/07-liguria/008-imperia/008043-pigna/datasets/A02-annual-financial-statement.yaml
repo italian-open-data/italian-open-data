@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pigna"
+landing_page: https://www.comune.pigna.im.it/Menu?IDDettaglio=306466
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/_2025-000152-1%20Rendiconto.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/Approvazione%20Rendiconto%202023.PDF
+        declared_format: PDF
+      - url: https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/Riepilogo%20Spese%20Rendiconto%202023.PDF
+        declared_format: PDF
+      - url: https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/Risultato%20amministrazione%20Rendiconto%202023.PDF
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/BilancioConsuntivo-2021-QuadroGeneraleRiassuntivo.pdf
+        declared_format: PDF
+      - url: https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/BilancioConsuntivo-2021ObiettiviperiComuni.pdf
+        declared_format: PDF
+      - url: https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/BilancioConsuntivo-2021-RiepilogoGeneraledelleEntrate.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

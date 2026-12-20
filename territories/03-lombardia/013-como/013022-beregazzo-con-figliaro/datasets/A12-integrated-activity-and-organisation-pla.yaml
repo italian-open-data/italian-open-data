@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Beregazzo Con Figliaro"
+landing_page: https://www.comune.beregazzoconfigliaro.co.it/Menu?IDDettaglio=337509
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.beregazzoconfigliaro.co.it/portals/2273/SiscomArchivio/8/sottosezionealPIAO-PUNTO23RISCHICORRUTTIVIETRASPARENZA2025_2027_DELIBERAGC18_2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.beregazzoconfigliaro.co.it/portals/2273/SiscomArchivio/8/sottosezionealPIAO-RISCHICORRUTTIVIETRASPARENZA2024_2026_DELIBERAGC16_2024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.beregazzoconfigliaro.co.it/portals/2273/SiscomArchivio/8/2023-01-20_Avvisopubblicoaggiornamentopianoanticorruzioneetrasparenza.pdf
+        declared_format: PDF
+      - url: https://www.comune.beregazzoconfigliaro.co.it/portals/2273/SiscomArchivio/8/GC-2023-00020confermaPIAO-corruz-trasp-2021-23.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

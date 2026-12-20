@@ -3,14 +3,24 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castellero"
+landing_page: https://www.comune.castellero.at.it/Menu?IDDettaglio=244540
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.castellero.at.it/portals/1837/SiscomArchivio/8/BeniImmobili-Terreni_CF-80003190057_Anno-2023.pdf
+        declared_format: PDF
+      - url: https://www.comune.castellero.at.it/portals/1837/SiscomArchivio/8/BeniImmobili-Fabbricati_CF-80003190057_Anno-2023.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.castellero.at.it/portals/1837/SiscomArchivio/8/PATRIMONIOIMMOBILIARE2020.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: published
+holder: "Comune di Carnago"
+landing_page: https://www.comune.carnago.va.it/Menu.aspx?IDDettaglio=191021
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.carnago.va.it/portals/1725/SiscomArchivio/8/TassiAssenzaTrimestraleIII26.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.carnago.va.it/portals/1725/SiscomArchivio/8/Tassiassenzatrimestrale.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.carnago.va.it/portals/1725/SiscomArchivio/8/TassiAssenzaItrim.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 10 more publications whose title gives no period, e.g. 'Pubblicato il 29/10/2026(45,16 KB)'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

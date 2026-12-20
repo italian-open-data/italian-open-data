@@ -1,0 +1,1844 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-19T22:58:22+00:00",
+  "sections_version": "0.1",
+  "municipalities": [
+    {
+      "istat_code": "119007",
+      "name": "Giba",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-19T02:08:59+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25063\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25064",
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25063\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25064"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25063\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25064",
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25063\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25064"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25083\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25084",
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25083\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25084"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI 1\u00B0 TRIMESTRE 2026",
+                  "published_on": "2026-01-01",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1682495\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PAGAMENTI 1\u0027 TRIMESTRE 2026",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI 4\u00B0 TRIMESTRE 2025",
+                  "published_on": "2026-01-01",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1682429\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PAGAMENTI 4\u0027 TRIMESTRE 2025",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI 3\u00B0 TRIMESTRE 2025",
+                  "published_on": "2026-01-01",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1682428\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PAGAMENTI 3\u0027 TRIMESTRE 2025",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25083\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25086",
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25083\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25086"
+          ],
+          "editions": [
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 3\u00B0 TRIMESTRE 2025",
+                  "published_on": "2026-01-01",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1682685\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "RGS INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 3^ TRIM. 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 2\u00B0 TRIMESTRE 2025",
+                  "published_on": "2026-01-01",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1682684\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "RGS INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 2^ TRIM. 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 1\u00B0 TRIMESTRE 2025",
+                  "published_on": "2026-01-01",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1682657\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "RGS INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 1^ TRIM. 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of 2 read (newest publications)"
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25060\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25062",
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25060\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25062"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 20,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of 5 read (newest publications)"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25015\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25019",
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25015\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25019"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE 2024",
+                  "published_on": "2025-08-02",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1730052\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "CONTO ANNUALE 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "REALAZIONE AL CONTO ANNUALE 2024",
+                  "published_on": "2025-05-29",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1730114\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "RELAZIONE AL CONTO ANNUALE 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE 2023",
+                  "published_on": "2024-09-27",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1730051\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "CONTO ANNUALE 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "REALAZIONE AL CONTO ANNUALE 2023",
+                  "published_on": "2024-09-07",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1730113\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "RELAZIONE AL CONTO ANNUALE 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "REALAZIONE AL CONTO ANNUALE 2022",
+                  "published_on": "2023-09-08",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1730054\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "RELAZIONE AL CONTO ANNUALE 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CONTO ANNUALE 2022",
+                  "published_on": "2023-09-08",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1730050\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "CONTO ANNUALE 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25015\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25021",
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25015\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25021"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "3\u00B0 TRIMESTRE 2026",
+                  "published_on": "2026-10-15",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1890239\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "TASSI ASSENZE PRESENZE 3\u00B0 TRIM 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2\u00B0 TRIMESTRE 2026",
+                  "published_on": "2026-07-16",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1890240\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "TASSI ASSENZE PRESENZE 2\u00B0 TRIM 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "1\u00B0 TRIMESTRE 2026",
+                  "published_on": "2026-05-27",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1890235\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "TASSI ASSENZE PRESENZE 1 TRIM 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of 2 read (newest publications)"
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25066\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25067",
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25066\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25067"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25088\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25090",
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25088\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25090"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ADOZIONE DELLO SCHEMA DEL PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE - TRIENNIO 2027/2029 ED ELENCO ANNUALE 2027.",
+                  "published_on": "2026-11-24",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1744372\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Giunta n. 00073/2026",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1744373\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1744374\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "LP810020909262027001 signed",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1744375\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25092",
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25092"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA DI FABBRICAZIONE VIGENTE.",
+                  "published_on": "2026-12-14",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1886076\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Zonizzazione Giba TAVOLA 2",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1886077\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Zonizzazione Villarios TAVOLA 3",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1886078\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Norme Tecniche di Attuazione",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1886079\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Regolamento edilizio",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25093",
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25093"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25001\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25002",
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25001\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25002",
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25096\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25097",
+            "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25096\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25097"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2026 - 2028_3\u00B0 MODIFICA",
+                  "published_on": "2026-10-02",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1641053\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Del. GC n. 60 01.10.2026 \u002B PIAO 2026 2028 3\u00B0 MODIFICA",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1641041\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 01 SCHEDA AUTORIZZAZIONI E CONCESSIONI",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1641042\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 02 SCHEDA CONCORSI E SELEZIONI",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1641043\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 03 SCHEDA CONTRATTI PUBBLICI",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1641044\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 04 SCHEDA CONTRIBUTI E SOVVENZIONI",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1641045\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 05 SCHEDA PROCESSI AD ELEVATO RISCHIO",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1641046\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 06 SCHEDA SANZIONI E PROVVEDIMENTI AMMINISTRATIVI",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1641047\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 07 SCHEDA INCENTIVI ECONOMICI AL PERSONALE",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1641048\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 08 SCHEDA PATRIMONIO PUBBLICO",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1641049\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 09 MISURE GENERALI",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1641050\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 10 Sottosezione trasparenza e monitoraggio",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1641051\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 11 \u2013 Modello Verbali di Validazione",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1641052\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Copia di Allegato 12 \u2013 Piano operativo e cronoprogramma azioni Strategia 2026 2028 PCT",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2026 - 2028_2\u00B0 MODIFICA",
+                  "published_on": "2026-08-28",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1622612\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Del. GC n. 53 24.08.2026 \u002B PIAO 2026 2028 2\u00B0 MODIFICA",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1622613\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 01 SCHEDA AUTORIZZAZIONI E CONCESSIONI",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1622614\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 02 SCHEDA CONCORSI E SELEZIONI",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1622615\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 03 SCHEDA CONTRATTI PUBBLICI",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1622616\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 04 SCHEDA CONTRIBUTI E SOVVENZIONI",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1622617\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 05 SCHEDA PROCESSI AD ELEVATO RISCHIO",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1622618\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 06 SCHEDA SANZIONI E PROVVEDIMENTI AMMINISTRATIVI",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1622619\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 07 SCHEDA INCENTIVI ECONOMICI AL PERSONALE",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1622620\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 08 SCHEDA PATRIMONIO PUBBLICO",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1622621\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 09 MISURE GENERALI",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1622622\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "MAPPATURA PROCESSI",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1622623\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 10 Sottosezione trasparenza e monitoraggio",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1622624\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato 2011 20 96 20Modello Verbali 20di 20Validazione",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1622625\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "verb 17 26 PIAO signed",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2026 - 2028_1\u00B0 MODIFICA",
+                  "published_on": "2026-08-25",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1617626\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Del. GC n. 50 24.08.2026 \u002B PIAO 2026 2028 1\u00B0 MODIFICA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2026 - 2028",
+                  "published_on": "2026-05-08",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1617625\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Del. GC n. 27 22.04.2026 \u002B PIAO 2026 2028",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 7,
+              "files_not_loaded": 3,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2025 - 2027_6\u00B0 MODIFICA",
+                  "published_on": "2026-05-08",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1617612\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Del. GC n. 16 20.02.2026 \u002B PIAO 2025 2027 6\u00B0 MODIFICA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2025 - 2027_5\u00B0 MODIFICA",
+                  "published_on": "2026-02-11",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1617611\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Del. GC n. 9 09.02.2026 \u002B PIAO 2025 2027 5\u00B0 MODIFICA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2025 - 2027_4\u00B0 MODIFICA",
+                  "published_on": "2025-12-23",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1617610\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Del. GC n. 78 03.11.2025 \u002B PIAO 2025 2027 4\u00B0 MODIFICA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2025 - 2027_3\u00B0 MODIFICA",
+                  "published_on": "2025-12-23",
+                  "documents": [
+                    {
+                      "url": "https://giba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1617609\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Del. GC n. 74 24.10.2025 \u002B PIAO 2025 2027 3\u00B0 MODIFICA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2025 - 2027_2\u00B0 MODIFICA",
+                  "published_on": "2025-08-04",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2025 - 2027_1\u00B0 MODIFICA",
+                  "published_on": "2025-05-22",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2025 - 2027",
+                  "published_on": "2025-05-22",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 7,
+              "files_not_loaded": 7,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2024 - 2026_6\u00B0 MODIFICA",
+                  "published_on": "2025-05-22",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2024 - 2026_5\u00B0 MODIFICA",
+                  "published_on": "2025-05-22",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2024 - 2026_4\u00B0 MODIFICA",
+                  "published_on": "2024-09-02",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2024 - 2026_3\u00B0 MODIFICA",
+                  "published_on": "2024-06-03",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2024 - 2026_2\u00B0 MODIFICA",
+                  "published_on": "2024-05-06",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2024 - 2026_1\u00B0 MODIFICA",
+                  "published_on": "2024-01-29",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2024 - 2026",
+                  "published_on": "2024-01-02",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of 2 read (newest publications)"
+        }
+      ]
+    },
+    {
+      "istat_code": "119018",
+      "name": "Santadi",
+      "platform": "apkappa-hypersic",
+      "transparency_url": "https://servizi.comune.santadi.su.it/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
+      "discovered_at": "2026-12-19T02:11:16+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.santadi.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=113"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE BILANCIO DI PREVISIONE FINANZIARIO 2026-2028 (ART.151, DLGS 267/2000 E ART.10 D.LGS 118/2011)",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=907",
+                      "name": "20261130 4722"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE BILANCIO DI PREVISIONE FINANZIARIO 2025-2027 (ART.151, DLGS 267/2000 E ART.10 D.LGS 118/2011)",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=908",
+                      "name": "20261130 4566"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE BILANCIO DI PREVISIONE FINANZIARIO 2024-2026 (ART.151, DLGS 267/2000 E ART.10 D.LGS 118/2011)",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=806",
+                      "name": "all.1 Bilancio Preventivo"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=807",
+                      "name": "delibera CC 32-2023"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=808",
+                      "name": "nota integrativa"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.santadi.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=113"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO CONSUNTIVO 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=809",
+                      "name": "All. 1 - 2025 RENDICONTO SANTADI"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=810",
+                      "name": "DELIBERA CC 15 DEL 29-05-2026"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=811",
+                      "name": "All.2 PARERE DEL REVISORE DEI CONTI - AL RENDICONTO 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO CONSUNTIVO 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=912",
+                      "name": "20261130 4622"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.santadi.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=130"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "anno 2025 \u00B7 Dati sui pagamenti (D.Lgs. 33/2013 art. 4 bis comma 2) 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=661",
+                      "name": "pagamenti tipo spesa primo trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=662",
+                      "name": "pagamenti tipo spesa secondo trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=663",
+                      "name": "pagamenti tipo spesa terzo trimestre 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2024 \u00B7 Dati sui pagamenti (D.Lgs. 33/2013 art. 4 bis comma 2) 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=280",
+                      "name": "Dati_sui_pagamenti_D.Lgs._33_2013_art._4_bis_comma_2_I_TRIM.xls",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=282",
+                      "name": "Dati_sui_pagamenti_D.Lgs._33_2013_art._4_bis_comma_2_II_TRIM.xls",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=283",
+                      "name": "Dati_sui_pagamenti_D.Lgs._33_2013_art._4_bis_comma_2_III_TRIM.xls",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=284",
+                      "name": "Dati_sui_pagamenti_D.Lgs._33_2013_art._4_bis_comma_2_IV_TRIM.xls",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "anno 2024 \u00B7 Fascicolo documentale",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=216",
+                      "name": "Dati_sui_pagamenti_anno_2024.csv",
+                      "format": "CSV"
+                    }
+                  ]
+                },
+                {
+                  "title": "Fatture anno 2024 \u00B7 Fascicolo documentale",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=218",
+                      "name": "LISTA_DOCUMENTI_2024.xlsx",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.santadi.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=133"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "indicatore tempestivit\u00E0 pagamenti anno 2025 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=659",
+                      "name": "pagamenti tipo spesa 2025"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=660",
+                      "name": "grafico"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Terzo trimestre 2024 \u00B7 Fascicolo documentale \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti art.9 DPCM 22/09/2014",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=90",
+                      "name": "Periodo_terzo_trimestre_2024.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Periodo dal 01/01/2024 al 30/09/2024 \u00B7 Fascicolo documentale \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti art.9 DPCM 22/09/2014",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=88",
+                      "name": "Tempo_medio_pag._-Periodo_da_gennaio_a_settembre_2024.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "periodo secondo trimestre 2024 \u00B7 Fascicolo documentale \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti art.9 DPCM 22/09/2014",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=87",
+                      "name": "secondo_trimestre_2024.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.santadi.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=110"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 2,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.santadi.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO TRIENNALE DEI FABBISOGNI DEL PERSONALE \u00B7 PIANO TRIENNALE FABBISOGNO DEL PERSONALE",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=719",
+                      "name": "SEZIONE 3.3 PIAO. FABBISOGNO DEL PERSONALE 2026.2028",
+                      "format": "2028"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DOTAZIONE ORGANICA AGGIORNATA MARZO 2025 \u00B7 Fascicolo documentale",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=519",
+                      "name": "AGGIORNAMENTO DOTAZIONE ORGANICA 2025 2027"
+                    }
+                  ]
+                },
+                {
+                  "title": "CONTO ANNUALE 2025 \u00B7 Conto annuale del personale",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=899",
+                      "name": "modello 2025 C 6666 1 RALN"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO TRIENNALE DEI FABBISOGNI DEL PERSONALE \u00B7 PIANO TRIENNALE FABBISOGNO DEL PERSONALE",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=469",
+                      "name": "DELIBERA APPROVAZIONE DEL PIANO TRIENNALE DEI FABBISOGNI DEL PERSONALE 2025 - 2027"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=470",
+                      "name": "AGGIORNAMENTO DOTAZIONE ORGANICA 2025 2027"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=471",
+                      "name": "Verbale n 06 del 01 aprile 2025 PTFP 2025.2027 Co"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE 2024 \u00B7 Conto annuale del personale",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=517",
+                      "name": "modello 2023 C 6666 1 RALN-1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.santadi.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=45"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi assenza art. 16, comma 3 del D.Lgs. 33/2013 I Trimestre \u00B7 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=749",
+                      "name": "gennaio marzo 2026 rptstampatassiassenzasettore"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi assenza art. 16, comma 3 del D.Lgs. 33/2013 2025 I trimestre II trimestre III trimestre IV trimestre",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=564",
+                      "name": "rptstampatassiassenzasettoregennaiomarzo2025"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=586",
+                      "name": "rptstampatassiassenzasettoremarzogiugno2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "LINK VECCHIO SITO: https://www.old.comune.santadi.su.it/santadi/pages/it/homepage/contentview/?contentId=CNG3079 \u00B7 ANTE 2024",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.santadi.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=116"
+          ],
+          "editions": [],
+          "without_period": [
+            "Patrimonio immobliare del Comune di Santadi \u00B7 Patrimonio Immobiliare del Comune di Santadi"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.santadi.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=139"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DELIBERA NR.3 ( GIUNTA COMUNALE) del: 10/01/2025 \u00B7 Programmazione 2025",
+                  "published_on": "2025-01-13",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=277",
+                      "name": "D000002759_011000_OGN_2759.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=278",
+                      "name": "D000002759_011000_CGN_2759.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DELIBERA NR.6 ( GIUNTA COMUNALE) del: 26/01/2024 \u00B7 Programmazione 2024",
+                  "published_on": "2025-01-03",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=264",
+                      "name": "D000002635_009000_OGN_2635.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=265",
+                      "name": "D000002635_009000_CGN_2635.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA NR.18 ( GIUNTA COMUNALE) del: 13/03/2024 \u00B7 Programmazione 2024",
+                  "published_on": "2025-01-03",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=266",
+                      "name": "P000004449_001000_programma_triennale_oo_pp_2024_2026_signed.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=267",
+                      "name": "D000002647_010000_OGN_2647.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=268",
+                      "name": "D000002647_010000_CGN_2647.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA NR.5 ( CONSIGLIO COMUNALE) del: 03/05/2024 \u00B7 Programmazione 2024",
+                  "published_on": "2025-01-03",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=269",
+                      "name": "P000004469_001000_Programma_Triennale_Opere_Pubbliche_2024_2026_signed.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=270",
+                      "name": "D000002657_012000_OCN_2657.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=271",
+                      "name": "D000002657_012000_CCN_2657.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DELIBERA NR.75 ( GIUNTA COMUNALE) del: 12/12/2022 \u00B7 Programmazione 2023",
+                  "published_on": "2025-01-03",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=256",
+                      "name": "D000002492_010000_OGN_2492.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=257",
+                      "name": "D000002492_010000_CGN_2492.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA NR.82 ( GIUNTA COMUNALE) del: 30/12/2022 \u00B7 Programmazione 2023",
+                  "published_on": "2025-01-03",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=258",
+                      "name": "P000003296_001000_programma_triennale_oo_pp_2023_2025_signed.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=259",
+                      "name": "D000002501_011000_OGN_2501.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=260",
+                      "name": "D000002501_011000_CGN_2501.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA NR.8 ( CONSIGLIO COMUNALE) del: 07/04/2023 \u00B7 Programmazione 2023",
+                  "published_on": "2025-01-03",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=261",
+                      "name": "P000003317_001000_programma_triennale_oo_pp_2023_2025_signed.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=262",
+                      "name": "D000002535_012000_OCN_2535.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=263",
+                      "name": "D000002535_012000_CCN_2535.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.santadi.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=141"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pianificazione territoriale sovracomunale \u00B7 Pianificazione del territorio",
+                  "documents": []
+                },
+                {
+                  "title": "Pianificazione del territorio comunale",
+                  "documents": []
+                },
+                {
+                  "title": "Piano Urbanistico Comunale",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=146",
+                      "name": "Regolamento Edilizio"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=147",
+                      "name": "Norme Tecniche di Attuazione"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=148",
+                      "name": "Tav. 5 - Zonizzazione Santadi Centro - Santadi Basso - Is Collus (PDF)"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=149",
+                      "name": "Tav. 5 - Zonizzazione Santadi Centro - Santadi Basso - Is Collus (DWF)"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=150",
+                      "name": "Tav. 5.1 - Zonizzazione Is Sollais - Is Pinnas - Zona Industriale (PDF)"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=151",
+                      "name": "Tav. 5.1 - Zonizzazione Is Sollais - Is Pinnas - Zona Industriale (DWF)"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=152",
+                      "name": "Tav. 5.2 - Zonizzazione Terresoli - Case Chilau - Morimenta de Basciu e altri (PDF)"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=156",
+                      "name": "Tav. 5.2 - Zonizzazione Terresoli - Case Chilau - Morimenta de Basciu e altri (DWF)"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=154",
+                      "name": "Tav. 5.3 - Zonizzazione Barrancu Mannu - Is Pisanus - Is Langius - Is Canis (PDF)"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=155",
+                      "name": "Tav. 5.3 - Zonizzazione Barrancu Mannu - Is Pisanus - Is Langius - Is Canis (DWF)"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=157",
+                      "name": "Tav. 5.4 - Zonizzazione Is Scanus - Is Piroddis - Is Sabas - Is Pirosus e altri (PDF)"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=158",
+                      "name": "Tav. 5.4 - Zonizzazione Is Scanus - Is Piroddis - Is Sabas - Is Pirosus e altri (DWF)"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=159",
+                      "name": "Tav. 5.5 - Zonizzazione Barrua de Susu - Bartrua de Basciu (PDF)"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=160",
+                      "name": "Tav. 5.5 - Zonizzazione Barrua de Susu - Bartrua de Basciu (DWF)"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=161",
+                      "name": "Tav. 5.6 - Zonizzazione Su Benatzu - Is Zuddas - Is Cattas (PDF)"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=162",
+                      "name": "Tav. 5.6 - Zonizzazione Su Benatzu - Is Zuddas - Is Cattas (DWF)"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano Particolareggiato del Centro Storico di Santadi - Parte alta",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=163",
+                      "name": "Norme Tecniche di Attuazione"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=164",
+                      "name": "Tabelle Parametriche"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=165",
+                      "name": "Ricognizione Beni Identitari"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=166",
+                      "name": "Tav. 1 - Inquadramento generale"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=167",
+                      "name": "Tav. 2 - Stralcio del P.U.C."
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=168",
+                      "name": "Tav. 3 - Individuazione limiti del comparto"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=169",
+                      "name": "Tav. 4A - Rilievo settore A"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=170",
+                      "name": "Tav. 4B - Rilievo settore B"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=171",
+                      "name": "Tav. 4C - Rilievo settore C"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=172",
+                      "name": "Tav. 4D - Rilievo settore D"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=173",
+                      "name": "Tav. 4E - Rilievo settore E"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=174",
+                      "name": "Tav. 4F - Rilievo settore F"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=175",
+                      "name": "Tav. 5A - Progetto settore A"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=176",
+                      "name": "Tav. 5B - Progetto settore B"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=177",
+                      "name": "Tav. 5C - Progetto settore C"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=178",
+                      "name": "Tav. 5D - Progetto settore D"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=179",
+                      "name": "Tav. 5E - Progetto settore E"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=180",
+                      "name": "Tav. 5F - Progetto settore F"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA NR.15 ( CONSIGLIO COMUNALE) del: 04/06/2013 \u00B7 Piano Particolareggiato del Centro Storico di Santadi - Parte alta",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=184",
+                      "name": "Delibera di approvazione definitiva"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=185",
+                      "name": "Allegato A - Prospetti situazione attuale/proposta"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=186",
+                      "name": "Tavola 5-D Situazione di progetto"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=187",
+                      "name": "Tavola 5-D Situazione proposta"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA NR.21 ( CONSIGLIO COMUNALE) del: 30/11/2022 \u00B7 Piano Particolareggiato del Centro Storico di Santadi - Parte alta",
+                  "published_on": "2024-11-20",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=181",
+                      "name": "Relazione illustrativa della proposta (P7M)"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=183",
+                      "name": "Delibera di approvazione definitiva"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.santadi.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=142"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 11,
+              "files_not_loaded": 3,
+              "items": [
+                {
+                  "title": "Dati Ambientali \u2013 portale SardegnaAmbiente \u00B7 Informazioni Ambientali del Comune di Santadi",
+                  "documents": []
+                },
+                {
+                  "title": "SardegnaAmbiente - qualit\u00E0 aria \u00B7 Informazioni Ambientali del Comune di Santadi",
+                  "documents": []
+                },
+                {
+                  "title": "Qualit\u00E0 dell\u0027aria - dati ARPA Sardegna \u00B7 Informazioni Ambientali del Comune di Santadi",
+                  "documents": []
+                },
+                {
+                  "title": "Qualit\u00E0 dell\u0027acqua - dati ARPA Sardegna \u00B7 Informazioni Ambientali del Comune di Santadi",
+                  "documents": []
+                },
+                {
+                  "title": "Mappa siti contaminati \u00B7 Informazioni Ambientali del Comune di Santadi",
+                  "documents": []
+                },
+                {
+                  "title": "Tavole di dati Ambiente Urbano - Istat \u00B7 Informazioni Ambientali del Comune di Santadi",
+                  "documents": []
+                },
+                {
+                  "title": "Indicatori ambientali urbani - dati ISTAT \u00B7 Informazioni Ambientali del Comune di Santadi",
+                  "documents": []
+                },
+                {
+                  "title": "Mappa dei rischi naturali dei Comuni italiani \u00B7 Informazioni Ambientali del Comune di Santadi",
+                  "documents": []
+                },
+                {
+                  "title": "ISPRA Istituto Superiore per la Protezione e la Ricerca Ambientale - Catasto Rifiuti \u00B7 Informazioni Ambientali del Comune di Santadi",
+                  "documents": []
+                },
+                {
+                  "title": "Informazioni ambientali \u00B7 Ministero dell\u0027Ambiente e della Sicurezza Energetica",
+                  "documents": []
+                },
+                {
+                  "title": "Relazione sullo stato dell\u0027ambiente \u00B7 Ministero dell\u0027Ambiente e della Sicurezza Energetica",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizi.comune.santadi.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2",
+            "https://servizi.comune.santadi.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=146",
+            "https://servizi.comune.santadi.su.it/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=55"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Mappa dei rischi - allegato al PIAO 2025 \u00B7 Rischi corruzione",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=472",
+                      "name": "ALLEGATO 2. PIAO - Piano rischi 2025 Comune di Santadi"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024 \u00B7 PIANO PERFORMANCE 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=120",
+                      "name": "D000002654_033000_OGN_2654.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=121",
+                      "name": "P000004450_014000_Verbale_n_04_del_11_aprile_2024_PIAO_2024_2026_Co.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=122",
+                      "name": "P000004450_027000_Santadi-PIAO2024-meno-50_.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=722",
+                      "name": "P000004483 004000 pianoperformance2024-2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2023 \u00B7 PIANO PERFORMANCE 2023",
+                  "documents": [
+                    {
+                      "url": "https://servizi.comune.santadi.su.it/portale/trasparenza/getfile.aspx?ref=117",
+                      "name": "D000002514_020000_OGN_2514.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    }
+  ]
+}

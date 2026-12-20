@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Lonate Ceppino"
+landing_page: https://comune.lonateceppino.va.it/Menu?IDDettaglio=242948
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://comune.lonateceppino.va.it/portals/1957/SiscomArchivio/8/Allegato%2015%20-%20Allegato%20K%20Lonate%20Ceppino%20relazione%20del%20revisore%20al%20rendiconto%202025.pdf.p7m
+        declared_format: null
+      - url: https://comune.lonateceppino.va.it/portals/1957/SiscomArchivio/8/Allegato%2017%20-%20ALLEGATO%20M%20RENDICONTO%20DEL%20TESORIERE.pdf
+        declared_format: PDF
+      - url: https://comune.lonateceppino.va.it/portals/1957/SiscomArchivio/8/Allegato%201%20-%20CONTO%20ECONOMICO%20CONSOLIDATO%202025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.lonateceppino.va.it/portals/1957/SiscomArchivio/8/Allegato%206%20-%20Allegato%20F%20-%20DICHIARAZIONE%20INESISTENZA%20DEBITI%20FUORI%20BILANCIO%20RENDICONTO%202024%20-%20AREA%20ECO.pdf.p7m
+        declared_format: null
+      - url: https://comune.lonateceppino.va.it/portals/1957/SiscomArchivio/8/Allegato%207%20-%20Allegato%20F%20-%20DICHIARAZIONE%20INESISTENZA%20DEBITI%20FUORI%20BILANCIO%20RENDICONTO%202024%20-%20AREA%20POL.pdf
+        declared_format: PDF
+      - url: https://comune.lonateceppino.va.it/portals/1957/SiscomArchivio/8/Allegato%208%20-%20Allegato%20F%20-%20DICHIARAZIONE%20INESISTENZA%20DEBITI%20FUORI%20BILANCIO%20RENDICONTO%202024%20-%20AREA%20TEC.pdf.p7m
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://comune.lonateceppino.va.it/portals/1957/SiscomArchivio/8/Allegato%207%20-%20ALLEGATO%20F2%20Dichiarazione%20debiti%20fuori%20Bilancio%20Rendiconto%202023%20CASTELLONE_001.pdf.p7m
+        declared_format: null
+      - url: https://comune.lonateceppino.va.it/portals/1957/SiscomArchivio/8/Allegato%2016%20-%20Parere%20n%204%20relazione%20schema%20rendiconto_001.pdf
+        declared_format: PDF
+      - url: https://comune.lonateceppino.va.it/portals/1957/SiscomArchivio/8/Allegato%2016%20-%20Parere%20n%204%20relazione%20schema%20rendiconto_002.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 20 subsections read. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

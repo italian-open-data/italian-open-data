@@ -6,9 +6,9 @@ ISTAT 008066 · Province of Imperia · Liguria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 4.6 | 9.1 % | 36.7 % | 1 / 29 |
 
-Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 01:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,23 +16,92 @@ Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Publish "Public works programme" as CSV.
+
+**A05 · Grants, subsidies and economic benefits** — score 40, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2025 edition (due since 2026-03).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Publish "Environmental information" as CSV.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/Bilanciodiprevisione2022-2024persito.zip> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/Bilancio2023-2025.zip> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/GC-2025-00001%20DUP%20periodo%202025%20-2027.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/Nota%20Integrativa%20Bilancio%20di%20Previsione%202025-2027.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/Bilancio%20di%20previsione%20_2025-2027.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/RENDICONTOANNO2019.zip> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/APPROVAZIONERENDICONTODIGESTIONEDELLESERCIZIO2020.zip> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/RELAZIONESULLAGESTIONEESCHEMADIRENDICONTODELLESERCIZIO2020ESAMEEDAPPROVAZIONE.zip> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/AM-2022-00107.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/Consuntivo2021.zip> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/2025-3TRIM.pdf> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/2025-4TRIM%20TEMP%20PAG.pdf> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/Pagamenti2026-Comune%20di%20Vessalico%20II%20Tri%202026.CSV> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/Pagamenti%202026-Comune%20di%20Vessalico%20I%20Tri.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/2025-4TRIM%20TEMP%20PAG_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/Certificazione%20Tempi%20Pagamento%20Trim1%202026.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/3TRI%202026%20CertificazioneTempiPagamentoDcpm22-9-14Trim3.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/dlg_Delibera_17-03-2021_12-53-20.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/GC-2024-Programma%20fabbisogno%20di%20personale.PDF> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/Costo%20del%20Personale%20Anno%202025.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/assenzepresenze2020.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/assenzepresenze2021.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/1912_105_1_20190221_151408_risultatiImmobilial31-12-2017.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/immobilial31-12-2018.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/Elenco%20patrimonio%20IMMOBILIARE%202019.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/PIANOPROTEZIONECIVILE-COMUNEDIVESSALICOpubblicabilexsito.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/PianieVarianti2021.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.vessalico.im.it/portals/1833/SiscomArchivio/8/PUCnorme.pdf> | blocked_by_robots | 2026-12-20 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 5 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 5 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 4 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2020 | 2025 | HTML | 1 / 1 | 40 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 2 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | missing | – | 2026 | – | – | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
@@ -55,5 +124,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "016251"
+name: "Solza"
+province:
+  istat_code: "016"
+  name: "Bergamo"
+  code: "BG"
+region:
+  istat_code: "03"
+  name: "Lombardia"
+size_class: small
+population: { value: 2009, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.solza.bg.it/
+transparency_section: https://www.halleyweb.com/c016251/zf/index.php/trasparenza/index/index?x=82d39e8342cb89a23231ce6bf413fe3f
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

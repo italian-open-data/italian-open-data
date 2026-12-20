@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montabone"
+landing_page: https://www.comune.montabone.at.it/Menu?IDDettaglio=246681
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montabone.at.it/portals/1915/SiscomArchivio/8/Montabone%20DGC%2023%20del%2002_08_25%20PianoOOPP25_27.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.montabone.at.it/portals/1915/SiscomArchivio/8/Montabone%20DGC%2035%20del%2020_10_23%20ProgrLLPP23_25.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.montabone.at.it/portals/1915/SiscomArchivio/8/MontaboneDGC29del07_06_2021VariazioneProglavPubblici21_23.PDF
+        declared_format: PDF
+      - url: https://www.comune.montabone.at.it/portals/1915/SiscomArchivio/8/MontaboneDGC43del30_11_2021VideosorveglianzaStudioFattibilit.PDF
+        declared_format: PDF
+      - url: https://www.comune.montabone.at.it/portals/1915/SiscomArchivio/8/MontaboneDGC27del07_06_2021MessaSicurezzaSCSanRoccoDef_Esec.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 21 more publications whose title gives no period, e.g. 'Lavori riqualificazione ingresso centro storico - Progetto esecutivo'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

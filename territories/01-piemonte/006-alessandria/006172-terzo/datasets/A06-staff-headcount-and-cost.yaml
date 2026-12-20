@@ -3,14 +3,20 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Terzo"
+landing_page: https://www.comune.terzo.al.it/Menu?IDDettaglio=238243
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/LISTA_ISTITUZIONI.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/RALN_REGIONI%20E%20AUT_LOC_%20CCNL%20NAZ_.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. 2 more publications whose title gives no period, e.g. 'Allegato alla delibera GC n 30 del 12.07.2023'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

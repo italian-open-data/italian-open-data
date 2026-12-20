@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "015024"
+name: "Binasco"
+province:
+  istat_code: "015"
+  name: "Milano"
+  code: "MI"
+region:
+  istat_code: "03"
+  name: "Lombardia"
+size_class: small
+population: { value: 7068, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.binasco.mi.it/it
+transparency_section: https://binasco.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

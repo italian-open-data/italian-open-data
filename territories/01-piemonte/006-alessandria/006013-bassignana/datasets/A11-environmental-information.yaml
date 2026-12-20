@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bassignana"
+landing_page: https://www.comune.bassignana.al.it/Menu?IDDettaglio=249463
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.bassignana.al.it/portals/1981/SiscomArchivio/8/PEF%20-%20Consorzio%20di%20Bacino.pdf
+        declared_format: PDF
+      - url: https://www.comune.bassignana.al.it/portals/1981/SiscomArchivio/8/Relazione%20al%20PEF.pdf
+        declared_format: PDF
+      - url: https://www.comune.bassignana.al.it/portals/1981/SiscomArchivio/8/CC-2024-00006.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

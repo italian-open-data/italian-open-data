@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Frinco"
+landing_page: https://www.comune.frinco.at.it/Menu?IDDettaglio=147779
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.frinco.at.it/portals/1491/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_bozza_Frinco.pdf
+        declared_format: PDF
+      - url: https://www.comune.frinco.at.it/portals/1491/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_bozza_Frinco.docx
+        declared_format: DOCX
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.frinco.at.it/portals/1491/SiscomArchivio/8/PIAO%202026-2028.PDF
+        declared_format: PDF
+      - url: https://www.comune.frinco.at.it/portals/1491/SiscomArchivio/8/MAPPA%20DELLA%20TRASPARENZA.PDF
+        declared_format: PDF
+      - url: https://www.comune.frinco.at.it/portals/1491/SiscomArchivio/8/PIANO%20RISCHI%202026-2028.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.frinco.at.it/portals/1491/SiscomArchivio/8/PIAO%202025-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.frinco.at.it/portals/1491/SiscomArchivio/8/_GC-2025-00008-A1.PDF
+        declared_format: PDF
+      - url: https://www.comune.frinco.at.it/portals/1491/SiscomArchivio/8/_GC-2025-00008-A2.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Organigramma al 31/12/2025'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

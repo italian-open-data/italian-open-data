@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rezzo"
+landing_page: https://www.comune.rezzo.im.it/Menu?IDDettaglio=281082
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.rezzo.im.it/portals/2136/SiscomArchivio/8/catasto%20terreni%20e%20fabbricati%202024.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.rezzo.im.it/portals/2136/SiscomArchivio/8/Fabbricati%20e%20terreni%202022.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.rezzo.im.it/portals/2136/SiscomArchivio/8/Fabbricati%20e%20terreni%202021.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Fabbricati e terreni al 31/12/2023'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

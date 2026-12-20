@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "013165"
+name: "Olgiate Comasco"
+province:
+  istat_code: "013"
+  name: "Como"
+  code: "CO"
+region:
+  istat_code: "03"
+  name: "Lombardia"
+size_class: medium
+population: { value: 12184, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.olgiate-comasco.co.it/
+transparency_section: https://olgiate-comasco.portaletrasparenza.net/
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

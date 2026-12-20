@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rocca d'Arazzo"
+landing_page: https://amministrazionetrasparente.comune.roccadarazzo.at.it/Menu?IDDettaglio=323830
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.roccadarazzo.at.it/portals/20022/SiscomArchivio/8/modello_2024_C_6051_1_RALN.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.roccadarazzo.at.it/portals/20022/SiscomArchivio/8/modello_2023_C_6051_1_RALN.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.roccadarazzo.at.it/portals/20022/SiscomArchivio/8/_SC-2023-00001.PDF
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.roccadarazzo.at.it/portals/20022/SiscomArchivio/8/_SC-2023-00001-A1.PDF
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.roccadarazzo.at.it/portals/20022/SiscomArchivio/8/modello_2022_C_6051_1_RALN.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

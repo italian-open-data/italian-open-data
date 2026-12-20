@@ -6,9 +6,9 @@ ISTAT 005116 · Province of Asti · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 36.7 % | 0 / 51 |
 
-Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 01:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,113 @@ Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Publish "Payments data" as CSV.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Publish "Staff absence rates" as CSV.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/ViglianoDGC32del20_11_23ApprBilPrev24_26.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DCC%2036%20del%2014_12_23%20ApprBilPrev24_26.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/ViglianoDGC32del20_11_23BilPrev24_26Entrate.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2044%20del%2014_11_24%20ApprBilPrev25_27.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2044%20del%2014_11_24%20BilPrev25_27Quadro.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20BilPrev26_28Entrate.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20BilPrev26_28Spese.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20BilPrev26_28Quadro.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20BilancioConsuntivo-2023-Gestione%20delle%20Entrate.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20BilancioConsuntivo-2023-Gestione%20delle%20Spese.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20BilancioConsuntivo-2023-Quadro%20Generale%20Riassuntivo.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20Rendiconto24Entrate.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20Rendiconto24Spese.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20Rendiconto24Quadro.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20Rendiconto25Entrate.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20Rendiconto25Spese.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20Rendiconto25Quadro.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/ViglianoIndicatoreAnnuale20.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Stock_del_debito_del_tuo_ente_Viglianodasti_2trimestre2024.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/vigliano%20anno%202024.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2012%20del%2015_04_24%20ApprPIAO24_26.PDF> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2012%20del%2015_04_24%20PIAO24_26.PDF> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2012%20del%2015_04_24%20PIAO24_26Performance.PDF> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2010%20del%2031_03_25%20ApprPIAO25_27.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2010%20del%2031_03_25%20PIAO25_27.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2010%20del%2031_03_25%20PIAO25_27PianoPerformance.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2013%20del%2026_03_26%20ApprPIAO26_28.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2013%20del%2026_03_26%20PIAO26_28.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2013%20del%2026_03_26%20PIAO26_28FabbPersonale.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/ViglianoDGC6del31_03_22PianoValAlienImmobiliare.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/ViglianoDUP21_23-Operepubbliche.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/ViglianoDGC39del05_08_2021messasicurezzaStradale.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/ViglianoDGC35del15_07_2021LavoriAmmImpiantiIlluminazione.PDF> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/ViglianoDGC30del14_07_22ManutenzioneStraordSradeProgDef.PDF> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/ViglianoDGC29del20_11_23ApprAggPianoOOPP23_25.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/ViglianoDGC29del20_11_23AggPianoOOPP23_25.xlsx> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/REGOLAMENTOEDILIZIO_compressed.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/REGOLAM_EDILIZIO_MODIFICHE_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DCC%207%20del%2020_03_25%20VarParz11.pdf> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/ViglianoDCC17del26_05_22ApprPEF22.PDF> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/ViglianoDCC17del26_05_22PEF22PDFTariffeTari22.PDF> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/ViglianoDCC17del26_05_22PEF22PDF.xlsx> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2012%20del%2015_04_24%20ApprPIAO24_26.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2012%20del%2015_04_24%20PIAO24_26.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2012%20del%2015_04_24%20PIAO24_26Performance.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2010%20del%2031_03_25%20ApprPIAO25_27.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2010%20del%2031_03_25%20PIAO25_27.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2010%20del%2031_03_25%20PIAO25_27PianoPerformance.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2013%20del%2026_03_26%20ApprPIAO26_28.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2013%20del%2026_03_26%20PIAO26_28.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.vigliano.at.it/portals/2074/SiscomArchivio/8/Vigliano%20DGC%2013%20del%2026_03_26%20PIAO26_28FabbPersonale.pdf> | blocked_by_robots | 2026-12-20 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | missing | – | 2026-Q3 | – | – | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +144,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A05, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

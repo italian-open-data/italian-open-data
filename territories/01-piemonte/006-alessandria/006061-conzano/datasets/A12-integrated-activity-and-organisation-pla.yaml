@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Conzano"
+landing_page: https://www.comune.conzano.al.it/Menu?IDDettaglio=146729
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.conzano.al.it/portals/1513/SiscomArchivio/8/PIAO%202026-2028_003.pdf
+        declared_format: PDF
+      - url: https://www.comune.conzano.al.it/portals/1513/SiscomArchivio/8/PIAO%202026-2028_002.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.conzano.al.it/portals/1513/SiscomArchivio/8/PIAO%202025-2027_003.pdf
+        declared_format: PDF
+      - url: https://www.comune.conzano.al.it/portals/1513/SiscomArchivio/8/PIAO%202025-2027_002.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.conzano.al.it/portals/1513/SiscomArchivio/8/GC%20n31-2024%20PIAO%20Piano%20Integrato%20di%20Attivit%20e%20Organizzazione%20%202024-2026%20-%20Approvazione_003.pdf
+        declared_format: PDF
+      - url: https://www.comune.conzano.al.it/portals/1513/SiscomArchivio/8/Allegato%20alla%20GC%20n31-2024%20-%20PIAO%202024%20-2026_003.pdf
+        declared_format: PDF
+      - url: https://www.comune.conzano.al.it/portals/1513/SiscomArchivio/8/GC%20n31-2024%20PIAO%20Piano%20Integrato%20di%20Attivit%20e%20Organizzazione%20%202024-2026%20-%20Approvazione_002.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

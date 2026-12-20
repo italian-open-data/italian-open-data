@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Martino Alfieri"
+landing_page: https://www.comune.sanmartinoalfieri.at.it/Menu?IDDettaglio=138354
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/.43234.p7m
+        declared_format: null
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/_Relazione%20acustica%20-%20febbraio%202025pdf.p7m
+        declared_format: null
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/2317_PECLI_Elaborato%2010_Opere%20scomputo%20oneri%20di%20conc%20stima%20sommariapdf.p7m
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

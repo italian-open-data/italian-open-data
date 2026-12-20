@@ -6,9 +6,9 @@ ISTAT 008047 · Province of Imperia · Liguria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 33.3 % | 0 / 40 |
 
-Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 01:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,23 +16,98 @@ Method v0.2 · reference date 2026-12-19 · links checked 2026-12-19 10:42 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Publish "Town planning" as SHP or GEOJSON.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2024-000331-1%20delibera%20bilancio.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2024-000331-5%20Bilancio%20di%20Previsione%20-%20Entrate.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2024-000331-23%20Bilancio%20di%20previsione%20-%20Spese.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/2026-000017-1%20bilancio.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2024-000331-12%20Allegato%20b%20-%20Fondo%20pluriennale%20vincolato%202026.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2024-000331-9%20Allegato%20c%20-%20Fondo%20crediti%20di%20dubbia%20esigibilit%202026.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2024-000331-13%20Allegato%20b%20-%20Fondo%20pluriennale%20vincolato%202027.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2024-000331-10%20Allegato%20c%20-%20Fondo%20crediti%20di%20dubbia%20esigibilit%202027.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2024-000331-34%20Stampa%20Prospetto%20Spese%20per%20Missioni%20Programmi%20e%20MacroAggregati%20-%20Spese%20Correnti.PDF> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/Rendicontodigestione2022.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2024-000035-1%20Approvazione%20del%20rendiconto%20della%20gestione%20per%20lesercizio%202023.PDF> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2024-000035-2%20Allegato10%20-%20Risorse%20Accantonate.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2024-000035-3%20Allegato%2010%20-%20Risorse%20Destinate.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2025-000082-1%20Rendiconto.PDF> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2024-000035-45%20FI-2024-00018-00016%20-%20Cassa%20vincolata.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2024-000035-46%20FI-2024-00019-00017%20-%20Agenti%20contabili.pdf> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/Pagamenti2025_1-Comune%20di%20Prela.CSV> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/Pagamenti2025_2-Comune%20di%20Prela.CSV> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/Pagamenti2025_3-Comune%20di%20Prela.CSV> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/2022_2CertificazioneTempiPagamentoDcpm22-9-14Trim2.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/2022_3CertificazioneTempiPagamentoDcpm22-9-14Trim3.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/2022_4CertificazioneTempiPagamentoDcpm22-9-14Trim4.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/GC-2022-00046%20piano%20fabbisogni%20personale.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/modello_2023_C_5780_1_RALN.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/modello_2024_C_5780_1_RALN.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/modello_2025_C_5780_1_RALN.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/2023-0000599-A03.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/Tassi%20di%20assenza%20III%20%20trimestre%202023.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/2024-0000088-A03.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/CC-2022-00023.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/2023-000341-1piano%20alienazioni%20e%20valorizzazioni%20immobiliari.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2024-000326-1%20piano%20alienazioni%20e%20valorizzazioni%20immobiliari.PDF> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/2026-000012-1%20piano%20alienazioni.PDF> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/2024-000329-2%20programma%20oopp%20e%20acquisti.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/2026-000167-5%20modifica%20piano%20llpp.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/2026-000015-2%20schede%202026-2028.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/2026-000229-3%20programma%20triennale%20llpp.pdf> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/2026-000169-1%20pef.PDF> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/_2024-000176-1%20Delibera.PDF> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.prela.im.it/portals/1862/SiscomArchivio/8/2024-000176-2%20Allegato1.xlsm> | blocked_by_robots | 2026-12-20 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 7 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 4 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 4 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
@@ -55,5 +130,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A05, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

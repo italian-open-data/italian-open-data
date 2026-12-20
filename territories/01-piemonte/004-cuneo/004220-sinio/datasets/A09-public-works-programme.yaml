@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sinio"
+landing_page: https://www.comune.sinio.cn.it/Menu?IDDettaglio=231072
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20AVVISOOOPP26_28.pdf
+        declared_format: PDF
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20ProgrammaOOPP26_28.pdf
+        declared_format: PDF
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20Programma%20acquisto%20forniture%20e%20servizi26_28.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20ProgrTrien25_27OOPP.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/SinioDGC66del28_10_22ApprPianoLavPubbl23_25Acquisti23_24.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 15 more publications whose title gives no period, e.g. 'Messa sicurezza versante a monte Località Camerotto - Progetto esecutivo'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

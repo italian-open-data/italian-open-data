@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Beregazzo Con Figliaro"
+landing_page: https://www.comune.beregazzoconfigliaro.co.it/Menu?IDDettaglio=337506
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.beregazzoconfigliaro.co.it/portals/2273/SiscomArchivio/8/01-2026_indicatori_pag_debiti_scaduti%2031%2003%202026.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.beregazzoconfigliaro.co.it/portals/2273/SiscomArchivio/8/02-2026_indicatori_pag_debiti_scaduti%2030%2006%202026_signed.pdf
+        declared_format: PDF
+      - url: https://www.comune.beregazzoconfigliaro.co.it/portals/2273/SiscomArchivio/8/03-2026_indicatori_pag_debiti_scaduti%2030%2009%202026_signed.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.beregazzoconfigliaro.co.it/portals/2273/SiscomArchivio/8/01-2025_indicatori_pag_debiti_scaduti31032025.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.beregazzoconfigliaro.co.it/portals/2273/SiscomArchivio/8/02-2025_indicatori_pag_debiti_scaduti30062025.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.beregazzoconfigliaro.co.it/portals/2273/SiscomArchivio/8/03-2025_indicatori_pag_debiti_scaduti30062025.pdf.p7m
+        declared_format: null
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.beregazzoconfigliaro.co.it/portals/2273/SiscomArchivio/8/01-2024__indicatori_pag_debiti_scaduti_001.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.beregazzoconfigliaro.co.it/portals/2273/SiscomArchivio/8/02-2024__indicatori_pag_debiti_scaduti31072024.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.beregazzoconfigliaro.co.it/portals/2273/SiscomArchivio/8/03-2024__indicatori_pag_debiti_scaduti30092024.pdf.p7m
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 3 more publications whose title gives no period, e.g. 'Indicatore tempestività dei pagamenti'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

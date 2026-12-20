@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Damiano D'Asti"
+landing_page: https://amministrazionetrasparente.comune.sandamiano.at.it/Menu?IDDettaglio=351160
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.sandamiano.at.it/portals/20061/SiscomArchivio/8/San%20Damiano%20Indicatore%20tempestivit%20pagamenti%203%20trim%202026%20SD.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.sandamiano.at.it/portals/20061/SiscomArchivio/8/SanDamianotempestivitapagamenti_Trim_2_Anno_2026SD.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.sandamiano.at.it/portals/20061/SiscomArchivio/8/SanDamianoITP1Trim26.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Pagamenti effettuati dopo la scadenza'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

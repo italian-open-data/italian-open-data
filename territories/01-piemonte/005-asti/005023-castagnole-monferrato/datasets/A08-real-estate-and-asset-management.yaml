@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castagnole Monferrato"
+landing_page: https://www.comune.castagnolemonferrato.at.it/Menu?IDDettaglio=315160
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/CastagnoleMtoDGC4del28_01_22PianoAlienazioniImmobiliari.PDF
+        declared_format: PDF
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/CastagnoleMtoDGC4del28_01_22PianoAlienazioniImmobiliariTerreni.pdf
+        declared_format: PDF
+      - url: https://www.comune.castagnolemonferrato.at.it/portals/2236/SiscomArchivio/8/CastagnoleMtoDGC4del28_01_22PianoAlienazioniImmobiliariAreeIntCom.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-19
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

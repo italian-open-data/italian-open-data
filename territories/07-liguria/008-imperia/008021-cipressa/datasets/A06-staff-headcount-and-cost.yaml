@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cipressa"
+landing_page: https://www.comune.cipressa.im.it/Menu?IDDettaglio=274651
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2025-000474-1%20fabbisogni%20personale%20modifica.PDF
+        declared_format: PDF
+      - url: https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/_2024-000931-1%20programma%20fabbisogno%20di%20personale.PDF
+        declared_format: PDF
+      - url: https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2025-000785-1%20Modifica%20programma%20triennale%20del%20fabbisogno%20del%20personale.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/_2024-000315-1%20variazione%20fabbisogni%20personale.PDF
+        declared_format: PDF
+      - url: https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2024-000124-1Modificadelprogrammadifabbisognodelpersonaleperilperiodo20242026.pdf
+        declared_format: PDF
+      - url: https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2024-000038-1modificapianofabbisognipersonale.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/Programma%20del%20fabbisogno%20di%20personale%20triennio%202023-2025%20-%20Integrazione.pdf
+        declared_format: PDF
+      - url: https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/Programma%20del%20fabbisogno%20di%20personale%20triennio%202023-2025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
