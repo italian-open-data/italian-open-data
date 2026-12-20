@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: to_verify
+holder: null
+landing_page: https://massarosa.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=16050&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=16051
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

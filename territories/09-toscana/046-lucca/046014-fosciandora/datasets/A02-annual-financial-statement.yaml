@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Fosciandora"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsfosciandora/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=102
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsfosciandora/portale/trasparenza/getfile.aspx?ref=700
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsfosciandora/portale/trasparenza/getfile.aspx?ref=630
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsfosciandora/portale/trasparenza/getfile.aspx?ref=562
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "044014"
+name: "Colli del Tronto"
+province:
+  istat_code: "044"
+  name: "Ascoli Piceno"
+  code: "AP"
+region:
+  istat_code: "11"
+  name: "Marche"
+size_class: small
+population: { value: 3681, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.collideltronto.ap.it/it
+transparency_section: http://ammtrasparente.comune.collideltronto.ap.it/zf/index.php/trasparenza/index/index?servizio=1
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

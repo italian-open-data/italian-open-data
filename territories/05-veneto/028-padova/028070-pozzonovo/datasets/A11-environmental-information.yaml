@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pozzonovo"
+landing_page: https://www.comune.pozzonovo.pd.it/Menu?IDDettaglio=296766
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.pozzonovo.pd.it/portals/2185/SiscomArchivio/8/DelCC%20n%2010%20Tariffe%20TARI%202026.pdf
+        declared_format: PDF
+      - url: https://www.comune.pozzonovo.pd.it/portals/2185/SiscomArchivio/8/DelCC%208-2025-TARI.pdf
+        declared_format: PDF
+      - url: https://www.comune.pozzonovo.pd.it/portals/2185/SiscomArchivio/8/DelCC11del14-06-24.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

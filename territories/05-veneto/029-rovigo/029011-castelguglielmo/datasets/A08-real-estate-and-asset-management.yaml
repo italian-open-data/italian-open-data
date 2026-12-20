@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castelguglielmo"
+landing_page: https://www.comune.castelguglielmo.ro.it/Menu?IDDettaglio=214570
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/Bando.pdf
+        declared_format: PDF
+      - url: https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/D3-2020-00260-00156.pdf
+        declared_format: PDF
+      - url: https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/cc-2020-00018.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

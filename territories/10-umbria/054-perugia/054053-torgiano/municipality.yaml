@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "054053"
+name: "Torgiano"
+province:
+  istat_code: "054"
+  name: "Perugia"
+  code: "PG"
+region:
+  istat_code: "10"
+  name: "Umbria"
+size_class: small
+population: { value: 6628, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.torgiano.pg.it/
+transparency_section: https://dgegovpa.it/Torgiano/amministrazionetrasparente/amministrazionetrasparente
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

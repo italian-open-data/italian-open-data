@@ -3,14 +3,24 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pozzonovo"
+landing_page: https://www.comune.pozzonovo.pd.it/Menu?IDDettaglio=296771
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pozzonovo.pd.it/portals/2185/SiscomArchivio/8/Allegato%20C%20-%20Misure%20PCPTC_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.pozzonovo.pd.it/portals/2185/SiscomArchivio/8/Sottosezione%2023%20-%20PIAO%202026-2028%20-%20Rischi%20corruttivi%20e%20trasparenza.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.pozzonovo.pd.it/portals/2185/SiscomArchivio/8/PIAO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

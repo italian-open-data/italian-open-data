@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Asolo"
+landing_page: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=129
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=3631
+        declared_format: PDF
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=3632
+        declared_format: PDF
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=3633
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=5003
+        declared_format: null
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=5004
+        declared_format: null
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=5005
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=3443
+        declared_format: null
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=3444
+        declared_format: null
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=3445
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

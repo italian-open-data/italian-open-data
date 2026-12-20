@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "050011"
+name: "Castelnuovo di Val di Cecina"
+province:
+  istat_code: "050"
+  name: "Pisa"
+  code: "PI"
+region:
+  istat_code: "09"
+  name: "Toscana"
+size_class: small
+population: { value: 2055, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comunecastelnuovovdc.it/
+transparency_section: https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n202166
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

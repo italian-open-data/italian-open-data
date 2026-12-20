@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "096018"
+name: "Cerrione"
+province:
+  istat_code: "096"
+  name: "Biella"
+  code: "BI"
+region:
+  istat_code: "01"
+  name: "Piemonte"
+size_class: small
+population: { value: 2750, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.cerrione.bi.it/
+transparency_section: https://www.comune.cerrione.bi.it/Menu?IDVoceMenu=106206
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

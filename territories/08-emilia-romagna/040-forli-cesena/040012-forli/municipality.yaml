@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "040012"
+name: "Forli'"
+province:
+  istat_code: "040"
+  name: "Forlì-Cesena"
+  code: "FC"
+region:
+  istat_code: "08"
+  name: "Emilia-Romagna"
+size_class: large
+population: { value: 118053, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.forli.fc.it/it
+transparency_section: https://amm-trasparente.comune.forli.fc.it/servizi/Menu/dinamica.aspx?idSezione=71279&idArea=166672&idCat=166672&ID=166672&TipoElemento=area
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

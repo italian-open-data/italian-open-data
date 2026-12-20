@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Stra"
+landing_page: https://www.comune.stra.ve.it/Menu.aspx?IDDettaglio=177538
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.stra.ve.it/portals/1669/SiscomArchivio/8/PRGC-2025-00121-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.stra.ve.it/portals/1669/SiscomArchivio/8/PRGC-2025-00121-A2.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.stra.ve.it/portals/1669/SiscomArchivio/8/FS820072702732025001.pdf
+        declared_format: PDF
+      - url: https://www.comune.stra.ve.it/portals/1669/SiscomArchivio/8/LP820072702732025001.pdf
+        declared_format: PDF
+      - url: https://www.comune.stra.ve.it/portals/1669/SiscomArchivio/8/PRGC-2025-00121-A1.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.stra.ve.it/portals/1669/SiscomArchivio/8/DCC_44_22_approvazione_PTI_23_25_allegati.pdf
+        declared_format: PDF
+      - url: https://www.comune.stra.ve.it/portals/1669/SiscomArchivio/8/Programma-Biennale-Acquisti2023-2024_Delibera_e_allegato_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Pubblicato il 19/11/2024(11,91 KB)'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

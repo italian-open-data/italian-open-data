@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castelguglielmo"
+landing_page: https://www.comune.castelguglielmo.ro.it/Menu?IDDettaglio=214585
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/allegato_151120211457_servizi.pdf
+        declared_format: PDF
+      - url: https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/allegato_171120211545_lavori.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/GC-2021-00076.pdf
+        declared_format: PDF
+      - url: https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/allegato_021120201726_lavori.pdf
+        declared_format: PDF
+      - url: https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/allegato_021120201731_acquisiti.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/gc-2020-00064.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

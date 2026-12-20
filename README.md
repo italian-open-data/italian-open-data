@@ -26,20 +26,23 @@ and file fingerprints.
 
 | | |
 |---|---:|
-| Municipalities indexed | **6621** |
-| Datasets researched | **64618** of 198630 (32.5 %) |
-| Published · Missing · Not applicable · Closed to robots | 9882 · 2139 · 2 · 52595 |
-| Links checked | 41404, working **67.9 %** |
-| Machine-readable files | **1.6 %** of working links (CSV, JSON, XML, GTFS…) |
-| Closed to robots | **2979** of 6621: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
+| Municipalities indexed | **7629** |
+| Datasets researched | **73901** of 228870 (32.3 %) |
+| Published · Missing · Not applicable · Closed to robots | 10931 · 2234 · 2 · 60734 |
+| Links checked | 46211, working **70.5 %** |
+| Machine-readable files | **1.9 %** of working links (CSV, JSON, XML, GTFS…) |
+| Closed to robots | **3463** of 7629: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
 
 | Municipality | Publication index | Coverage index | Census |
 |---|---:|---:|---:|
 | ALTAVALLE | – | – | 0 % |
 | Abano Terme | – | – | 0 % |
+| Abbadia Lariana | – | – | 0 % |
+| Abbadia San Salvatore | – | – | 0 % |
 | Abbasanta | – | – | 0 % |
 | Abbateggio 🔒 | 0 | 0 | 40 % |
 | Abbiategrasso 🔒 | 0 | 0 | 40 % |
+| Abetone Cutigliano 🔒 | 0 | 0 | 40 % |
 | Abriola 🔒 | 0 | 0 | 40 % |
 | Acate | 58.1 | 88.9 | 30 % |
 | Accadia | 2.9 | 9.1 | 36.7 % |
@@ -58,12 +61,16 @@ and file fingerprints.
 | Acquafondata 🔒 | 0 | 0 | 40 % |
 | Acquaformosa | 0 | 0 | 36.7 % |
 | Acquafredda | – | – | 0 % |
+| Acqualagna 🔒 | 0 | 0 | 40 % |
 | Acquanegra Cremonese | 46.7 | 75 | 26.7 % |
 | Acquanegra sul Chiese | – | – | 0 % |
 | Acquapendente | 66.7 | 100 | 40 % |
 | Acquappesa | 21.1 | 45.5 | 36.7 % |
 | Acquaro 🔒 | 0 | 0 | 40 % |
+| Acquasanta Terme 🔒 | 0 | 0 | 70 % |
+| Acquasparta 🔒 | 0 | 0 | 70 % |
 | Acquaviva Collecroce | 49.9 | 91.7 | 40 % |
+| Acquaviva Picena 🔒 | 0 | 0 | 70 % |
 | Acquaviva Platani | – | – | 0 % |
 | Acquaviva d'Isernia 🔒 | 0 | 0 | 40 % |
 | Acquaviva delle Fonti 🔒 | 0 | 0 | 70 % |
@@ -85,6 +92,7 @@ and file fingerprints.
 | Agerola 🔒 | 0 | 0 | 70 % |
 | Aggius 🔒 | 0 | 0 | 70 % |
 | Agira | 59.7 | 91.7 | 40 % |
+| Agliana 🔒 | 0 | 0 | 40 % |
 | Agliano Terme | – | – | 0 % |
 | Aglie' | – | – | 0 % |
 | Aglientu | – | – | 0 % |
@@ -99,6 +107,7 @@ and file fingerprints.
 | Agrate Conturbia | – | – | 0 % |
 | Agrigento 🔒 | 0 | 0 | 40 % |
 | Agropoli | – | – | 0 % |
+| Agugliano 🔒 | 0 | 0 | 40 % |
 | Agugliaro 🔒 | 0 | 0 | 70 % |
 | Aidomaggiore | – | – | 0 % |
 | Aidone | – | – | 0 % |
@@ -108,9 +117,11 @@ and file fingerprints.
 | Aiello del Sabato 🔒 | 0 | 0 | 70 % |
 | Aieta 🔒 | 0 | 0 | 40 % |
 | Ailano | – | – | 0 % |
+| Ailoche | – | – | 0 % |
 | Airasca | – | – | 0 % |
 | Airola | – | – | 0 % |
 | Airole | – | – | 0 % |
+| Airuno 🔒 | 0 | 0 | 70 % |
 | Aisone | 8.3 | 9.1 | 36.7 % |
 | Ala | – | – | 0 % |
 | Ala Dei Sardi 🔒 | 0 | 0 | 40 % |
@@ -131,6 +142,7 @@ and file fingerprints.
 | Albano di Lucania 🔒 | 0 | 0 | 40 % |
 | Albaredo D'Adige 🔒 | 0 | 0 | 70 % |
 | Albaredo per San Marco | – | – | 0 % |
+| Albareto | – | – | 0 % |
 | Albaretto della Torre | 8 | 8.3 | 40 % |
 | Albavilla 🔒 | 0 | 0 | 70 % |
 | Albenga | – | – | 0 % |
@@ -144,6 +156,7 @@ and file fingerprints.
 | Albiano d'Ivrea | – | – | 0 % |
 | Albidona | – | – | 0 % |
 | Albignasego | – | – | 0 % |
+| Albinea 🔒 | 0 | 0 | 40 % |
 | Albino 🔒 | 0 | 0 | 40 % |
 | Albiolo | – | – | 0 % |
 | Albisola Superiore | – | – | 0 % |
@@ -167,6 +180,7 @@ and file fingerprints.
 | Alfedena 🔒 | 0 | 0 | 40 % |
 | Alfianello 🔒 | 64.5 | 91.7 | 40 % |
 | Alfiano Natta 🔒 | 0 | 0 | 70 % |
+| Alfonsine | – | – | 0 % |
 | Alghero | 61.8 | 100 | 40 % |
 | Algua 🔒 | 0 | 0 | 70 % |
 | Ali' | – | – | 0 % |
@@ -181,6 +195,7 @@ and file fingerprints.
 | Allai | – | – | 0 % |
 | Alleghe | – | – | 0 % |
 | Allein 🔒 | 0 | 0 | 70 % |
+| Allerona 🔒 | 0 | 0 | 70 % |
 | Alliste | – | – | 0 % |
 | Allumiere | 52.6 | 100 | 26.7 % |
 | Alluvioni Piovera | – | – | 0 % |
@@ -192,7 +207,7 @@ and file fingerprints.
 | Alpago 🔒 | 0 | 0 | 70 % |
 | Alpette | – | – | 0 % |
 | Alpignano 🔒 | 0 | 0 | 40 % |
-| Alseno | – | – | 0 % |
+| Alseno | 69.9 | 100 | 40 % |
 | Alserio 🔒 | 0 | 0 | 70 % |
 | Alta Val Tidone 🔒 | 0 | 0 | 40 % |
 | Alta Valle Intelvi | – | – | 0 % |
@@ -208,10 +223,13 @@ and file fingerprints.
 | Altissimo 🔒 | 0 | 0 | 40 % |
 | Altivole | – | – | 0 % |
 | Alto | – | – | 0 % |
+| Alto Reno Terme | – | – | 0 % |
 | Alto Sermenza | – | – | 0 % |
 | Altofonte | – | – | 0 % |
 | Altomonte | 0 | 0 | 30 % |
+| Altopascio | 66.5 | 100 | 40 % |
 | Altopiano della Vigolana | – | – | 0 % |
+| Alviano 🔒 | 0 | 0 | 70 % |
 | Alvignano | – | – | 0 % |
 | Alvito 🔒 | 0 | 0 | 70 % |
 | Alzano Lombardo 🔒 | 0 | 0 | 40 % |
@@ -227,6 +245,7 @@ and file fingerprints.
 | Ambivere | – | – | 0 % |
 | Amblar Don | – | – | 0 % |
 | Ameglia 🔒 | 0 | 0 | 70 % |
+| Amelia | – | – | 0 % |
 | Amendolara | – | – | 0 % |
 | Ameno | – | – | 0 % |
 | Amorosi | – | – | 0 % |
@@ -234,19 +253,23 @@ and file fingerprints.
 | Anacapri | 67.7 | 100 | 36.7 % |
 | Anagni 🔒 | 0 | 0 | 40 % |
 | Ancarano 🔒 | 0 | 0 | 70 % |
+| Ancona | – | – | 0 % |
 | Andali | – | – | 0 % |
 | Andalo | – | – | 0 % |
 | Andalo Valtellino 🔒 | 0 | 0 | 70 % |
 | Andezeno | – | – | 0 % |
 | Andora | – | – | 0 % |
+| Andorno Micca | – | – | 0 % |
 | Andrano 🔒 | 0 | 0 | 70 % |
 | Andrate | 4.8 | 8.3 | 40 % |
+| Andreis 🔒 | 0 | 0 | 70 % |
 | Andretta | 39.5 | 70 | 33.3 % |
 | Andria | 68.1 | 100 | 33.3 % |
 | Andriano | – | – | 0 % |
 | Anela | – | – | 0 % |
 | Anfo 🔒 | 0 | 0 | 70 % |
 | Angera | – | – | 0 % |
+| Anghiari | – | – | 0 % |
 | Angiari 🔒 | 0 | 0 | 40 % |
 | Angolo Terme | – | – | 0 % |
 | Angri | – | – | 0 % |
@@ -255,6 +278,7 @@ and file fingerprints.
 | Anguillara Veneta 🔒 | 0 | 0 | 70 % |
 | Annicco | – | – | 0 % |
 | Annone Veneto | – | – | 0 % |
+| Annone di Brianza | – | – | 0 % |
 | Anoia 🔒 | 0 | 0 | 40 % |
 | Antegnate | 59.9 | 90 | 33.3 % |
 | Anterivo | – | – | 0 % |
@@ -269,11 +293,16 @@ and file fingerprints.
 | Anzano di Puglia 🔒 | 0 | 0 | 70 % |
 | Anzi | – | – | 0 % |
 | Anzio 🔒 | 0 | 0 | 40 % |
+| Anzola dell'Emilia | – | – | 0 % |
 | Aosta 🔒 | 0 | 0 | 40 % |
+| Apecchio 🔒 | 0 | 0 | 40 % |
 | Apice 🔒 | 0 | 0 | 70 % |
+| Apiro | – | – | 0 % |
 | Apollosa 🔒 | 0 | 0 | 40 % |
 | Appiano Gentile 🔒 | 0 | 0 | 40 % |
 | Appiano Sulla Strada del Vino | – | – | 0 % |
+| Appignano | – | – | 0 % |
+| Appignano del Tronto 🔒 | 0 | 0 | 40 % |
 | Aprica 🔒 | 0 | 0 | 40 % |
 | Apricale 🔒 | 0 | 0 | 70 % |
 | Apricena 🔒 | 0 | 0 | 70 % |
@@ -287,13 +316,16 @@ and file fingerprints.
 | Aradeo 🔒 | 0 | 0 | 70 % |
 | Aragona | – | – | 0 % |
 | Aramengo | – | – | 0 % |
+| Arba 🔒 | 0 | 0 | 70 % |
 | Arborea 🔒 | 0 | 0 | 40 % |
 | Arborio | 0 | 0 | 30 % |
 | Arbus | 44.2 | 70 | 33.3 % |
 | Arcade | – | – | 0 % |
 | Arce | – | – | 0 % |
 | Arcene 🔒 | 48.3 | 66.7 | 40 % |
+| Arcevia 🔒 | 0 | 0 | 70 % |
 | Archi 🔒 | 0 | 0 | 70 % |
+| Arcidosso | – | – | 0 % |
 | Arcinazzo Romano 🔒 | 0 | 0 | 70 % |
 | Arcisate 🔒 | 0 | 0 | 40 % |
 | Arco | – | – | 0 % |
@@ -311,7 +343,10 @@ and file fingerprints.
 | Arena Po | – | – | 0 % |
 | Arenzano 🔒 | 0 | 0 | 70 % |
 | Arese 🔒 | 0 | 0 | 40 % |
+| Arezzo | – | – | 0 % |
 | Argegno 🔒 | 0 | 0 | 70 % |
+| Argelato | – | – | 0 % |
+| Argenta | 46.4 | 66.7 | 40 % |
 | Argentera | 0 | 0 | 36.7 % |
 | Arguello | 5 | 9.1 | 36.7 % |
 | Argusto 🔒 | 0 | 0 | 40 % |
@@ -341,7 +376,9 @@ and file fingerprints.
 | Arqua Petrarca 🔒 | 0 | 0 | 70 % |
 | Arqua' Polesine | – | – | 0 % |
 | Arquata Scrivia 🔒 | 0 | 0 | 70 % |
+| Arquata del Tronto 🔒 | 0 | 0 | 40 % |
 | Arre | – | – | 0 % |
+| Arrone | – | – | 0 % |
 | Arsago Seprio 🔒 | 0 | 0 | 40 % |
 | Arsie' 🔒 | 0 | 0 | 70 % |
 | Arsiero 🔒 | 0 | 0 | 70 % |
@@ -359,15 +396,18 @@ and file fingerprints.
 | Arzergrande 🔒 | 0 | 0 | 40 % |
 | Arzignano | 65 | 100 | 30 % |
 | Ascea 🔒 | 0 | 0 | 70 % |
+| Asciano 🔒 | 0 | 0 | 40 % |
+| Ascoli Piceno | – | – | 0 % |
 | Ascoli Satriano 🔒 | 0 | 0 | 70 % |
 | Ascrea | 29.3 | 42.9 | 23.3 % |
 | Asiago 🔒 | 0 | 0 | 70 % |
 | Asigliano Veneto 🔒 | 0 | 0 | 40 % |
 | Asigliano Vercellese | – | – | 0 % |
 | Asola | – | – | 0 % |
-| Asolo | – | – | 0 % |
+| Asolo | 63.6 | 100 | 36.7 % |
 | Assago 🔒 | 0 | 0 | 40 % |
 | Assemini | – | – | 0 % |
+| Assisi 🔒 | 0 | 0 | 70 % |
 | Asso 🔒 | 0 | 0 | 70 % |
 | Assolo | 0 | 0 | 30 % |
 | Assoro | – | – | 0 % |
@@ -381,10 +421,12 @@ and file fingerprints.
 | Atrani | – | – | 0 % |
 | Atri 🔒 | 0 | 0 | 40 % |
 | Atripalda 🔒 | 0 | 0 | 40 % |
+| Attigliano 🔒 | 0 | 0 | 70 % |
 | Attimis 🔒 | 0 | 0 | 70 % |
 | Atzara | 35.1 | 62.5 | 26.7 % |
 | Augusta | – | – | 0 % |
 | Auletta | – | – | 0 % |
+| Aulla | – | – | 0 % |
 | Aurigo 🔒 | 0 | 0 | 70 % |
 | Auronzo di Cadore | – | – | 0 % |
 | Ausonia 🔒 | 0 | 0 | 70 % |
@@ -397,9 +439,11 @@ and file fingerprints.
 | Aversa 🔒 | 0 | 0 | 40 % |
 | Avetrana 🔒 | 0 | 0 | 40 % |
 | Avezzano | – | – | 0 % |
+| Aviano 🔒 | 0 | 0 | 70 % |
 | Aviatico | – | – | 0 % |
 | Avigliana | 70.5 | 100 | 40 % |
 | Avigliano | 6.3 | 11.1 | 30 % |
+| Avigliano Umbro 🔒 | 0 | 0 | 70 % |
 | Avio | – | – | 0 % |
 | Avise 🔒 | 0 | 0 | 40 % |
 | Avola 🔒 | 0 | 0 | 70 % |
@@ -409,6 +453,7 @@ and file fingerprints.
 | Azeglio | – | – | 0 % |
 | Azzanello | – | – | 0 % |
 | Azzano D'Asti | – | – | 0 % |
+| Azzano Decimo 🔒 | 0 | 0 | 70 % |
 | Azzano Mella 🔒 | 0 | 0 | 70 % |
 | Azzano San Paolo 🔒 | 60.5 | 83.3 | 40 % |
 | Azzate | – | – | 0 % |
@@ -423,28 +468,37 @@ and file fingerprints.
 | Badia Calavena | – | – | 0 % |
 | Badia Pavese | – | – | 0 % |
 | Badia Polesine 🔒 | 0 | 0 | 70 % |
+| Badia Tedalda 🔒 | 0 | 0 | 70 % |
 | Badolato | 63.9 | 100 | 30 % |
 | Bagaladi 🔒 | 0 | 0 | 70 % |
 | Bagheria | 58 | 100 | 40 % |
+| Bagnacavallo | – | – | 0 % |
 | Bagnara Calabra | 47.4 | 77.8 | 30 % |
+| Bagnara di Romagna | – | – | 0 % |
 | Bagnaria | – | – | 0 % |
 | Bagnaria Arsa 🔒 | 0 | 0 | 70 % |
 | Bagnasco | 0 | 0 | 30 % |
 | Bagnatica | – | – | 0 % |
+| Bagni di Lucca | 69.4 | 100 | 36.7 % |
+| Bagno a Ripoli | – | – | 0 % |
+| Bagno di Romagna 🔒 | 0 | 0 | 70 % |
 | Bagnoli Irpino | – | – | 0 % |
 | Bagnoli del Trigno 🔒 | 0 | 0 | 70 % |
 | Bagnoli di Sopra 🔒 | 0 | 0 | 70 % |
 | Bagnolo Cremasco | – | – | 0 % |
+| Bagnolo In Piano | – | – | 0 % |
 | Bagnolo Mella 🔒 | 0 | 0 | 70 % |
 | Bagnolo Piemonte | – | – | 0 % |
 | Bagnolo San Vito | 63.3 | 100 | 36.7 % |
 | Bagnolo del Salento | – | – | 0 % |
 | Bagnolo di Po | – | – | 0 % |
+| Bagnone 🔒 | 0 | 0 | 40 % |
 | Bagnoregio | – | – | 0 % |
 | Bagolino 🔒 | 0 | 0 | 70 % |
 | Baia E Latina 🔒 | 0 | 0 | 70 % |
 | Baiano 🔒 | 0 | 0 | 70 % |
 | Bairo | – | – | 0 % |
+| Baiso | 71.8 | 100 | 40 % |
 | Bajardo | 8.7 | 9.1 | 36.7 % |
 | Balangero | 5 | 9.1 | 36.7 % |
 | Baldichieri d'Asti 🔒 | 0 | 0 | 40 % |
@@ -453,6 +507,7 @@ and file fingerprints.
 | Baldissero Torinese | – | – | 0 % |
 | Balestrate 🔒 | 0 | 0 | 70 % |
 | Balestrino | 5.7 | 10 | 33.3 % |
+| Ballabio 🔒 | 0 | 0 | 70 % |
 | Ballao 🔒 | 0 | 0 | 40 % |
 | Balme | 0 | 0 | 36.7 % |
 | Balmuccia | – | – | 0 % |
@@ -472,16 +527,21 @@ and file fingerprints.
 | Barasso | 52.6 | 83.3 | 40 % |
 | Baratili San Pietro | 31.9 | 50 | 26.7 % |
 | Barbania | – | – | 0 % |
+| Barbara 🔒 | 0 | 0 | 70 % |
 | Barbarano Mossano 🔒 | 0 | 0 | 40 % |
 | Barbarano Romano 🔒 | 0 | 0 | 70 % |
 | Barbaresco | – | – | 0 % |
 | Barbariga | 70 | 100 | 36.7 % |
 | Barbata 🔒 | 0 | 0 | 70 % |
+| Barberino Tavarnelle | – | – | 0 % |
+| Barberino di Mugello | – | – | 0 % |
 | Barbianello | – | – | 0 % |
 | Barbiano | – | – | 0 % |
 | Barbona 🔒 | 0 | 0 | 70 % |
 | Barcellona Pozzo di Gotto 🔒 | 0 | 0 | 40 % |
+| Barcis 🔒 | 0 | 0 | 70 % |
 | Bard 🔒 | 0 | 0 | 40 % |
+| Bardi 🔒 | 0 | 0 | 70 % |
 | Bardineto 🔒 | 0 | 0 | 70 % |
 | Bardolino | 68.5 | 100 | 36.7 % |
 | Bardonecchia | – | – | 0 % |
@@ -489,11 +549,13 @@ and file fingerprints.
 | Barengo | – | – | 0 % |
 | Baressa | 0 | 0 | 40 % |
 | Barete 🔒 | 0 | 0 | 40 % |
+| Barga 🔒 | 0 | 0 | 70 % |
 | Bargagli 🔒 | 0 | 0 | 70 % |
 | Barge | 68.2 | 100 | 36.7 % |
 | Barghe 🔒 | 0 | 0 | 70 % |
 | Bari 🔒 | 0 | 0 | 70 % |
 | Bariano | – | – | 0 % |
+| Baricella | – | – | 0 % |
 | Barile | – | – | 0 % |
 | Barisardo 🔒 | 0 | 0 | 40 % |
 | Barisciano 🔒 | 0 | 0 | 40 % |
@@ -506,9 +568,13 @@ and file fingerprints.
 | Barrali 🔒 | 0 | 0 | 70 % |
 | Barrea | – | – | 0 % |
 | Barumini 🔒 | 0 | 0 | 70 % |
+| Barzago 🔒 | 0 | 0 | 70 % |
 | Barzana 🔒 | 0 | 0 | 70 % |
+| Barzano' | – | – | 0 % |
+| Barzio 🔒 | 0 | 0 | 70 % |
 | Basaluzzo | – | – | 0 % |
 | Bascape' 🔒 | 0 | 0 | 40 % |
+| Baschi 🔒 | 0 | 0 | 70 % |
 | Basciano | – | – | 0 % |
 | Baselga di Pine' | – | – | 0 % |
 | Baselice 🔒 | 0 | 0 | 40 % |
@@ -523,7 +589,9 @@ and file fingerprints.
 | Bassiano 🔒 | 0 | 0 | 70 % |
 | Bassignana | 0 | 0 | 36.7 % |
 | Bastia Mondovi | 0 | 0 | 30 % |
+| Bastia Umbra 🔒 | 0 | 0 | 70 % |
 | Bastida Pancarana 🔒 | 0 | 0 | 70 % |
+| Bastiglia | – | – | 0 % |
 | Battaglia Terme 🔒 | 0 | 0 | 70 % |
 | Battifollo | – | – | 0 % |
 | Battipaglia 🔒 | 0 | 0 | 40 % |
@@ -534,15 +602,19 @@ and file fingerprints.
 | Bedero Valcuvia | 42.8 | 77.8 | 30 % |
 | Bedizzole 🔒 | 0 | 0 | 70 % |
 | Bedollo | – | – | 0 % |
+| Bedonia | – | – | 0 % |
 | Bedulita | – | – | 0 % |
 | Beinasco | – | – | 0 % |
 | Beinette | 0 | 0 | 33.3 % |
 | Belcastro | 21.8 | 50 | 26.7 % |
 | Belfiore 🔒 | 0 | 0 | 70 % |
 | Belforte Monferrato | 0 | 0 | 36.7 % |
+| Belforte all'Isauro | – | – | 0 % |
+| Belforte del Chienti | – | – | 0 % |
 | Belgioioso 🔒 | 0 | 0 | 70 % |
 | Bella 🔒 | 0 | 0 | 40 % |
 | Bellagio 🔒 | 0 | 0 | 70 % |
+| Bellano 🔒 | 0 | 0 | 70 % |
 | Bellante | – | – | 0 % |
 | Bellegra 🔒 | 0 | 0 | 70 % |
 | Bellino | – | – | 0 % |
@@ -561,6 +633,7 @@ and file fingerprints.
 | Belsito 🔒 | 0 | 0 | 70 % |
 | Belvedere Langhe | 0 | 0 | 26.7 % |
 | Belvedere Marittimo | 50.7 | 90 | 33.3 % |
+| Belvedere Ostrense 🔒 | 0 | 0 | 40 % |
 | Belvedere di Spinello | 26.9 | 50 | 26.7 % |
 | Belveglio 🔒 | 0 | 0 | 70 % |
 | Belvi' | – | – | 0 % |
@@ -571,8 +644,11 @@ and file fingerprints.
 | Benetutti 🔒 | 0 | 0 | 40 % |
 | Benevello | 0 | 0 | 33.3 % |
 | Benevento 🔒 | 0 | 0 | 70 % |
+| Benna | – | – | 0 % |
+| Bentivoglio | – | – | 0 % |
 | Berbenno 🔒 | 0 | 0 | 70 % |
 | Berbenno di Valtellina 🔒 | 0 | 0 | 70 % |
+| Berceto 🔒 | 0 | 0 | 70 % |
 | Berchidda | – | – | 0 % |
 | Beregazzo Con Figliaro | 0 | 0 | 40 % |
 | Bereguardo | – | – | 0 % |
@@ -585,6 +661,7 @@ and file fingerprints.
 | Bernalda 🔒 | 0 | 0 | 40 % |
 | Bernate Ticino | – | – | 0 % |
 | Bernezzo | 0 | 0 | 36.7 % |
+| Bertinoro | – | – | 0 % |
 | Bertiolo 🔒 | 0 | 0 | 70 % |
 | Berzano di San Pietro | – | – | 0 % |
 | Berzano di Tortona 🔒 | 0 | 0 | 70 % |
@@ -599,6 +676,8 @@ and file fingerprints.
 | Besozzo | – | – | 0 % |
 | Bessude | – | – | 0 % |
 | Bettola 🔒 | 0 | 0 | 40 % |
+| Bettona 🔒 | 0 | 0 | 70 % |
+| Bevagna 🔒 | 0 | 0 | 70 % |
 | Beverino | – | – | 0 % |
 | Bevilacqua 🔒 | 0 | 0 | 70 % |
 | Biancavilla | 61.5 | 100 | 40 % |
@@ -609,15 +688,21 @@ and file fingerprints.
 | Bianzano | – | – | 0 % |
 | Bianze' | 4.4 | 8.3 | 40 % |
 | Bianzone 🔒 | 0 | 0 | 40 % |
+| Bibbiano | – | – | 0 % |
+| Bibbiena 🔒 | 0 | 0 | 70 % |
+| Bibbona | – | – | 0 % |
 | Bibiana | 0 | 0 | 36.7 % |
 | Biccari | 57.5 | 91.7 | 40 % |
 | Bicinicco 🔒 | 0 | 0 | 70 % |
 | Bidoni' 🔒 | 0 | 0 | 40 % |
+| Biella | – | – | 0 % |
 | Bienno | – | – | 0 % |
 | Bieno | – | – | 0 % |
+| Bientina 🔒 | 0 | 0 | 40 % |
 | Binago | – | – | 0 % |
 | Binasco 🔒 | 0 | 0 | 40 % |
 | Binetto | – | – | 0 % |
+| Bioglio | – | – | 0 % |
 | Bionaz 🔒 | 0 | 0 | 40 % |
 | Bione 🔒 | 0 | 0 | 70 % |
 | Birori | – | – | 0 % |
@@ -659,8 +744,10 @@ and file fingerprints.
 | Bolgare | 61.1 | 91.7 | 40 % |
 | Bollate | – | – | 0 % |
 | Bollengo | – | – | 0 % |
+| Bologna | – | – | 0 % |
 | Bolognano 🔒 | 0 | 0 | 70 % |
 | Bolognetta 🔒 | 0 | 0 | 70 % |
+| Bolognola | – | – | 0 % |
 | Bolotana | 65.3 | 100 | 33.3 % |
 | Bolsena | – | – | 0 % |
 | Boltiere 🔒 | 0 | 0 | 70 % |
@@ -671,11 +758,13 @@ and file fingerprints.
 | Bomba | – | – | 0 % |
 | Bompensiere 🔒 | 0 | 0 | 70 % |
 | Bompietro | 60.6 | 90.9 | 36.7 % |
+| Bomporto | – | – | 0 % |
 | Bonarcado | – | – | 0 % |
 | Bonassola 🔒 | 0 | 0 | 70 % |
 | Bonate Sopra 🔒 | 0 | 0 | 70 % |
 | Bonate Sotto 🔒 | 0 | 0 | 70 % |
 | Bonavigo | – | – | 0 % |
+| Bondeno 🔒 | 0 | 0 | 70 % |
 | Bondone | – | – | 0 % |
 | Bonea | – | – | 0 % |
 | Bonefro 🔒 | 0 | 0 | 70 % |
@@ -691,6 +780,8 @@ and file fingerprints.
 | Bordano | – | – | 0 % |
 | Bordighera | – | – | 0 % |
 | Bordolano 🔒 | 0 | 0 | 40 % |
+| Bore | – | – | 0 % |
+| Boretto 🔒 | 0 | 0 | 40 % |
 | Borgarello 🔒 | 0 | 0 | 70 % |
 | Borgaro Torinese | – | – | 0 % |
 | Borgata Monguelfo-Tesido | – | – | 0 % |
@@ -699,6 +790,7 @@ and file fingerprints.
 | Borghetto d'Arroscia | – | – | 0 % |
 | Borghetto di Borbera | – | – | 0 % |
 | Borghetto di Vara | 57.8 | 100 | 33.3 % |
+| Borghi | – | – | 0 % |
 | Borgia 🔒 | 0 | 0 | 70 % |
 | Borgiallo | – | – | 0 % |
 | Borgio Verezzi 🔒 | 0 | 0 | 70 % |
@@ -706,18 +798,23 @@ and file fingerprints.
 | Borgo D'Ale | 0 | 0 | 30 % |
 | Borgo Lares | – | – | 0 % |
 | Borgo Mantovano | 60 | 91.7 | 40 % |
+| Borgo Pace | – | – | 0 % |
 | Borgo Priolo | – | – | 0 % |
 | Borgo San Dalmazzo | – | – | 0 % |
 | Borgo San Giacomo 🔒 | 0 | 0 | 70 % |
+| Borgo San Lorenzo | – | – | 0 % |
 | Borgo San Martino | – | – | 0 % |
 | Borgo San Siro | 7.6 | 8.3 | 40 % |
 | Borgo Ticino 🔒 | 0 | 0 | 70 % |
-| Borgo Valbelluna | – | – | 0 % |
+| Borgo Tossignano | – | – | 0 % |
+| Borgo Val di Taro | – | – | 0 % |
+| Borgo Valbelluna | 69.6 | 100 | 40 % |
 | Borgo Valsugana | – | – | 0 % |
 | Borgo Velino 🔒 | 0 | 0 | 70 % |
 | Borgo Veneto 🔒 | 0 | 0 | 70 % |
 | Borgo Vercelli | 0 | 0 | 30 % |
 | Borgo Virgilio | – | – | 0 % |
+| Borgo a Mozzano 🔒 | 0 | 0 | 70 % |
 | Borgo di Terzo 🔒 | 0 | 0 | 40 % |
 | Borgocarbonara 🔒 | 0 | 0 | 70 % |
 | Borgofranco D'Ivrea | – | – | 0 % |
@@ -727,7 +824,7 @@ and file fingerprints.
 | Borgomaro 🔒 | 0 | 0 | 40 % |
 | Borgomasino | – | – | 0 % |
 | Borgone Susa | – | – | 0 % |
-| Borgonovo Val Tidone | – | – | 0 % |
+| Borgonovo Val Tidone | 61.3 | 90.9 | 36.7 % |
 | Borgoratto Alessandrino | 8.1 | 10 | 33.3 % |
 | Borgoratto Mormorolo | – | – | 0 % |
 | Borgoricco 🔒 | 0 | 0 | 70 % |
@@ -741,6 +838,7 @@ and file fingerprints.
 | Boroneddu | – | – | 0 % |
 | Borore | 57.5 | 100 | 36.7 % |
 | Borrello | – | – | 0 % |
+| Borriana | – | – | 0 % |
 | Borso del Grappa 🔒 | 0 | 0 | 70 % |
 | Bortigali | – | – | 0 % |
 | Bortigiadas | – | – | 0 % |
@@ -756,6 +854,7 @@ and file fingerprints.
 | Boscotrecase | – | – | 0 % |
 | Bosia | – | – | 0 % |
 | Bosio | 0 | 0 | 33.3 % |
+| Bosisio Parini 🔒 | 0 | 0 | 70 % |
 | Bosnasco | – | – | 0 % |
 | Bossico | – | – | 0 % |
 | Bossolasco | – | – | 0 % |
@@ -788,7 +887,7 @@ and file fingerprints.
 | Branzi 🔒 | 0 | 0 | 70 % |
 | Braone | – | – | 0 % |
 | Brebbia | – | – | 0 % |
-| Breda di Piave | – | – | 0 % |
+| Breda di Piave | 60.9 | 88.9 | 30 % |
 | Breganze 🔒 | 0 | 0 | 40 % |
 | Bregnano 🔒 | 0 | 0 | 70 % |
 | Brembate 🔒 | 60.6 | 91.7 | 40 % |
@@ -802,6 +901,7 @@ and file fingerprints.
 | Brentino Belluno | 67.5 | 100 | 33.3 % |
 | Brentonico | – | – | 0 % |
 | Brenzone sul Garda | 66.2 | 100 | 40 % |
+| Brescello | 68.8 | 100 | 33.3 % |
 | Brescia 🔒 | 0 | 0 | 40 % |
 | Bresimo | – | – | 0 % |
 | Bressana Bottarone | – | – | 0 % |
@@ -823,9 +923,11 @@ and file fingerprints.
 | Brinzio 🔒 | 0 | 0 | 70 % |
 | Briona | – | – | 0 % |
 | Brione | – | – | 0 % |
+| Brisighella | – | – | 0 % |
 | Brissago Valtravaglia | 37 | 66.7 | 30 % |
 | Brissogne 🔒 | 0 | 0 | 70 % |
 | Brittoli 🔒 | 0 | 0 | 40 % |
+| Brivio 🔒 | 0 | 0 | 70 % |
 | Broccostella | 44 | 66.7 | 30 % |
 | Brogliano 🔒 | 0 | 0 | 70 % |
 | Brognaturo 🔒 | 0 | 0 | 70 % |
@@ -839,6 +941,7 @@ and file fingerprints.
 | Brozolo | – | – | 0 % |
 | Brugine 🔒 | 0 | 0 | 70 % |
 | Brugnato | – | – | 0 % |
+| Brugnera 🔒 | 0 | 0 | 70 % |
 | Bruino | – | – | 0 % |
 | Brumano 🔒 | 0 | 0 | 70 % |
 | Brunate 🔒 | 0 | 0 | 40 % |
@@ -849,6 +952,7 @@ and file fingerprints.
 | Brusasco | 0 | 0 | 33.3 % |
 | Brusciano | 65.7 | 100 | 36.7 % |
 | Brusimpiano | – | – | 0 % |
+| Brusnengo | – | – | 0 % |
 | Brusson 🔒 | 0 | 0 | 40 % |
 | Bruzolo | 8 | 8.3 | 40 % |
 | Bruzzano Zeffirio | – | – | 0 % |
@@ -859,18 +963,24 @@ and file fingerprints.
 | Bucciano | – | – | 0 % |
 | Buccinasco 🔒 | 0 | 0 | 40 % |
 | Buccino | – | – | 0 % |
+| Bucine 🔒 | 0 | 0 | 70 % |
 | Budduso' | – | – | 0 % |
+| Budoia 🔒 | 0 | 0 | 70 % |
 | Budoni 🔒 | 0 | 0 | 40 % |
+| Budrio | – | – | 0 % |
 | Buggerru 🔒 | 0 | 0 | 40 % |
+| Buggiano | – | – | 0 % |
 | Buglio in Monte 🔒 | 0 | 0 | 70 % |
 | Bugnara | – | – | 0 % |
 | Buguggiate 🔒 | 0 | 0 | 70 % |
 | Buja 🔒 | 0 | 0 | 70 % |
+| Bulciago 🔒 | 0 | 0 | 70 % |
 | Bulgarograsso 🔒 | 0 | 0 | 70 % |
 | Bultei | – | – | 0 % |
 | Bulzi 🔒 | 0 | 0 | 70 % |
 | Buonabitacolo 🔒 | 0 | 0 | 70 % |
 | Buonalbergo 🔒 | 0 | 0 | 70 % |
+| Buonconvento 🔒 | 0 | 0 | 40 % |
 | Buonvicino | 61.9 | 100 | 40 % |
 | Burcei | 57.9 | 91.7 | 40 % |
 | Burgio | 43 | 66.7 | 40 % |
@@ -886,6 +996,7 @@ and file fingerprints.
 | Buscemi 🔒 | 0 | 0 | 40 % |
 | Buseto Palizzolo | 63.9 | 100 | 40 % |
 | Bussero | 65.1 | 100 | 40 % |
+| Busseto | 68.6 | 100 | 36.7 % |
 | Bussi sul Tirino 🔒 | 0 | 0 | 40 % |
 | Busso | – | – | 0 % |
 | Bussolengo | – | – | 0 % |
@@ -893,6 +1004,7 @@ and file fingerprints.
 | Busto Arsizio 🔒 | 0 | 0 | 40 % |
 | Busto Garolfo | – | – | 0 % |
 | Butera 🔒 | 0 | 0 | 70 % |
+| Buti | – | – | 0 % |
 | Buttapietra 🔒 | 0 | 0 | 70 % |
 | Buttigliera Alta | – | – | 0 % |
 | Buttigliera D'Asti | – | – | 0 % |
@@ -907,7 +1019,8 @@ and file fingerprints.
 | Caccamo 🔒 | 0 | 0 | 40 % |
 | Caccuri | 42.5 | 66.7 | 40 % |
 | Cadegliano Viconago | – | – | 0 % |
-| Cadeo | – | – | 0 % |
+| Cadelbosco di Sopra | – | – | 0 % |
+| Cadeo | 57.9 | 100 | 36.7 % |
 | Caderzone Terme 🔒 | 0 | 0 | 40 % |
 | Cadoneghe 🔒 | 0 | 0 | 40 % |
 | Cadorago 🔒 | 0 | 0 | 70 % |
@@ -915,6 +1028,7 @@ and file fingerprints.
 | Caerano di San Marco 🔒 | 0 | 0 | 40 % |
 | Cafasse | – | – | 0 % |
 | Caggiano | – | – | 0 % |
+| Cagli 🔒 | 0 | 0 | 40 % |
 | Cagliari | – | – | 0 % |
 | Caglio | – | – | 0 % |
 | Cagnano Amiterno 🔒 | 0 | 0 | 40 % |
@@ -941,22 +1055,31 @@ and file fingerprints.
 | Calatafimi Segesta 🔒 | 0 | 0 | 70 % |
 | Calcata 🔒 | 0 | 0 | 40 % |
 | Calceranica al Lago | – | – | 0 % |
+| Calci | – | – | 0 % |
 | Calciano | – | – | 0 % |
+| Calcinaia | – | – | 0 % |
 | Calcinate 🔒 | 0 | 0 | 70 % |
 | Calcinato 🔒 | 69.2 | 100 | 40 % |
 | Calcio 🔒 | 0 | 0 | 40 % |
+| Calco | – | – | 0 % |
 | Caldaro sulla Strada del Vino | – | – | 0 % |
+| Caldarola | – | – | 0 % |
+| Calderara di Reno | – | – | 0 % |
 | Caldes | – | – | 0 % |
 | Caldiero 🔒 | 0 | 0 | 70 % |
 | Caldogno 🔒 | 0 | 0 | 70 % |
 | Caldonazzo | – | – | 0 % |
 | Calendasco | – | – | 0 % |
+| Calenzano | – | – | 0 % |
+| Calestano | – | – | 0 % |
 | Calice Ligure | 0 | 0 | 36.7 % |
 | Calice al Cornoviglio 🔒 | 0 | 0 | 70 % |
 | Calimera 🔒 | 0 | 0 | 70 % |
 | Calitri | – | – | 0 % |
 | Calizzano 🔒 | 0 | 0 | 70 % |
+| Callabiana | – | – | 0 % |
 | Calliano | – | – | 0 % |
+| Calolziocorte | – | – | 0 % |
 | Calopezzati | 29 | 66.7 | 30 % |
 | Calosso | – | – | 0 % |
 | Caloveto | 29.8 | 63.6 | 36.7 % |
@@ -978,19 +1101,26 @@ and file fingerprints.
 | Calvera 🔒 | 0 | 0 | 40 % |
 | Calvi 🔒 | 0 | 0 | 70 % |
 | Calvi Risorta | – | – | 0 % |
+| Calvi dell'Umbria 🔒 | 0 | 0 | 70 % |
 | Calvignano | – | – | 0 % |
 | Calvignasco | – | – | 0 % |
 | Calvisano 🔒 | 64.1 | 83.3 | 40 % |
 | Calvizzano 🔒 | 0 | 0 | 40 % |
 | Camagna Monferrato 🔒 | 0 | 0 | 40 % |
+| Camaiore 🔒 | 0 | 0 | 40 % |
+| Camandona | – | – | 0 % |
 | Camastra 🔒 | 0 | 0 | 70 % |
 | Cambiago 🔒 | 0 | 0 | 40 % |
 | Cambiano | – | – | 0 % |
+| Camburzano 🔒 | 0 | 0 | 70 % |
 | Camerana | 0 | 0 | 33.3 % |
+| Camerano 🔒 | 0 | 0 | 40 % |
 | Camerano Casasco | 7.9 | 9.1 | 36.7 % |
 | Camerata Cornello 🔒 | 0 | 0 | 70 % |
 | Camerata Nuova 🔒 | 0 | 0 | 70 % |
+| Camerata Picena 🔒 | 0 | 0 | 70 % |
 | Cameri | – | – | 0 % |
+| Camerino 🔒 | 0 | 0 | 40 % |
 | Camerota | – | – | 0 % |
 | Camigliano | 30.1 | 42.9 | 23.3 % |
 | Camini 🔒 | 0 | 0 | 70 % |
@@ -1003,11 +1133,18 @@ and file fingerprints.
 | Campagna 🔒 | 0 | 0 | 70 % |
 | Campagna Lupia 🔒 | 0 | 0 | 70 % |
 | Campagnano di Roma 🔒 | 0 | 0 | 70 % |
+| Campagnatico 🔒 | 0 | 0 | 70 % |
 | Campagnola Cremasca | – | – | 0 % |
+| Campagnola Emilia 🔒 | 0 | 0 | 40 % |
 | Campana | 16.5 | 40 | 33.3 % |
+| Campegine | – | – | 0 % |
+| Campello sul Clitunno 🔒 | 0 | 0 | 70 % |
 | Campertogno | – | – | 0 % |
+| Campi Bisenzio | – | – | 0 % |
 | Campi Salentina 🔒 | 0 | 0 | 70 % |
+| Campiglia Cervo | – | – | 0 % |
 | Campiglia Dei Berici | 63.7 | 100 | 36.7 % |
+| Campiglia Marittima 🔒 | 0 | 0 | 40 % |
 | Campiglione Fenile | – | – | 0 % |
 | Campione d'Italia 🔒 | 0 | 0 | 70 % |
 | Campitello di Fassa | – | – | 0 % |
@@ -1018,6 +1155,7 @@ and file fingerprints.
 | Campo Tures | – | – | 0 % |
 | Campo di Giove | – | – | 0 % |
 | Campo di Trens | – | – | 0 % |
+| Campo nell'Elba | – | – | 0 % |
 | Campobasso | – | – | 0 % |
 | Campobello di Licata 🔒 | 0 | 0 | 40 % |
 | Campobello di Mazara 🔒 | 0 | 0 | 40 % |
@@ -1033,6 +1171,7 @@ and file fingerprints.
 | Campofiorito | 62.1 | 100 | 33.3 % |
 | Campoformido 🔒 | 0 | 0 | 70 % |
 | Campofranco 🔒 | 0 | 0 | 70 % |
+| Campogalliano 🔒 | 0 | 0 | 40 % |
 | Campolattaro 🔒 | 0 | 0 | 40 % |
 | Campoli Appennino | – | – | 0 % |
 | Campoli del Monte Taburno | – | – | 0 % |
@@ -1045,21 +1184,26 @@ and file fingerprints.
 | Camponogara 🔒 | 0 | 0 | 70 % |
 | Campora 🔒 | 0 | 0 | 40 % |
 | Camporeale 🔒 | 0 | 0 | 40 % |
+| Camporgiano 🔒 | 0 | 0 | 70 % |
 | Camporosso | – | – | 0 % |
 | Camporotondo Etneo 🔒 | 0 | 0 | 70 % |
+| Camporotondo di Fiastrone | – | – | 0 % |
 | Camposampiero 🔒 | 0 | 0 | 70 % |
 | Camposano 🔒 | 0 | 0 | 70 % |
+| Camposanto | – | – | 0 % |
 | Campotosto | – | – | 0 % |
+| Camugnano | – | – | 0 % |
 | Canal San Bovo | – | – | 0 % |
 | Canale | 0 | 0 | 30 % |
 | Canale D'Agordo | – | – | 0 % |
 | Canale Monterano 🔒 | 0 | 0 | 70 % |
-| Canaro | – | – | 0 % |
+| Canaro | 4.8 | 8.3 | 40 % |
 | Canazei | – | – | 0 % |
 | Cancellara | – | – | 0 % |
 | Cancello Ed Arnone 🔒 | 0 | 0 | 40 % |
 | Canda | – | – | 0 % |
 | Candela | 6.5 | 8.3 | 40 % |
+| Candelo 🔒 | 0 | 0 | 70 % |
 | Candia Canavese | – | – | 0 % |
 | Candia Lomellina | – | – | 0 % |
 | Candiana 🔒 | 0 | 0 | 70 % |
@@ -1069,6 +1213,7 @@ and file fingerprints.
 | Canegrate | – | – | 0 % |
 | Canelli | – | – | 0 % |
 | Canepina | – | – | 0 % |
+| Caneva 🔒 | 0 | 0 | 70 % |
 | Canicatti' | – | – | 0 % |
 | Canicattini Bagni 🔒 | 0 | 0 | 40 % |
 | Canino 🔒 | 0 | 0 | 70 % |
@@ -1076,6 +1221,7 @@ and file fingerprints.
 | Canistro 🔒 | 0 | 0 | 70 % |
 | Canna | 31 | 54.5 | 36.7 % |
 | Cannalonga | – | – | 0 % |
+| Cannara | – | – | 0 % |
 | Canneto Pavese | – | – | 0 % |
 | Canneto sull'Oglio | – | – | 0 % |
 | Cannole 🔒 | 0 | 0 | 70 % |
@@ -1084,6 +1230,7 @@ and file fingerprints.
 | Canosa Sannita 🔒 | 0 | 0 | 40 % |
 | Canosa di Puglia | 70.9 | 100 | 36.7 % |
 | Canosio | 0 | 0 | 36.7 % |
+| Canossa | – | – | 0 % |
 | Cansano 🔒 | 0 | 0 | 40 % |
 | Cantalice | – | – | 0 % |
 | Cantalupa | – | – | 0 % |
@@ -1093,6 +1240,7 @@ and file fingerprints.
 | Cantarana | 0 | 0 | 30 % |
 | Cantello 🔒 | 0 | 0 | 70 % |
 | Canterano 🔒 | 0 | 0 | 70 % |
+| Cantiano 🔒 | 0 | 0 | 40 % |
 | Cantoira | – | – | 0 % |
 | Cantu' 🔒 | 0 | 0 | 70 % |
 | Canzano | – | – | 0 % |
@@ -1101,6 +1249,9 @@ and file fingerprints.
 | Caorso 🔒 | 0 | 0 | 70 % |
 | Capaccio | – | – | 0 % |
 | Capaci 🔒 | 0 | 0 | 40 % |
+| Capalbio 🔒 | 0 | 0 | 40 % |
+| Capannoli | – | – | 0 % |
+| Capannori | 78.2 | 100 | 40 % |
 | Capena 🔒 | 0 | 0 | 70 % |
 | Capergnanica | – | – | 0 % |
 | Capestrano | – | – | 0 % |
@@ -1114,6 +1265,8 @@ and file fingerprints.
 | Capo di Ponte | – | – | 0 % |
 | Capodimonte | – | – | 0 % |
 | Capodrise 🔒 | 0 | 0 | 70 % |
+| Capoliveri 🔒 | 0 | 0 | 40 % |
+| Capolona 🔒 | 0 | 0 | 70 % |
 | Caporciano 🔒 | 0 | 0 | 70 % |
 | Caposele | – | – | 0 % |
 | Capoterra | 58.1 | 90 | 33.3 % |
@@ -1124,12 +1277,15 @@ and file fingerprints.
 | Cappella Maggiore 🔒 | 0 | 0 | 40 % |
 | Cappelle sul Tavo 🔒 | 0 | 0 | 40 % |
 | Capracotta | – | – | 0 % |
+| Capraia Isola 🔒 | 0 | 0 | 70 % |
+| Capraia e Limite | – | – | 0 % |
 | Capralba | 63.5 | 100 | 36.7 % |
 | Capranica | 63.4 | 100 | 33.3 % |
 | Capranica Prenestina 🔒 | 0 | 0 | 70 % |
 | Caprarica di Lecce | – | – | 0 % |
 | Caprarola 🔒 | 0 | 0 | 70 % |
 | Caprauna | 0 | 0 | 36.7 % |
+| Caprese Michelangelo | – | – | 0 % |
 | Capri | – | – | 0 % |
 | Capri Leone | – | – | 0 % |
 | Capriana | – | – | 0 % |
@@ -1140,6 +1296,7 @@ and file fingerprints.
 | Caprie | – | – | 0 % |
 | Capriglia Irpina 🔒 | 0 | 0 | 70 % |
 | Capriglio | 7.3 | 10 | 33.3 % |
+| Caprile | – | – | 0 % |
 | Caprino Bergamasco | – | – | 0 % |
 | Caprino Veronese | – | – | 0 % |
 | Capriolo 🔒 | 0 | 0 | 70 % |
@@ -1154,6 +1311,7 @@ and file fingerprints.
 | Carapelle | 40.1 | 66.7 | 30 % |
 | Carapelle Calvisio | – | – | 0 % |
 | Carasco 🔒 | 0 | 0 | 70 % |
+| Carassai | 45 | 80 | 33.3 % |
 | Carate Urio 🔒 | 0 | 0 | 70 % |
 | Caravaggio 🔒 | 66.4 | 91.7 | 40 % |
 | Caravate 🔒 | 0 | 0 | 40 % |
@@ -1175,7 +1333,9 @@ and file fingerprints.
 | Cardeto | – | – | 0 % |
 | Cardinale | – | – | 0 % |
 | Cardito | – | – | 0 % |
+| Careggine | – | – | 0 % |
 | Carema | – | – | 0 % |
+| Carenno 🔒 | 0 | 0 | 40 % |
 | Carentino | 0 | 0 | 36.7 % |
 | Careri 🔒 | 0 | 0 | 70 % |
 | Caresana | 0 | 0 | 33.3 % |
@@ -1211,18 +1371,22 @@ and file fingerprints.
 | Carosino 🔒 | 0 | 0 | 40 % |
 | Carovigno | 65.6 | 100 | 33.3 % |
 | Carovilli 🔒 | 0 | 0 | 70 % |
-| Carpaneto Piacentino | – | – | 0 % |
+| Carpaneto Piacentino | 72.5 | 100 | 36.7 % |
 | Carpanzano | 7.7 | 22.2 | 30 % |
+| Carpegna | – | – | 0 % |
 | Carpenedolo | – | – | 0 % |
 | Carpeneto | 0 | 0 | 36.7 % |
+| Carpi 🔒 | 0 | 0 | 40 % |
 | Carpiano 🔒 | 0 | 0 | 70 % |
 | Carpignano Salentino | 45.5 | 81.8 | 36.7 % |
 | Carpignano Sesia | – | – | 0 % |
+| Carpineti | – | – | 0 % |
 | Carpineto Romano | 48.7 | 83.3 | 40 % |
 | Carpineto Sinello | 61.1 | 100 | 30 % |
 | Carpineto della Nora 🔒 | 0 | 0 | 70 % |
 | Carpino 🔒 | 0 | 0 | 70 % |
 | Carpinone 🔒 | 0 | 0 | 70 % |
+| Carrara | 60.8 | 91.7 | 40 % |
 | Carre' 🔒 | 0 | 0 | 70 % |
 | Carrega Ligure | – | – | 0 % |
 | Carro 🔒 | 0 | 0 | 70 % |
@@ -1232,6 +1396,7 @@ and file fingerprints.
 | Carsoli | – | – | 0 % |
 | Cartigliano 🔒 | 0 | 0 | 40 % |
 | Cartignano | 0 | 0 | 36.7 % |
+| Cartoceto 🔒 | 0 | 0 | 70 % |
 | Cartosio | – | – | 0 % |
 | Cartura | – | – | 0 % |
 | Carugate 🔒 | 0 | 0 | 70 % |
@@ -1258,9 +1423,11 @@ and file fingerprints.
 | Casalduni 🔒 | 0 | 0 | 70 % |
 | Casale Cremasco-vidolasco | 62 | 100 | 40 % |
 | Casale Litta 🔒 | 0 | 0 | 70 % |
+| Casale Marittimo | – | – | 0 % |
 | Casale Monferrato | – | – | 0 % |
 | Casale di Scodosia 🔒 | 0 | 0 | 70 % |
 | Casale sul Sile 🔒 | 0 | 0 | 70 % |
+| Casalecchio di Reno | – | – | 0 % |
 | Casaleggio Boiro | 5.2 | 10 | 33.3 % |
 | Casaleggio Novara | – | – | 0 % |
 | Casaleone | – | – | 0 % |
@@ -1268,6 +1435,8 @@ and file fingerprints.
 | Casaletto Spartano | 73.4 | 100 | 40 % |
 | Casaletto Vaprio | – | – | 0 % |
 | Casaletto di Sopra | 48.1 | 81.8 | 36.7 % |
+| Casalfiumanese | – | – | 0 % |
+| Casalgrande 🔒 | 0 | 0 | 40 % |
 | Casalgrasso | – | – | 0 % |
 | Casali del Manco 🔒 | 0 | 0 | 40 % |
 | Casalincontrada 🔒 | 0 | 0 | 70 % |
@@ -1296,16 +1465,23 @@ and file fingerprints.
 | Casanova Lonati | – | – | 0 % |
 | Casape 🔒 | 0 | 0 | 70 % |
 | Casapesenna | – | – | 0 % |
+| Casapinta | – | – | 0 % |
 | Casaprota | 51.8 | 77.8 | 30 % |
 | Casapulla 🔒 | 0 | 0 | 70 % |
 | Casarano 🔒 | 0 | 0 | 70 % |
+| Casargo 🔒 | 0 | 0 | 40 % |
 | Casarile | – | – | 0 % |
+| Casarsa della Delizia 🔒 | 0 | 0 | 70 % |
 | Casarza Ligure 🔒 | 0 | 0 | 70 % |
 | Casasco | 9.4 | 10 | 33.3 % |
+| Casatenovo | – | – | 0 % |
 | Casatisma | – | – | 0 % |
 | Casavatore | – | – | 0 % |
 | Casazza 🔒 | 0 | 0 | 70 % |
+| Cascia 🔒 | 0 | 0 | 70 % |
 | Casciago | 58.7 | 90 | 33.3 % |
+| Casciana Terme Lari | – | – | 0 % |
+| Cascina | – | – | 0 % |
 | Cascinette di Ivrea | – | – | 0 % |
 | Casei Gerola | 61 | 100 | 36.7 % |
 | Caselette | – | – | 0 % |
@@ -1315,11 +1491,15 @@ and file fingerprints.
 | Caserta | – | – | 0 % |
 | Casier 🔒 | 0 | 0 | 70 % |
 | Casignana 🔒 | 0 | 0 | 40 % |
+| Casina | – | – | 0 % |
 | Casirate D'Adda | 59.3 | 90 | 33.3 % |
 | Caslino D'Erba 🔒 | 0 | 0 | 70 % |
 | Casnate Con Bernate 🔒 | 0 | 0 | 70 % |
 | Casnigo | – | – | 0 % |
+| Casola Valsenio | – | – | 0 % |
 | Casola di Napoli 🔒 | 0 | 0 | 70 % |
+| Casola in Lunigiana | 54.2 | 80 | 33.3 % |
+| Casole D'Elsa 🔒 | 0 | 0 | 40 % |
 | Casoli | – | – | 0 % |
 | Casorate Primo | 67.5 | 100 | 30 % |
 | Casorate Sempione 🔒 | 0 | 0 | 40 % |
@@ -1328,6 +1508,7 @@ and file fingerprints.
 | Casperia | 61.4 | 100 | 30 % |
 | Caspoggio 🔒 | 0 | 0 | 70 % |
 | Cassacco 🔒 | 0 | 0 | 70 % |
+| Cassago  Brianza 🔒 | 0 | 0 | 70 % |
 | Cassano Allo Ionio | 62.6 | 100 | 40 % |
 | Cassano Irpino | – | – | 0 % |
 | Cassano Magnago | 64.8 | 100 | 40 % |
@@ -1339,6 +1520,7 @@ and file fingerprints.
 | Cassiglio 🔒 | 0 | 0 | 70 % |
 | Cassina De' Pecchi 🔒 | 67.8 | 91.7 | 40 % |
 | Cassina Rizzardi | 47.2 | 100 | 30 % |
+| Cassina Valsassina 🔒 | 0 | 0 | 70 % |
 | Cassinasco 🔒 | 0 | 0 | 70 % |
 | Cassine 🔒 | 0 | 0 | 40 % |
 | Cassinelle | 0 | 0 | 36.7 % |
@@ -1347,6 +1529,7 @@ and file fingerprints.
 | Cassola | – | – | 0 % |
 | Cassolnovo | – | – | 0 % |
 | Castagnaro 🔒 | 0 | 0 | 70 % |
+| Castagneto Carducci | – | – | 0 % |
 | Castagneto Po | 0 | 0 | 26.7 % |
 | Castagnito | 0 | 0 | 40 % |
 | Castagnole Monferrato | 8 | 8.3 | 40 % |
@@ -1359,40 +1542,55 @@ and file fingerprints.
 | Castegnero Nanto | – | – | 0 % |
 | Castel Baronia | – | – | 0 % |
 | Castel Boglione | 0 | 0 | 33.3 % |
+| Castel Bolognese | – | – | 0 % |
 | Castel Campagnano 🔒 | 0 | 0 | 70 % |
 | Castel Castagna | – | – | 0 % |
 | Castel Condino | – | – | 0 % |
+| Castel D'Aiano | – | – | 0 % |
 | Castel D'Ario | 66.6 | 100 | 40 % |
 | Castel D'Azzano 🔒 | 0 | 0 | 70 % |
+| Castel Focognano | – | – | 0 % |
 | Castel Frentano | – | – | 0 % |
 | Castel Gabbiano | – | – | 0 % |
 | Castel Gandolfo | – | – | 0 % |
+| Castel Giorgio 🔒 | 0 | 0 | 40 % |
 | Castel Goffredo 🔒 | 0 | 0 | 40 % |
+| Castel Guelfo di Bologna | – | – | 0 % |
 | Castel Ivano | – | – | 0 % |
 | Castel Madama | – | – | 0 % |
+| Castel Maggiore | – | – | 0 % |
 | Castel Mella 🔒 | 0 | 0 | 40 % |
 | Castel Morrone 🔒 | 0 | 0 | 70 % |
+| Castel Ritaldi 🔒 | 0 | 0 | 70 % |
 | Castel Rocchero | 0 | 0 | 30 % |
 | Castel Rozzone 🔒 | 0 | 0 | 40 % |
 | Castel San Giorgio | – | – | 0 % |
 | Castel San Giovanni 🔒 | 0 | 0 | 40 % |
 | Castel San Lorenzo 🔒 | 0 | 0 | 70 % |
+| Castel San Niccolo' 🔒 | 0 | 0 | 70 % |
 | Castel San Pietro Romano 🔒 | 0 | 0 | 70 % |
+| Castel San Pietro Terme | – | – | 0 % |
 | Castel San Vincenzo 🔒 | 0 | 0 | 70 % |
 | Castel Sant'Angelo | – | – | 0 % |
 | Castel Sant'Elia 🔒 | 0 | 0 | 70 % |
+| Castel Viscardo 🔒 | 0 | 0 | 70 % |
 | Castel Vittorio | 0 | 0 | 33.3 % |
 | Castel Volturno | – | – | 0 % |
 | Castel del Giudice 🔒 | 0 | 0 | 40 % |
 | Castel del Monte 🔒 | 0 | 0 | 70 % |
+| Castel del Piano 🔒 | 0 | 0 | 40 % |
+| Castel del Rio | – | – | 0 % |
+| Castel di Casio 🔒 | 0 | 0 | 40 % |
 | Castel di Ieri | – | – | 0 % |
 | Castel di Iudica | 54.8 | 90.9 | 36.7 % |
+| Castel di Lama 🔒 | 0 | 0 | 40 % |
 | Castel di Lucio | – | – | 0 % |
 | Castel di Sangro 🔒 | 0 | 0 | 40 % |
 | Castel di Sasso 🔒 | 0 | 0 | 70 % |
 | Castel di Tora | 61.2 | 100 | 26.7 % |
 | Castelbaldo 🔒 | 0 | 0 | 70 % |
 | Castelbelforte | 54.3 | 83.3 | 40 % |
+| Castelbellino 🔒 | 0 | 0 | 70 % |
 | Castelbello-Ciardes | – | – | 0 % |
 | Castelbianco 🔒 | 0 | 0 | 40 % |
 | Castelbottaccio 🔒 | 0 | 0 | 70 % |
@@ -1403,16 +1601,22 @@ and file fingerprints.
 | Casteldaccia 🔒 | 0 | 0 | 70 % |
 | Casteldelfino | 4.6 | 9.1 | 36.7 % |
 | Casteldidone | 54.7 | 100 | 36.7 % |
+| Castelfidardo 🔒 | 0 | 0 | 40 % |
+| Castelfiorentino | – | – | 0 % |
 | Castelforte 🔒 | 0 | 0 | 40 % |
 | Castelfranci | – | – | 0 % |
+| Castelfranco Emilia | – | – | 0 % |
 | Castelfranco In Miscano 🔒 | 0 | 0 | 70 % |
+| Castelfranco Piandisco' | – | – | 0 % |
 | Castelfranco Veneto | – | – | 0 % |
+| Castelfranco di Sotto | – | – | 0 % |
 | Castelgomberto | – | – | 0 % |
 | Castelgrande | 26.1 | 40 | 33.3 % |
-| Castelguglielmo | – | – | 0 % |
+| Castelguglielmo | 0 | 0 | 36.7 % |
 | Castelguidone 🔒 | 0 | 0 | 70 % |
 | Castell'Alfero | – | – | 0 % |
 | Castell'Arquato 🔒 | 0 | 0 | 40 % |
+| Castell'Azzara | – | – | 0 % |
 | Castell'Umberto 🔒 | 0 | 0 | 40 % |
 | Castellabate 🔒 | 0 | 0 | 70 % |
 | Castellafiume | – | – | 0 % |
@@ -1426,11 +1630,14 @@ and file fingerprints.
 | Castellania Coppi | – | – | 0 % |
 | Castellanza 🔒 | 0 | 0 | 70 % |
 | Castellar Guidobono 🔒 | 0 | 0 | 70 % |
+| Castellarano | 62.5 | 100 | 40 % |
 | Castellaro | 0 | 0 | 33.3 % |
 | Castellazzo Bormida | – | – | 0 % |
 | Castellazzo Novarese | – | – | 0 % |
 | Castelleone 🔒 | 0 | 0 | 40 % |
+| Castelleone di Suasa 🔒 | 0 | 0 | 70 % |
 | Castellero | 0 | 0 | 33.3 % |
+| Castelletto Cervo | – | – | 0 % |
 | Castelletto D'Erro | 0 | 0 | 36.7 % |
 | Castelletto D'Orba | 0 | 0 | 30 % |
 | Castelletto Merli | 7.6 | 8.3 | 40 % |
@@ -1442,16 +1649,20 @@ and file fingerprints.
 | Castelletto sopra Ticino | – | – | 0 % |
 | Castelli 🔒 | 0 | 0 | 70 % |
 | Castelli Calepio 🔒 | 0 | 0 | 70 % |
+| Castellina Marittima | – | – | 0 % |
+| Castellina in Chianti | – | – | 0 % |
 | Castellinaldo | 0 | 0 | 36.7 % |
 | Castellino Tanaro 🔒 | 0 | 0 | 70 % |
 | Castellino del Biferno 🔒 | 0 | 0 | 70 % |
 | Castelliri | – | – | 0 % |
 | Castello Cabiaglio 🔒 | 0 | 0 | 70 % |
 | Castello D'Agogna 🔒 | 0 | 0 | 70 % |
+| Castello D'Argile | – | – | 0 % |
 | Castello Tesino | – | – | 0 % |
 | Castello del Matese 🔒 | 0 | 0 | 70 % |
 | Castello dell'Acqua 🔒 | 0 | 0 | 70 % |
 | Castello di Annone | – | – | 0 % |
+| Castello di Brianza 🔒 | 0 | 0 | 70 % |
 | Castello di Cisterna | 69.8 | 100 | 40 % |
 | Castello di Godego 🔒 | 0 | 0 | 70 % |
 | Castello-Molina di Fiemme | – | – | 0 % |
@@ -1468,8 +1679,12 @@ and file fingerprints.
 | Castelmola | 47.3 | 90 | 33.3 % |
 | Castelnovetto 🔒 | 0 | 0 | 70 % |
 | Castelnovo Bariano 🔒 | 0 | 0 | 70 % |
+| Castelnovo Ne' Monti | – | – | 0 % |
+| Castelnovo del Friuli 🔒 | 0 | 0 | 70 % |
+| Castelnovo di Sotto | – | – | 0 % |
 | Castelnuovo (Prov. Trento) | – | – | 0 % |
 | Castelnuovo Belbo | – | – | 0 % |
+| Castelnuovo Berardenga | – | – | 0 % |
 | Castelnuovo Bormida | – | – | 0 % |
 | Castelnuovo Bozzente | 5.7 | 11.1 | 30 % |
 | Castelnuovo Calcea | – | – | 0 % |
@@ -1478,18 +1693,24 @@ and file fingerprints.
 | Castelnuovo Magra | – | – | 0 % |
 | Castelnuovo Nigra | – | – | 0 % |
 | Castelnuovo Parano 🔒 | 0 | 0 | 70 % |
+| Castelnuovo Rangone | – | – | 0 % |
 | Castelnuovo Scrivia | 59.9 | 100 | 36.7 % |
 | Castelnuovo del Garda 🔒 | 0 | 0 | 70 % |
 | Castelnuovo della Daunia | 53.9 | 91.7 | 40 % |
 | Castelnuovo di Ceva | 0 | 0 | 30 % |
 | Castelnuovo di Conza 🔒 | 0 | 0 | 70 % |
 | Castelnuovo di Farfa | – | – | 0 % |
+| Castelnuovo di Garfagnana | – | – | 0 % |
 | Castelnuovo di Porto | – | – | 0 % |
+| Castelnuovo di Val di Cecina 🔒 | 0 | 0 | 40 % |
 | Castelpagano 🔒 | 0 | 0 | 70 % |
 | Castelpetroso 🔒 | 0 | 0 | 70 % |
 | Castelpizzuto 🔒 | 0 | 0 | 70 % |
+| Castelplanio 🔒 | 0 | 0 | 70 % |
 | Castelpoto | – | – | 0 % |
+| Castelraimondo | – | – | 0 % |
 | Castelrotto 🔒 | 0 | 0 | 70 % |
+| Castelsantangelo Sul Nera | – | – | 0 % |
 | Castelsaraceno 🔒 | 0 | 0 | 40 % |
 | Castelsardo | – | – | 0 % |
 | Castelseprio 🔒 | 0 | 0 | 70 % |
@@ -1507,11 +1728,17 @@ and file fingerprints.
 | Castelvetere Sul Calore | – | – | 0 % |
 | Castelvetrano | 42.9 | 66.7 | 40 % |
 | Castelvetro Piacentino 🔒 | 0 | 0 | 70 % |
+| Castelvetro di Modena | – | – | 0 % |
 | Castelvisconti 🔒 | 0 | 0 | 70 % |
+| Castenaso | – | – | 0 % |
 | Castenedolo | – | – | 0 % |
 | Castiadas 🔒 | 0 | 0 | 40 % |
+| Castiglion Fibocchi 🔒 | 0 | 0 | 40 % |
+| Castiglion Fiorentino 🔒 | 0 | 0 | 40 % |
 | Castiglione Chiavarese 🔒 | 0 | 0 | 70 % |
 | Castiglione Cosentino | 60.2 | 100 | 33.3 % |
+| Castiglione D'Orcia | – | – | 0 % |
+| Castiglione Dei Pepoli | – | – | 0 % |
 | Castiglione Falletto | 7.5 | 9.1 | 36.7 % |
 | Castiglione Messer Marino 🔒 | 0 | 0 | 70 % |
 | Castiglione Messer Raimondo | – | – | 0 % |
@@ -1520,15 +1747,20 @@ and file fingerprints.
 | Castiglione Torinese | 0 | 0 | 30 % |
 | Castiglione a Casauria | – | – | 0 % |
 | Castiglione del Genovesi 🔒 | 0 | 0 | 70 % |
+| Castiglione del Lago | – | – | 0 % |
+| Castiglione della Pescaia | – | – | 0 % |
 | Castiglione delle Stiviere | 66.8 | 100 | 36.7 % |
+| Castiglione di Garfagnana 🔒 | 0 | 0 | 70 % |
 | Castiglione di Sicilia | – | – | 0 % |
 | Castiglione in Teverina 🔒 | 0 | 0 | 70 % |
+| Castignano 🔒 | 0 | 0 | 40 % |
 | Castilenti | – | – | 0 % |
 | Castino | 0 | 0 | 26.7 % |
 | Castione Andevenno 🔒 | 0 | 0 | 70 % |
 | Castione della Presolana 🔒 | 0 | 0 | 40 % |
 | Castions di Strada 🔒 | 0 | 0 | 70 % |
 | Casto 🔒 | 0 | 0 | 70 % |
+| Castorano 🔒 | 0 | 0 | 40 % |
 | Castrezzato 🔒 | 54.5 | 91.7 | 40 % |
 | Castri di Lecce | – | – | 0 % |
 | Castrignano Del Capo 🔒 | 0 | 0 | 70 % |
@@ -1536,6 +1768,7 @@ and file fingerprints.
 | Castro | – | – | 0 % |
 | Castro (BG) | – | – | 0 % |
 | Castro Dei Volsci | – | – | 0 % |
+| Castrocaro Terme E Terra del Sole | – | – | 0 % |
 | Castrocielo | – | – | 0 % |
 | Castrofilippo 🔒 | 0 | 0 | 70 % |
 | Castrolibero 🔒 | 0 | 0 | 70 % |
@@ -1555,6 +1788,7 @@ and file fingerprints.
 | Cautano | – | – | 0 % |
 | Cava De Tirreni | – | – | 0 % |
 | Cava Manara | – | – | 0 % |
+| Cavaglia' | – | – | 0 % |
 | Cavaglietto | – | – | 0 % |
 | Cavaglio d'Agogna | – | – | 0 % |
 | Cavagnolo | – | – | 0 % |
@@ -1570,21 +1804,26 @@ and file fingerprints.
 | Cavaria con Premezzo | – | – | 0 % |
 | Cavarzere | – | – | 0 % |
 | Cavaso del Tomba 🔒 | 0 | 0 | 70 % |
+| Cavasso Nuovo | – | – | 0 % |
 | Cavatore | 0 | 0 | 30 % |
 | Cavazzo Carnico 🔒 | 0 | 0 | 70 % |
 | Cave 🔒 | 0 | 0 | 40 % |
 | Cavedago | – | – | 0 % |
 | Cavedine | – | – | 0 % |
 | Cavernago 🔒 | 0 | 0 | 70 % |
+| Cavezzo | – | – | 0 % |
 | Cavizzana | – | – | 0 % |
 | Cavour | 5.5 | 10 | 33.3 % |
+| Cavriago | – | – | 0 % |
 | Cavriana 🔒 | 0 | 0 | 70 % |
+| Cavriglia | – | – | 0 % |
 | Cazzago Brabbia | – | – | 0 % |
 | Cazzago San Martino 🔒 | 0 | 0 | 40 % |
 | Cazzano Sant'Andrea 🔒 | 0 | 0 | 70 % |
 | Cazzano di Tramigna 🔒 | 0 | 0 | 40 % |
 | Ceccano 🔒 | 0 | 0 | 40 % |
 | Cecima | – | – | 0 % |
+| Cecina | – | – | 0 % |
 | Cedegolo | – | – | 0 % |
 | Cedrasco | – | – | 0 % |
 | Cefala' Diana 🔒 | 0 | 0 | 70 % |
@@ -1621,6 +1860,7 @@ and file fingerprints.
 | Ceneselli 🔒 | 0 | 0 | 70 % |
 | Cengio 🔒 | 0 | 0 | 70 % |
 | Centallo | 0 | 0 | 23.3 % |
+| Cento | 67.6 | 100 | 40 % |
 | Centola 🔒 | 0 | 0 | 40 % |
 | Centrache | – | – | 0 % |
 | Centro Valle Intelvi | – | – | 0 % |
@@ -1663,22 +1903,28 @@ and file fingerprints.
 | Cermes | – | – | 0 % |
 | Cermignano 🔒 | 0 | 0 | 70 % |
 | Cernobbio 🔒 | 0 | 0 | 70 % |
+| Cernusco Lombardone 🔒 | 0 | 0 | 70 % |
 | Cernusco sul Naviglio 🔒 | 0 | 0 | 40 % |
 | Cerreto D'Asti | 0 | 0 | 36.7 % |
+| Cerreto D'Esi 🔒 | 0 | 0 | 40 % |
 | Cerreto Grue | – | – | 0 % |
+| Cerreto Guidi | – | – | 0 % |
 | Cerreto Laziale | – | – | 0 % |
 | Cerreto Sannita | – | – | 0 % |
+| Cerreto di Spoleto 🔒 | 0 | 0 | 70 % |
 | Cerretto Langhe | 7.5 | 9.1 | 36.7 % |
+| Cerrione | – | – | 0 % |
 | Cerro Maggiore 🔒 | 0 | 0 | 70 % |
 | Cerro Tanaro | – | – | 0 % |
 | Cerro Veronese | – | – | 0 % |
 | Cerro al Lambro 🔒 | 0 | 0 | 40 % |
 | Cerro al Volturno 🔒 | 0 | 0 | 40 % |
 | Cersosimo 🔒 | 0 | 0 | 40 % |
+| Certaldo | – | – | 0 % |
 | Certosa di Pavia | – | – | 0 % |
 | Cerva | – | – | 0 % |
 | Cervara di Roma 🔒 | 0 | 0 | 70 % |
-| Cervarese Santa Croce | – | – | 0 % |
+| Cervarese Santa Croce | 0 | 0 | 33.3 % |
 | Cervaro | 53.9 | 91.7 | 40 % |
 | Cervasca | 5 | 9.1 | 36.7 % |
 | Cervatto | 0 | 0 | 36.7 % |
@@ -1686,6 +1932,7 @@ and file fingerprints.
 | Cervere | 0 | 0 | 40 % |
 | Cervesina | 54.2 | 100 | 40 % |
 | Cerveteri 🔒 | 0 | 0 | 40 % |
+| Cervia | 64.9 | 100 | 26.7 % |
 | Cervicati | – | – | 0 % |
 | Cervignano del Friuli 🔒 | 0 | 0 | 70 % |
 | Cervinara 🔒 | 0 | 0 | 40 % |
@@ -1693,18 +1940,23 @@ and file fingerprints.
 | Cervo 🔒 | 0 | 0 | 40 % |
 | Cerzeto | 60.4 | 100 | 40 % |
 | Cesa 🔒 | 0 | 0 | 70 % |
+| Cesana Brianza 🔒 | 0 | 0 | 70 % |
 | Cesana Torinese | – | – | 0 % |
 | Cesano Boscone | 73.3 | 100 | 40 % |
 | Cesaro' 🔒 | 0 | 0 | 70 % |
 | Cesate 🔒 | 0 | 0 | 40 % |
+| Cesena 🔒 | 0 | 0 | 70 % |
+| Cesenatico | 70.4 | 100 | 36.7 % |
 | Cesinali | 48.3 | 83.3 | 40 % |
 | Cesio | 0 | 0 | 26.7 % |
 | Cesiomaggiore 🔒 | 0 | 0 | 40 % |
 | Cessalto 🔒 | 0 | 0 | 70 % |
 | Cessaniti 🔒 | 0 | 0 | 70 % |
+| Cessapalombo | – | – | 0 % |
 | Cessole | 5 | 9.1 | 36.7 % |
 | Cetara | – | – | 0 % |
 | Ceto | – | – | 0 % |
+| Cetona 🔒 | 0 | 0 | 70 % |
 | Cetraro | 40.7 | 83.3 | 40 % |
 | Ceva | 0 | 0 | 33.3 % |
 | Cevo | – | – | 0 % |
@@ -1721,10 +1973,13 @@ and file fingerprints.
 | Chialamberto | – | – | 0 % |
 | Chiampo 🔒 | 0 | 0 | 40 % |
 | Chianche 🔒 | 0 | 0 | 70 % |
+| Chianciano Terme 🔒 | 0 | 0 | 40 % |
+| Chianni | – | – | 0 % |
 | Chianocco | – | – | 0 % |
 | Chiaramonte Gulfi 🔒 | 0 | 0 | 40 % |
 | Chiaramonti 🔒 | 0 | 0 | 40 % |
 | Chiarano 🔒 | 0 | 0 | 40 % |
+| Chiaravalle | 69.7 | 100 | 30 % |
 | Chiaravalle Centrale | – | – | 0 % |
 | Chiari 🔒 | 69.4 | 100 | 40 % |
 | Chiaromonte | – | – | 0 % |
@@ -1737,14 +1992,17 @@ and file fingerprints.
 | Chies d'Alpago | – | – | 0 % |
 | Chiesa in Valmalenco 🔒 | 0 | 0 | 70 % |
 | Chiesanuova | – | – | 0 % |
+| Chiesina Uzzanese 🔒 | 0 | 0 | 40 % |
 | Chieti 🔒 | 0 | 0 | 40 % |
 | Chieuti | – | – | 0 % |
 | Chieve | – | – | 0 % |
 | Chignolo Po | 61.3 | 100 | 33.3 % |
 | Chignolo d Isola | – | – | 0 % |
-| Chioggia | – | – | 0 % |
+| Chioggia | 62.5 | 100 | 36.7 % |
 | Chiomonte | 0 | 0 | 30 % |
+| Chions 🔒 | 0 | 0 | 70 % |
 | Chiopris-viscone 🔒 | 0 | 0 | 70 % |
+| Chitignano | – | – | 0 % |
 | Chiuduno 🔒 | 0 | 0 | 70 % |
 | Chiuppano 🔒 | 0 | 0 | 70 % |
 | Chiuro 🔒 | 0 | 0 | 70 % |
@@ -1757,6 +2015,9 @@ and file fingerprints.
 | Chiusano D'Asti | 0 | 0 | 36.7 % |
 | Chiusano San Domenico 🔒 | 0 | 0 | 70 % |
 | Chiusavecchia | 23.7 | 33.3 | 40 % |
+| Chiusdino 🔒 | 0 | 0 | 40 % |
+| Chiusi 🔒 | 0 | 0 | 40 % |
+| Chiusi della Verna 🔒 | 0 | 0 | 40 % |
 | Chivasso | – | – | 0 % |
 | Ciampino | – | – | 0 % |
 | Cianciana | – | – | 0 % |
@@ -1778,10 +2039,13 @@ and file fingerprints.
 | Cimina' | – | – | 0 % |
 | Ciminna 🔒 | 0 | 0 | 70 % |
 | Cimitile | – | – | 0 % |
+| Cimolais 🔒 | 0 | 0 | 70 % |
 | Cimone | – | – | 0 % |
 | Cinaglio | 4.4 | 8.3 | 40 % |
 | Cineto Romano 🔒 | 0 | 0 | 70 % |
 | Cingia De' Botti 🔒 | 0 | 0 | 40 % |
+| Cingoli | – | – | 0 % |
+| Cinigiano 🔒 | 0 | 0 | 40 % |
 | Cinisello Balsamo | – | – | 0 % |
 | Cinisi | – | – | 0 % |
 | Cino 🔒 | 0 | 0 | 70 % |
@@ -1810,12 +2074,16 @@ and file fingerprints.
 | Cisterna d'Asti | 0 | 0 | 26.7 % |
 | Cisterna di Latina | – | – | 0 % |
 | Cisternino | – | – | 0 % |
+| Citerna 🔒 | 0 | 0 | 70 % |
 | Citta' Sant'Angelo 🔒 | 0 | 0 | 40 % |
+| Citta' della Pieve 🔒 | 0 | 0 | 70 % |
+| Citta' di Castello 🔒 | 0 | 0 | 40 % |
 | Cittadella | – | – | 0 % |
 | Cittaducale | 65.5 | 100 | 36.7 % |
 | Cittanova | 52.7 | 90.9 | 36.7 % |
 | Cittareale 🔒 | 0 | 0 | 70 % |
 | Cittiglio 🔒 | 0 | 0 | 70 % |
+| Civate 🔒 | 0 | 0 | 70 % |
 | Civezza | 4.6 | 9.1 | 36.7 % |
 | Civezzano | – | – | 0 % |
 | Civiasco | – | – | 0 % |
@@ -1827,6 +2095,7 @@ and file fingerprints.
 | Civita D'Antino 🔒 | 0 | 0 | 40 % |
 | Civitacampomarano 🔒 | 0 | 0 | 70 % |
 | Civitaluparella | – | – | 0 % |
+| Civitanova Marche | – | – | 0 % |
 | Civitanova del Sannio | – | – | 0 % |
 | Civitaquana | – | – | 0 % |
 | Civitavecchia | – | – | 0 % |
@@ -1834,11 +2103,16 @@ and file fingerprints.
 | Civitella Casanova 🔒 | 0 | 0 | 70 % |
 | Civitella D'Agliano 🔒 | 0 | 0 | 70 % |
 | Civitella Del Tronto | – | – | 0 % |
+| Civitella In Val di Chiana 🔒 | 0 | 0 | 70 % |
 | Civitella Messer Raimondo | – | – | 0 % |
+| Civitella Paganico 🔒 | 0 | 0 | 40 % |
 | Civitella Roveto 🔒 | 0 | 0 | 40 % |
 | Civitella San Paolo | – | – | 0 % |
+| Civitella di Romagna | – | – | 0 % |
 | Civo 🔒 | 0 | 0 | 70 % |
 | Claino con Osteno | – | – | 0 % |
+| Claut 🔒 | 0 | 0 | 70 % |
+| Clauzetto 🔒 | 0 | 0 | 70 % |
 | Clavesana | 58.9 | 100 | 30 % |
 | Claviere | – | – | 0 % |
 | Cles | – | – | 0 % |
@@ -1854,9 +2128,11 @@ and file fingerprints.
 | Cocullo 🔒 | 0 | 0 | 40 % |
 | Codevigo 🔒 | 0 | 0 | 40 % |
 | Codevilla | – | – | 0 % |
+| Codigoro | – | – | 0 % |
 | Codogne' 🔒 | 0 | 0 | 70 % |
 | Codroipo 🔒 | 0 | 0 | 70 % |
 | Codrongianos 🔒 | 0 | 0 | 70 % |
+| Coggiola | – | – | 0 % |
 | Cogne 🔒 | 0 | 0 | 70 % |
 | Cogoleto 🔒 | 0 | 0 | 70 % |
 | Cogollo del Cengio 🔒 | 0 | 0 | 70 % |
@@ -1866,15 +2142,20 @@ and file fingerprints.
 | Colere 🔒 | 0 | 0 | 70 % |
 | Colfelice | – | – | 0 % |
 | Coli 🔒 | 0 | 0 | 70 % |
+| Colico 🔒 | 0 | 0 | 70 % |
 | Collalto Sabino | 15 | 28.6 | 23.3 % |
 | Collarmele | – | – | 0 % |
+| Collazzone 🔒 | 0 | 0 | 40 % |
+| Colle Brianza 🔒 | 0 | 0 | 70 % |
 | Colle San Magno 🔒 | 0 | 0 | 70 % |
 | Colle Sannita | – | – | 0 % |
 | Colle Santa Lucia | – | – | 0 % |
 | Colle Umberto 🔒 | 0 | 0 | 70 % |
 | Colle d'Anchise 🔒 | 0 | 0 | 70 % |
 | Colle di Tora | 56.3 | 80 | 33.3 % |
+| Colle di Val d'Elsa | – | – | 0 % |
 | Collebeato | – | – | 0 % |
+| Collecchio | – | – | 0 % |
 | Collecorvino | – | – | 0 % |
 | Colledara 🔒 | 0 | 0 | 70 % |
 | Colledimacine | – | – | 0 % |
@@ -1888,17 +2169,21 @@ and file fingerprints.
 | Collepietro 🔒 | 0 | 0 | 70 % |
 | Colleretto Castelnuovo | – | – | 0 % |
 | Colleretto Giacosa | – | – | 0 % |
+| Collesalvetti 🔒 | 0 | 0 | 70 % |
 | Collesano | – | – | 0 % |
 | Colletorto | – | – | 0 % |
 | Collevecchio | 52.3 | 100 | 30 % |
 | Colli Verdi | – | – | 0 % |
 | Colli a Volturno 🔒 | 0 | 0 | 40 % |
+| Colli al Metauro 🔒 | 0 | 0 | 70 % |
+| Colli del Tronto 🔒 | 0 | 0 | 40 % |
 | Colli sul Velino 🔒 | 0 | 0 | 40 % |
 | Colliano | – | – | 0 % |
 | Collinas 🔒 | 0 | 0 | 70 % |
 | Collio | 20.3 | 44.4 | 30 % |
 | Collobiano | – | – | 0 % |
 | Colloredo di Monte Albano 🔒 | 0 | 0 | 70 % |
+| Colmurano | – | – | 0 % |
 | Colobraro 🔒 | 0 | 0 | 70 % |
 | Cologna Veneta | – | – | 0 % |
 | Cologne 🔒 | 61.6 | 91.7 | 40 % |
@@ -1909,11 +2194,14 @@ and file fingerprints.
 | Colonnella | – | – | 0 % |
 | Colonno | 45.4 | 75 | 26.7 % |
 | Colorina 🔒 | 0 | 0 | 70 % |
+| Colorno | – | – | 0 % |
 | Colosimi | – | – | 0 % |
 | Colturano 🔒 | 0 | 0 | 40 % |
 | Colverde | – | – | 0 % |
 | Colzate | – | – | 0 % |
 | Comabbio 🔒 | 0 | 0 | 40 % |
+| Comacchio | – | – | 0 % |
+| Comano 🔒 | 0 | 0 | 70 % |
 | Comano Terme | – | – | 0 % |
 | Comeglians 🔒 | 0 | 0 | 70 % |
 | Comelico Superiore | 64.8 | 90 | 33.3 % |
@@ -1926,7 +2214,9 @@ and file fingerprints.
 | Commessaggio | 63.9 | 100 | 40 % |
 | Commezzadura | – | – | 0 % |
 | Como | – | – | 0 % |
+| Compiano | – | – | 0 % |
 | Comun Nuovo | 51.4 | 75 | 40 % |
+| Comunanza 🔒 | 0 | 0 | 70 % |
 | Cona | – | – | 0 % |
 | Conca Casale 🔒 | 0 | 0 | 40 % |
 | Conca dei Marini | 62.6 | 100 | 36.7 % |
@@ -1935,6 +2225,7 @@ and file fingerprints.
 | Concerviano | 15.3 | 25 | 40 % |
 | Concesio | – | – | 0 % |
 | Concordia Sagittaria | – | – | 0 % |
+| Concordia Sulla Secchia | – | – | 0 % |
 | Condofuri 🔒 | 0 | 0 | 70 % |
 | Condove | – | – | 0 % |
 | Condro' 🔒 | 0 | 0 | 70 % |
@@ -1943,7 +2234,8 @@ and file fingerprints.
 | Configni 🔒 | 0 | 0 | 70 % |
 | Conflenti | 31.9 | 45.5 | 36.7 % |
 | Coniolo | – | – | 0 % |
-| Conselve | – | – | 0 % |
+| Conselice | – | – | 0 % |
+| Conselve | 58.3 | 72.7 | 36.7 % |
 | Conta | – | – | 0 % |
 | Contessa Entellina 🔒 | 0 | 0 | 70 % |
 | Contigliano 🔒 | 0 | 0 | 70 % |
@@ -1956,19 +2248,25 @@ and file fingerprints.
 | Conzano | 8 | 8.3 | 40 % |
 | Copertino 🔒 | 0 | 0 | 70 % |
 | Copiano 🔒 | 0 | 0 | 40 % |
+| Copparo 🔒 | 0 | 0 | 70 % |
 | Corana | – | – | 0 % |
 | Corato | 65.1 | 100 | 36.7 % |
 | Corbara 🔒 | 0 | 0 | 70 % |
 | Corbetta | – | – | 0 % |
 | Corbola | – | – | 0 % |
 | Corchiano 🔒 | 0 | 0 | 70 % |
+| Corciano | – | – | 0 % |
+| Cordenons 🔒 | 0 | 0 | 70 % |
 | Cordignano 🔒 | 0 | 0 | 70 % |
+| Cordovado 🔒 | 0 | 0 | 70 % |
+| Coreglia Antelminelli 🔒 | 0 | 0 | 40 % |
 | Coreglia Ligure | – | – | 0 % |
 | Coreno Ausonio | – | – | 0 % |
 | Corfinio | – | – | 0 % |
 | Cori 🔒 | 0 | 0 | 40 % |
 | Corigliano d'otranto 🔒 | 0 | 0 | 70 % |
 | Corigliano-Rossano | – | – | 0 % |
+| Corinaldo | – | – | 0 % |
 | Corio | – | – | 0 % |
 | Corleone 🔒 | 0 | 0 | 70 % |
 | Corleto Monforte | – | – | 0 % |
@@ -1982,10 +2280,13 @@ and file fingerprints.
 | Cornedo All'Isarco | – | – | 0 % |
 | Cornedo Vicentino 🔒 | 0 | 0 | 70 % |
 | Corneliano d'Alba | 61.3 | 100 | 36.7 % |
+| Corniglio | – | – | 0 % |
 | Corno di Rosazzo 🔒 | 0 | 0 | 70 % |
 | Cornuda 🔒 | 0 | 0 | 40 % |
+| Correggio | 67 | 91.7 | 40 % |
 | Correzzola | – | – | 0 % |
 | Corrido 🔒 | 0 | 0 | 40 % |
+| Corridonia | 0 | 0 | 3.3 % |
 | Corropoli | 54.1 | 81.8 | 36.7 % |
 | Corsano 🔒 | 0 | 0 | 70 % |
 | Corsico 🔒 | 0 | 0 | 70 % |
@@ -1999,15 +2300,17 @@ and file fingerprints.
 | Corte Franca | – | – | 0 % |
 | Corte de' Cortesi con Cignone | – | – | 0 % |
 | Corte de' Frati 🔒 | 0 | 0 | 40 % |
-| Cortemaggiore | – | – | 0 % |
+| Cortemaggiore | 51.1 | 87.5 | 26.7 % |
 | Cortemilia | – | – | 0 % |
 | Corteno Golgi | – | – | 0 % |
+| Cortenova 🔒 | 0 | 0 | 40 % |
 | Cortenuova 🔒 | 55.7 | 91.7 | 40 % |
 | Corteolona e Genzone 🔒 | 0 | 0 | 70 % |
 | Cortiglione 🔒 | 0 | 0 | 70 % |
 | Cortina D' Ampezzo 🔒 | 0 | 0 | 40 % |
 | Cortina sulla Strada del Vino | – | – | 0 % |
 | Cortino 🔒 | 0 | 0 | 70 % |
+| Cortona | – | – | 0 % |
 | Corvara 🔒 | 0 | 0 | 40 % |
 | Corvara in Badia | – | – | 0 % |
 | Corvino San Quirico | – | – | 0 % |
@@ -2019,9 +2322,12 @@ and file fingerprints.
 | Cosoleto 🔒 | 0 | 0 | 40 % |
 | Cossano Belbo | 4.6 | 9.1 | 36.7 % |
 | Cossano Canavese | – | – | 0 % |
+| Cossato | – | – | 0 % |
 | Cosseria | 0 | 0 | 36.7 % |
+| Cossignano 🔒 | 0 | 0 | 70 % |
 | Cossoine | – | – | 0 % |
 | Cossombrato | 0 | 0 | 26.7 % |
+| Costa Masnaga 🔒 | 0 | 0 | 40 % |
 | Costa Serina 🔒 | 0 | 0 | 70 % |
 | Costa Valle Imagna | – | – | 0 % |
 | Costa Vescovato | – | – | 0 % |
@@ -2030,17 +2336,20 @@ and file fingerprints.
 | Costa di Mezzate 🔒 | 0 | 0 | 70 % |
 | Costa di Rovigo 🔒 | 0 | 0 | 70 % |
 | Costabissara | – | – | 0 % |
+| Costacciaro 🔒 | 0 | 0 | 70 % |
 | Costanzana | 0 | 0 | 33.3 % |
 | Costarainera | – | – | 0 % |
 | Costermano sul Garda 🔒 | 0 | 0 | 40 % |
 | Costigliole D'Asti | 5 | 9.1 | 36.7 % |
 | Costigliole Saluzzo | – | – | 0 % |
+| Cotignola | – | – | 0 % |
 | Cotronei 🔒 | 0 | 0 | 40 % |
 | Cottanello 🔒 | 0 | 0 | 70 % |
 | Courmayeur 🔒 | 0 | 0 | 70 % |
 | Covo 🔒 | 0 | 0 | 70 % |
 | Cozzo 🔒 | 0 | 0 | 70 % |
 | Craco | – | – | 0 % |
+| Crandola Valsassina 🔒 | 0 | 0 | 70 % |
 | Cravagliana | 0 | 0 | 33.3 % |
 | Cravanzana | 5.2 | 9.1 | 36.7 % |
 | Creazzo 🔒 | 0 | 0 | 70 % |
@@ -2048,15 +2357,20 @@ and file fingerprints.
 | Credaro | – | – | 0 % |
 | Credera Rubbiano | – | – | 0 % |
 | Crema | 59.4 | 90.9 | 36.7 % |
+| Cremella 🔒 | 0 | 0 | 70 % |
 | Cremenaga 🔒 | 0 | 0 | 70 % |
+| Cremeno 🔒 | 0 | 0 | 70 % |
 | Cremia 🔒 | 0 | 0 | 70 % |
 | Cremolino | 0 | 0 | 40 % |
 | Cremona | – | – | 0 % |
 | Cremosano | – | – | 0 % |
 | Crescentino | 8.6 | 9.1 | 36.7 % |
 | Crespadoro 🔒 | 0 | 0 | 70 % |
+| Crespina Lorenzana 🔒 | 0 | 0 | 40 % |
 | Crespino | – | – | 0 % |
 | Cressa | – | – | 0 % |
+| Crevacuore 🔒 | 0 | 0 | 40 % |
+| Crevalcore | – | – | 0 % |
 | Crispano 🔒 | 0 | 0 | 70 % |
 | Crispiano 🔒 | 0 | 0 | 70 % |
 | Crissolo | – | – | 0 % |
@@ -2087,11 +2401,14 @@ and file fingerprints.
 | Cunico | 0 | 0 | 26.7 % |
 | Cuorgne' | – | – | 0 % |
 | Cupello 🔒 | 0 | 0 | 70 % |
+| Cupra Marittima 🔒 | 0 | 0 | 40 % |
+| Cupramontana 🔒 | 0 | 0 | 40 % |
 | Cura Carpignano 🔒 | 0 | 0 | 70 % |
 | Curcuris 🔒 | 0 | 0 | 40 % |
 | Cureggio | – | – | 0 % |
 | Curiglia Con Monteviasco | – | – | 0 % |
 | Curinga 🔒 | 0 | 0 | 70 % |
+| Curino | – | – | 0 % |
 | Curno | – | – | 0 % |
 | Curon Venosta | – | – | 0 % |
 | Cursi | 42.3 | 72.7 | 36.7 % |
@@ -2133,6 +2450,8 @@ and file fingerprints.
 | Denno | – | – | 0 % |
 | Dernice | 0 | 0 | 33.3 % |
 | Derovere 🔒 | 0 | 0 | 40 % |
+| Deruta 🔒 | 0 | 0 | 40 % |
+| Dervio | – | – | 0 % |
 | Desana | – | – | 0 % |
 | Desenzano del Garda | – | – | 0 % |
 | Desulo | – | – | 0 % |
@@ -2142,6 +2461,7 @@ and file fingerprints.
 | Diano Marina | – | – | 0 % |
 | Diano San Pietro 🔒 | 0 | 0 | 40 % |
 | Diano d'Alba | – | – | 0 % |
+| Dicomano | – | – | 0 % |
 | Dignano 🔒 | 0 | 0 | 70 % |
 | Dimaro Folgarida | – | – | 0 % |
 | Dinami 🔒 | 0 | 0 | 40 % |
@@ -2160,23 +2480,29 @@ and file fingerprints.
 | Dolegna del Collio 🔒 | 0 | 0 | 70 % |
 | Dolianova 🔒 | 0 | 0 | 40 % |
 | Dolo | – | – | 0 % |
+| Dolzago 🔒 | 0 | 0 | 70 % |
 | Domanico | 27.7 | 60 | 33.3 % |
 | Domaso 🔒 | 0 | 0 | 70 % |
 | Domegge di Cadore | 46.4 | 60 | 33.3 % |
 | Domicella 🔒 | 0 | 0 | 70 % |
 | Domus De Maria | 63.3 | 100 | 40 % |
 | Domusnovas 🔒 | 0 | 0 | 70 % |
+| Donato 🔒 | 0 | 0 | 70 % |
 | Dongo 🔒 | 0 | 0 | 70 % |
 | Donnas 🔒 | 0 | 0 | 70 % |
 | Donori 🔒 | 0 | 0 | 40 % |
 | Dorgali 🔒 | 0 | 0 | 40 % |
+| Dorio 🔒 | 0 | 0 | 70 % |
 | Dormelletto | 41 | 60 | 33.3 % |
 | Dorno | 7.2 | 12.5 | 26.7 % |
+| Dorzano 🔒 | 0 | 0 | 70 % |
 | Dosolo 🔒 | 0 | 0 | 40 % |
 | Dossena 🔒 | 0 | 0 | 40 % |
 | Dosso del Liro | – | – | 0 % |
 | Doues 🔒 | 0 | 0 | 40 % |
+| Dovadola | – | – | 0 % |
 | Dovera 🔒 | 0 | 0 | 70 % |
+| Dozza | – | – | 0 % |
 | Dragoni 🔒 | 0 | 0 | 70 % |
 | Drapia | – | – | 0 % |
 | Drena | – | – | 0 % |
@@ -2201,9 +2527,11 @@ and file fingerprints.
 | Egna | – | – | 0 % |
 | Elice | – | – | 0 % |
 | Elini 🔒 | 0 | 0 | 40 % |
+| Ello 🔒 | 0 | 0 | 70 % |
 | Elmas 🔒 | 0 | 0 | 70 % |
 | Elva | 0 | 0 | 20 % |
 | Emarese 🔒 | 0 | 0 | 70 % |
+| Empoli | – | – | 0 % |
 | Endine Gaiano 🔒 | 51.4 | 83.3 | 40 % |
 | Enego 🔒 | 0 | 0 | 40 % |
 | Enemonzo 🔒 | 0 | 0 | 70 % |
@@ -2221,10 +2549,14 @@ and file fingerprints.
 | Ercolano | – | – | 0 % |
 | Erice | – | – | 0 % |
 | Erli 🔒 | 0 | 0 | 70 % |
+| Erto e Casso 🔒 | 0 | 0 | 70 % |
 | Erula | – | – | 0 % |
+| Erve 🔒 | 0 | 0 | 40 % |
+| Esanatoglia 🔒 | 0 | 0 | 40 % |
 | Escalaplano 🔒 | 0 | 0 | 40 % |
 | Escolca 🔒 | 0 | 0 | 40 % |
 | Esine | – | – | 0 % |
+| Esino Lario 🔒 | 0 | 0 | 40 % |
 | Esperia | – | – | 0 % |
 | Esporlatu | – | – | 0 % |
 | Este | – | – | 0 % |
@@ -2233,10 +2565,15 @@ and file fingerprints.
 | Eupilio 🔒 | 0 | 0 | 70 % |
 | Exilles | – | – | 0 % |
 | Fabbrica Curone | – | – | 0 % |
+| Fabbriche di Vergemoli | – | – | 0 % |
+| Fabbrico | 62.3 | 100 | 40 % |
+| Fabriano 🔒 | 0 | 0 | 40 % |
 | Fabrica di Roma 🔒 | 0 | 0 | 40 % |
 | Fabrizia 🔒 | 0 | 0 | 70 % |
+| Fabro 🔒 | 0 | 0 | 70 % |
 | Faedis 🔒 | 0 | 0 | 70 % |
 | Faedo Valtellino 🔒 | 0 | 0 | 70 % |
+| Faenza | – | – | 0 % |
 | Faeto | 44.8 | 63.6 | 36.7 % |
 | Fagagna 🔒 | 0 | 0 | 70 % |
 | Faggeto Lario 🔒 | 0 | 0 | 70 % |
@@ -2249,6 +2586,7 @@ and file fingerprints.
 | Falcade | – | – | 0 % |
 | Falciano del Massico 🔒 | 0 | 0 | 40 % |
 | Falconara Albanese 🔒 | 0 | 0 | 70 % |
+| Falconara Marittima | – | – | 0 % |
 | Falcone | – | – | 0 % |
 | Faleria | – | – | 0 % |
 | Falerna | 36.3 | 90 | 33.3 % |
@@ -2256,6 +2594,9 @@ and file fingerprints.
 | Faloppio | – | – | 0 % |
 | Falvaterra 🔒 | 0 | 0 | 70 % |
 | Falzes | – | – | 0 % |
+| Fanano 🔒 | 0 | 0 | 40 % |
+| Fanna 🔒 | 0 | 0 | 70 % |
+| Fano | – | – | 0 % |
 | Fano Adriano 🔒 | 0 | 0 | 70 % |
 | Fara Filiorum Petri | – | – | 0 % |
 | Fara Gera D'Adda 🔒 | 52.6 | 83.3 | 40 % |
@@ -2273,6 +2614,7 @@ and file fingerprints.
 | Farra di Soligo 🔒 | 0 | 0 | 70 % |
 | Fasano 🔒 | 0 | 0 | 70 % |
 | Fascia | – | – | 0 % |
+| Fauglia 🔒 | 0 | 0 | 40 % |
 | Faule | 7.9 | 9.1 | 36.7 % |
 | Favale di Malvaro 🔒 | 0 | 0 | 70 % |
 | Favara 🔒 | 0 | 0 | 70 % |
@@ -2280,18 +2622,22 @@ and file fingerprints.
 | Favria | – | – | 0 % |
 | Feisoglio | 65.5 | 100 | 36.7 % |
 | Feletto | – | – | 0 % |
+| Felino | 70.5 | 100 | 40 % |
 | Felitto 🔒 | 0 | 0 | 40 % |
 | Felizzano | 8.9 | 11.1 | 30 % |
 | Feltre 🔒 | 0 | 0 | 40 % |
 | Fenegro' 🔒 | 0 | 0 | 70 % |
 | Fenestrelle | – | – | 0 % |
 | Fenis 🔒 | 0 | 0 | 70 % |
+| Ferentillo 🔒 | 0 | 0 | 40 % |
 | Ferentino | 64.3 | 90 | 33.3 % |
 | Ferla 🔒 | 0 | 0 | 70 % |
+| Fermignano 🔒 | 0 | 0 | 40 % |
 | Ferno 🔒 | 0 | 0 | 40 % |
 | Feroleto Antico | – | – | 0 % |
 | Feroleto della Chiesa 🔒 | 0 | 0 | 40 % |
 | Ferrandina | – | – | 0 % |
+| Ferrara | 72.5 | 100 | 40 % |
 | Ferrara di Monte Baldo 🔒 | 0 | 0 | 70 % |
 | Ferrazzano 🔒 | 0 | 0 | 40 % |
 | Ferrera Erbognone 🔒 | 0 | 0 | 70 % |
@@ -2302,43 +2648,59 @@ and file fingerprints.
 | Fiamignano | 43.6 | 63.6 | 36.7 % |
 | Fiano | – | – | 0 % |
 | Fiano Romano | – | – | 0 % |
+| Fiastra | – | – | 0 % |
 | Fiave' | – | – | 0 % |
 | Ficarazzi 🔒 | 0 | 0 | 70 % |
 | Ficarolo 🔒 | 0 | 0 | 70 % |
 | Ficarra 🔒 | 0 | 0 | 70 % |
+| Ficulle 🔒 | 0 | 0 | 70 % |
+| Fidenza | – | – | 0 % |
 | Fie' Allo Sciliar | – | – | 0 % |
 | Fierozzo | – | – | 0 % |
 | Fiesco 🔒 | 0 | 0 | 40 % |
+| Fiesole | – | – | 0 % |
 | Fiesse | 55.1 | 100 | 36.7 % |
 | Fiesso Umbertiano 🔒 | 0 | 0 | 70 % |
-| Fiesso d'Artico | – | – | 0 % |
+| Fiesso d'Artico | 55.5 | 100 | 40 % |
 | Figino Serenza 🔒 | 0 | 0 | 40 % |
 | Figline Vegliaturo | 41.1 | 80 | 33.3 % |
+| Figline e Incisa Valdarno 🔒 | 0 | 0 | 40 % |
 | Filacciano 🔒 | 0 | 0 | 70 % |
 | Filadelfia | 0 | 0 | 13.3 % |
 | Filago | – | – | 0 % |
 | Filandari 🔒 | 0 | 0 | 70 % |
+| Filattiera | 67.2 | 91.7 | 40 % |
 | Filettino 🔒 | 0 | 0 | 70 % |
 | Filetto 🔒 | 0 | 0 | 70 % |
 | Filiano | – | – | 0 % |
 | Filighera 🔒 | 0 | 0 | 70 % |
 | Filignano 🔒 | 0 | 0 | 70 % |
 | Filogaso | 29.8 | 55.6 | 30 % |
+| Filottrano | 66.6 | 100 | 36.7 % |
+| Finale Emilia | – | – | 0 % |
 | Finale Ligure | – | – | 0 % |
 | Fino Mornasco 🔒 | 0 | 0 | 70 % |
 | Fino del Monte | 4.4 | 8.3 | 40 % |
 | Fiorano Al Serio 🔒 | 0 | 0 | 70 % |
 | Fiorano Canavese | – | – | 0 % |
+| Fiorano Modenese | – | – | 0 % |
 | Fiorenzuola D'Arda | – | – | 0 % |
+| Firenze | – | – | 0 % |
+| Firenzuola | – | – | 0 % |
 | Firmo | 44.2 | 72.7 | 36.7 % |
+| Fiscaglia | 58.1 | 75 | 40 % |
 | Fisciano | – | – | 0 % |
 | Fiuggi 🔒 | 0 | 0 | 40 % |
+| Fiumalbo 🔒 | 0 | 0 | 40 % |
 | Fiumara 🔒 | 0 | 0 | 70 % |
+| Fiume Veneto 🔒 | 0 | 0 | 70 % |
 | Fiumedinisi 🔒 | 0 | 0 | 40 % |
 | Fiumefreddo Bruzio | 48.7 | 90 | 33.3 % |
 | Fiumefreddo di Sicilia 🔒 | 0 | 0 | 70 % |
 | Fiumicello Villa Vicentina | – | – | 0 % |
 | Fiumicino 🔒 | 0 | 0 | 40 % |
+| Fiuminata | – | – | 0 % |
+| Fivizzano 🔒 | 0 | 0 | 70 % |
 | Flaibano 🔒 | 0 | 0 | 70 % |
 | Flero | – | – | 0 % |
 | Floresta | – | – | 0 % |
@@ -2352,17 +2714,24 @@ and file fingerprints.
 | Foglianise | – | – | 0 % |
 | Fogliano Redipuglia | – | – | 0 % |
 | Foglizzo | – | – | 0 % |
+| Foiano della Chiana | – | – | 0 % |
 | Foiano di Val Fortore 🔒 | 0 | 0 | 70 % |
 | Folgaria | 57 | 90 | 33.3 % |
+| Folignano 🔒 | 0 | 0 | 40 % |
+| Foligno | – | – | 0 % |
 | Follina 🔒 | 0 | 0 | 40 % |
 | Follo 🔒 | 0 | 0 | 70 % |
+| Follonica | – | – | 0 % |
 | Fondachelli Fantina | – | – | 0 % |
 | Fondi 🔒 | 0 | 0 | 70 % |
 | Fonni | – | – | 0 % |
 | Fontainemore | – | – | 0 % |
 | Fontana Liri | – | – | 0 % |
+| Fontanafredda 🔒 | 0 | 0 | 70 % |
 | Fontanarosa | 4.8 | 9.1 | 36.7 % |
+| Fontanelice | – | – | 0 % |
 | Fontanella 🔒 | 0 | 0 | 70 % |
+| Fontanellato | 69.3 | 100 | 40 % |
 | Fontanelle 🔒 | 0 | 0 | 40 % |
 | Fontaneto D'Agogna | – | – | 0 % |
 | Fontanetto Po | – | – | 0 % |
@@ -2375,9 +2744,11 @@ and file fingerprints.
 | Fontechiari | – | – | 0 % |
 | Fontegreca 🔒 | 0 | 0 | 40 % |
 | Fonteno | – | – | 0 % |
+| Fontevivo | 70.9 | 100 | 40 % |
 | Fonzaso 🔒 | 0 | 0 | 70 % |
 | Foppolo 🔒 | 0 | 0 | 70 % |
 | Forano | 59.7 | 100 | 40 % |
+| Force 🔒 | 0 | 0 | 40 % |
 | Forchia | – | – | 0 % |
 | Forcola 🔒 | 0 | 0 | 70 % |
 | Fordongianus | – | – | 0 % |
@@ -2386,11 +2757,14 @@ and file fingerprints.
 | Forgaria nel Friuli 🔒 | 0 | 0 | 70 % |
 | Forino | 60.4 | 100 | 36.7 % |
 | Forio 🔒 | 0 | 0 | 40 % |
+| Forli' | – | – | 0 % |
 | Forli' del Sannio 🔒 | 0 | 0 | 70 % |
+| Forlimpopoli | – | – | 0 % |
 | Formello | 55.6 | 100 | 26.7 % |
 | Formia 🔒 | 0 | 0 | 40 % |
 | Formicola 🔒 | 0 | 0 | 70 % |
 | Formigara | – | – | 0 % |
+| Formigine | – | – | 0 % |
 | Formigliana | 0 | 0 | 30 % |
 | Fornace | – | – | 0 % |
 | Fornelli 🔒 | 0 | 0 | 40 % |
@@ -2399,9 +2773,13 @@ and file fingerprints.
 | Forni di Sotto 🔒 | 0 | 0 | 70 % |
 | Forno Canavese | – | – | 0 % |
 | Fornovo San Giovanni | – | – | 0 % |
+| Fornovo di Taro | – | – | 0 % |
+| Forte dei Marmi 🔒 | 0 | 0 | 70 % |
 | Fortezza | – | – | 0 % |
 | Fortunago | – | – | 0 % |
 | Forza D'Agro' | – | – | 0 % |
+| Fosciandora | 59.9 | 100 | 33.3 % |
+| Fosdinovo 🔒 | 0 | 0 | 70 % |
 | Fossa 🔒 | 0 | 0 | 70 % |
 | Fossacesia | 58.8 | 83.3 | 40 % |
 | Fossalta di Piave 🔒 | 0 | 0 | 70 % |
@@ -2409,7 +2787,9 @@ and file fingerprints.
 | Fossalto 🔒 | 0 | 0 | 40 % |
 | Fossano | 63.9 | 90 | 33.3 % |
 | Fossato Serralta 🔒 | 0 | 0 | 70 % |
+| Fossato di Vico 🔒 | 0 | 0 | 40 % |
 | Fosso' 🔒 | 0 | 0 | 40 % |
+| Fossombrone 🔒 | 0 | 0 | 40 % |
 | Foza 🔒 | 0 | 0 | 70 % |
 | Frabosa Soprana | 9 | 9.1 | 36.7 % |
 | Frabosa Sottana | – | – | 0 % |
@@ -2439,11 +2819,14 @@ and file fingerprints.
 | Frassineto Po | – | – | 0 % |
 | Frassinetto | – | – | 0 % |
 | Frassino | – | – | 0 % |
+| Frassinoro | – | – | 0 % |
 | Frasso Sabino 🔒 | 0 | 0 | 70 % |
 | Frasso Telesino | – | – | 0 % |
 | Fratta Polesine 🔒 | 0 | 0 | 70 % |
+| Fratta Todina 🔒 | 0 | 0 | 70 % |
 | Frattamaggiore | – | – | 0 % |
 | Frattaminore | – | – | 0 % |
+| Fratte Rosa 🔒 | 0 | 0 | 40 % |
 | Frazzano' 🔒 | 0 | 0 | 40 % |
 | Fregona 🔒 | 0 | 0 | 40 % |
 | Fresagrandinaria 🔒 | 0 | 0 | 70 % |
@@ -2452,12 +2835,16 @@ and file fingerprints.
 | Frignano 🔒 | 0 | 0 | 70 % |
 | Frinco | 8 | 8.3 | 40 % |
 | Frisa | – | – | 0 % |
+| Frisanco 🔒 | 0 | 0 | 70 % |
 | Front Canavese | – | – | 0 % |
+| Frontino 🔒 | 0 | 0 | 40 % |
+| Frontone 🔒 | 0 | 0 | 40 % |
 | Frosinone 🔒 | 0 | 0 | 40 % |
 | Frosolone 🔒 | 0 | 0 | 40 % |
 | Frossasco | – | – | 0 % |
 | Frugarolo 🔒 | 0 | 0 | 70 % |
 | Fubine Monferrato | – | – | 0 % |
+| Fucecchio | – | – | 0 % |
 | Fuipiano Valle Imagna | – | – | 0 % |
 | Fumane 🔒 | 0 | 0 | 40 % |
 | Fumone | 0 | 0 | 36.7 % |
@@ -2468,36 +2855,46 @@ and file fingerprints.
 | Furore | – | – | 0 % |
 | Furtei | – | – | 0 % |
 | Fuscaldo | 60.9 | 100 | 33.3 % |
+| Fusignano | – | – | 0 % |
 | Fusine 🔒 | 0 | 0 | 70 % |
 | Futani 🔒 | 0 | 0 | 40 % |
 | Gabbioneta Binanuova | 57 | 100 | 36.7 % |
 | Gabiano | – | – | 0 % |
+| Gabicce Mare 🔒 | 0 | 0 | 70 % |
 | Gaby 🔒 | 0 | 0 | 40 % |
 | Gadesco Pieve Delmona | – | – | 0 % |
 | Gadoni | – | – | 0 % |
 | Gaeta | – | – | 0 % |
 | Gaggi 🔒 | 0 | 0 | 70 % |
 | Gaggiano 🔒 | 70.3 | 100 | 40 % |
+| Gaggio Montano | – | – | 0 % |
+| Gaglianico | – | – | 0 % |
 | Gagliano Aterno | – | – | 0 % |
 | Gagliano Castelferrato | – | – | 0 % |
 | Gagliano del Capo | – | – | 0 % |
 | Gagliato | 41.3 | 87.5 | 26.7 % |
+| Gagliole | – | – | 0 % |
 | Gaiarine 🔒 | 0 | 0 | 40 % |
 | Gaiba 🔒 | 0 | 0 | 70 % |
 | Gaiola | 0 | 0 | 33.3 % |
+| Gaiole in Chianti 🔒 | 0 | 0 | 40 % |
 | Gairo 🔒 | 0 | 0 | 70 % |
 | Gais | – | – | 0 % |
 | Galati Mamertino | 58.9 | 90.9 | 36.7 % |
 | Galatina 🔒 | 0 | 0 | 40 % |
 | Galatone 🔒 | 0 | 0 | 70 % |
 | Galatro 🔒 | 0 | 0 | 40 % |
+| Galbiate | – | – | 0 % |
+| Galeata | – | – | 0 % |
 | Gallarate | – | – | 0 % |
 | Gallese 🔒 | 0 | 0 | 70 % |
 | Galliate | – | – | 0 % |
 | Galliate Lombardo | – | – | 0 % |
 | Galliavola 🔒 | 0 | 0 | 70 % |
+| Gallicano | – | – | 0 % |
 | Gallicano nel Lazio 🔒 | 0 | 0 | 70 % |
 | Gallicchio 🔒 | 0 | 0 | 40 % |
+| Galliera | – | – | 0 % |
 | Galliera Veneta 🔒 | 0 | 0 | 70 % |
 | Gallinaro 🔒 | 0 | 0 | 70 % |
 | Gallio 🔒 | 0 | 0 | 70 % |
@@ -2511,9 +2908,11 @@ and file fingerprints.
 | Gambara 🔒 | 0 | 0 | 40 % |
 | Gambarana | – | – | 0 % |
 | Gambasca | – | – | 0 % |
+| Gambassi Terme 🔒 | 0 | 0 | 70 % |
 | Gambatesa 🔒 | 0 | 0 | 70 % |
 | Gambellara | – | – | 0 % |
 | Gamberale | 13.3 | 28.6 | 23.3 % |
+| Gambettola | 72.8 | 100 | 36.7 % |
 | Gambolo' | – | – | 0 % |
 | Gandellino | – | – | 0 % |
 | Gandino 🔒 | 0 | 0 | 40 % |
@@ -2523,6 +2922,7 @@ and file fingerprints.
 | Garbagna | – | – | 0 % |
 | Garbagna Novarese | – | – | 0 % |
 | Garbagnate Milanese 🔒 | 0 | 0 | 70 % |
+| Garbagnate Monastero 🔒 | 0 | 0 | 70 % |
 | Garda | 68.6 | 100 | 36.7 % |
 | Gardone Riviera | – | – | 0 % |
 | Gardone Val Trompia 🔒 | 0 | 0 | 40 % |
@@ -2531,12 +2931,15 @@ and file fingerprints.
 | Gargazzone - Gemeinde Gargazon | – | – | 0 % |
 | Gargnano | – | – | 0 % |
 | Garlasco | – | – | 0 % |
+| Garlate 🔒 | 0 | 0 | 70 % |
 | Garlenda 🔒 | 0 | 0 | 70 % |
 | Garniga Terme | – | – | 0 % |
 | Garzeno 🔒 | 0 | 0 | 40 % |
 | Garzigliana | – | – | 0 % |
 | Gasperina 🔒 | 0 | 0 | 70 % |
 | Gassino Torinese | 66.3 | 100 | 40 % |
+| Gattatico | – | – | 0 % |
+| Gatteo | 66.4 | 100 | 40 % |
 | Gattico-Veruno | – | – | 0 % |
 | Gattinara | 7.8 | 9.1 | 36.7 % |
 | Gavardo 🔒 | 0 | 0 | 70 % |
@@ -2546,6 +2949,7 @@ and file fingerprints.
 | Gavignano | – | – | 0 % |
 | Gavirate | – | – | 0 % |
 | Gavoi | – | – | 0 % |
+| Gavorrano 🔒 | 0 | 0 | 40 % |
 | Gazoldo Degli Ippoliti | – | – | 0 % |
 | Gazzada Schianno 🔒 | 0 | 0 | 40 % |
 | Gazzaniga 🔒 | 0 | 0 | 40 % |
@@ -2557,6 +2961,7 @@ and file fingerprints.
 | Gemona del Friuli 🔒 | 0 | 0 | 70 % |
 | Gemonio 🔒 | 0 | 0 | 70 % |
 | Genazzano 🔒 | 0 | 0 | 40 % |
+| Genga 🔒 | 0 | 0 | 70 % |
 | Genivolta | – | – | 0 % |
 | Genola | – | – | 0 % |
 | Genoni | – | – | 0 % |
@@ -2590,6 +2995,7 @@ and file fingerprints.
 | Giaglione | – | – | 0 % |
 | Gianico | – | – | 0 % |
 | Giano Vetusto 🔒 | 0 | 0 | 70 % |
+| Giano dell'Umbria 🔒 | 0 | 0 | 70 % |
 | Giardinello | 62.6 | 100 | 40 % |
 | Giardini Naxos 🔒 | 0 | 0 | 40 % |
 | Giarole | – | – | 0 % |
@@ -2600,6 +3006,7 @@ and file fingerprints.
 | Giavera del Montello 🔒 | 0 | 0 | 70 % |
 | Giba | 37 | 66.7 | 40 % |
 | Gibellina 🔒 | 0 | 0 | 40 % |
+| Gifflenga 🔒 | 0 | 0 | 70 % |
 | Giffone 🔒 | 0 | 0 | 40 % |
 | Giffoni Sei Casali | – | – | 0 % |
 | Giffoni Valle Piana | 56.4 | 91.7 | 40 % |
@@ -2616,6 +3023,7 @@ and file fingerprints.
 | Gioia del Colle 🔒 | 0 | 0 | 40 % |
 | Gioiosa Jonica 🔒 | 0 | 0 | 40 % |
 | Gioiosa Marea 🔒 | 0 | 0 | 70 % |
+| Giove 🔒 | 0 | 0 | 70 % |
 | Giovinazzo | – | – | 0 % |
 | Giovo | – | – | 0 % |
 | Girasole | – | – | 0 % |
@@ -2665,29 +3073,33 @@ and file fingerprints.
 | Gorle 🔒 | 0 | 0 | 70 % |
 | Gornate Olona 🔒 | 0 | 0 | 70 % |
 | Gorno 🔒 | 0 | 0 | 70 % |
+| Goro 🔒 | 0 | 0 | 70 % |
 | Gorreto 🔒 | 0 | 0 | 70 % |
 | Gorzegno | 4.6 | 9.1 | 36.7 % |
 | Gosaldo | – | – | 0 % |
-| Gossolengo | – | – | 0 % |
+| Gossolengo | 36.9 | 70 | 33.3 % |
 | Gottasecca | 7.9 | 9.1 | 36.7 % |
 | Gottolengo 🔒 | 66.8 | 100 | 40 % |
 | Govone | 10.8 | 11.1 | 30 % |
 | Gozzano | 0 | 0 | 40 % |
+| Gradara 🔒 | 0 | 0 | 70 % |
 | Gradisca d'Isonzo 🔒 | 0 | 0 | 70 % |
 | Grado 🔒 | 0 | 0 | 70 % |
 | Gradoli | 63 | 100 | 36.7 % |
 | Graffignano | – | – | 0 % |
+| Graglia | – | – | 0 % |
 | Gragnano 🔒 | 0 | 0 | 40 % |
 | Gragnano Trebbiense 🔒 | 0 | 0 | 40 % |
 | Grammichele 🔒 | 0 | 0 | 70 % |
 | Grana 🔒 | 0 | 0 | 70 % |
+| Granarolo dell'Emilia 🔒 | 0 | 0 | 40 % |
 | Grandate 🔒 | 0 | 0 | 70 % |
 | Grandola ed Uniti | – | – | 0 % |
 | Graniti 🔒 | 0 | 0 | 40 % |
 | Granozzo con Monticello | – | – | 0 % |
 | Grantola 🔒 | 0 | 0 | 40 % |
 | Grantorto 🔒 | 0 | 0 | 70 % |
-| Granze | – | – | 0 % |
+| Granze | 0 | 0 | 33.3 % |
 | Grassano 🔒 | 0 | 0 | 70 % |
 | Grassobbio | – | – | 0 % |
 | Gratteri 🔒 | 0 | 0 | 70 % |
@@ -2705,6 +3117,7 @@ and file fingerprints.
 | Gressan 🔒 | 0 | 0 | 70 % |
 | Gressoney-Saint-Jean | – | – | 0 % |
 | Gressoney-la-trinite' | – | – | 0 % |
+| Greve In Chianti 🔒 | 0 | 0 | 40 % |
 | Grezzago | – | – | 0 % |
 | Grezzana | 69.8 | 100 | 36.7 % |
 | Griante | 61.9 | 88.9 | 30 % |
@@ -2716,6 +3129,7 @@ and file fingerprints.
 | Grinzane Cavour | 7.9 | 9.1 | 36.7 % |
 | Grisignano di Zocco | – | – | 0 % |
 | Grisolia 🔒 | 0 | 0 | 70 % |
+| Grizzana Morandi | – | – | 0 % |
 | Grognardo | – | – | 0 % |
 | Gromo | 58.9 | 100 | 36.7 % |
 | Grondona | – | – | 0 % |
@@ -2726,10 +3140,12 @@ and file fingerprints.
 | Groscavallo | – | – | 0 % |
 | Grosio 🔒 | 0 | 0 | 40 % |
 | Grosotto 🔒 | 0 | 0 | 40 % |
+| Grosseto 🔒 | 0 | 0 | 70 % |
 | Grosso | – | – | 0 % |
 | Grottaferrata | – | – | 0 % |
 | Grottaglie | 70.1 | 100 | 23.3 % |
 | Grottaminarda 🔒 | 0 | 0 | 40 % |
+| Grottammare 🔒 | 0 | 0 | 40 % |
 | Grotte 🔒 | 0 | 0 | 40 % |
 | Grotte di Castro | 67.6 | 100 | 36.7 % |
 | Grotteria 🔒 | 0 | 0 | 70 % |
@@ -2744,6 +3160,10 @@ and file fingerprints.
 | Grumo Nevano 🔒 | 0 | 0 | 40 % |
 | Grumolo delle Abbadesse 🔒 | 0 | 0 | 70 % |
 | Guagnano | 66 | 91.7 | 40 % |
+| Gualdo | – | – | 0 % |
+| Gualdo Cattaneo 🔒 | 0 | 0 | 70 % |
+| Gualdo Tadino 🔒 | 0 | 0 | 40 % |
+| Gualtieri | 56.6 | 83.3 | 40 % |
 | Gualtieri Sicamino' | – | – | 0 % |
 | Guamaggiore | 41.9 | 70 | 33.3 % |
 | Guanzate | – | – | 0 % |
@@ -2751,6 +3171,7 @@ and file fingerprints.
 | Guarda Veneta | – | – | 0 % |
 | Guardabosone | – | – | 0 % |
 | Guardavalle 🔒 | 0 | 0 | 70 % |
+| Guardea 🔒 | 0 | 0 | 70 % |
 | Guardia Lombardi 🔒 | 0 | 0 | 70 % |
 | Guardia Perticara | – | – | 0 % |
 | Guardia Piemontese | 43 | 90 | 33.3 % |
@@ -2758,13 +3179,17 @@ and file fingerprints.
 | Guardiagrele | – | – | 0 % |
 | Guardialfiera 🔒 | 0 | 0 | 70 % |
 | Guardiaregia 🔒 | 0 | 0 | 70 % |
+| Guardistallo | – | – | 0 % |
 | Guarene | – | – | 0 % |
 | Guasila | – | – | 0 % |
+| Guastalla | – | – | 0 % |
 | Guazzora | – | – | 0 % |
+| Gubbio | – | – | 0 % |
 | Gudo Visconti 🔒 | 0 | 0 | 70 % |
 | Guglionesi 🔒 | 0 | 0 | 70 % |
 | Guidizzolo 🔒 | 0 | 0 | 40 % |
 | Guidonia Montecelio | – | – | 0 % |
+| Guiglia | – | – | 0 % |
 | Guilmi | 36 | 66.7 | 20 % |
 | Guspini | – | – | 0 % |
 | Gussago 🔒 | 0 | 0 | 70 % |
@@ -2776,13 +3201,17 @@ and file fingerprints.
 | Ilbono 🔒 | 0 | 0 | 70 % |
 | Illasi 🔒 | 0 | 0 | 70 % |
 | Illorai | – | – | 0 % |
+| Imbersago 🔒 | 0 | 0 | 70 % |
 | Imer | – | – | 0 % |
+| Imola | – | – | 0 % |
 | Imperia | – | – | 0 % |
+| Impruneta | – | – | 0 % |
 | Inarzo | 68.5 | 100 | 33.3 % |
 | Incisa Scapaccino | – | – | 0 % |
 | Incudine | – | – | 0 % |
 | Induno Olona | – | – | 0 % |
 | Ingria | – | – | 0 % |
+| Introbio 🔒 | 0 | 0 | 40 % |
 | Introd 🔒 | 0 | 0 | 70 % |
 | Introdacqua 🔒 | 0 | 0 | 40 % |
 | Inverigo 🔒 | 0 | 0 | 70 % |
@@ -2810,8 +3239,10 @@ and file fingerprints.
 | Isola Sant'Antonio | 55.8 | 90.9 | 36.7 % |
 | Isola Vicentina 🔒 | 0 | 0 | 70 % |
 | Isola del Cantone 🔒 | 0 | 0 | 40 % |
+| Isola del Giglio | – | – | 0 % |
 | Isola del Gran Sasso | – | – | 0 % |
 | Isola del Liri 🔒 | 0 | 0 | 40 % |
+| Isola del Piano | – | – | 0 % |
 | Isola della Scala | 4.8 | 8.3 | 40 % |
 | Isola delle Femmine 🔒 | 0 | 0 | 70 % |
 | Isola di Capo Rizzuto | 61.5 | 100 | 36.7 % |
@@ -2839,7 +3270,9 @@ and file fingerprints.
 | Jenne | – | – | 0 % |
 | Jerago con Orago | 57 | 100 | 36.7 % |
 | Jerzu 🔒 | 0 | 0 | 40 % |
+| Jesi | – | – | 0 % |
 | Jesolo 🔒 | 0 | 0 | 70 % |
+| Jolanda di Savoia 🔒 | 0 | 0 | 70 % |
 | Jonadi 🔒 | 0 | 0 | 70 % |
 | Joppolo | 30 | 50 | 6.7 % |
 | Joppolo Giancaxio 🔒 | 0 | 0 | 70 % |
@@ -2855,6 +3288,7 @@ and file fingerprints.
 | La Thuile 🔒 | 0 | 0 | 40 % |
 | La Valle | – | – | 0 % |
 | La Valle Agordina 🔒 | 0 | 0 | 70 % |
+| La Valletta Brianza 🔒 | 0 | 0 | 40 % |
 | Labico | 56.7 | 90.9 | 36.7 % |
 | Labro | – | – | 0 % |
 | Lacchiarella 🔒 | 65.9 | 100 | 40 % |
@@ -2870,6 +3304,7 @@ and file fingerprints.
 | Lagnasco | – | – | 0 % |
 | Lago 🔒 | 0 | 0 | 70 % |
 | Lagonegro 🔒 | 0 | 0 | 40 % |
+| Lagosanto 🔒 | 0 | 0 | 70 % |
 | Lagundo | – | – | 0 % |
 | Laigueglia | – | – | 0 % |
 | Lainate 🔒 | 0 | 0 | 40 % |
@@ -2878,17 +3313,21 @@ and file fingerprints.
 | Laino Castello 🔒 | 0 | 0 | 70 % |
 | Laion | – | – | 0 % |
 | Laives | – | – | 0 % |
+| Lajatico | – | – | 0 % |
 | Lallio 🔒 | 0 | 0 | 70 % |
 | Lama Dei Peligni | – | – | 0 % |
+| Lama Mocogno | – | – | 0 % |
 | Lambrugo 🔒 | 0 | 0 | 70 % |
 | Lamezia Terme | 15.5 | 25 | 26.7 % |
 | Lamon 🔒 | 0 | 0 | 70 % |
 | Lampedusa e Linosa 🔒 | 0 | 0 | 70 % |
+| Lamporecchio | – | – | 0 % |
 | Lamporo | – | – | 0 % |
 | Lana | – | – | 0 % |
 | Lanciano | – | – | 0 % |
 | Landiona | – | – | 0 % |
 | Landriano 🔒 | 0 | 0 | 40 % |
+| Langhirano | – | – | 0 % |
 | Langosco 🔒 | 0 | 0 | 70 % |
 | Lanusei | – | – | 0 % |
 | Lanuvio | 64.1 | 100 | 33.3 % |
@@ -2896,6 +3335,7 @@ and file fingerprints.
 | Lanzo Torinese | 0 | 0 | 40 % |
 | Lapio | 28.6 | 50 | 40 % |
 | Lappano | 40 | 66.7 | 30 % |
+| Larciano | – | – | 0 % |
 | Lardirago | – | – | 0 % |
 | Lariano 🔒 | 0 | 0 | 70 % |
 | Larino 🔒 | 0 | 0 | 70 % |
@@ -2904,7 +3344,9 @@ and file fingerprints.
 | Lascari 🔒 | 0 | 0 | 70 % |
 | Lasnigo 🔒 | 0 | 0 | 70 % |
 | Lastebasse 🔒 | 0 | 0 | 70 % |
+| Lastra a Signa | – | – | 0 % |
 | Latera | – | – | 0 % |
+| Laterina Pergine Valdarno 🔒 | 0 | 0 | 70 % |
 | Laterza 🔒 | 0 | 0 | 70 % |
 | Latiano 🔒 | 0 | 0 | 40 % |
 | Latina 🔒 | 0 | 0 | 40 % |
@@ -2933,6 +3375,7 @@ and file fingerprints.
 | Lazise 🔒 | 0 | 0 | 70 % |
 | Lecce | – | – | 0 % |
 | Lecce nei Marsi | – | – | 0 % |
+| Lecco 🔒 | 0 | 0 | 40 % |
 | Ledro | – | – | 0 % |
 | Leffe 🔒 | 65.1 | 91.7 | 40 % |
 | Leggiuno | – | – | 0 % |
@@ -2962,8 +3405,10 @@ and file fingerprints.
 | Lerma 🔒 | 0 | 0 | 40 % |
 | Lesa 🔒 | 0 | 0 | 40 % |
 | Lesegno | 0 | 0 | 26.7 % |
+| Lesignano De' Bagni | 62.5 | 91.7 | 40 % |
 | Lesina 🔒 | 0 | 0 | 40 % |
 | Lessolo | – | – | 0 % |
+| Lessona 🔒 | 0 | 0 | 70 % |
 | Lestizza 🔒 | 0 | 0 | 70 % |
 | Letino 🔒 | 0 | 0 | 70 % |
 | Letojanni | – | – | 0 % |
@@ -2980,8 +3425,10 @@ and file fingerprints.
 | Liberi 🔒 | 0 | 0 | 70 % |
 | Librizzi | 67 | 100 | 40 % |
 | Licata 🔒 | 0 | 0 | 70 % |
+| Licciana Nardi 🔒 | 0 | 0 | 70 % |
 | Licenza 🔒 | 0 | 0 | 70 % |
 | Licodia Eubea | – | – | 0 % |
+| Lierna 🔒 | 0 | 0 | 40 % |
 | Lignana 🔒 | 0 | 0 | 70 % |
 | Lignano Sabbiadoro 🔒 | 0 | 0 | 70 % |
 | Lillianes 🔒 | 0 | 0 | 40 % |
@@ -3001,15 +3448,18 @@ and file fingerprints.
 | Lipomo 🔒 | 0 | 0 | 70 % |
 | Liscate | – | – | 0 % |
 | Liscia 🔒 | 0 | 0 | 70 % |
+| Lisciano Niccone 🔒 | 0 | 0 | 40 % |
 | Lisio 🔒 | 0 | 0 | 70 % |
 | Liveri | – | – | 0 % |
 | Livigno 🔒 | 0 | 0 | 40 % |
 | Livinallongo del Col di Lana | – | – | 0 % |
 | Livo (CO) 🔒 | 0 | 0 | 70 % |
 | Livo TN | – | – | 0 % |
+| Livorno | – | – | 0 % |
 | Livorno Ferraris | – | – | 0 % |
 | Lizzanello 🔒 | 0 | 0 | 70 % |
 | Lizzano 🔒 | 0 | 0 | 40 % |
+| Lizzano In Belvedere | – | – | 0 % |
 | Loano | – | – | 0 % |
 | Loazzolo | 6.8 | 9.1 | 36.7 % |
 | Locana | – | – | 0 % |
@@ -3024,7 +3474,9 @@ and file fingerprints.
 | Lodine | – | – | 0 % |
 | Lodrino | – | – | 0 % |
 | Lograto | – | – | 0 % |
+| Loiano 🔒 | 0 | 0 | 40 % |
 | Loiri Porto San Paolo | 0 | 0 | 33.3 % |
+| Lomagna | – | – | 0 % |
 | Lomazzo 🔒 | 0 | 0 | 70 % |
 | Lombardore | – | – | 0 % |
 | Lombriasco | 0 | 0 | 30 % |
@@ -3033,11 +3485,13 @@ and file fingerprints.
 | Lonate Ceppino | 5 | 9.1 | 36.7 % |
 | Lonate Pozzolo | – | – | 0 % |
 | Lonato del Garda | – | – | 0 % |
+| Londa | – | – | 0 % |
 | Longano | – | – | 0 % |
 | Longare | 70.4 | 100 | 33.3 % |
-| Longarone | – | – | 0 % |
+| Longarone | 70.6 | 100 | 33.3 % |
 | Longhena 🔒 | 47.7 | 75 | 40 % |
 | Longi | – | – | 0 % |
+| Longiano | – | – | 0 % |
 | Longobardi | – | – | 0 % |
 | Longobucco 🔒 | 0 | 0 | 40 % |
 | Longone Sabino 🔒 | 0 | 0 | 40 % |
@@ -3047,8 +3501,11 @@ and file fingerprints.
 | Loreggia | – | – | 0 % |
 | Lorenzago di Cadore | 65.5 | 91.7 | 40 % |
 | Loreo 🔒 | 0 | 0 | 40 % |
+| Loreto | 67.7 | 100 | 40 % |
 | Loreto Aprutino 🔒 | 0 | 0 | 70 % |
 | Loria 🔒 | 0 | 0 | 40 % |
+| Loro Ciuffenna 🔒 | 0 | 0 | 70 % |
+| Loro Piceno | – | – | 0 % |
 | Lorsica 🔒 | 0 | 0 | 70 % |
 | Losine | – | – | 0 % |
 | Lotzorai | – | – | 0 % |
@@ -3061,13 +3518,17 @@ and file fingerprints.
 | Lozzolo | – | – | 0 % |
 | Lu e Cuccaro Monferrato 🔒 | 0 | 0 | 70 % |
 | Lubriano 🔒 | 0 | 0 | 70 % |
+| Lucca | 76 | 100 | 26.7 % |
 | Lucca Sicula | 25.4 | 37.5 | 26.7 % |
 | Lucera 🔒 | 0 | 0 | 70 % |
+| Lucignano 🔒 | 0 | 0 | 40 % |
 | Lucinasco | – | – | 0 % |
 | Lucito | – | – | 0 % |
 | Luco Dei Marsi 🔒 | 0 | 0 | 40 % |
 | Lucoli | – | – | 0 % |
 | Lugagnano Val D'Arda 🔒 | 0 | 0 | 70 % |
+| Lugnano In Teverina 🔒 | 0 | 0 | 70 % |
+| Lugo | – | – | 0 % |
 | Lugo di Vicenza 🔒 | 0 | 0 | 70 % |
 | Luino | – | – | 0 % |
 | Luisago | – | – | 0 % |
@@ -3075,6 +3536,7 @@ and file fingerprints.
 | Lumarzo | – | – | 0 % |
 | Lumezzane 🔒 | 0 | 0 | 40 % |
 | Lunamatrona | 8 | 8.3 | 40 % |
+| Lunano 🔒 | 0 | 0 | 40 % |
 | Lungavilla | – | – | 0 % |
 | Lungro | – | – | 0 % |
 | Luni | – | – | 0 % |
@@ -3098,6 +3560,7 @@ and file fingerprints.
 | Lustra 🔒 | 0 | 0 | 70 % |
 | Luvinate 🔒 | 0 | 0 | 70 % |
 | Luzzana 🔒 | 0 | 0 | 40 % |
+| Luzzara | – | – | 0 % |
 | Luzzi | 40 | 72.7 | 36.7 % |
 | MORANSENGO-TONENGO | 6.9 | 10 | 33.3 % |
 | MORRO REATINO 🔒 | 0 | 0 | 70 % |
@@ -3106,7 +3569,9 @@ and file fingerprints.
 | Macchia d'Isernia 🔒 | 0 | 0 | 40 % |
 | Macchiagodena | – | – | 0 % |
 | Macello 🔒 | 0 | 0 | 70 % |
+| Macerata | 0 | 0 | 3.3 % |
 | Macerata Campania 🔒 | 0 | 0 | 70 % |
+| Macerata Feltria 🔒 | 0 | 0 | 40 % |
 | Maclodio 🔒 | 0 | 0 | 70 % |
 | Macomer 🔒 | 0 | 0 | 40 % |
 | Macra | 0 | 0 | 36.7 % |
@@ -3121,6 +3586,7 @@ and file fingerprints.
 | Magenta 🔒 | 0 | 0 | 40 % |
 | Maggiora | – | – | 0 % |
 | Magherno | – | – | 0 % |
+| Magione 🔒 | 0 | 0 | 70 % |
 | Magisano 🔒 | 0 | 0 | 70 % |
 | Magliano Alfieri | – | – | 0 % |
 | Magliano Alpi | 0 | 0 | 40 % |
@@ -3128,11 +3594,13 @@ and file fingerprints.
 | Magliano Romano 🔒 | 0 | 0 | 70 % |
 | Magliano Sabina | – | – | 0 % |
 | Magliano Vetere 🔒 | 0 | 0 | 70 % |
+| Magliano in Toscana 🔒 | 0 | 0 | 40 % |
 | Maglie 🔒 | 0 | 0 | 70 % |
 | Magliolo | – | – | 0 % |
 | Maglione | – | – | 0 % |
 | Magnacavallo | – | – | 0 % |
 | Magnago | – | – | 0 % |
+| Magnano | – | – | 0 % |
 | Magnano In Riviera 🔒 | 0 | 0 | 70 % |
 | Magomadas | – | – | 0 % |
 | Magre' Sulla Strada Del Vino | – | – | 0 % |
@@ -3140,33 +3608,39 @@ and file fingerprints.
 | Maida | – | – | 0 % |
 | Maiera' 🔒 | 0 | 0 | 70 % |
 | Maierato 🔒 | 0 | 0 | 70 % |
+| Maiolati Spontini 🔒 | 0 | 0 | 70 % |
 | Maiori | – | – | 0 % |
 | Mairano | 65.1 | 100 | 40 % |
 | Maissana | – | – | 0 % |
 | Majano 🔒 | 0 | 0 | 70 % |
 | Malagnino | 61.6 | 100 | 30 % |
+| Malalbergo 🔒 | 0 | 0 | 40 % |
 | Malborghetto Valbruna 🔒 | 0 | 0 | 70 % |
 | Malcesine | – | – | 0 % |
 | Male' | – | – | 0 % |
 | Malegno | – | – | 0 % |
 | Maletto 🔒 | 0 | 0 | 70 % |
 | Malfa | 45.2 | 80 | 33.3 % |
+| Malgrate | – | – | 0 % |
 | Malito 🔒 | 0 | 0 | 70 % |
 | Mallare | 8 | 8.3 | 40 % |
 | Malles Venosta | – | – | 0 % |
 | Malnate | – | – | 0 % |
 | Malo | – | – | 0 % |
 | Malonno | – | – | 0 % |
+| Maltignano 🔒 | 0 | 0 | 40 % |
 | Malvagna | 30.6 | 72.7 | 36.7 % |
 | Malvicino | – | – | 0 % |
 | Malvito | 42.6 | 66.7 | 40 % |
 | Mammola 🔒 | 0 | 0 | 40 % |
 | Mamoiada | – | – | 0 % |
+| Manciano 🔒 | 0 | 0 | 70 % |
 | Mandanici | – | – | 0 % |
 | Mandas | 54.6 | 100 | 26.7 % |
 | Mandatoriccio | – | – | 0 % |
 | Mandela 🔒 | 0 | 0 | 70 % |
 | Mandello Vitta | – | – | 0 % |
+| Mandello del Lario | – | – | 0 % |
 | Manduria 🔒 | 0 | 0 | 40 % |
 | Manerba del Garda 🔒 | 0 | 0 | 40 % |
 | Manerbio | – | – | 0 % |
@@ -3174,6 +3648,7 @@ and file fingerprints.
 | Mango | 9.4 | 10 | 33.3 % |
 | Mangone | 23.3 | 50 | 40 % |
 | Maniace | 24.7 | 54.5 | 36.7 % |
+| Maniago 🔒 | 0 | 0 | 70 % |
 | Manocalzati 🔒 | 0 | 0 | 70 % |
 | Manoppello | – | – | 0 % |
 | Mansue' 🔒 | 0 | 0 | 40 % |
@@ -3186,10 +3661,12 @@ and file fingerprints.
 | Mappano | 0 | 0 | 36.7 % |
 | Mara 🔒 | 0 | 0 | 40 % |
 | Maracalagonis | – | – | 0 % |
+| Maranello | – | – | 0 % |
 | Marano Equo 🔒 | 0 | 0 | 70 % |
 | Marano Lagunare 🔒 | 0 | 0 | 70 % |
 | Marano Marchesato | – | – | 0 % |
 | Marano Principato | 64.5 | 100 | 33.3 % |
+| Marano Sul Panaro | – | – | 0 % |
 | Marano Ticino | – | – | 0 % |
 | Marano Vicentino 🔒 | 0 | 0 | 70 % |
 | Marano di Napoli 🔒 | 0 | 0 | 40 % |
@@ -3204,7 +3681,10 @@ and file fingerprints.
 | Marcetelli | 19.1 | 40 | 33.3 % |
 | Marcheno | – | – | 0 % |
 | Marchirolo | 9.4 | 10 | 33.3 % |
+| Marciana | – | – | 0 % |
+| Marciana Marina 🔒 | 0 | 0 | 40 % |
 | Marcianise 🔒 | 0 | 0 | 40 % |
+| Marciano della Chiana | – | – | 0 % |
 | Marcignago 🔒 | 0 | 0 | 70 % |
 | Marcon 🔒 | 0 | 0 | 70 % |
 | Marebbe | – | – | 0 % |
@@ -3214,6 +3694,7 @@ and file fingerprints.
 | Maretto | 0 | 0 | 30 % |
 | Margarita | – | – | 0 % |
 | Margherita di Savoia | 58 | 100 | 33.3 % |
+| Margno 🔒 | 0 | 0 | 40 % |
 | Mariana Mantovana 🔒 | 0 | 0 | 70 % |
 | Mariano Comense | – | – | 0 % |
 | Mariano del Friuli 🔒 | 0 | 0 | 70 % |
@@ -3224,6 +3705,7 @@ and file fingerprints.
 | Marineo 🔒 | 0 | 0 | 70 % |
 | Marino 🔒 | 0 | 0 | 70 % |
 | Marlengo | – | – | 0 % |
+| Marliana | – | – | 0 % |
 | Marmentino | 25.9 | 45.5 | 36.7 % |
 | Marmirolo | – | – | 0 % |
 | Marmora | 0 | 0 | 33.3 % |
@@ -3231,9 +3713,11 @@ and file fingerprints.
 | Marone | – | – | 0 % |
 | Maropati | 32.7 | 81.8 | 36.7 % |
 | Marostica 🔒 | 0 | 0 | 40 % |
+| Marradi 🔒 | 0 | 0 | 70 % |
 | Marrubiu | 71.3 | 100 | 33.3 % |
 | Marsaglia | 9 | 10 | 33.3 % |
 | Marsala | 67.9 | 100 | 36.7 % |
+| Marsciano | – | – | 0 % |
 | Marsico Nuovo | – | – | 0 % |
 | Marsicovetere | – | – | 0 % |
 | Marta 🔒 | 0 | 0 | 40 % |
@@ -3252,6 +3736,7 @@ and file fingerprints.
 | Martis | – | – | 0 % |
 | Martone 🔒 | 0 | 0 | 40 % |
 | Maruggio 🔒 | 0 | 0 | 40 % |
+| Marzabotto | – | – | 0 % |
 | Marzano 🔒 | 0 | 0 | 70 % |
 | Marzano Appio 🔒 | 0 | 0 | 70 % |
 | Marzano di Nola | 0 | 0 | 36.7 % |
@@ -3267,19 +3752,30 @@ and file fingerprints.
 | Masera' di Padova 🔒 | 0 | 0 | 70 % |
 | Maserada sul Piave | – | – | 0 % |
 | Masi 🔒 | 0 | 0 | 70 % |
+| Masi Torello 🔒 | 0 | 0 | 40 % |
 | Masio | – | – | 0 % |
 | Maslianico | – | – | 0 % |
 | Masone 🔒 | 0 | 0 | 70 % |
+| Massa 🔒 | 0 | 0 | 40 % |
+| Massa Lombarda | – | – | 0 % |
 | Massa Lubrense | 46.5 | 72.7 | 36.7 % |
+| Massa Marittima | – | – | 0 % |
+| Massa Martana 🔒 | 0 | 0 | 70 % |
 | Massa d'Albe 🔒 | 0 | 0 | 40 % |
 | Massa di Somma 🔒 | 0 | 0 | 40 % |
+| Massa e Cozzile | – | – | 0 % |
 | Massafra 🔒 | 0 | 0 | 40 % |
 | Massanzago 🔒 | 0 | 0 | 70 % |
+| Massarosa | 56.9 | 100 | 20 % |
+| Massazza | – | – | 0 % |
 | Massello | – | – | 0 % |
+| Masserano | – | – | 0 % |
+| Massignano 🔒 | 0 | 0 | 40 % |
 | Massimeno | – | – | 0 % |
 | Massimino | 10.8 | 12.5 | 26.7 % |
 | Massino Visconti | – | – | 0 % |
 | Masullas 🔒 | 0 | 0 | 40 % |
+| Matelica 🔒 | 0 | 0 | 70 % |
 | Matera 🔒 | 0 | 0 | 70 % |
 | Mathi | – | – | 0 % |
 | Matino 🔒 | 0 | 0 | 70 % |
@@ -3299,14 +3795,19 @@ and file fingerprints.
 | Meana di Susa | – | – | 0 % |
 | Mede 🔒 | 0 | 0 | 70 % |
 | Medea 🔒 | 0 | 0 | 70 % |
+| Medesano | 74.5 | 100 | 40 % |
+| Medicina | – | – | 0 % |
 | Mediglia 🔒 | 0 | 0 | 40 % |
 | Medolago 🔒 | 0 | 0 | 70 % |
 | Medole | – | – | 0 % |
+| Medolla | – | – | 0 % |
 | Meduna di Livenza 🔒 | 0 | 0 | 40 % |
+| Meduno 🔒 | 0 | 0 | 70 % |
 | Megliadino San Vitale 🔒 | 0 | 0 | 70 % |
 | Meina 🔒 | 0 | 0 | 40 % |
 | Melara | – | – | 0 % |
 | Melazzo | – | – | 0 % |
+| Meldola | – | – | 0 % |
 | Mele | – | – | 0 % |
 | Melegnano 🔒 | 0 | 0 | 40 % |
 | Melendugno 🔒 | 0 | 0 | 40 % |
@@ -3334,11 +3835,16 @@ and file fingerprints.
 | Meolo 🔒 | 0 | 0 | 70 % |
 | Merana | – | – | 0 % |
 | Merano | – | – | 0 % |
+| Merate 🔒 | 0 | 0 | 70 % |
 | Mercallo | – | – | 0 % |
+| Mercatello sul Metauro 🔒 | 0 | 0 | 40 % |
+| Mercatino Conca 🔒 | 0 | 0 | 40 % |
 | Mercato San Severino | 51.3 | 100 | 36.7 % |
+| Mercato Saraceno 🔒 | 0 | 0 | 70 % |
 | Mercenasco | – | – | 0 % |
 | Mercogliano 🔒 | 0 | 0 | 70 % |
 | Mereto di Tomba 🔒 | 0 | 0 | 70 % |
+| Mergo 🔒 | 0 | 0 | 70 % |
 | Meri' | 56.9 | 100 | 36.7 % |
 | Merlara 🔒 | 0 | 0 | 70 % |
 | Merone 🔒 | 0 | 0 | 70 % |
@@ -3346,12 +3852,14 @@ and file fingerprints.
 | Mese 🔒 | 0 | 0 | 70 % |
 | Mesenzana | 4.4 | 8.3 | 40 % |
 | Mesero | – | – | 0 % |
+| Mesola 🔒 | 0 | 0 | 70 % |
 | Mesoraca 🔒 | 0 | 0 | 70 % |
 | Messina | 71.1 | 100 | 30 % |
 | Mestrino 🔒 | 0 | 0 | 40 % |
 | Meta 🔒 | 0 | 0 | 70 % |
 | Mezzana | – | – | 0 % |
 | Mezzana Bigli | – | – | 0 % |
+| Mezzana Mortigliengo | – | – | 0 % |
 | Mezzana Rabattone | – | – | 0 % |
 | Mezzane di Sotto 🔒 | 0 | 0 | 70 % |
 | Mezzanego 🔒 | 0 | 0 | 70 % |
@@ -3363,6 +3871,7 @@ and file fingerprints.
 | Mezzoldo 🔒 | 0 | 0 | 70 % |
 | Mezzolombardo | – | – | 0 % |
 | Mezzomerico | – | – | 0 % |
+| Miagliano | – | – | 0 % |
 | Miane 🔒 | 0 | 0 | 40 % |
 | Miasino | 0 | 0 | 40 % |
 | Micigliano 🔒 | 0 | 0 | 40 % |
@@ -3384,10 +3893,12 @@ and file fingerprints.
 | Milzano | – | – | 0 % |
 | Mineo 🔒 | 0 | 0 | 40 % |
 | Minerbe 🔒 | 0 | 0 | 70 % |
+| Minerbio 🔒 | 0 | 0 | 40 % |
 | Minervino Murge | – | – | 0 % |
 | Minervino di Lecce 🔒 | 0 | 0 | 70 % |
 | Minori 🔒 | 0 | 0 | 70 % |
 | Minturno | – | – | 0 % |
+| Minucciano 🔒 | 0 | 0 | 40 % |
 | Mioglia 🔒 | 0 | 0 | 40 % |
 | Mira 🔒 | 0 | 0 | 40 % |
 | Mirabella Eclano | – | – | 0 % |
@@ -3396,21 +3907,27 @@ and file fingerprints.
 | Mirabello Sannitico 🔒 | 0 | 0 | 70 % |
 | Miradolo Terme | – | – | 0 % |
 | Miranda 🔒 | 0 | 0 | 40 % |
+| Mirandola | – | – | 0 % |
 | Mirano | – | – | 0 % |
 | Mirto | – | – | 0 % |
 | Misano di Gera D'Adda | – | – | 0 % |
 | Misilmeri 🔒 | 0 | 0 | 70 % |
+| Missaglia 🔒 | 0 | 0 | 70 % |
 | Missanello 🔒 | 0 | 0 | 40 % |
 | Misterbianco | 74.6 | 100 | 40 % |
 | Mistretta | – | – | 0 % |
 | Moasca | 0 | 0 | 23.3 % |
 | Moconesi 🔒 | 0 | 0 | 70 % |
+| Modena 🔒 | 0 | 0 | 70 % |
 | Modica 🔒 | 0 | 0 | 70 % |
+| Modigliana | – | – | 0 % |
 | Modolo 🔒 | 0 | 0 | 40 % |
 | Modugno 🔒 | 0 | 0 | 70 % |
 | Moena | – | – | 0 % |
+| Moggio 🔒 | 0 | 0 | 70 % |
 | Moggio Udinese 🔒 | 0 | 0 | 70 % |
 | Moglia | 67.1 | 100 | 40 % |
+| Mogliano | – | – | 0 % |
 | Mogliano Veneto | – | – | 0 % |
 | Mogorella | – | – | 0 % |
 | Mogoro 🔒 | 0 | 0 | 40 % |
@@ -3422,19 +3939,23 @@ and file fingerprints.
 | Moiola | 0 | 0 | 36.7 % |
 | Mola di Bari 🔒 | 0 | 0 | 40 % |
 | Molare | – | – | 0 % |
+| Molazzana 🔒 | 0 | 0 | 40 % |
 | Molfetta 🔒 | 0 | 0 | 70 % |
 | Molina Aterno | – | – | 0 % |
 | Molinara 🔒 | 0 | 0 | 70 % |
+| Molinella | 45.6 | 70 | 33.3 % |
 | Molini di Triora | 4.6 | 9.1 | 36.7 % |
 | Molino Dei Torti | – | – | 0 % |
 | Molise | – | – | 0 % |
 | Moliterno | – | – | 0 % |
 | Mollia | 7.2 | 8.3 | 40 % |
 | Molochio | – | – | 0 % |
+| Molteno 🔒 | 0 | 0 | 70 % |
 | Moltrasio 🔒 | 0 | 0 | 70 % |
 | Molveno | – | – | 0 % |
 | Mombaldone | 0 | 0 | 20 % |
 | Mombarcaro | – | – | 0 % |
+| Mombaroccio 🔒 | 0 | 0 | 70 % |
 | Mombaruzzo | 9.8 | 10 | 33.3 % |
 | Mombasiglio | 9.4 | 10 | 33.3 % |
 | Mombello Monferrato | – | – | 0 % |
@@ -3460,8 +3981,11 @@ and file fingerprints.
 | Moncenisio | – | – | 0 % |
 | Moncestino | 0 | 0 | 33.3 % |
 | Monchiero | 0 | 0 | 33.3 % |
+| Monchio delle Corti | 44 | 63.6 | 36.7 % |
 | Moncrivello 🔒 | 0 | 0 | 70 % |
 | Moncucco Torinese | 0 | 0 | 36.7 % |
+| Mondavio 🔒 | 0 | 0 | 40 % |
+| Mondolfo 🔒 | 0 | 0 | 40 % |
 | Mondovi | – | – | 0 % |
 | Mondragone 🔒 | 0 | 0 | 40 % |
 | Moneglia 🔒 | 0 | 0 | 70 % |
@@ -3471,9 +3995,11 @@ and file fingerprints.
 | Monforte d'Alba | 8.6 | 9.1 | 36.7 % |
 | Monfumo 🔒 | 0 | 0 | 70 % |
 | Mongardino 🔒 | 0 | 0 | 70 % |
+| Monghidoro | – | – | 0 % |
 | Mongiana 🔒 | 0 | 0 | 40 % |
 | Mongiardino Ligure 🔒 | 0 | 0 | 40 % |
 | Mongiuffi Melia | – | – | 0 % |
+| Mongrando | – | – | 0 % |
 | Mongrassano | 56.8 | 83.3 | 40 % |
 | Monguzzo 🔒 | 0 | 0 | 70 % |
 | Moniga del Garda 🔒 | 68.5 | 100 | 40 % |
@@ -3482,8 +4008,11 @@ and file fingerprints.
 | Monopoli | 72 | 100 | 40 % |
 | Monreale 🔒 | 0 | 0 | 40 % |
 | Monrupino Repentabor 🔒 | 0 | 0 | 70 % |
+| Monsampolo del Tronto 🔒 | 0 | 0 | 40 % |
+| Monsano 🔒 | 0 | 0 | 40 % |
 | Monselice 🔒 | 0 | 0 | 70 % |
 | Monserrato 🔒 | 0 | 0 | 40 % |
+| Monsummano Terme | – | – | 0 % |
 | Monta' | 55 | 80 | 33.3 % |
 | Montabone | 0 | 0 | 30 % |
 | Montacuto 🔒 | 0 | 0 | 40 % |
@@ -3491,23 +4020,27 @@ and file fingerprints.
 | Montagano 🔒 | 0 | 0 | 40 % |
 | Montagna in Valtellina 🔒 | 0 | 0 | 70 % |
 | Montagna sulla strada del vino | – | – | 0 % |
-| Montagnana | – | – | 0 % |
+| Montagnana | 0 | 0 | 36.7 % |
 | Montagnareale 🔒 | 0 | 0 | 70 % |
 | Montaguto 🔒 | 0 | 0 | 70 % |
+| Montaione 🔒 | 0 | 0 | 70 % |
 | Montalbano Elicona 🔒 | 0 | 0 | 40 % |
 | Montalbano Jonico 🔒 | 0 | 0 | 40 % |
+| Montalcino | – | – | 0 % |
 | Montaldeo | – | – | 0 % |
 | Montaldo Bormida | – | – | 0 % |
 | Montaldo Roero | – | – | 0 % |
 | Montaldo Scarampi | 0 | 0 | 30 % |
 | Montaldo Torinese | – | – | 0 % |
 | Montaldo di Mondovi 🔒 | 0 | 0 | 70 % |
+| Montale 🔒 | 0 | 0 | 40 % |
 | Montalenghe | – | – | 0 % |
 | Montallegro | 53.5 | 100 | 36.7 % |
 | Montalto Carpasio | 5 | 9.1 | 36.7 % |
 | Montalto Dora | – | – | 0 % |
 | Montalto Pavese | – | – | 0 % |
 | Montalto Uffugo | 58.8 | 100 | 33.3 % |
+| Montalto delle Marche 🔒 | 0 | 0 | 70 % |
 | Montalto di Castro 🔒 | 0 | 0 | 70 % |
 | Montanaro | – | – | 0 % |
 | Montanera | – | – | 0 % |
@@ -3517,16 +4050,30 @@ and file fingerprints.
 | Montasola | 48.2 | 63.6 | 36.7 % |
 | Montauro 🔒 | 0 | 0 | 70 % |
 | Montazzoli | 58.5 | 100 | 26.7 % |
+| Monte Argentario 🔒 | 0 | 0 | 40 % |
+| Monte Castello di Vibio 🔒 | 0 | 0 | 40 % |
+| Monte Cavallo | – | – | 0 % |
+| Monte Cerignone 🔒 | 0 | 0 | 40 % |
 | Monte Compatri 🔒 | 0 | 0 | 70 % |
 | Monte Cremasco | – | – | 0 % |
+| Monte Grimano Terme 🔒 | 0 | 0 | 40 % |
 | Monte Isola | – | – | 0 % |
+| Monte Marenzo 🔒 | 0 | 0 | 40 % |
+| Monte Porzio 🔒 | 0 | 0 | 40 % |
 | Monte Porzio Catone | – | – | 0 % |
+| Monte Roberto | 41.4 | 60 | 33.3 % |
 | Monte Romano 🔒 | 0 | 0 | 40 % |
 | Monte San Biagio 🔒 | 0 | 0 | 70 % |
 | Monte San Giacomo | – | – | 0 % |
 | Monte San Giovanni Campano 🔒 | 0 | 0 | 40 % |
 | Monte San Giovanni in Sabina | – | – | 0 % |
+| Monte San Giusto | – | – | 0 % |
+| Monte San Martino | – | – | 0 % |
+| Monte San Pietro | – | – | 0 % |
+| Monte San Savino 🔒 | 0 | 0 | 40 % |
+| Monte San Vito 🔒 | 0 | 0 | 70 % |
 | Monte Sant'Angelo | 63.6 | 91.7 | 40 % |
+| Monte Santa Maria Tiberina | – | – | 0 % |
 | Monte di Malo | – | – | 0 % |
 | Monte di Procida 🔒 | 0 | 0 | 40 % |
 | Montebello Ionico 🔒 | 0 | 0 | 40 % |
@@ -3539,31 +4086,52 @@ and file fingerprints.
 | Montebuono | 72.4 | 100 | 33.3 % |
 | Montecalvo Irpino | – | – | 0 % |
 | Montecalvo Versiggia | – | – | 0 % |
+| Montecalvo in Foglia 🔒 | 0 | 0 | 40 % |
+| Montecarlo 🔒 | 0 | 0 | 40 % |
+| Montecarotto 🔒 | 0 | 0 | 70 % |
+| Montecassiano | – | – | 0 % |
 | Montecastello 🔒 | 0 | 0 | 70 % |
+| Montecastrilli 🔒 | 0 | 0 | 40 % |
+| Montecatini Terme | – | – | 0 % |
+| Montecatini Val di Cecina | – | – | 0 % |
 | Montecchia di Crosara | – | – | 0 % |
+| Montecchio 🔒 | 0 | 0 | 70 % |
+| Montecchio Emilia | – | – | 0 % |
 | Montecchio Maggiore | – | – | 0 % |
 | Montecchio Precalcino 🔒 | 0 | 0 | 40 % |
 | Montechiaro D'Asti | 0 | 0 | 36.7 % |
 | Montechiaro d'Acqui | – | – | 0 % |
+| Montechiarugolo | 63.8 | 88.9 | 30 % |
 | Montecilfone 🔒 | 0 | 0 | 70 % |
 | Montecorice 🔒 | 0 | 0 | 40 % |
 | Montecorvino Pugliano | 62.7 | 100 | 36.7 % |
 | Montecorvino Rovella | 55.9 | 90.9 | 36.7 % |
+| Montecosaro | 0 | 0 | 3.3 % |
+| Montecreto 🔒 | 0 | 0 | 40 % |
+| Montedinove 🔒 | 0 | 0 | 40 % |
 | Montedoro 🔒 | 0 | 0 | 70 % |
 | Montefalcione 🔒 | 0 | 0 | 70 % |
+| Montefalco 🔒 | 0 | 0 | 70 % |
 | Montefalcone di Val Fortore | – | – | 0 % |
 | Montefalcone nel Sannio 🔒 | 0 | 0 | 70 % |
+| Montefano | – | – | 0 % |
+| Montefelcino 🔒 | 0 | 0 | 70 % |
 | Monteferrante 🔒 | 0 | 0 | 70 % |
 | Montefiascone 🔒 | 0 | 0 | 70 % |
 | Montefino 🔒 | 0 | 0 | 70 % |
+| Montefiore dell'Aso 🔒 | 0 | 0 | 40 % |
+| Montefiorino | – | – | 0 % |
 | Monteflavio | – | – | 0 % |
 | Monteforte Cilento 🔒 | 0 | 0 | 40 % |
 | Monteforte D'Alpone | – | – | 0 % |
 | Monteforte Irpino 🔒 | 0 | 0 | 70 % |
+| Montefranco 🔒 | 0 | 0 | 70 % |
 | Montefredane | – | – | 0 % |
 | Montefusco | – | – | 0 % |
+| Montegabbione 🔒 | 0 | 0 | 70 % |
 | Montegalda 🔒 | 0 | 0 | 70 % |
 | Montegaldella 🔒 | 0 | 0 | 70 % |
+| Montegallo 🔒 | 0 | 0 | 70 % |
 | Montegioco 🔒 | 0 | 0 | 40 % |
 | Montegiordano | – | – | 0 % |
 | Montegrino Valtravaglia | – | – | 0 % |
@@ -3571,27 +4139,35 @@ and file fingerprints.
 | Montegrosso d'Asti | 0 | 0 | 26.7 % |
 | Montegrotto Terme 🔒 | 0 | 0 | 70 % |
 | Monteiasi 🔒 | 0 | 0 | 40 % |
+| Montelabbate 🔒 | 0 | 0 | 40 % |
 | Montelanico | – | – | 0 % |
 | Montelapiano 🔒 | 0 | 0 | 70 % |
 | Monteleone Rocca Doria | – | – | 0 % |
 | Monteleone Sabino | – | – | 0 % |
+| Monteleone d'Orvieto 🔒 | 0 | 0 | 70 % |
 | Monteleone di Puglia 🔒 | 0 | 0 | 70 % |
+| Monteleone di Spoleto 🔒 | 0 | 0 | 70 % |
 | Montelepre | 57.8 | 91.7 | 40 % |
 | Montelibretti 🔒 | 0 | 0 | 70 % |
 | Montella 🔒 | 0 | 0 | 70 % |
 | Montello 🔒 | 0 | 0 | 70 % |
 | Montelongo 🔒 | 0 | 0 | 70 % |
 | Montelupo Albese | 8 | 8.3 | 40 % |
+| Montelupo Fiorentino | – | – | 0 % |
+| Montelupone | – | – | 0 % |
 | Montemaggiore Belsito 🔒 | 0 | 0 | 40 % |
 | Montemagno | – | – | 0 % |
 | Montemale di Cuneo | 8.3 | 9.1 | 36.7 % |
 | Montemarano | – | – | 0 % |
+| Montemarciano 🔒 | 0 | 0 | 70 % |
 | Montemarzino | – | – | 0 % |
 | Montemesola 🔒 | 0 | 0 | 40 % |
 | Montemezzo 🔒 | 0 | 0 | 70 % |
+| Montemignaio 🔒 | 0 | 0 | 70 % |
 | Montemiletto 🔒 | 0 | 0 | 40 % |
 | Montemilone 🔒 | 0 | 0 | 70 % |
 | Montemitro | 24.9 | 40 | 33.3 % |
+| Montemonaco 🔒 | 0 | 0 | 70 % |
 | Montemurro 🔒 | 0 | 0 | 40 % |
 | Montenars 🔒 | 0 | 0 | 70 % |
 | Montenero Sabino | – | – | 0 % |
@@ -3601,8 +4177,15 @@ and file fingerprints.
 | Monteodorisio | – | – | 0 % |
 | Montepaone 🔒 | 0 | 0 | 70 % |
 | Monteparano 🔒 | 0 | 0 | 40 % |
+| Monteprandone 🔒 | 0 | 0 | 40 % |
+| Montepulciano 🔒 | 0 | 0 | 40 % |
+| Monterchi | – | – | 0 % |
 | Montereale 🔒 | 0 | 0 | 70 % |
+| Montereale Valcellina 🔒 | 0 | 0 | 70 % |
+| Monterenzio 🔒 | 0 | 0 | 40 % |
+| Monteriggioni | – | – | 0 % |
 | Monteroduni 🔒 | 0 | 0 | 40 % |
+| Monteroni D'Arbia | – | – | 0 % |
 | Monteroni di Lecce 🔒 | 0 | 0 | 40 % |
 | Monterosi 🔒 | 0 | 0 | 70 % |
 | Monterosso Almo | – | – | 0 % |
@@ -3610,31 +4193,45 @@ and file fingerprints.
 | Monterosso Grana | 0 | 0 | 36.7 % |
 | Monterosso al Mare 🔒 | 0 | 0 | 70 % |
 | Monterotondo | 65.1 | 100 | 40 % |
+| Monterotondo Marittimo | – | – | 0 % |
 | Montesano Salentino 🔒 | 0 | 0 | 70 % |
 | Montesano sulla Marcellana 🔒 | 0 | 0 | 70 % |
 | Montesarchio 🔒 | 0 | 0 | 40 % |
 | Montescaglioso | – | – | 0 % |
 | Montescano | – | – | 0 % |
+| Montescudaio | – | – | 0 % |
+| Montese | – | – | 0 % |
 | Montesegale | – | – | 0 % |
 | Montesilvano 🔒 | 0 | 0 | 40 % |
+| Montespertoli | – | – | 0 % |
 | Monteu Roero | – | – | 0 % |
 | Monteu da Po | – | – | 0 % |
 | Montevago 🔒 | 0 | 0 | 70 % |
+| Montevarchi | – | – | 0 % |
+| Montevecchia 🔒 | 0 | 0 | 40 % |
 | Monteverde 🔒 | 0 | 0 | 70 % |
+| Monteverdi Marittimo | – | – | 0 % |
 | Monteviale 🔒 | 0 | 0 | 40 % |
 | Montezemolo 🔒 | 0 | 0 | 70 % |
 | Monti | – | – | 0 % |
+| Montiano 🔒 | 0 | 0 | 70 % |
 | Monticelli Brusati | 68.5 | 90 | 33.3 % |
 | Monticelli Pavese | – | – | 0 % |
 | Monticelli d'Ongina | – | – | 0 % |
+| Monticello Brianza | – | – | 0 % |
 | Monticello Conte Otto | – | – | 0 % |
 | Monticello D'Alba 🔒 | 0 | 0 | 70 % |
 | Montichiari 🔒 | 0 | 0 | 40 % |
+| Monticiano 🔒 | 0 | 0 | 40 % |
+| Montieri | – | – | 0 % |
 | Montiglio Monferrato | 8.3 | 8.3 | 40 % |
+| Montignoso 🔒 | 0 | 0 | 70 % |
 | Montirone 🔒 | 0 | 0 | 40 % |
 | Montjovet 🔒 | 0 | 0 | 70 % |
 | Montodine | – | – | 0 % |
 | Montoggio | – | – | 0 % |
+| Montone 🔒 | 0 | 0 | 40 % |
+| Montopoli In Val D'Arno 🔒 | 0 | 0 | 40 % |
 | Montopoli di Sabina | 52 | 100 | 33.3 % |
 | Montorfano 🔒 | 0 | 0 | 70 % |
 | Montorio Al Vomano 🔒 | 0 | 0 | 40 % |
@@ -3646,6 +4243,7 @@ and file fingerprints.
 | Montu' Beccaria 🔒 | 0 | 0 | 70 % |
 | Monvalle 🔒 | 0 | 0 | 70 % |
 | Monzambano 🔒 | 0 | 0 | 70 % |
+| Monzuno | – | – | 0 % |
 | Morano Calabro | – | – | 0 % |
 | Morano Sul Po | – | – | 0 % |
 | Moraro 🔒 | 0 | 0 | 70 % |
@@ -3654,6 +4252,7 @@ and file fingerprints.
 | Morbello | – | – | 0 % |
 | Morciano di Leuca | 37.6 | 60 | 33.3 % |
 | Morcone | – | – | 0 % |
+| Mordano | – | – | 0 % |
 | Morengo | 63.4 | 90 | 33.3 % |
 | Mores 🔒 | 0 | 0 | 40 % |
 | Moretta | – | – | 0 % |
@@ -3677,11 +4276,15 @@ and file fingerprints.
 | Morolo | – | – | 0 % |
 | Morozzo | – | – | 0 % |
 | Morra De Sanctis | – | – | 0 % |
+| Morro D'Alba | 56.5 | 83.3 | 40 % |
 | Morro D'Oro 🔒 | 0 | 0 | 40 % |
 | Morrone del Sannio 🔒 | 0 | 0 | 70 % |
+| Morrovalle | – | – | 0 % |
+| Morsano al Tagliamento 🔒 | 0 | 0 | 70 % |
 | Morsasco | – | – | 0 % |
 | Mortara 🔒 | 0 | 0 | 70 % |
 | Mortegliano 🔒 | 0 | 0 | 70 % |
+| Morterone 🔒 | 0 | 0 | 70 % |
 | Moruzzo 🔒 | 0 | 0 | 70 % |
 | Moscazzano | – | – | 0 % |
 | Moschiano | – | – | 0 % |
@@ -3700,6 +4303,7 @@ and file fingerprints.
 | Motta d'Affermo | – | – | 0 % |
 | Motta di Livenza | – | – | 0 % |
 | Mottafollone | 0 | 0 | 33.3 % |
+| Mottalciata | – | – | 0 % |
 | Motteggiana | – | – | 0 % |
 | Mottola 🔒 | 0 | 0 | 40 % |
 | Mozzagrogna | – | – | 0 % |
@@ -3707,15 +4311,18 @@ and file fingerprints.
 | Mozzate 🔒 | 0 | 0 | 70 % |
 | Mozzecane 🔒 | 0 | 0 | 40 % |
 | Mozzo | – | – | 0 % |
+| Muccia | – | – | 0 % |
 | Muggia 🔒 | 0 | 0 | 70 % |
 | Mugnano del Cardinale 🔒 | 0 | 0 | 40 % |
 | Mugnano di Napoli | – | – | 0 % |
+| Mulazzo 🔒 | 0 | 0 | 70 % |
 | Mura 🔒 | 0 | 0 | 70 % |
 | Muravera | 59.5 | 90 | 33.3 % |
 | Murazzano | – | – | 0 % |
 | Murello | – | – | 0 % |
 | Murialdo 🔒 | 0 | 0 | 70 % |
 | Murisengo | – | – | 0 % |
+| Murlo 🔒 | 0 | 0 | 40 % |
 | Muro Leccese 🔒 | 0 | 0 | 70 % |
 | Muro Lucano 🔒 | 0 | 0 | 70 % |
 | Muros 🔒 | 0 | 0 | 40 % |
@@ -3726,6 +4333,7 @@ and file fingerprints.
 | Mussolente | 70.7 | 100 | 40 % |
 | Mussomeli 🔒 | 0 | 0 | 70 % |
 | Muzzana del Turgnano 🔒 | 0 | 0 | 70 % |
+| Muzzano | – | – | 0 % |
 | Nago-Torbole | – | – | 0 % |
 | Nalles | – | – | 0 % |
 | Napoli | – | – | 0 % |
@@ -3733,6 +4341,7 @@ and file fingerprints.
 | Narcao 🔒 | 0 | 0 | 40 % |
 | Nardo' | 56.3 | 91.7 | 40 % |
 | Nardodipace 🔒 | 0 | 0 | 70 % |
+| Narni 🔒 | 0 | 0 | 40 % |
 | Naro 🔒 | 0 | 0 | 70 % |
 | Narzole | 4.8 | 9.1 | 36.7 % |
 | Nasino 🔒 | 0 | 0 | 40 % |
@@ -3758,11 +4367,14 @@ and file fingerprints.
 | Nerviano 🔒 | 0 | 0 | 70 % |
 | Nespolo 🔒 | 0 | 0 | 70 % |
 | Nesso | – | – | 0 % |
+| Netro | – | – | 0 % |
 | Nettuno | 64.9 | 100 | 33.3 % |
 | Neviano | – | – | 0 % |
+| Neviano Degli Arduini | – | – | 0 % |
 | Neviglie | 0 | 0 | 30 % |
 | Niardo | – | – | 0 % |
 | Nibbiola | – | – | 0 % |
+| Nibionno 🔒 | 0 | 0 | 40 % |
 | Nichelino | – | – | 0 % |
 | Nicolosi | 58.9 | 100 | 33.3 % |
 | Nicorvo 🔒 | 0 | 0 | 70 % |
@@ -3782,6 +4394,8 @@ and file fingerprints.
 | Nocera Inferiore 🔒 | 0 | 0 | 40 % |
 | Nocera Superiore | – | – | 0 % |
 | Nocera Terinese | – | – | 0 % |
+| Nocera Umbra 🔒 | 0 | 0 | 40 % |
+| Noceto | – | – | 0 % |
 | Noci 🔒 | 0 | 0 | 70 % |
 | Nociglia 🔒 | 0 | 0 | 40 % |
 | Noepoli 🔒 | 0 | 0 | 70 % |
@@ -3795,9 +4409,11 @@ and file fingerprints.
 | Noli | – | – | 0 % |
 | Nomaglio | – | – | 0 % |
 | Nomi | – | – | 0 % |
+| Nonantola | – | – | 0 % |
 | None | 0 | 0 | 33.3 % |
 | Noragugume | – | – | 0 % |
 | Norbello 🔒 | 0 | 0 | 70 % |
+| Norcia 🔒 | 0 | 0 | 70 % |
 | Norma | – | – | 0 % |
 | Nosate | 0 | 0 | 36.7 % |
 | Notaresco | – | – | 0 % |
@@ -3814,12 +4430,14 @@ and file fingerprints.
 | Nove 🔒 | 0 | 0 | 70 % |
 | Novedrate 🔒 | 0 | 0 | 40 % |
 | Novella | – | – | 0 % |
+| Novellara | – | – | 0 % |
 | Novello | 7.9 | 9.1 | 36.7 % |
 | Noventa Padovana 🔒 | 0 | 0 | 40 % |
 | Noventa Vicentina | 8.3 | 8.3 | 40 % |
-| Noventa di Piave | – | – | 0 % |
+| Noventa di Piave | 61.3 | 91.7 | 40 % |
 | Novi Ligure | – | – | 0 % |
 | Novi Velia 🔒 | 0 | 0 | 40 % |
+| Novi di Modena 🔒 | 0 | 0 | 40 % |
 | Noviglio | 67.8 | 100 | 40 % |
 | Novoli | – | – | 0 % |
 | Nucetto | – | – | 0 % |
@@ -3827,6 +4445,7 @@ and file fingerprints.
 | Nughedu Santa Vittoria | – | – | 0 % |
 | Nule 🔒 | 0 | 0 | 40 % |
 | Nulvi 🔒 | 0 | 0 | 70 % |
+| Numana 🔒 | 0 | 0 | 40 % |
 | Nuoro | – | – | 0 % |
 | Nurachi 🔒 | 0 | 0 | 70 % |
 | Nuragus 🔒 | 0 | 0 | 40 % |
@@ -3839,6 +4458,8 @@ and file fingerprints.
 | Nuvolento 🔒 | 0 | 0 | 70 % |
 | Nuvolera 🔒 | 0 | 0 | 70 % |
 | Nuxis 🔒 | 0 | 0 | 70 % |
+| Occhieppo Inferiore | – | – | 0 % |
+| Occhieppo Superiore | – | – | 0 % |
 | Occhiobello 🔒 | 0 | 0 | 70 % |
 | Occimiano | – | – | 0 % |
 | Ocre 🔒 | 0 | 0 | 40 % |
@@ -3847,9 +4468,12 @@ and file fingerprints.
 | Oderzo | – | – | 0 % |
 | Odolo 🔒 | 0 | 0 | 70 % |
 | Ofena 🔒 | 0 | 0 | 70 % |
+| Offagna 🔒 | 0 | 0 | 70 % |
 | Offanengo | 67.9 | 91.7 | 40 % |
+| Offida 🔒 | 0 | 0 | 40 % |
 | Offlaga 🔒 | 45.5 | 75 | 40 % |
 | Oggiona con Santo Stefano 🔒 | 0 | 0 | 70 % |
+| Oggiono 🔒 | 0 | 0 | 70 % |
 | Oglianico | – | – | 0 % |
 | Ogliastro Cilento 🔒 | 0 | 0 | 70 % |
 | Olbia | – | – | 0 % |
@@ -3861,12 +4485,15 @@ and file fingerprints.
 | Olevano di Lomellina | – | – | 0 % |
 | Olevano sul Tusciano 🔒 | 0 | 0 | 70 % |
 | Olgiate Comasco | – | – | 0 % |
+| Olgiate Molgora | – | – | 0 % |
 | Olgiate Olona | – | – | 0 % |
+| Olginate 🔒 | 0 | 0 | 70 % |
 | Oliena | – | – | 0 % |
 | Oliva Gessi | – | – | 0 % |
 | Olivadi | – | – | 0 % |
 | Oliveri | 62.8 | 100 | 33.3 % |
 | Oliveto Citra | – | – | 0 % |
+| Oliveto Lario 🔒 | 0 | 0 | 70 % |
 | Oliveto Lucano 🔒 | 0 | 0 | 40 % |
 | Olivetta San Michele | 0 | 0 | 33.3 % |
 | Olivola | – | – | 0 % |
@@ -3901,6 +4528,8 @@ and file fingerprints.
 | Orani 🔒 | 0 | 0 | 40 % |
 | Oratino 🔒 | 0 | 0 | 40 % |
 | Orbassano | 61.5 | 91.7 | 40 % |
+| Orbetello 🔒 | 0 | 0 | 70 % |
+| Orciano Pisano | – | – | 0 % |
 | Orco Feglino | – | – | 0 % |
 | Ordona | 47.9 | 63.6 | 36.7 % |
 | Orero 🔒 | 0 | 0 | 70 % |
@@ -3934,6 +4563,7 @@ and file fingerprints.
 | Ortacesus 🔒 | 0 | 0 | 40 % |
 | Orte | 0 | 0 | 36.7 % |
 | Ortelle | – | – | 0 % |
+| Ortignano Raggiolo 🔒 | 0 | 0 | 70 % |
 | Ortisei | – | – | 0 % |
 | Ortona | – | – | 0 % |
 | Ortona Dei Marsi | – | – | 0 % |
@@ -3941,6 +4571,7 @@ and file fingerprints.
 | Ortucchio 🔒 | 0 | 0 | 40 % |
 | Ortueri 🔒 | 0 | 0 | 40 % |
 | Orune | – | – | 0 % |
+| Orvieto | – | – | 0 % |
 | Orvinio 🔒 | 0 | 0 | 70 % |
 | Orzinuovi 🔒 | 66 | 100 | 40 % |
 | Orzivecchi 🔒 | 61.2 | 91.7 | 40 % |
@@ -3950,14 +4581,16 @@ and file fingerprints.
 | Osidda | – | – | 0 % |
 | Osiglia 🔒 | 0 | 0 | 70 % |
 | Osilo | – | – | 0 % |
+| Osimo 🔒 | 0 | 0 | 40 % |
 | Osini 🔒 | 0 | 0 | 70 % |
 | Osio Sopra 🔒 | 54.8 | 91.7 | 40 % |
 | Osio Sotto 🔒 | 66.4 | 100 | 40 % |
+| Osnago | – | – | 0 % |
 | Osoppo 🔒 | 0 | 0 | 70 % |
 | Ospedaletti | – | – | 0 % |
 | Ospedaletto (TN) | – | – | 0 % |
 | Ospedaletto D' Alpinolo | – | – | 0 % |
-| Ospedaletto Euganeo | – | – | 0 % |
+| Ospedaletto Euganeo | 58.4 | 90.9 | 36.7 % |
 | Ospitale di Cadore 🔒 | 0 | 0 | 70 % |
 | Ospitaletto | – | – | 0 % |
 | Ossana | – | – | 0 % |
@@ -3965,10 +4598,14 @@ and file fingerprints.
 | Ossimo | – | – | 0 % |
 | Ossona | 46.2 | 88.9 | 30 % |
 | Ostana | – | – | 0 % |
+| Ostellato | – | – | 0 % |
 | Ostiano 🔒 | 0 | 0 | 40 % |
 | Ostiglia 🔒 | 0 | 0 | 70 % |
+| Ostra 🔒 | 0 | 0 | 40 % |
+| Ostra Vetere 🔒 | 0 | 0 | 40 % |
 | Ostuni | – | – | 0 % |
 | Otranto 🔒 | 0 | 0 | 40 % |
+| Otricoli 🔒 | 0 | 0 | 40 % |
 | Ottana 🔒 | 0 | 0 | 70 % |
 | Ottati 🔒 | 0 | 0 | 70 % |
 | Ottaviano | 43.3 | 75 | 40 % |
@@ -3985,6 +4622,7 @@ and file fingerprints.
 | Ozegna | – | – | 0 % |
 | Ozieri 🔒 | 0 | 0 | 40 % |
 | Ozzano Monferrato | – | – | 0 % |
+| Ozzano dell'Emilia 🔒 | 0 | 0 | 40 % |
 | Ozzero | – | – | 0 % |
 | POPOLI TERME | – | – | 0 % |
 | Pabillonis | – | – | 0 % |
@@ -3992,8 +4630,10 @@ and file fingerprints.
 | Paceco 🔒 | 0 | 0 | 70 % |
 | Pacentro 🔒 | 0 | 0 | 70 % |
 | Pachino 🔒 | 0 | 0 | 40 % |
+| Paciano 🔒 | 0 | 0 | 70 % |
 | Padenghe sul Garda | – | – | 0 % |
 | Paderna | – | – | 0 % |
+| Paderno D'Adda 🔒 | 0 | 0 | 40 % |
 | Paderno Dugnano 🔒 | 0 | 0 | 70 % |
 | Paderno Franciacorta | 0 | 0 | 36.7 % |
 | Paderno Ponchielli | 56.7 | 91.7 | 40 % |
@@ -4009,16 +4649,20 @@ and file fingerprints.
 | Pagazzano | – | – | 0 % |
 | Pagliara | – | – | 0 % |
 | Paglieta | – | – | 0 % |
-| Pagnacco | – | – | 0 % |
+| Pagnacco | 50.9 | 83.3 | 40 % |
 | Pagno | – | – | 0 % |
+| Pagnona 🔒 | 0 | 0 | 70 % |
 | Pago Veiano | – | – | 0 % |
 | Pago del Vallo di Lauro | – | – | 0 % |
 | Paisco Loveno | – | – | 0 % |
 | Paitone 🔒 | 0 | 0 | 70 % |
 | Paladina 🔒 | 0 | 0 | 70 % |
+| Palagano | – | – | 0 % |
 | Palagianello 🔒 | 0 | 0 | 40 % |
 | Palagiano | 70.2 | 100 | 33.3 % |
 | Palagonia 🔒 | 0 | 0 | 40 % |
+| Palaia | – | – | 0 % |
+| Palanzano | – | – | 0 % |
 | Palata 🔒 | 0 | 0 | 70 % |
 | Palau | – | – | 0 % |
 | Palazzago | – | – | 0 % |
@@ -4030,6 +4674,7 @@ and file fingerprints.
 | Palazzolo Sull'Oglio | – | – | 0 % |
 | Palazzolo Vercellese | 6 | 11.1 | 30 % |
 | Palazzolo dello Stella 🔒 | 0 | 0 | 70 % |
+| Palazzuolo sul Senio | – | – | 0 % |
 | Palena | – | – | 0 % |
 | Palermiti 🔒 | 0 | 0 | 70 % |
 | Palermo | – | – | 0 % |
@@ -4045,6 +4690,7 @@ and file fingerprints.
 | Palmariggi 🔒 | 0 | 0 | 70 % |
 | Palmas Arborea | – | – | 0 % |
 | Palmi | – | – | 0 % |
+| Palmiano 🔒 | 0 | 0 | 40 % |
 | Palmoli | 46.4 | 72.7 | 36.7 % |
 | Palo del Colle 🔒 | 0 | 0 | 70 % |
 | Palombara Sabina 🔒 | 0 | 0 | 70 % |
@@ -4061,6 +4707,7 @@ and file fingerprints.
 | Panchia' | – | – | 0 % |
 | Pandino | – | – | 0 % |
 | Panettieri 🔒 | 0 | 0 | 40 % |
+| Panicale 🔒 | 0 | 0 | 70 % |
 | Pannarano | – | – | 0 % |
 | Panni 🔒 | 0 | 0 | 70 % |
 | Pantelleria 🔒 | 0 | 0 | 40 % |
@@ -4078,23 +4725,29 @@ and file fingerprints.
 | Parete | – | – | 0 % |
 | Pareto | – | – | 0 % |
 | Parghelia | 42.5 | 66.7 | 40 % |
+| Parlasco 🔒 | 0 | 0 | 70 % |
+| Parma | – | – | 0 % |
 | Parodi Ligure | – | – | 0 % |
 | Paroldo | 0 | 0 | 23.3 % |
 | Parolise 🔒 | 0 | 0 | 70 % |
 | Parona | – | – | 0 % |
+| Parrano 🔒 | 0 | 0 | 70 % |
 | Parre 🔒 | 0 | 0 | 70 % |
 | Partanna 🔒 | 0 | 0 | 70 % |
 | Partinico 🔒 | 0 | 0 | 40 % |
 | Paruzzaro | 0 | 0 | 36.7 % |
 | Parzanica 🔒 | 0 | 0 | 40 % |
 | Pasian di Prato 🔒 | 0 | 0 | 70 % |
+| Pasiano di Pordenone 🔒 | 0 | 0 | 70 % |
 | Paspardo | – | – | 0 % |
 | Passerano Marmorito 🔒 | 0 | 0 | 70 % |
+| Passignano sul Trasimeno 🔒 | 0 | 0 | 70 % |
 | Passirano | – | – | 0 % |
 | Pastena | – | – | 0 % |
 | Pastorano 🔒 | 0 | 0 | 70 % |
 | Pastrengo 🔒 | 0 | 0 | 70 % |
 | Pasturana | – | – | 0 % |
+| Pasturo 🔒 | 0 | 0 | 40 % |
 | Paterno 🔒 | 0 | 0 | 40 % |
 | Paterno Calabro 🔒 | 0 | 0 | 40 % |
 | Paterno' | 44.9 | 75 | 40 % |
@@ -4114,7 +4767,9 @@ and file fingerprints.
 | Pavia di Udine 🔒 | 0 | 0 | 70 % |
 | Pavone Canavese | – | – | 0 % |
 | Pavone del Mella 🔒 | 0 | 0 | 70 % |
+| Pavullo Nel Frignano | – | – | 0 % |
 | Pazzano 🔒 | 0 | 0 | 70 % |
+| Peccioli | – | – | 0 % |
 | Pecetto Torinese | 0 | 0 | 36.7 % |
 | Pecetto di Valenza 🔒 | 0 | 0 | 70 % |
 | Pedara | – | – | 0 % |
@@ -4125,14 +4780,19 @@ and file fingerprints.
 | Pedivigliano 🔒 | 0 | 0 | 70 % |
 | Pedrengo 🔒 | 62 | 91.7 | 40 % |
 | Peglio 🔒 | 0 | 0 | 70 % |
+| Peglio 🔒 | 0 | 0 | 70 % |
 | Pegognaga 🔒 | 0 | 0 | 70 % |
 | Peia | – | – | 0 % |
 | Peio | – | – | 0 % |
+| Pelago | – | – | 0 % |
 | Pella | 0 | 0 | 40 % |
+| Pellegrino Parmense | – | – | 0 % |
 | Pellezzano | 63.2 | 100 | 40 % |
 | Pellizzano | – | – | 0 % |
 | Pelugo | – | – | 0 % |
 | Penango | 0 | 0 | 33.3 % |
+| Penna In Teverina 🔒 | 0 | 0 | 70 % |
+| Penna San Giovanni | – | – | 0 % |
 | Penna Sant'Andrea 🔒 | 0 | 0 | 70 % |
 | Pennadomo | – | – | 0 % |
 | Pennapiedimonte | – | – | 0 % |
@@ -4148,8 +4808,10 @@ and file fingerprints.
 | Pereto 🔒 | 0 | 0 | 40 % |
 | Perfugas 🔒 | 0 | 0 | 40 % |
 | Pergine Valsugana | – | – | 0 % |
+| Pergola 🔒 | 0 | 0 | 40 % |
 | Perinaldo | 0 | 0 | 30 % |
 | Perito 🔒 | 0 | 0 | 70 % |
+| Perledo 🔒 | 0 | 0 | 40 % |
 | Perletto | 0 | 0 | 33.3 % |
 | Perlo | – | – | 0 % |
 | Perloz 🔒 | 0 | 0 | 40 % |
@@ -4164,14 +4826,19 @@ and file fingerprints.
 | Pertica Bassa 🔒 | 0 | 0 | 70 % |
 | Pertosa | – | – | 0 % |
 | Pertusio | – | – | 0 % |
+| Perugia | – | – | 0 % |
+| Pesaro | – | – | 0 % |
+| Pescaglia 🔒 | 0 | 0 | 40 % |
 | Pescantina 🔒 | 0 | 0 | 70 % |
 | Pescara | – | – | 0 % |
 | Pescarolo Ed Uniti | – | – | 0 % |
 | Pescasseroli 🔒 | 0 | 0 | 40 % |
+| Pescate | – | – | 0 % |
 | Pesche 🔒 | 0 | 0 | 70 % |
 | Peschici 🔒 | 0 | 0 | 70 % |
 | Peschiera Borromeo | – | – | 0 % |
 | Peschiera del Garda | 66.4 | 90.9 | 36.7 % |
+| Pescia 🔒 | 0 | 0 | 70 % |
 | Pescina | – | – | 0 % |
 | Pesco Sannita 🔒 | 0 | 0 | 70 % |
 | Pescocostanzo 🔒 | 0 | 0 | 70 % |
@@ -4191,11 +4858,14 @@ and file fingerprints.
 | Petralia Sottana | – | – | 0 % |
 | Petrella Salto 🔒 | 0 | 0 | 70 % |
 | Petrella Tifernina | – | – | 0 % |
+| Petriano 🔒 | 0 | 0 | 40 % |
+| Petriolo | – | – | 0 % |
 | Petrizzi | – | – | 0 % |
 | Petrona 🔒 | 0 | 0 | 70 % |
 | Petrosino 🔒 | 0 | 0 | 40 % |
 | Petruro Irpino 🔒 | 0 | 0 | 70 % |
 | Pettenasco | – | – | 0 % |
+| Pettinengo | – | – | 0 % |
 | Pettineo 🔒 | 0 | 0 | 40 % |
 | Pettoranello del Molise 🔒 | 0 | 0 | 40 % |
 | Pettorano sul Gizio | – | – | 0 % |
@@ -4212,7 +4882,9 @@ and file fingerprints.
 | Piana Crixia | – | – | 0 % |
 | Piana Degli Albanesi 🔒 | 0 | 0 | 40 % |
 | Piana di Monte Verna 🔒 | 0 | 0 | 70 % |
+| Piancastagnaio 🔒 | 0 | 0 | 40 % |
 | Piancogno 🔒 | 72 | 100 | 40 % |
+| Piandimeleto 🔒 | 0 | 0 | 40 % |
 | Piane Crati | – | – | 0 % |
 | Pianella 🔒 | 0 | 0 | 70 % |
 | Pianello Val Tidone 🔒 | 0 | 0 | 70 % |
@@ -4225,13 +4897,16 @@ and file fingerprints.
 | Pianiga 🔒 | 0 | 0 | 40 % |
 | Piano di Sorrento | 64.2 | 100 | 36.7 % |
 | Pianopoli | – | – | 0 % |
+| Pianoro | – | – | 0 % |
 | Piansano | – | – | 0 % |
 | Piantedo 🔒 | 0 | 0 | 70 % |
 | Piario | – | – | 0 % |
 | Piasco | – | – | 0 % |
 | Piateda 🔒 | 0 | 0 | 70 % |
+| Piatto | – | – | 0 % |
 | Piazza Armerina 🔒 | 0 | 0 | 70 % |
 | Piazza Brembana 🔒 | 0 | 0 | 70 % |
+| Piazza al Serchio | – | – | 0 % |
 | Piazzatorre 🔒 | 0 | 0 | 70 % |
 | Piazzola Sul Brenta 🔒 | 0 | 0 | 40 % |
 | Piazzolo 🔒 | 0 | 0 | 70 % |
@@ -4240,9 +4915,12 @@ and file fingerprints.
 | Picinisco 🔒 | 0 | 0 | 40 % |
 | Pico | 51.5 | 88.9 | 30 % |
 | Piea | 0 | 0 | 33.3 % |
+| Piedicavallo | – | – | 0 % |
 | Piedimonte Etneo 🔒 | 0 | 0 | 40 % |
 | Piedimonte Matese 🔒 | 0 | 0 | 40 % |
 | Piedimonte San Germano | 51.4 | 100 | 26.7 % |
+| Piegaro 🔒 | 0 | 0 | 70 % |
+| Pienza 🔒 | 0 | 0 | 70 % |
 | Pieranica | – | – | 0 % |
 | Pietra De' Giorgi | 0 | 0 | 26.7 % |
 | Pietra Ligure | – | – | 0 % |
@@ -4256,6 +4934,7 @@ and file fingerprints.
 | Pietraferrazzana 🔒 | 0 | 0 | 40 % |
 | Pietrafitta | – | – | 0 % |
 | Pietragalla | 0 | 0 | 36.7 % |
+| Pietralunga 🔒 | 0 | 0 | 40 % |
 | Pietramelara 🔒 | 0 | 0 | 40 % |
 | Pietramontecorvino | 47.3 | 75 | 40 % |
 | Pietranico 🔒 | 0 | 0 | 70 % |
@@ -4264,22 +4943,30 @@ and file fingerprints.
 | Pietraperzia | – | – | 0 % |
 | Pietraporzio | 4.6 | 9.1 | 36.7 % |
 | Pietraroja | – | – | 0 % |
+| Pietrarubbia 🔒 | 0 | 0 | 40 % |
+| Pietrasanta | 65.6 | 100 | 40 % |
 | Pietrastornina 🔒 | 0 | 0 | 70 % |
 | Pietravairano | – | – | 0 % |
 | Pietrelcina 🔒 | 0 | 0 | 70 % |
 | Pieve Albignola | – | – | 0 % |
 | Pieve D'Olmi | – | – | 0 % |
 | Pieve Emanuele 🔒 | 63.8 | 100 | 40 % |
+| Pieve Fosciana | – | – | 0 % |
 | Pieve Ligure 🔒 | 0 | 0 | 70 % |
 | Pieve Porto Morone | – | – | 0 % |
 | Pieve San Giacomo | – | – | 0 % |
+| Pieve Santo Stefano | – | – | 0 % |
 | Pieve Tesino | – | – | 0 % |
+| Pieve Torina | – | – | 0 % |
+| Pieve a Nievole 🔒 | 0 | 0 | 40 % |
 | Pieve del Cairo | – | – | 0 % |
 | Pieve del Grappa 🔒 | 0 | 0 | 70 % |
 | Pieve di Bono-Prezzo | – | – | 0 % |
 | Pieve di Cadore | – | – | 0 % |
+| Pieve di Cento | – | – | 0 % |
 | Pieve di Soligo 🔒 | 0 | 0 | 70 % |
 | Pieve di Teco 🔒 | 0 | 0 | 70 % |
+| Pievepelago 🔒 | 0 | 0 | 40 % |
 | Piglio | – | – | 0 % |
 | Pigna | 0 | 0 | 36.7 % |
 | Pignataro Interamna | – | – | 0 % |
@@ -4297,19 +4984,24 @@ and file fingerprints.
 | Pineto | – | – | 0 % |
 | Pino D'Asti | 0 | 0 | 30 % |
 | Pino Torinese 🔒 | 0 | 0 | 40 % |
+| Pinzano al Tagliamento 🔒 | 0 | 0 | 70 % |
 | Pinzolo | – | – | 0 % |
+| Piobbico 🔒 | 0 | 0 | 40 % |
 | Piobesi D'Alba | 0 | 0 | 40 % |
 | Piobesi Torinese | 0 | 0 | 36.7 % |
 | Piode | – | – | 0 % |
 | Pioltello 🔒 | 59.2 | 83.3 | 40 % |
+| Piombino 🔒 | 0 | 0 | 40 % |
 | Piombino Dese 🔒 | 0 | 0 | 40 % |
+| Pioraco | – | – | 0 % |
 | Piossasco | – | – | 0 % |
 | Piova' Massaia | 7.9 | 9.1 | 36.7 % |
-| Piove di Sacco | – | – | 0 % |
+| Piove di Sacco | 74.8 | 100 | 36.7 % |
 | Piovene Rocchette 🔒 | 0 | 0 | 40 % |
 | Piozzano 🔒 | 0 | 0 | 40 % |
 | Piozzo | 0 | 0 | 36.7 % |
 | Piraino 🔒 | 0 | 0 | 70 % |
+| Pisa | – | – | 0 % |
 | Pisano | 0 | 0 | 26.7 % |
 | Piscina | – | – | 0 % |
 | Piscinas 🔒 | 0 | 0 | 70 % |
@@ -4317,6 +5009,8 @@ and file fingerprints.
 | Pisogne 🔒 | 0 | 0 | 70 % |
 | Pisoniano 🔒 | 0 | 0 | 70 % |
 | Pisticci | – | – | 0 % |
+| Pistoia | – | – | 0 % |
+| Pitigliano 🔒 | 0 | 0 | 70 % |
 | Piubega | – | – | 0 % |
 | Piuro 🔒 | 0 | 0 | 70 % |
 | Piverone | – | – | 0 % |
@@ -4337,9 +5031,11 @@ and file fingerprints.
 | Plodio | 0 | 0 | 33.3 % |
 | Pocapaglia | 0 | 0 | 26.7 % |
 | Pocenia 🔒 | 0 | 0 | 70 % |
+| Podenzana | 57.4 | 100 | 30 % |
 | Podenzano | – | – | 0 % |
 | Pofi | – | – | 0 % |
 | Poggiardo 🔒 | 0 | 0 | 70 % |
+| Poggibonsi | – | – | 0 % |
 | Poggio Bustone | – | – | 0 % |
 | Poggio Catino 🔒 | 0 | 0 | 70 % |
 | Poggio Imperiale 🔒 | 0 | 0 | 70 % |
@@ -4347,9 +5043,13 @@ and file fingerprints.
 | Poggio Moiano 🔒 | 0 | 0 | 70 % |
 | Poggio Nativo | 45.4 | 83.3 | 40 % |
 | Poggio Picenze | – | – | 0 % |
+| Poggio Renatico 🔒 | 0 | 0 | 70 % |
 | Poggio Rusco 🔒 | 0 | 0 | 40 % |
 | Poggio San Lorenzo | – | – | 0 % |
+| Poggio San Marcello 🔒 | 0 | 0 | 70 % |
+| Poggio San Vicino | – | – | 0 % |
 | Poggio Sannita 🔒 | 0 | 0 | 70 % |
+| Poggiodomo 🔒 | 0 | 0 | 70 % |
 | Poggiofiorito 🔒 | 0 | 0 | 70 % |
 | Poggiomarino | – | – | 0 % |
 | Poggioreale 🔒 | 0 | 0 | 70 % |
@@ -4362,22 +5062,30 @@ and file fingerprints.
 | Poiana Maggiore 🔒 | 0 | 0 | 40 % |
 | Poirino 🔒 | 0 | 0 | 70 % |
 | Polaveno | – | – | 0 % |
+| Polcenigo 🔒 | 0 | 0 | 70 % |
 | Polesella | – | – | 0 % |
+| Polesine Zibello 🔒 | 0 | 0 | 70 % |
 | Poli | – | – | 0 % |
 | Polia | 31.6 | 70 | 33.3 % |
 | Policoro 🔒 | 0 | 0 | 40 % |
 | Polignano a Mare | – | – | 0 % |
+| Polinago | 9 | 10 | 33.3 % |
+| Polino 🔒 | 0 | 0 | 70 % |
 | Polistena 🔒 | 0 | 0 | 70 % |
 | Polizzi Generosa 🔒 | 0 | 0 | 40 % |
 | Polla 🔒 | 0 | 0 | 40 % |
 | Pollein 🔒 | 0 | 0 | 70 % |
 | Pollena Trocchia 🔒 | 0 | 0 | 70 % |
+| Pollenza | 0 | 0 | 3.3 % |
 | Pollica | 58.9 | 100 | 33.3 % |
 | Pollina 🔒 | 0 | 0 | 40 % |
+| Pollone | – | – | 0 % |
 | Pollutri | 39.1 | 72.7 | 36.7 % |
 | Polonghera | 8.6 | 9.1 | 36.7 % |
 | Polpenazze del Garda 🔒 | 0 | 0 | 70 % |
 | Polverara | – | – | 0 % |
+| Polverigi 🔒 | 0 | 0 | 40 % |
+| Pomarance 🔒 | 0 | 0 | 70 % |
 | Pomaretto | – | – | 0 % |
 | Pomarico | – | – | 0 % |
 | Pomaro Monferrato 🔒 | 0 | 0 | 70 % |
@@ -4391,12 +5099,16 @@ and file fingerprints.
 | Pomponesco 🔒 | 0 | 0 | 70 % |
 | Pompu 🔒 | 0 | 0 | 40 % |
 | Poncarale 🔒 | 0 | 0 | 40 % |
+| Ponderano | – | – | 0 % |
 | Ponna | – | – | 0 % |
+| Ponsacco | – | – | 0 % |
 | Ponso 🔒 | 0 | 0 | 70 % |
 | Pont Canavese | – | – | 0 % |
 | Pont-Saint-Martin 🔒 | 0 | 0 | 70 % |
+| Pontassieve | – | – | 0 % |
 | Pontboset 🔒 | 0 | 0 | 40 % |
 | Ponte 🔒 | 0 | 0 | 70 % |
+| Ponte Buggianese | – | – | 0 % |
 | Ponte Gardena | – | – | 0 % |
 | Ponte In Valtellina 🔒 | 0 | 0 | 70 % |
 | Ponte Lambro 🔒 | 0 | 0 | 40 % |
@@ -4415,9 +5127,10 @@ and file fingerprints.
 | Pontecorvo | – | – | 0 % |
 | Pontecurone 🔒 | 0 | 0 | 70 % |
 | Pontedassio | – | – | 0 % |
+| Pontedera | – | – | 0 % |
 | Pontelandolfo 🔒 | 0 | 0 | 70 % |
 | Pontelatone 🔒 | 0 | 0 | 70 % |
-| Pontelongo | – | – | 0 % |
+| Pontelongo | 61.8 | 100 | 40 % |
 | Pontenure | – | – | 0 % |
 | Ponteranica | – | – | 0 % |
 | Pontestura | – | – | 0 % |
@@ -4430,11 +5143,17 @@ and file fingerprints.
 | Pontinvrea | 0 | 0 | 23.3 % |
 | Pontirolo Nuovo | – | – | 0 % |
 | Pontoglio | – | – | 0 % |
+| Pontremoli | – | – | 0 % |
 | Ponza 🔒 | 0 | 0 | 40 % |
 | Ponzano Monferrato | – | – | 0 % |
 | Ponzano Romano | 10.7 | 20 | 33.3 % |
 | Ponzano Veneto | – | – | 0 % |
 | Ponzone | – | – | 0 % |
+| Poppi | – | – | 0 % |
+| Porano 🔒 | 0 | 0 | 70 % |
+| Porcari | 58 | 100 | 36.7 % |
+| Porcia 🔒 | 0 | 0 | 70 % |
+| Pordenone 🔒 | 0 | 0 | 70 % |
 | Porlezza | – | – | 0 % |
 | Pornassio | – | – | 0 % |
 | Porpetto 🔒 | 0 | 0 | 70 % |
@@ -4443,12 +5162,15 @@ and file fingerprints.
 | Porte | – | – | 0 % |
 | Porte di Rendena | – | – | 0 % |
 | Portici 🔒 | 0 | 0 | 70 % |
+| Portico E San Benedetto | – | – | 0 % |
 | Portico di Caserta 🔒 | 0 | 0 | 70 % |
 | Portigliola 🔒 | 0 | 0 | 70 % |
+| Porto Azzurro 🔒 | 0 | 0 | 70 % |
 | Porto Ceresio 🔒 | 0 | 0 | 70 % |
 | Porto Cesareo 🔒 | 0 | 0 | 70 % |
 | Porto Empedocle 🔒 | 0 | 0 | 40 % |
 | Porto Mantovano | – | – | 0 % |
+| Porto Recanati | 0 | 0 | 3.3 % |
 | Porto Tolle 🔒 | 0 | 0 | 70 % |
 | Porto Torres | – | – | 0 % |
 | Porto Valtravaglia | – | – | 0 % |
@@ -4456,10 +5178,13 @@ and file fingerprints.
 | Porto Viro | – | – | 0 % |
 | Portobuffole' 🔒 | 0 | 0 | 40 % |
 | Portocannone 🔒 | 0 | 0 | 40 % |
+| Portoferraio 🔒 | 0 | 0 | 70 % |
 | Portofino 🔒 | 0 | 0 | 70 % |
 | Portogruaro | – | – | 0 % |
+| Portomaggiore | – | – | 0 % |
 | Portopalo di Capo Passero 🔒 | 0 | 0 | 40 % |
 | Portoscuso 🔒 | 0 | 0 | 40 % |
+| Portula | – | – | 0 % |
 | Posada 🔒 | 0 | 0 | 40 % |
 | Posina | – | – | 0 % |
 | Positano 🔒 | 0 | 0 | 70 % |
@@ -4471,9 +5196,11 @@ and file fingerprints.
 | Postiglione 🔒 | 0 | 0 | 70 % |
 | Postua | – | – | 0 % |
 | Potenza 🔒 | 0 | 0 | 70 % |
+| Potenza Picena | – | – | 0 % |
 | Pove del Grappa 🔒 | 0 | 0 | 70 % |
 | Povegliano 🔒 | 0 | 0 | 40 % |
 | Povegliano Veronese 🔒 | 0 | 0 | 70 % |
+| Poviglio 🔒 | 0 | 0 | 40 % |
 | Povoletto 🔒 | 0 | 0 | 70 % |
 | Pozzaglia Sabina 🔒 | 0 | 0 | 70 % |
 | Pozzaglio ed Uniti 🔒 | 0 | 0 | 70 % |
@@ -4485,7 +5212,7 @@ and file fingerprints.
 | Pozzoleone 🔒 | 0 | 0 | 70 % |
 | Pozzolo Formigaro | – | – | 0 % |
 | Pozzomaggiore | – | – | 0 % |
-| Pozzonovo | – | – | 0 % |
+| Pozzonovo | 11.3 | 11.1 | 30 % |
 | Pozzuoli 🔒 | 0 | 0 | 40 % |
 | Pozzuolo Martesana | – | – | 0 % |
 | Pozzuolo del Friuli 🔒 | 0 | 0 | 70 % |
@@ -4498,6 +5225,7 @@ and file fingerprints.
 | Pralboino | – | – | 0 % |
 | Prali | – | – | 0 % |
 | Pralormo | – | – | 0 % |
+| Pralungo | – | – | 0 % |
 | Pramaggiore | – | – | 0 % |
 | Pramollo | – | – | 0 % |
 | Prarolo | 0 | 0 | 33.3 % |
@@ -4507,6 +5235,7 @@ and file fingerprints.
 | Prata Camportaccio | – | – | 0 % |
 | Prata D'Ansidonia 🔒 | 0 | 0 | 70 % |
 | Prata Sannita 🔒 | 0 | 0 | 70 % |
+| Prata di Pordenone 🔒 | 0 | 0 | 70 % |
 | Prata di Principato Ultra 🔒 | 0 | 0 | 70 % |
 | Pratella 🔒 | 0 | 0 | 70 % |
 | Pratiglione | – | – | 0 % |
@@ -4515,10 +5244,15 @@ and file fingerprints.
 | Prato allo Stelvio | – | – | 0 % |
 | Pratola Peligna 🔒 | 0 | 0 | 70 % |
 | Pratola Serra | – | – | 0 % |
+| Pratovecchio Stia 🔒 | 0 | 0 | 70 % |
+| Pravisdomini 🔒 | 0 | 0 | 70 % |
+| Pray | – | – | 0 % |
 | Prazzo | 0 | 0 | 40 % |
 | Pre'-saint-didier 🔒 | 0 | 0 | 70 % |
 | Precenicco 🔒 | 0 | 0 | 70 % |
+| Preci 🔒 | 0 | 0 | 70 % |
 | Predaia | – | – | 0 % |
+| Predappio | – | – | 0 % |
 | Predazzo | – | – | 0 % |
 | Predoi | – | – | 0 % |
 | Predore | – | – | 0 % |
@@ -4526,7 +5260,9 @@ and file fingerprints.
 | Preganziol 🔒 | 0 | 0 | 70 % |
 | Pregnana Milanese | – | – | 0 % |
 | Prela' | 0 | 0 | 33.3 % |
+| Premana 🔒 | 0 | 0 | 70 % |
 | Premariacco 🔒 | 0 | 0 | 70 % |
+| Premilcuore | – | – | 0 % |
 | Premolo 🔒 | 0 | 0 | 70 % |
 | Preone 🔒 | 0 | 0 | 70 % |
 | Prepotto 🔒 | 0 | 0 | 70 % |
@@ -4539,6 +5275,8 @@ and file fingerprints.
 | Prezza | – | – | 0 % |
 | Priero | 0 | 0 | 33.3 % |
 | Prignano Cilento | – | – | 0 % |
+| Prignano sulla Secchia | – | – | 0 % |
+| Primaluna 🔒 | 0 | 0 | 40 % |
 | Primiero San Martino di Castrozza 🔒 | 0 | 0 | 40 % |
 | Priocca | – | – | 0 % |
 | Priola | 0 | 0 | 23.3 % |
@@ -4569,8 +5307,10 @@ and file fingerprints.
 | Quagliuzzo | – | – | 0 % |
 | Qualiano | 21.6 | 33.3 | 40 % |
 | Quaranti | 0 | 0 | 36.7 % |
+| Quaregna Cerreto 🔒 | 0 | 0 | 70 % |
 | Quargnento 🔒 | 0 | 0 | 40 % |
 | Quarona | 0 | 0 | 36.7 % |
+| Quarrata 🔒 | 0 | 0 | 40 % |
 | Quart 🔒 | 0 | 0 | 70 % |
 | Quarto | 70.4 | 100 | 40 % |
 | Quarto D'Altino 🔒 | 0 | 0 | 40 % |
@@ -4578,6 +5318,7 @@ and file fingerprints.
 | Quartucciu | – | – | 0 % |
 | Quassolo | – | – | 0 % |
 | Quattordio 🔒 | 0 | 0 | 40 % |
+| Quattro Castella 🔒 | 0 | 0 | 40 % |
 | Quiliano | – | – | 0 % |
 | Quincinetto | – | – | 0 % |
 | Quindici | – | – | 0 % |
@@ -4595,7 +5336,10 @@ and file fingerprints.
 | Racconigi | – | – | 0 % |
 | Raccuja | 62.8 | 100 | 30 % |
 | Racines | – | – | 0 % |
+| Radda in Chianti 🔒 | 0 | 0 | 40 % |
 | Raddusa 🔒 | 0 | 0 | 70 % |
+| Radicofani 🔒 | 0 | 0 | 40 % |
+| Radicondoli 🔒 | 0 | 0 | 40 % |
 | Raffadali 🔒 | 0 | 0 | 40 % |
 | Ragalna 🔒 | 0 | 0 | 40 % |
 | Ragogna | – | – | 0 % |
@@ -4610,14 +5354,17 @@ and file fingerprints.
 | Ranzo 🔒 | 0 | 0 | 40 % |
 | Rapallo | – | – | 0 % |
 | Rapino | – | – | 0 % |
+| Rapolano Terme 🔒 | 0 | 0 | 40 % |
 | Rapolla 🔒 | 0 | 0 | 40 % |
 | Rapone | 57.2 | 100 | 33.3 % |
 | Rassa | – | – | 0 % |
 | Rasun Anterselva | – | – | 0 % |
 | Rasura | – | – | 0 % |
 | Ravanusa 🔒 | 0 | 0 | 40 % |
+| Ravarino | – | – | 0 % |
 | Ravascletto 🔒 | 0 | 0 | 70 % |
 | Ravello 🔒 | 0 | 0 | 40 % |
+| Ravenna | 69.4 | 100 | 36.7 % |
 | Raveo 🔒 | 0 | 0 | 70 % |
 | Raviscanina 🔒 | 0 | 0 | 70 % |
 | Rea | – | – | 0 % |
@@ -4625,6 +5372,7 @@ and file fingerprints.
 | Reana del Rojale 🔒 | 0 | 0 | 70 % |
 | Reano | – | – | 0 % |
 | Recale 🔒 | 0 | 0 | 40 % |
+| Recanati | 69.6 | 100 | 40 % |
 | Recco 🔒 | 0 | 0 | 70 % |
 | Recetto | – | – | 0 % |
 | Recoaro Terme 🔒 | 0 | 0 | 70 % |
@@ -4633,7 +5381,10 @@ and file fingerprints.
 | Refrancore | 0 | 0 | 33.3 % |
 | Refrontolo 🔒 | 0 | 0 | 70 % |
 | Regalbuto | – | – | 0 % |
+| Reggello | – | – | 0 % |
 | Reggio Calabria | – | – | 0 % |
+| Reggio Emilia | – | – | 0 % |
+| Reggiolo | 72.6 | 100 | 36.7 % |
 | Reino 🔒 | 0 | 0 | 70 % |
 | Reitano 🔒 | 0 | 0 | 40 % |
 | Remanzacco 🔒 | 0 | 0 | 70 % |
@@ -4674,11 +5425,16 @@ and file fingerprints.
 | Rifreddo | – | – | 0 % |
 | Rignano Flaminio | 66.9 | 100 | 36.7 % |
 | Rignano Garganico | – | – | 0 % |
+| Rignano sull'Arno | – | – | 0 % |
 | Rigolato 🔒 | 0 | 0 | 70 % |
 | Rimella 🔒 | 0 | 0 | 70 % |
+| Rio 🔒 | 0 | 0 | 40 % |
+| Rio Saliceto | 49.8 | 66.7 | 40 % |
 | Rio di Pusteria | – | – | 0 % |
 | Riofreddo | – | – | 0 % |
 | Riola Sardo | 8.3 | 8.3 | 40 % |
+| Riolo Terme | – | – | 0 % |
+| Riolunato 🔒 | 0 | 0 | 40 % |
 | Riomaggiore | – | – | 0 % |
 | Rionero In Vulture 🔒 | 0 | 0 | 40 % |
 | Rionero Sannitico 🔒 | 0 | 0 | 70 % |
@@ -4689,11 +5445,15 @@ and file fingerprints.
 | Ripalta Arpina 🔒 | 0 | 0 | 70 % |
 | Ripalta Cremasca | – | – | 0 % |
 | Ripalta Guerina | – | – | 0 % |
+| Riparbella | – | – | 0 % |
+| Ripatransone | – | – | 0 % |
+| Ripe San Ginesio | – | – | 0 % |
 | Ripi 🔒 | 0 | 0 | 70 % |
 | Riposto 🔒 | 0 | 0 | 70 % |
 | Rittana | 0 | 0 | 30 % |
 | Riva Ligure 🔒 | 0 | 0 | 70 % |
 | Riva del Garda | – | – | 0 % |
+| Riva del Po 🔒 | 0 | 0 | 70 % |
 | Riva di Solto | 0 | 0 | 36.7 % |
 | Riva presso Chieri | – | – | 0 % |
 | Rivalba | 0 | 0 | 36.7 % |
@@ -4724,6 +5484,7 @@ and file fingerprints.
 | Roasio | 0 | 0 | 33.3 % |
 | Roatto | 0 | 0 | 30 % |
 | Robassomero | 0 | 0 | 33.3 % |
+| Robbiate 🔒 | 0 | 0 | 40 % |
 | Robbio | – | – | 0 % |
 | Robecchetto con Induno | – | – | 0 % |
 | Robecco D'Oglio 🔒 | 0 | 0 | 70 % |
@@ -4745,6 +5506,7 @@ and file fingerprints.
 | Rocca Pia 🔒 | 0 | 0 | 70 % |
 | Rocca Pietore | – | – | 0 % |
 | Rocca Priora | – | – | 0 % |
+| Rocca San Casciano | – | – | 0 % |
 | Rocca San Felice | – | – | 0 % |
 | Rocca San Giovanni | – | – | 0 % |
 | Rocca Santa Maria 🔒 | 0 | 0 | 70 % |
@@ -4760,10 +5522,12 @@ and file fingerprints.
 | Rocca di Papa | – | – | 0 % |
 | Roccabascerana 🔒 | 0 | 0 | 70 % |
 | Roccabernarda 🔒 | 0 | 0 | 70 % |
+| Roccabianca | 65.2 | 100 | 36.7 % |
 | Roccabruna | – | – | 0 % |
 | Roccacasale | – | – | 0 % |
 | Roccadaspide 🔒 | 0 | 0 | 70 % |
 | Roccafiorita | – | – | 0 % |
+| Roccafluvione 🔒 | 0 | 0 | 40 % |
 | Roccaforte Ligure | – | – | 0 % |
 | Roccaforte Mondovi' | – | – | 0 % |
 | Roccaforte del Greco | 31.5 | 70 | 33.3 % |
@@ -4772,6 +5536,7 @@ and file fingerprints.
 | Roccagiovine | – | – | 0 % |
 | Roccagloriosa 🔒 | 0 | 0 | 70 % |
 | Roccagorga 🔒 | 0 | 0 | 70 % |
+| Roccalbegna 🔒 | 0 | 0 | 70 % |
 | Roccalumera | – | – | 0 % |
 | Roccamandolfi 🔒 | 0 | 0 | 70 % |
 | Roccamena 🔒 | 0 | 0 | 70 % |
@@ -4791,6 +5556,7 @@ and file fingerprints.
 | Roccasicura | – | – | 0 % |
 | Roccasparvera | 7.2 | 8.3 | 40 % |
 | Roccaspinalveti 🔒 | 0 | 0 | 70 % |
+| Roccastrada 🔒 | 0 | 0 | 40 % |
 | Roccavaldina 🔒 | 0 | 0 | 40 % |
 | Roccaverano | 8 | 8.3 | 40 % |
 | Roccavignale | 0 | 0 | 30 % |
@@ -4819,6 +5585,7 @@ and file fingerprints.
 | Rodigo 🔒 | 0 | 0 | 40 % |
 | Roe' Volciano 🔒 | 0 | 0 | 70 % |
 | Rofrano | – | – | 0 % |
+| Rogeno 🔒 | 0 | 0 | 40 % |
 | Roggiano Gravina | 41.2 | 72.7 | 36.7 % |
 | Roghudi 🔒 | 0 | 0 | 70 % |
 | Rogliano | 5.6 | 11.1 | 30 % |
@@ -4829,6 +5596,7 @@ and file fingerprints.
 | Roio del Sangro 🔒 | 0 | 0 | 70 % |
 | Roisan 🔒 | 0 | 0 | 40 % |
 | Roletto | 0 | 0 | 30 % |
+| Rolo | – | – | 0 % |
 | Roma | – | – | 0 % |
 | Romagnano Sesia | – | – | 0 % |
 | Romagnano al Monte | 0 | 0 | 36.7 % |
@@ -4844,7 +5612,7 @@ and file fingerprints.
 | Romentino | – | – | 0 % |
 | Rometta | – | – | 0 % |
 | Ronca' 🔒 | 0 | 0 | 40 % |
-| Roncade | – | – | 0 % |
+| Roncade | 73.4 | 100 | 33.3 % |
 | Roncadelle | 65.7 | 100 | 40 % |
 | Roncaro | – | – | 0 % |
 | Roncegno Terme | – | – | 0 % |
@@ -4852,22 +5620,26 @@ and file fingerprints.
 | Ronchi dei Legionari 🔒 | 0 | 0 | 70 % |
 | Ronchis 🔒 | 0 | 0 | 70 % |
 | Ronciglione | 60.6 | 91.7 | 40 % |
+| Ronco Biellese | – | – | 0 % |
 | Ronco Canavese | – | – | 0 % |
 | Ronco Scrivia | – | – | 0 % |
 | Ronco all'Adige 🔒 | 0 | 0 | 70 % |
 | Roncobello | 42.4 | 62.5 | 26.7 % |
 | Roncoferraro | – | – | 0 % |
+| Roncofreddo 🔒 | 0 | 0 | 70 % |
 | Roncola | – | – | 0 % |
 | Rondanina 🔒 | 0 | 0 | 70 % |
 | Rondissone 🔒 | 0 | 0 | 70 % |
 | Ronsecco | 8 | 8.3 | 40 % |
 | Ronzo Chienis | – | – | 0 % |
 | Ronzone | – | – | 0 % |
+| Roppolo | – | – | 0 % |
 | Rora' | 6.5 | 8.3 | 40 % |
 | Rosa' | – | – | 0 % |
 | Rosarno 🔒 | 0 | 0 | 40 % |
 | Rosasco | – | – | 0 % |
 | Rosate 🔒 | 67.7 | 100 | 40 % |
+| Rosazza | – | – | 0 % |
 | Rosciano 🔒 | 0 | 0 | 70 % |
 | Roscigno 🔒 | 0 | 0 | 70 % |
 | Rose | – | – | 0 % |
@@ -4875,9 +5647,11 @@ and file fingerprints.
 | Roseto Capo Spulico | 33.2 | 50 | 26.7 % |
 | Roseto Degli Abruzzi | – | – | 0 % |
 | Roseto Valfortore 🔒 | 0 | 0 | 70 % |
+| Rosignano Marittimo | – | – | 0 % |
 | Rosignano Monferrato | – | – | 0 % |
 | Rosolina | – | – | 0 % |
 | Rosolini 🔒 | 0 | 0 | 70 % |
+| Rosora 🔒 | 0 | 0 | 40 % |
 | Rossa | – | – | 0 % |
 | Rossana | – | – | 0 % |
 | Rossano Veneto 🔒 | 0 | 0 | 70 % |
@@ -4885,11 +5659,12 @@ and file fingerprints.
 | Rosta | – | – | 0 % |
 | Rota Greca | 38.8 | 88.9 | 30 % |
 | Rota d'Imagna 🔒 | 0 | 0 | 70 % |
+| Rotella 🔒 | 0 | 0 | 40 % |
 | Rotello 🔒 | 0 | 0 | 70 % |
 | Rotonda 🔒 | 0 | 0 | 70 % |
 | Rotondella | – | – | 0 % |
 | Rotondi 🔒 | 0 | 0 | 70 % |
-| Rottofreno | – | – | 0 % |
+| Rottofreno | 68.8 | 100 | 40 % |
 | Rotzo 🔒 | 0 | 0 | 70 % |
 | Roure | – | – | 0 % |
 | Rovasenda | 0 | 0 | 30 % |
@@ -4901,6 +5676,7 @@ and file fingerprints.
 | Roverchiara 🔒 | 0 | 0 | 40 % |
 | Rovere Veronese 🔒 | 0 | 0 | 70 % |
 | Rovere' della Luna | – | – | 0 % |
+| Roveredo In Piano 🔒 | 0 | 0 | 70 % |
 | Roveredo di Gua' 🔒 | 0 | 0 | 70 % |
 | Rovereto | – | – | 0 % |
 | Rovescala | 61.7 | 100 | 36.7 % |
@@ -4910,16 +5686,19 @@ and file fingerprints.
 | Rovito 🔒 | 0 | 0 | 70 % |
 | Rovolon 🔒 | 0 | 0 | 70 % |
 | Rozzano 🔒 | 0 | 0 | 40 % |
-| Rubano | – | – | 0 % |
+| Rubano | 64.9 | 100 | 36.7 % |
 | Rubiana | 0 | 0 | 30 % |
+| Rubiera 🔒 | 0 | 0 | 40 % |
 | Ruda 🔒 | 0 | 0 | 70 % |
 | Rudiano | – | – | 0 % |
 | Rueglio | – | – | 0 % |
 | Ruffano | – | – | 0 % |
 | Ruffia | 4.4 | 8.3 | 40 % |
+| Rufina | – | – | 0 % |
 | Ruinas | 0 | 0 | 40 % |
 | Rumo | – | – | 0 % |
 | Ruoti 🔒 | 0 | 0 | 40 % |
+| Russi | – | – | 0 % |
 | Rutigliano | – | – | 0 % |
 | Rutino 🔒 | 0 | 0 | 70 % |
 | Ruviano 🔒 | 0 | 0 | 70 % |
@@ -4933,9 +5712,11 @@ and file fingerprints.
 | Sabbioneta | – | – | 0 % |
 | Sacco 🔒 | 0 | 0 | 40 % |
 | Saccolongo 🔒 | 0 | 0 | 70 % |
+| Sacile 🔒 | 0 | 0 | 70 % |
 | Sacrofano | – | – | 0 % |
 | Sadali 🔒 | 0 | 0 | 70 % |
 | Sagama | – | – | 0 % |
+| Sagliano Micca | – | – | 0 % |
 | Sagrado 🔒 | 0 | 0 | 70 % |
 | Sagron Mis | – | – | 0 % |
 | Saint Rhemy en Bosses 🔒 | 0 | 0 | 40 % |
@@ -4946,6 +5727,9 @@ and file fingerprints.
 | Saint-denis 🔒 | 0 | 0 | 70 % |
 | Saint-nicolas 🔒 | 0 | 0 | 70 % |
 | Saint-vincent 🔒 | 0 | 0 | 70 % |
+| Sala Baganza | 58.2 | 87.5 | 26.7 % |
+| Sala Biellese | – | – | 0 % |
+| Sala Bolognese | – | – | 0 % |
 | Sala Comacina | – | – | 0 % |
 | Sala Consilina 🔒 | 0 | 0 | 70 % |
 | Sala Monferrato | – | – | 0 % |
@@ -4975,8 +5759,10 @@ and file fingerprints.
 | Salmour | – | – | 0 % |
 | Salo' 🔒 | 0 | 0 | 70 % |
 | Salorno | – | – | 0 % |
+| Salsomaggiore Terme | – | – | 0 % |
 | Saltrio | – | – | 0 % |
 | Saluggia | – | – | 0 % |
+| Salussola | – | – | 0 % |
 | Saluzzo | – | – | 0 % |
 | Salve | – | – | 0 % |
 | Salvirola | – | – | 0 % |
@@ -4987,6 +5773,7 @@ and file fingerprints.
 | Samarate 🔒 | 0 | 0 | 40 % |
 | Samassi 🔒 | 0 | 0 | 70 % |
 | Samatzai 🔒 | 0 | 0 | 70 % |
+| Sambuca Pistoiese 🔒 | 0 | 0 | 40 % |
 | Sambuca di Sicilia | 18.3 | 28.6 | 23.3 % |
 | Sambuci | – | – | 0 % |
 | Sambuco | – | – | 0 % |
@@ -5008,6 +5795,8 @@ and file fingerprints.
 | San Benedetto Dei Marsi | – | – | 0 % |
 | San Benedetto Po | 61.2 | 100 | 40 % |
 | San Benedetto Ullano | 62.1 | 81.8 | 36.7 % |
+| San Benedetto Val di Sambro | – | – | 0 % |
+| San Benedetto del Tronto 🔒 | 0 | 0 | 40 % |
 | San Benedetto in Perillis | – | – | 0 % |
 | San Benigno Canavese | – | – | 0 % |
 | San Biagio Platani 🔒 | 0 | 0 | 40 % |
@@ -5021,9 +5810,12 @@ and file fingerprints.
 | San Candido | – | – | 0 % |
 | San Canzian d'Isonzo 🔒 | 0 | 0 | 70 % |
 | San Carlo Canavese | – | – | 0 % |
+| San Casciano Dei Bagni | – | – | 0 % |
+| San Casciano in Val di Pesa | – | – | 0 % |
 | San Cassiano | – | – | 0 % |
 | San Cataldo | – | – | 0 % |
 | San Cesareo 🔒 | 0 | 0 | 70 % |
+| San Cesario Sul Panaro | – | – | 0 % |
 | San Cesario di Lecce 🔒 | 0 | 0 | 40 % |
 | San Chirico Nuovo | – | – | 0 % |
 | San Chirico Raparo 🔒 | 0 | 0 | 40 % |
@@ -5038,6 +5830,7 @@ and file fingerprints.
 | San Cosmo Albanese | 32.6 | 70 | 33.3 % |
 | San Costantino Albanese 🔒 | 0 | 0 | 70 % |
 | San Costantino Calabro 🔒 | 0 | 0 | 70 % |
+| San Costanzo 🔒 | 0 | 0 | 40 % |
 | San Cristoforo | 49.6 | 70 | 33.3 % |
 | San Damiano D'Asti | 8 | 8.3 | 40 % |
 | San Damiano Macra | – | – | 0 % |
@@ -5056,6 +5849,7 @@ and file fingerprints.
 | San Dorligo della Valle - Dolina 🔒 | 0 | 0 | 70 % |
 | San Fele | – | – | 0 % |
 | San Felice Circeo | – | – | 0 % |
+| San Felice Sul Panaro | – | – | 0 % |
 | San Felice a Cancello | – | – | 0 % |
 | San Felice del Benaco 🔒 | 69 | 100 | 40 % |
 | San Felice del Molise 🔒 | 0 | 0 | 70 % |
@@ -5070,6 +5864,7 @@ and file fingerprints.
 | San Francesco al Campo | – | – | 0 % |
 | San Fratello | 54.9 | 100 | 33.3 % |
 | San Gavino Monreale 🔒 | 0 | 0 | 70 % |
+| San Gemini 🔒 | 0 | 0 | 40 % |
 | San Genesio Atesino | – | – | 0 % |
 | San Genesio ed Uniti | – | – | 0 % |
 | San Gennaro Vesuviano | – | – | 0 % |
@@ -5081,6 +5876,8 @@ and file fingerprints.
 | San Giacomo degli Schiavoni | 55.7 | 100 | 36.7 % |
 | San Giacomo delle Segnate | 0 | 0 | 26.7 % |
 | San Gillio | 4.8 | 8.3 | 40 % |
+| San Gimignano 🔒 | 0 | 0 | 40 % |
+| San Ginesio | – | – | 0 % |
 | San Giorgio Albanese | – | – | 0 % |
 | San Giorgio Bigarello | – | – | 0 % |
 | San Giorgio Canavese 🔒 | 0 | 0 | 40 % |
@@ -5096,9 +5893,11 @@ and file fingerprints.
 | San Giorgio a Cremano | – | – | 0 % |
 | San Giorgio a Liri 🔒 | 0 | 0 | 40 % |
 | San Giorgio del Sannio 🔒 | 0 | 0 | 70 % |
+| San Giorgio della Richinvelda | – | – | 0 % |
 | San Giorgio delle Pertiche 🔒 | 0 | 0 | 40 % |
 | San Giorgio di Lomellina | 58 | 88.9 | 30 % |
 | San Giorgio di Nogaro | – | – | 0 % |
+| San Giorgio di Piano | – | – | 0 % |
 | San Giorio di Susa | 4.6 | 9.1 | 36.7 % |
 | San Giovanni Al Natisone 🔒 | 0 | 0 | 70 % |
 | San Giovanni Bianco 🔒 | 0 | 0 | 70 % |
@@ -5106,6 +5905,7 @@ and file fingerprints.
 | San Giovanni Ilarione 🔒 | 0 | 0 | 40 % |
 | San Giovanni In Croce | – | – | 0 % |
 | San Giovanni In Fiore 🔒 | 0 | 0 | 70 % |
+| San Giovanni In Persiceto | – | – | 0 % |
 | San Giovanni Incarico | – | – | 0 % |
 | San Giovanni La Punta 🔒 | 0 | 0 | 40 % |
 | San Giovanni Lipioni | 26.8 | 50 | 40 % |
@@ -5113,23 +5913,28 @@ and file fingerprints.
 | San Giovanni Rotondo | – | – | 0 % |
 | San Giovanni Suergiu | – | – | 0 % |
 | San Giovanni Teatino 🔒 | 0 | 0 | 70 % |
+| San Giovanni Valdarno | – | – | 0 % |
 | San Giovanni a Piro | – | – | 0 % |
 | San Giovanni del Dosso | – | – | 0 % |
 | San Giovanni di Fassa-Sen Jan | – | – | 0 % |
 | San Giovanni di Gerace 🔒 | 0 | 0 | 70 % |
 | San Giovanni in Galdo | – | – | 0 % |
 | San Giuliano Milanese 🔒 | 65.8 | 100 | 40 % |
+| San Giuliano Terme 🔒 | 0 | 0 | 70 % |
 | San Giuliano del Sannio | – | – | 0 % |
 | San Giuliano di Puglia 🔒 | 0 | 0 | 70 % |
 | San Giuseppe Jato 🔒 | 0 | 0 | 70 % |
 | San Giuseppe Vesuviano | – | – | 0 % |
+| San Giustino 🔒 | 0 | 0 | 70 % |
 | San Giusto Canavese | – | – | 0 % |
+| San Godenzo | – | – | 0 % |
 | San Gregorio D'Ippona 🔒 | 0 | 0 | 40 % |
 | San Gregorio Magno | – | – | 0 % |
 | San Gregorio Matese 🔒 | 0 | 0 | 70 % |
 | San Gregorio da Sassola 🔒 | 0 | 0 | 70 % |
 | San Gregorio di Catania | 63.7 | 100 | 36.7 % |
 | San Gregorio nelle Alpi 🔒 | 0 | 0 | 40 % |
+| San Lazzaro di Savena 🔒 | 0 | 0 | 70 % |
 | San Leonardo 🔒 | 0 | 0 | 70 % |
 | San Leonardo in Passiria | – | – | 0 % |
 | San Leucio del Sannio 🔒 | 0 | 0 | 70 % |
@@ -5143,6 +5948,7 @@ and file fingerprints.
 | San Lorenzo al Mare | 8.7 | 9.1 | 36.7 % |
 | San Lorenzo del Vallo | 0 | 0 | 26.7 % |
 | San Lorenzo di Sebato | – | – | 0 % |
+| San Lorenzo in Campo 🔒 | 0 | 0 | 40 % |
 | San Luca 🔒 | 0 | 0 | 70 % |
 | San Lucido | 47.6 | 81.8 | 36.7 % |
 | San Lupo 🔒 | 0 | 0 | 70 % |
@@ -5150,6 +5956,8 @@ and file fingerprints.
 | San Mango Piemonte | – | – | 0 % |
 | San Mango Sul Calore 🔒 | 0 | 0 | 70 % |
 | San Marcellino 🔒 | 0 | 0 | 70 % |
+| San Marcello 🔒 | 0 | 0 | 70 % |
+| San Marcello Piteglio 🔒 | 0 | 0 | 40 % |
 | San Marco Argentano 🔒 | 0 | 0 | 40 % |
 | San Marco Dei Cavoti 🔒 | 0 | 0 | 40 % |
 | San Marco Evangelista 🔒 | 0 | 0 | 70 % |
@@ -5161,14 +5969,16 @@ and file fingerprints.
 | San Martino Canavese | – | – | 0 % |
 | San Martino D'Agri 🔒 | 0 | 0 | 40 % |
 | San Martino In Badia | – | – | 0 % |
+| San Martino In Rio | 46.1 | 72.7 | 36.7 % |
 | San Martino Sannita 🔒 | 0 | 0 | 70 % |
 | San Martino Siccomario 🔒 | 0 | 0 | 70 % |
 | San Martino Valle Caudina 🔒 | 0 | 0 | 70 % |
+| San Martino al Tagliamento 🔒 | 0 | 0 | 70 % |
 | San Martino dall'Argine | 66.4 | 100 | 36.7 % |
 | San Martino del Lago 🔒 | 0 | 0 | 40 % |
 | San Martino di Finita | 25.2 | 54.5 | 36.7 % |
 | San Martino di Lupari 🔒 | 0 | 0 | 70 % |
-| San Martino di Venezze | – | – | 0 % |
+| San Martino di Venezze | 69.4 | 100 | 36.7 % |
 | San Martino in Passiria | – | – | 0 % |
 | San Martino in Pensilis 🔒 | 0 | 0 | 70 % |
 | San Martino sulla Marrucina | – | – | 0 % |
@@ -5183,6 +5993,7 @@ and file fingerprints.
 | San Mauro Forte | – | – | 0 % |
 | San Mauro La Bruca | 23.9 | 33.3 | 30 % |
 | San Mauro Marchesato | 48.2 | 70 | 33.3 % |
+| San Mauro Pascoli | 76.4 | 100 | 40 % |
 | San Mauro Torinese | 68.6 | 100 | 40 % |
 | San Mauro di Saline 🔒 | 0 | 0 | 70 % |
 | San Michele Al Tagliamento | – | – | 0 % |
@@ -5191,6 +6002,7 @@ and file fingerprints.
 | San Michele all'Adige | – | – | 0 % |
 | San Michele di Ganzaria | – | – | 0 % |
 | San Michele di Serino | – | – | 0 % |
+| San Miniato | – | – | 0 % |
 | San Nazzaro 🔒 | 0 | 0 | 70 % |
 | San Nazzaro Sesia | – | – | 0 % |
 | San Nazzaro Val Cavargna | – | – | 0 % |
@@ -5211,6 +6023,7 @@ and file fingerprints.
 | San Paolo D'Argon 🔒 | 0 | 0 | 70 % |
 | San Paolo Solbrito | 0 | 0 | 26.7 % |
 | San Paolo di Civitate 🔒 | 0 | 0 | 70 % |
+| San Paolo di Jesi 🔒 | 0 | 0 | 70 % |
 | San Pellegrino Terme | – | – | 0 % |
 | San Pier Niceto 🔒 | 0 | 0 | 70 % |
 | San Pier d'Isonzo 🔒 | 0 | 0 | 70 % |
@@ -5221,6 +6034,7 @@ and file fingerprints.
 | San Pietro Avellana 🔒 | 0 | 0 | 70 % |
 | San Pietro Clarenza | – | – | 0 % |
 | San Pietro In Cariano 🔒 | 0 | 0 | 70 % |
+| San Pietro In Casale | – | – | 0 % |
 | San Pietro In Cerro 🔒 | 0 | 0 | 70 % |
 | San Pietro In Gu 🔒 | 0 | 0 | 70 % |
 | San Pietro In Lama | 62.6 | 100 | 36.7 % |
@@ -5238,16 +6052,22 @@ and file fingerprints.
 | San Pietro in Amantea | 22.2 | 44.4 | 30 % |
 | San Pietro in Guarano | – | – | 0 % |
 | San Pio Delle Camere | – | – | 0 % |
+| San Polo D'Enza | – | – | 0 % |
 | San Polo Dei Cavalieri 🔒 | 0 | 0 | 70 % |
 | San Polo Matese 🔒 | 0 | 0 | 70 % |
-| San Polo di Piave | – | – | 0 % |
+| San Polo di Piave | 70 | 100 | 40 % |
 | San Ponso | – | – | 0 % |
+| San Possidonio | – | – | 0 % |
 | San Potito Sannitico 🔒 | 0 | 0 | 70 % |
 | San Potito Ultra 🔒 | 0 | 0 | 70 % |
 | San Prisco | – | – | 0 % |
 | San Procopio 🔒 | 0 | 0 | 40 % |
+| San Prospero | – | – | 0 % |
+| San Quirico d'Orcia | – | – | 0 % |
+| San Quirino | – | – | 0 % |
 | San Raffaele Cimena | 0 | 0 | 26.7 % |
 | San Roberto 🔒 | 0 | 0 | 70 % |
+| San Romano in Garfagnana | 57.2 | 80 | 33.3 % |
 | San Rufo | – | – | 0 % |
 | San Salvatore Monferrato 🔒 | 0 | 0 | 70 % |
 | San Salvatore Telesino | – | – | 0 % |
@@ -5256,8 +6076,10 @@ and file fingerprints.
 | San Sebastiano Curone 🔒 | 0 | 0 | 40 % |
 | San Sebastiano al Vesuvio | – | – | 0 % |
 | San Sebastiano da Po | 0 | 0 | 33.3 % |
+| San Secondo Parmense | 57 | 90.9 | 36.7 % |
 | San Secondo di Pinerolo | 0 | 0 | 26.7 % |
 | San Severino Lucano | – | – | 0 % |
+| San Severino Marche | 0 | 0 | 3.3 % |
 | San Severo 🔒 | 0 | 0 | 70 % |
 | San Siro | – | – | 0 % |
 | San Sossio Baronia 🔒 | 0 | 0 | 70 % |
@@ -5271,12 +6093,15 @@ and file fingerprints.
 | San Tomaso Agordino | – | – | 0 % |
 | San Valentino Torio 🔒 | 0 | 0 | 40 % |
 | San Valentino in Abruzzo Citeriore 🔒 | 0 | 0 | 40 % |
+| San Venanzo 🔒 | 0 | 0 | 40 % |
 | San Vendemiano 🔒 | 0 | 0 | 40 % |
 | San Vero Milis 🔒 | 0 | 0 | 40 % |
+| San Vincenzo | – | – | 0 % |
 | San Vincenzo La Costa | 26.5 | 50 | 33.3 % |
 | San Vincenzo Valle Roveto 🔒 | 0 | 0 | 40 % |
 | San Vitaliano | 64.7 | 100 | 36.7 % |
 | San Vito | 54.3 | 83.3 | 40 % |
+| San Vito Al Tagliamento 🔒 | 0 | 0 | 70 % |
 | San Vito Al Torre 🔒 | 0 | 0 | 70 % |
 | San Vito Chietino | 51.4 | 90 | 33.3 % |
 | San Vito Lo Capo | 62.9 | 100 | 33.3 % |
@@ -5294,6 +6119,7 @@ and file fingerprints.
 | San Zenone al Po | – | – | 0 % |
 | San Zenone degli Ezzelini 🔒 | 0 | 0 | 70 % |
 | Sanarica 🔒 | 0 | 0 | 70 % |
+| Sandigliano | – | – | 0 % |
 | Sandrigo 🔒 | 0 | 0 | 70 % |
 | Sanfre' | 12 | 12.5 | 26.7 % |
 | Sanfront | – | – | 0 % |
@@ -5306,6 +6132,7 @@ and file fingerprints.
 | Sannicandro di Bari | – | – | 0 % |
 | Sannicola 🔒 | 0 | 0 | 70 % |
 | Sanremo 🔒 | 0 | 0 | 40 % |
+| Sansepolcro 🔒 | 0 | 0 | 40 % |
 | Sant 'Agnello | 58.1 | 80 | 33.3 % |
 | Sant Angelo a Scala 🔒 | 0 | 0 | 70 % |
 | Sant' Agata Fossili | – | – | 0 % |
@@ -5313,7 +6140,9 @@ and file fingerprints.
 | Sant' Egidio alla Vibrata | – | – | 0 % |
 | Sant' Eusanio Forconese 🔒 | 0 | 0 | 40 % |
 | Sant'Agapito 🔒 | 0 | 0 | 70 % |
+| Sant'Agata Bolognese | – | – | 0 % |
 | Sant'Agata Li Battiati | 61.4 | 100 | 36.7 % |
+| Sant'Agata Sul Santerno 🔒 | 0 | 0 | 70 % |
 | Sant'Agata de'Goti 🔒 | 0 | 0 | 70 % |
 | Sant'Agata del Bianco 🔒 | 0 | 0 | 70 % |
 | Sant'Agata di Esaro | 0 | 0 | 36.7 % |
@@ -5327,11 +6156,13 @@ and file fingerprints.
 | Sant'Ambrogio di Valpolicella 🔒 | 0 | 0 | 40 % |
 | Sant'Ambrogio sul Garigliano | 37.8 | 66.7 | 30 % |
 | Sant'Anastasia | 62.2 | 87.5 | 26.7 % |
+| Sant'Anatolia di Narco 🔒 | 0 | 0 | 70 % |
 | Sant'Andrea Apostolo dello Jonio | 39.6 | 70 | 33.3 % |
 | Sant'Andrea Frius 🔒 | 0 | 0 | 70 % |
 | Sant'Andrea del Garigliano | – | – | 0 % |
 | Sant'Andrea di Conza 🔒 | 0 | 0 | 70 % |
 | Sant'Angelo Dei Lombardi | – | – | 0 % |
+| Sant'Angelo In Pontano | – | – | 0 % |
 | Sant'Angelo Le Fratte 🔒 | 0 | 0 | 40 % |
 | Sant'Angelo Limosano | – | – | 0 % |
 | Sant'Angelo Lomellina 🔒 | 0 | 0 | 70 % |
@@ -5343,6 +6174,7 @@ and file fingerprints.
 | Sant'Angelo del Pesco 🔒 | 0 | 0 | 40 % |
 | Sant'Angelo di Brolo 🔒 | 0 | 0 | 40 % |
 | Sant'Angelo di Piove di Sacco 🔒 | 0 | 0 | 40 % |
+| Sant'Angelo in Vado 🔒 | 0 | 0 | 40 % |
 | Sant'Anna Arresi 🔒 | 0 | 0 | 70 % |
 | Sant'Antimo 🔒 | 0 | 0 | 70 % |
 | Sant'Antioco | – | – | 0 % |
@@ -5362,7 +6194,9 @@ and file fingerprints.
 | Sant'Eufemia D'Aspromonte 🔒 | 0 | 0 | 40 % |
 | Sant'Eufemia a Maiella 🔒 | 0 | 0 | 40 % |
 | Sant'Eusanio del Sangro 🔒 | 0 | 0 | 70 % |
+| Sant'Ilario D'Enza | – | – | 0 % |
 | Sant'Ilario dello Ionio | 55.3 | 91.7 | 40 % |
+| Sant'Ippolito 🔒 | 0 | 0 | 40 % |
 | Sant'Olcese 🔒 | 0 | 0 | 40 % |
 | Sant'Omero | – | – | 0 % |
 | Sant'Omobono Terme 🔒 | 0 | 0 | 70 % |
@@ -5382,27 +6216,33 @@ and file fingerprints.
 | Santa Cristina Valgardena | – | – | 0 % |
 | Santa Cristina e Bissone 🔒 | 0 | 0 | 70 % |
 | Santa Croce Camerina 🔒 | 0 | 0 | 40 % |
+| Santa Croce Sull'Arno | – | – | 0 % |
 | Santa Croce del Sannio 🔒 | 0 | 0 | 70 % |
 | Santa Croce di Magliano 🔒 | 0 | 0 | 40 % |
 | Santa Domenica Vittoria 🔒 | 0 | 0 | 70 % |
 | Santa Domenica di Talao | – | – | 0 % |
 | Santa Elisabetta 🔒 | 0 | 0 | 70 % |
+| Santa Fiora 🔒 | 0 | 0 | 40 % |
 | Santa Flavia 🔒 | 0 | 0 | 40 % |
 | Santa Giuletta | – | – | 0 % |
 | Santa Giusta | 0 | 0 | 33.3 % |
 | Santa Giustina 🔒 | 0 | 0 | 70 % |
 | Santa Giustina in Colle 🔒 | 0 | 0 | 40 % |
+| Santa Luce 🔒 | 0 | 0 | 40 % |
 | Santa Lucia del Mela 🔒 | 0 | 0 | 70 % |
-| Santa Lucia di Piave | – | – | 0 % |
+| Santa Lucia di Piave | 67.6 | 100 | 40 % |
 | Santa Lucia di Serino | 63.5 | 100 | 40 % |
 | Santa Margherita Ligure | – | – | 0 % |
 | Santa Margherita di Belice 🔒 | 0 | 0 | 40 % |
 | Santa Margherita di Staffora | – | – | 0 % |
 | Santa Maria Capua Vetere 🔒 | 0 | 0 | 40 % |
 | Santa Maria Coghinas | 62.1 | 91.7 | 40 % |
+| Santa Maria Hoe' | – | – | 0 % |
 | Santa Maria Imbaro | – | – | 0 % |
 | Santa Maria La Carita' 🔒 | 0 | 0 | 40 % |
 | Santa Maria La Longa 🔒 | 0 | 0 | 70 % |
+| Santa Maria Nuova 🔒 | 0 | 0 | 40 % |
+| Santa Maria a Monte | – | – | 0 % |
 | Santa Maria a Vico 🔒 | 0 | 0 | 40 % |
 | Santa Maria del Cedro 🔒 | 0 | 0 | 70 % |
 | Santa Maria del Molise 🔒 | 0 | 0 | 40 % |
@@ -5416,6 +6256,7 @@ and file fingerprints.
 | Santa Ninfa 🔒 | 0 | 0 | 70 % |
 | Santa Paolina 🔒 | 0 | 0 | 70 % |
 | Santa Severina 🔒 | 0 | 0 | 70 % |
+| Santa Sofia | – | – | 0 % |
 | Santa Sofia D'Epiro | 43.9 | 75 | 40 % |
 | Santa Teresa Gallura | 65 | 100 | 40 % |
 | Santa Teresa di Riva | 66.8 | 100 | 40 % |
@@ -5461,21 +6302,29 @@ and file fingerprints.
 | Sarezzano 🔒 | 0 | 0 | 70 % |
 | Sarezzo | – | – | 0 % |
 | Sarmato 🔒 | 0 | 0 | 40 % |
-| Sarmede | – | – | 0 % |
+| Sarmede | 65.4 | 100 | 40 % |
+| Sarnano | – | – | 0 % |
 | Sarnico | 57.2 | 91.7 | 40 % |
 | Sarno | – | – | 0 % |
 | Sarnonico | – | – | 0 % |
 | Saronno 🔒 | 0 | 0 | 40 % |
 | Sarre 🔒 | 0 | 0 | 70 % |
 | Sarroch 🔒 | 0 | 0 | 40 % |
+| Sarsina 🔒 | 0 | 0 | 70 % |
+| Sarteano 🔒 | 0 | 0 | 40 % |
 | Sartirana Lomellina 🔒 | 0 | 0 | 70 % |
 | Sarule | – | – | 0 % |
 | Sarzana | – | – | 0 % |
 | Sassano | 53.4 | 91.7 | 40 % |
 | Sassari | – | – | 0 % |
 | Sassello | – | – | 0 % |
+| Sassetta | – | – | 0 % |
 | Sassinoro 🔒 | 0 | 0 | 70 % |
+| Sasso Marconi | – | – | 0 % |
 | Sasso di Castalda 🔒 | 0 | 0 | 40 % |
+| Sassocorvaro Auditore | – | – | 0 % |
+| Sassoferrato 🔒 | 0 | 0 | 70 % |
+| Sassuolo | – | – | 0 % |
 | Satriano | 54.2 | 100 | 36.7 % |
 | Satriano di Lucania | – | – | 0 % |
 | Sauris 🔒 | 0 | 0 | 70 % |
@@ -5486,6 +6335,8 @@ and file fingerprints.
 | Saviano 🔒 | 0 | 0 | 70 % |
 | Savigliano | – | – | 0 % |
 | Savignano Irpino 🔒 | 0 | 0 | 70 % |
+| Savignano sul Panaro | – | – | 0 % |
+| Savignano sul Rubicone | 76.9 | 100 | 40 % |
 | Savignone | – | – | 0 % |
 | Saviore dell'Adamello | – | – | 0 % |
 | Savoca 🔒 | 0 | 0 | 40 % |
@@ -5504,18 +6355,25 @@ and file fingerprints.
 | Scaletta Zanclea | – | – | 0 % |
 | Scampitella | – | – | 0 % |
 | Scandale | 45.7 | 80 | 33.3 % |
+| Scandiano | 66.3 | 100 | 40 % |
+| Scandicci 🔒 | 0 | 0 | 40 % |
 | Scandolara Ravara | – | – | 0 % |
 | Scandolara Ripa D'Oglio 🔒 | 0 | 0 | 40 % |
 | Scandriglia | – | – | 0 % |
 | Scanno 🔒 | 0 | 0 | 70 % |
 | Scano di Montiferro | – | – | 0 % |
+| Scansano 🔒 | 0 | 0 | 70 % |
 | Scanzano Jonico 🔒 | 0 | 0 | 70 % |
 | Scanzorosciate 🔒 | 0 | 0 | 40 % |
 | Scapoli 🔒 | 0 | 0 | 70 % |
+| Scarlino 🔒 | 0 | 0 | 40 % |
 | Scarmagno | – | – | 0 % |
 | Scarnafigi | – | – | 0 % |
+| Scarperia e San Piero | – | – | 0 % |
 | Scena | – | – | 0 % |
 | Scerni | – | – | 0 % |
+| Scheggia e Pascelupo 🔒 | 0 | 0 | 40 % |
+| Scheggino 🔒 | 0 | 0 | 70 % |
 | Schiavi Di Abruzzo | 67.6 | 100 | 30 % |
 | Schiavon 🔒 | 0 | 0 | 40 % |
 | Schignano 🔒 | 0 | 0 | 40 % |
@@ -5538,7 +6396,7 @@ and file fingerprints.
 | Scoppito 🔒 | 0 | 0 | 40 % |
 | Scordia 🔒 | 0 | 0 | 40 % |
 | Scorrano | – | – | 0 % |
-| Scorze' | – | – | 0 % |
+| Scorze' | 57.6 | 88.9 | 30 % |
 | Scurcola Marsicana | – | – | 0 % |
 | Scurelle | – | – | 0 % |
 | Scurzolengo 🔒 | 0 | 0 | 70 % |
@@ -5551,7 +6409,9 @@ and file fingerprints.
 | Sedini 🔒 | 0 | 0 | 40 % |
 | Sedriano | – | – | 0 % |
 | Sedrina 🔒 | 0 | 0 | 70 % |
+| Sefro | – | – | 0 % |
 | Segariu 🔒 | 0 | 0 | 70 % |
+| Seggiano | – | – | 0 % |
 | Segni 🔒 | 0 | 0 | 70 % |
 | Segonzano | – | – | 0 % |
 | Segrate 🔒 | 0 | 0 | 40 % |
@@ -5560,6 +6420,7 @@ and file fingerprints.
 | Selci 🔒 | 0 | 0 | 70 % |
 | Selegas 🔒 | 0 | 0 | 70 % |
 | Sella Giudicarie 🔒 | 0 | 0 | 40 % |
+| Sellano 🔒 | 0 | 0 | 70 % |
 | Sellero | – | – | 0 % |
 | Sellia | – | – | 0 % |
 | Sellia Marina | 52.4 | 100 | 30 % |
@@ -5572,12 +6433,14 @@ and file fingerprints.
 | Semestene | – | – | 0 % |
 | Semiana 🔒 | 0 | 0 | 70 % |
 | Seminara | 57.8 | 83.3 | 40 % |
+| Semproniano 🔒 | 0 | 0 | 40 % |
 | Senago 🔒 | 70 | 100 | 40 % |
 | Senale - San Felice | – | – | 0 % |
 | Senales | – | – | 0 % |
 | Seneghe 🔒 | 0 | 0 | 70 % |
 | Senerchia 🔒 | 0 | 0 | 70 % |
 | Seniga | 55.2 | 100 | 36.7 % |
+| Senigallia | – | – | 0 % |
 | Senis | – | – | 0 % |
 | Senise | – | – | 0 % |
 | Senna Comasco | – | – | 0 % |
@@ -5585,6 +6448,8 @@ and file fingerprints.
 | Sennori 🔒 | 0 | 0 | 40 % |
 | Senorbi' 🔒 | 0 | 0 | 70 % |
 | Sepino | – | – | 0 % |
+| Sequals 🔒 | 0 | 0 | 70 % |
+| Seravezza 🔒 | 0 | 0 | 70 % |
 | Serdiana 🔒 | 0 | 0 | 70 % |
 | Seren del Grappa 🔒 | 0 | 0 | 40 % |
 | Sergnano | – | – | 0 % |
@@ -5598,22 +6463,29 @@ and file fingerprints.
 | Sernio 🔒 | 0 | 0 | 40 % |
 | Serole | 7.9 | 9.1 | 36.7 % |
 | Serra D'Aiello | 40.4 | 80 | 33.3 % |
+| Serra De' Conti 🔒 | 0 | 0 | 70 % |
 | Serra Ricco 🔒 | 0 | 0 | 40 % |
 | Serra San Bruno 🔒 | 0 | 0 | 70 % |
+| Serra San Quirico 🔒 | 0 | 0 | 40 % |
+| Serra Sant'Abbondio | – | – | 0 % |
 | Serracapriola | – | – | 0 % |
 | Serradifalco 🔒 | 0 | 0 | 40 % |
 | Serralunga D'Alba | 0 | 0 | 23.3 % |
 | Serralunga di Crea | – | – | 0 % |
 | Serramanna 🔒 | 0 | 0 | 40 % |
+| Serramazzoni 🔒 | 0 | 0 | 40 % |
 | Serramezzana | 0 | 0 | 36.7 % |
 | Serramonacesca 🔒 | 0 | 0 | 70 % |
+| Serrapetrona | – | – | 0 % |
 | Serrara Fontana 🔒 | 0 | 0 | 70 % |
 | Serrastretta | – | – | 0 % |
 | Serrata 🔒 | 0 | 0 | 70 % |
 | Serravalle Langhe 🔒 | 0 | 0 | 70 % |
+| Serravalle Pistoiese | – | – | 0 % |
 | Serravalle Scrivia | 67.4 | 100 | 36.7 % |
 | Serravalle Sesia | 0 | 0 | 36.7 % |
 | Serravalle a Po 🔒 | 0 | 0 | 70 % |
+| Serravalle di Chienti | – | – | 0 % |
 | Serre 🔒 | 0 | 0 | 70 % |
 | Serrenti | – | – | 0 % |
 | Serri 🔒 | 0 | 0 | 70 % |
@@ -5624,11 +6496,15 @@ and file fingerprints.
 | Sessame 🔒 | 0 | 0 | 40 % |
 | Sessano del Molise 🔒 | 0 | 0 | 40 % |
 | Sesta Godano 🔒 | 0 | 0 | 70 % |
+| Sestino 🔒 | 0 | 0 | 70 % |
 | Sesto Calende | – | – | 0 % |
 | Sesto Campano 🔒 | 0 | 0 | 40 % |
 | Sesto Ed Uniti 🔒 | 0 | 0 | 40 % |
+| Sesto Fiorentino | – | – | 0 % |
 | Sesto Pusteria | – | – | 0 % |
 | Sesto San Giovanni | – | – | 0 % |
+| Sesto al Reghena 🔒 | 0 | 0 | 70 % |
+| Sestola 🔒 | 0 | 0 | 70 % |
 | Sestri Levante | – | – | 0 % |
 | Sestriere | – | – | 0 % |
 | Sestu | – | – | 0 % |
@@ -5658,12 +6534,16 @@ and file fingerprints.
 | Siculiana 🔒 | 0 | 0 | 70 % |
 | Siddi 🔒 | 0 | 0 | 70 % |
 | Siderno | 44.2 | 72.7 | 36.7 % |
+| Siena 🔒 | 0 | 0 | 40 % |
+| Sigillo 🔒 | 0 | 0 | 40 % |
+| Signa | – | – | 0 % |
 | Silandro | – | – | 0 % |
 | Silanus 🔒 | 0 | 0 | 40 % |
 | Silea 🔒 | 0 | 0 | 40 % |
 | Siligo | – | – | 0 % |
 | Siliqua | – | – | 0 % |
 | Silius 🔒 | 0 | 0 | 70 % |
+| Sillano Giuncugnano | – | – | 0 % |
 | Sillavengo | – | – | 0 % |
 | Silvano D'Orba 🔒 | 0 | 0 | 70 % |
 | Silvano Pietra | – | – | 0 % |
@@ -5673,6 +6553,7 @@ and file fingerprints.
 | Simbario 🔒 | 0 | 0 | 70 % |
 | Simeri Crichi 🔒 | 0 | 0 | 40 % |
 | Sinagra | 51 | 100 | 26.7 % |
+| Sinalunga 🔒 | 0 | 0 | 40 % |
 | Sindia 🔒 | 0 | 0 | 40 % |
 | Sini | 5.7 | 10 | 33.3 % |
 | Sinio | 0 | 0 | 36.7 % |
@@ -5683,6 +6564,10 @@ and file fingerprints.
 | Sirignano | – | – | 0 % |
 | Siris | 0 | 0 | 40 % |
 | Sirmione 🔒 | 0 | 0 | 40 % |
+| Sirolo | – | – | 0 % |
+| Sirone 🔒 | 0 | 0 | 70 % |
+| Sirtori 🔒 | 0 | 0 | 70 % |
+| Sissa Trecasali | – | – | 0 % |
 | Siurgus Donigala 🔒 | 0 | 0 | 70 % |
 | Siziano | 63.2 | 100 | 30 % |
 | Sizzano | – | – | 0 % |
@@ -5691,11 +6576,13 @@ and file fingerprints.
 | Socchieve 🔒 | 0 | 0 | 70 % |
 | Soddi' | 0 | 0 | 36.7 % |
 | Sogliano Cavour | – | – | 0 % |
+| Sogliano al Rubicone 🔒 | 0 | 0 | 40 % |
 | Soglio | 7.2 | 8.3 | 40 % |
 | Soiano del Lago | – | – | 0 % |
 | Solagna 🔒 | 0 | 0 | 70 % |
 | Solarino | 4.4 | 9.1 | 36.7 % |
 | Solaro 🔒 | 0 | 0 | 70 % |
+| Solarolo | – | – | 0 % |
 | Solarolo Rainerio | 45.1 | 75 | 40 % |
 | Solarussa 🔒 | 0 | 0 | 40 % |
 | Solbiate Arno | 46 | 70 | 33.3 % |
@@ -5707,6 +6594,8 @@ and file fingerprints.
 | Solesino 🔒 | 0 | 0 | 40 % |
 | Soleto 🔒 | 0 | 0 | 40 % |
 | Solferino | – | – | 0 % |
+| Soliera 🔒 | 0 | 0 | 40 % |
+| Solignano 🔒 | 0 | 0 | 70 % |
 | Solofra | – | – | 0 % |
 | Solonghello | 42.7 | 75 | 26.7 % |
 | Solopaca 🔒 | 0 | 0 | 70 % |
@@ -5729,8 +6618,12 @@ and file fingerprints.
 | Sonnino 🔒 | 0 | 0 | 70 % |
 | Sora | 68.8 | 100 | 40 % |
 | Soraga di Fassa | – | – | 0 % |
+| Soragna | – | – | 0 % |
+| Sorano | – | – | 0 % |
 | Sorbo San Basile 🔒 | 0 | 0 | 40 % |
 | Sorbo Serpico | – | – | 0 % |
+| Sorbolo Mezzani 🔒 | 0 | 0 | 40 % |
+| Sordevolo | – | – | 0 % |
 | Soresina | 63.4 | 100 | 36.7 % |
 | Sorga' | – | – | 0 % |
 | Sorgono 🔒 | 0 | 0 | 40 % |
@@ -5749,6 +6642,7 @@ and file fingerprints.
 | Sospiro 🔒 | 0 | 0 | 40 % |
 | Sospirolo 🔒 | 0 | 0 | 40 % |
 | Sossano 🔒 | 0 | 0 | 40 % |
+| Sostegno | – | – | 0 % |
 | Sotto il Monte Giovanni XXIII | – | – | 0 % |
 | Sover | – | – | 0 % |
 | Soverato 🔒 | 0 | 0 | 40 % |
@@ -5756,6 +6650,7 @@ and file fingerprints.
 | Soveria Mannelli | – | – | 0 % |
 | Soveria Simeri | 35.1 | 60 | 33.3 % |
 | Soverzene | 49.8 | 83.3 | 40 % |
+| Sovicille 🔒 | 0 | 0 | 40 % |
 | Sovramonte 🔒 | 0 | 0 | 40 % |
 | Sozzago | – | – | 0 % |
 | Spadafora | – | – | 0 % |
@@ -5763,6 +6658,7 @@ and file fingerprints.
 | Sparanise 🔒 | 0 | 0 | 40 % |
 | Sparone | – | – | 0 % |
 | Specchia 🔒 | 0 | 0 | 70 % |
+| Spello | – | – | 0 % |
 | Sperlinga | – | – | 0 % |
 | Sperlonga 🔒 | 0 | 0 | 70 % |
 | Sperone | – | – | 0 % |
@@ -5772,17 +6668,21 @@ and file fingerprints.
 | Spiazzo | – | – | 0 % |
 | Spigno Monferrato | 0 | 0 | 23.3 % |
 | Spigno Saturnia | – | – | 0 % |
+| Spilamberto | – | – | 0 % |
+| Spilimbergo 🔒 | 0 | 0 | 70 % |
 | Spilinga 🔒 | 0 | 0 | 70 % |
 | Spinadesco | – | – | 0 % |
 | Spinazzola 🔒 | 0 | 0 | 40 % |
-| Spinea | – | – | 0 % |
+| Spinea | 65.7 | 100 | 40 % |
 | Spineda | 61 | 100 | 30 % |
 | Spinete | – | – | 0 % |
 | Spineto Scrivia | 0 | 0 | 26.7 % |
+| Spinetoli 🔒 | 0 | 0 | 40 % |
 | Spino d'Adda | – | – | 0 % |
 | Spinone Al  Lago 🔒 | 0 | 0 | 40 % |
 | Spinoso | – | – | 0 % |
 | Spirano | – | – | 0 % |
+| Spoleto | – | – | 0 % |
 | Spoltore 🔒 | 0 | 0 | 70 % |
 | Spongano 🔒 | 0 | 0 | 70 % |
 | Spormaggiore | – | – | 0 % |
@@ -5792,6 +6692,7 @@ and file fingerprints.
 | Spriana 🔒 | 0 | 0 | 70 % |
 | Squillace | – | – | 0 % |
 | Squinzano | 53.8 | 100 | 36.7 % |
+| Staffolo 🔒 | 0 | 0 | 70 % |
 | Stagno Lombardo 🔒 | 0 | 0 | 40 % |
 | Staiti 🔒 | 0 | 0 | 70 % |
 | Staletti' 🔒 | 0 | 0 | 70 % |
@@ -5799,6 +6700,7 @@ and file fingerprints.
 | Staranzano 🔒 | 0 | 0 | 70 % |
 | Statte | – | – | 0 % |
 | Stazzano | 47.3 | 75 | 26.7 % |
+| Stazzema 🔒 | 0 | 0 | 40 % |
 | Stazzona 🔒 | 0 | 0 | 70 % |
 | Stefanaconi 🔒 | 0 | 0 | 40 % |
 | Stella 🔒 | 0 | 0 | 70 % |
@@ -5818,7 +6720,7 @@ and file fingerprints.
 | Stornara | 22.7 | 47.4 | 70 % |
 | Stornarella | – | – | 0 % |
 | Storo | – | – | 0 % |
-| Stra | – | – | 0 % |
+| Stra | 6.7 | 12.5 | 26.7 % |
 | Stradella | – | – | 0 % |
 | Strambinello | – | – | 0 % |
 | Strambino | – | – | 0 % |
@@ -5827,15 +6729,20 @@ and file fingerprints.
 | Strembo | – | – | 0 % |
 | Strevi | – | – | 0 % |
 | Striano | – | – | 0 % |
+| Strona | – | – | 0 % |
+| Stroncone 🔒 | 0 | 0 | 70 % |
 | Strongoli 🔒 | 0 | 0 | 70 % |
 | Stroppiana 🔒 | 0 | 0 | 70 % |
 | Stroppo | – | – | 0 % |
 | Strozza 🔒 | 0 | 0 | 70 % |
 | Sturno 🔒 | 0 | 0 | 70 % |
 | Suardi | 29 | 41.7 | 40 % |
+| Subbiano 🔒 | 0 | 0 | 40 % |
 | Subiaco 🔒 | 0 | 0 | 40 % |
 | Succivo | – | – | 0 % |
+| Sueglio 🔒 | 0 | 0 | 70 % |
 | Suelli 🔒 | 0 | 0 | 70 % |
+| Suello 🔒 | 0 | 0 | 40 % |
 | Suisio | – | – | 0 % |
 | Sulmona | – | – | 0 % |
 | Sulzano | – | – | 0 % |
@@ -5853,7 +6760,9 @@ and file fingerprints.
 | Sutera 🔒 | 0 | 0 | 70 % |
 | Sutri 🔒 | 0 | 0 | 70 % |
 | Sutrio 🔒 | 0 | 0 | 70 % |
+| Suvereto 🔒 | 0 | 0 | 40 % |
 | Suzzara 🔒 | 0 | 0 | 70 % |
+| Taceno 🔒 | 0 | 0 | 40 % |
 | Tadasuni | – | – | 0 % |
 | Taggia | 8 | 8.3 | 40 % |
 | Tagliacozzo 🔒 | 0 | 0 | 40 % |
@@ -5865,6 +6774,7 @@ and file fingerprints.
 | Talamona 🔒 | 0 | 0 | 70 % |
 | Talana | – | – | 0 % |
 | Taleggio | – | – | 0 % |
+| Talla | – | – | 0 % |
 | Talmassons 🔒 | 0 | 0 | 70 % |
 | Tambre | – | – | 0 % |
 | Taormina | 71.4 | 100 | 40 % |
@@ -5891,6 +6801,9 @@ and file fingerprints.
 | Tavernola Bergamasca | 44.5 | 72.7 | 36.7 % |
 | Tavernole Sul Mella | 66 | 100 | 33.3 % |
 | Taviano 🔒 | 0 | 0 | 70 % |
+| Tavigliano | – | – | 0 % |
+| Tavoleto | – | – | 0 % |
+| Tavullia 🔒 | 0 | 0 | 40 % |
 | Teana 🔒 | 0 | 0 | 40 % |
 | Teano 🔒 | 0 | 0 | 70 % |
 | Teggiano 🔒 | 0 | 0 | 70 % |
@@ -5911,6 +6824,7 @@ and file fingerprints.
 | Terdobbiate | – | – | 0 % |
 | Terelle 🔒 | 0 | 0 | 40 % |
 | Terento | – | – | 0 % |
+| Terenzo 🔒 | 0 | 0 | 70 % |
 | Tergu 🔒 | 0 | 0 | 70 % |
 | Terlano | – | – | 0 % |
 | Terlizzi 🔒 | 0 | 0 | 70 % |
@@ -5919,6 +6833,8 @@ and file fingerprints.
 | Termini Imerese | 67.6 | 100 | 40 % |
 | Termoli 🔒 | 0 | 0 | 40 % |
 | Ternate 🔒 | 0 | 0 | 70 % |
+| Ternengo | – | – | 0 % |
+| Terni | – | – | 0 % |
 | Terno d'Isola | – | – | 0 % |
 | Terracina | – | – | 0 % |
 | Terragnolo | – | – | 0 % |
@@ -5926,11 +6842,15 @@ and file fingerprints.
 | Terranova Da Sibari | 0 | 0 | 30 % |
 | Terranova Sappo Minulio | 38 | 77.8 | 30 % |
 | Terranova di Pollino | – | – | 0 % |
+| Terranuova Bracciolini 🔒 | 0 | 0 | 40 % |
 | Terrasini 🔒 | 0 | 0 | 40 % |
-| Terrassa Padovana | – | – | 0 % |
+| Terrassa Padovana | 58.6 | 75 | 40 % |
 | Terravecchia | 33.1 | 75 | 26.7 % |
 | Terrazzo 🔒 | 0 | 0 | 70 % |
 | Terre D'Adige | – | – | 0 % |
+| Terre Roveresche | – | – | 0 % |
+| Terre del Reno 🔒 | 0 | 0 | 70 % |
+| Terricciola | – | – | 0 % |
 | Terruggia | – | – | 0 % |
 | Tertenia | – | – | 0 % |
 | Terzigno | – | – | 0 % |
@@ -5965,11 +6885,16 @@ and file fingerprints.
 | Tissi | – | – | 0 % |
 | Tito | – | – | 0 % |
 | Tivoli | 56.5 | 90.9 | 36.7 % |
+| Tizzano Val Parma | 52.2 | 83.3 | 40 % |
+| Toano | – | – | 0 % |
 | Tocco Caudio | – | – | 0 % |
 | Tocco da Casauria 🔒 | 0 | 0 | 70 % |
+| Todi | – | – | 0 % |
 | Toffia 🔒 | 0 | 0 | 70 % |
 | Toirano 🔒 | 0 | 0 | 70 % |
+| Tolentino | 0 | 0 | 3.3 % |
 | Tolfa | – | – | 0 % |
+| Tollegno | – | – | 0 % |
 | Tollo 🔒 | 0 | 0 | 40 % |
 | Tolmezzo 🔒 | 0 | 0 | 70 % |
 | Tolve 🔒 | 0 | 0 | 70 % |
@@ -5987,6 +6912,7 @@ and file fingerprints.
 | Torchiarolo 🔒 | 0 | 0 | 70 % |
 | Torella dei Lombardi | – | – | 0 % |
 | Torella del Sannio 🔒 | 0 | 0 | 40 % |
+| Torgiano 🔒 | 0 | 0 | 40 % |
 | Torgnon | – | – | 0 % |
 | Torino | – | – | 0 % |
 | Torino di Sangro | 27.2 | 50 | 26.7 % |
@@ -5997,12 +6923,14 @@ and file fingerprints.
 | Tornata 🔒 | 0 | 0 | 40 % |
 | Tornimparte 🔒 | 0 | 0 | 40 % |
 | Torno 🔒 | 0 | 0 | 70 % |
+| Tornolo | – | – | 0 % |
 | Toro 🔒 | 0 | 0 | 70 % |
 | Torpe' | – | – | 0 % |
 | Torraca 🔒 | 0 | 0 | 70 % |
 | Torralba 🔒 | 0 | 0 | 40 % |
 | Torrazza Coste | – | – | 0 % |
 | Torrazza Piemonte | – | – | 0 % |
+| Torrazzo | – | – | 0 % |
 | Torre Annunziata 🔒 | 0 | 0 | 40 % |
 | Torre Beretti e Castellaro | – | – | 0 % |
 | Torre Boldone | – | – | 0 % |
@@ -6050,8 +6978,10 @@ and file fingerprints.
 | Torricella del Pizzo 🔒 | 0 | 0 | 40 % |
 | Torricella in Sabina 🔒 | 0 | 0 | 70 % |
 | Torriglia | – | – | 0 % |
+| Torrile | – | – | 0 % |
 | Torrioni | – | – | 0 % |
 | Torrita Tiberina | 56.6 | 100 | 26.7 % |
+| Torrita di Siena 🔒 | 0 | 0 | 40 % |
 | Tortoli 🔒 | 0 | 0 | 40 % |
 | Tortona 🔒 | 0 | 0 | 40 % |
 | Tortora 🔒 | 0 | 0 | 70 % |
@@ -6068,6 +6998,8 @@ and file fingerprints.
 | Tramatza 🔒 | 0 | 0 | 40 % |
 | Trambileno | – | – | 0 % |
 | Tramonti | – | – | 0 % |
+| Tramonti di Sopra 🔒 | 0 | 0 | 70 % |
+| Tramonti di Sotto 🔒 | 0 | 0 | 70 % |
 | Tramutola | – | – | 0 % |
 | Trana | 0 | 0 | 33.3 % |
 | Trani | 70.9 | 100 | 40 % |
@@ -6081,18 +7013,23 @@ and file fingerprints.
 | Travagliato 🔒 | 0 | 0 | 70 % |
 | Travedona Monate 🔒 | 0 | 0 | 70 % |
 | Traversella | – | – | 0 % |
+| Traversetolo | 9.8 | 10 | 33.3 % |
 | Traves | 0 | 0 | 33.3 % |
+| Travesio 🔒 | 0 | 0 | 70 % |
 | Travo 🔒 | 0 | 0 | 70 % |
 | Tre Ville | – | – | 0 % |
 | Trebaseleghe | – | – | 0 % |
 | Trebisacce | 0 | 0 | 26.7 % |
 | Trecase | – | – | 0 % |
 | Trecastagni 🔒 | 0 | 0 | 40 % |
+| Trecastelli 🔒 | 0 | 0 | 40 % |
 | Trecate | 66.7 | 100 | 36.7 % |
 | Trecchina 🔒 | 0 | 0 | 40 % |
 | Trecenta 🔒 | 0 | 0 | 70 % |
+| Tredozio | – | – | 0 % |
 | Treglio 🔒 | 0 | 0 | 70 % |
 | Tregnago 🔒 | 0 | 0 | 40 % |
+| Treia | 0 | 0 | 3.3 % |
 | Treiso | – | – | 0 % |
 | Tremestieri Etneo | 61.2 | 83.3 | 40 % |
 | Tremezzina 🔒 | 0 | 0 | 70 % |
@@ -6104,11 +7041,15 @@ and file fingerprints.
 | Treppo Grande 🔒 | 0 | 0 | 70 % |
 | Treppo Ligosullo 🔒 | 0 | 0 | 70 % |
 | Trepuzzi | 33.8 | 50 | 33.3 % |
+| Trequanda 🔒 | 0 | 0 | 40 % |
+| Tresana | 70.7 | 100 | 33.3 % |
 | Trescore Balneario 🔒 | 0 | 0 | 70 % |
 | Trescore Cremasco | – | – | 0 % |
+| Tresignana 🔒 | 0 | 0 | 70 % |
 | Tresivio 🔒 | 0 | 0 | 70 % |
 | Tresnuraghes 🔒 | 0 | 0 | 40 % |
 | Trevenzuolo 🔒 | 0 | 0 | 40 % |
+| Trevi 🔒 | 0 | 0 | 70 % |
 | Trevi nel Lazio 🔒 | 0 | 0 | 70 % |
 | Trevico | – | – | 0 % |
 | Treviglio 🔒 | 55.3 | 83.3 | 40 % |
@@ -6165,6 +7106,7 @@ and file fingerprints.
 | Tuglie 🔒 | 0 | 0 | 70 % |
 | Tuili | – | – | 0 % |
 | Tula 🔒 | 0 | 0 | 70 % |
+| Tuoro sul Trasimeno 🔒 | 0 | 0 | 70 % |
 | Turania 🔒 | 0 | 0 | 70 % |
 | Turate 🔒 | 0 | 0 | 40 % |
 | Turbigo | – | – | 0 % |
@@ -6185,11 +7127,15 @@ and file fingerprints.
 | Ula Tirso 🔒 | 0 | 0 | 40 % |
 | Ulassai | – | – | 0 % |
 | Ultimo | – | – | 0 % |
+| Umbertide | – | – | 0 % |
 | Umbriatico 🔒 | 0 | 0 | 70 % |
 | Urago D' Oglio | – | – | 0 % |
 | Uras 🔒 | 0 | 0 | 40 % |
 | Urbana 🔒 | 0 | 0 | 40 % |
+| Urbania 🔒 | 0 | 0 | 40 % |
 | Urbe | – | – | 0 % |
+| Urbino 🔒 | 0 | 0 | 40 % |
+| Urbisaglia | – | – | 0 % |
 | Urgnano | – | – | 0 % |
 | Uri 🔒 | 0 | 0 | 40 % |
 | Ururi 🔒 | 0 | 0 | 70 % |
@@ -6202,20 +7148,25 @@ and file fingerprints.
 | Ussassai | – | – | 0 % |
 | Usseaux | – | – | 0 % |
 | Usseglio | 0 | 0 | 36.7 % |
+| Ussita | – | – | 0 % |
 | Ustica | 56 | 75 | 40 % |
 | Uta 🔒 | 0 | 0 | 40 % |
+| Uzzano | – | – | 0 % |
 | VILLA SANTA MARIA | – | – | 0 % |
 | Vaccarizzo Albanese | – | – | 0 % |
 | Vacone | – | – | 0 % |
 | Vacri 🔒 | 0 | 0 | 40 % |
 | Vadena | – | – | 0 % |
 | Vado Ligure | – | – | 0 % |
+| Vagli Sotto 🔒 | 0 | 0 | 70 % |
+| Vaglia | – | – | 0 % |
 | Vaglio Basilicata 🔒 | 0 | 0 | 40 % |
 | Vaglio Serra 🔒 | 0 | 0 | 40 % |
 | Vaiano Cremasco | – | – | 0 % |
 | Vaie | – | – | 0 % |
 | Vailate | 51.8 | 83.3 | 40 % |
 | Vairano Patenora | – | – | 0 % |
+| Vajont 🔒 | 0 | 0 | 70 % |
 | Val Brembilla 🔒 | 43.3 | 83.3 | 40 % |
 | Val Liona 🔒 | 0 | 0 | 70 % |
 | Val Masino | – | – | 0 % |
@@ -6235,9 +7186,11 @@ and file fingerprints.
 | Valdaone | – | – | 0 % |
 | Valdaora | – | – | 0 % |
 | Valdastico 🔒 | 0 | 0 | 70 % |
+| Valdengo | – | – | 0 % |
 | Valderice | 58.9 | 100 | 40 % |
 | Valdidentro 🔒 | 0 | 0 | 40 % |
 | Valdieri | – | – | 0 % |
+| Valdilana | – | – | 0 % |
 | Valdina 🔒 | 0 | 0 | 70 % |
 | Valdisotto 🔒 | 0 | 0 | 40 % |
 | Valdobbiadene 🔒 | 0 | 0 | 70 % |
@@ -6247,16 +7200,20 @@ and file fingerprints.
 | Valentano | – | – | 0 % |
 | Valenza | – | – | 0 % |
 | Valenzano 🔒 | 0 | 0 | 70 % |
+| Valfabbrica | – | – | 0 % |
 | Valfenera | 0 | 0 | 30 % |
 | Valfloriana | – | – | 0 % |
+| Valfornace | – | – | 0 % |
 | Valfurva 🔒 | 0 | 0 | 40 % |
 | Valganna | 0 | 0 | 33.3 % |
 | Valgioie | – | – | 0 % |
 | Valgoglio | – | – | 0 % |
 | Valgrana 🔒 | 0 | 0 | 70 % |
+| Valgreghentino 🔒 | 0 | 0 | 70 % |
 | Valgrisenche 🔒 | 0 | 0 | 70 % |
 | Valguarnera Caropepe 🔒 | 0 | 0 | 70 % |
 | Vallada Agordina | – | – | 0 % |
+| Vallanzengo 🔒 | 0 | 0 | 70 % |
 | Vallarsa | – | – | 0 % |
 | Vallata 🔒 | 0 | 0 | 70 % |
 | Valle Agricola 🔒 | 0 | 0 | 70 % |
@@ -6264,6 +7221,7 @@ and file fingerprints.
 | Valle Castellana | – | – | 0 % |
 | Valle Lomellina | – | – | 0 % |
 | Valle Salimbene | – | – | 0 % |
+| Valle San Nicolao | – | – | 0 % |
 | Valle dell'Angelo 🔒 | 0 | 0 | 40 % |
 | Valle di Cadore | – | – | 0 % |
 | Valle di Casies | – | – | 0 % |
@@ -6274,6 +7232,7 @@ and file fingerprints.
 | Valledolmo 🔒 | 0 | 0 | 70 % |
 | Valledoria | – | – | 0 % |
 | Vallefiorita 🔒 | 0 | 0 | 40 % |
+| Vallefoglia | 69.1 | 100 | 40 % |
 | Vallelaghi | – | – | 0 % |
 | Vallelonga | 0 | 0 | 36.7 % |
 | Vallelunga Pratameno 🔒 | 0 | 0 | 70 % |
@@ -6289,20 +7248,27 @@ and file fingerprints.
 | Vallio Terme 🔒 | 0 | 0 | 70 % |
 | Vallo Torinese | – | – | 0 % |
 | Vallo della Lucania | – | – | 0 % |
+| Vallo di Nera 🔒 | 0 | 0 | 40 % |
 | Valloriate | – | – | 0 % |
 | Valmacca | 4.4 | 8.3 | 40 % |
+| Valmadrera | – | – | 0 % |
 | Valmontone 🔒 | 0 | 0 | 70 % |
 | Valmorea 🔒 | 0 | 0 | 40 % |
+| Valmozzola 🔒 | 0 | 0 | 70 % |
 | Valnegra 🔒 | 0 | 0 | 70 % |
 | Valpelline 🔒 | 0 | 0 | 70 % |
 | Valperga | – | – | 0 % |
 | Valprato Soana | – | – | 0 % |
+| Valsamoggia | – | – | 0 % |
 | Valsavarenche 🔒 | 0 | 0 | 70 % |
 | Valsinni 🔒 | 0 | 0 | 40 % |
 | Valsolda | – | – | 0 % |
+| Valtopina 🔒 | 0 | 0 | 40 % |
 | Valtorta 🔒 | 0 | 0 | 70 % |
 | Valtournenche 🔒 | 0 | 0 | 70 % |
 | Valva 🔒 | 0 | 0 | 70 % |
+| Valvarrone 🔒 | 0 | 0 | 70 % |
+| Valvasone Arzene 🔒 | 0 | 0 | 70 % |
 | Valverde CT 🔒 | 0 | 0 | 70 % |
 | Valvestino | – | – | 0 % |
 | Vandoies | – | – | 0 % |
@@ -6313,14 +7279,17 @@ and file fingerprints.
 | Varallo | 0 | 0 | 33.3 % |
 | Varallo Pombia | – | – | 0 % |
 | Varano Borghi 🔒 | 0 | 0 | 40 % |
+| Varano de'  Melegari 🔒 | 0 | 0 | 70 % |
 | Varapodio 🔒 | 0 | 0 | 40 % |
 | Varazze 🔒 | 0 | 0 | 70 % |
 | Varco Sabino | 37.2 | 55.6 | 30 % |
+| Varenna 🔒 | 0 | 0 | 70 % |
 | Varese 🔒 | 0 | 0 | 70 % |
 | Varese Ligure | – | – | 0 % |
 | Varisella | – | – | 0 % |
 | Varmo 🔒 | 0 | 0 | 70 % |
 | Varna | – | – | 0 % |
+| Varsi | – | – | 0 % |
 | Varzi | – | – | 0 % |
 | Vasanello | 0 | 0 | 40 % |
 | Vasia | 4.4 | 8.3 | 40 % |
@@ -6329,11 +7298,13 @@ and file fingerprints.
 | Vauda Canavese | – | – | 0 % |
 | Vazzano | – | – | 0 % |
 | Vazzola | – | – | 0 % |
+| Vecchiano 🔒 | 0 | 0 | 40 % |
 | Vedano Olona | 61 | 87.5 | 26.7 % |
 | Vedelago 🔒 | 0 | 0 | 70 % |
 | Vedeseta 🔒 | 0 | 0 | 70 % |
 | Veggiano 🔒 | 0 | 0 | 70 % |
 | Veglie | – | – | 0 % |
+| Veglio | – | – | 0 % |
 | Vejano 🔒 | 0 | 0 | 70 % |
 | Veleso | – | – | 0 % |
 | Velezzo Lomellina | – | – | 0 % |
@@ -6344,6 +7315,7 @@ and file fingerprints.
 | Velturno | – | – | 0 % |
 | Venafro | – | – | 0 % |
 | Venaria Reale | – | – | 0 % |
+| Venarotta | – | – | 0 % |
 | Venasca | – | – | 0 % |
 | Venaus | – | – | 0 % |
 | Vendone | – | – | 0 % |
@@ -6353,6 +7325,7 @@ and file fingerprints.
 | Venezia | – | – | 0 % |
 | Veniano 🔒 | 0 | 0 | 70 % |
 | Venosa | – | – | 0 % |
+| Ventasso | – | – | 0 % |
 | Venticano | – | – | 0 % |
 | Ventimiglia | – | – | 0 % |
 | Ventimiglia di Sicilia 🔒 | 0 | 0 | 70 % |
@@ -6363,9 +7336,13 @@ and file fingerprints.
 | Vercana 🔒 | 0 | 0 | 70 % |
 | Verceia 🔒 | 0 | 0 | 70 % |
 | Vercelli 🔒 | 0 | 0 | 40 % |
+| Vercurago 🔒 | 0 | 0 | 40 % |
 | Verdellino 🔒 | 0 | 0 | 70 % |
 | Verdello 🔒 | 0 | 0 | 70 % |
+| Verderio | – | – | 0 % |
 | Verduno 🔒 | 0 | 0 | 70 % |
+| Vergato | – | – | 0 % |
+| Verghereto 🔒 | 0 | 0 | 70 % |
 | Vergiate | – | – | 0 % |
 | Vermezzo Con Zelo | – | – | 0 % |
 | Vermiglio | – | – | 0 % |
@@ -6383,6 +7360,7 @@ and file fingerprints.
 | Verrayes 🔒 | 0 | 0 | 70 % |
 | Verres 🔒 | 0 | 0 | 70 % |
 | Verretto | – | – | 0 % |
+| Verrone | – | – | 0 % |
 | Verrua Po | – | – | 0 % |
 | Verrua Savoia | 0 | 0 | 36.7 % |
 | Vertemate con Minoprio 🔒 | 0 | 0 | 70 % |
@@ -6391,7 +7369,7 @@ and file fingerprints.
 | Verzegnis 🔒 | 0 | 0 | 70 % |
 | Verzino 🔒 | 0 | 0 | 40 % |
 | Verzuolo | – | – | 0 % |
-| Vescovana | – | – | 0 % |
+| Vescovana | 6.5 | 8.3 | 40 % |
 | Vescovato 🔒 | 0 | 0 | 70 % |
 | Vesime | 10.2 | 12.5 | 26.7 % |
 | Vespolate | – | – | 0 % |
@@ -6400,20 +7378,25 @@ and file fingerprints.
 | Vestigne' | 44 | 80 | 33.3 % |
 | Vestone 🔒 | 0 | 0 | 70 % |
 | Vetralla | 68.5 | 100 | 40 % |
+| Vetto | – | – | 0 % |
 | Vezza d'Alba 🔒 | 0 | 0 | 70 % |
 | Vezza d'Oglio | – | – | 0 % |
 | Vezzano Ligure 🔒 | 0 | 0 | 70 % |
+| Vezzano Sul Crostolo | – | – | 0 % |
 | Vezzi Portio | – | – | 0 % |
 | Viadana | – | – | 0 % |
 | Viadanica | 36.9 | 63.6 | 36.7 % |
 | Viagrande 🔒 | 0 | 0 | 70 % |
 | Viale | 5 | 9.1 | 36.7 % |
 | Vialfre' | – | – | 0 % |
+| Viano | 72.2 | 100 | 36.7 % |
+| Viareggio 🔒 | 0 | 0 | 40 % |
 | Viarigi | – | – | 0 % |
 | Vibo Valentia | – | – | 0 % |
 | Vibonati | – | – | 0 % |
 | Vicalvi | 60.7 | 90.9 | 36.7 % |
 | Vicari 🔒 | 0 | 0 | 40 % |
+| Vicchio | – | – | 0 % |
 | Vicenza | – | – | 0 % |
 | Vico Equense | 70.3 | 100 | 33.3 % |
 | Vico del Gargano | 58 | 83.3 | 40 % |
@@ -6421,40 +7404,47 @@ and file fingerprints.
 | Vicoforte | – | – | 0 % |
 | Vicoli 🔒 | 0 | 0 | 70 % |
 | Vicolungo | – | – | 0 % |
+| Vicopisano | – | – | 0 % |
 | Vicovaro | – | – | 0 % |
 | Viddalba 🔒 | 0 | 0 | 40 % |
 | Vidigulfo | – | – | 0 % |
-| Vidor | – | – | 0 % |
+| Vidor | 65.6 | 100 | 36.7 % |
 | Vidracco | – | – | 0 % |
 | Vieste 🔒 | 0 | 0 | 70 % |
 | Vietri Sul Mare | – | – | 0 % |
 | Vietri di Potenza 🔒 | 0 | 0 | 40 % |
 | Vigano San Martino | – | – | 0 % |
+| Vigano' 🔒 | 0 | 0 | 40 % |
+| Vigarano Mainarda 🔒 | 0 | 0 | 70 % |
 | Vigasio 🔒 | 0 | 0 | 40 % |
 | Vigevano 🔒 | 0 | 0 | 40 % |
 | Viggianello | – | – | 0 % |
 | Viggiano 🔒 | 0 | 0 | 40 % |
 | Viggiu | – | – | 0 % |
+| Vigliano Biellese | – | – | 0 % |
 | Vigliano D'Asti | 0 | 0 | 36.7 % |
 | Vignale Monferrato 🔒 | 0 | 0 | 70 % |
 | Vignanello | 0 | 0 | 30 % |
 | Vignate 🔒 | 44 | 66.7 | 40 % |
+| Vignola | – | – | 0 % |
 | Vignola Falesina | – | – | 0 % |
 | Vignole Borbera | 0 | 0 | 33.3 % |
 | Vignolo | – | – | 0 % |
-| Vigo di Cadore | – | – | 0 % |
-| Vigodarzere | – | – | 0 % |
+| Vigo di Cadore | 67.3 | 91.7 | 40 % |
+| Vigodarzere | 65.1 | 100 | 36.7 % |
 | Vigolo | 16.6 | 18.2 | 36.7 % |
 | Vigolzone | – | – | 0 % |
 | Vigone | – | – | 0 % |
 | Vigonovo | – | – | 0 % |
-| Vigonza | – | – | 0 % |
+| Vigonza | 65.7 | 100 | 40 % |
 | Viguzzolo 🔒 | 0 | 0 | 70 % |
 | Villa Bartolomea 🔒 | 0 | 0 | 40 % |
+| Villa Basilica | 53.1 | 90 | 33.3 % |
 | Villa Biscossi | – | – | 0 % |
 | Villa Carcina 🔒 | 53.1 | 83.3 | 40 % |
 | Villa Castelli | 48.9 | 72.7 | 36.7 % |
 | Villa Celiera 🔒 | 0 | 0 | 70 % |
+| Villa Collemandina 🔒 | 0 | 0 | 40 % |
 | Villa Cortese 🔒 | 0 | 0 | 40 % |
 | Villa D'Adda | – | – | 0 % |
 | Villa D'Alme' | – | – | 0 % |
@@ -6465,6 +7455,7 @@ and file fingerprints.
 | Villa Lagarina | – | – | 0 % |
 | Villa Latina 🔒 | 0 | 0 | 40 % |
 | Villa Literno | 0 | 0 | 36.7 % |
+| Villa Minozzo | 67.7 | 100 | 30 % |
 | Villa San Giovanni 🔒 | 0 | 0 | 70 % |
 | Villa San Giovanni In Tuscia 🔒 | 0 | 0 | 70 % |
 | Villa San Pietro 🔒 | 0 | 0 | 70 % |
@@ -6476,6 +7467,7 @@ and file fingerprints.
 | Villa Santina 🔒 | 0 | 0 | 70 % |
 | Villa Santo Stefano | – | – | 0 % |
 | Villa Verde 🔒 | 0 | 0 | 40 % |
+| Villa del Bosco | – | – | 0 % |
 | Villa del Conte 🔒 | 0 | 0 | 70 % |
 | Villa di Briano | – | – | 0 % |
 | Villa di Chiavenna 🔒 | 0 | 0 | 70 % |
@@ -6494,6 +7486,7 @@ and file fingerprints.
 | Villafranca Sicula 🔒 | 0 | 0 | 70 % |
 | Villafranca Tirrena | – | – | 0 % |
 | Villafranca di Verona | 0 | 0 | 3.3 % |
+| Villafranca in Lunigiana | – | – | 0 % |
 | Villafrati 🔒 | 0 | 0 | 70 % |
 | Villaga | – | – | 0 % |
 | Villagrande Strisaili 🔒 | 0 | 0 | 40 % |
@@ -6508,6 +7501,7 @@ and file fingerprints.
 | Villamassargia 🔒 | 0 | 0 | 70 % |
 | Villamiroglio | 0 | 0 | 30 % |
 | Villandro | – | – | 0 % |
+| Villanova Biellese | – | – | 0 % |
 | Villanova Canavese 🔒 | 0 | 0 | 70 % |
 | Villanova D'Albenga | 0 | 0 | 33.3 % |
 | Villanova D'Ardenghi | 49.7 | 91.7 | 40 % |
@@ -6563,6 +7557,7 @@ and file fingerprints.
 | Vinadio | – | – | 0 % |
 | Vinchiaturo 🔒 | 0 | 0 | 70 % |
 | Vinchio | – | – | 0 % |
+| Vinci 🔒 | 0 | 0 | 40 % |
 | Vinovo | 53.1 | 83.3 | 20 % |
 | Vinzaglio | – | – | 0 % |
 | Viola 🔒 | 0 | 0 | 70 % |
@@ -6574,11 +7569,13 @@ and file fingerprints.
 | Visciano 🔒 | 0 | 0 | 70 % |
 | Visco | – | – | 0 % |
 | Visone | 0 | 0 | 40 % |
+| Visso | – | – | 0 % |
 | Vistarino 🔒 | 0 | 0 | 70 % |
 | Vistrorio | – | – | 0 % |
 | Vita | – | – | 0 % |
 | Viterbo 🔒 | 0 | 0 | 70 % |
 | Viticuso 🔒 | 0 | 0 | 40 % |
+| Vito D'Asio 🔒 | 0 | 0 | 70 % |
 | Vitorchiano 🔒 | 0 | 0 | 70 % |
 | Vittoria | – | – | 0 % |
 | Vittorio Veneto 🔒 | 0 | 0 | 40 % |
@@ -6587,7 +7584,9 @@ and file fingerprints.
 | Vitulano | – | – | 0 % |
 | Vitulazio 🔒 | 0 | 0 | 40 % |
 | Viu' | 0 | 0 | 23.3 % |
+| Vivaro 🔒 | 0 | 0 | 70 % |
 | Vivaro Romano | – | – | 0 % |
+| Viverone | – | – | 0 % |
 | Vizzini 🔒 | 0 | 0 | 40 % |
 | Vizzola Ticino 🔒 | 0 | 0 | 70 % |
 | Vizzolo Predabissi | – | – | 0 % |
@@ -6597,6 +7596,7 @@ and file fingerprints.
 | Vocca | 8.7 | 11.1 | 30 % |
 | Vodo Cadore 🔒 | 0 | 0 | 70 % |
 | Voghera | – | – | 0 % |
+| Voghiera 🔒 | 0 | 0 | 40 % |
 | Volano | – | – | 0 % |
 | Volla 🔒 | 0 | 0 | 70 % |
 | Volongo | 63.5 | 90.9 | 36.7 % |
@@ -6608,6 +7608,7 @@ and file fingerprints.
 | Volta Mantovana 🔒 | 0 | 0 | 70 % |
 | Voltaggio | – | – | 0 % |
 | Voltago Agordino | – | – | 0 % |
+| Volterra 🔒 | 0 | 0 | 70 % |
 | Voltido 🔒 | 0 | 0 | 40 % |
 | Volturara Appula | 32.7 | 45.5 | 36.7 % |
 | Volturara Irpina 🔒 | 0 | 0 | 70 % |
@@ -6629,29 +7630,36 @@ and file fingerprints.
 | Zelbio | – | – | 0 % |
 | Zeme | – | – | 0 % |
 | Zenevredo 🔒 | 0 | 0 | 70 % |
-| Zenson di Piave | – | – | 0 % |
+| Zenson di Piave | 57.9 | 90.9 | 36.7 % |
 | Zerba 🔒 | 0 | 0 | 70 % |
 | Zerbo 🔒 | 0 | 0 | 70 % |
 | Zerbolo' | – | – | 0 % |
 | Zerfaliu 🔒 | 0 | 0 | 70 % |
+| Zeri | 67.8 | 100 | 30 % |
 | Zermeghedo 🔒 | 0 | 0 | 70 % |
 | Zero Branco 🔒 | 0 | 0 | 70 % |
 | Zevio 🔒 | 0 | 0 | 70 % |
-| Ziano Piacentino | – | – | 0 % |
+| Ziano Piacentino | 59.3 | 90 | 33.3 % |
 | Ziano di Fiemme | – | – | 0 % |
 | Zibido San Giacomo | – | – | 0 % |
 | Zignago 🔒 | 0 | 0 | 70 % |
 | Zimella 🔒 | 0 | 0 | 70 % |
+| Zimone | – | – | 0 % |
 | Zinasco | 8 | 8.3 | 40 % |
 | Zoagli | – | – | 0 % |
+| Zocca 🔒 | 0 | 0 | 70 % |
 | Zogno 🔒 | 0 | 0 | 70 % |
+| Zola Predosa | – | – | 0 % |
 | Zollino 🔒 | 0 | 0 | 40 % |
 | Zone | – | – | 0 % |
 | Zoppe' di Cadore | – | – | 0 % |
+| Zoppola 🔒 | 0 | 0 | 70 % |
 | Zovencedo 🔒 | 0 | 0 | 70 % |
+| Zubiena | – | – | 0 % |
 | Zuccarello 🔒 | 0 | 0 | 70 % |
 | Zugliano 🔒 | 0 | 0 | 70 % |
 | Zuglio 🔒 | 0 | 0 | 70 % |
+| Zumaglia | – | – | 0 % |
 | Zumpano | 43 | 55.6 | 30 % |
 | Zungoli | – | – | 0 % |
 | Zungri 🔒 | 0 | 0 | 70 % |
@@ -6661,7 +7669,7 @@ and file fingerprints.
 
 In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings](https://italian-open-data.github.io/italian-open-data/rankings.html)**: category A only, same size, full research only.
 
-**Platform survey** (6621 municipalities): platform recognised for 3884, robots.txt forbids automated access for 1130, website unreachable from the cloud for 1062 → [details](survey/README.md)
+**Platform survey** (7629 municipalities): platform recognised for 4528, robots.txt forbids automated access for 1307, website unreachable from the cloud for 1206 → [details](survey/README.md)
 
 📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data.
 <!-- iod:stats:end -->

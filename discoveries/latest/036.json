@@ -1,0 +1,3907 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-20T18:37:40+00:00",
+  "sections_version": "0.1",
+  "municipalities": [
+    {
+      "istat_code": "036032",
+      "name": "Polinago",
+      "platform": "siscom",
+      "transparency_url": "https://www.comune.polinago.mo.it/Menu?IDVoceMenu=190025",
+      "discovered_at": "2026-12-20T19:36:13+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.polinago.mo.it/Menu?IDDettaglio=190087"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 20,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Entrate bilancio \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Entrate%20bilancio_001.pdf",
+                      "name": "Entrate bilancio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Spese bilancio \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Spese%20bilancio_001.pdf",
+                      "name": "Spese bilancio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Equilibri di bilancio \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Equilibri%20bilancio_002.pdf",
+                      "name": "Equilibri di bilancio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FCDE \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/FCDE.pdf",
+                      "name": "FCDE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Prospetto indebitamento \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Indebitamento_003.pdf",
+                      "name": "Prospetto indebitamento",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Avanzo presunto \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Avanzo%20presunto_002.pdf",
+                      "name": "Avanzo presunto",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Prospetto FPV \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/FPV_004.pdf",
+                      "name": "Prospetto FPV",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Prospetti A1_A2_A3 \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Prospetti%20A1_A2_A3.pdf",
+                      "name": "Prospetti A1_A2_A3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Spesa per macroaggregati \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Spesa%20per%20macroaggregati.pdf",
+                      "name": "Spesa per macroaggregati",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Link sito istituzionale bilancio \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Link%20sito%20istituzionale%20bilancio.pdf",
+                      "name": "Link sito istituzionale bilancio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Trasferimenti UE \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Trasferimenti%20UE.pdf",
+                      "name": "Trasferimenti UE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Funzioni delegate \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Funzioni%20delegate_003.pdf",
+                      "name": "Funzioni delegate",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Nota integrativa \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Nota%20integrativa_004.pdf",
+                      "name": "Nota integrativa",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Parametri deficitarieta \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Paramentri%20deficitarieta_001.pdf",
+                      "name": "Parametri deficitarieta",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano incarichi 2026-2028 \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Piano%20incarichi%202026-2028.pdf",
+                      "name": "Piano incarichi 2026-2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma biennale forniture e servizi 2026-2027 \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Programma%20biennale%20forniture%20e%20servizi%202026_2027.pdf",
+                      "name": "Programma biennale forniture e servizi 2026-2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Attestazione debiti fuori bilancio \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Attestazione%20debiti%20fuori%20bilancio.pdf",
+                      "name": "Attestazione debiti fuori bilancio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera GC n \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/GC4_2026%20tariffe.pdf",
+                      "name": "Delibera GC n",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DUP 2026-2028 \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/DUP%202026-2028.pdf",
+                      "name": "DUP 2026-2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Verbale Revisore n \u00B7 BILANCIO PREVENTIVO 2026",
+                  "published_on": "2026-02-26",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Verbale_2_2026_Revisore_2026-2028_Polionago_MO.pdf",
+                      "name": "Verbale Revisore n",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 26,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Entrate \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Entrate_002.pdf",
+                      "name": "Entrate",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Spese \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Spese_.pdf",
+                      "name": "Spese",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Nota integrativa \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Nota%20integrativa_003.pdf",
+                      "name": "Nota integrativa",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Parametri obiettivo \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Parametri_001.pdf",
+                      "name": "Parametri obiettivo",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Prospetto indebitamento \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Indebitamento_002.pdf",
+                      "name": "Prospetto indebitamento",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Equilibri di bilancio \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Equilibri_002.pdf",
+                      "name": "Equilibri di bilancio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Avanzo presunto \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Avanzo%20presunto_001.pdf",
+                      "name": "Avanzo presunto",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Indicatori di bilancio \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Indicatori.pdf",
+                      "name": "Indicatori di bilancio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Quadro riassuntivo \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Quadro%20riassuntivo.pdf",
+                      "name": "Quadro riassuntivo",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera di GC n 7 - Tariffe \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/GC7_2025%20tariffe.pdf",
+                      "name": "Delibera di GC n 7 - Tariffe",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DUP 2025 2027 \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/DUP2025_2027.pdf",
+                      "name": "DUP 2025 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Funzioni delegate \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Funzioni%20delegate_001.pdf",
+                      "name": "Funzioni delegate",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Organismi comunitari \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Organismi%20comunitari.pdf",
+                      "name": "Organismi comunitari",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco indirizzi internet \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Elenco%20indirizzi%20internet.pdf",
+                      "name": "Elenco indirizzi internet",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "GC approvazione schema di bilancio \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Schema%20bilancio_GC-2025-00008.PDF",
+                      "name": "GC approvazione schema di bilancio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano incarichi 2025-2027 \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Piano%20incarichi%202025-2027.pdf",
+                      "name": "Piano incarichi 2025-2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Prospetto aliquote IMU \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Prospetto%20aliquote%20IMU.pdf",
+                      "name": "Prospetto aliquote IMU",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Utilizzo oneri urbanizzazione \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Utilizzo%20oneri%20urbanizzazione.pdf",
+                      "name": "Utilizzo oneri urbanizzazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Entrate spese non ricorrenti \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Entrate%20spese%20non%20ricorrenti_001.pdf",
+                      "name": "Entrate spese non ricorrenti",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "A1_A2_A3 \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/A1_A2_A3.pdf",
+                      "name": "A1_A2_A3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco interventi mutui \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Elenco%20interventi%20mutui.pdf",
+                      "name": "Elenco interventi mutui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FPV \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/FPV.pdf",
+                      "name": "FPV",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma acquisti beni e servizi \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Forniture%20e%20servizi.pdf",
+                      "name": "Programma acquisti beni e servizi",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera CC n \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/CC1_2025%20IMU.pdf",
+                      "name": "Delibera CC n",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Parere Revisore Unico \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/verbale%204_25%20Parere_Bilancio_Previsione_2025-2027.pdf",
+                      "name": "Parere Revisore Unico",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FCDE \u00B7 BILANCIO PREVENTIVO 2025",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/FCDE2025_2027.pdf",
+                      "name": "FCDE",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DUP 2023_2025",
+                  "published_on": "2023-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/DUP%202023_2025.pdf",
+                      "name": "DUP 2023_2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Verbale Revisore bilancio di previsione"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.polinago.mo.it/Menu?IDDettaglio=190087"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 19,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Link bilanci \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Link%20bilanci_004.pdf",
+                      "name": "Link bilanci",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Prospetti Siope \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Prospetti%20Siope.pdf",
+                      "name": "Prospetti Siope",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Paramentri obiettivo \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Paramentri%20obiettivo.pdf",
+                      "name": "Paramentri obiettivo",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FCDE 2025 \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/FCDE2025_002.pdf",
+                      "name": "FCDE 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Spese rappresentanza 2025 \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Spese%20rappresentanza2025.pdf",
+                      "name": "Spese rappresentanza 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Deliberazione CC18/2025 Salvaguardia \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/CC18_2025%20Salvaguardia.pdf",
+                      "name": "Deliberazione CC18/2025 Salvaguardia",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Prospetti A1_A2_A3 \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/A1_A2_A3_004.pdf",
+                      "name": "Prospetti A1_A2_A3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Entrate2025 \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Entrate2025.pdf",
+                      "name": "Entrate2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Spesa2025 \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Spesa2025.pdf",
+                      "name": "Spesa2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Quadro riassuntivo \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Quadro%20riassuntivo_002.pdf",
+                      "name": "Quadro riassuntivo",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Equilibri \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Equilibri_004.pdf",
+                      "name": "Equilibri",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Risultato di amministrazione 2025 \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Risultato%20di%20amministrazione%202025.pdf",
+                      "name": "Risultato di amministrazione 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Crediti inesigibili \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Crediti%20inesigibili_002.pdf",
+                      "name": "Crediti inesigibili",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Indicatori 2a_2b_2c_2d \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Indicatori%202a_2b_2c_2d.pdf",
+                      "name": "Indicatori 2a_2b_2c_2d",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dichiarazione responsabili debiti fuori bilancio \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Dichiarazione%20responsabili%20debiti%20fuori%20bilancio_001.pdf",
+                      "name": "Dichiarazione responsabili debiti fuori bilancio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione giunta al consuntivo \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Relazione%20giunta%20al%20consuntivo.pdf",
+                      "name": "Relazione giunta al consuntivo",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Situazione patrimoniale semplificata \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Situazione%20patr%20sempl.pdf",
+                      "name": "Situazione patrimoniale semplificata",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "GC 18 del 09/04/2026 - Approvazione schema di rendiconto 2025 \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/GC-2026-00018.PDF",
+                      "name": "GC 18 del 09/04/2026 - Approvazione schema di rendiconto 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione revisore dei conti rendiconto 2025 \u00B7 BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-04-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/RELAZIONE%20REVISORE%20UNICO%20RENDICONTO%202025%20POLINAGO%20MO.pdf",
+                      "name": "Relazione revisore dei conti rendiconto 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 24,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Entrate bilancio \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/E%20bilancio_005.pdf",
+                      "name": "Entrate bilancio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Entrate per titoli \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/E%20titoli_008.pdf",
+                      "name": "Entrate per titoli",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio spese \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/S%20bilancio_005.pdf",
+                      "name": "Bilancio spese",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio spese per titoli \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/S%20titoli_008.pdf",
+                      "name": "Bilancio spese per titoli",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Risultato di amministrazione \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Risultato%20amministrazione_003.pdf",
+                      "name": "Risultato di amministrazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione giunta rend24 \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Relazione%20giunta%20rend24.pdf",
+                      "name": "Relazione giunta rend24",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Indicatori di bilancio \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Indicatori_001.pdf",
+                      "name": "Indicatori di bilancio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Composizione FCDE \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/FCDE2024_002.pdf",
+                      "name": "Composizione FCDE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Link bilanci \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Link%20bilanci_003.pdf",
+                      "name": "Link bilanci",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Siope 2024 \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Siope.pdf",
+                      "name": "Siope 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tempestivita pagamenti 2024 \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Tempestivita%20pagamenti%202024_001.pdf",
+                      "name": "Tempestivita pagamenti 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto tesoriere \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/46214-4-CONTO_DEL_TESORIERE_2024-3905901_COMUNE_DI_POLINAGO.pdf",
+                      "name": "Conto tesoriere",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Funzioni delegate \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Funzioni%20delegate_002.pdf",
+                      "name": "Funzioni delegate",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Contributi UE \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Contributi%20UE_001.pdf",
+                      "name": "Contributi UE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera GC 17 - 09/04/2025 - Approvazione schema rendiconto 2024 \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/GC-2025-00017%20schema%20rendiconto.PDF",
+                      "name": "Delibera GC 17 - 09/04/2025 - Approvazione schema rendiconto 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dichiarazione Responsabili assenza debiti fuori bilancio \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Dichiarazione%20responsabili.pdf",
+                      "name": "Dichiarazione Responsabili assenza debiti fuori bilancio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera CC 12 del 30/07/2024 - Salvaguardia e assestamento \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Salvaguardia.pdf",
+                      "name": "Delibera CC 12 del 30/07/2024 - Salvaguardia e assestamento",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione servizi sociali Polinago 2024 \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/RELAZIONE_SOCIALE_POLINAGO.pdf",
+                      "name": "Relazione servizi sociali Polinago 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Situazione patrimoniale semplificata \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Situazione%20patrimoniale%20semplificata_003.pdf",
+                      "name": "Situazione patrimoniale semplificata",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FPV \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/FPV_002.pdf",
+                      "name": "FPV",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Prospetti A1_A2_A3 \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/A1_A2_A3_002.pdf",
+                      "name": "Prospetti A1_A2_A3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione del Revisore al rendiconto 2024 \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/verb%207_25%20Relazione%20del%20Revisore%20al%20rendiconto%202024-signed.pdf",
+                      "name": "Relazione del Revisore al rendiconto 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Spese di rappresentanza 2024 \u00B7 BILANCIO CONSUNTIVO 2024",
+                  "published_on": "2025-04-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Spese%20di%20rappresentanza%202024_002.pdf",
+                      "name": "Spese di rappresentanza 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "GC28_2024 Schema consuntivo \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/GC-2024-00028%20schema%20consuntivo.PDF",
+                      "name": "GC28_2024 Schema consuntivo",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 22,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Entrate \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Entrate_001.pdf",
+                      "name": "Entrate",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Entrate per titoli \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/E%20titoli_006.pdf",
+                      "name": "Entrate per titoli",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Entrate per categorie \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Entrate%20categorie_001.pdf",
+                      "name": "Entrate per categorie",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Spese \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Spese_001.pdf",
+                      "name": "Spese",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Spese per titoli \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/S%20titolipdf.pdf",
+                      "name": "Spese per titoli",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Spese per missioni \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/S%20missioni_005.pdf",
+                      "name": "Spese per missioni",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Equilibri di bilancio \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Equilibri_.pdf",
+                      "name": "Equilibri di bilancio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Risultato amministrazione \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-10-11",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Risultato%20amministrazione%2023.pdf",
+                      "name": "Risultato amministrazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione Giunta Comunale \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/RelazioneGC%2020240408.pdf",
+                      "name": "Relazione Giunta Comunale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Situazione patrimoniale semplificata \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Situazione%20patrimoniale%20semplificata_002.pdf",
+                      "name": "Situazione patrimoniale semplificata",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Spese rappresentanza 2023 \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Spese%20di%20rappresentanza%202023_002.pdf",
+                      "name": "Spese rappresentanza 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Link bilanci \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Link%20bilanci_002.pdf",
+                      "name": "Link bilanci",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dichiarazione responsabili debiti fuori bilancio \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Dichiarazione%20responsabili%20debiti%20fuori%20bilancio.pdf",
+                      "name": "Dichiarazione responsabili debiti fuori bilancio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Indicatori \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/2A_2B_2C_2D.pdf",
+                      "name": "Indicatori",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Paramentri di deficitariet\u00E0 \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Parametri.pdf",
+                      "name": "Paramentri di deficitariet\u00E0",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FCDE2023 \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/FCDE2023_001.pdf",
+                      "name": "FCDE2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Funzioni delegate \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Funzioni%20delegate%20regione.pdf",
+                      "name": "Funzioni delegate",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione servizi sociali Polinago 2023 \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Relazione%20servizi%20sociali%20POLINAGO_2023.pdf",
+                      "name": "Relazione servizi sociali Polinago 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera di salvaguardia \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Salvaguardia_CC-2023-00028.PDF",
+                      "name": "Delibera di salvaguardia",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Siope 2023 \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Siope%20complessivo%202023.pdf",
+                      "name": "Siope 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Attestazione tempi medi pagamento \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/2023%20riepilogo%20annuale_001.pdf",
+                      "name": "Attestazione tempi medi pagamento",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Parere Revisore Unico \u00B7 BILANCIO CONSUNTIVO 2023",
+                  "published_on": "2024-04-23",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Verbale%20n%204%20Relazione_rendiconto_2023%20Polinago.pdf",
+                      "name": "Parere Revisore Unico",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Conto del Bilancio entrata",
+            "Conto del bilancio spesa",
+            "Conto economico",
+            "Stato patrimoniale",
+            "Conto consuntivo entrate",
+            "Conto consuntivo entrate per categorie",
+            "Conto consuntivo entrate per titoli",
+            "Conto consuntivo spese",
+            "Conto consuntivo spese per missioni",
+            "Conto consuntivo spese per titoli"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.polinago.mo.it/Menu?IDDettaglio=190099"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Mandati di pagamento II trimestre 2026",
+                  "published_on": "2026-07-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Mandati%202trim26.pdf",
+                      "name": "Mandati di pagamento II trimestre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Mandati di pagamento I trimestre 2026",
+                  "published_on": "2026-07-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Mandati%201trim26.pdf",
+                      "name": "Mandati di pagamento I trimestre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Mandati di pagamento IV trimestre 2025",
+                  "published_on": "2026-01-26",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Mandati%204trim25.pdf",
+                      "name": "Mandati di pagamento IV trimestre 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Mandati di pagamento IV trimestre 2025_001",
+                  "published_on": "2026-01-26",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Mandati%204trim25_001.pdf",
+                      "name": "Mandati di pagamento IV trimestre 2025_001",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.polinago.mo.it/Menu?IDDettaglio=190101"
+          ],
+          "editions": [
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tempi di pagamento terzo trimestre 2025",
+                  "published_on": "2025-11-26",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/3trim25_001.pdf",
+                      "name": "Tempi di pagamento terzo trimestre 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tempi pagamento secondo trimestre 2025",
+                  "published_on": "2025-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/2trim25.pdf",
+                      "name": "Tempi pagamento secondo trimestre 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tempi pagamento primo trimestre 2025",
+                  "published_on": "2025-04-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/1trim25.pdf",
+                      "name": "Tempi pagamento primo trimestre 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.polinago.mo.it/Menu?IDDettaglio=190086"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 8,
+          "withheld_formats": [
+            "PDF"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.polinago.mo.it/Menu?IDDettaglio=190062"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Organigramma al 10/11/ 2025",
+                  "published_on": "2025-11-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Organigramma20251110.png",
+                      "name": "Organigramma al 10/11/ 2025",
+                      "format": "PNG"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale 2023 \u00B7 Conti annuali",
+                  "published_on": "2025-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/2023_C_5594_1_RALN_T26.pdf",
+                      "name": "Conto annuale 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale 2022 \u00B7 Conti annuali",
+                  "published_on": "2025-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/2022_C_5594_1_RALN_T26.pdf",
+                      "name": "Conto annuale 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Organigramma al 19/11/2024",
+            "Dotazione Organica e Assetto Organizzativo",
+            "Codice di comportamento"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.polinago.mo.it/Menu?IDDettaglio=190064"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "prospetto assenze per sito 2026 II TRIM",
+                  "published_on": "2026-07-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/prospetto%20assenze%20per%20sito%202026%20II%20TRIM.pdf",
+                      "name": "prospetto assenze per sito 2026 II TRIM",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "prospetto assenze per sito 2026 I TRIM",
+                  "published_on": "2026-07-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/prospetto%20assenze%20per%20sito%202026%20I%20%20TRIM.pdf",
+                      "name": "prospetto assenze per sito 2026 I TRIM",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "prospetto assenze IV TRIM sito 2025",
+                  "published_on": "2026-01-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/prospetto%20assenze%20IV%20TRIM%20sito%202025.pdf",
+                      "name": "prospetto assenze IV TRIM sito 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "ott_16",
+            "set_16",
+            "ago_16"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.polinago.mo.it/Menu?IDDettaglio=190089"
+          ],
+          "editions": [],
+          "without_period": [
+            "Elenco in formato csv",
+            "Estrazione immobili formato csv"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.polinago.mo.it/Menu?IDDettaglio=190104"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2025-2027",
+                  "published_on": "2025-07-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/25_27.pdf",
+                      "name": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2025-2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2024-2026",
+                  "published_on": "2025-01-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/24_26.pdf",
+                      "name": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2024-2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2023-2025",
+                  "published_on": "2024-01-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Triennale%20Scheda2%202023_2025.pdf",
+                      "name": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2023-2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.polinago.mo.it/Menu?IDDettaglio=190043",
+            "https://www.comune.polinago.mo.it/Menu?IDDettaglio=190106"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 190,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Deliberazione di Consiglio Comunale n. 20 del 15.07.2010",
+                  "published_on": "2021-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Deliberazione%20di%20Consiglio%20Comunale%20n.%2020%20del%2015.07.2010.pdf",
+                      "name": "Deliberazione di Consiglio Comunale n. 20 del 15.07.2010",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "AVVISO APPROVAZIONE VARIANTE RUE",
+                  "published_on": "2021-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/AVVISO%20APPROVAZIONE%20VARIANTE%20RUE.pdf",
+                      "name": "AVVISO APPROVAZIONE VARIANTE RUE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "AVVISO \u00B7 VARIANTE AI SENSI DELL\u0027ART. 53 DELLA LEGGE REGIONALE N. 24/2017 - SOCIETA\u0027 AGRICOLA 3C",
+                  "published_on": "2022-03-02",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/BURERTAvviso1.pdf",
+                      "name": "AVVISO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "relazione \u00B7 VARIANTE AI SENSI DELL\u0027ART. 53 DELLA LEGGE REGIONALE N. 24/2017 - SOCIETA\u0027 AGRICOLA 3C",
+                  "published_on": "2022-03-02",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/RELAZIONEURBANISTICAREV01DEL26-01-2022_004.pdf",
+                      "name": "relazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "perimetro azienda psc-rue (100 bytes - Pubblicato il 02/03/2022) \u00B7 VARIANTE AI SENSI DELL\u0027ART. 53 DELLA LEGGE REGIONALE N. 24/2017 - SOCIETA\u0027 AGRICOLA 3C",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/PERIMETROAZIENDAPSC-RUE_003.shp",
+                      "name": "perimetro azienda psc-rue (100 bytes - Pubblicato il 02/03/2022)",
+                      "format": "SHP"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavC2 Polinago \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavC2%20Polinago.pdf",
+                      "name": "TavC2 Polinago",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavC2 quadro 1 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavC2%20quadro%201.pdf",
+                      "name": "TavC2 quadro 1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavC2 quadro 2 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavC2%20quadro%202.pdf",
+                      "name": "TavC2 quadro 2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavC2 quadro 3 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavC2%20quadro%203.pdf",
+                      "name": "TavC2 quadro 3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavC2 quadro 4 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavC2%20quadro%204.pdf",
+                      "name": "TavC2 quadro 4",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavC2 quadro 5 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavC2%20quadro%205.pdf",
+                      "name": "TavC2 quadro 5",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1d tavola B1d \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1d%20tavola%20B1d.pdf",
+                      "name": "TavB1d tavola B1d",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1d legenda \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1d%20legenda.pdf",
+                      "name": "TavB1d legenda",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1d Polinago \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1d%20Polinago.pdf",
+                      "name": "TavB1d Polinago",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1d Gombola \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1d%20Gombola.pdf",
+                      "name": "TavB1d Gombola",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1d Talbignano \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1d%20Talbignano.pdf",
+                      "name": "TavB1d Talbignano",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB2 tavola B2 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB2%20tavola%20B2.pdf",
+                      "name": "TavB2 tavola B2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB2 legenda \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB2%20legenda.pdf",
+                      "name": "TavB2 legenda",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB2 quadro 1 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB2%20quadro%201.pdf",
+                      "name": "TavB2 quadro 1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB2 quadro 2 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB2%20quadro%202.pdf",
+                      "name": "TavB2 quadro 2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB2 quadro 3 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB2%20quadro%203.pdf",
+                      "name": "TavB2 quadro 3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB2 quadro 4 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB2%20quadro%204.pdf",
+                      "name": "TavB2 quadro 4",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB2 quadro 5 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB2%20quadro%205.pdf",
+                      "name": "TavB2 quadro 5",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB3 tavola B3 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB3%20tavola%20B3.pdf",
+                      "name": "TavB3 tavola B3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB3 legenda \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB3%20legenda.pdf",
+                      "name": "TavB3 legenda",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB3 quadro 1 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB3%20quadro%201.pdf",
+                      "name": "TavB3 quadro 1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB3 quadro 2 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB3%20quadro%202.pdf",
+                      "name": "TavB3 quadro 2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB3 quadro 3 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB3%20quadro%203.pdf",
+                      "name": "TavB3 quadro 3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB3 quadro 4 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB3%20quadro%204.pdf",
+                      "name": "TavB3 quadro 4",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB3 quadro 5 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB3%20quadro%205.pdf",
+                      "name": "TavB3 quadro 5",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavC1 tavola C1 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavC1%20tavola%20C1.pdf",
+                      "name": "TavC1 tavola C1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavC1 legenda \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavC1%20legenda.pdf",
+                      "name": "TavC1 legenda",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavC1 Polinago \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavC1%20Polinago.pdf",
+                      "name": "TavC1 Polinago",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavC1 quadro 1 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavC1%20quadro%201.pdf",
+                      "name": "TavC1 quadro 1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavC1 quadro 2 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavC1%20quadro%202.pdf",
+                      "name": "TavC1 quadro 2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavC1 quadro 3 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavC1%20quadro%203.pdf",
+                      "name": "TavC1 quadro 3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavC1 quadro 4 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavC1%20quadro%204.pdf",
+                      "name": "TavC1 quadro 4",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavC1 quadro 5 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavC1%20quadro%205.pdf",
+                      "name": "TavC1 quadro 5",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavC2 tavola C2 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavC2%20tavola%20C2.pdf",
+                      "name": "TavC2 tavola C2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera di approvazione del Consiglio Comunale \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Delibera%20di%20approvazione%20del%20Consiglio%20Comunale.rtf",
+                      "name": "Delibera di approvazione del Consiglio Comunale",
+                      "format": "RTF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Norme PSC \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Norme%20PSC.rtf",
+                      "name": "Norme PSC",
+                      "format": "RTF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione illustrativa \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Relazione%20illustrativa.rtf",
+                      "name": "Relazione illustrativa",
+                      "format": "RTF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegati Relazione Illustrativa \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Allegati%20Relazione%20Illustrativa.rtf",
+                      "name": "Allegati Relazione Illustrativa",
+                      "format": "RTF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Valutazione sostenibilit ambientale \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Valutazione%20sostenibilit%20ambientale.rtf",
+                      "name": "Valutazione sostenibilit ambientale",
+                      "format": "RTF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Quadro Conoscitivo \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Quadro%20Conoscitivo.pdf",
+                      "name": "Quadro Conoscitivo",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegati Quadro Conoscitivo \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Allegati%20Quadro%20Conoscitivo.pdf",
+                      "name": "Allegati Quadro Conoscitivo",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1a - quadro 3 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1a%20-%20quadro%203.pdf",
+                      "name": "TavB1a - quadro 3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1a - quadro 4 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1a%20-%20quadro%204.pdf",
+                      "name": "TavB1a - quadro 4",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1a - quadro 5 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1a%20-%20quadro%205.pdf",
+                      "name": "TavB1a - quadro 5",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA1 - tavola A1 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA1%20-%20tavola%20A1.pdf",
+                      "name": "TavA1 - tavola A1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA1 - legenda \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA1%20-%20legenda.pdf",
+                      "name": "TavA1 - legenda",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA2- tavola A2 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA2-%20tavola%20A2.pdf",
+                      "name": "TavA2- tavola A2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA2 - legenda \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA2%20-%20legenda.pdf",
+                      "name": "TavA2 - legenda",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA2 - quadro 1 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA2%20-%20quadro%201.pdf",
+                      "name": "TavA2 - quadro 1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA2 - quadro 2 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA2%20-%20quadro%202.pdf",
+                      "name": "TavA2 - quadro 2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA2 - quadro 3 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA2%20-%20quadro%203.pdf",
+                      "name": "TavA2 - quadro 3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA2 - quadro 4 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA2%20-%20quadro%204.pdf",
+                      "name": "TavA2 - quadro 4",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA2 - quadro 5 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA2%20-%20quadro%205.pdf",
+                      "name": "TavA2 - quadro 5",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA3 - tavola A3 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA3%20-%20tavola%20A3.pdf",
+                      "name": "TavA3 - tavola A3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA3 - legenda \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA3%20-%20legenda.pdf",
+                      "name": "TavA3 - legenda",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA3 - Polinago \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA3%20-%20Polinago.pdf",
+                      "name": "TavA3 - Polinago",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA3 - quadro 1 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA3%20-%20quadro%201.pdf",
+                      "name": "TavA3 - quadro 1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA3 - quadro 2 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA3%20-%20quadro%202.pdf",
+                      "name": "TavA3 - quadro 2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA3 - quadro 3 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA3%20-%20quadro%203.pdf",
+                      "name": "TavA3 - quadro 3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA3 - quadro 4 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA3%20-%20quadro%204.pdf",
+                      "name": "TavA3 - quadro 4",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA3 - quadro 5 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA3%20-%20quadro%205.pdf",
+                      "name": "TavA3 - quadro 5",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA4 - tavola A4 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA4%20-%20tavola%20A4.pdf",
+                      "name": "TavA4 - tavola A4",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA4 - legenda \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA4%20-%20legenda.pdf",
+                      "name": "TavA4 - legenda",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA4 - Polinago \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA4%20-%20Polinago.pdf",
+                      "name": "TavA4 - Polinago",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA4 - quadro 1 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA4%20-%20quadro%201.pdf",
+                      "name": "TavA4 - quadro 1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA4 - quadro 2 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA4%20-%20quadro%202.pdf",
+                      "name": "TavA4 - quadro 2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA4 - quadro 3 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA4%20-%20quadro%203.pdf",
+                      "name": "TavA4 - quadro 3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA4 - quadro 4 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA4%20-%20quadro%204.pdf",
+                      "name": "TavA4 - quadro 4",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavA4 - quadro 5 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavA4%20-%20quadro%205.pdf",
+                      "name": "TavA4 - quadro 5",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1a - tavola B1a \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1a%20-%20tavola%20B1a.pdf",
+                      "name": "TavB1a - tavola B1a",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1 a - legenda \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1%20a%20-%20legenda.pdf",
+                      "name": "TavB1 a - legenda",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1a -quadro 1 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1a%20-quadro%201.pdf",
+                      "name": "TavB1a -quadro 1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1a - quadro 2 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1a%20-%20quadro%202.pdf",
+                      "name": "TavB1a - quadro 2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1d - tavola B1d \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1d%20-%20tavola%20B1d.pdf",
+                      "name": "TavB1d - tavola B1d",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1b -tavola B1b \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1b%20-tavola%20B1b.pdf",
+                      "name": "TavB1b -tavola B1b",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1b - legenda \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1b%20-%20legenda.pdf",
+                      "name": "TavB1b - legenda",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1b -quadro 1 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1b%20-quadro%201.pdf",
+                      "name": "TavB1b -quadro 1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1b -quadro 2 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1b%20-quadro%202.pdf",
+                      "name": "TavB1b -quadro 2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1b - quadro 3 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1b%20-%20quadro%203.pdf",
+                      "name": "TavB1b - quadro 3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1b - quadro 4 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1b%20-%20quadro%204.pdf",
+                      "name": "TavB1b - quadro 4",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1b - quadro 5 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1b%20-%20quadro%205.pdf",
+                      "name": "TavB1b - quadro 5",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1c - tabella B1c \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1c%20-%20tabella%20B1c.pdf",
+                      "name": "TavB1c - tabella B1c",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1c - legenda \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1c%20-%20legenda.pdf",
+                      "name": "TavB1c - legenda",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1c - quadro 1 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1c%20-%20quadro%201.pdf",
+                      "name": "TavB1c - quadro 1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1c - quadro 2 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1c%20-%20quadro%202.pdf",
+                      "name": "TavB1c - quadro 2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1c - quadro 3 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1c%20-%20quadro%203.pdf",
+                      "name": "TavB1c - quadro 3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1c - quadro 4 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1c%20-%20quadro%204.pdf",
+                      "name": "TavB1c - quadro 4",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavB1c - quadro 5 \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavB1c%20-%20quadro%205.pdf",
+                      "name": "TavB1c - quadro 5",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TavC2 legenda \u00B7 PIANO STRUTTURALE COMUNALE PSC",
+                  "published_on": "2021-11-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TavC2%20legenda.pdf",
+                      "name": "TavC2 legenda",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera approvazione RUE \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2021-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Delibera%20approvazione%20RUE.rtf",
+                      "name": "Delibera approvazione RUE",
+                      "format": "RTF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RUE parte prima \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2021-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/RUE%20parte%20prima.rtf",
+                      "name": "RUE parte prima",
+                      "format": "RTF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RUE parte seconda \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2021-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/RUE%20parte%20seconda.rtf",
+                      "name": "RUE parte seconda",
+                      "format": "RTF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RUE_tav1a_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/RUE_tav1a_001.pdf",
+                      "name": "RUE_tav1a_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RUE_tav1b_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/RUE_tav1b_001.pdf",
+                      "name": "RUE_tav1b_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "1_2_CASA_MATTEAZZI_FOGLI_1_-_2_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/1_2_CASA_MATTEAZZI_FOGLI_1_-_2_001.pdf",
+                      "name": "1_2_CASA_MATTEAZZI_FOGLI_1_-_2_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "2_CANALINA_E_PRATO_BIGIO_FOGLIO_2__001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/2_CANALINA_E_PRATO_BIGIO_FOGLIO_2__001.pdf",
+                      "name": "2_CANALINA_E_PRATO_BIGIO_FOGLIO_2__001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "3_CA_CHIODINO_FOGLIO_3_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/3_CA_CHIODINO_FOGLIO_3_001.pdf",
+                      "name": "3_CA_CHIODINO_FOGLIO_3_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "8_CEPPADELLA_FOGLIO_8_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/8_CEPPADELLA_FOGLIO_8_001.pdf",
+                      "name": "8_CEPPADELLA_FOGLIO_8_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "10_ASAP3_CERAMICA_DI_GOMBOLA_FOGLIO_10_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/10_ASAP3_CERAMICA_DI_GOMBOLA_FOGLIO_10_001.pdf",
+                      "name": "10_ASAP3_CERAMICA_DI_GOMBOLA_FOGLIO_10_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "10_I_RONCHI_FOGLIO_10_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/10_I_RONCHI_FOGLIO_10_001.pdf",
+                      "name": "10_I_RONCHI_FOGLIO_10_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "13_CASSANO_FOGLIO_13_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/13_CASSANO_FOGLIO_13_001.pdf",
+                      "name": "13_CASSANO_FOGLIO_13_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "14_23_CASA_CARLONI_CA_BARBINO_E_IL_POGGIO_FOGLI_14_-_23_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/14_23_CASA_CARLONI_CA_BARBINO_E_IL_POGGIO_FOGLI_14_-_23_001.pdf",
+                      "name": "14_23_CASA_CARLONI_CA_BARBINO_E_IL_POGGIO_FOGLI_14_-_23_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "14_SAN_MARTINO_FOGLIO_14_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/14_SAN_MARTINO_FOGLIO_14_001.pdf",
+                      "name": "14_SAN_MARTINO_FOGLIO_14_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "16_PALAVEGGIO_FOGLIO_16_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/16_PALAVEGGIO_FOGLIO_16_001.pdf",
+                      "name": "16_PALAVEGGIO_FOGLIO_16_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "17_CASTELLO_DI_GOMBOLA_FOGLIO_17_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/17_CASTELLO_DI_GOMBOLA_FOGLIO_17_001.pdf",
+                      "name": "17_CASTELLO_DI_GOMBOLA_FOGLIO_17_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "19_CA_DEL_GHIDDO_FOGLIO_19_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/19_CA_DEL_GHIDDO_FOGLIO_19_001.pdf",
+                      "name": "19_CA_DEL_GHIDDO_FOGLIO_19_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "19_CASA_BARDUZZI_E_I_SALGASTRI_FOGLIO_19_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/19_CASA_BARDUZZI_E_I_SALGASTRI_FOGLIO_19_001.pdf",
+                      "name": "19_CASA_BARDUZZI_E_I_SALGASTRI_FOGLIO_19_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "19_PICCINIERA_FOGLIO_19_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/19_PICCINIERA_FOGLIO_19_001.pdf",
+                      "name": "19_PICCINIERA_FOGLIO_19_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "22_CA_DE_ROSSI_FOGLIO_22_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/22_CA_DE_ROSSI_FOGLIO_22_001.pdf",
+                      "name": "22_CA_DE_ROSSI_FOGLIO_22_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "24_CA_DEL_TOCCO_FOGLIO_24_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/24_CA_DEL_TOCCO_FOGLIO_24_001.pdf",
+                      "name": "24_CA_DEL_TOCCO_FOGLIO_24_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "25_CA_VIOLINO_DI_SOPRA_FOGLIO_25_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/25_CA_VIOLINO_DI_SOPRA_FOGLIO_25_001.pdf",
+                      "name": "25_CA_VIOLINO_DI_SOPRA_FOGLIO_25_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "25_CA_VIOLINO_DI_SOTTO_FOGLIO_25_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/25_CA_VIOLINO_DI_SOTTO_FOGLIO_25_001.pdf",
+                      "name": "25_CA_VIOLINO_DI_SOTTO_FOGLIO_25_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "25_CASA_LANCELLOTTI_E_PIAN_DEL_FIUME_FOGLIO_25_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/25_CASA_LANCELLOTTI_E_PIAN_DEL_FIUME_FOGLIO_25_001.pdf",
+                      "name": "25_CASA_LANCELLOTTI_E_PIAN_DEL_FIUME_FOGLIO_25_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "26_CASA_BORTOLOTTI_FOGLIO_26__001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/26_CASA_BORTOLOTTI_FOGLIO_26__001.pdf",
+                      "name": "26_CASA_BORTOLOTTI_FOGLIO_26__001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "28_29_MARANELLO_E_LA_CASELLA_FOGLI_28_-_29_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/28_29_MARANELLO_E_LA_CASELLA_FOGLI_28_-_29_001.pdf",
+                      "name": "28_29_MARANELLO_E_LA_CASELLA_FOGLI_28_-_29_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "30_CASA_CAPANNA_FOGLIO_30_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/30_CASA_CAPANNA_FOGLIO_30_001.pdf",
+                      "name": "30_CASA_CAPANNA_FOGLIO_30_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "32_33_LE_SERRE_FOGLI_32_-_33_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/32_33_LE_SERRE_FOGLI_32_-_33_001.pdf",
+                      "name": "32_33_LE_SERRE_FOGLI_32_-_33_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "32_39_40_CASA_MARINI_FOGLI_32_-_39_-_40_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/32_39_40_CASA_MARINI_FOGLI_32_-_39_-_40_001.pdf",
+                      "name": "32_39_40_CASA_MARINI_FOGLI_32_-_39_-_40_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "32_CA_NOVA_FOGLIO_32_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/32_CA_NOVA_FOGLIO_32_001.pdf",
+                      "name": "32_CA_NOVA_FOGLIO_32_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "33_COLOMBARA_FOGLIO_33_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/33_COLOMBARA_FOGLIO_33_001.pdf",
+                      "name": "33_COLOMBARA_FOGLIO_33_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "33_IL_RONCACCIOLO_FOGLIO_33_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/33_IL_RONCACCIOLO_FOGLIO_33_001.pdf",
+                      "name": "33_IL_RONCACCIOLO_FOGLIO_33_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "35_CASTELLINA_FOGLIO_35__001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/35_CASTELLINA_FOGLIO_35__001.pdf",
+                      "name": "35_CASTELLINA_FOGLIO_35__001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "35_LOCA_FOGLIO_35_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/35_LOCA_FOGLIO_35_001.pdf",
+                      "name": "35_LOCA_FOGLIO_35_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "39_CASALE_FOGLIO_39_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/39_CASALE_FOGLIO_39_001.pdf",
+                      "name": "39_CASALE_FOGLIO_39_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "40_41_IL_FIORENTINO_FOGLI_40_-_41_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/40_41_IL_FIORENTINO_FOGLI_40_-_41_001.pdf",
+                      "name": "40_41_IL_FIORENTINO_FOGLI_40_-_41_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "42_47CASA_PERCIANO_FOGLI_42_-_47_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/42_47CASA_PERCIANO_FOGLI_42_-_47_001.pdf",
+                      "name": "42_47CASA_PERCIANO_FOGLI_42_-_47_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "42_CASTELLARO_FOGLIO_42_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/42_CASTELLARO_FOGLIO_42_001.pdf",
+                      "name": "42_CASTELLARO_FOGLIO_42_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "42_CINGHIANELLO_FOGLI_42_-_46_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/42_CINGHIANELLO_FOGLI_42_-_46_001.pdf",
+                      "name": "42_CINGHIANELLO_FOGLI_42_-_46_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "47_CASINA_FOGLIO_47_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/47_CASINA_FOGLIO_47_001.pdf",
+                      "name": "47_CASINA_FOGLIO_47_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "52_LA_BETTOLA_FOGLIO_52_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2013-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/52_LA_BETTOLA_FOGLIO_52_001.pdf",
+                      "name": "52_LA_BETTOLA_FOGLIO_52_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RUE_tav1c_001 \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2023-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/RUE_tav1c_001.pdf",
+                      "name": "RUE_tav1c_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATI RUE REQUISITI COGENTI \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2026-03-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Allegati%20del%20Rue%20-%20Requisiti%20Cogenti.pdf",
+                      "name": "ALLEGATI RUE REQUISITI COGENTI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATO B REQUISITI VOLONTARI \u00B7 REGOLAMENTO URBANISTICO EDILIZIO RUE",
+                  "published_on": "2026-03-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ALLEGATO%20B%20REQUISITI%20VOLONTARI.pdf",
+                      "name": "ALLEGATO B REQUISITI VOLONTARI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CANALINA E PRATO BIGIO \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CANALINA%20E%20PRATO%20BIGIO.pdf",
+                      "name": "ZONA CANALINA E PRATO BIGIO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "BRANDOLA \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/BRANDOLA.pdf",
+                      "name": "BRANDOLA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "GOMBOLA_001 \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/GOMBOLA_001.pdf",
+                      "name": "GOMBOLA_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TALBIGNANO_001 \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TALBIGNANO_001.pdf",
+                      "name": "TALBIGNANO_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CA DE ROSSI \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CA%20DE%20ROSSI.pdf",
+                      "name": "ZONA CA DE ROSSI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CA DEL GHIDDO \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CA%20DEL%20GHIDDO.pdf",
+                      "name": "ZONA CA DEL GHIDDO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CA DEL TOCCO \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CA%20DEL%20TOCCO.pdf",
+                      "name": "ZONA CA DEL TOCCO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CA NOVA \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CA%20NOVA.pdf",
+                      "name": "ZONA CA NOVA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CA VIOLINO DI SOPRA \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CA%20VIOLINO%20DI%20SOPRA.pdf",
+                      "name": "ZONA CA VIOLINO DI SOPRA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CASSANO \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CASSANO.pdf",
+                      "name": "ZONA CASSANO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CASTELLARO \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CASTELLARO.pdf",
+                      "name": "ZONA CASTELLARO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CASTELLINA \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CASTELLINA.pdf",
+                      "name": "ZONA CASTELLINA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CASTELLO DI GOMBOLA \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CASTELLO%20DI%20GOMBOLA.pdf",
+                      "name": "ZONA CASTELLO DI GOMBOLA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CASA CHIODINO \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CASA%20CHIODINO.pdf",
+                      "name": "ZONA CASA CHIODINO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CEPPADELLA \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CEPPADELLA.pdf",
+                      "name": "ZONA CEPPADELLA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CERAMICA DI GOMBOLA \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CERAMICA%20DI%20GOMBOLA.pdf",
+                      "name": "ZONA CERAMICA DI GOMBOLA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CINGHIANELLO \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CINGHIANELLO.pdf",
+                      "name": "ZONA CINGHIANELLO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA COLOMBARA \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20COLOMBARA.pdf",
+                      "name": "ZONA COLOMBARA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA I RONCHI \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20I%20RONCHI.pdf",
+                      "name": "ZONA I RONCHI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CASA BARDUZZI E I SALGASTRI \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CASA%20BARDUZZI%20E%20I%20SALGASTRI.pdf",
+                      "name": "ZONA CASA BARDUZZI E I SALGASTRI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CASA BORTOLOTTI \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CASA%20BORTOLOTTI.pdf",
+                      "name": "ZONA CASA BORTOLOTTI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CASA CAPANNA \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CASA%20CAPANNA.pdf",
+                      "name": "ZONA CASA CAPANNA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CASA CARLONI CA BARBINO IL POGGIO \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CASA%20CARLONI%20CA%20BARBINO%20IL%20POGGIO.pdf",
+                      "name": "ZONA CASA CARLONI CA BARBINO IL POGGIO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CASA LANCELLOTTI E PIAN DEL FIUME \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CASA%20LANCELLOTTI%20E%20PIAN%20DEL%20FIUME.pdf",
+                      "name": "ZONA CASA LANCELLOTTI E PIAN DEL FIUME",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CASA MARINI \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CASA%20MARINI.pdf",
+                      "name": "ZONA CASA MARINI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CASA MATTEAZZI \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CASA%20MATTEAZZI.pdf",
+                      "name": "ZONA CASA MATTEAZZI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CASA PERCIANO \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CASA%20PERCIANO.pdf",
+                      "name": "ZONA CASA PERCIANO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CASALE \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CASALE.pdf",
+                      "name": "ZONA CASALE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA IL FIORENTINO \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20IL%20FIORENTINO.pdf",
+                      "name": "ZONA IL FIORENTINO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA IL RONCACCIOLO \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20IL%20RONCACCIOLO.pdf",
+                      "name": "ZONA IL RONCACCIOLO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA LA BETTOLA \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20LA%20BETTOLA.pdf",
+                      "name": "ZONA LA BETTOLA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA LE SERRE \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20LE%20SERRE.pdf",
+                      "name": "ZONA LE SERRE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA LOCA \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20LOCA.pdf",
+                      "name": "ZONA LOCA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA MARANELLO E LA CASELLA \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20MARANELLO%20E%20LA%20CASELLA.pdf",
+                      "name": "ZONA MARANELLO E LA CASELLA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA PALAVEGGIO \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20PALAVEGGIO.pdf",
+                      "name": "ZONA PALAVEGGIO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA PICCINIERA \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20PICCINIERA.pdf",
+                      "name": "ZONA PICCINIERA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Determinazione di valori venali per ambiti territoriali omogenei per lanno 2007 e per gli anni fino al 2016 \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/Determinazione%20di%20valori%20venali%20per%20ambiti%20territoriali%20omogenei%20per%20lanno%202007%20e%20per%20gli%20anni%20fino%20al%202016.pdf",
+                      "name": "Determinazione di valori venali per ambiti territoriali omogenei per lanno 2007 e per gli anni fino al 2016",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FOTO CALCOLO VALORE AREE_png \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/FOTO%20CALCOLO%20VALORE%20AREE_png.jpg",
+                      "name": "FOTO CALCOLO VALORE AREE_png",
+                      "format": "JPG"
+                    }
+                  ]
+                },
+                {
+                  "title": "DETERMINAZIONE DEI VALORI DI RIFERIMENTO DELLE AREE FABBRICABILI SITE NEL TERRITORIO COMUNALE \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/DETERMINAZIONE%20DEI%20VALORI%20DI%20RIFERIMENTO%20DELLE%20AREE%20FABBRICABILI%20SITE%20NEL%20TERRITORIO%20COMUNALE.PDF",
+                      "name": "DETERMINAZIONE DEI VALORI DI RIFERIMENTO DELLE AREE FABBRICABILI SITE NEL TERRITORIO COMUNALE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATO 1 RELAZIONE TECNICA ALLEGATO ALLA DELIBERAZIONE DI GIUNTA COMUNALE N. 67 DEL 29.12.2016 \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ALLEGATO%201%20RELAZIONE%20TECNICA%20ALLEGATO%20ALLA%20DELIBERAZIONE%20DI%20GIUNTA%20COMUNALE%20N.%2067%20DEL%2029.12.2016.PDF",
+                      "name": "ALLEGATO 1 RELAZIONE TECNICA ALLEGATO ALLA DELIBERAZIONE DI GIUNTA COMUNALE N. 67 DEL 29.12.2016",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TAVOLA INTEGRATIVA ALLEGATO ALLA DELIBERAZIONE DI GIUNTA COMUNALE N. 67 DEL 29.12.2016 \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/TAVOLA%20INTEGRATIVA%20ALLEGATO%20ALLA%20DELIBERAZIONE%20DI%20GIUNTA%20COMUNALE%20N.%2067%20DEL%2029.12.2016.PDF",
+                      "name": "TAVOLA INTEGRATIVA ALLEGATO ALLA DELIBERAZIONE DI GIUNTA COMUNALE N. 67 DEL 29.12.2016",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATO 1A VALORE ALLEGATO ALLA DELIBERAZIONE DI GIUNTA COMUNALE N. 67 DEL 29.12.2016 \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ALLEGATO%201A%20VALORE%20ALLEGATO%20ALLA%20DELIBERAZIONE%20DI%20GIUNTA%20COMUNALE%20N.%2067%20DEL%2029.12.2016.PDF",
+                      "name": "ALLEGATO 1A VALORE ALLEGATO ALLA DELIBERAZIONE DI GIUNTA COMUNALE N. 67 DEL 29.12.2016",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CAPOLUOGO ZONIZZAZIONE ABITATO DA CONSOLIDARE \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/CAPOLUOGO%20ZONIZZAZIONE%20ABITATO%20DA%20CONSOLIDARE.pdf",
+                      "name": "CAPOLUOGO ZONIZZAZIONE ABITATO DA CONSOLIDARE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CAPOLUOGO BELENCI LA CELLA MONTELEONE CASA NOGATO \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/CAPOLUOGO%20BELENCI%20LA%20CELLA%20MONTELEONE%20CASA%20NOGATO.pdf",
+                      "name": "CAPOLUOGO BELENCI LA CELLA MONTELEONE CASA NOGATO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "LEGENDA_001 \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/LEGENDA_001.pdf",
+                      "name": "LEGENDA_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CA VIOLINO DI SOTTO \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CA%20VIOLINO%20DI%20SOTTO.pdf",
+                      "name": "ZONA CA VIOLINO DI SOTTO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CASINA \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CASINA.pdf",
+                      "name": "ZONA CASINA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA CASINA \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20CASINA.pdf",
+                      "name": "ZONA CASINA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ZONA SAN MARTINO \u00B7 CALCOLO DEL VALORE DELLE AREE FABBRICABILI",
+                  "published_on": "2018-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/ZONA%20SAN%20MARTINO.pdf",
+                      "name": "ZONA SAN MARTINO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "AVVISO \u00B7 VARIANTE AI SENSI DELL\u0027ART. 53 DELLA LEGGE REGIONALE N. 24/2017 - SOCIETA\u0027 AGRICOLA 3C",
+                  "published_on": "2022-03-02",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/BURERTAvviso1.pdf",
+                      "name": "AVVISO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "relazione \u00B7 VARIANTE AI SENSI DELL\u0027ART. 53 DELLA LEGGE REGIONALE N. 24/2017 - SOCIETA\u0027 AGRICOLA 3C",
+                  "published_on": "2022-03-02",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/RELAZIONEURBANISTICAREV01DEL26-01-2022_004.pdf",
+                      "name": "relazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "perimetro azienda psc-rue (100 bytes - Pubblicato il 02/03/2022) \u00B7 VARIANTE AI SENSI DELL\u0027ART. 53 DELLA LEGGE REGIONALE N. 24/2017 - SOCIETA\u0027 AGRICOLA 3C",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.polinago.mo.it/portals/1722/SiscomArchivio/8/PERIMETROAZIENDAPSC-RUE_003.shp",
+                      "name": "perimetro azienda psc-rue (100 bytes - Pubblicato il 02/03/2022)",
+                      "format": "SHP"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.polinago.mo.it/Menu?IDDettaglio=190044",
+            "https://www.comune.polinago.mo.it/Menu?IDDettaglio=190107"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.polinago.mo.it/Menu?IDDettaglio=190048",
+            "https://www.comune.polinago.mo.it/Menu?IDDettaglio=190110",
+            "https://www.comune.polinago.mo.it/Menu?IDDettaglio=190071"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "051015"
+name: "Chiusi della Verna"
+province:
+  istat_code: "051"
+  name: "Arezzo"
+  code: "AR"
+region:
+  istat_code: "09"
+  name: "Toscana"
+size_class: small
+population: { value: 1892, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.chiusi-della-verna.ar.it/
+transparency_section: https://www.halleyweb.com/c051015/zf/index.php/trasparenza/index/index?x=8ff25aaae51e80c7664712de83cfc660
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Martino di Venezze"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmssmartinovenezze/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=183
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssmartinovenezze/portale/trasparenza/getfile.aspx?ref=1989
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssmartinovenezze/portale/trasparenza/getfile.aspx?ref=1990
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssmartinovenezze/portale/trasparenza/getfile.aspx?ref=1830
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssmartinovenezze/portale/trasparenza/getfile.aspx?ref=1831
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssmartinovenezze/portale/trasparenza/getfile.aspx?ref=1499
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssmartinovenezze/portale/trasparenza/getfile.aspx?ref=1498
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssmartinovenezze/portale/trasparenza/getfile.aspx?ref=1623
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "055029"
+name: "San Gemini"
+province:
+  istat_code: "055"
+  name: "Terni"
+  code: "TR"
+region:
+  istat_code: "10"
+  name: "Umbria"
+size_class: small
+population: { value: 4611, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.sangemini.tr.it/
+transparency_section: http://www.halleyweb.com/c055029/index.php?servizio=312
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

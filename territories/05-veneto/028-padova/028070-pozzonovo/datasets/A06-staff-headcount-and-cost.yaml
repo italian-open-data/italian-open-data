@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pozzonovo"
+landing_page: https://www.comune.pozzonovo.pd.it/Menu?IDDettaglio=296785
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pozzonovo.pd.it/portals/2185/SiscomArchivio/8/Allegato%20b%20-%20Piano%20fabbisogni%20personale_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.pozzonovo.pd.it/portals/2185/SiscomArchivio/8/Piano%20triennale%20dei%20fabbisogni%20del%20personale.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pozzonovo.pd.it/portals/2185/SiscomArchivio/8/modello_2024_C_5731_1_RALN%202.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pozzonovo.pd.it/portals/2185/SiscomArchivio/8/modello_2024_C_5731_1_RALN%202-38-43.pdf
+        declared_format: PDF
+      - url: https://www.comune.pozzonovo.pd.it/portals/2185/SiscomArchivio/8/modello_2023_C_5731_1_RALNfirmato_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.pozzonovo.pd.it/portals/2185/SiscomArchivio/8/modello_2023_C_5731_1_RALNfirmato.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'ASSUNZIONE AI SENSI DELL’ART. 30, COMMA 2, D.LGS. 165/2001, DI N. 1 FUNZIONARIO TECNICO, AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE, DECORRENZA 01/11/2026'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

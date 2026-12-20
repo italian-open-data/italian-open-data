@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vescovana"
+landing_page: https://www.comune.vescovana.pd.it/Menu?IDDettaglio=293209
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vescovana.pd.it/portals/2175/SiscomArchivio/8/Programma%20triennale%20opere%20pubbliche%202024-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.vescovana.pd.it/portals/2175/SiscomArchivio/8/Scheda%20G%20-%20Quadro%20delle%20risorse%20necessarie%20alla%20realizzazione%20del%20programma.pdf
+        declared_format: PDF
+      - url: https://www.comune.vescovana.pd.it/portals/2175/SiscomArchivio/8/Scheda%20H%20-%20Elenco%20degli%20acquisti%20del%20programma.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.vescovana.pd.it/portals/2175/SiscomArchivio/8/Delibera%20GC%20N46%20del%2021_09_2023%20di%20adozione.pdf
+        declared_format: PDF
+      - url: https://www.comune.vescovana.pd.it/portals/2175/SiscomArchivio/8/Programma%20triennale%20opere%20pubbliche%202023-2025.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.vescovana.pd.it/portals/2175/SiscomArchivio/8/Schede%20programma%20triennale%20opere%20pubbliche%202022-2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Atti di programmazione delle opere pubbliche'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

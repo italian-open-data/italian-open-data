@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Tresana"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmstresana/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=102
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstresana/portale/trasparenza/getfile.aspx?ref=1730
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstresana/portale/trasparenza/getfile.aspx?ref=1731
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstresana/portale/trasparenza/getfile.aspx?ref=1732
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstresana/portale/trasparenza/getfile.aspx?ref=1508
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstresana/portale/trasparenza/getfile.aspx?ref=1509
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstresana/portale/trasparenza/getfile.aspx?ref=1510
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstresana/portale/trasparenza/getfile.aspx?ref=1303
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstresana/portale/trasparenza/getfile.aspx?ref=1304
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstresana/portale/trasparenza/getfile.aspx?ref=1305
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castelguglielmo"
+landing_page: https://www.comune.castelguglielmo.ro.it/Menu?IDDettaglio=214524
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/DELIBERA_DI_CONSIGLIO_Originale_Nro_1_Del_11-02-2016.pdf
+        declared_format: PDF
+      - url: https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/a%20-%20DELIBERA_DI_CONSIGLIO_Copia_Nro_18_Del_29-12-2016.pdf
+        declared_format: PDF
+      - url: https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/Elaborato_01a-Zonizzazione_intero_territorio-Asc15000_.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

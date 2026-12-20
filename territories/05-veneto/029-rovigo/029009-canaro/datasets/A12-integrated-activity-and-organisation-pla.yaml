@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Canaro"
+landing_page: https://www.comune.canaro.ro.it/Menu?IDDettaglio=207591
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/modello-proposte-piao-2025.doc
+        declared_format: DOC
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/PIAO%202024%20-%202026_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/PIAO%202024_2026%20-%20Allegato%201%20-%20catalogo%20dei%20processi_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/PIAO%202024_2026%20-%20Allegato%202%20-%20catalogo%20dei%20rischi%20e%20analisi%20del%20rischio_001.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/PIAO%202023-2025_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/PIAO%202023_2025%20-%20Allegato%201%20-%20catalogo%20dei%20processi_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/PIAO%202023_2025%20-%20Allegato%202%20-%20catalogo%20dei%20rischi%20e%20analisi%20del%20rischio_002.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

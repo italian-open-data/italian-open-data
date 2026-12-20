@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "051039"
+name: "Terranuova Bracciolini"
+province:
+  istat_code: "051"
+  name: "Arezzo"
+  code: "AR"
+region:
+  istat_code: "09"
+  name: "Toscana"
+size_class: medium
+population: { value: 12135, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.terranuova-bracciolini.ar.it/
+transparency_section: https://pratiche.comune.terranuova-bracciolini.ar.it/openweb/trasparenza/
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

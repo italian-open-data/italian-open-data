@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "097090"
+name: "Vigano'"
+province:
+  istat_code: "097"
+  name: "Lecco"
+  code: "LC"
+region:
+  istat_code: "03"
+  name: "Lombardia"
+size_class: small
+population: { value: 2108, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.vigano.lc.it/
+transparency_section: https://urlsand.esvalabs.com/?u=https%3A%2F%2Fwww.halleyweb.com%2Fc097090%2Fzf%2Findex.php%2Ftrasparenza%2Findex%2Findex&e=deff184d&h=144e3f37&f=y&p=n
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "046027"
+name: "San Romano in Garfagnana"
+province:
+  istat_code: "046"
+  name: "Lucca"
+  code: "LU"
+region:
+  istat_code: "09"
+  name: "Toscana"
+size_class: small
+population: { value: 1295, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.san-romano-in-garfagnana.lu.it/
+transparency_section: https://servizionline.hspromilaprod.hypersicapp.net/cmssrgarfagnana/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

@@ -6,9 +6,9 @@ ISTAT 028056 · Province of Padova · Veneto · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 36.7 % | 0 / 60 |
 
-Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 09:00 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 20:57 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,122 @@ Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 09:00 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Bilancio%20di%20previsione%202024-2026.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/NOTA%20INTEGRATIVA%20AL%20BILANCIO%20DI%20PREVISIONE%202024-2026.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Nota%20di%20aggiornamento%20al%20Documento%20unico%20di%20programmazione%20al%20bilancio%20di%20previsione%202024-2025-2026.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/BILANCIO%20DI%20PREVISIONE%202025-2027.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/NOTA%20INTEGRATIVA%20AL%20BILANCIO%20DI%20PREVISIONE%202025-2027.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Piano%20degli%20indicatori%20di%20bilancio%20di%20previsione%202025-2027_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Piano%20degli%20indicatori%20di%20bilancio%20di%20previsione%202026-2028_002.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/NOTA%20INTEGRATIVA%20AL%20BILANCIO%20DI%20PREVISIONE%202026-2028_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/BILANCIO%20DI%20PREVISIONE%202026-2028_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Dati%20relativi%20alle%20entrate%20e%20uscite%20del%20bilancio%20consuntivo%202023%20in%20formato%20tabellare%20aperto%202.XLS> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Dati%20relativi%20alle%20entrate%20e%20uscite%20del%20bilancio%20consuntivo%202023%20in%20formato%20tabellare%20aperto%201.XLS> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/spesedirappresentanza2023_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Dati%20relativi%20alle%20entrate%20e%20uscite%20del%20bilancio%20consuntivo%202024%20in%20formato%20tabellare%20aperto%202.XLS> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Dati%20relativi%20alle%20entrate%20e%20uscite%20del%20bilancio%20consuntivo%202024%20in%20formato%20tabellare%20aperto%201.XLS> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/RENDICONTO%202024_compressed.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Allegato%201%20-%20ALLEGATO%20A%20-%20conto%20economico%20consolidato.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Allegato%202%20-%20ALLEGATO%20B%20-%20stato%20patrimoniale%20consolidato.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/RENDICONTO%202025_compressed.pdf> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Pagamenti2026-Comune%20di%20Montagnana.CSV> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Pagamenti2026-Comune%20di%20Montagnana%204.CSV> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/art.4-bis-20260701-20260930.csv> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Indicatore-di-tempestivit-dei-pagamenti-I-trim-2026.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Indicatore-di-tempestivit-dei-pagamenti-II-trim-2026.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Indicatore-di-tempestivit-dei-pagamenti-III-trim.-2026.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/GC_N_19_del_22-02-2024_004.zip> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/ALLEGATOA-PIAO20242026_004.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/AllegatialPIAO20242026_004.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/PIAO20252027_002.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/ALLEGATI_PIAO25_27_003.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/modello_2025_C_4457_1_RALN.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/AGGIORNAMENTO%20PIAO%202026-2028_DGC%2033%20DEL%2002042026_001.PDF> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/AllegatiPIAO26-28_002.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Allegato%201%20-%20All_%20A_Piano%20Integrato%20Attivita%20e%20Organizzazione%202026-2028_003.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/10_25_11_25_12_25_merged.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/01_02_03_merged.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/04_05_06_merged.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Patrimonio%20immobiliare%20anno%202023.zip> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Patrimonio%20immobiliare%20anno%202024.zip> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Patrimonio%20immobiliare%20anno%202025.zip> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/pianotriennalebenieservizi24_26.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/pianotriennaleLLPP24_26.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/piano%20triennale%20llpp%202025_2027%20variazione%20con%20DGC%20n%209%20del%2029_04_2025_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/piano%20triennale%20llpp%202025_2027%20variazione%20con%20DGC%20n%206%20del%2003_03_2025_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/piano%20triennale%20llpp%202025_2027%20variazione%20con%20DGC%20n%20141%20del%2005_12_2024_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/_PRGC-2025-00105-A1_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/320278-13-Allegato_C_-_Cartografia_catastale_incendi_boschivi.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/320278-12-Allegato_B_-_Elenco_catasto_incendi_boschivi.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/320278-11-Allegato_A_-_Relazione_tecnica.pdf> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/.Delibera.P7M> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/.Propostadidelibera.P7M> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/.ParereTecnico.P7M> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/GC_N_19_del_22-02-2024.zip> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/ALLEGATOA-PIAO20242026.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/AllegatialPIAO20242026.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Aggiornam28_08_25n94.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/PIAO20252027.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/ALLEGATI_PIAO25_27.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/AllegatiPIAO26-28.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Allegato%201%20-%20All_%20A_Piano%20Integrato%20Attivita%20e%20Organizzazione%202026-2028.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Allegato%201%20-%20All_%20A_Piano%20Integrato%20Attivita%20e%20Organizzazione%202026-2028_008.pdf> | blocked_by_robots | 2026-12-20 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +153,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A05, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

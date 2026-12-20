@@ -6,9 +6,9 @@ ISTAT 029011 · Province of Rovigo · Veneto · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 36.7 % | 0 / 31 |
 
-Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 09:00 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 20:57 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,93 @@ Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 09:00 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 0, high priority
+- Publish "Grants, subsidies and economic benefits" as CSV.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Publish "Environmental information" as CSV.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A02 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/spese%20di%20rappresentanza.pdf> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/Dati%20sui%20pagamenti%20-%20primo%20trimestre%202025_001.CSV> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Castelguglielmo_II_trimestre.CSV> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/Pagamenti2026-Comune%20di%20Castelguglielmo%20I%20TRIM%202026.xlsx> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim1_001.xls> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/CertificazioneDebiti_Imprese_Art33Trimestre1_2026.xls> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/ComunicazioneStockDebitiCommerciali%20Trimestre1_2026.xls> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/Indicatore%20tempestivit%20pagamenti%203%20trimestre%202026.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/GC_N_%2051_del_13-10-2023_PIAO_2023_fabbisogno_personale.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/conto_annuale_2024_CASTELGUGLIELMO_certificata.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/Allegato%201%20-%20PIAO%20AGGIORNAMENTO%202024_fabbisogno_personale.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/testo%20PIAO%202025-2027__fabbisogno_personale.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/1%20trimestre2026_002.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/2_trimestre_2026.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/01%20gennaio_003.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/02%20febbraio_003.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/Bando.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/D3-2020-00260-00156.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/cc-2020-00018.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/gc-2020-00064.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/GC-2021-00076.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/allegato_021120201726_lavori.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/allegato_021120201731_acquisiti.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/allegato_151120211457_servizi.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/allegato_171120211545_lavori.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/DELIBERA_DI_CONSIGLIO_Originale_Nro_1_Del_11-02-2016.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/a%20-%20DELIBERA_DI_CONSIGLIO_Copia_Nro_18_Del_29-12-2016.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/Elaborato_01a-Zonizzazione_intero_territorio-Asc15000_.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/CC_N_%2026_del_28-12-2022_Piao_2022_001_indirizzi_Consglio_Comunale.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/PIAO_2023_2025_AGGIORNAMENTO%202024_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/GC_N_%2051_del_13-10-2023_PIAO_2023_002.pdf> | blocked_by_robots | 2026-12-20 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
 | A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 4 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 4 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 4 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 3 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +124,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A01, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

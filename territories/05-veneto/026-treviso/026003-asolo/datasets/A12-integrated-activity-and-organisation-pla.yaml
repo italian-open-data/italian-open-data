@@ -5,12 +5,12 @@
 expected: A12
 status: to_verify
 holder: null
-landing_page: null
+landing_page: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Publications found, but their titles give no period (e.g. 'Approvazione della procedura operativa per il monitoraggio annuale dell’attuazione delle misure di prevenzione della corruzione e per la trasparenza contenute nella sezione 2.3 \"Rischi di corruzione e trasparenza\" del PIAO · Regolamenti per la prevenzione e la repressione della corruzione e dell'illegalità'): set the periods by hand. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

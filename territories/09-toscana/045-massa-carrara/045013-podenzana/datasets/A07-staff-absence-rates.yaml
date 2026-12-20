@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: published
+holder: "Comune di Podenzana"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmspodenzana/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=190
+license: null
+documented: false
+editions:
+  - period: "2025-Q1"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspodenzana/portale/trasparenza/getfile.aspx?ref=951
+        declared_format: null
+  - period: "2024-Q1"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspodenzana/portale/trasparenza/getfile.aspx?ref=947
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspodenzana/portale/trasparenza/getfile.aspx?ref=948
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspodenzana/portale/trasparenza/getfile.aspx?ref=949
+        declared_format: null
+  - period: "2023-Q1"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspodenzana/portale/trasparenza/getfile.aspx?ref=943
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspodenzana/portale/trasparenza/getfile.aspx?ref=944
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspodenzana/portale/trasparenza/getfile.aspx?ref=945
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

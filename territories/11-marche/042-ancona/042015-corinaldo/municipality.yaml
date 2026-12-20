@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "042015"
+name: "Corinaldo"
+province:
+  istat_code: "042"
+  name: "Ancona"
+  code: "AN"
+region:
+  istat_code: "11"
+  name: "Marche"
+size_class: small
+population: { value: 4729, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.corinaldo.it/servizi/notizie/notizie_homepage.aspx
+transparency_section: https://www.corinaldo.it/servizi/Menu/menu_redirect.aspx?url=http%3a%2f%2fwww.halleyweb.com%2fc042015%2findex.php%3fservizio%3d312&ID=18006&idCat=18006&TipoElemento=categoria
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

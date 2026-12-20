@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-20T09:00:19+00:00",
+  "generated_at": "2026-12-20T20:57:30+00:00",
   "reference_date": "2026-12-20",
-  "links_checked_at": "2026-12-20T09:00:27+00:00",
+  "links_checked_at": "2026-12-20T20:57:40+00:00",
   "municipalities": [
     {
       "istat_code": "029001",
@@ -4824,20 +4824,22 @@
       "region": "Veneto",
       "size_class": "small",
       "directory": "territories/05-veneto/029-rovigo/029009-canaro",
-      "census_progress": 0,
+      "publication_index": 4.8,
+      "coverage_index": 8.3,
+      "census_progress": 40,
       "categories": {
-        "A": null,
+        "A": 4.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
+      "published": 12,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 58,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -4847,16 +4849,87 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029009-canaro/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Bilancio%20di%20previsione%202024%20-%20Stampa%20riepilogativa.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Bilancio%20di%20previsione%202024%20-%20Entrata%20-%20Prospetto%20delle%20Entrate%20di%20Bilancio%20per%20Titoli%20Tipologie%20e%20Categorie.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Bilancio%20di%20previsione%202024%20-%20Uscita%20-%20Spese%20per%20Titoli%20e%20Macroaggregati.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Bilancio%20di%20previsione%202025%20-%20stampa%20riepilogativa.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Entrate%20-%20stampa%20sintetica.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Uscite%20-%20stampa%20sintetica.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Bilancio%20di%20previsione%202026%20-%20stampa%20riepilogativa.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Spese%20per%20Titoli%20e%20Macroaggregati.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Prospetto%20delle%20Entrate%20di%20Bilancio%20per%20Titoli%20Tipologie%20e%20Categorie.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A02",
@@ -4866,16 +4939,87 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029009-canaro/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Allegato4_Rendiconto%201.XLS",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Stampa%20Conto%20del%20Bilancio%20-%20Gestione%20delle%20Spese_001.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Stampa%20Conto%20del%20Bilancio%20-%20Gestione%20delle%20Entrate_001.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Stampa%20Conto%20del%20Bilancio%20-%20Riepilogo%20Generale%20delle%20Entrate_002.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Stampa%20Conto%20del%20Bilancio%20-%20Riepilogo%20Generale%20delle%20Spese_002.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Stampa%20Conto%20del%20Bilancio%20-%20Gestione%20delle%20Entrate_002.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Stampa%20Conto%20del%20Bilancio%20-%20Riepilogo%20Generale%20delle%20Entrate%20-%20stampa%20per%20titoli.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Stampa%20Conto%20del%20Bilancio%20-%20Riepilogo%20Generale%20delle%20Spese%20-%20stampa%20per%20titoli.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Stampa%20Conto%20del%20Bilancio%20-%20Gestione%20delle%20Entrate%20-%20stampa%20per%20tipologia.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A03",
@@ -4885,16 +5029,57 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029009-canaro/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Dati%20sui%20pagamenti%20-%20primo%20trimestre%202026.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Dati%20sui%20pagamenti%20-%20secondo%20trimestre%202026.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Dati%20sui%20pagamenti%20-%20terzo%20trimestre%202026.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -4904,16 +5089,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029009-canaro/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Indicatore%20tempestivit%20dei%20pagamenti%20primo%20trimestre%202026.RTF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Indicatore%20tempestivit%20dei%20pagamenti%20secondo%20trimestre%202026.RTF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Indicatore%20tempestivit%20dei%20pagamenti%20terzo%20trimestre%202026.RTF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -4923,16 +5149,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 43.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
+          "latest_available_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/05-veneto/029-rovigo/029009-canaro/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -4942,16 +5198,52 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029009-canaro/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/GC-2022-00148_002.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/PIAO%202022-2024_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -4961,16 +5253,72 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029009-canaro/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Tassi%20di%20assenza%20primo%20trimestre%202026.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Tassi%20di%20assenza%20primo%20trimestre%202026.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Tassi%20di%20assenza%20secondo%20trimestre%202026.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Tassi%20di%20assenza%20secondo%20trimestre%202026.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Tassi%20di%20assenza%20terzo%20trimestre%202026.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Tassi%20di%20assenza%20terzo%20trimestre%202026.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -4980,16 +5328,72 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029009-canaro/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/AdozionePianorelativoallealienazionievalorizzazioniimmobiliari2022-2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/scheda%202022-2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Adozione%20Piano%20relativo%20alle%20alienazioni%20e%20valorizzazioni%20immobiliari2023-2025.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/scheda%202023-2025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Adozione%20Piano%20relativo%20alle%20alienazioni%20e%20valorizzazioni%20immobiliari%202024-2026.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/scheda%202024-2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -4999,16 +5403,72 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029009-canaro/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Programma%20Triennale%20Dei%20Lavori%20Pubblici%202025-2027.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Programmazine%20triennale%20lavori%20pubblici%202024%20-%202026%20Annuale%202024.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Schede.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Scheda%20allegata%20CC%2034-2025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Deliberazione%20CC%20n%204%20del%2021_03_2025.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Deliberazione%20CC%2034-2025.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -5018,14 +5478,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029009-canaro/datasets/A10-town-planning.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Prg.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/tav1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/tav2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A11",
@@ -5035,14 +5528,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029009-canaro/datasets/A11-environmental-information.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Deliberazione%20CC%20n%2013%20del%2029052023%20-%20approvazione%20tariffe%20TARI.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Allegato%20-%20tariffe%20TARI.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Deliberazione%20CC%20n.%2023%20del%2027.05.2022%20-%20approvazione%20tariffe%20TARI.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A12",
@@ -5052,16 +5578,77 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 7,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029009-canaro/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/PIAO%202023-2025_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/PIAO%202023_2025%20-%20Allegato%201%20-%20catalogo%20dei%20processi_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/PIAO%202023_2025%20-%20Allegato%202%20-%20catalogo%20dei%20rischi%20e%20analisi%20del%20rischio_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/PIAO%202024%20-%202026_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/PIAO%202024_2026%20-%20Allegato%201%20-%20catalogo%20dei%20processi_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/PIAO%202024_2026%20-%20Allegato%202%20-%20catalogo%20dei%20rischi%20e%20analisi%20del%20rischio_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/modello-proposte-piao-2025.doc",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -5956,19 +6543,21 @@
       "region": "Veneto",
       "size_class": "small",
       "directory": "territories/05-veneto/029-rovigo/029011-castelguglielmo",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 9,
+      "missing": 2,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 0,
+      "links_total": 31,
       "links_working": 0,
       "datasets": [
         {
@@ -5998,16 +6587,47 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029011-castelguglielmo/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/spese%20di%20rappresentanza.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A03",
@@ -6017,16 +6637,57 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q1",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029011-castelguglielmo/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/Dati%20sui%20pagamenti%20-%20primo%20trimestre%202025_001.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Castelguglielmo_II_trimestre.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/Pagamenti2026-Comune%20di%20Castelguglielmo%20I%20TRIM%202026.xlsx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -6036,16 +6697,62 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029011-castelguglielmo/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim1_001.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/CertificazioneDebiti_Imprese_Art33Trimestre1_2026.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/ComunicazioneStockDebitiCommerciali%20Trimestre1_2026.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/Indicatore%20tempestivit%20pagamenti%203%20trimestre%202026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -6055,8 +6762,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -6064,7 +6772,9 @@
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029011-castelguglielmo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -6074,16 +6784,62 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029011-castelguglielmo/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/GC_N_%2051_del_13-10-2023_PIAO_2023_fabbisogno_personale.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/conto_annuale_2024_CASTELGUGLIELMO_certificata.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/Allegato%201%20-%20PIAO%20AGGIORNAMENTO%202024_fabbisogno_personale.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/testo%20PIAO%202025-2027__fabbisogno_personale.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -6093,16 +6849,62 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q2",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029011-castelguglielmo/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/1%20trimestre2026_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/2_trimestre_2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/01%20gennaio_003.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/02%20febbraio_003.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -6112,16 +6914,57 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2020",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029011-castelguglielmo/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/Bando.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/D3-2020-00260-00156.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/cc-2020-00018.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -6131,16 +6974,72 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029011-castelguglielmo/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/gc-2020-00064.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/GC-2021-00076.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/allegato_021120201726_lavori.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/allegato_021120201731_acquisiti.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/allegato_151120211457_servizi.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/allegato_171120211545_lavori.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -6150,14 +7049,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029011-castelguglielmo/datasets/A10-town-planning.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/DELIBERA_DI_CONSIGLIO_Originale_Nro_1_Del_11-02-2016.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/a%20-%20DELIBERA_DI_CONSIGLIO_Copia_Nro_18_Del_29-12-2016.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/Elaborato_01a-Zonizzazione_intero_territorio-Asc15000_.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A11",
@@ -6167,14 +7099,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029011-castelguglielmo/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -6184,16 +7119,57 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/029-rovigo/029011-castelguglielmo/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/CC_N_%2026_del_28-12-2022_Piao_2022_001_indirizzi_Consglio_Comunale.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/PIAO_2023_2025_AGGIORNAMENTO%202024_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            },
+            {
+              "url": "https://www.comune.castelguglielmo.ro.it/portals/1788/SiscomArchivio/8/GC_N_%2051_del_13-10-2023_PIAO_2023_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T20:57:40+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -24770,20 +25746,22 @@
       "region": "Veneto",
       "size_class": "small",
       "directory": "territories/05-veneto/029-rovigo/029044-san-martino-di-venezze",
-      "census_progress": 0,
+      "publication_index": 69.4,
+      "coverage_index": 100,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 69.4,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
+      "published": 11,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 53,
+      "links_working": 53,
       "datasets": [
         {
           "id": "A01",
@@ -24793,16 +25771,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/05-veneto/029-rovigo/029044-san-martino-di-venezze/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -24812,16 +25819,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/05-veneto/029-rovigo/029044-san-martino-di-venezze/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -24831,16 +25867,46 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q2",
+          "latest_available_period": "2026-Q2",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/05-veneto/029-rovigo/029044-san-martino-di-venezze/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026-Q3 edition (due since 2026-11).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A04",
@@ -24850,16 +25916,45 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 69,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 2,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-IMAGE",
+          "format_class": "image",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/05-veneto/029-rovigo/029044-san-martino-di-venezze/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A05",
@@ -24888,16 +25983,45 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/05-veneto/029-rovigo/029044-san-martino-di-venezze/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A07",
@@ -24907,16 +26031,45 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/05-veneto/029-rovigo/029044-san-martino-di-venezze/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A08",
@@ -24926,16 +26079,45 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 65,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 2,
+          "links_working": 2,
+          "available_anywhere": true,
           "record_file": "territories/05-veneto/029-rovigo/029044-san-martino-di-venezze/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV or GEOJSON).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A09",
@@ -24945,16 +26127,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 7,
+          "links_working": 7,
+          "available_anywhere": true,
           "record_file": "territories/05-veneto/029-rovigo/029044-san-martino-di-venezze/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A10",
@@ -24964,14 +26175,35 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 61.5,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/05-veneto/029-rovigo/029044-san-martino-di-venezze/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (SHP or GEOJSON).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A11",
@@ -24981,14 +26213,35 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 61.5,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/05-veneto/029-rovigo/029044-san-martino-di-venezze/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A12",
@@ -24998,16 +26251,44 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 5,
+          "links_working": 5,
+          "available_anywhere": true,
           "record_file": "territories/05-veneto/029-rovigo/029044-san-martino-di-venezze/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "B01",

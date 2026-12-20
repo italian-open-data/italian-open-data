@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# C05 · Public contracts (Contratti pubblici)
+# Frequency: continuous · priority: high
+# Typical source: ANAC - BDNCP
+# Field reference: CONTRIBUTING.md
+expected: C05
+status: to_verify
+holder: null
+landing_page: null
+license: null
+documented: false
+editions: []
+other_sources: []
+curation:
+  verified_by: null
+  verified_on: null
+  notes: null

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "040016"
+name: "Gatteo"
+province:
+  istat_code: "040"
+  name: "Forlì-Cesena"
+  code: "FC"
+region:
+  istat_code: "08"
+  name: "Emilia-Romagna"
+size_class: small
+population: { value: 9469, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.gatteo.fc.it/it
+transparency_section: https://gatteo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

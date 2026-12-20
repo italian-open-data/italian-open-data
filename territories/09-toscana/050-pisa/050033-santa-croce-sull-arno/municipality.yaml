@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "050033"
+name: "Santa Croce Sull'Arno"
+province:
+  istat_code: "050"
+  name: "Pisa"
+  code: "PI"
+region:
+  istat_code: "09"
+  name: "Toscana"
+size_class: medium
+population: { value: 15114, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.santacroce.pi.it/
+transparency_section: https://santacrocesullarno.soluzionipa.it/openweb/trasparenza/
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

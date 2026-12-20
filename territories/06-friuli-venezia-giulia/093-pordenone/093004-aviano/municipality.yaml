@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "093004"
+name: "Aviano"
+province:
+  istat_code: "093"
+  name: "Pordenone"
+  code: "PN"
+region:
+  istat_code: "06"
+  name: "Friuli-Venezia Giulia"
+size_class: small
+population: { value: 8973, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.aviano.pn.it/
+transparency_section: null
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

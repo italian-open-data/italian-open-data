@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "046019"
+name: "Minucciano"
+province:
+  istat_code: "046"
+  name: "Lucca"
+  code: "LU"
+region:
+  istat_code: "09"
+  name: "Toscana"
+size_class: small
+population: { value: 1713, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.minucciano.lu.it/
+transparency_section: https://servizi.comune.minucciano.lu.it/amministrazione/trasparenza/trasparenza.html
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

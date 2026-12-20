@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Asolo"
+landing_page: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=106
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=4436
+        declared_format: null
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=4437
+        declared_format: null
+  - period: "2022"
+    distributions:
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=3210
+        declared_format: PDF
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=4434
+        declared_format: null
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=4435
+        declared_format: null
+  - period: "2021"
+    distributions:
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=4432
+        declared_format: null
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=4433
+        declared_format: null
+      - url: https://servizionline.comune.asolo.tv.it/cmsasolo/portale/trasparenza/getfile.aspx?ref=1311
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 8 more publications whose title gives no period, e.g. 'A lienazione di immobili di proprietà comunale siti in IN VIA 1° MAGGIO- zona artigianale di Casella d’Asolo - Fg. 16° -, m.n. 210 2. Determina n. 153 del 05/03/2021 di aggiudicazione definitiva'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

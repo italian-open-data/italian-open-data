@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sarmede"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmssarmede/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssarmede/portale/trasparenza/getfile.aspx?ref=2838
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssarmede/portale/trasparenza/getfile.aspx?ref=2839
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssarmede/portale/trasparenza/getfile.aspx?ref=2840
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssarmede/portale/trasparenza/getfile.aspx?ref=1894
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssarmede/portale/trasparenza/getfile.aspx?ref=1895
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssarmede/portale/trasparenza/getfile.aspx?ref=1896
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssarmede/portale/trasparenza/getfile.aspx?ref=1245
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssarmede/portale/trasparenza/getfile.aspx?ref=1403
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssarmede/portale/trasparenza/getfile.aspx?ref=1404
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

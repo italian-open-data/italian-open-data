@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montagnana"
+landing_page: https://www.comune.montagnana.pd.it/Menu?IDDettaglio=290314
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Allegato%201%20-%20ALLEGATO%20A%20-%20conto%20economico%20consolidato.pdf
+        declared_format: PDF
+      - url: https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Allegato%202%20-%20ALLEGATO%20B%20-%20stato%20patrimoniale%20consolidato.pdf
+        declared_format: PDF
+      - url: https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/RENDICONTO%202025_compressed.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Dati%20relativi%20alle%20entrate%20e%20uscite%20del%20bilancio%20consuntivo%202024%20in%20formato%20tabellare%20aperto%202.XLS
+        declared_format: XLS
+      - url: https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Dati%20relativi%20alle%20entrate%20e%20uscite%20del%20bilancio%20consuntivo%202024%20in%20formato%20tabellare%20aperto%201.XLS
+        declared_format: XLS
+      - url: https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/RENDICONTO%202024_compressed.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Dati%20relativi%20alle%20entrate%20e%20uscite%20del%20bilancio%20consuntivo%202023%20in%20formato%20tabellare%20aperto%202.XLS
+        declared_format: XLS
+      - url: https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/Dati%20relativi%20alle%20entrate%20e%20uscite%20del%20bilancio%20consuntivo%202023%20in%20formato%20tabellare%20aperto%201.XLS
+        declared_format: XLS
+      - url: https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/spesedirappresentanza2023_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Conto Economico · Bilancio consolidato'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
