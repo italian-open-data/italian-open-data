@@ -225,3 +225,65 @@ Effort: S small, M medium, L large.*
 | 15 | DCAT-AP_IT catalog for dati.gov.it | everyone | M | depends on AgID |
 | 16 | Support for OIV and RPCT, comparison with ANAC | municipalities, institutions | M | after studying TrasparenzAI |
 | 17 | Offer the index to institutions | institutions | S | when the index is mature |
+| 18 | The municipality as a video game (browsing layer) | citizens, schools | L | after 1, 3 and 6 |
+
+## The municipality as a video game
+
+*Added on 2026-12-20. A layer for browsing: the data stay the index's, only the way of looking at them
+changes.*
+
+Italy is the map of a world to explore. Each municipality is a town, and each expected dataset is a
+building:
+
+- the town hall for budgets, the station for bus timetables, the antenna for Wi-Fi;
+- the post with a heart for the defibrillator, the square for the market, the recycling centre for waste.
+
+**The state of the dataset becomes the state of the building**, taken from the reasons and remedies the
+index already computes:
+
+| State in the index | In the game | Tone, for example |
+|---|---|---|
+| published, up to date, readable | lit building | "Fresh data, readable by everyone." |
+| old edition | cobwebs | "Cobwebs! The last update is from 2021." |
+| scanned PDF only | parchment | "An ancient parchment: readable by eye, no program can decipher it." |
+| missing | empty building site | "The bus stop should be here, but the builders have not arrived yet." |
+| closed to programs (remedy: ask for access) | barred gate | "The gate is barred: the municipality does not let robot explorers in." |
+| broken link (remedy: the municipality fixes its site) | collapsed bridge | "The bridge has collapsed: the link leads nowhere any more." |
+| server not answering (remedy: wait) | fog | "Fog: the server is asleep, we will try again later." |
+| not surveyed yet (remedy: our work) | unexplored land | "Unexplored land: our explorers have not been here yet." |
+
+**Mechanics**:
+
+- **Exploration**: fog covers the municipalities not surveyed yet, so the progress of the census shows. A
+  town's level comes from its publication index, not from the municipality's size.
+- **Quests for citizens**, leading to real actions:
+  - "find the 2026 budget of…";
+  - "ask the municipality to build the stop", which opens the ready civic access request (idea 8);
+  - "map a defibrillator", which leads to OpenStreetMap's tools (OpenAEDMap, EveryDoor).
+- **Achievements for municipalities**: "first CSV", "all up to date", "doors open to robots". Positive
+  reinforcement only, also shown in the report card and badge (idea 2).
+- **Time travel**: with the index's history the town is seen growing.
+- **A living world**: buses move where real time is published.
+- **Leaderboards** only among municipalities of the same size.
+- **No accounts and no personal data**: the player's progress stays in their browser.
+
+**Rules**:
+
+- **The game hides no fact**: every building opens a plain card with the link to the original, the date and
+  the format. There is always a "plain mode", as a list.
+- **The tone jokes about the situation, never about people**: no mocking of municipalities or employees,
+  and the same method for everyone.
+- **Accessible**: shapes and icons, not only colours (colour-blind people included), usable by keyboard and
+  screen reader. Text alternatives for everything.
+- **Light**: 2D, works on old phones; a municipality's data load only when you enter it (from the API
+  files, idea 1).
+- **Our own, original art style**, with freely licensed assets (CC0 art, for example), imitating no
+  existing game.
+
+**How, with no server** (to study):
+
+- Italy and region views: a real map with a game style (MapLibre with our own icons);
+- town view: a 2D scene with the buildings (Phaser or PixiJS, free libraries);
+- town map view: for what has a precise place (defibrillators, Wi-Fi, stops).
+
+**Depends on**: ideas 1 (API), 3 (my municipality), 6 (map). As idea 18 in the list: effort L.

@@ -226,3 +226,64 @@ Fatica: P piccola, M media, G grande.*
 | 15 | Catalogo DCAT-AP_IT per dati.gov.it | tutti | M | dipende da AgID |
 | 16 | Supporto a OIV e RPCT, confronto con ANAC | comuni, istituzioni | M | dopo lo studio di TrasparenzAI |
 | 17 | Offerta dell'indice alle istituzioni | istituzioni | P | quando l'indice è maturo |
+| 18 | Il comune come videogioco (strato di consultazione) | cittadini, scuole | G | dopo la 1, la 3 e la 6 |
+
+## Il comune come videogioco
+
+*Aggiunto il 2026-12-20. Uno strato di consultazione: i dati restano quelli dell'indice, cambia solo il modo
+di guardarli.*
+
+L'Italia è la mappa di un mondo da esplorare. Ogni comune è un paese, e ogni dato atteso è un edificio:
+
+- il municipio per i bilanci, la stazione per gli orari dei bus, l'antenna per il Wi-Fi;
+- la postazione con il cuore per il defibrillatore, la piazza per il mercato, l'isola ecologica per i
+  rifiuti.
+
+**Lo stato del dato diventa lo stato dell'edificio**, preso dai motivi e dai rimedi che l'indice calcola già:
+
+| Stato nell'indice | Nel gioco | Tono, per esempio |
+|---|---|---|
+| pubblicato, aggiornato, leggibile | edificio illuminato | "Dati freschi, leggibili da tutti." |
+| edizione vecchia | ragnatele | "Ragnatele! L'ultimo aggiornamento è del 2021." |
+| solo PDF scansionato | pergamena | "Una pergamena antica: si legge a occhio, nessun programma la decifra." |
+| mancante | cantiere vuoto | "Qui dovrebbe esserci la fermata dell'autobus, ma i costruttori non sono ancora arrivati." |
+| chiuso ai programmi (rimedio: chiedere l'accesso) | portone sbarrato | "Il portone è sbarrato: il comune non lascia entrare i robot esploratori." |
+| link rotto (rimedio: il comune corregge il sito) | ponte crollato | "Il ponte è crollato: il link non porta più da nessuna parte." |
+| server che non risponde (rimedio: attendere) | nebbia | "C'è nebbia: il server dorme, riproveremo più tardi." |
+| non ancora censito (rimedio: lavoro nostro) | terra inesplorata | "Terra inesplorata: i nostri esploratori non sono ancora passati." |
+
+**Meccaniche**:
+
+- **Esplorazione**: la nebbia copre i comuni non ancora censiti, quindi l'avanzamento del censimento si
+  vede. Il livello del paese viene dall'indice di pubblicazione, non dalla grandezza del comune.
+- **Missioni per il cittadino**, che portano ad azioni vere:
+  - "trova il bilancio 2026 di…";
+  - "chiedi al comune di costruire la fermata", che apre l'accesso civico già scritto (idea 8);
+  - "mappa un defibrillatore", che porta agli strumenti di OpenStreetMap (OpenAEDMap, EveryDoor).
+- **Traguardi per i comuni**: "primo CSV", "tutto aggiornato", "porte aperte ai robot". Solo rinforzi
+  positivi, da mostrare anche nella pagella e nel badge (idea 2).
+- **Viaggio nel tempo**: con la storia dell'indice si vede il paese crescere.
+- **Un mondo vivo**: gli autobus si muovono dove il tempo reale è pubblicato.
+- **Classifiche** solo tra comuni della stessa dimensione.
+- **Nessun account e nessun dato personale**: i progressi del giocatore restano nel suo browser.
+
+**Regole**:
+
+- **Il gioco non nasconde i fatti**: ogni edificio si apre su una scheda semplice con il link all'originale,
+  la data e il formato. C'è sempre una "modalità sobria", a elenco.
+- **Il tono scherza sulla situazione, mai sulle persone**: niente derisione di comuni o dipendenti, e lo
+  stesso metodo per tutti.
+- **Accessibile**: forme e icone, non solo colori (anche per i daltonici), da tastiera e con lettore di
+  schermo. Testi alternativi a tutto.
+- **Leggero**: 2D, funziona su telefoni vecchi; i dati di un comune si caricano solo quando ci entri (dai
+  file dell'API, idea 1).
+- **Stile grafico nostro e originale**, con risorse a licenza libera (per esempio grafica CC0), senza
+  imitare giochi esistenti.
+
+**Come, senza server** (da studiare):
+
+- vista d'Italia e di regione: una mappa vera con uno stile da gioco (MapLibre con icone nostre);
+- vista del paese: una scena 2D con gli edifici (Phaser o PixiJS, librerie libere);
+- vista mappa del paese: per ciò che ha un posto preciso (defibrillatori, Wi-Fi, fermate).
+
+**Dipende da**: idea 1 (API), 3 (il mio comune), 6 (mappa). Come idea 18 nell'elenco: fatica G.
