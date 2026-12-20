@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Isola della Scala"
+landing_page: https://www.comune.isoladellascala.vr.it/Menu?IDDettaglio=281176
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/D1-2026-00296-00074.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Prot%20n%202025-1713%20Perizia%20di%20stima%20terreno%20in%20Via%20A%20Rossi.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Prot%20n%202025-2162%20Perizia%20di%20stima%20terreno%20in%20Via%20Tiro%20a%20Segno-1.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/CV%20Luigi%20Baiocco%20-%202025_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. 27 more publications whose title gives no period, e.g. 'Elenco immobili di proprietà comunale - agg · Patrimonio immobiliare'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

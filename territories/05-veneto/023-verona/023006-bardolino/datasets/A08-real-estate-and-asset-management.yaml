@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bardolino"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsbardolino/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=116
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsbardolino/portale/trasparenza/getfile.aspx?ref=3733
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsbardolino/portale/trasparenza/getfile.aspx?ref=3734
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsbardolino/portale/trasparenza/getfile.aspx?ref=2253
+        declared_format: XLSX
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsbardolino/portale/trasparenza/getfile.aspx?ref=2254
+        declared_format: XLSX
+  - period: "2022"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsbardolino/portale/trasparenza/getfile.aspx?ref=2252
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

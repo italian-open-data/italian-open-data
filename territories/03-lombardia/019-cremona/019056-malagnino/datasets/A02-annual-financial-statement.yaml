@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Malagnino"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsmalagnino/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=113
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmalagnino/portale/trasparenza/getfile.aspx?ref=898
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmalagnino/portale/trasparenza/getfile.aspx?ref=899
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmalagnino/portale/trasparenza/getfile.aspx?ref=627
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmalagnino/portale/trasparenza/getfile.aspx?ref=628
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmalagnino/portale/trasparenza/getfile.aspx?ref=629
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmalagnino/portale/trasparenza/getfile.aspx?ref=411
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

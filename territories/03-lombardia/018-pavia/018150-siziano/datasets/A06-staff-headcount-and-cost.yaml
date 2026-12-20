@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Siziano"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmssiziano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssiziano/portale/trasparenza/getfile.aspx?ref=1701
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssiziano/portale/trasparenza/getfile.aspx?ref=1702
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssiziano/portale/trasparenza/getfile.aspx?ref=1703
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssiziano/portale/trasparenza/getfile.aspx?ref=1255
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssiziano/portale/trasparenza/getfile.aspx?ref=1256
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssiziano/portale/trasparenza/getfile.aspx?ref=1257
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssiziano/portale/trasparenza/getfile.aspx?ref=1249
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssiziano/portale/trasparenza/getfile.aspx?ref=1250
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssiziano/portale/trasparenza/getfile.aspx?ref=1251
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Profili professionali del personale del Comune di Siziano - CCNL 16.11.2022 · CCNL 16.11.2022 - Profili professionali del personale del Comune di Siziano'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

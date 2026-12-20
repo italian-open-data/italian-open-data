@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-20T04:48:45+00:00",
+  "generated_at": "2026-12-20T09:00:19+00:00",
   "reference_date": "2026-12-20",
-  "links_checked_at": "2026-12-20T04:48:53+00:00",
+  "links_checked_at": "2026-12-20T09:00:27+00:00",
   "municipalities": [
     {
       "istat_code": "022001",
@@ -24394,20 +24394,22 @@
       "region": "Trentino-Alto Adige/S\u00FCdtirol",
       "size_class": "small",
       "directory": "territories/04-trentino-alto-adige/022-trento/022068-croviana",
-      "census_progress": 0,
+      "publication_index": 62.7,
+      "coverage_index": 88.9,
+      "census_progress": 30,
       "categories": {
-        "A": null,
+        "A": 62.7,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 8,
+      "missing": 1,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 28,
+      "links_working": 28,
       "datasets": [
         {
           "id": "A01",
@@ -24455,16 +24457,44 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 92,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 25,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "CSV",
+          "format_class": "machine_readable",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022068-croviana/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A04",
@@ -24474,16 +24504,46 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 18,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q2",
+          "latest_available_period": "2026-Q2",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "XLS",
+          "format_class": "spreadsheet",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022068-croviana/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026-Q3 edition (due since 2026-11).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A05",
@@ -24493,16 +24553,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022068-croviana/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -24512,16 +24601,45 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022068-croviana/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A07",
@@ -24531,16 +24649,45 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022068-croviana/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A08",
@@ -24550,16 +24697,45 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022068-croviana/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV or GEOJSON).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A09",
@@ -24569,8 +24745,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -24578,7 +24755,9 @@
           "available_anywhere": false,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022068-croviana/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -24588,14 +24767,35 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 61.5,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022068-croviana/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (SHP or GEOJSON).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A11",
@@ -24622,16 +24822,44 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022068-croviana/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "B01",
@@ -28922,20 +29150,22 @@
       "region": "Trentino-Alto Adige/S\u00FCdtirol",
       "size_class": "small",
       "directory": "territories/04-trentino-alto-adige/022-trento/022087-folgaria",
-      "census_progress": 0,
+      "publication_index": 57,
+      "coverage_index": 90,
+      "census_progress": 33.3,
       "categories": {
-        "A": null,
+        "A": 57,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 9,
+      "missing": 1,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 39,
+      "links_working": 39,
       "datasets": [
         {
           "id": "A01",
@@ -28945,16 +29175,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022087-folgaria/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -28964,16 +29223,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022087-folgaria/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -28983,16 +29271,45 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022087-folgaria/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A04",
@@ -29002,16 +29319,46 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 43.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q1",
+          "latest_available_period": "2026-Q1",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 4,
+          "links_working": 4,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022087-folgaria/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026-Q3 edition (due since 2026-11).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A05",
@@ -29040,16 +29387,45 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022087-folgaria/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A07",
@@ -29059,16 +29435,46 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 43.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q1",
+          "latest_available_period": "2026-Q1",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022087-folgaria/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026-Q3 edition (due since 2026-12).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A08",
@@ -29097,8 +29503,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -29106,7 +29513,9 @@
           "available_anywhere": false,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022087-folgaria/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -29116,14 +29525,35 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 61.5,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022087-folgaria/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (SHP or GEOJSON).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A11",
@@ -29133,14 +29563,35 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 52.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 2,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "PDF-IMAGE",
+          "format_class": "image",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022087-folgaria/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A12",
@@ -29150,16 +29601,44 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 2,
+          "links_working": 2,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022087-folgaria/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "B01",
@@ -34697,20 +35176,22 @@
       "region": "Trentino-Alto Adige/S\u00FCdtirol",
       "size_class": "small",
       "directory": "territories/04-trentino-alto-adige/022-trento/022103-lavis",
-      "census_progress": 0,
+      "publication_index": 61.5,
+      "coverage_index": 90.9,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 61.5,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 10,
+      "missing": 1,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 47,
+      "links_working": 47,
       "datasets": [
         {
           "id": "A01",
@@ -34720,16 +35201,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022103-lavis/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -34739,16 +35249,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022103-lavis/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -34758,16 +35297,45 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022103-lavis/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A04",
@@ -34777,16 +35345,45 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022103-lavis/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A05",
@@ -34796,16 +35393,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022103-lavis/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -34815,16 +35441,46 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022103-lavis/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-07).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A07",
@@ -34834,16 +35490,46 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 40,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024-Q4",
+          "latest_available_period": "2024-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 2,
+          "links_working": 2,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022103-lavis/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026-Q3 edition (due since 2026-12).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A08",
@@ -34853,8 +35539,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -34862,7 +35549,9 @@
           "available_anywhere": false,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022103-lavis/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
+          ]
         },
         {
           "id": "A09",
@@ -34872,16 +35561,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 2,
+          "links_working": 2,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022103-lavis/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A10",
@@ -34891,14 +35610,35 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 52.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 2,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "PDF-IMAGE",
+          "format_class": "image",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022103-lavis/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (SHP or GEOJSON).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A11",
@@ -34925,16 +35665,45 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/04-trentino-alto-adige/022-trento/022103-lavis/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "B01",

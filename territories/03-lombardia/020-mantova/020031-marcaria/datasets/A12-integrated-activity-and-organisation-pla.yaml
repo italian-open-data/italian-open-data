@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Marcaria"
+landing_page: https://www.comune.marcaria.mn.it/Menu?IDDettaglio=326854
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/GC-2026-00039.PDF
+        declared_format: PDF
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/Allegato%20A%20-%20PIAO%202026-2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/Allegato%2023_Sez_Rischi_Corruttivi_trasp_.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/GC_13_DEL_25_02_2025_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/PIAO_COMUNE_DI_MARCARIA_2025_2027_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/3_1_SOTTOSEZIONE_STRUTTURA_ORGANIZZATIVA_001.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/_GC-2024-00021.PDF
+        declared_format: PDF
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/_PRGC-2024-00021-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/_PRGC-2024-00021-A2.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 14 subsections read. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

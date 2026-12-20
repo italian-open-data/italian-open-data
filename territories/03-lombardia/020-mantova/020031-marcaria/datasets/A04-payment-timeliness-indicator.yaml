@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Marcaria"
+landing_page: https://www.comune.marcaria.mn.it/Menu?IDDettaglio=326846
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/INDICE%20TEMPESTIVITA%20PAGAMENTI%20%203%20trimestre%202026%20RGS.pdf
+        declared_format: PDF
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/attestazione%20responsabile%203%20trimestre%202026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/INDICE%20TEMPESTIVITA%20PAGAMENTI%20%202%20trimestre%202026%20RGS.pdf
+        declared_format: PDF
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/attestazione%20responsabile%202%20trimestre%202026.pdf
+        declared_format: PDF
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/tabella%20ripilogativa%20trimestri_003.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 5 more publications whose title gives no period, e.g. 'TABELLA RIEPILOGATIVA STOCK DEL DEBITO_001'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

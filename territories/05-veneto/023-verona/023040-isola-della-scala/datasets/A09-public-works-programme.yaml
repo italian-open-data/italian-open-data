@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Isola della Scala"
+landing_page: https://www.comune.isoladellascala.vr.it/Menu?IDDettaglio=281191
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Programma%20Triennale%20ACQUISTI%202026-2027-2028%20Approvazione.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Programma%20Triennale%20OOPP%202026-2027-2028%20Approvazione.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Programma%20Triennale%20OOPP%202026-2027-2028%20Aggiornamento%201.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Delibera%20Piano%20Triennale%20Lavori%20Pubblici%202025-2027.PDF
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Programma%20Triennale%20Acquisti%202025-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Programma%20Triennale%20Opere%20Pubbliche%202025-2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/programmatriennaleoopp2024-2026adozione.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/programmatriennaleacquisti2024-2026adozione.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/programmatriennaleoopp2024-2026adozione.pdf.p7m
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 66 more publications whose title gives no period, e.g. 'DGC n. 188 del 13.11.2025 - ADOZIONE'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

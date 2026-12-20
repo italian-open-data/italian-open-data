@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "033045"
+name: "Vigolzone"
+province:
+  istat_code: "033"
+  name: "Piacenza"
+  code: "PC"
+region:
+  istat_code: "08"
+  name: "Emilia-Romagna"
+size_class: small
+population: { value: 4324, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.vigolzone.pc.it/
+transparency_section: https://vigolzone.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

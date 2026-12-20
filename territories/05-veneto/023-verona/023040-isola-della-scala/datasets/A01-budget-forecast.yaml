@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Isola della Scala"
+landing_page: https://www.comune.isoladellascala.vr.it/Menu?IDDettaglio=281174
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Delibera%20Bilancio%20di%20Previsione%202026-2028.PDF
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/DL118_NOTA_INTEGRATIVA%20vers%20def.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/27%20-%20Parere_Bilancio_Previsione_2026-2028-signed-signed.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Allegato%20stampa%20bilancio%20previsione%202025%20-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Delibera%20Bilancio%20di%20Previsione%202025-2027.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/18-2024%20Verbale%20n%2018%20del%2017122024%20-Parere%20al%20Bilancio%20Previsione%202025-2027-signed.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/allegato%209%20al%20bilancio%20previsione.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/PARERE%20REVISORE%20PROT4979.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

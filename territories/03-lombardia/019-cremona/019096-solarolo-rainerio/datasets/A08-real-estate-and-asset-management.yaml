@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Solarolo Rainerio"
+landing_page: https://www.comune.solarolorainerio.cr.it/Menu?IDDettaglio=358547
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.solarolorainerio.cr.it/portals/2310/SiscomArchivio/8/DEL_CC_10-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.solarolorainerio.cr.it/portals/2310/SiscomArchivio/8/2024.04.09_avviso_pubblico.pdf
+        declared_format: PDF
+      - url: https://www.comune.solarolorainerio.cr.it/portals/2310/SiscomArchivio/8/2024.05.03_DST_n.07_bosco_SPER_esito_man._int._e_fase_econ.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

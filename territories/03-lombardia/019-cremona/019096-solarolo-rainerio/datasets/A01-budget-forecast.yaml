@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Solarolo Rainerio"
+landing_page: https://www.comune.solarolorainerio.cr.it/Menu?IDDettaglio=358545
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.solarolorainerio.cr.it/portals/2310/SiscomArchivio/8/APPROVAZIONE%20BILANCIO%20DI%20PREVISIONE%2020206-2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.solarolorainerio.cr.it/portals/2310/SiscomArchivio/8/Deliberazione_G.C.n.39_del_03.12.2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.solarolorainerio.cr.it/portals/2310/SiscomArchivio/8/Deliberazione_G.C.n.40_del_03.12.2025.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.solarolorainerio.cr.it/portals/2310/SiscomArchivio/8/Deliberazione_50_23122024.pdf
+        declared_format: PDF
+      - url: https://www.comune.solarolorainerio.cr.it/portals/2310/SiscomArchivio/8/D.C.C._Solarolo_Rainerio_29_del_29072024_Allegato_al_DUP.pdf
+        declared_format: PDF
+      - url: https://www.comune.solarolorainerio.cr.it/portals/2310/SiscomArchivio/8/D.C.C._Solarolo_Rainerio_29_del_29072024.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.solarolorainerio.cr.it/portals/2310/SiscomArchivio/8/Deliberazione_CC_8_28022024_compressed-1.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

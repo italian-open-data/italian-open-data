@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cavaion Veronese"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmscavaionveronese/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=45
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscavaionveronese/portale/trasparenza/getfile.aspx?ref=3461
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscavaionveronese/portale/trasparenza/getfile.aspx?ref=3462
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscavaionveronese/portale/trasparenza/getfile.aspx?ref=3463
+        declared_format: null
+  - period: "2026-Q2"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscavaionveronese/portale/trasparenza/getfile.aspx?ref=3354
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscavaionveronese/portale/trasparenza/getfile.aspx?ref=3407
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscavaionveronese/portale/trasparenza/getfile.aspx?ref=3429
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscavaionveronese/portale/trasparenza/getfile.aspx?ref=3306
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscavaionveronese/portale/trasparenza/getfile.aspx?ref=3352
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscavaionveronese/portale/trasparenza/getfile.aspx?ref=3353
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

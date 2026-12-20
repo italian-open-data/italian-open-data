@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Peschiera del Garda"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmspeschieragarda/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=113
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspeschieragarda/portale/trasparenza/getfile.aspx?ref=1283
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmspeschieragarda/portale/trasparenza/getfile.aspx?ref=1072
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'Ai sensi dell’articolo 9 bis, comma 2, del d.lgs. n. 33/2013 e s.m.i, il Comune di Peschiera del Garda assolve all’obbligo di trasparenza delle informazioni relative ai bilanci attraverso il collegamento ipertestuale alla Banca Dati Amministrazione Pubbliche (BDAP), che permette di consultare i dati relativi ai bilanci degli enti territoriali. E' possibile, pertanto, visionare i dati riguardanti il bilancio/rendiconto collegandosi al seguente indirizzo (cliccare su \"Consulta il bilancio dell'Ente di tuo interesse attraverso i Bilanci Armonizzati di OpenBDAP\" e selezionare le informazioni di interesse). Per maggiore immediatezza di consultazione vengono comunque pubblicati i documenti relativi ai bilanci del Comune suddivisi per anno. · OPEN BDAP'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

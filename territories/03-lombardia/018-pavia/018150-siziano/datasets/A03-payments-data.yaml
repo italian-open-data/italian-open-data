@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Siziano"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmssiziano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=120
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssiziano/portale/trasparenza/getfile.aspx?ref=2125
+        declared_format: null
+  - period: "2025-Q4"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssiziano/portale/trasparenza/getfile.aspx?ref=2124
+        declared_format: null
+  - period: "2024-Q4"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssiziano/portale/trasparenza/getfile.aspx?ref=2122
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssiziano/portale/trasparenza/getfile.aspx?ref=2123
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 1 more publications whose title gives no period, e.g. 'Il sito Soldipubblici.gov.it - gestito dall'Agenzia per l'Italia Digitale (AgID) d'intesa con il Ministero dell'Economia e delle Finanze - consente l'accesso ai dati dei pagamenti delle Pubbliche Amministrazioni e ne permette la consultazione in relazione alla tipologia di spesa sostenuta, alle amministrazioni che l'hanno effettuata nonché all'ambito temporale di riferimento. · Fascicolo documentale'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

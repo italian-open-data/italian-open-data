@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Giacomo delle Segnate"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=66
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=947
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=940
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=941
+        declared_format: null
+  - period: "2021"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=919
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=921
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=920
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'Bilancio Consuntivo'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

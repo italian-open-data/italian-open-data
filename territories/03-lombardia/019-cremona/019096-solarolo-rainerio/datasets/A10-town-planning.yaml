@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Solarolo Rainerio"
+landing_page: https://www.comune.solarolorainerio.cr.it/Menu?IDDettaglio=358501
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.solarolorainerio.cr.it/portals/2310/SiscomArchivio/8/DATI%20SINTESI%20PGT%20SOLAROLO%20RAINERIO.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.solarolorainerio.cr.it/portals/2310/SiscomArchivio/8/PIANO%20DI%20PROTEZIONE%20CIVILE%20adottato%20con%20deliberazione%20C.C.%20n.%2024%20del%2029.11.2023.pdf
+        declared_format: PDF
+      - url: https://www.comune.solarolorainerio.cr.it/portals/2310/SiscomArchivio/8/VERIFICA%20DELLA%20QUANTITA%20E%20QUALITA%20DELLE%20AREE%20EDIFICABILI%20DA%20DESTINARSI%20A%20RESIDENZA%20E%20ATTIVITAPRODUTTIVE%20E%20TERZIARIE%20PER%20LANNO%202024..pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

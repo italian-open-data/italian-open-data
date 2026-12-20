@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Santo Stefano di Cadore"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsstefanodicadore/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=139
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsstefanodicadore/portale/trasparenza/getfile.aspx?ref=723
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsstefanodicadore/portale/trasparenza/getfile.aspx?ref=724
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsstefanodicadore/portale/trasparenza/getfile.aspx?ref=725
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsstefanodicadore/portale/trasparenza/getfile.aspx?ref=720
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsstefanodicadore/portale/trasparenza/getfile.aspx?ref=721
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsstefanodicadore/portale/trasparenza/getfile.aspx?ref=722
+        declared_format: null
+  - period: "2022"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsstefanodicadore/portale/trasparenza/getfile.aspx?ref=717
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsstefanodicadore/portale/trasparenza/getfile.aspx?ref=718
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsstefanodicadore/portale/trasparenza/getfile.aspx?ref=719
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

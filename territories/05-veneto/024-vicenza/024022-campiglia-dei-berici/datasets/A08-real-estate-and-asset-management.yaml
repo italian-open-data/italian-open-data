@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Campiglia Dei Berici"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmscomunecampiglia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=243
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2019"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscomunecampiglia/portale/trasparenza/getfile.aspx?ref=169
+        declared_format: ZIP
+  - period: "2017"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscomunecampiglia/portale/trasparenza/getfile.aspx?ref=168
+        declared_format: null
+  - period: "2016"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscomunecampiglia/portale/trasparenza/getfile.aspx?ref=167
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Elenco immobili comunali · Fascicolo documentale'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

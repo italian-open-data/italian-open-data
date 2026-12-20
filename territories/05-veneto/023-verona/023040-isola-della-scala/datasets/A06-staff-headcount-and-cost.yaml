@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Isola della Scala"
+landing_page: https://www.comune.isoladellascala.vr.it/Menu?IDDettaglio=281149
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/E_capacita%20assunzionali%202026%20-%20dm%2017%20mar%202020.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Costo%20complessivo%20personale%202026.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/modello_2025_C_3635_1_RALN.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/E%20-%20allegato%20calcolo%20capacit%20assunzionali%202025%20dm%2017%20marzo%202020_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Allegato%202%20-%20E%20-%20allegato%20calcolo%20capacita%20assunzionali%202025%20dm%2017%20marzo%202020.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Certificazione%20Conto%20Annuale%202024.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/ALLEGATO%20E%20-%20CALCOLO%20VALORE%20SOGLIA%20E%20PERCENTUALE%20ANNUALE%20AUMENTO%20SPESA%20PERSONALE%202024%20-%20PIAO%202024-2024_versione13042024_13.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/ALLEGATO%20E%201%20-%20CALCOLO%20VALORE%20SOGLIA%20E%20PERCENTUALE%20ANNUALE%20AUMENTO%20SPESA%20PERSONALE%202024%20-%20PIAO%202024-2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

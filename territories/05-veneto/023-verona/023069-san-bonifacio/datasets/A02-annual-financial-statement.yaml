@@ -5,12 +5,12 @@
 expected: A02
 status: to_verify
 holder: null
-landing_page: null
+landing_page: https://sanbonifacio.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=7143&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7144
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "The section lists publications, but none looks like this dataset: check by hand. Adapter note: first page of 12 read (newest publications). Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

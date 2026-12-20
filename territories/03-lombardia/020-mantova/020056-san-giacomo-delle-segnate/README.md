@@ -6,9 +6,9 @@ ISTAT 020056 · Province of Mantova · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 26.7 % | 0 / 33 |
 
-Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 04:48 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 09:00 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,23 +16,107 @@ Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 04:48 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A02 · Annual financial statement** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2025 edition (due since 2026-06).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A03 · Payments data** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A09 · Public works programme** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- None of the links works: fix or replace them.
+- Publish the 2025 edition (due since 2026-07).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A10 · Town planning** — score 0, medium priority
+- None of the links works: fix or replace them.
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A11 · Environmental information** — score 0, medium priority
+- None of the links works: fix or replace them.
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A07 · Staff absence rates** — score 0, low priority
+- None of the links works: fix or replace them.
+- Publish the 2026-Q3 edition (due since 2026-12).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=886> | corrupted (empty_file) | 2026-12-20 |
+| A01 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=887> | corrupted (empty_file) | 2026-12-20 |
+| A01 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=885> | corrupted (empty_file) | 2026-12-20 |
+| A01 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=888> | corrupted (empty_file) | 2026-12-20 |
+| A01 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=889> | corrupted (empty_file) | 2026-12-20 |
+| A01 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=890> | corrupted (empty_file) | 2026-12-20 |
+| A02 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=919> | corrupted (empty_file) | 2026-12-20 |
+| A02 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=921> | corrupted (empty_file) | 2026-12-20 |
+| A02 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=920> | corrupted (empty_file) | 2026-12-20 |
+| A02 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=947> | corrupted (empty_file) | 2026-12-20 |
+| A02 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=940> | corrupted (empty_file) | 2026-12-20 |
+| A02 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=941> | corrupted (empty_file) | 2026-12-20 |
+| A03 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=1027> | corrupted (empty_file) | 2026-12-20 |
+| A03 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=1026> | corrupted (empty_file) | 2026-12-20 |
+| A03 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=1025> | corrupted (empty_file) | 2026-12-20 |
+| A06 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=263> | corrupted (empty_file) | 2026-12-20 |
+| A07 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=436> | corrupted (empty_file) | 2026-12-20 |
+| A07 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=435> | corrupted (empty_file) | 2026-12-20 |
+| A07 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=434> | corrupted (empty_file) | 2026-12-20 |
+| A07 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=447> | corrupted (empty_file) | 2026-12-20 |
+| A07 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=448> | corrupted (empty_file) | 2026-12-20 |
+| A07 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=449> | corrupted (empty_file) | 2026-12-20 |
+| A07 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=446> | corrupted (empty_file) | 2026-12-20 |
+| A09 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=1052> | corrupted (empty_file) | 2026-12-20 |
+| A09 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=1053> | corrupted (empty_file) | 2026-12-20 |
+| A09 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=1054> | corrupted (empty_file) | 2026-12-20 |
+| A09 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=1055> | corrupted (empty_file) | 2026-12-20 |
+| A10 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=1143> | corrupted (empty_file) | 2026-12-20 |
+| A10 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=1144> | corrupted (empty_file) | 2026-12-20 |
+| A10 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=1083> | corrupted (empty_file) | 2026-12-20 |
+| A11 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=1145> | corrupted (empty_file) | 2026-12-20 |
+| A11 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=1146> | corrupted (empty_file) | 2026-12-20 |
+| A11 | <https://servizionline.hspromilaprod.hypersicapp.net/cmssgsegnate/portale/trasparenza/getfile.aspx?ref=1147> | corrupted (empty_file) | 2026-12-20 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 6 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 7 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
@@ -55,5 +139,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+22 datasets still have to be researched: A04, A05, A08, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

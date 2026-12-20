@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Grezzana"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsgrezzana/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=128
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgrezzana/portale/trasparenza/getfile.aspx?ref=7708
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgrezzana/portale/trasparenza/getfile.aspx?ref=7709
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgrezzana/portale/trasparenza/getfile.aspx?ref=3319
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgrezzana/portale/trasparenza/getfile.aspx?ref=3320
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgrezzana/portale/trasparenza/getfile.aspx?ref=3321
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsgrezzana/portale/trasparenza/getfile.aspx?ref=3465
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 4 more publications whose title gives no period, e.g. 'DELIBERAZIONE GIUNTA COMUNALE N. 213 DEL 16/12/2024'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

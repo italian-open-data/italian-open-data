@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Zinasco"
+landing_page: https://www.comune.zinasco.pv.it/Menu?IDDettaglio=238047
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.zinasco.pv.it/portals/1933/SiscomArchivio/8/Testo%20Delibera_003.PDF
+        declared_format: PDF
+      - url: https://www.comune.zinasco.pv.it/portals/1933/SiscomArchivio/8/Allegato%201%20-%20ALLEGATI.zip
+        declared_format: ZIP
+      - url: https://www.comune.zinasco.pv.it/portals/1933/SiscomArchivio/8/Allegato%202%20-%20PARERE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Adapter note: only the 12 most recent of 25 subsections read. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

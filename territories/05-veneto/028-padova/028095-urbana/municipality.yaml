@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "028095"
+name: "Urbana"
+province:
+  istat_code: "028"
+  name: "Padova"
+  code: "PD"
+region:
+  istat_code: "05"
+  name: "Veneto"
+size_class: small
+population: { value: 2016, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.urbana.pd.it/
+transparency_section: https://servizionline.comune.urbana.pd.it/zf/index.php/trasparenza/index/index
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

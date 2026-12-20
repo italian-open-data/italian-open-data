@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Quinto Vicentino"
+landing_page: https://www.comune.quintovicentino.vi.it/Menu?IDDettaglio=266869
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/GC-2025-00097.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/PRCC-2025-00036-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/ADOZIONE%20PROGRAMMA%20TRIENNALE%20LAVORI%20PUBBLICI%20E%20ACQUISTI%20DI%20BENI%20E%20SERVIZI%202025-2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/PRCC-2024-00014-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/primoaggiornamentoprogrammalavoripubblici2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/_PRGC-2023-00101-A1.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

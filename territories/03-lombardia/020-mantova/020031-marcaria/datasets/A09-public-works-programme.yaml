@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Marcaria"
+landing_page: https://www.comune.marcaria.mn.it/Menu?IDDettaglio=326849
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/Avvisio%20adozione_002.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/Avvisio%20adozione_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/Allegato%201%20-%20programma%20triennale%20LLPP-report-file-4887758967401752045_002.pdf.p7m
+        declared_format: null
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/Testo%20Delibera%20Firmata.PDF.P7M
+        declared_format: null
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/Testo%20Delibera.PDF
+        declared_format: PDF
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/Allegato%201%20-%20PROGRAMMA%20LLPP.pdf.p7m
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/_PRGC-2025-00055-A1.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/_PRGC-2025-00055-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.marcaria.mn.it/portals/2252/SiscomArchivio/8/_PRGC-2025-00055-A2.pdf.p7m
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 36 subsections read. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

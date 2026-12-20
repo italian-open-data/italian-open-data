@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "033019"
+name: "Farini"
+province:
+  istat_code: "033"
+  name: "Piacenza"
+  code: "PC"
+region:
+  istat_code: "08"
+  name: "Emilia-Romagna"
+size_class: small
+population: { value: 1044, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.farini.pc.it/
+transparency_section: https://www.halleyweb.com/c033019/zf/index.php/trasparenza/index/index
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

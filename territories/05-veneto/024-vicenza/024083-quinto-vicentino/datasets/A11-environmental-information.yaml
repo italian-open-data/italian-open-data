@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Quinto Vicentino"
+landing_page: https://www.comune.quintovicentino.vi.it/Menu?IDDettaglio=266795
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/PRCC-2026-00023-A3_merged.pdf
+        declared_format: PDF
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/Informazioni%20ambientali.pdf
+        declared_format: PDF
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/PAESC.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

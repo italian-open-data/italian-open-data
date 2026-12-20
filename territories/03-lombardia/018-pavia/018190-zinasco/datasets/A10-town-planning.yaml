@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Zinasco"
+landing_page: https://www.comune.zinasco.pv.it/Menu?IDDettaglio=238046
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.zinasco.pv.it/portals/1933/SiscomArchivio/8/r01_Relazione%20illustrativa%20di%20Variante.pdf
+        declared_format: PDF
+      - url: https://www.comune.zinasco.pv.it/portals/1933/SiscomArchivio/8/GC-2026-00025%20-%20Deliberazione%20adozione%20Piano%20Attuativo%20ATR%2010.PDF
+        declared_format: PDF
+      - url: https://www.comune.zinasco.pv.it/portals/1933/SiscomArchivio/8/GC-2026-00033%20-%20Deliberazione%20approvazione%20definitiva%20Piano%20Attuativo%20Residenziale%20ATR%2010.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

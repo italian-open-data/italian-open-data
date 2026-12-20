@@ -3,14 +3,18 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Solarolo Rainerio"
+landing_page: https://www.comune.solarolorainerio.cr.it/Menu?IDDettaglio=358506
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.solarolorainerio.cr.it/portals/2310/SiscomArchivio/8/PIAO%20PIANO%20INTEGRATO%20DI%20ATTIVITA%20E%20ORGANIZZAZIONE%20%202026-2028.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

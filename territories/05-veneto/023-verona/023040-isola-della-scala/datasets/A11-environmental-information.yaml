@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Isola della Scala"
+landing_page: https://www.comune.isoladellascala.vr.it/Menu?IDDettaglio=281131
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Ordinanza%20per%20il%20contenimento%20dellinquinamento%20atmosferico.PDF
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Ordinanza%20per%20la%20prevenzione%20ed%20il%20controllo%20della%20zanzara%20tigre.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/Ordinanza%20per%20la%20pulizia%20delle%20aree%20verdi%20private%20dei%20cantieri%20prevenzione%20incendi%20e%20manutenzione%20immobili.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

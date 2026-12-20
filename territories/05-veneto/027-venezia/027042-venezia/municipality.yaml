@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "027042"
+name: "Venezia"
+province:
+  istat_code: "027"
+  name: "Venezia"
+  code: "VE"
+region:
+  istat_code: "05"
+  name: "Veneto"
+size_class: large
+population: { value: 249385, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.venezia.it/
+transparency_section: https://www.comune.venezia.it/it/content/amministrazione-trasparente-2
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

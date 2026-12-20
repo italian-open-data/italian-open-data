@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Quinto Vicentino"
+landing_page: https://www.comune.quintovicentino.vi.it/Menu?IDDettaglio=266827
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/GC-2026-00095_aggiornamento_PIAO_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/GC-2026-00073_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/PIAO_2026_001.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/PRGC-2025-00071-A1_merged_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/PIAO_003.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/Conto%20annuale_certificazione.pdf
+        declared_format: PDF
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/Conto%20annuale_certificazione_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.quintovicentino.vi.it/portals/2059/SiscomArchivio/8/PIAO_Annualit%202024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 9 more publications whose title gives no period, e.g. 'ORGANIGRAMMA AREE E SERVIZI IN VIGORE DAL 01/02/2025'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
