@@ -165,3 +165,64 @@ collega il bando, mai le liste.
 di accesso nazionale MMTIS e il profilo italiano NeTEx; se inPA espone dati riutilizzabili; come collegare
 gli open data ANAC a ciascun comune; se aggiungere "concorsi" al catalogo come dato tenuto a livello
 nazionale.
+
+## Il comune su mappa
+
+*Aggiunto il 2026-12-20.*
+
+Il comune virtuale navigabile anche su mappa, a strati che si accendono e spengono:
+
+- **Statici**: defibrillatori, hotspot Wi-Fi, uffici e impianti, mercati, parcheggi e ZTL, zone della
+  raccolta rifiuti, fermate.
+- **Che cambiano nel giorno**: defibrillatori e uffici **aperti ora** (dagli orari), eventi di oggi, giorno di
+  raccolta.
+- **In tempo reale**: posizioni degli autobus, dove l'azienda le pubblica (GTFS-Realtime).
+- **Della trasparenza**: cosa manca e perché, cosa è chiuso ai programmi.
+
+**Defibrillatori (B06), un buon primo strato**:
+
+- La [legge 116/2021](https://www.normattiva.it/eli/id/2021/08/13/21G00126/ORIGINAL) obbliga a registrare
+  ogni DAE presso la centrale operativa del 118 e prevede un'app per trovare il più vicino. Non abbiamo
+  trovato quei registri come dati aperti: da verificare, regione per regione.
+- OpenStreetMap li mappa già (tag
+  [`emergency=defibrillator`](https://wiki.openstreetmap.org/wiki/IT:Tag:emergency%3Ddefibrillator), con
+  orari e posizione esatta). La comunità italiana li ha scelti come
+  [progetto del mese di dicembre 2025](https://community.openstreetmap.org/t/progetto-del-mese-dicembre-2025-defibrillatori-e-idranti/138745),
+  e OpenAEDMap li mostra. Qualche regione ha già dati aperti: per esempio l'Emilia-Romagna, con un
+  [catalogo CC BY 4.0](https://wiki.openstreetmap.org/wiki/Import/Catalogue/DAE_Emilia-Romagna).
+- Cosa aggiungiamo noi: per ogni comune, se pubblica i suoi DAE e dove. Accanto, la mappa della comunità,
+  dichiarata come tale. Il dato più utile è "aperto ora": un DAE chiuso di notte non salva nessuno.
+
+**Come, senza server** (da studiare):
+
+- MapLibre GL (libero) per la mappa;
+- una base gratuita: tile vettoriali di OpenFreeMap, oppure file PMTiles di Protomaps per regione,
+  serviti come file statici;
+- gli strati come GeoJSON per comune, generati dal giro;
+- licenze: i dati OSM sono ODbL (condividi allo stesso modo). Vanno mostrati come strato a parte, con
+  l'attribuzione, senza fonderli nel nostro indice CC BY: da verificare.
+
+## Elenco ordinato delle idee
+
+*Ordine proposto: prima le fondamenta che servono a tutto, poi ciò che vale molto e costa poco.
+Fatica: P piccola, M media, G grande.*
+
+| # | Idea | Per chi | Fatica | Note |
+|---|---|---|---|---|
+| 1 | API statica e file completi con DOI | sviluppatori, tutti | M | fondamenta di tutto il resto |
+| 2 | Pagella per comune e rapporti per fornitore | comuni, fornitori | M | la leva per migliorare |
+| 3 | Il mio comune, per bisogno (versione a elenco) | cittadini | M | usa la 1 |
+| 4 | Gare (ANAC) e concorsi (inPA) per comune | cittadini, giornalisti | P–M | dati nazionali, da collegare |
+| 5 | Indice dei feed GTFS per comune | cittadini, sviluppatori | M | Mobility Database, confini ISTAT |
+| 6 | Mappa del comune: DAE "aperti ora", Wi-Fi, servizi | cittadini | G | inizia dai DAE |
+| 7 | Feed RSS/Atom per comune | cittadini, giornalisti | P | statici |
+| 8 | Chiedi al comune (accesso civico già scritto) | cittadini | P | non conserviamo niente |
+| 9 | Guide pratiche (robots.txt, CSV) | comuni | P | |
+| 10 | Autobus in tempo reale dove pubblicati | cittadini | M | GTFS-Realtime |
+| 11 | Pubblicatore GTFS-Realtime libero per le aziende | aziende, cittadini | G | dall'esperienza di Cerignola Bus Live |
+| 12 | Mappa d'Italia dei punteggi | tutti | P | |
+| 13 | SQL nel browser | ricercatori, giornalisti | P | DuckDB-WASM, dopo la 1 |
+| 14 | llms.txt per gli assistenti AI | tutti | P | dopo la 1 |
+| 15 | Catalogo DCAT-AP_IT per dati.gov.it | tutti | M | dipende da AgID |
+| 16 | Supporto a OIV e RPCT, confronto con ANAC | comuni, istituzioni | M | dopo lo studio di TrasparenzAI |
+| 17 | Offerta dell'indice alle istituzioni | istituzioni | P | quando l'indice è maturo |
