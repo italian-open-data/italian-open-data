@@ -117,3 +117,51 @@ Our work is levels 1 and 2. Others build level 3, if level 2 is easy to use.
 5. Check the free limits (size and traffic of Pages, Release files, Zenodo).
 6. Choose 2 or 3 ideas by value and effort. Proposed start: API and complete files with a DOI (5); report
    card and vendor reports (9, 11); my municipality (1).
+
+## Scenario: the virtual municipality
+
+*Added on 2026-12-20.*
+
+Citizens enter their municipality and see at once, by need, whether what they need is there: for each
+dataset "there / missing / closed to programs", the link to the original, when it was updated and in what
+format.
+
+| Need | Datasets (catalog) | Who really holds them | Where we take them from |
+|---|---|---|---|
+| Getting around | B01 timetables and stops (GTFS), B02 real-time positions, B05 parking and limited traffic zones | Almost always the transport company or the Region, rarely the municipality | [Mobility Database](https://mobilitydatabase.org/feeds/gtfs/mdb-1294) (open catalog of GTFS feeds, refreshed daily), regional portals, the national MMTIS access point of the Ministry of Transport |
+| Getting online | B08 Wi-Fi hotspots | Municipality, Region or national projects | Websites and open data portals: to survey |
+| Services | B03 waste, B04 offices, B06 defibrillators, B07 events, B09 markets | Municipality | Municipal website |
+| Jobs | Public competitions (new dataset) | National: the [inPA](https://lentepubblica.it/pa-digitale/portale-inpa-obbligatorio-enti-locali/) portal is required for municipalities too since 2023, besides their own website | inPA: we found no open data or API, to check with the Department of Public Administration |
+| Procurement | C05 public contracts | National: ANAC's database (BDNCP) | [ANAC open data](https://data.open-contracting.org/en/publication/117) (OCDS, JSON and CSV, monthly), filtered by contracting authority (the municipality's tax code, from IndicePA) |
+| Grants and notices to citizens | A05 (counts only) | Municipality, with no standard | Municipal website; never the albo pretorio |
+
+So for calls for tender and public competitions: **mostly they are no longer at the municipalities**.
+Tenders and contracts are at ANAC, as open data; competitions on inPA (the municipality repeats them on its
+website). Local notices (grants, bonuses, support) stay at the municipalities, with no common format. Ranking
+lists hold personal data: we link the call, never the lists.
+
+**Transport**:
+
+- For timetables the index links the GTFS feeds with stops inside the municipality (ISTAT boundaries,
+  open). We read a feed only to index it and keep its address and number of stops, not the feed.
+- Real time (GTFS-Realtime) exists only where the company tracks its vehicles and publishes the positions.
+  - [Delegated Regulation (EU) 2024/490](https://eur-lex.europa.eu/eli/reg_del/2024/490/oj) makes dynamic
+    data on national access points mandatory, step by step. A
+    [Commission presentation](https://tp-info.ch/sites/default/files/2024-11/Presentation_MOVE_B4_Soderqvist_MMTIS_12092024_0.pdf)
+    gives 1 December 2028 for some of them: to check.
+  - Where a company tracks its vehicles but does not publish, the Cerignola Bus Live experience can become
+    a free GTFS-Realtime publisher to offer to companies.
+  - Where vehicles are not tracked, the scheduled time is shown and said to be scheduled: never an estimated
+    position passed off as real.
+
+**API**:
+
+- one file per municipality at a stable address (for example `api/v1/comuni/071020.json`), with the
+  datasets grouped by need, their state and links;
+- cross indexes: for example every GTFS feed of a province, or every municipality without published
+  timetables;
+- all static, documented with OpenAPI.
+
+**To study**: the Mobility Database API and its coverage of Italy (real time included); the national MMTIS
+access point and the Italian NeTEx profile; whether inPA offers reusable data; how to link ANAC's open data
+to each municipality; whether to add "public competitions" to the catalog as a dataset held nationally.

@@ -118,3 +118,50 @@ Il nostro lavoro sono i livelli 1 e 2. Il livello 3 lo fanno gli altri, se il 2 
 5. Verificare i limiti gratuiti (dimensione e traffico di Pages, file delle Release, Zenodo).
 6. Scegliere 2 o 3 idee per valore e fatica. Proposta di partenza: API e file completi con DOI (5);
    pagella e rapporti per fornitore (9, 11); il mio comune (1).
+
+## Scenario: il comune virtuale
+
+*Aggiunto il 2026-12-20.*
+
+Il cittadino entra nel suo comune e vede subito, per bisogno, se c'è quello che gli serve: per ogni dato
+"c'è / non c'è / chiuso ai programmi", il link all'originale, quando è stato aggiornato e in che formato.
+
+| Bisogno | Dati (catalogo) | Chi li tiene davvero | Dove li prendiamo |
+|---|---|---|---|
+| Muoversi | B01 orari e fermate (GTFS), B02 posizioni in tempo reale, B05 parcheggi e ZTL | Quasi sempre l'azienda di trasporto o la Regione, raramente il comune | [Mobility Database](https://mobilitydatabase.org/feeds/gtfs/mdb-1294) (catalogo aperto di feed GTFS, aggiornato ogni giorno), portali regionali, il punto di accesso nazionale MMTIS del MIT |
+| Connettersi | B08 hotspot Wi-Fi | Comune, Regione o progetti nazionali | Siti e portali open data: da censire |
+| Servizi | B03 rifiuti, B04 uffici, B06 defibrillatori, B07 eventi, B09 mercati | Comune | Sito del comune |
+| Lavoro | Concorsi (nuovo dato) | Nazionale: il portale [inPA](https://lentepubblica.it/pa-digitale/portale-inpa-obbligatorio-enti-locali/) è obbligatorio anche per i comuni dal 2023, oltre al sito del comune | inPA: non abbiamo trovato open data né API, da verificare con la Funzione Pubblica |
+| Appalti | C05 contratti pubblici | Nazionale: banca dati ANAC (BDNCP) | [Open data ANAC](https://data.open-contracting.org/en/publication/117) (formato OCDS, JSON e CSV, ogni mese), filtrati per stazione appaltante (codice fiscale del comune, da IndicePA) |
+| Contributi e avvisi ai cittadini | A05 (solo conteggi) | Comune, senza uno standard | Sito del comune; mai l'albo pretorio |
+
+Quindi per bandi e concorsi: **in gran parte non sono più nei comuni**. Gare e contratti stanno in ANAC,
+come dati aperti; i concorsi su inPA (il comune li ripete sul suo sito). Restano nei comuni gli avvisi
+locali (contributi, bonus, sostegni), senza formato comune. Le graduatorie contengono dati personali: si
+collega il bando, mai le liste.
+
+**Trasporti**:
+
+- Per gli orari l'indice collega i feed GTFS che hanno fermate nel territorio del comune (confini ISTAT,
+  aperti). Leggiamo il feed solo per indicizzarlo e conserviamo indirizzo e numero di fermate, non il feed.
+- Il tempo reale (GTFS-Realtime) esiste solo se l'azienda ha la localizzazione dei mezzi e la pubblica.
+  - Il [Regolamento delegato (UE) 2024/490](https://eur-lex.europa.eu/eli/reg_del/2024/490/oj) rende
+    obbligatori, per gradi, anche i dati dinamici sui punti di accesso nazionali. Una
+    [presentazione della Commissione](https://tp-info.ch/sites/default/files/2024-11/Presentation_MOVE_B4_Soderqvist_MMTIS_12092024_0.pdf)
+    indica il 1° dicembre 2028 per alcuni di essi: da verificare.
+  - Dove l'azienda localizza i mezzi ma non pubblica, l'esperienza di Cerignola Bus Live può diventare un
+    pubblicatore GTFS-Realtime libero da offrire alle aziende.
+  - Dove i mezzi non sono localizzati, si mostra l'orario programmato dichiarandolo tale: mai una posizione
+    stimata spacciata per reale.
+
+**API**:
+
+- un file per comune a un indirizzo stabile (per esempio `api/v1/comuni/071020.json`), con i dati divisi per
+  bisogno, lo stato e i link;
+- indici trasversali: per esempio tutti i feed GTFS di una provincia, o tutti i comuni senza orari pubblicati;
+- tutto statico, documentato con OpenAPI.
+
+**Da studiare**: l'API del Mobility Database e la sua copertura dell'Italia (tempo reale compreso); il punto
+di accesso nazionale MMTIS e il profilo italiano NeTEx; se inPA espone dati riutilizzabili; come collegare
+gli open data ANAC a ciascun comune; se aggiungere "concorsi" al catalogo come dato tenuto a livello
+nazionale.
