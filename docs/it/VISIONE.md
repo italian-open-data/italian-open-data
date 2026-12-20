@@ -1,0 +1,120 @@
+# Visione: cosa fare con l'indice
+
+*Note di studio del 2026-12-20. Niente di questo è da sviluppare ora: è un elenco di idee da verificare.*
+*[English](../VISION.md)*
+
+Lo scopo: mettere le nostre competenze al servizio del cittadino, con mezzi nostri e gratuiti, e rendere
+l'indice uno strato su cui chiunque possa costruire.
+
+## Cosa abbiamo
+
+Per ognuno dei circa 7.890 comuni italiani:
+
+- sito, piattaforma usata, indirizzo dell'Amministrazione trasparente, se il sito si lascia leggere dai
+  programmi (robots.txt, pagine anti-bot);
+- 30 dati attesi (bilanci, rifiuti, contratti, defibrillatori, wi-fi, eventi…), ognuno con stato, ultima
+  edizione trovata, formato reale del file, link funzionanti;
+- un punteggio, il motivo per cui un dato non si aggiorna e chi deve agire, la storia nel tempo.
+
+Ciò che è raro: guardiamo il **contenuto** (c'è l'edizione di quest'anno? è un CSV o una scansione?), non
+solo se la pagina esiste, e i risultati sono dati aperti.
+
+## Chi fa già cosa (per non duplicare)
+
+| Chi | Cosa fa | Rispetto a noi |
+|---|---|---|
+| ANAC, [Piattaforma unica della trasparenza](https://www.italiaoggi.it/enti-locali-e-pa/dati-pubblici-la-nuova-piattaforma-anac-monitora-23663-amministrazioni-xtyl7zq6) con [TrasparenzAI](https://lentepubblica.it/pa-digitale/arriva-la-trasparenza-controllata-dallai-il-nuovo-progetto-anac-cnr/) (CNR) | Dal 19 settembre 2025 controlla in automatico 52 obblighi del d.lgs. 33/2013 su 23.663 PA. Codice aperto su [GitHub](https://github.com/trasparenzai). Non abbiamo trovato i risultati pubblicati come dati aperti. | Complementare: noi guardiamo edizioni, formati, apertura ai programmi, dati non obbligatori, e pubblichiamo tutto. Da studiare insieme, poi proporre un confronto. |
+| Funzione Pubblica, [Bussola della Trasparenza](https://www.opengovpartnership.org/es/stories/the-compass-of-transparency-an-italian-instrument-for-open-government/) (2012) | Verificava la struttura dei siti rispetto alle linee guida. | Non sappiamo se sia ancora attiva: da verificare. |
+| Banche dati nazionali (BDAP, SIOPE, ANAC contratti, OpenCoesione, ISTAT) | Raccolgono già alcuni dati di tutti i comuni. | Le colleghiamo, non le rifacciamo. Il DL 19/2026 consente di adempiere ad alcuni obblighi con un link a banche dati esterne, e ANAC ha [chiesto correttivi](https://www.lavoripubblici.it/news/trasparenza-pa-banche-dati-anac-correttivi-38509): l'indice dovrà seguire questi link. |
+| Comunità civiche (Openpolis, onData, Spaghetti Open Data, Developers Italia) | Riuso, analisi, giornalismo dei dati. | Da contattare: utenti naturali e possibili alleati. |
+
+## Principi dello strato
+
+- **Gratuito** per il cittadino e per noi: niente server da mantenere. Pagine statiche (GitHub Pages),
+  calcolo con GitHub Actions, file grandi nelle Release, copie d'archivio su Zenodo (con DOI) e Software
+  Heritage.
+- **Aperto**: dati CC BY 4.0, codice open source, identificativi stabili (codice ISTAT + codice del dato) e
+  indirizzi che non cambiano.
+- **Senza dati personali**, e solo un indice: link agli originali, mai copie.
+- **Leggero**: deve funzionare su un telefono vecchio e con una connessione lenta.
+- **Legale**: l'[art. 7 del d.lgs. 33/2013](https://leggeinchiaro.it/articolo-7-trasparenza-pa-dlgs-33-2013-dati-aperti-e-riutilizzo/)
+  rende riutilizzabili i dati a pubblicazione obbligatoria, con il solo obbligo di citare la fonte e
+  rispettarne l'integrità. L'[art. 7-bis](https://miolegale.it/testi-unici/trasparenza-amministrativa/art-7-bis/)
+  pone limiti ai dati personali. Da verificare sul testo vigente (Normattiva).
+
+## Lo strato, in quattro livelli
+
+```
+3  applicazioni di chiunque     mappe, confronti, inchieste, app, assistenti AI
+2  accesso aperto               API statica, file completi, feed, catalogo DCAT
+1  l'indice (noi)               dove sta ogni dato pubblico, in che stato, leggibile o no
+0  le fonti                     siti dei comuni, IndicePA, ISTAT, banche dati nazionali
+```
+
+Il nostro lavoro sono i livelli 1 e 2. Il livello 3 lo fanno gli altri, se il 2 è facile da usare.
+
+## Idee, per chi le usa
+
+### Cittadini
+
+1. **Il mio comune**: cerchi per nome o CAP. Una pagina in linguaggio semplice: cosa pubblica il comune, dove
+   (link diretti), cosa manca, come va rispetto a comuni simili.
+2. **Chiedi al comune**: per un dato che manca, una richiesta di accesso civico (art. 5 d.lgs. 33/2013) già
+   scritta, indirizzata alla PEC istituzionale presa da IndicePA. La invia il cittadino; noi non
+   conserviamo niente.
+3. **Feed RSS/Atom** per comune e per provincia: nuova edizione pubblicata, link rotto. Sono file statici,
+   senza iscrizioni né dati di chi li legge.
+4. **Mappa d'Italia** colorata per punteggio, regione per regione.
+
+### Giornalisti, ricercatori, sviluppatori
+
+5. **API statica**: un file JSON per comune a un indirizzo stabile, documentato (OpenAPI). File completi
+   (CSV e Parquet) nelle Release ogni settimana, con una copia mensile su Zenodo e un DOI per citarla.
+6. **SQL nel browser**: interrogare tutto l'indice senza server (DuckDB-WASM su file Parquet).
+7. **Catalogo DCAT-AP_IT** dei dati trovati, con i link agli originali, perché dati.gov.it lo raccolga:
+   così i dati di un comune si trovano anche se il comune non ha un catalogo suo. Da verificare con AgID se
+   accetta la raccolta da terzi.
+8. **Assistenti AI**: un `llms.txt` e JSON puliti, così qualsiasi assistente risponde a "dove trovo il
+   bilancio di Cerignola?" con il link giusto.
+
+### Comuni e fornitori (la leva per migliorare)
+
+9. **Pagella per comune**: una pagina stampabile con le azioni in ordine di guadagno; un badge da mettere
+   sul sito.
+10. **Guide pratiche**: un robots.txt che apre la trasparenza ai programmi e si difende dagli abusi; CSV al
+    posto dei PDF; come pubblicare meglio con la piattaforma che il comune ha già.
+11. **Rapporti per fornitore**: una correzione da Halley migliora centinaia di comuni insieme (Halley serve
+    372 dei 1.060 comuni di Lazio, Abruzzo e Sardegna). È la leva più efficace.
+12. **Supporto alle verifiche annuali** di OIV e RPCT, e confronto con i controlli di ANAC.
+
+### Istituzioni
+
+13. Offrire l'indice ad ANAC e CNR (TrasparenzAI), AgID, Regioni e ANCI come confronto indipendente.
+
+## Come misurare l'effetto
+
+- Il punteggio nel tempo: quanti comuni salgono, e di quanto.
+- I comuni che aprono il robots.txt dopo un contatto; i dati che passano da PDF a CSV.
+- L'uso: download e richieste, solo come conteggi aggregati (nessun tracciamento delle persone).
+
+## Rischi e limiti
+
+- **Dipendenza da GitHub**: copie su Codeberg e Software Heritage.
+- **Crescita del repository**: ogni giro riscrive file generati. Valutare un ramo o un repository solo per
+  i dati, o le Release.
+- **Pagine troppo pesanti** (`discoveries.html` è già 14 MB): dividere per regione.
+- **Errori di lettura nostri**: serve un canale di correzione (una issue, un modulo) anche per il comune.
+- **Neutralità**: metodo pubblico e con versione, uguale per tutti.
+- **Sostenibilità**: più manutentori, documentazione chiara.
+
+## Piano di studio (nessuno sviluppo)
+
+1. Parlare con tre tipi di utenti (un cittadino, un consigliere comunale o un giornalista, un dipendente
+   comunale o un RPCT): cosa userebbero davvero.
+2. Leggere la documentazione e il codice di TrasparenzAI, confrontare i loro risultati con i nostri su un
+   campione, poi contattarli.
+3. Verificare i punti legali (art. 7 e 7-bis, DL 19/2026) sul testo vigente.
+4. Verificare con AgID le regole per far raccogliere un catalogo DCAT-AP_IT da dati.gov.it.
+5. Verificare i limiti gratuiti (dimensione e traffico di Pages, file delle Release, Zenodo).
+6. Scegliere 2 o 3 idee per valore e fatica. Proposta di partenza: API e file completi con DOI (5);
+   pagella e rapporti per fornitore (9, 11); il mio comune (1).
