@@ -227,6 +227,7 @@ Fatica: P piccola, M media, G grande.*
 | 16 | Supporto a OIV e RPCT, confronto con ANAC | comuni, istituzioni | M | dopo lo studio di TrasparenzAI |
 | 17 | Offerta dell'indice alle istituzioni | istituzioni | P | quando l'indice è maturo |
 | 18 | Il comune come videogioco (strato di consultazione) | cittadini, scuole | G | dopo la 1, la 3 e la 6 |
+| 18b | Variante: il paese come città da gestire | cittadini, scuole | G | da esplorare per gradi, dopo la 18 |
 
 ## Il comune come videogioco
 
@@ -287,3 +288,40 @@ L'Italia è la mappa di un mondo da esplorare. Ogni comune è un paese, e ogni d
 - vista mappa del paese: per ciò che ha un posto preciso (defibrillatori, Wi-Fi, fermate).
 
 **Dipende da**: idea 1 (API), 3 (il mio comune), 6 (mappa). Come idea 18 nell'elenco: fatica G.
+
+### Variante da esplorare: il paese come città da gestire
+
+*Aggiunta il 2026-12-20.* Ispirazione: il genere dei giochi di costruzione di città (quello di SimCity).
+Prendiamo le meccaniche del genere, non il gioco: nome, grafica e aspetto restano nostri e originali.
+
+La differenza di fondo: in un city-builder il giocatore costruisce. Qui **la città la costruiscono i dati
+del comune**, e il giocatore la esplora, la capisce e spinge perché cresca.
+
+| Meccanica del genere | Da noi |
+|---|---|
+| La città cresce con gli abitanti | Le case vengono dalla popolazione ISTAT vera; i servizi accesi vengono dai dati pubblicati |
+| Quartieri e zone | Tre quartieri: trasparenza (categoria A), servizi (B), dati nazionali (C) |
+| Consiglieri che segnalano i problemi | "Il consigliere ai trasporti: mancano gli orari dei bus". Ogni segnalazione porta a un rimedio vero (chi deve agire, cosa chiedere) |
+| Viste dei dati sulla città (traffico, inquinamento) | Viste sull'indice: freschezza, leggibilità dai programmi, porte chiuse ai robot, link rotti |
+| Il bilancio della città | Il bilancio vero, se pubblicato in CSV; se c'è solo un PDF, "il tesoro è chiuso in una pergamena" |
+| Il piano di crescita | Le azioni che lo scorer calcola già: "pubblica X e il paese sale di N punti" |
+| La vita in città | Autobus che si muovono (dove c'è il tempo reale), il camion nel giorno di raccolta, gli eventi di oggi |
+| La città accanto | I comuni vicini sulla mappa della regione, con lo stesso metodo |
+| Modalità libera | "Cosa succederebbe se": il giocatore accende i servizi mancanti e vede il punteggio che il comune avrebbe. Utile anche a scuola, per l'educazione civica |
+
+**Quanto è fattibile**:
+
+- La pianta del paese non è quella vera: è generata in modo stabile dal codice ISTAT (sempre uguale per lo
+  stesso comune). La mappa vera resta per ciò che ha un posto preciso.
+- 2D isometrico nel browser (Phaser o PixiJS), grafica libera CC0 o nostra, nessun server.
+- Fatica grande; il rischio principale è che diventi pesante o che l'aspetto suggerisca più di quanto dicono
+  i dati. Regola: ogni cosa visibile deriva da un dato, con la legenda sempre a portata.
+
+**Come esplorarla, per gradi**:
+
+1. Un disegno su carta di un paese (per esempio Cerignola) con i suoi 30 edifici e i loro stati.
+2. La tabella "dato → aspetto", completa, per tutti gli stati.
+3. Un prototipo cliccabile per un solo comune, con grafica provvisoria.
+4. Una prova con cinque persone (un insegnante, un ragazzo, un anziano, un dipendente comunale, uno
+   sviluppatore).
+5. Decidere se proseguire, e in che misura.

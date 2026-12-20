@@ -226,6 +226,7 @@ Effort: S small, M medium, L large.*
 | 16 | Support for OIV and RPCT, comparison with ANAC | municipalities, institutions | M | after studying TrasparenzAI |
 | 17 | Offer the index to institutions | institutions | S | when the index is mature |
 | 18 | The municipality as a video game (browsing layer) | citizens, schools | L | after 1, 3 and 6 |
+| 18b | Variant: the town as a city to run | citizens, schools | L | to explore step by step, after 18 |
 
 ## The municipality as a video game
 
@@ -287,3 +288,39 @@ index already computes:
 - town map view: for what has a precise place (defibrillators, Wi-Fi, stops).
 
 **Depends on**: ideas 1 (API), 3 (my municipality), 6 (map). As idea 18 in the list: effort L.
+
+### Variant to explore: the town as a city to run
+
+*Added on 2026-12-20.* Inspiration: the city-building game genre (the one of SimCity). We take the
+genre's mechanics, not the game: name, art and look stay our own and original.
+
+The basic difference: in a city-builder the player builds. Here **the municipality's data build the city**,
+and the player explores it, understands it and pushes for it to grow.
+
+| Mechanic of the genre | With us |
+|---|---|
+| The city grows with its inhabitants | Houses come from the real ISTAT population; lit services come from the published data |
+| Districts and zones | Three districts: transparency (category A), services (B), national data (C) |
+| Advisors who point out problems | "The transport advisor: bus timetables are missing". Each warning leads to a real remedy (who must act, what to ask) |
+| Data views over the city (traffic, pollution) | Views over the index: freshness, readability by programs, doors closed to robots, broken links |
+| The city's budget | The real budget, if published as CSV; if there is only a PDF, "the treasure is locked in a parchment" |
+| The growth plan | The actions the scorer already computes: "publish X and the town rises by N points" |
+| Life in the city | Moving buses (where real time exists), the truck on collection day, today's events |
+| The neighbouring city | Nearby municipalities on the region's map, by the same method |
+| Free mode | "What if": the player switches on the missing services and sees the score the municipality would have. Useful at school too, for civic education |
+
+**How feasible**:
+
+- The town plan is not the real one: it is generated in a stable way from the ISTAT code (always the same
+  for the same municipality). The real map stays for what has a precise place.
+- Isometric 2D in the browser (Phaser or PixiJS), CC0 or our own art, no server.
+- Large effort; the main risk is that it becomes heavy, or that the look suggests more than the data say.
+  Rule: everything visible comes from a dataset, with the legend always at hand.
+
+**How to explore it, step by step**:
+
+1. A paper sketch of one town (Cerignola, for example) with its 30 buildings and their states.
+2. The complete "dataset → look" table, for every state.
+3. A clickable prototype for a single municipality, with placeholder art.
+4. A trial with five people (a teacher, a teenager, an elderly person, a municipal employee, a developer).
+5. Decide whether to go on, and how far.
