@@ -114,6 +114,10 @@ public sealed class PoliteFetcher
         {
             return new WebPage(false, url, null, null, Describe(ex), null, robots);
         }
+        catch (Exception ex) when (HttpText.IsUnreadable(ex))
+        {
+            return new WebPage(false, url, null, null, HttpText.Unreadable(ex), null, robots);
+        }
         finally
         {
             _ = ReleaseLaterAsync(gate, robots.Rules.DelayAtLeast(_options.DelayPerHost));
@@ -182,7 +186,7 @@ public sealed class PoliteFetcher
             var text = await HttpText.ReadAsync(response.Content, timeout.Token);
             return new RobotsInfo(RobotsTxt.Parse(text, CheckOptions.ProductToken), text, server);
         }
-        catch (Exception ex) when (ex is HttpRequestException or OperationCanceledException)
+        catch (Exception ex) when (ex is HttpRequestException or OperationCanceledException || HttpText.IsUnreadable(ex))
         {
             return allowAll;
         }

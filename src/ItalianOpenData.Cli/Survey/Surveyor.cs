@@ -356,7 +356,7 @@ public sealed class Surveyor
             using var json = await System.Text.Json.JsonDocument.ParseAsync(stream, cancellationToken: timeout.Token);
             return ParseDnsAnswer(json);
         }
-        catch (Exception ex) when (ex is HttpRequestException or OperationCanceledException or System.Text.Json.JsonException)
+        catch (Exception ex) when (ex is HttpRequestException or OperationCanceledException or System.Text.Json.JsonException || Web.HttpText.IsUnreadable(ex))
         {
             return null;
         }

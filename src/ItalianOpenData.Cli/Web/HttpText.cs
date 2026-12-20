@@ -8,6 +8,14 @@ namespace ItalianOpenData.Web;
 /// </summary>
 public static class HttpText
 {
+    /// <summary>
+    /// A response that could not be read to the end: a body cut off mid-way (IOException) or a compressed body that
+    /// does not decompress (zlib, brotli). A problem of that response, like a network error, never of the run.
+    /// </summary>
+    public static bool IsUnreadable(Exception ex) => ex is IOException or InvalidDataException;
+
+    public static string Unreadable(Exception ex) => $"the response could not be read (damaged or cut off): {ex.Message}";
+
     public static Encoding EncodingOf(string? charset)
     {
         charset = charset?.Trim().Trim('"', '\'');

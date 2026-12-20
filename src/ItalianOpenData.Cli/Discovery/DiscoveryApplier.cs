@@ -533,7 +533,7 @@ public static partial class DiscoveryApplier
             using var json = await JsonDocument.ParseAsync(stream, cancellationToken: timeout.Token);
             return ParsePopulation(json);
         }
-        catch (Exception ex) when (ex is HttpRequestException or OperationCanceledException or JsonException)
+        catch (Exception ex) when (ex is HttpRequestException or OperationCanceledException or JsonException || Web.HttpText.IsUnreadable(ex))
         {
             return null;
         }

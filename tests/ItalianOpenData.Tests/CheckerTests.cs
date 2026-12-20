@@ -51,6 +51,48 @@ public class CheckerTests
         Assert.Contains(server.Requests, r => r.Headers.UserAgent.ToString().StartsWith(CheckOptions.ProductToken, StringComparison.Ordinal));
     }
 
+    /// <summary>A body that breaks while being read, as a damaged gzip or brotli response does.</summary>
+    private sealed class BrokenContent(Exception error) : HttpContent
+    {
+        protected override Task SerializeToStreamAsync(Stream stream, System.Net.TransportContext? context) => throw error;
+
+        protected override Task<Stream> CreateContentReadStreamAsync() => Task.FromResult<Stream>(new BrokenStream(error));
+
+        protected override bool TryComputeLength(out long length)
+        {
+            length = 0;
+            return false;
+        }
+    }
+
+    private sealed class BrokenStream(Exception error) : MemoryStream
+    {
+        public override int Read(byte[] buffer, int offset, int count) => throw error;
+
+        public override ValueTask<int> ReadAsync(Memory<byte> buffer, CancellationToken cancellationToken = default) => throw error;
+    }
+
+    [Theory]
+    [InlineData("io")]
+    [InlineData("invalid-data")]
+    public async Task A_response_that_cannot_be_read_is_that_links_failure_not_the_runs(string kind)
+    {
+        Exception error = kind == "io"
+            ? new IOException("The underlying compression routine returned an unexpected error code.")
+            : new InvalidDataException("Decoder ran into invalid data.");
+        var server = new FakeServer(r => r.RequestUri!.AbsolutePath switch
+        {
+            "/robots.txt" => new HttpResponseMessage(HttpStatusCode.NotFound),
+            "/24.csv" => new HttpResponseMessage(HttpStatusCode.OK) { Content = new BrokenContent(error) },
+            _ => Text("a;b\n1;2\n"),
+        });
+
+        var result = await Run(server, editions: [("2024", "https://e.org/24.csv", "CSV"), ("2025", "https://e.org/25.csv", "CSV")]);
+
+        Assert.Equal("network_error", result.State.Urls["https://e.org/24.csv"].Outcome);
+        Assert.Equal("ok", result.State.Urls["https://e.org/25.csv"].Outcome);
+    }
+
     [Fact]
     public async Task Sends_conditional_requests_and_keeps_the_previous_fingerprint_on_304()
     {

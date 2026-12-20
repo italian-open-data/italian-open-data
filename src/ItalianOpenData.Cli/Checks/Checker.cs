@@ -215,15 +215,25 @@ public sealed class Checker
 
             first = false;
             previous.Urls.TryGetValue(url, out var prior);
-            var fetch = await FetchWithRetriesAsync(uri, prior, cancellationToken).ConfigureAwait(false);
+            FetchResult fetch;
             Inspection? inspection = null;
-            if (fetch.Outcome == Outcome.Ok && fetch.Content is not null)
+            try
             {
-                inspection = ContentInspector.Inspect(fetch.Content, declared[url], fetch.ContentType);
-                if (inspection.IsCorrupted)
+                fetch = await FetchWithRetriesAsync(uri, prior, cancellationToken).ConfigureAwait(false);
+                if (fetch.Outcome == Outcome.Ok && fetch.Content is not null)
                 {
-                    fetch = fetch with { Outcome = Outcome.Corrupted, Detail = inspection.Problem };
+                    inspection = ContentInspector.Inspect(fetch.Content, declared[url], fetch.ContentType);
+                    if (inspection.IsCorrupted)
+                    {
+                        fetch = fetch with { Outcome = Outcome.Corrupted, Detail = inspection.Problem };
+                    }
                 }
+            }
+            catch (Exception ex) when (ex is not OperationCanceledException || !cancellationToken.IsCancellationRequested)
+            {
+                // One link that fails in a way nobody foresaw is that link's failure: the run goes on.
+                fetch = new FetchResult(Outcome.NetworkError, null, null, null, null, null, null, $"error of the check itself: {ex.GetType().Name}: {ex.Message}");
+                inspection = null;
             }
 
             _log.WriteLine($"  {EnumText.ToSnake(fetch.Outcome),-17} {fetch.HttpStatus?.ToString() ?? "-",3} {inspection?.DetectedFormat ?? "",-9} {url}");
@@ -249,9 +259,9 @@ public sealed class Checker
             var text = await Web.HttpText.ReadAsync(response.Content, timeout.Token).ConfigureAwait(false);
             return RobotsTxt.Parse(text, CheckOptions.ProductToken);
         }
-        catch (Exception ex) when (ex is HttpRequestException or TaskCanceledException && !cancellationToken.IsCancellationRequested)
+        catch (Exception ex) when ((ex is HttpRequestException or TaskCanceledException || Web.HttpText.IsUnreadable(ex)) && !cancellationToken.IsCancellationRequested)
         {
-            // An unreachable robots.txt does not block the check: the URLs themselves will report the failure.
+            // An unreachable or unreadable robots.txt does not block the check: the URLs themselves will report the failure.
             return RobotsTxt.AllowAll;
         }
     }
@@ -351,6 +361,10 @@ public sealed class Checker
         {
             var detail = ex.InnerException?.Message ?? ex.Message;
             return new FetchResult(Outcome.NetworkError, (int?)ex.StatusCode, null, null, null, null, null, detail);
+        }
+        catch (Exception ex) when (Web.HttpText.IsUnreadable(ex))
+        {
+            return new FetchResult(Outcome.NetworkError, null, null, null, null, null, null, Web.HttpText.Unreadable(ex));
         }
     }
 

@@ -74,7 +74,25 @@ public sealed partial class Discoverer
                     return null;
                 }
 
-                var result = await DiscoverAsync(entry, cancellationToken);
+                MunicipalityDiscovery result;
+                try
+                {
+                    result = await DiscoverAsync(entry, cancellationToken);
+                }
+                catch (Exception ex) when (ex is not OperationCanceledException || !cancellationToken.IsCancellationRequested)
+                {
+                    // One municipality that fails in a way nobody foresaw is that municipality's failure: the run goes on.
+                    result = new MunicipalityDiscovery
+                    {
+                        IstatCode = entry.IstatCode,
+                        Name = entry.Name,
+                        Platform = entry.TransparencyPlatform ?? "?",
+                        TransparencyUrl = entry.TransparencyUrl,
+                        DiscoveredAt = _clock(),
+                        Problem = $"error of the discovery itself: {ex.GetType().Name}: {ex.Message}",
+                    };
+                }
+
                 lock (_logLock)
                 {
                     var found = result.Datasets.Count(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.Found));
