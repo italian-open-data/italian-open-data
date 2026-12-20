@@ -324,3 +324,26 @@ and the player explores it, understands it and pushes for it to grow.
 3. A clickable prototype for a single municipality, with placeholder art.
 4. A trial with five people (a teacher, a teenager, an elderly person, a municipal employee, a developer).
 5. Decide whether to go on, and how far.
+
+## Decision: the index stays independent
+
+*Decided on 2026-12-20.*
+
+- **This repository is the source**: it collects, checks, scores and publishes the index. It depends on
+  nothing that will be built on top of it.
+- **Everything else lives in separate repositories**: the virtual municipality, the map, the video game and
+  other applications. They read the index, or copy its data into a database of their own, but never change
+  it.
+- **The link is a public contract**:
+  - versioned formats (`schema_version`) and stable addresses;
+  - every breaking change is announced, with a new version;
+  - applications choose the version they read.
+- **How applications receive the data** (to decide in each):
+  - they read the published files at every update, with a run of their own on GitHub Actions;
+  - or the index notifies them at every update (a `repository_dispatch` event).
+- **Their database**: SQLite or DuckDB files built from the index's files, which stay static and need no
+  server; a database on a server only if an application really needs one.
+- **The licence** (CC BY 4.0) follows the data: applications cite the index and the original sources.
+
+Consequence for the list: idea 1 (API and complete files) is the contract between the index and everything
+else, which is why it comes first.

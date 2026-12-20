@@ -325,3 +325,25 @@ del comune**, e il giocatore la esplora, la capisce e spinge perché cresca.
 4. Una prova con cinque persone (un insegnante, un ragazzo, un anziano, un dipendente comunale, uno
    sviluppatore).
 5. Decidere se proseguire, e in che misura.
+
+## Decisione: l'indice resta indipendente
+
+*Decisa il 2026-12-20.*
+
+- **Questo repository è la sorgente**: raccoglie, controlla, dà i punteggi e pubblica l'indice. Non dipende
+  da niente di ciò che ci verrà costruito sopra.
+- **Tutto il resto vive in repository separati**: il comune virtuale, la mappa, il videogioco e le altre
+  applicazioni. Consultano l'indice, oppure ne copiano i dati in un loro database, ma non lo modificano mai.
+- **Il collegamento è un contratto pubblico**:
+  - formati con versione (`schema_version`) e indirizzi stabili;
+  - ogni cambiamento che rompe qualcosa viene annunciato, con una nuova versione;
+  - le applicazioni scelgono la versione che leggono.
+- **Come le applicazioni ricevono i dati** (da decidere in ciascuna):
+  - leggono i file pubblicati a ogni aggiornamento, con un loro giro su GitHub Actions;
+  - oppure l'indice le avvisa a ogni aggiornamento (un evento `repository_dispatch`).
+- **Il loro database**: file SQLite o DuckDB costruiti dai file dell'indice, che restano statici e senza
+  server; un database su server solo se un'applicazione ne avrà davvero bisogno.
+- **La licenza** (CC BY 4.0) segue i dati: le applicazioni citano l'indice e le fonti originali.
+
+Conseguenza per l'elenco: l'idea 1 (API e file completi) è il contratto tra l'indice e tutto il resto, per
+questo viene prima.
