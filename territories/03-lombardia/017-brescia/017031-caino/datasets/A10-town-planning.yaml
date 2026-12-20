@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Caino"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmscaino/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=130
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscaino/portale/trasparenza/getfile.aspx?ref=1347
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscaino/portale/trasparenza/getfile.aspx?ref=1068
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscaino/portale/trasparenza/getfile.aspx?ref=1069
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

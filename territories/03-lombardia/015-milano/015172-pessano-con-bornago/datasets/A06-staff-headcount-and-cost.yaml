@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pessano Con Bornago"
+landing_page: https://servizionline.comune.pessanoconbornago.mi.it/cmspessano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.comune.pessanoconbornago.mi.it/cmspessano/portale/trasparenza/getfile.aspx?ref=2684
+        declared_format: null
+      - url: https://servizionline.comune.pessanoconbornago.mi.it/cmspessano/portale/trasparenza/getfile.aspx?ref=2195
+        declared_format: null
+      - url: https://servizionline.comune.pessanoconbornago.mi.it/cmspessano/portale/trasparenza/getfile.aspx?ref=2194
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.comune.pessanoconbornago.mi.it/cmspessano/portale/trasparenza/getfile.aspx?ref=383
+        declared_format: null
+      - url: https://servizionline.comune.pessanoconbornago.mi.it/cmspessano/portale/trasparenza/getfile.aspx?ref=2183
+        declared_format: null
+      - url: https://servizionline.comune.pessanoconbornago.mi.it/cmspessano/portale/trasparenza/getfile.aspx?ref=2191
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.comune.pessanoconbornago.mi.it/cmspessano/portale/trasparenza/getfile.aspx?ref=1917
+        declared_format: null
+      - url: https://servizionline.comune.pessanoconbornago.mi.it/cmspessano/portale/trasparenza/getfile.aspx?ref=366
+        declared_format: null
+      - url: https://servizionline.comune.pessanoconbornago.mi.it/cmspessano/portale/trasparenza/getfile.aspx?ref=2202
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

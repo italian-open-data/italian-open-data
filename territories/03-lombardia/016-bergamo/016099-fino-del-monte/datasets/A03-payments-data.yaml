@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fino del Monte"
+landing_page: https://www.comune.finodelmonte.bg.it/Menu?IDDettaglio=206780
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.finodelmonte.bg.it/portals/1755/SiscomArchivio/8/Pagamenti2026-Comune%20di%20Fino%20del%20Monte.CSV
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.finodelmonte.bg.it/portals/1755/SiscomArchivio/8/1%20trimestre%202026.xls
+        declared_format: XLS
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.finodelmonte.bg.it/portals/1755/SiscomArchivio/8/Pagamenti4trimestre2025-Comune%20di%20Fino%20del%20Monte.CSV
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

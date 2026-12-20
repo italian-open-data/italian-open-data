@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fino del Monte"
+landing_page: https://www.comune.finodelmonte.bg.it/Menu?IDDettaglio=206724
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.finodelmonte.bg.it/portals/1755/SiscomArchivio/8/Delibera%20Di%20Consiglio%20n.39%20del%2021-01-2013.rtf
+        declared_format: null
+      - url: https://www.comune.finodelmonte.bg.it/portals/1755/SiscomArchivio/8/Dichiarazione%20di%20sintesi%20fino%20definitiva.doc
+        declared_format: DOC
+      - url: https://www.comune.finodelmonte.bg.it/portals/1755/SiscomArchivio/8/Parere%20motivato%20fino%20definitivo.doc
+        declared_format: DOC
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

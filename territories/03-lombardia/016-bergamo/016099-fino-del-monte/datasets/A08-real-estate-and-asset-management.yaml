@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fino del Monte"
+landing_page: https://www.comune.finodelmonte.bg.it/Menu?IDDettaglio=206770
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.finodelmonte.bg.it/portals/1755/SiscomArchivio/8/Patrimonio_Immobiliare_anno_2025.xlsx
+        declared_format: XLSX
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.finodelmonte.bg.it/portals/1755/SiscomArchivio/8/Patrimonio_Immobiliare_anno_2024.xlsx
+        declared_format: XLSX
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.finodelmonte.bg.it/portals/1755/SiscomArchivio/8/Patrimonio_Immobiliare_anno_2023.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Patrimonio immobiliare'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

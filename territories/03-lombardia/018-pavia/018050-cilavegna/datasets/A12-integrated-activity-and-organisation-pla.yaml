@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A12 · Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+# Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
+# Field reference: CONTRIBUTING.md
+expected: A12
+status: published
+holder: "Comune di Cilavegna"
+landing_page: https://www.comune.cilavegna.pv.it/Menu?IDDettaglio=306932
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cilavegna.pv.it/portals/2214/SiscomArchivio/8/003%20Sez%202_3%20-%20All%201%20-%20PTPC_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.cilavegna.pv.it/portals/2214/SiscomArchivio/8/003%20Sez%202_3%20-%20All%201%20-%20PTPC.pdf
+        declared_format: PDF
+      - url: https://www.comune.cilavegna.pv.it/portals/2214/SiscomArchivio/8/SEZIONE%202%20-%20PERFORMANCE%20-%20completo.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cilavegna.pv.it/portals/2214/SiscomArchivio/8/Sez%202_3%20-%20All%201%20-%20PTPC_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

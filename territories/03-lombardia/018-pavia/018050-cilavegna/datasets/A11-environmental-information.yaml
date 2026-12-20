@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A11 · Environmental information (Informazioni ambientali)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
+# Field reference: CONTRIBUTING.md
+expected: A11
+status: published
+holder: "Comune di Cilavegna"
+landing_page: https://www.comune.cilavegna.pv.it/Menu?IDDettaglio=306928
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.cilavegna.pv.it/portals/2214/SiscomArchivio/8/PEF%202020%20-%20Delibera%20di%20Consiglio%20Comunale%20n%2037%20del%2029122020.pdf
+        declared_format: PDF
+      - url: https://www.comune.cilavegna.pv.it/portals/2214/SiscomArchivio/8/PEF%202021%20-%20Delibera%20di%20Consiglio%20Comunale%20n%2023%20del%2030062021.pdf
+        declared_format: PDF
+      - url: https://www.comune.cilavegna.pv.it/portals/2214/SiscomArchivio/8/PEF%202022%20-%20Delibera%20di%20Consiglio%20Comunale%20n%2017%20del%2031052022.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

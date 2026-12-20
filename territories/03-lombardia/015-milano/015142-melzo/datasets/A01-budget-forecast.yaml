@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Melzo"
+landing_page: https://servizi.comune.melzo.mi.it/cmsmelzo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=335
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://servizi.comune.melzo.mi.it/cmsmelzo/portale/trasparenza/getfile.aspx?ref=3297
+        declared_format: null
+      - url: https://servizi.comune.melzo.mi.it/cmsmelzo/portale/trasparenza/getfile.aspx?ref=3298
+        declared_format: null
+      - url: https://servizi.comune.melzo.mi.it/cmsmelzo/portale/trasparenza/getfile.aspx?ref=3299
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizi.comune.melzo.mi.it/cmsmelzo/portale/trasparenza/getfile.aspx?ref=3480
+        declared_format: PDF
+      - url: https://servizi.comune.melzo.mi.it/cmsmelzo/portale/trasparenza/getfile.aspx?ref=3481
+        declared_format: PDF
+      - url: https://servizi.comune.melzo.mi.it/cmsmelzo/portale/trasparenza/getfile.aspx?ref=3482
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://servizi.comune.melzo.mi.it/cmsmelzo/portale/trasparenza/getfile.aspx?ref=3451
+        declared_format: PDF
+      - url: https://servizi.comune.melzo.mi.it/cmsmelzo/portale/trasparenza/getfile.aspx?ref=3452
+        declared_format: PDF
+      - url: https://servizi.comune.melzo.mi.it/cmsmelzo/portale/trasparenza/getfile.aspx?ref=3453
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

@@ -6,9 +6,9 @@ ISTAT 016124 · Province of Bergamo · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 40 % | 0 / 0 |
+| 65.1 | 91.7 % | 40 % | 48 / 48 |
 
-Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 01:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 04:48 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,58 +16,82 @@ Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 01:14 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A05 · Grants, subsidies and economic benefits** — score 65, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
-**A02 · Annual financial statement** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A01 · Budget forecast** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
-**A03 · Payments data** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A02 · Annual financial statement** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
-**A05 · Grants, subsidies and economic benefits** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A09 · Public works programme** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
-**A09 · Public works programme** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A03 · Payments data** — score 75.7, high priority
+- Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
-**A04 · Payment timeliness indicator** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A08 · Real estate and asset management** — score 40, medium priority
+- Also publish it in a machine-readable format (CSV or GEOJSON).
+- Publish the 2025 edition (due since 2026-03).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
-**A06 · Staff headcount and cost** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A04 · Payment timeliness indicator** — score 55.3, medium priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
-**A08 · Real estate and asset management** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A10 · Town planning** — score 61.5, medium priority
+- Also publish it in a machine-readable format (SHP or GEOJSON).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
-**A10 · Town planning** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A11 · Environmental information** — score 61.5, medium priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
-**A11 · Environmental information** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**A07 · Staff absence rates** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A06 · Staff headcount and cost** — score 75, medium priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
 - Make the site reachable by automated clients: the server refuses or drops their connections.
+
+**A07 · Staff absence rates** — score 75, low priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | unreadable | – | 2026 | – | – | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | unreadable | – | 2026-Q3 | – | – | 0 |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | unreadable | – | 2026-Q3 | – | – | 0 |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | unreadable | – | 2026-Q3 | – | – | 0 |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | unreadable | – | 2026 | – | – | 0 |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | unreadable | – | – | – | – | 0 |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | unreadable | – | – | – | – | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2026 | 2026 | PDF-TEXT | 5 / 5 | 75 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | PDF-TEXT | 6 / 6 | 75 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2026-Q2 | 2026-Q3 | CSV | 3 / 3 | 75.7 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2026-Q2 | 2026-Q3 | DOCX | 4 / 4 | 55.3 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2027 | 2025 | HTML | 1 / 1 | 65 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2025 | 2025 | PDF-TEXT | 9 / 9 | 75 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2026-Q3 | 2026-Q3 | PDF-TEXT | 3 / 3 | 75 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2017 | 2025 | PDF-TEXT | 2 / 2 | 40 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2026 | 2026 | PDF-TEXT | 9 / 9 | 75 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | unreadable | – | 2026 | – | – | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |

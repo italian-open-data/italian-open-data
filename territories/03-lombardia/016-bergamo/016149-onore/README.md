@@ -6,9 +6,9 @@ ISTAT 016149 · Province of Bergamo · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 5.2 | 9.1 % | 36.7 % | 1 / 52 |
 
-Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 01:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 04:48 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,116 @@ Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 01:14 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 43.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2025 edition (due since 2026-03).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Publish "Environmental information" as CSV.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/parere%20contabile.pdf.p7m> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/parere%20tecnica.pdf.p7m> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/delibera%20originale%202020.p7m> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/bilancio%20di%20previsione%202021-2023.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/delibera%20originale.pdf.pdf.p7m> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/parere%20contabile.pdf_001.p7m> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/delibera%20originale.pdf.p7m> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/parere%20contabile.pdf_002.p7m> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/parere%20delibera%20finanzario.pdf_001.p7m> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/01%20conto%20del%20bilancio%20entrate%202019.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/02%20conto%20del%20bilancio%20entrate%20-%20riepilogo%20titoli%20-2019.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/03%20conto%20del%20bilancio%20spese%202019.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/delibera%20originale%202020_001.p7m> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/parere%20contabile%202020.p7m> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/parere%20delibera%20aa.gg.%202020.p7m> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/delibera%20originale%202021.p7m> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/parere%20contabile%202021.p7m> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/parere%20delibera%20aa.gg.%202021.p7m> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/3%20trimestre_002.xls> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/4%20trimestre%202025.xls> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/1%20trim.xls> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/1%20trim_001.xls> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/2%20trim_001.xls> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/3%20trim.xls> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Conto%20annuale%202021.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Anno%202021_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Conto%20annuale%202022.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Anno%202022_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Conto%20annuale%202023.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Anno%202023.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/TrasparenzaPresenzeAssenze2024.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/TrasparenzaPresenzeAssenze2025.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/TrasparenzaPresenzeAssenze2026.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/dup%202021-2023_001.PDF> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/dup%202021-2023.PDF> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/dup%202022-2024_001.PDF> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/dup%202022-2024.PDF> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/dup%202023-2025_001.PDF> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/dup%202023-2025.PDF> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Delibera%20di%20giunta%20comunale%20n.%2046%20del%2010-06-2020.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Dichiarazione%20veicoli-trasporti%20eccezionali.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Relazione%20NTA%20Onore.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Testo%20Delibera_004.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Allegato%205%20-%20Piao-2024_2026_001.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Testo%20Delibera%20GC-2024-00040.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Testo%20Delibera_003.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Allegato%202%20-%20PIAO_Onore_2025_2027_002.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Testo%20Delibera_002.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Testo%20Delibera_005.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Testo%20Delibera_006.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Allegato%202%20-%20PIAO_Onore_2026_2028_001.PDF> | blocked_by_robots | 2026-12-20 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2023 | 2025 | HTML | 1 / 1 | 43.3 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 6 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +147,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A08, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

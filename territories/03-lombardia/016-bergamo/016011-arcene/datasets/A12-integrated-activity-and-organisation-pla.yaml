@@ -3,14 +3,14 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: missing
+holder: "Comune di Arcene"
+landing_page: https://arcene.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=6908&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=6909
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "The section exists in 'Amministrazione trasparente' (platform maggioli-jcitygov) but lists no publication. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

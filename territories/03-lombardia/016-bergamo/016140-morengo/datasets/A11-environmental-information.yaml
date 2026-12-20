@@ -3,14 +3,14 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: missing
+holder: "Comune di Morengo"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsmorengo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=142
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "The section exists in 'Amministrazione trasparente' (platform apkappa-hypersic) but lists no publication. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Songavazzo"
+landing_page: https://www.comune.songavazzo.bg.it/Menu?IDDettaglio=206921
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.songavazzo.bg.it/portals/1757/SiscomArchivio/8/COSTO%20PERSONALE%202025.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.songavazzo.bg.it/portals/1757/SiscomArchivio/8/DELIBERA%2021%20PIANO%20INTEGRATO%20DI%20ATTIVITA%20E%20ORGANIZZAIZONE%20TRIENNIO%202025-2027_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.songavazzo.bg.it/portals/1757/SiscomArchivio/8/PIANO%202025-2027%20DEI%20FABBISOGNI%20DI%20PERSONALE.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.songavazzo.bg.it/portals/1757/SiscomArchivio/8/modello_2024_C_7175_1_RALN.pdf
+        declared_format: PDF
+      - url: https://www.comune.songavazzo.bg.it/portals/1757/SiscomArchivio/8/PERSONALE%202024%20-%20TRASPARENZA.pdf
+        declared_format: PDF
+      - url: https://www.comune.songavazzo.bg.it/portals/1757/SiscomArchivio/8/PIAO_004.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.songavazzo.bg.it/portals/1757/SiscomArchivio/8/conto%20annuale%202023.pdf
+        declared_format: PDF
+      - url: https://www.comune.songavazzo.bg.it/portals/1757/SiscomArchivio/8/Spese_personale_dettaglio_2023-2024-2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.songavazzo.bg.it/portals/1757/SiscomArchivio/8/GC-2023-00022.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 8 more publications whose title gives no period, e.g. 'PIAO · Piano Integrato Attività e Organizzazione - PIAO'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

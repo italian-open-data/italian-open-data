@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Paderno Franciacorta"
+landing_page: https://www.comune.padernofranciacorta.bs.it/Menu?IDDettaglio=334628
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2026-015%20ALLEGATO%20A%20PIAO%202026-2028_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2026-015%20ALLEGATO%20B%20PTPCT%202024-2026_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2026-015%20ALLEGATO%20C%20LAVORO%20AGILE_002.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2025-030%20PIAO%20A4%20PARERE%20REVISORE_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2025-030%20PIAO%20A3%20LAVORO%20AGILE_002.PDF
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2025-030%20PIAO%20A2%20PAP_002.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2024-40%2000%20PIAO%202024-2026_002.PDF
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2024-40%20PIAO%202024-2026%2001%20PTPCT_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2024-40%20PIAO%202024-2026%2002%20A%20ORGANIGRAMMA_002.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

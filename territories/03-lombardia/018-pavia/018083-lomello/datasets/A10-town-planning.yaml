@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Lomello"
+landing_page: https://www.comune.lomello.pv.it/Menu?IDDettaglio=225853
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.lomello.pv.it/portals/1855/SiscomArchivio/8/avviso%20variante%20PGT.pdf
+        declared_format: PDF
+      - url: https://www.comune.lomello.pv.it/portals/1855/SiscomArchivio/8/Modulo%20Variante%20PGT%202023.pdf
+        declared_format: PDF
+      - url: https://www.comune.lomello.pv.it/portals/1855/SiscomArchivio/8/2023-000483-1.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

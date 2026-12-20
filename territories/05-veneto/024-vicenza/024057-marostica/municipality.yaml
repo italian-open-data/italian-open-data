@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "024057"
+name: "Marostica"
+province:
+  istat_code: "024"
+  name: "Vicenza"
+  code: "VI"
+region:
+  istat_code: "05"
+  name: "Veneto"
+size_class: medium
+population: { value: 14121, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.marostica.vi.it/it
+transparency_section: https://servizionline.comune.marostica.vi.it/zf/index.php/trasparenza/index/index
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Riva di Solto"
+landing_page: https://www.comune.rivadisolto.bg.it/Menu?IDDettaglio=286467
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.rivadisolto.bg.it/portals/2134/SiscomArchivio/8/ESAME%20DELLIMPATTO%20PAESISTICO%20DEI%20PROGETTI.pdf
+        declared_format: PDF
+      - url: https://www.comune.rivadisolto.bg.it/portals/2134/SiscomArchivio/8/AMBITO%20DI%20TRASFORMAZIONE%20RESIDENZIALE%20IN%20VARIANTE%20AL%20PGT%20-%20RELAZIONE%20TECNICA.pdf
+        declared_format: PDF
+      - url: https://www.comune.rivadisolto.bg.it/portals/2134/SiscomArchivio/8/SCHEMA%20DI%20CONVENZIONE%20URBANISTICA%20PIANO%20ATTUATIVO%20DI%20INIZIATIVA%20PRIVATA%20IN%20VARIANTE%20AL%20PGT%20denominato%20ATR1.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Adapter note: only the 12 most recent of 14 subsections read. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

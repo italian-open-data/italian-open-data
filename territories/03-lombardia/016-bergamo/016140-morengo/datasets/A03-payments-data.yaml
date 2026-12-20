@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Morengo"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsmorengo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=130
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmorengo/portale/trasparenza/getfile.aspx?ref=929
+        declared_format: null
+  - period: "2026-Q2"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmorengo/portale/trasparenza/getfile.aspx?ref=928
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmorengo/portale/trasparenza/getfile.aspx?ref=927
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

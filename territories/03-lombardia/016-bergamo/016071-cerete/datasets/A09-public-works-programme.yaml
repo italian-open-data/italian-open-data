@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cerete"
+landing_page: https://www.comune.cerete.bg.it/Menu?IDDettaglio=206696
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.cerete.bg.it/portals/1754/SiscomArchivio/8/Approvazione%20programma%20triennale%202018-2020%20ed%20elenco%20annuale%202018%20delle%20opere%20pubbliche..pdf
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.cerete.bg.it/portals/1754/SiscomArchivio/8/Approvazione%20programma%20triennale%202017-2019%20ed%20elenco%20annuale%202017%20delle%20opere%20pubbliche..pdf
+        declared_format: PDF
+  - period: "2016"
+    distributions:
+      - url: https://www.comune.cerete.bg.it/portals/1754/SiscomArchivio/8/Approvazione%20Programma%20triennale%202016-2018%20ed%20elenco%20annuale%202016%20delle%20opere%20pubbliche.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 8 more publications whose title gives no period, e.g. 'Delibera Di Consiglio n. 4 del 28/02/2018'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

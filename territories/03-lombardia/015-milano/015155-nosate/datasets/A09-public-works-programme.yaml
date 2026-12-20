@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Nosate"
+landing_page: https://www.comune.nosate.mi.it/Menu?IDDettaglio=269156
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.nosate.mi.it/portals/2077/SiscomArchivio/8/pianotriennaleoopp2018_2020Settembre2017.pdf
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.nosate.mi.it/portals/2077/SiscomArchivio/8/pianotriennaleoopp2017_2019Marzo2017.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

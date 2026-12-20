@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "020030"
+name: "Mantova"
+province:
+  istat_code: "020"
+  name: "Mantova"
+  code: "MN"
+region:
+  istat_code: "03"
+  name: "Lombardia"
+size_class: medium
+population: { value: 50215, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.mantova.it/it
+transparency_section: https://pubblicazioni.comune.mantova.it/web/trasparenza/trasparenza
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

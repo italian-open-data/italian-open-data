@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Pietra De' Giorgi"
+landing_page: https://www.comune.pietradegiorgi.pv.it/Menu?IDDettaglio=330085
+license: null
+documented: false
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.pietradegiorgi.pv.it/portals/2256/SiscomArchivio/8/INDICATORE_TEMPESTIVITA_DEI_PAGAMENTI_3_TRIMESTRE_2026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.pietradegiorgi.pv.it/portals/2256/SiscomArchivio/8/_INDICATORE_TEMPESTIVITA_DEI_PAGAMENTI_2_TRIMESTRE_2026.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.pietradegiorgi.pv.it/portals/2256/SiscomArchivio/8/_INDICATORE_TEMPESTIVITA_DEI_PAGAMENTI_1_TRIMESTRE_2026.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

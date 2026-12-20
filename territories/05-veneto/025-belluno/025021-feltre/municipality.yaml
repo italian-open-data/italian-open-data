@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "025021"
+name: "Feltre"
+province:
+  istat_code: "025"
+  name: "Belluno"
+  code: "BL"
+region:
+  istat_code: "05"
+  name: "Veneto"
+size_class: medium
+population: { value: 20600, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://comune.feltre.bl.it/
+transparency_section: https://servizi.comune.feltre.bl.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1232596&w3cbt=S
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

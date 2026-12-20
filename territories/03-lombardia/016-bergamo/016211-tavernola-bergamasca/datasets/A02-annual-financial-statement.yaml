@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Tavernola Bergamasca"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmstavernola/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=110
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstavernola/portale/trasparenza/getfile.aspx?ref=1578
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstavernola/portale/trasparenza/getfile.aspx?ref=1579
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstavernola/portale/trasparenza/getfile.aspx?ref=1580
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstavernola/portale/trasparenza/getfile.aspx?ref=1573
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstavernola/portale/trasparenza/getfile.aspx?ref=1574
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstavernola/portale/trasparenza/getfile.aspx?ref=1575
+        declared_format: null
+  - period: "2022"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstavernola/portale/trasparenza/getfile.aspx?ref=747
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstavernola/portale/trasparenza/getfile.aspx?ref=748
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmstavernola/portale/trasparenza/getfile.aspx?ref=749
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

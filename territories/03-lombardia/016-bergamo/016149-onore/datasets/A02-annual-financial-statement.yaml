@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Onore"
+landing_page: https://www.comune.onore.bg.it/Menu?IDDettaglio=206857
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/delibera%20originale%202021.p7m
+        declared_format: null
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/parere%20contabile%202021.p7m
+        declared_format: null
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/parere%20delibera%20aa.gg.%202021.p7m
+        declared_format: null
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/delibera%20originale%202020_001.p7m
+        declared_format: null
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/parere%20contabile%202020.p7m
+        declared_format: null
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/parere%20delibera%20aa.gg.%202020.p7m
+        declared_format: null
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/01%20conto%20del%20bilancio%20entrate%202019.pdf
+        declared_format: PDF
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/02%20conto%20del%20bilancio%20entrate%20-%20riepilogo%20titoli%20-2019.pdf
+        declared_format: PDF
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/03%20conto%20del%20bilancio%20spese%202019.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 30 more publications whose title gives no period, e.g. 'stampa indicatori · Bilancio Consuntivo'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

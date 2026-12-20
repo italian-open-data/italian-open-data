@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A04 · Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+# Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
+# Field reference: CONTRIBUTING.md
+expected: A04
+status: published
+holder: "Comune di Albonese"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsalbonese/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=130
+license: null
+documented: false
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsalbonese/portale/trasparenza/getfile.aspx?ref=354
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsalbonese/portale/trasparenza/getfile.aspx?ref=353
+        declared_format: null
+  - period: "2025-Q3"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsalbonese/portale/trasparenza/getfile.aspx?ref=352
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 1 more publications whose title gives no period, e.g. 'Indicatore di tempestività dei pagamenti · Fascicolo documentale'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

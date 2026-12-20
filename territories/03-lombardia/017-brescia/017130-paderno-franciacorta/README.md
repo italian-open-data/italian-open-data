@@ -6,9 +6,9 @@ ISTAT 017130 · Province of Brescia · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 36.7 % | 0 / 71 |
 
-Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 01:14 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 04:48 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,133 @@ Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 01:14 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Publish "Environmental information" as CSV.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/_PRCC-2024-00049-A2.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/_PRCC-2024-00049-A1.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/_CC-2024-00043.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DCC-2025-039%20APPROVAZIONE%20BILANCIO%202026-2028%20PARERE%20REVISORE.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DCC-2025-039%20BILANCIO%20PREVISIONE%202026-2028.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DCC-2025-039%20APPROVAZIONE%20BILANCIO%202026-2028.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2026%202757%20Parere_Revisore_Var_Bilancio_GC_Urgente_Sgd.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/All%20B_%20SPESA.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/All.%20A_%20ENTRATA.PDF> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DCC-2024-10%20APPROVAZIONE%20DEL%20RENDICONTO%20DELLA%20GESTIONE%20-%20ESERCIZIO%202023%20REVISORE.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DCC-2024-10%20APPROVAZIONE%20DEL%20RENDICONTO%20DELLA%20GESTIONE%20-%20ESERCIZIO%202023.PDF> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DCC-2024-10%20APPROVAZIONE%20DEL%20RENDICONTO%20DELLA%20GESTIONE%20-%20RENDICONTO%202023.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2025-035%20DELIBERA%20SCHEMA%20RENDICONTO%202024%20-%20OBIETTIVI%20SOCIALE.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2025-035%20DELIBERA%20SCHEMA%20RENDICONTO%202024%20-%20OBIETTIVI%20ASILO%20NIDO.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2025-035%20DELIBERA%20SCHEMA%20RENDICONTO%202024%20-%20OBIETTIVI%20ASSISTENZA%20AUTONOMIA.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/CC-2026-003%20APPROVAZIONE%20RENDICONTO.PDF> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/CC-2026-003%20PARERE%20REVISORE.pdf> | blocked_by_robots | 2026-12-20 |
+| A02 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/CC-2026-003%20RENDICONTO%202025.pdf> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/Pagamenti_Aprile_2026.csv> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/Pagamenti_Maggio_2026.csv> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/Pagamenti_Giugno_2026.csv> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/Pagamenti_Luglio_2026.csv> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/Pagamenti_Agosto_2026.csv> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/Pagamenti_Settembre_2026.csv> | blocked_by_robots | 2026-12-20 |
+| A03 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/Pagamenti_Ottobre_2026.csv> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/Indicatore%201%20TRIMESTRE%202026pdf.p7m> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/Indicatore%202%20TRIMESTRE%202026.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/Indicatore%203%20TRIMESTRE%202026.pdf> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/Indicatore%203%20TRIMESTRE%202026_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/TAB%2012%2013%2014.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2022_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DIPENDENTI%20costo%202023.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2023.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2024%20DIPENDENTI%20oscurato.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/modello_2024_C_5125_1_RALN_inviato.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2024_1_report_assenteismo.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2024_2_report_assenteismo.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2024_4_report_assenteismo.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2025_1_report_assenteismo.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2025_2_report_assenteismo.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2025_3_report_assenteismo.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2026_1_Report_Assenteismo_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2026_2_Report_Assenteismo.pdf> | blocked_by_robots | 2026-12-20 |
+| A07 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2026_3_Report_Assenteismo.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/patrimonio%20immobiliare%202017.pdf> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/_GC-2023-00100_001.PDF> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/_PRGC-2023-00114-A1_001.PDF> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/GC-2023-00100.PDF_001.P7M> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2025-110%20PIANO%20DELLE%20ALIENAZIONI%20E%20DELLE%20VALORIZZAZIONI%20IMMOBILIARI%202026-2028.PDF> | blocked_by_robots | 2026-12-20 |
+| A08 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2025-110%20MODIFICA%20DEL%20PIANO%20DELLE%20ALIENAZIONI%20E%20DELLE%20VALORIZZAZIONI%20IMMOBILIARI%202026-2028.PDF> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2021-084-PROGRAMMA%20TRIENNALE%20OPERE%20PUBBLICHE%202022-2024%20E%20BIENNALE%20SERVIZI%202022-2023%20OPERE%20PUBBLICHE.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2021-084-PROGRAMMA%20TRIENNALE%20OPERE%20PUBBLICHE%202022-2024%20E%20BIENNALE%20SERVIZI%202022-2023%20FORNITURE%20SERVIZI.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2021-084-PROGRAMMA%20TRIENNALE%20OPERE%20PUBBLICHE%202022-2024%20E%20BIENNALE%20SERVIZI%202022-2023.PDF> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2022-095%20PROGRAMMA%20TRIENNALE%20OPERE%20PUBBLICHE%202023-2025%20OPERE%20PUBBLICHE.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2022-095%20PROGRAMMA%20TRIENNALE%20OPERE%20PUBBLICHE%202023-2025.PDF> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2022-007-PRIMA%20MODIFICA%20TRIENNALE%20OPERE%20PUBBLICHE%202022-2024%20OPERE%20PUBBLICHE.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2023-94%20PROGRAMMA%20TRIENNALE%20LAVORI%20PUBBLICI%202024-2026.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2023-94%20ADOZIONE%20PROGRAMMA%20TRIENNALE%20LAVORI%20PUBBLICI%20E%20PROGRAMMA%20TRIENNALE%20ACQUISTI%20DI%20FORNITURE%20E%20SERVIZI%202024-2026.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2023-94%20PROGRAMMA%20TRIENNALE%20ACQUISTI%20DI%20FORNITURE%20E%20SERVIZI%202024-2026.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/173PDF-A01_02_r00_Relazione.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/173PDF-A02_02_r00_NTA.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/173PDF-T03_02_r00_Progetto.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2024-40%2000%20PIAO%202024-2026_002.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2024-40%20PIAO%202024-2026%2001%20PTPCT_002.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2024-40%20PIAO%202024-2026%2002%20A%20ORGANIGRAMMA_002.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2025-030%20PIAO%20A4%20PARERE%20REVISORE_002.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2025-030%20PIAO%20A3%20LAVORO%20AGILE_002.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2025-030%20PIAO%20A2%20PAP_002.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2026-015%20ALLEGATO%20A%20PIAO%202026-2028_002.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2026-015%20ALLEGATO%20B%20PTPCT%202024-2026_002.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2026-015%20ALLEGATO%20C%20LAVORO%20AGILE_002.pdf> | blocked_by_robots | 2026-12-20 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 7 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 4 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 6 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 9 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 6 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +164,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A05, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

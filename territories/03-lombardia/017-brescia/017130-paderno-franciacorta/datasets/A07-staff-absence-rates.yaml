@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Paderno Franciacorta"
+landing_page: https://www.comune.padernofranciacorta.bs.it/Menu?IDDettaglio=334644
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2026_1_Report_Assenteismo_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2026_2_Report_Assenteismo.pdf
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2026_3_Report_Assenteismo.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2025_1_report_assenteismo.pdf
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2025_2_report_assenteismo.pdf
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2025_3_report_assenteismo.pdf
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2024_1_report_assenteismo.pdf
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2024_2_report_assenteismo.pdf
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2024_4_report_assenteismo.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

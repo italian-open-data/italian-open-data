@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "024129"
+name: "Castegnero Nanto"
+province:
+  istat_code: "024"
+  name: "Vicenza"
+  code: "VI"
+region:
+  istat_code: "05"
+  name: "Veneto"
+size_class: small           # population unknown: check it
+population: null
+website: https://www.comune.castegneronanto.vi.it/home
+transparency_section: null
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

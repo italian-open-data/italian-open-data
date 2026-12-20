@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "021094"
+name: "Sluderno"
+province:
+  istat_code: "021"
+  name: "Bolzano/Bozen"
+  code: "BZ"
+region:
+  istat_code: "04"
+  name: "Trentino-Alto Adige/Südtirol"
+size_class: small
+population: { value: 1894, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.sluderno.bz.it/it
+transparency_section: https://www.comune.sluderno.bz.it/it/amministrazione_trasparente
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

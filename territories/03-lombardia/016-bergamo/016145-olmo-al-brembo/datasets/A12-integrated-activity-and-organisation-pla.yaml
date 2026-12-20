@@ -3,14 +3,32 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Olmo al Brembo"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsolmoalbrembo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsolmoalbrembo/portale/trasparenza/getfile.aspx?ref=823
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsolmoalbrembo/portale/trasparenza/getfile.aspx?ref=719
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsolmoalbrembo/portale/trasparenza/getfile.aspx?ref=720
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsolmoalbrembo/portale/trasparenza/getfile.aspx?ref=574
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsolmoalbrembo/portale/trasparenza/getfile.aspx?ref=575
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsolmoalbrembo/portale/trasparenza/getfile.aspx?ref=576
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Collegamento alla sezione Piano Integrato di Attività e Organizzazione PIAO'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

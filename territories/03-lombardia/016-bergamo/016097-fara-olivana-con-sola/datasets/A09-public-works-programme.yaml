@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fara Olivana Con Sola"
+landing_page: https://www.comune.faraolivanaconsola.bg.it/Menu?IDDettaglio=330704
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.faraolivanaconsola.bg.it/portals/2260/SiscomArchivio/8/Programma%20triennale%202026-2028_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.faraolivanaconsola.bg.it/portals/2260/SiscomArchivio/8/Dekubera%20di%20Giunta%2023-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.faraolivanaconsola.bg.it/portals/2260/SiscomArchivio/8/Delibera%20di%20Giunta%2033-2026.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.faraolivanaconsola.bg.it/portals/2260/SiscomArchivio/8/albopretorio_000004982_003_dups2025-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.faraolivanaconsola.bg.it/portals/2260/SiscomArchivio/8/albopretorio_000004982_002_ocn_20047.pdf
+        declared_format: PDF
+      - url: https://www.comune.faraolivanaconsola.bg.it/portals/2260/SiscomArchivio/8/albopretorio_000004982_004_parere_del_revisore_dups_2025-2027_firmato.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.faraolivanaconsola.bg.it/portals/2260/SiscomArchivio/8/scheda%204.doc
+        declared_format: DOC
+      - url: https://www.comune.faraolivanaconsola.bg.it/portals/2260/SiscomArchivio/8/scheda%203.doc
+        declared_format: DOC
+      - url: https://www.comune.faraolivanaconsola.bg.it/portals/2260/SiscomArchivio/8/scheda%202.doc
+        declared_format: DOC
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

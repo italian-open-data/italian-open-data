@@ -26,15 +26,16 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 
 | | |
 |---|---:|
-| Comuni indicizzati | **5209** |
-| Dataset censiti | **50789** su 156270 (32,5 %) |
-| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 7808 · 1966 · 2 · 41013 |
-| Link controllati | 31934, funzionanti **60,9 %** |
-| File leggibili da una macchina | **1,4 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
-| Chiusi ai robot | **2328** su 5209: il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0 |
+| Comuni indicizzati | **6215** |
+| Dataset censiti | **57582** su 186450 (30,9 %) |
+| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 9018 · 2078 · 2 · 46484 |
+| Link controllati | 37425, funzionanti **65,2 %** |
+| File leggibili da una macchina | **1,6 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
+| Chiusi ai robot | **2673** su 6215: il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0 |
 
 | Comune | Indice di pubblicazione | Indice di copertura | Censimento |
 |---|---:|---:|---:|
+| ALTAVALLE | – | – | 0 % |
 | Abbasanta | – | – | 0 % |
 | Abbateggio 🔒 | 0 | 0 | 40 % |
 | Abbiategrasso 🔒 | 0 | 0 | 40 % |
@@ -56,6 +57,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Acquafondata 🔒 | 0 | 0 | 40 % |
 | Acquaformosa | 0 | 0 | 36,7 % |
 | Acquafredda | – | – | 0 % |
+| Acquanegra Cremonese | – | – | 0 % |
+| Acquanegra sul Chiese | – | – | 0 % |
 | Acquapendente | 66,7 | 100 | 40 % |
 | Acquappesa | 21,1 | 45,5 | 36,7 % |
 | Acquaro 🔒 | 0 | 0 | 40 % |
@@ -70,8 +73,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Adelfia 🔒 | 0 | 0 | 70 % |
 | Adrano 🔒 | 0 | 0 | 70 % |
 | Adrara San Martino | – | – | 0 % |
-| Adrara San Rocco | – | – | 0 % |
+| Adrara San Rocco | 49,8 | 60 | 33,3 % |
 | Adro | – | – | 0 % |
+| Affi | – | – | 0 % |
 | Affile 🔒 | 0 | 0 | 70 % |
 | Afragola | – | – | 0 % |
 | Africo | 46 | 75 | 40 % |
@@ -81,14 +85,17 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Agliano Terme | – | – | 0 % |
 | Aglie' | – | – | 0 % |
 | Aglientu | – | – | 0 % |
+| Agnadello | – | – | 0 % |
 | Agnana Calabra 🔒 | 0 | 0 | 70 % |
 | Agnone 🔒 | 0 | 0 | 70 % |
 | Agnosine 🔒 | 0 | 0 | 70 % |
+| Agordo | – | – | 0 % |
 | Agosta | – | – | 0 % |
 | Agra | – | – | 0 % |
 | Agrate Conturbia | – | – | 0 % |
 | Agrigento 🔒 | 0 | 0 | 40 % |
 | Agropoli | – | – | 0 % |
+| Agugliaro 🔒 | 0 | 0 | 70 % |
 | Aidomaggiore | – | – | 0 % |
 | Aidone | – | – | 0 % |
 | Aielli | – | – | 0 % |
@@ -100,8 +107,10 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Airola | – | – | 0 % |
 | Airole | – | – | 0 % |
 | Aisone | 8,3 | 9,1 | 36,7 % |
+| Ala | – | – | 0 % |
 | Ala Dei Sardi 🔒 | 0 | 0 | 40 % |
 | Ala di Stura | – | – | 0 % |
+| Alagna | – | – | 0 % |
 | Alagna Valsesia | – | – | 0 % |
 | Alanno 🔒 | 0 | 0 | 40 % |
 | Alassio | – | – | 0 % |
@@ -115,6 +124,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Albano Sant'Alessandro | – | – | 0 % |
 | Albano Vercellese | – | – | 0 % |
 | Albano di Lucania 🔒 | 0 | 0 | 40 % |
+| Albaredo D'Adige 🔒 | 0 | 0 | 70 % |
 | Albaredo per San Marco | – | – | 0 % |
 | Albaretto della Torre | 8 | 8,3 | 40 % |
 | Albavilla 🔒 | 0 | 0 | 70 % |
@@ -123,7 +133,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Alberobello 🔒 | 0 | 0 | 70 % |
 | Alberona 🔒 | 0 | 0 | 70 % |
 | Albese con Cassano 🔒 | 0 | 0 | 70 % |
+| Albettone 🔒 | 0 | 0 | 70 % |
 | Albi 🔒 | 0 | 0 | 40 % |
+| Albiano | – | – | 0 % |
 | Albiano d'Ivrea | – | – | 0 % |
 | Albidona | – | – | 0 % |
 | Albino 🔒 | 0 | 0 | 40 % |
@@ -131,10 +143,14 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Albisola Superiore | – | – | 0 % |
 | Albissola Marina 🔒 | 0 | 0 | 40 % |
 | Albizzate 🔒 | 0 | 0 | 70 % |
+| Albonese | 60,4 | 100 | 23,3 % |
 | Albosaggia 🔒 | 0 | 0 | 70 % |
 | Albugnano | – | – | 0 % |
+| Albuzzano | – | – | 0 % |
 | Alcamo | 67,1 | 100 | 40 % |
 | Alcara Li Fusi | 66,4 | 100 | 40 % |
+| Aldeno | – | – | 0 % |
+| Aldino | – | – | 0 % |
 | Ales 🔒 | 0 | 0 | 70 % |
 | Alessandria | 68,1 | 100 | 36,7 % |
 | Alessandria del Carretto | 0 | 0 | 26,7 % |
@@ -143,7 +159,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Alezio 🔒 | 0 | 0 | 40 % |
 | Alfano 🔒 | 0 | 0 | 70 % |
 | Alfedena 🔒 | 0 | 0 | 40 % |
-| Alfianello 🔒 | 0 | 0 | 40 % |
+| Alfianello 🔒 | 64,5 | 91,7 | 40 % |
 | Alfiano Natta 🔒 | 0 | 0 | 70 % |
 | Alghero | 61,8 | 100 | 40 % |
 | Algua 🔒 | 0 | 0 | 70 % |
@@ -157,14 +173,17 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Alimena | – | – | 0 % |
 | Aliminusa 🔒 | 0 | 0 | 40 % |
 | Allai | – | – | 0 % |
+| Alleghe | – | – | 0 % |
 | Allein 🔒 | 0 | 0 | 70 % |
 | Alliste | – | – | 0 % |
 | Allumiere | 52,6 | 100 | 26,7 % |
 | Alluvioni Piovera | – | – | 0 % |
 | Alme' | – | – | 0 % |
-| Almenno San Bartolomeo | – | – | 0 % |
+| Almenno San Bartolomeo | 74,5 | 100 | 40 % |
 | Almenno San Salvatore | – | – | 0 % |
 | Almese | – | – | 0 % |
+| Alonte 🔒 | 0 | 0 | 70 % |
+| Alpago 🔒 | 0 | 0 | 70 % |
 | Alpette | – | – | 0 % |
 | Alpignano 🔒 | 0 | 0 | 40 % |
 | Alserio 🔒 | 0 | 0 | 70 % |
@@ -175,12 +194,16 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Altavilla Milicia | 66,1 | 100 | 36,7 % |
 | Altavilla Monferrato | 7,6 | 8,3 | 40 % |
 | Altavilla Silentina 🔒 | 0 | 0 | 70 % |
+| Altavilla Vicentina 🔒 | 0 | 0 | 40 % |
 | Altilia | – | – | 0 % |
 | Altino | – | – | 0 % |
+| Altissimo 🔒 | 0 | 0 | 40 % |
+| Altivole | – | – | 0 % |
 | Alto | – | – | 0 % |
 | Alto Sermenza | – | – | 0 % |
 | Altofonte | – | – | 0 % |
 | Altomonte | 0 | 0 | 30 % |
+| Altopiano della Vigolana | – | – | 0 % |
 | Alvignano | – | – | 0 % |
 | Alvito 🔒 | 0 | 0 | 70 % |
 | Alzano Lombardo 🔒 | 0 | 0 | 40 % |
@@ -193,6 +216,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Amato | 36,6 | 77,8 | 30 % |
 | Amatrice | – | – | 0 % |
 | Ambivere | – | – | 0 % |
+| Amblar Don | – | – | 0 % |
 | Ameglia 🔒 | 0 | 0 | 70 % |
 | Amendolara | – | – | 0 % |
 | Ameno | – | – | 0 % |
@@ -201,6 +225,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Anagni 🔒 | 0 | 0 | 40 % |
 | Ancarano 🔒 | 0 | 0 | 70 % |
 | Andali | – | – | 0 % |
+| Andalo | – | – | 0 % |
 | Andalo Valtellino 🔒 | 0 | 0 | 70 % |
 | Andezeno | – | – | 0 % |
 | Andora | – | – | 0 % |
@@ -208,15 +233,19 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Andrate | 4,8 | 8,3 | 40 % |
 | Andretta | 39,5 | 70 | 33,3 % |
 | Andria | 68,1 | 100 | 33,3 % |
+| Andriano | – | – | 0 % |
 | Anela | – | – | 0 % |
 | Anfo 🔒 | 0 | 0 | 70 % |
 | Angera | – | – | 0 % |
+| Angiari 🔒 | 0 | 0 | 40 % |
 | Angolo Terme | – | – | 0 % |
 | Angri | – | – | 0 % |
 | Angrogna | 0 | 0 | 30 % |
 | Anguillara Sabazia 🔒 | 0 | 0 | 40 % |
+| Annicco | – | – | 0 % |
 | Anoia 🔒 | 0 | 0 | 40 % |
-| Antegnate | – | – | 0 % |
+| Antegnate | 59,9 | 90 | 33,3 % |
+| Anterivo | – | – | 0 % |
 | Antey-Saint-Andre' | – | – | 0 % |
 | Anticoli Corrado 🔒 | 0 | 0 | 70 % |
 | Antignano 🔒 | 0 | 0 | 70 % |
@@ -232,6 +261,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Apice 🔒 | 0 | 0 | 70 % |
 | Apollosa 🔒 | 0 | 0 | 40 % |
 | Appiano Gentile 🔒 | 0 | 0 | 40 % |
+| Appiano Sulla Strada del Vino | – | – | 0 % |
 | Aprica 🔒 | 0 | 0 | 40 % |
 | Apricale 🔒 | 0 | 0 | 70 % |
 | Apricena 🔒 | 0 | 0 | 70 % |
@@ -247,13 +277,17 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Arborea 🔒 | 0 | 0 | 40 % |
 | Arborio | 0 | 0 | 30 % |
 | Arbus | 44,2 | 70 | 33,3 % |
+| Arcade | – | – | 0 % |
 | Arce | – | – | 0 % |
-| Arcene 🔒 | 0 | 0 | 40 % |
+| Arcene 🔒 | 48,3 | 66,7 | 40 % |
 | Archi 🔒 | 0 | 0 | 70 % |
 | Arcinazzo Romano 🔒 | 0 | 0 | 70 % |
 | Arcisate 🔒 | 0 | 0 | 40 % |
+| Arco | – | – | 0 % |
 | Arcola 🔒 | 0 | 0 | 70 % |
+| Arcole 🔒 | 0 | 0 | 40 % |
 | Arconate 🔒 | 0 | 0 | 70 % |
+| Arcugnano | – | – | 0 % |
 | Ardara | – | – | 0 % |
 | Ardauli | – | – | 0 % |
 | Ardea 🔒 | 0 | 0 | 40 % |
@@ -261,6 +295,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Ardesio | – | – | 0 % |
 | Ardore | 0 | 0 | 26,7 % |
 | Arena 🔒 | 0 | 0 | 40 % |
+| Arena Po | – | – | 0 % |
 | Arenzano 🔒 | 0 | 0 | 70 % |
 | Arese 🔒 | 0 | 0 | 40 % |
 | Argegno 🔒 | 0 | 0 | 70 % |
@@ -291,19 +326,26 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Arpino | 50,6 | 80 | 33,3 % |
 | Arquata Scrivia 🔒 | 0 | 0 | 70 % |
 | Arsago Seprio 🔒 | 0 | 0 | 40 % |
+| Arsie' 🔒 | 0 | 0 | 70 % |
+| Arsiero 🔒 | 0 | 0 | 70 % |
 | Arsita 🔒 | 0 | 0 | 70 % |
 | Arsoli 🔒 | 0 | 0 | 70 % |
 | Artena 🔒 | 0 | 0 | 70 % |
-| Artogne 🔒 | 0 | 0 | 40 % |
+| Artogne 🔒 | 54,6 | 83,3 | 40 % |
 | Arvier 🔒 | 0 | 0 | 40 % |
 | Arzachena 🔒 | 0 | 0 | 40 % |
 | Arzago D'Adda 🔒 | 0 | 0 | 70 % |
 | Arzana | – | – | 0 % |
 | Arzano 🔒 | 0 | 0 | 40 % |
+| Arzignano | – | – | 0 % |
 | Ascea 🔒 | 0 | 0 | 70 % |
 | Ascoli Satriano 🔒 | 0 | 0 | 70 % |
 | Ascrea | 29,3 | 42,9 | 23,3 % |
+| Asiago 🔒 | 0 | 0 | 70 % |
+| Asigliano Veneto 🔒 | 0 | 0 | 40 % |
 | Asigliano Vercellese | – | – | 0 % |
+| Asola | – | – | 0 % |
+| Asolo | – | – | 0 % |
 | Assago 🔒 | 0 | 0 | 40 % |
 | Assemini | – | – | 0 % |
 | Asso 🔒 | 0 | 0 | 70 % |
@@ -323,9 +365,11 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Augusta | – | – | 0 % |
 | Auletta | – | – | 0 % |
 | Aurigo 🔒 | 0 | 0 | 70 % |
+| Auronzo di Cadore | – | – | 0 % |
 | Ausonia 🔒 | 0 | 0 | 70 % |
 | Austis 🔒 | 0 | 0 | 40 % |
 | Avegno 🔒 | 0 | 0 | 70 % |
+| Avelengo - Gemeinde Hafling | – | – | 0 % |
 | Avella 🔒 | 0 | 0 | 40 % |
 | Avellino | – | – | 0 % |
 | Averara | – | – | 0 % |
@@ -335,32 +379,41 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Aviatico | – | – | 0 % |
 | Avigliana | 70,5 | 100 | 40 % |
 | Avigliano | 6,3 | 11,1 | 30 % |
+| Avio | – | – | 0 % |
 | Avise 🔒 | 0 | 0 | 40 % |
 | Avola 🔒 | 0 | 0 | 70 % |
 | Avolasca | – | – | 0 % |
 | Ayas 🔒 | 0 | 0 | 40 % |
 | Aymavilles 🔒 | 0 | 0 | 70 % |
 | Azeglio | – | – | 0 % |
+| Azzanello | – | – | 0 % |
 | Azzano D'Asti | – | – | 0 % |
 | Azzano Mella 🔒 | 0 | 0 | 70 % |
-| Azzano San Paolo 🔒 | 0 | 0 | 40 % |
+| Azzano San Paolo 🔒 | 60,5 | 83,3 | 40 % |
 | Azzate | – | – | 0 % |
 | Azzio | – | – | 0 % |
 | Azzone 🔒 | 0 | 0 | 70 % |
 | BARDELLO CON MALGESSO E BREGANO 🔒 | 0 | 0 | 70 % |
+| BORGO D'ANAUNIA | – | – | 0 % |
 | Bacoli 🔒 | 0 | 0 | 40 % |
 | Badalucco | 0 | 0 | 36,7 % |
 | Badesi 🔒 | 0 | 0 | 70 % |
+| Badia | – | – | 0 % |
+| Badia Calavena | – | – | 0 % |
+| Badia Pavese | – | – | 0 % |
 | Badolato | 63,9 | 100 | 30 % |
 | Bagaladi 🔒 | 0 | 0 | 70 % |
 | Bagheria | 58 | 100 | 40 % |
 | Bagnara Calabra | 47,4 | 77,8 | 30 % |
+| Bagnaria | – | – | 0 % |
 | Bagnasco | 0 | 0 | 30 % |
 | Bagnatica | – | – | 0 % |
 | Bagnoli Irpino | – | – | 0 % |
 | Bagnoli del Trigno 🔒 | 0 | 0 | 70 % |
+| Bagnolo Cremasco | – | – | 0 % |
 | Bagnolo Mella 🔒 | 0 | 0 | 70 % |
 | Bagnolo Piemonte | – | – | 0 % |
+| Bagnolo San Vito | – | – | 0 % |
 | Bagnolo del Salento | – | – | 0 % |
 | Bagnoregio | – | – | 0 % |
 | Bagolino 🔒 | 0 | 0 | 70 % |
@@ -393,13 +446,17 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Barasso | 52,6 | 83,3 | 40 % |
 | Baratili San Pietro | 31,9 | 50 | 26,7 % |
 | Barbania | – | – | 0 % |
+| Barbarano Mossano 🔒 | 0 | 0 | 40 % |
 | Barbarano Romano 🔒 | 0 | 0 | 70 % |
 | Barbaresco | – | – | 0 % |
-| Barbariga | – | – | 0 % |
+| Barbariga | 70 | 100 | 36,7 % |
 | Barbata 🔒 | 0 | 0 | 70 % |
+| Barbianello | – | – | 0 % |
+| Barbiano | – | – | 0 % |
 | Barcellona Pozzo di Gotto 🔒 | 0 | 0 | 40 % |
 | Bard 🔒 | 0 | 0 | 40 % |
 | Bardineto 🔒 | 0 | 0 | 70 % |
+| Bardolino | – | – | 0 % |
 | Bardonecchia | – | – | 0 % |
 | Bareggio | – | – | 0 % |
 | Barengo | – | – | 0 % |
@@ -424,29 +481,37 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Barumini 🔒 | 0 | 0 | 70 % |
 | Barzana 🔒 | 0 | 0 | 70 % |
 | Basaluzzo | – | – | 0 % |
+| Bascape' 🔒 | 0 | 0 | 40 % |
 | Basciano | – | – | 0 % |
+| Baselga di Pine' | – | – | 0 % |
 | Baselice 🔒 | 0 | 0 | 40 % |
 | Basiano | – | – | 0 % |
 | Basico' | 55,6 | 100 | 36,7 % |
 | Basiglio 🔒 | 0 | 0 | 70 % |
-| Bassano Bresciano 🔒 | 0 | 0 | 40 % |
+| Bassano Bresciano 🔒 | 57,9 | 91,7 | 40 % |
 | Bassano Romano | 55,9 | 90 | 33,3 % |
+| Bassano del Grappa | – | – | 0 % |
 | Bassano in Teverina | – | – | 0 % |
 | Bassiano 🔒 | 0 | 0 | 70 % |
 | Bassignana | 0 | 0 | 36,7 % |
 | Bastia Mondovi | 0 | 0 | 30 % |
+| Bastida Pancarana 🔒 | 0 | 0 | 70 % |
 | Battifollo | – | – | 0 % |
 | Battipaglia 🔒 | 0 | 0 | 40 % |
+| Battuda 🔒 | 0 | 0 | 70 % |
 | Baucina 🔒 | 0 | 0 | 70 % |
 | Bauladu 🔒 | 0 | 0 | 40 % |
 | Baunei | – | – | 0 % |
 | Bedero Valcuvia | 42,8 | 77,8 | 30 % |
 | Bedizzole 🔒 | 0 | 0 | 70 % |
+| Bedollo | – | – | 0 % |
 | Bedulita | – | – | 0 % |
 | Beinasco | – | – | 0 % |
 | Beinette | 0 | 0 | 33,3 % |
 | Belcastro | 21,8 | 50 | 26,7 % |
+| Belfiore 🔒 | 0 | 0 | 70 % |
 | Belforte Monferrato | 0 | 0 | 36,7 % |
+| Belgioioso 🔒 | 0 | 0 | 70 % |
 | Bella 🔒 | 0 | 0 | 40 % |
 | Bellagio 🔒 | 0 | 0 | 70 % |
 | Bellante | – | – | 0 % |
@@ -457,6 +522,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Bellizzi | 69,2 | 100 | 33,3 % |
 | Bellona 🔒 | 0 | 0 | 70 % |
 | Bellosguardo | – | – | 0 % |
+| Belluno | – | – | 0 % |
 | Belmonte Calabro 🔒 | 0 | 0 | 70 % |
 | Belmonte Castello 🔒 | 0 | 0 | 40 % |
 | Belmonte Mezzagno 🔒 | 0 | 0 | 70 % |
@@ -480,8 +546,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Berbenno di Valtellina 🔒 | 0 | 0 | 70 % |
 | Berchidda | – | – | 0 % |
 | Beregazzo Con Figliaro | 0 | 0 | 40 % |
+| Bereguardo | – | – | 0 % |
 | Bergamasco | 6,4 | 9,1 | 36,7 % |
-| Bergamo 🔒 | 0 | 0 | 40 % |
+| Bergamo 🔒 | 33,5 | 50 | 40 % |
 | Bergeggi | – | – | 0 % |
 | Bergolo | 0 | 0 | 30 % |
 | Berlingo 🔒 | 0 | 0 | 40 % |
@@ -492,13 +559,15 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Berzano di Tortona 🔒 | 0 | 0 | 70 % |
 | Berzo Demo | – | – | 0 % |
 | Berzo Inferiore | – | – | 0 % |
-| Berzo San Fermo | – | – | 0 % |
+| Berzo San Fermo | 62,7 | 90 | 33,3 % |
 | Besano 🔒 | 0 | 0 | 40 % |
 | Besate 🔒 | 0 | 0 | 70 % |
+| Besenello | – | – | 0 % |
 | Besnate | – | – | 0 % |
 | Besozzo | – | – | 0 % |
 | Bessude | – | – | 0 % |
 | Beverino | – | – | 0 % |
+| Bevilacqua 🔒 | 0 | 0 | 70 % |
 | Biancavilla | 61,5 | 100 | 40 % |
 | Bianchi 🔒 | 0 | 0 | 70 % |
 | Bianco 🔒 | 0 | 0 | 70 % |
@@ -511,6 +580,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Biccari | 57,5 | 91,7 | 40 % |
 | Bidoni' 🔒 | 0 | 0 | 40 % |
 | Bienno | – | – | 0 % |
+| Bieno | – | – | 0 % |
 | Binago | – | – | 0 % |
 | Binasco 🔒 | 0 | 0 | 40 % |
 | Binetto | – | – | 0 % |
@@ -532,6 +602,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Bivona 🔒 | 0 | 0 | 70 % |
 | Bivongi 🔒 | 0 | 0 | 70 % |
 | Bizzarone | – | – | 0 % |
+| Bleggio Superiore | – | – | 0 % |
 | Blello 🔒 | 0 | 0 | 70 % |
 | Blera 🔒 | 0 | 0 | 70 % |
 | Blessagno 🔒 | 0 | 0 | 70 % |
@@ -541,6 +612,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Boca | – | – | 0 % |
 | Bocchigliero | – | – | 0 % |
 | Boccioleto | – | – | 0 % |
+| Bocenago | – | – | 0 % |
 | Bodio Lomnago 🔒 | 0 | 0 | 40 % |
 | Boffalora Sopra Ticino 🔒 | 0 | 0 | 70 % |
 | Bogliasco 🔒 | 0 | 0 | 70 % |
@@ -548,7 +620,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Boissano 🔒 | 0 | 0 | 70 % |
 | Bojano 🔒 | 0 | 0 | 70 % |
 | Bolano 🔒 | 0 | 0 | 40 % |
-| Bolgare | – | – | 0 % |
+| Bolgare | 61,1 | 91,7 | 40 % |
 | Bollate | – | – | 0 % |
 | Bollengo | – | – | 0 % |
 | Bolognano 🔒 | 0 | 0 | 70 % |
@@ -556,7 +628,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Bolotana | 65,3 | 100 | 33,3 % |
 | Bolsena | – | – | 0 % |
 | Boltiere 🔒 | 0 | 0 | 70 % |
+| Bolzano | – | – | 0 % |
 | Bolzano Novarese | 0 | 0 | 30 % |
+| Bolzano Vicentino 🔒 | 0 | 0 | 70 % |
 | Bomarzo 🔒 | 0 | 0 | 70 % |
 | Bomba | – | – | 0 % |
 | Bompensiere 🔒 | 0 | 0 | 70 % |
@@ -565,8 +639,11 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Bonassola 🔒 | 0 | 0 | 70 % |
 | Bonate Sopra 🔒 | 0 | 0 | 70 % |
 | Bonate Sotto 🔒 | 0 | 0 | 70 % |
+| Bonavigo | – | – | 0 % |
+| Bondone | – | – | 0 % |
 | Bonea | – | – | 0 % |
 | Bonefro 🔒 | 0 | 0 | 70 % |
+| Bonemerse | – | – | 0 % |
 | Bonifati | 36,2 | 77,8 | 30 % |
 | Bonito | – | – | 0 % |
 | Bonnanaro | – | – | 0 % |
@@ -574,8 +651,12 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Bonorva 🔒 | 0 | 0 | 40 % |
 | Bonvicino | 0 | 0 | 30 % |
 | Borbona | – | – | 0 % |
+| Borca di Cadore | – | – | 0 % |
 | Bordighera | – | – | 0 % |
+| Bordolano 🔒 | 0 | 0 | 40 % |
+| Borgarello 🔒 | 0 | 0 | 70 % |
 | Borgaro Torinese | – | – | 0 % |
+| Borgata Monguelfo-Tesido | – | – | 0 % |
 | Borgetto | – | – | 0 % |
 | Borghetto Santo Spirito | – | – | 0 % |
 | Borghetto d'Arroscia | – | – | 0 % |
@@ -584,14 +665,23 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Borgia 🔒 | 0 | 0 | 70 % |
 | Borgiallo | – | – | 0 % |
 | Borgio Verezzi 🔒 | 0 | 0 | 70 % |
+| Borgo Chiese | – | – | 0 % |
 | Borgo D'Ale | 0 | 0 | 30 % |
+| Borgo Lares | – | – | 0 % |
+| Borgo Mantovano | – | – | 0 % |
+| Borgo Priolo | – | – | 0 % |
 | Borgo San Dalmazzo | – | – | 0 % |
 | Borgo San Giacomo 🔒 | 0 | 0 | 70 % |
 | Borgo San Martino | – | – | 0 % |
+| Borgo San Siro | 7,6 | 8,3 | 40 % |
 | Borgo Ticino 🔒 | 0 | 0 | 70 % |
+| Borgo Valbelluna | – | – | 0 % |
+| Borgo Valsugana | – | – | 0 % |
 | Borgo Velino 🔒 | 0 | 0 | 70 % |
 | Borgo Vercelli | 0 | 0 | 30 % |
+| Borgo Virgilio | – | – | 0 % |
 | Borgo di Terzo 🔒 | 0 | 0 | 40 % |
+| Borgocarbonara 🔒 | 0 | 0 | 70 % |
 | Borgofranco D'Ivrea | – | – | 0 % |
 | Borgolavezzaro | – | – | 0 % |
 | Borgomale | 0 | 0 | 36,7 % |
@@ -600,26 +690,32 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Borgomasino | – | – | 0 % |
 | Borgone Susa | – | – | 0 % |
 | Borgoratto Alessandrino | 8,1 | 10 | 33,3 % |
+| Borgoratto Mormorolo | – | – | 0 % |
 | Borgorose 🔒 | 0 | 0 | 70 % |
 | Borgosatollo 🔒 | 0 | 0 | 70 % |
 | Borgosesia | 0 | 0 | 23,3 % |
 | Bormida | 8,3 | 8,3 | 40 % |
 | Bormio 🔒 | 0 | 0 | 40 % |
+| Bornasco 🔒 | 0 | 0 | 70 % |
 | Borno | – | – | 0 % |
 | Boroneddu | – | – | 0 % |
 | Borore | 57,5 | 100 | 36,7 % |
 | Borrello | – | – | 0 % |
+| Borso del Grappa 🔒 | 0 | 0 | 70 % |
 | Bortigali | – | – | 0 % |
 | Bortigiadas | – | – | 0 % |
 | Borutta | – | – | 0 % |
 | Borzonasca 🔒 | 0 | 0 | 70 % |
 | Bosa | – | – | 0 % |
+| Boschi Sant'Anna 🔒 | 0 | 0 | 70 % |
+| Bosco Chiesanuova | – | – | 0 % |
 | Bosco Marengo | – | – | 0 % |
 | Bosconero 🔒 | 0 | 0 | 70 % |
 | Boscoreale | – | – | 0 % |
 | Boscotrecase | – | – | 0 % |
 | Bosia | – | – | 0 % |
 | Bosio | 0 | 0 | 33,3 % |
+| Bosnasco | – | – | 0 % |
 | Bossico | – | – | 0 % |
 | Bossolasco | – | – | 0 % |
 | Botricello 🔒 | 0 | 0 | 70 % |
@@ -635,24 +731,40 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Bovezzo 🔒 | 0 | 0 | 70 % |
 | Boville Ernica 🔒 | 0 | 0 | 70 % |
 | Bovino | – | – | 0 % |
+| Bovolone | – | – | 0 % |
 | Bozzole | 5,2 | 10 | 33,3 % |
+| Bozzolo | – | – | 0 % |
 | Bra | – | – | 0 % |
 | Bracca 🔒 | 0 | 0 | 70 % |
 | Bracciano | – | – | 0 % |
 | Bracigliano 🔒 | 0 | 0 | 70 % |
+| Braies | – | – | 0 % |
+| Brallo di Pregola | – | – | 0 % |
 | Brancaleone | – | – | 0 % |
-| Brandico | – | – | 0 % |
+| Brandico | 40,7 | 72,7 | 36,7 % |
 | Brandizzo | – | – | 0 % |
 | Branzi 🔒 | 0 | 0 | 70 % |
 | Braone | – | – | 0 % |
 | Brebbia | – | – | 0 % |
+| Breda di Piave | – | – | 0 % |
+| Breganze 🔒 | 0 | 0 | 40 % |
 | Bregnano 🔒 | 0 | 0 | 70 % |
-| Brembate 🔒 | 0 | 0 | 40 % |
+| Brembate 🔒 | 60,6 | 91,7 | 40 % |
 | Brembate di Sopra 🔒 | 0 | 0 | 40 % |
+| Breme 🔒 | 0 | 0 | 70 % |
+| Brendola 🔒 | 0 | 0 | 70 % |
 | Brenna 🔒 | 0 | 0 | 70 % |
+| Brennero | – | – | 0 % |
 | Breno | – | – | 0 % |
 | Brenta | – | – | 0 % |
+| Brentino Belluno | – | – | 0 % |
+| Brentonico | – | – | 0 % |
+| Brenzone sul Garda | – | – | 0 % |
 | Brescia 🔒 | 0 | 0 | 40 % |
+| Bresimo | – | – | 0 % |
+| Bressana Bottarone | – | – | 0 % |
+| Bressanone | – | – | 0 % |
+| Bressanvido | – | – | 0 % |
 | Bresso | 64,8 | 100 | 33,3 % |
 | Brezzo di Bedero 🔒 | 0 | 0 | 40 % |
 | Briaglia | – | – | 0 % |
@@ -673,10 +785,13 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Brissogne 🔒 | 0 | 0 | 70 % |
 | Brittoli 🔒 | 0 | 0 | 40 % |
 | Broccostella | 44 | 66,7 | 30 % |
+| Brogliano 🔒 | 0 | 0 | 70 % |
 | Brognaturo 🔒 | 0 | 0 | 70 % |
 | Brolo 🔒 | 0 | 0 | 70 % |
 | Brondello | 0 | 0 | 30 % |
+| Broni | – | – | 0 % |
 | Bronte 🔒 | 0 | 0 | 70 % |
+| Bronzolo | – | – | 0 % |
 | Brossasco | – | – | 0 % |
 | Brosso | – | – | 0 % |
 | Brozolo | – | – | 0 % |
@@ -685,6 +800,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Brumano 🔒 | 0 | 0 | 70 % |
 | Brunate 🔒 | 0 | 0 | 40 % |
 | Brunello | – | – | 0 % |
+| Brunico | – | – | 0 % |
 | Bruno | – | – | 0 % |
 | Brusaporto 🔒 | 0 | 0 | 70 % |
 | Brusasco | 0 | 0 | 33,3 % |
@@ -728,13 +844,16 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Bussero | 65,1 | 100 | 40 % |
 | Bussi sul Tirino 🔒 | 0 | 0 | 40 % |
 | Busso | – | – | 0 % |
+| Bussolengo | – | – | 0 % |
 | Bussoleno | – | – | 0 % |
 | Busto Arsizio 🔒 | 0 | 0 | 40 % |
 | Busto Garolfo | – | – | 0 % |
 | Butera 🔒 | 0 | 0 | 70 % |
+| Buttapietra 🔒 | 0 | 0 | 70 % |
 | Buttigliera Alta | – | – | 0 % |
 | Buttigliera D'Asti | – | – | 0 % |
 | CALLIANO MONFERRATO | 8,7 | 9,1 | 36,7 % |
+| CAMPOSPINOSO ALBAREDO | – | – | 0 % |
 | CASORZO MONFERRATO | 6,9 | 10 | 33,3 % |
 | CERRINA MONFERRATO | – | – | 0 % |
 | Cabella Ligure | – | – | 0 % |
@@ -743,8 +862,10 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Caccamo 🔒 | 0 | 0 | 40 % |
 | Caccuri | 42,5 | 66,7 | 40 % |
 | Cadegliano Viconago | – | – | 0 % |
+| Caderzone Terme 🔒 | 0 | 0 | 40 % |
 | Cadorago 🔒 | 0 | 0 | 70 % |
 | Cadrezzate Con Osmate 🔒 | 0 | 0 | 70 % |
+| Caerano di San Marco 🔒 | 0 | 0 | 40 % |
 | Cafasse | – | – | 0 % |
 | Caggiano | – | – | 0 % |
 | Cagliari | – | – | 0 % |
@@ -753,13 +874,15 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Cagnano Varano | 44,7 | 70 | 33,3 % |
 | Caianello 🔒 | 0 | 0 | 70 % |
 | Caiazzo | – | – | 0 % |
-| Caino | – | – | 0 % |
+| Caines | – | – | 0 % |
+| Caino | 62 | 100 | 33,3 % |
 | Caiolo 🔒 | 0 | 0 | 70 % |
 | Cairano | 34,9 | 50 | 40 % |
 | Cairate 🔒 | 0 | 0 | 70 % |
 | Cairo Montenotte | – | – | 0 % |
 | Caivano | 68,3 | 100 | 40 % |
 | Calabritto | – | – | 0 % |
+| Calalzo di Cadore 🔒 | 0 | 0 | 40 % |
 | Calamandrana | – | – | 0 % |
 | Calamonaci | 47,8 | 91,7 | 40 % |
 | Calangianus | – | – | 0 % |
@@ -770,15 +893,22 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Calatabiano 🔒 | 0 | 0 | 40 % |
 | Calatafimi Segesta 🔒 | 0 | 0 | 70 % |
 | Calcata 🔒 | 0 | 0 | 40 % |
+| Calceranica al Lago | – | – | 0 % |
 | Calciano | – | – | 0 % |
 | Calcinate 🔒 | 0 | 0 | 70 % |
-| Calcinato 🔒 | 0 | 0 | 40 % |
+| Calcinato 🔒 | 69,2 | 100 | 40 % |
 | Calcio 🔒 | 0 | 0 | 40 % |
+| Caldaro sulla Strada del Vino | – | – | 0 % |
+| Caldes | – | – | 0 % |
+| Caldiero 🔒 | 0 | 0 | 70 % |
+| Caldogno 🔒 | 0 | 0 | 70 % |
+| Caldonazzo | – | – | 0 % |
 | Calice Ligure | 0 | 0 | 36,7 % |
 | Calice al Cornoviglio 🔒 | 0 | 0 | 70 % |
 | Calimera 🔒 | 0 | 0 | 70 % |
 | Calitri | – | – | 0 % |
 | Calizzano 🔒 | 0 | 0 | 70 % |
+| Calliano | – | – | 0 % |
 | Calopezzati | 29 | 66,7 | 30 % |
 | Calosso | – | – | 0 % |
 | Caloveto | 29,8 | 63,6 | 36,7 % |
@@ -787,17 +917,21 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Caltanissetta | – | – | 0 % |
 | Caltavuturo | – | – | 0 % |
 | Caltignaga | – | – | 0 % |
+| Caltrano 🔒 | 0 | 0 | 70 % |
 | Calusco D'Adda | – | – | 0 % |
 | Caluso | – | – | 0 % |
 | Calvagese della Riviera 🔒 | 0 | 0 | 40 % |
 | Calvanico 🔒 | 0 | 0 | 40 % |
+| Calvatone 🔒 | 0 | 0 | 40 % |
 | Calvello 🔒 | 0 | 0 | 40 % |
+| Calvene 🔒 | 0 | 0 | 70 % |
 | Calvenzano | – | – | 0 % |
 | Calvera 🔒 | 0 | 0 | 40 % |
 | Calvi 🔒 | 0 | 0 | 70 % |
 | Calvi Risorta | – | – | 0 % |
+| Calvignano | – | – | 0 % |
 | Calvignasco | – | – | 0 % |
-| Calvisano 🔒 | 0 | 0 | 40 % |
+| Calvisano 🔒 | 64,1 | 83,3 | 40 % |
 | Calvizzano 🔒 | 0 | 0 | 40 % |
 | Camagna Monferrato 🔒 | 0 | 0 | 40 % |
 | Camastra 🔒 | 0 | 0 | 70 % |
@@ -812,23 +946,31 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Camigliano | 30,1 | 42,9 | 23,3 % |
 | Camini 🔒 | 0 | 0 | 70 % |
 | Camino | 0 | 0 | 36,7 % |
+| Camisano | – | – | 0 % |
+| Camisano Vicentino 🔒 | 0 | 0 | 70 % |
 | Cammarata 🔒 | 0 | 0 | 70 % |
 | Camogli 🔒 | 0 | 0 | 70 % |
 | Campagna 🔒 | 0 | 0 | 70 % |
 | Campagnano di Roma 🔒 | 0 | 0 | 70 % |
+| Campagnola Cremasca | – | – | 0 % |
 | Campana | 16,5 | 40 | 33,3 % |
 | Campertogno | – | – | 0 % |
 | Campi Salentina 🔒 | 0 | 0 | 70 % |
+| Campiglia Dei Berici | – | – | 0 % |
 | Campiglione Fenile | – | – | 0 % |
 | Campione d'Italia 🔒 | 0 | 0 | 70 % |
+| Campitello di Fassa | – | – | 0 % |
 | Campli 🔒 | 0 | 0 | 40 % |
 | Campo Calabro 🔒 | 0 | 0 | 40 % |
 | Campo Ligure | – | – | 0 % |
+| Campo Tures | – | – | 0 % |
 | Campo di Giove | – | – | 0 % |
+| Campo di Trens | – | – | 0 % |
 | Campobasso | – | – | 0 % |
 | Campobello di Licata 🔒 | 0 | 0 | 40 % |
 | Campobello di Mazara 🔒 | 0 | 0 | 40 % |
 | Campochiaro 🔒 | 0 | 0 | 40 % |
+| Campodenno | – | – | 0 % |
 | Campodimele 🔒 | 0 | 0 | 40 % |
 | Campodipietra 🔒 | 0 | 0 | 70 % |
 | Campodolcino 🔒 | 0 | 0 | 70 % |
@@ -849,12 +991,16 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Camporotondo Etneo 🔒 | 0 | 0 | 70 % |
 | Camposano 🔒 | 0 | 0 | 70 % |
 | Campotosto | – | – | 0 % |
+| Canal San Bovo | – | – | 0 % |
 | Canale | 0 | 0 | 30 % |
+| Canale D'Agordo | – | – | 0 % |
 | Canale Monterano 🔒 | 0 | 0 | 70 % |
+| Canazei | – | – | 0 % |
 | Cancellara | – | – | 0 % |
 | Cancello Ed Arnone 🔒 | 0 | 0 | 40 % |
 | Candela | 6,5 | 8,3 | 40 % |
 | Candia Canavese | – | – | 0 % |
+| Candia Lomellina | – | – | 0 % |
 | Candida | 0 | 0 | 36,7 % |
 | Candidoni | – | – | 0 % |
 | Candiolo | – | – | 0 % |
@@ -868,6 +1014,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Canistro 🔒 | 0 | 0 | 70 % |
 | Canna | 31 | 54,5 | 36,7 % |
 | Cannalonga | – | – | 0 % |
+| Canneto Pavese | – | – | 0 % |
+| Canneto sull'Oglio | – | – | 0 % |
 | Cannole 🔒 | 0 | 0 | 70 % |
 | Canolo | 65,3 | 90,9 | 36,7 % |
 | Canonica d'Adda | – | – | 0 % |
@@ -890,6 +1038,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Capaccio | – | – | 0 % |
 | Capaci 🔒 | 0 | 0 | 40 % |
 | Capena 🔒 | 0 | 0 | 70 % |
+| Capergnanica | – | – | 0 % |
 | Capestrano | – | – | 0 % |
 | Capiago Intimiano 🔒 | 0 | 0 | 70 % |
 | Capistrano | 34,2 | 60 | 33,3 % |
@@ -906,8 +1055,12 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Capoterra | 58,1 | 90 | 33,3 % |
 | Capovalle 🔒 | 0 | 0 | 70 % |
 | Cappadocia 🔒 | 0 | 0 | 70 % |
+| Cappella Cantone | – | – | 0 % |
+| Cappella De' Picenardi 🔒 | 0 | 0 | 40 % |
+| Cappella Maggiore 🔒 | 0 | 0 | 40 % |
 | Cappelle sul Tavo 🔒 | 0 | 0 | 40 % |
 | Capracotta | – | – | 0 % |
+| Capralba | – | – | 0 % |
 | Capranica | 63,4 | 100 | 33,3 % |
 | Capranica Prenestina 🔒 | 0 | 0 | 70 % |
 | Caprarica di Lecce | – | – | 0 % |
@@ -915,6 +1068,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Caprauna | 0 | 0 | 36,7 % |
 | Capri | – | – | 0 % |
 | Capri Leone | – | – | 0 % |
+| Capriana | – | – | 0 % |
 | Capriano del Colle | – | – | 0 % |
 | Capriata D'Orba 🔒 | 0 | 0 | 40 % |
 | Capriate San Gervasio | – | – | 0 % |
@@ -923,6 +1077,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Capriglia Irpina 🔒 | 0 | 0 | 70 % |
 | Capriglio | 7,3 | 10 | 33,3 % |
 | Caprino Bergamasco | – | – | 0 % |
+| Caprino Veronese | – | – | 0 % |
 | Capriolo 🔒 | 0 | 0 | 70 % |
 | Capua 🔒 | 0 | 0 | 40 % |
 | Capurso | – | – | 0 % |
@@ -935,15 +1090,17 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Carapelle Calvisio | – | – | 0 % |
 | Carasco 🔒 | 0 | 0 | 70 % |
 | Carate Urio 🔒 | 0 | 0 | 70 % |
-| Caravaggio 🔒 | 0 | 0 | 40 % |
+| Caravaggio 🔒 | 66,4 | 91,7 | 40 % |
 | Caravate 🔒 | 0 | 0 | 40 % |
 | Caravino | – | – | 0 % |
 | Caravonica | 0 | 0 | 40 % |
 | Carbognano | 34,2 | 41,7 | 40 % |
 | Carbonara Scrivia | – | – | 0 % |
+| Carbonara al Ticino | – | – | 0 % |
 | Carbonara di Nola 🔒 | 0 | 0 | 70 % |
 | Carbonate 🔒 | 0 | 0 | 70 % |
 | Carbone 🔒 | 0 | 0 | 70 % |
+| Carbonera | – | – | 0 % |
 | Carbonia | – | – | 0 % |
 | Carcare 🔒 | 0 | 0 | 40 % |
 | Carcoforo | – | – | 0 % |
@@ -969,6 +1126,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Carini | 59,7 | 100 | 40 % |
 | Carinola | – | – | 0 % |
 | Carisio | – | – | 0 % |
+| Carisolo | – | – | 0 % |
 | Carlantino 🔒 | 0 | 0 | 70 % |
 | Carlazzo 🔒 | 0 | 0 | 70 % |
 | Carlentini 🔒 | 0 | 0 | 70 % |
@@ -997,18 +1155,21 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Carpineto della Nora 🔒 | 0 | 0 | 70 % |
 | Carpino 🔒 | 0 | 0 | 70 % |
 | Carpinone 🔒 | 0 | 0 | 70 % |
+| Carre' 🔒 | 0 | 0 | 70 % |
 | Carrega Ligure | – | – | 0 % |
 | Carro 🔒 | 0 | 0 | 70 % |
 | Carrodano | – | – | 0 % |
 | Carrosio 🔒 | 0 | 0 | 40 % |
 | Carru | 7,8 | 9,1 | 36,7 % |
 | Carsoli | – | – | 0 % |
+| Cartigliano 🔒 | 0 | 0 | 40 % |
 | Cartignano | 0 | 0 | 36,7 % |
 | Cartosio | – | – | 0 % |
 | Carugate 🔒 | 0 | 0 | 70 % |
 | Carugo 🔒 | 0 | 0 | 40 % |
 | Carunchio 🔒 | 0 | 0 | 70 % |
 | Carvico 🔒 | 0 | 0 | 70 % |
+| Carzano | – | – | 0 % |
 | Casabona | 18,3 | 45,5 | 36,7 % |
 | Casacalenda 🔒 | 0 | 0 | 40 % |
 | Casacanditella | – | – | 0 % |
@@ -1023,20 +1184,32 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Casalbore | 32 | 77,8 | 30 % |
 | Casalborgone | – | – | 0 % |
 | Casalbuono | 60,2 | 100 | 36,7 % |
+| Casalbuttano Ed Uniti | – | – | 0 % |
 | Casalciprano 🔒 | 0 | 0 | 40 % |
 | Casalduni 🔒 | 0 | 0 | 70 % |
+| Casale Cremasco-vidolasco | – | – | 0 % |
 | Casale Litta 🔒 | 0 | 0 | 70 % |
 | Casale Monferrato | – | – | 0 % |
+| Casale sul Sile 🔒 | 0 | 0 | 70 % |
 | Casaleggio Boiro | 5,2 | 10 | 33,3 % |
 | Casaleggio Novara | – | – | 0 % |
+| Casaleone | – | – | 0 % |
+| Casaletto Ceredano | – | – | 0 % |
 | Casaletto Spartano | 73,4 | 100 | 40 % |
+| Casaletto Vaprio | – | – | 0 % |
+| Casaletto di Sopra | – | – | 0 % |
 | Casalgrasso | – | – | 0 % |
 | Casali del Manco 🔒 | 0 | 0 | 40 % |
 | Casalincontrada 🔒 | 0 | 0 | 70 % |
 | Casalino | – | – | 0 % |
+| Casalmaggiore | – | – | 0 % |
+| Casalmorano | – | – | 0 % |
+| Casalmoro | – | – | 0 % |
 | Casalnoceto 🔒 | 0 | 0 | 40 % |
 | Casalnuovo Monterotaro 🔒 | 0 | 0 | 70 % |
 | Casalnuovo di Napoli 🔒 | 0 | 0 | 70 % |
+| Casaloldo | – | – | 0 % |
+| Casalromano | – | – | 0 % |
 | Casaluce 🔒 | 0 | 0 | 40 % |
 | Casalvecchio Siculo | – | – | 0 % |
 | Casalvecchio di Puglia | 66,5 | 100 | 36,7 % |
@@ -1049,6 +1222,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Casandrino 🔒 | 0 | 0 | 70 % |
 | Casanova Elvo | 0 | 0 | 30 % |
 | Casanova Lerrone | 0 | 0 | 30 % |
+| Casanova Lonati | – | – | 0 % |
 | Casape 🔒 | 0 | 0 | 70 % |
 | Casapesenna | – | – | 0 % |
 | Casaprota | 51,8 | 77,8 | 30 % |
@@ -1057,22 +1231,26 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Casarile | – | – | 0 % |
 | Casarza Ligure 🔒 | 0 | 0 | 70 % |
 | Casasco | 9,4 | 10 | 33,3 % |
+| Casatisma | – | – | 0 % |
 | Casavatore | – | – | 0 % |
 | Casazza 🔒 | 0 | 0 | 70 % |
 | Casciago | 58,7 | 90 | 33,3 % |
 | Cascinette di Ivrea | – | – | 0 % |
+| Casei Gerola | 61 | 100 | 36,7 % |
 | Caselette | – | – | 0 % |
 | Casella 🔒 | 0 | 0 | 40 % |
 | Caselle Torinese | 63 | 90,9 | 36,7 % |
 | Caselle in Pittari 🔒 | 0 | 0 | 70 % |
 | Caserta | – | – | 0 % |
+| Casier 🔒 | 0 | 0 | 70 % |
 | Casignana 🔒 | 0 | 0 | 40 % |
-| Casirate D'Adda | – | – | 0 % |
+| Casirate D'Adda | 59,3 | 90 | 33,3 % |
 | Caslino D'Erba 🔒 | 0 | 0 | 70 % |
 | Casnate Con Bernate 🔒 | 0 | 0 | 70 % |
 | Casnigo | – | – | 0 % |
 | Casola di Napoli 🔒 | 0 | 0 | 70 % |
 | Casoli | – | – | 0 % |
+| Casorate Primo | 67,5 | 100 | 30 % |
 | Casorate Sempione 🔒 | 0 | 0 | 40 % |
 | Casorezzo 🔒 | 0 | 0 | 70 % |
 | Casoria 🔒 | 0 | 0 | 40 % |
@@ -1083,30 +1261,42 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Cassano Magnago | 64,8 | 100 | 40 % |
 | Cassano Spinola | – | – | 0 % |
 | Cassano Valcuvia | – | – | 0 % |
-| Cassano d'Adda 🔒 | 0 | 0 | 40 % |
+| Cassano d'Adda 🔒 | 69,2 | 91,7 | 40 % |
 | Cassano delle Murge | – | – | 0 % |
 | Cassaro | – | – | 0 % |
 | Cassiglio 🔒 | 0 | 0 | 70 % |
-| Cassina De' Pecchi 🔒 | 0 | 0 | 40 % |
+| Cassina De' Pecchi 🔒 | 67,8 | 91,7 | 40 % |
 | Cassina Rizzardi | 47,2 | 100 | 30 % |
 | Cassinasco 🔒 | 0 | 0 | 70 % |
 | Cassine 🔒 | 0 | 0 | 40 % |
 | Cassinelle | 0 | 0 | 36,7 % |
 | Cassinetta di Lugagnano 🔒 | 0 | 0 | 70 % |
 | Cassino | – | – | 0 % |
+| Cassola | – | – | 0 % |
+| Cassolnovo | – | – | 0 % |
+| Castagnaro 🔒 | 0 | 0 | 70 % |
 | Castagneto Po | 0 | 0 | 26,7 % |
 | Castagnito | 0 | 0 | 40 % |
 | Castagnole Monferrato | 8 | 8,3 | 40 % |
 | Castagnole Piemonte | 4,6 | 9,1 | 36,7 % |
 | Castagnole delle Lanze | – | – | 0 % |
+| Castana | – | – | 0 % |
 | Castano Primo 🔒 | 0 | 0 | 40 % |
+| Casteggio | – | – | 0 % |
 | Castegnato 🔒 | 0 | 0 | 40 % |
+| Castegnero Nanto | – | – | 0 % |
 | Castel Baronia | – | – | 0 % |
 | Castel Boglione | 0 | 0 | 33,3 % |
 | Castel Campagnano 🔒 | 0 | 0 | 70 % |
 | Castel Castagna | – | – | 0 % |
+| Castel Condino | – | – | 0 % |
+| Castel D'Ario | – | – | 0 % |
+| Castel D'Azzano 🔒 | 0 | 0 | 70 % |
 | Castel Frentano | – | – | 0 % |
+| Castel Gabbiano | – | – | 0 % |
 | Castel Gandolfo | – | – | 0 % |
+| Castel Goffredo 🔒 | 0 | 0 | 40 % |
+| Castel Ivano | – | – | 0 % |
 | Castel Madama | – | – | 0 % |
 | Castel Mella 🔒 | 0 | 0 | 40 % |
 | Castel Morrone 🔒 | 0 | 0 | 70 % |
@@ -1128,16 +1318,22 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Castel di Sangro 🔒 | 0 | 0 | 40 % |
 | Castel di Sasso 🔒 | 0 | 0 | 70 % |
 | Castel di Tora | 61,2 | 100 | 26,7 % |
+| Castelbelforte | – | – | 0 % |
+| Castelbello-Ciardes | – | – | 0 % |
 | Castelbianco 🔒 | 0 | 0 | 40 % |
 | Castelbottaccio 🔒 | 0 | 0 | 70 % |
 | Castelbuono 🔒 | 0 | 0 | 70 % |
 | Castelcivita 🔒 | 0 | 0 | 70 % |
-| Castelcovati | – | – | 0 % |
+| Castelcovati | 64,7 | 100 | 40 % |
+| Castelcucco 🔒 | 0 | 0 | 70 % |
 | Casteldaccia 🔒 | 0 | 0 | 70 % |
 | Casteldelfino | 4,6 | 9,1 | 36,7 % |
+| Casteldidone | – | – | 0 % |
 | Castelforte 🔒 | 0 | 0 | 40 % |
 | Castelfranci | – | – | 0 % |
 | Castelfranco In Miscano 🔒 | 0 | 0 | 70 % |
+| Castelfranco Veneto | – | – | 0 % |
+| Castelgomberto | – | – | 0 % |
 | Castelgrande | 26,1 | 40 | 33,3 % |
 | Castelguidone 🔒 | 0 | 0 | 70 % |
 | Castell'Alfero | – | – | 0 % |
@@ -1157,6 +1353,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Castellaro | 0 | 0 | 33,3 % |
 | Castellazzo Bormida | – | – | 0 % |
 | Castellazzo Novarese | – | – | 0 % |
+| Castelleone 🔒 | 0 | 0 | 40 % |
 | Castellero | 0 | 0 | 33,3 % |
 | Castelletto D'Erro | 0 | 0 | 36,7 % |
 | Castelletto D'Orba | 0 | 0 | 30 % |
@@ -1165,6 +1362,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Castelletto Monferrato | – | – | 0 % |
 | Castelletto Stura | – | – | 0 % |
 | Castelletto Uzzone | – | – | 0 % |
+| Castelletto di Branduzzo | – | – | 0 % |
 | Castelletto sopra Ticino | – | – | 0 % |
 | Castelli 🔒 | 0 | 0 | 70 % |
 | Castelli Calepio 🔒 | 0 | 0 | 70 % |
@@ -1173,10 +1371,15 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Castellino del Biferno 🔒 | 0 | 0 | 70 % |
 | Castelliri | – | – | 0 % |
 | Castello Cabiaglio 🔒 | 0 | 0 | 70 % |
+| Castello D'Agogna 🔒 | 0 | 0 | 70 % |
+| Castello Tesino | – | – | 0 % |
 | Castello del Matese 🔒 | 0 | 0 | 70 % |
 | Castello dell'Acqua 🔒 | 0 | 0 | 70 % |
 | Castello di Annone | – | – | 0 % |
 | Castello di Cisterna | 69,8 | 100 | 40 % |
+| Castello di Godego 🔒 | 0 | 0 | 70 % |
+| Castello-Molina di Fiemme | – | – | 0 % |
+| Castellucchio | – | – | 0 % |
 | Castelluccio Inferiore 🔒 | 0 | 0 | 70 % |
 | Castelluccio Superiore | – | – | 0 % |
 | Castelluccio Valmaggiore 🔒 | 0 | 0 | 70 % |
@@ -1186,6 +1389,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Castelmauro 🔒 | 0 | 0 | 70 % |
 | Castelmezzano | 52,3 | 72,7 | 36,7 % |
 | Castelmola | 47,3 | 90 | 33,3 % |
+| Castelnovetto 🔒 | 0 | 0 | 70 % |
+| Castelnuovo (Prov. Trento) | – | – | 0 % |
 | Castelnuovo Belbo | – | – | 0 % |
 | Castelnuovo Bormida | – | – | 0 % |
 | Castelnuovo Bozzente | 5,7 | 11,1 | 30 % |
@@ -1196,6 +1401,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Castelnuovo Nigra | – | – | 0 % |
 | Castelnuovo Parano 🔒 | 0 | 0 | 70 % |
 | Castelnuovo Scrivia | 59,9 | 100 | 36,7 % |
+| Castelnuovo del Garda 🔒 | 0 | 0 | 70 % |
 | Castelnuovo della Daunia | 53,9 | 91,7 | 40 % |
 | Castelnuovo di Ceva | 0 | 0 | 30 % |
 | Castelnuovo di Conza 🔒 | 0 | 0 | 70 % |
@@ -1205,6 +1411,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Castelpetroso 🔒 | 0 | 0 | 70 % |
 | Castelpizzuto 🔒 | 0 | 0 | 70 % |
 | Castelpoto | – | – | 0 % |
+| Castelrotto 🔒 | 0 | 0 | 70 % |
 | Castelsaraceno 🔒 | 0 | 0 | 40 % |
 | Castelsardo | – | – | 0 % |
 | Castelseprio 🔒 | 0 | 0 | 70 % |
@@ -1216,10 +1423,12 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Castelvecchio Subequo | – | – | 0 % |
 | Castelvecchio di Rocca Barbena 🔒 | 0 | 0 | 40 % |
 | Castelvenere 🔒 | 0 | 0 | 70 % |
+| Castelverde | – | – | 0 % |
 | Castelverrino 🔒 | 0 | 0 | 70 % |
 | Castelvetere In Val Fortore 🔒 | 0 | 0 | 70 % |
 | Castelvetere Sul Calore | – | – | 0 % |
 | Castelvetrano | 42,9 | 66,7 | 40 % |
+| Castelvisconti 🔒 | 0 | 0 | 70 % |
 | Castenedolo | – | – | 0 % |
 | Castiadas 🔒 | 0 | 0 | 40 % |
 | Castiglione Chiavarese 🔒 | 0 | 0 | 70 % |
@@ -1232,6 +1441,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Castiglione Torinese | 0 | 0 | 30 % |
 | Castiglione a Casauria | – | – | 0 % |
 | Castiglione del Genovesi 🔒 | 0 | 0 | 70 % |
+| Castiglione delle Stiviere | – | – | 0 % |
 | Castiglione di Sicilia | – | – | 0 % |
 | Castiglione in Teverina 🔒 | 0 | 0 | 70 % |
 | Castilenti | – | – | 0 % |
@@ -1239,7 +1449,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Castione Andevenno 🔒 | 0 | 0 | 70 % |
 | Castione della Presolana 🔒 | 0 | 0 | 40 % |
 | Casto 🔒 | 0 | 0 | 70 % |
-| Castrezzato 🔒 | 0 | 0 | 40 % |
+| Castrezzato 🔒 | 54,5 | 91,7 | 40 % |
 | Castri di Lecce | – | – | 0 % |
 | Castrignano Del Capo 🔒 | 0 | 0 | 70 % |
 | Castrignano de' Greci 🔒 | 0 | 0 | 40 % |
@@ -1264,23 +1474,34 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Caulonia 🔒 | 0 | 0 | 40 % |
 | Cautano | – | – | 0 % |
 | Cava De Tirreni | – | – | 0 % |
+| Cava Manara | – | – | 0 % |
 | Cavaglietto | – | – | 0 % |
 | Cavaglio d'Agogna | – | – | 0 % |
 | Cavagnolo | – | – | 0 % |
+| Cavaion Veronese | – | – | 0 % |
+| Cavalese | – | – | 0 % |
 | Cavallerleone | 28,1 | 55,6 | 30 % |
 | Cavallermaggiore | – | – | 0 % |
 | Cavallino | 61,6 | 90 | 33,3 % |
 | Cavallirio 🔒 | 0 | 0 | 70 % |
+| Cavareno | – | – | 0 % |
 | Cavargna | – | – | 0 % |
 | Cavaria con Premezzo | – | – | 0 % |
+| Cavaso del Tomba 🔒 | 0 | 0 | 70 % |
 | Cavatore | 0 | 0 | 30 % |
 | Cave 🔒 | 0 | 0 | 40 % |
+| Cavedago | – | – | 0 % |
+| Cavedine | – | – | 0 % |
 | Cavernago 🔒 | 0 | 0 | 70 % |
+| Cavizzana | – | – | 0 % |
 | Cavour | 5,5 | 10 | 33,3 % |
+| Cavriana 🔒 | 0 | 0 | 70 % |
 | Cazzago Brabbia | – | – | 0 % |
 | Cazzago San Martino 🔒 | 0 | 0 | 40 % |
 | Cazzano Sant'Andrea 🔒 | 0 | 0 | 70 % |
+| Cazzano di Tramigna 🔒 | 0 | 0 | 40 % |
 | Ceccano 🔒 | 0 | 0 | 40 % |
+| Cecima | – | – | 0 % |
 | Cedegolo | – | – | 0 % |
 | Cedrasco | – | – | 0 % |
 | Cefala' Diana 🔒 | 0 | 0 | 70 % |
@@ -1290,6 +1511,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Celenza Valfortore | 32,9 | 50 | 33,3 % |
 | Celenza sul Trigno | 52,9 | 100 | 33,3 % |
 | Celico | 59,9 | 100 | 36,7 % |
+| Cella Dati 🔒 | 0 | 0 | 40 % |
 | Cella Monte | 0 | 0 | 20 % |
 | Cellamare 🔒 | 0 | 0 | 70 % |
 | Cellara | 19,2 | 45,5 | 36,7 % |
@@ -1306,10 +1528,12 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Cellino San Marco | 65,2 | 100 | 36,7 % |
 | Cellioconbreia | 10,2 | 10 | 33,3 % |
 | Cellole | 64,5 | 90,9 | 36,7 % |
+| Cembra Lisignago | – | – | 0 % |
 | Cenadi 🔒 | 0 | 0 | 40 % |
 | Cenate Sopra 🔒 | 0 | 0 | 70 % |
 | Cenate Sotto 🔒 | 0 | 0 | 70 % |
-| Cene 🔒 | 0 | 0 | 40 % |
+| Cencenighe Agordino | – | – | 0 % |
+| Cene 🔒 | 47,3 | 75 | 40 % |
 | Cengio 🔒 | 0 | 0 | 70 % |
 | Centallo | 0 | 0 | 23,3 % |
 | Centola 🔒 | 0 | 0 | 40 % |
@@ -1323,6 +1547,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Ceranesi | – | – | 0 % |
 | Cerano | – | – | 0 % |
 | Cerano D'Intelvi 🔒 | 0 | 0 | 70 % |
+| Ceranova 🔒 | 0 | 0 | 70 % |
 | Ceraso 🔒 | 0 | 0 | 40 % |
 | Cercemaggiore 🔒 | 0 | 0 | 70 % |
 | Cercenasco | – | – | 0 % |
@@ -1332,17 +1557,22 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Cercino 🔒 | 0 | 0 | 70 % |
 | Cercola | 50,9 | 81,8 | 36,7 % |
 | Cerda 🔒 | 0 | 0 | 70 % |
+| Cerea | – | – | 0 % |
 | Cerenzia | 52,3 | 88,9 | 30 % |
 | Ceres | 0 | 0 | 36,7 % |
+| Ceresara 🔒 | 0 | 0 | 40 % |
 | Cereseto | 0 | 0 | 23,3 % |
 | Ceresole Reale 🔒 | 0 | 0 | 40 % |
 | Ceresole d'Alba | – | – | 0 % |
-| Cerete | – | – | 0 % |
+| Cerete | 9,4 | 9,1 | 36,7 % |
+| Ceretto Lomellina | – | – | 0 % |
+| Cergnago | 57 | 100 | 30 % |
 | Ceriale | – | – | 0 % |
 | Ceriana | 8,3 | 9,1 | 36,7 % |
 | Cerignola | 33,8 | 37,5 | 26,7 % |
 | Cerisano | 51,3 | 90,9 | 36,7 % |
 | Cermenate 🔒 | 0 | 0 | 40 % |
+| Cermes | – | – | 0 % |
 | Cermignano 🔒 | 0 | 0 | 70 % |
 | Cernobbio 🔒 | 0 | 0 | 70 % |
 | Cernusco sul Naviglio 🔒 | 0 | 0 | 40 % |
@@ -1353,9 +1583,11 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Cerretto Langhe | 7,5 | 9,1 | 36,7 % |
 | Cerro Maggiore 🔒 | 0 | 0 | 70 % |
 | Cerro Tanaro | – | – | 0 % |
+| Cerro Veronese | – | – | 0 % |
 | Cerro al Lambro 🔒 | 0 | 0 | 40 % |
 | Cerro al Volturno 🔒 | 0 | 0 | 40 % |
 | Cersosimo 🔒 | 0 | 0 | 40 % |
+| Certosa di Pavia | – | – | 0 % |
 | Cerva | – | – | 0 % |
 | Cervara di Roma 🔒 | 0 | 0 | 70 % |
 | Cervaro | 53,9 | 91,7 | 40 % |
@@ -1363,6 +1595,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Cervatto | 0 | 0 | 36,7 % |
 | Cerveno | – | – | 0 % |
 | Cervere | 0 | 0 | 40 % |
+| Cervesina | 54,2 | 100 | 40 % |
 | Cerveteri 🔒 | 0 | 0 | 40 % |
 | Cervicati | – | – | 0 % |
 | Cervinara 🔒 | 0 | 0 | 40 % |
@@ -1371,11 +1604,13 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Cerzeto | 60,4 | 100 | 40 % |
 | Cesa 🔒 | 0 | 0 | 70 % |
 | Cesana Torinese | – | – | 0 % |
-| Cesano Boscone | – | – | 0 % |
+| Cesano Boscone | 73,3 | 100 | 40 % |
 | Cesaro' 🔒 | 0 | 0 | 70 % |
 | Cesate 🔒 | 0 | 0 | 40 % |
 | Cesinali | 48,3 | 83,3 | 40 % |
 | Cesio | 0 | 0 | 26,7 % |
+| Cesiomaggiore 🔒 | 0 | 0 | 40 % |
+| Cessalto 🔒 | 0 | 0 | 70 % |
 | Cessaniti 🔒 | 0 | 0 | 70 % |
 | Cessole | 5 | 9,1 | 36,7 % |
 | Cetara | – | – | 0 % |
@@ -1394,26 +1629,34 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Cherasco | – | – | 0 % |
 | Cheremule 🔒 | 0 | 0 | 70 % |
 | Chialamberto | – | – | 0 % |
+| Chiampo 🔒 | 0 | 0 | 40 % |
 | Chianche 🔒 | 0 | 0 | 70 % |
 | Chianocco | – | – | 0 % |
 | Chiaramonte Gulfi 🔒 | 0 | 0 | 40 % |
 | Chiaramonti 🔒 | 0 | 0 | 40 % |
+| Chiarano 🔒 | 0 | 0 | 40 % |
 | Chiaravalle Centrale | – | – | 0 % |
-| Chiari 🔒 | 0 | 0 | 40 % |
+| Chiari 🔒 | 69,4 | 100 | 40 % |
 | Chiaromonte | – | – | 0 % |
 | Chiauci | – | – | 0 % |
 | Chiavari 🔒 | 0 | 0 | 40 % |
 | Chiavenna 🔒 | 0 | 0 | 70 % |
 | Chiaverano | – | – | 0 % |
+| Chienes | – | – | 0 % |
 | Chieri | 71,2 | 100 | 26,7 % |
+| Chies d'Alpago | – | – | 0 % |
 | Chiesa in Valmalenco 🔒 | 0 | 0 | 70 % |
 | Chiesanuova | – | – | 0 % |
 | Chieti 🔒 | 0 | 0 | 40 % |
 | Chieuti | – | – | 0 % |
+| Chieve | – | – | 0 % |
+| Chignolo Po | 61,3 | 100 | 33,3 % |
 | Chignolo d Isola | – | – | 0 % |
 | Chiomonte | 0 | 0 | 30 % |
 | Chiuduno 🔒 | 0 | 0 | 70 % |
+| Chiuppano 🔒 | 0 | 0 | 70 % |
 | Chiuro 🔒 | 0 | 0 | 70 % |
+| Chiusa | – | – | 0 % |
 | Chiusa Sclafani 🔒 | 0 | 0 | 70 % |
 | Chiusa di Pesio | 0 | 0 | 36,7 % |
 | Chiusa di San Michele | – | – | 0 % |
@@ -1424,26 +1667,34 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Chivasso | – | – | 0 % |
 | Ciampino | – | – | 0 % |
 | Cianciana | – | – | 0 % |
+| Cibiana di Cadore | – | – | 0 % |
 | Cicagna 🔒 | 0 | 0 | 70 % |
 | Cicala | 36,9 | 80 | 33,3 % |
 | Cicciano | – | – | 0 % |
 | Cicerale 🔒 | 0 | 0 | 70 % |
 | Ciciliano 🔒 | 0 | 0 | 70 % |
+| Cicognolo 🔒 | 0 | 0 | 70 % |
 | Ciconio | – | – | 0 % |
 | Cigliano | 0 | 0 | 3,3 % |
 | Ciglie' | 10,8 | 12,5 | 26,7 % |
+| Cigognola 🔒 | 0 | 0 | 70 % |
 | Cigole | – | – | 0 % |
+| Cilavegna | 0 | 0 | 30 % |
+| Cimadolmo 🔒 | 0 | 0 | 40 % |
 | Cimbergo | – | – | 0 % |
 | Cimina' | – | – | 0 % |
 | Ciminna 🔒 | 0 | 0 | 70 % |
 | Cimitile | – | – | 0 % |
+| Cimone | – | – | 0 % |
 | Cinaglio | 4,4 | 8,3 | 40 % |
 | Cineto Romano 🔒 | 0 | 0 | 70 % |
+| Cingia De' Botti 🔒 | 0 | 0 | 40 % |
 | Cinisello Balsamo | – | – | 0 % |
 | Cinisi | – | – | 0 % |
 | Cino 🔒 | 0 | 0 | 70 % |
 | Cinquefrondi 🔒 | 0 | 0 | 70 % |
 | Cintano | – | – | 0 % |
+| Cinte Tesino | – | – | 0 % |
 | Cinzano | 0 | 0 | 23,3 % |
 | Ciorlano | – | – | 0 % |
 | Cipressa | 0 | 0 | 33,3 % |
@@ -1453,11 +1704,13 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Cirimido 🔒 | 0 | 0 | 70 % |
 | Ciro' 🔒 | 0 | 0 | 40 % |
 | Ciro' Marina 🔒 | 0 | 0 | 70 % |
+| Cis | – | – | 0 % |
 | Cisano Bergamasco | – | – | 0 % |
 | Cisano sul Neva 🔒 | 0 | 0 | 40 % |
 | Ciserano | – | – | 0 % |
 | Cislago | 0 | 0 | 36,7 % |
 | Cisliano 🔒 | 0 | 0 | 40 % |
+| Cison di Valmarino 🔒 | 0 | 0 | 40 % |
 | Cissone | – | – | 0 % |
 | Cisterna d'Asti | 0 | 0 | 26,7 % |
 | Cisterna di Latina | – | – | 0 % |
@@ -1468,9 +1721,10 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Cittareale 🔒 | 0 | 0 | 70 % |
 | Cittiglio 🔒 | 0 | 0 | 70 % |
 | Civezza | 4,6 | 9,1 | 36,7 % |
+| Civezzano | – | – | 0 % |
 | Civiasco | – | – | 0 % |
 | Cividate Camuno | – | – | 0 % |
-| Cividate al Piano | – | – | 0 % |
+| Cividate al Piano | 59,2 | 90,9 | 36,7 % |
 | Civita | 0 | 0 | 26,7 % |
 | Civita Castellana 🔒 | 0 | 0 | 70 % |
 | Civita D'Antino 🔒 | 0 | 0 | 40 % |
@@ -1490,6 +1744,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Claino con Osteno | – | – | 0 % |
 | Clavesana | 58,9 | 100 | 30 % |
 | Claviere | – | – | 0 % |
+| Cles | – | – | 0 % |
 | Cleto 🔒 | 0 | 0 | 70 % |
 | Clivio | 52,6 | 100 | 30 % |
 | Clusone 🔒 | 0 | 0 | 40 % |
@@ -1500,17 +1755,23 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Cocconato | – | – | 0 % |
 | Cocquio Trevisago 🔒 | 0 | 0 | 40 % |
 | Cocullo 🔒 | 0 | 0 | 40 % |
+| Codevilla | – | – | 0 % |
+| Codogne' 🔒 | 0 | 0 | 70 % |
 | Codrongianos 🔒 | 0 | 0 | 70 % |
 | Cogne 🔒 | 0 | 0 | 70 % |
 | Cogoleto 🔒 | 0 | 0 | 70 % |
+| Cogollo del Cengio 🔒 | 0 | 0 | 70 % |
 | Cogorno 🔒 | 0 | 0 | 70 % |
 | Colazza | – | – | 0 % |
+| Colceresa 🔒 | 0 | 0 | 40 % |
 | Colere 🔒 | 0 | 0 | 70 % |
 | Colfelice | – | – | 0 % |
 | Collalto Sabino | 15 | 28,6 | 23,3 % |
 | Collarmele | – | – | 0 % |
 | Colle San Magno 🔒 | 0 | 0 | 70 % |
 | Colle Sannita | – | – | 0 % |
+| Colle Santa Lucia | – | – | 0 % |
+| Colle Umberto 🔒 | 0 | 0 | 70 % |
 | Colle d'Anchise 🔒 | 0 | 0 | 70 % |
 | Colle di Tora | 56,3 | 80 | 33,3 % |
 | Collebeato | – | – | 0 % |
@@ -1530,16 +1791,19 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Collesano | – | – | 0 % |
 | Colletorto | – | – | 0 % |
 | Collevecchio | 52,3 | 100 | 30 % |
+| Colli Verdi | – | – | 0 % |
 | Colli a Volturno 🔒 | 0 | 0 | 40 % |
 | Colli sul Velino 🔒 | 0 | 0 | 40 % |
 | Colliano | – | – | 0 % |
 | Collinas 🔒 | 0 | 0 | 70 % |
-| Collio | – | – | 0 % |
+| Collio | 20,3 | 44,4 | 30 % |
 | Collobiano | – | – | 0 % |
 | Colobraro 🔒 | 0 | 0 | 70 % |
-| Cologne 🔒 | 0 | 0 | 40 % |
+| Cologna Veneta | – | – | 0 % |
+| Cologne 🔒 | 61,6 | 91,7 | 40 % |
 | Cologno Monzese 🔒 | 0 | 0 | 40 % |
 | Cologno al Serio | – | – | 0 % |
+| Colognola ai Colli 🔒 | 0 | 0 | 70 % |
 | Colonna | 53,4 | 81,8 | 36,7 % |
 | Colonnella | – | – | 0 % |
 | Colonno | 45,4 | 75 | 26,7 % |
@@ -1549,25 +1813,33 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Colverde | – | – | 0 % |
 | Colzate | – | – | 0 % |
 | Comabbio 🔒 | 0 | 0 | 40 % |
+| Comano Terme | – | – | 0 % |
+| Comelico Superiore | – | – | 0 % |
 | Comerio 🔒 | 0 | 0 | 70 % |
 | Comezzano Cizzago | – | – | 0 % |
 | Comignago | 0 | 0 | 33,3 % |
 | Comiso 🔒 | 0 | 0 | 70 % |
 | Comitini | 18,8 | 30 | 33,3 % |
 | Comiziano 🔒 | 0 | 0 | 70 % |
+| Commessaggio | – | – | 0 % |
+| Commezzadura | – | – | 0 % |
 | Como | – | – | 0 % |
-| Comun Nuovo | – | – | 0 % |
+| Comun Nuovo | 51,4 | 75 | 40 % |
 | Conca Casale 🔒 | 0 | 0 | 40 % |
 | Conca dei Marini | 62,6 | 100 | 36,7 % |
 | Conca della Campania 🔒 | 0 | 0 | 70 % |
+| Concamarise 🔒 | 0 | 0 | 70 % |
 | Concerviano | 15,3 | 25 | 40 % |
 | Concesio | – | – | 0 % |
 | Condofuri 🔒 | 0 | 0 | 70 % |
 | Condove | – | – | 0 % |
 | Condro' 🔒 | 0 | 0 | 70 % |
+| Conegliano | – | – | 0 % |
+| Confienza | – | – | 0 % |
 | Configni 🔒 | 0 | 0 | 70 % |
 | Conflenti | 31,9 | 45,5 | 36,7 % |
 | Coniolo | – | – | 0 % |
+| Conta | – | – | 0 % |
 | Contessa Entellina 🔒 | 0 | 0 | 70 % |
 | Contigliano 🔒 | 0 | 0 | 70 % |
 | Contrada 🔒 | 0 | 0 | 70 % |
@@ -1578,10 +1850,13 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Conza della Campania 🔒 | 0 | 0 | 70 % |
 | Conzano | 8 | 8,3 | 40 % |
 | Copertino 🔒 | 0 | 0 | 70 % |
+| Copiano 🔒 | 0 | 0 | 40 % |
+| Corana | – | – | 0 % |
 | Corato | 65,1 | 100 | 36,7 % |
 | Corbara 🔒 | 0 | 0 | 70 % |
 | Corbetta | – | – | 0 % |
 | Corchiano 🔒 | 0 | 0 | 70 % |
+| Cordignano 🔒 | 0 | 0 | 70 % |
 | Coreglia Ligure | – | – | 0 % |
 | Coreno Ausonio | – | – | 0 % |
 | Corfinio | – | – | 0 % |
@@ -1592,28 +1867,40 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Corleone 🔒 | 0 | 0 | 70 % |
 | Corleto Monforte | – | – | 0 % |
 | Corleto Perticara | – | – | 0 % |
-| Cormano 🔒 | 0 | 0 | 40 % |
+| Cormano 🔒 | 58,3 | 91,7 | 40 % |
 | Corna Imagna 🔒 | 0 | 0 | 70 % |
 | Cornalba 🔒 | 0 | 0 | 70 % |
+| Cornale e Bastida 🔒 | 0 | 0 | 70 % |
 | Cornaredo 🔒 | 0 | 0 | 40 % |
+| Cornedo All'Isarco | – | – | 0 % |
+| Cornedo Vicentino 🔒 | 0 | 0 | 70 % |
 | Corneliano d'Alba | 61,3 | 100 | 36,7 % |
+| Cornuda 🔒 | 0 | 0 | 40 % |
 | Corrido 🔒 | 0 | 0 | 40 % |
 | Corropoli | 54,1 | 81,8 | 36,7 % |
 | Corsano 🔒 | 0 | 0 | 70 % |
 | Corsico 🔒 | 0 | 0 | 70 % |
 | Corsione | – | – | 0 % |
+| Cortaccia sulla Strada del Vino | – | – | 0 % |
 | Cortale | 48,7 | 90 | 33,3 % |
 | Cortandone | 0 | 0 | 30 % |
 | Cortanze | 0 | 0 | 33,3 % |
 | Cortazzone | 6,4 | 9,1 | 36,7 % |
 | Corte Franca | – | – | 0 % |
+| Corte de' Cortesi con Cignone | – | – | 0 % |
+| Corte de' Frati 🔒 | 0 | 0 | 40 % |
 | Cortemilia | – | – | 0 % |
 | Corteno Golgi | – | – | 0 % |
-| Cortenuova 🔒 | 0 | 0 | 40 % |
+| Cortenuova 🔒 | 55,7 | 91,7 | 40 % |
+| Corteolona e Genzone 🔒 | 0 | 0 | 70 % |
 | Cortiglione 🔒 | 0 | 0 | 70 % |
+| Cortina D' Ampezzo 🔒 | 0 | 0 | 40 % |
+| Cortina sulla Strada del Vino | – | – | 0 % |
 | Cortino 🔒 | 0 | 0 | 70 % |
 | Corvara 🔒 | 0 | 0 | 40 % |
-| Corzano | – | – | 0 % |
+| Corvara in Badia | – | – | 0 % |
+| Corvino San Quirico | – | – | 0 % |
+| Corzano | 52,2 | 90 | 33,3 % |
 | Cosenza 🔒 | 0 | 0 | 40 % |
 | Cosio D'Arroscia | – | – | 0 % |
 | Cosio Valtellino 🔒 | 0 | 0 | 70 % |
@@ -1626,37 +1913,50 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Costa Serina 🔒 | 0 | 0 | 70 % |
 | Costa Valle Imagna | – | – | 0 % |
 | Costa Vescovato | – | – | 0 % |
-| Costa Volpino 🔒 | 0 | 0 | 40 % |
+| Costa Volpino 🔒 | 63 | 91,7 | 40 % |
+| Costa de' Nobili | – | – | 0 % |
 | Costa di Mezzate 🔒 | 0 | 0 | 70 % |
+| Costabissara | – | – | 0 % |
 | Costanzana | 0 | 0 | 33,3 % |
 | Costarainera | – | – | 0 % |
+| Costermano sul Garda 🔒 | 0 | 0 | 40 % |
 | Costigliole D'Asti | 5 | 9,1 | 36,7 % |
 | Costigliole Saluzzo | – | – | 0 % |
 | Cotronei 🔒 | 0 | 0 | 40 % |
 | Cottanello 🔒 | 0 | 0 | 70 % |
 | Courmayeur 🔒 | 0 | 0 | 70 % |
 | Covo 🔒 | 0 | 0 | 70 % |
+| Cozzo 🔒 | 0 | 0 | 70 % |
 | Craco | – | – | 0 % |
 | Cravagliana | 0 | 0 | 33,3 % |
 | Cravanzana | 5,2 | 9,1 | 36,7 % |
+| Creazzo 🔒 | 0 | 0 | 70 % |
 | Crecchio 🔒 | 0 | 0 | 70 % |
 | Credaro | – | – | 0 % |
+| Credera Rubbiano | – | – | 0 % |
+| Crema | – | – | 0 % |
 | Cremenaga 🔒 | 0 | 0 | 70 % |
 | Cremia 🔒 | 0 | 0 | 70 % |
 | Cremolino | 0 | 0 | 40 % |
+| Cremona | – | – | 0 % |
+| Cremosano | – | – | 0 % |
 | Crescentino | 8,6 | 9,1 | 36,7 % |
+| Crespadoro 🔒 | 0 | 0 | 70 % |
 | Cressa | – | – | 0 % |
 | Crispano 🔒 | 0 | 0 | 70 % |
 | Crispiano 🔒 | 0 | 0 | 70 % |
 | Crissolo | – | – | 0 % |
 | Crocefieschi 🔒 | 0 | 0 | 70 % |
+| Crocetta del Montello 🔒 | 0 | 0 | 70 % |
 | Crognaleto | – | – | 0 % |
 | Cropalati 🔒 | 0 | 0 | 40 % |
 | Cropani 🔒 | 0 | 0 | 70 % |
 | Crosia 🔒 | 0 | 0 | 70 % |
 | Crosio della Valle 🔒 | 0 | 0 | 70 % |
 | Crotone 🔒 | 0 | 0 | 40 % |
+| Crotta d'Adda 🔒 | 0 | 0 | 70 % |
 | Crova | 4,8 | 9,1 | 36,7 % |
+| Croviana | – | – | 0 % |
 | Crucoli 🔒 | 0 | 0 | 40 % |
 | Cuasso al Monte | – | – | 0 % |
 | Cuccaro Vetere 🔒 | 0 | 0 | 70 % |
@@ -1667,17 +1967,21 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Cuglieri | – | – | 0 % |
 | Cugnoli 🔒 | 0 | 0 | 40 % |
 | Cumiana | 0 | 0 | 33,3 % |
+| Cumignano sul Naviglio | – | – | 0 % |
 | Cunardo 🔒 | 0 | 0 | 70 % |
 | Cuneo 🔒 | 0 | 0 | 40 % |
 | Cunico | 0 | 0 | 26,7 % |
 | Cuorgne' | – | – | 0 % |
 | Cupello 🔒 | 0 | 0 | 70 % |
+| Cura Carpignano 🔒 | 0 | 0 | 70 % |
 | Curcuris 🔒 | 0 | 0 | 40 % |
 | Cureggio | – | – | 0 % |
 | Curiglia Con Monteviasco | – | – | 0 % |
 | Curinga 🔒 | 0 | 0 | 70 % |
 | Curno | – | – | 0 % |
+| Curon Venosta | – | – | 0 % |
 | Cursi | 42,3 | 72,7 | 36,7 % |
+| Curtatone | – | – | 0 % |
 | Curti 🔒 | 0 | 0 | 40 % |
 | Cusago 🔒 | 0 | 0 | 70 % |
 | Cusano Milanino 🔒 | 0 | 0 | 70 % |
@@ -1690,7 +1994,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Cuveglio 🔒 | 0 | 0 | 70 % |
 | Cuvio 🔒 | 0 | 0 | 70 % |
 | Dairago 🔒 | 0 | 0 | 40 % |
-| Dalmine 🔒 | 0 | 0 | 40 % |
+| Dalmine 🔒 | 70 | 100 | 40 % |
+| Dambel | – | – | 0 % |
+| Danta di Cadore 🔒 | 0 | 0 | 40 % |
 | Darfo Boario Terme | – | – | 0 % |
 | Dasa' 🔒 | 0 | 0 | 40 % |
 | Davagna | – | – | 0 % |
@@ -1706,10 +2012,12 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Delia 🔒 | 0 | 0 | 70 % |
 | Delianuova | 55,9 | 100 | 40 % |
 | Deliceto | 0 | 0 | 33,3 % |
-| Dello 🔒 | 0 | 0 | 40 % |
+| Dello 🔒 | 59,9 | 100 | 40 % |
 | Demonte | 4,6 | 9,1 | 36,7 % |
 | Denice 🔒 | 0 | 0 | 70 % |
+| Denno | – | – | 0 % |
 | Dernice | 0 | 0 | 33,3 % |
+| Derovere 🔒 | 0 | 0 | 40 % |
 | Desana | – | – | 0 % |
 | Desenzano del Garda | – | – | 0 % |
 | Desulo | – | – | 0 % |
@@ -1719,18 +2027,22 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Diano Marina | – | – | 0 % |
 | Diano San Pietro 🔒 | 0 | 0 | 40 % |
 | Diano d'Alba | – | – | 0 % |
+| Dimaro Folgarida | – | – | 0 % |
 | Dinami 🔒 | 0 | 0 | 40 % |
 | Dipignano | 44,6 | 81,8 | 36,7 % |
 | Diso 🔒 | 0 | 0 | 70 % |
 | Divignano | 7,1 | 12,5 | 26,7 % |
 | Dizzasco | – | – | 0 % |
+| Dobbiaco | – | – | 0 % |
 | Dogliani | – | – | 0 % |
 | Dogliola 🔒 | 0 | 0 | 70 % |
+| Dolce' | – | – | 0 % |
 | Dolceacqua 🔒 | 0 | 0 | 70 % |
 | Dolcedo 🔒 | 0 | 0 | 70 % |
 | Dolianova 🔒 | 0 | 0 | 40 % |
 | Domanico | 27,7 | 60 | 33,3 % |
 | Domaso 🔒 | 0 | 0 | 70 % |
+| Domegge di Cadore | – | – | 0 % |
 | Domicella 🔒 | 0 | 0 | 70 % |
 | Domus De Maria | 63,3 | 100 | 40 % |
 | Domusnovas 🔒 | 0 | 0 | 70 % |
@@ -1739,16 +2051,22 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Donori 🔒 | 0 | 0 | 40 % |
 | Dorgali 🔒 | 0 | 0 | 40 % |
 | Dormelletto | 41 | 60 | 33,3 % |
+| Dorno | 7,2 | 12,5 | 26,7 % |
+| Dosolo 🔒 | 0 | 0 | 40 % |
 | Dossena 🔒 | 0 | 0 | 40 % |
 | Dosso del Liro | – | – | 0 % |
 | Doues 🔒 | 0 | 0 | 40 % |
+| Dovera 🔒 | 0 | 0 | 70 % |
 | Dragoni 🔒 | 0 | 0 | 70 % |
 | Drapia | – | – | 0 % |
+| Drena | – | – | 0 % |
 | Dresano 🔒 | 0 | 0 | 40 % |
+| Dro | – | – | 0 % |
 | Dronero | – | – | 0 % |
 | Druento | 0 | 0 | 26,7 % |
 | Dualchi | – | – | 0 % |
 | Dubino 🔒 | 0 | 0 | 70 % |
+| Dueville 🔒 | 0 | 0 | 70 % |
 | Dugenta | – | – | 0 % |
 | Dumenza | – | – | 0 % |
 | Duno | – | – | 0 % |
@@ -1757,18 +2075,22 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Dusino San Michele | – | – | 0 % |
 | Eboli | – | – | 0 % |
 | Edolo | – | – | 0 % |
+| Egna | – | – | 0 % |
 | Elice | – | – | 0 % |
 | Elini 🔒 | 0 | 0 | 40 % |
 | Elmas 🔒 | 0 | 0 | 70 % |
 | Elva | 0 | 0 | 20 % |
 | Emarese 🔒 | 0 | 0 | 70 % |
-| Endine Gaiano 🔒 | 0 | 0 | 40 % |
+| Endine Gaiano 🔒 | 51,4 | 83,3 | 40 % |
+| Enego 🔒 | 0 | 0 | 40 % |
 | Enna | 59,2 | 91,7 | 40 % |
 | Entracque 🔒 | 0 | 0 | 70 % |
 | Entratico | – | – | 0 % |
 | Envie | 8,3 | 9,1 | 36,7 % |
 | Episcopia 🔒 | 0 | 0 | 40 % |
 | Erba 🔒 | 0 | 0 | 40 % |
+| Erbe' 🔒 | 0 | 0 | 70 % |
+| Erbezzo 🔒 | 0 | 0 | 70 % |
 | Erbusco 🔒 | 0 | 0 | 70 % |
 | Erchie 🔒 | 0 | 0 | 40 % |
 | Ercolano | – | – | 0 % |
@@ -1794,7 +2116,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Fagnano Alto | – | – | 0 % |
 | Fagnano Castello | – | – | 0 % |
 | Fagnano Olona 🔒 | 0 | 0 | 40 % |
+| Fai della Paganella | – | – | 0 % |
 | Faicchio | – | – | 0 % |
+| Falcade | – | – | 0 % |
 | Falciano del Massico 🔒 | 0 | 0 | 40 % |
 | Falconara Albanese 🔒 | 0 | 0 | 70 % |
 | Falcone | – | – | 0 % |
@@ -1803,17 +2127,20 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Fallo | – | – | 0 % |
 | Faloppio | – | – | 0 % |
 | Falvaterra 🔒 | 0 | 0 | 70 % |
+| Falzes | – | – | 0 % |
 | Fano Adriano 🔒 | 0 | 0 | 70 % |
 | Fara Filiorum Petri | – | – | 0 % |
-| Fara Gera D'Adda 🔒 | 0 | 0 | 40 % |
+| Fara Gera D'Adda 🔒 | 52,6 | 83,3 | 40 % |
 | Fara In Sabina 🔒 | 0 | 0 | 40 % |
 | Fara Novarese | – | – | 0 % |
-| Fara Olivana Con Sola | – | – | 0 % |
+| Fara Olivana Con Sola | 8,5 | 9,1 | 36,7 % |
 | Fara San Martino | – | – | 0 % |
+| Fara Vicentino 🔒 | 0 | 0 | 70 % |
 | Fardella | – | – | 0 % |
 | Farigliano 🔒 | 0 | 0 | 70 % |
 | Farindola 🔒 | 0 | 0 | 40 % |
 | Farnese | – | – | 0 % |
+| Farra di Soligo 🔒 | 0 | 0 | 70 % |
 | Fasano 🔒 | 0 | 0 | 70 % |
 | Fascia | – | – | 0 % |
 | Faule | 7,9 | 9,1 | 36,7 % |
@@ -1825,6 +2152,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Feletto | – | – | 0 % |
 | Felitto 🔒 | 0 | 0 | 40 % |
 | Felizzano | 8,9 | 11,1 | 30 % |
+| Feltre 🔒 | 0 | 0 | 40 % |
 | Fenegro' 🔒 | 0 | 0 | 70 % |
 | Fenestrelle | – | – | 0 % |
 | Fenis 🔒 | 0 | 0 | 70 % |
@@ -1834,16 +2162,22 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Feroleto Antico | – | – | 0 % |
 | Feroleto della Chiesa 🔒 | 0 | 0 | 40 % |
 | Ferrandina | – | – | 0 % |
+| Ferrara di Monte Baldo 🔒 | 0 | 0 | 70 % |
 | Ferrazzano 🔒 | 0 | 0 | 40 % |
+| Ferrera Erbognone 🔒 | 0 | 0 | 70 % |
 | Ferrera di Varese 🔒 | 0 | 0 | 70 % |
 | Ferrere | 10,2 | 10 | 33,3 % |
 | Ferruzzano 🔒 | 0 | 0 | 40 % |
 | Fiamignano | 43,6 | 63,6 | 36,7 % |
 | Fiano | – | – | 0 % |
 | Fiano Romano | – | – | 0 % |
+| Fiave' | – | – | 0 % |
 | Ficarazzi 🔒 | 0 | 0 | 70 % |
 | Ficarra 🔒 | 0 | 0 | 70 % |
-| Fiesse | – | – | 0 % |
+| Fie' Allo Sciliar | – | – | 0 % |
+| Fierozzo | – | – | 0 % |
+| Fiesco 🔒 | 0 | 0 | 40 % |
+| Fiesse | 55,1 | 100 | 36,7 % |
 | Figino Serenza 🔒 | 0 | 0 | 40 % |
 | Figline Vegliaturo | 41,1 | 80 | 33,3 % |
 | Filacciano 🔒 | 0 | 0 | 70 % |
@@ -1853,11 +2187,12 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Filettino 🔒 | 0 | 0 | 70 % |
 | Filetto 🔒 | 0 | 0 | 70 % |
 | Filiano | – | – | 0 % |
+| Filighera 🔒 | 0 | 0 | 70 % |
 | Filignano 🔒 | 0 | 0 | 70 % |
 | Filogaso | 29,8 | 55,6 | 30 % |
 | Finale Ligure | – | – | 0 % |
 | Fino Mornasco 🔒 | 0 | 0 | 70 % |
-| Fino del Monte | – | – | 0 % |
+| Fino del Monte | 4,4 | 8,3 | 40 % |
 | Fiorano Al Serio 🔒 | 0 | 0 | 70 % |
 | Fiorano Canavese | – | – | 0 % |
 | Firmo | 44,2 | 72,7 | 36,7 % |
@@ -1880,6 +2215,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Foglianise | – | – | 0 % |
 | Foglizzo | – | – | 0 % |
 | Foiano di Val Fortore 🔒 | 0 | 0 | 70 % |
+| Folgaria | – | – | 0 % |
+| Follina 🔒 | 0 | 0 | 40 % |
 | Follo 🔒 | 0 | 0 | 70 % |
 | Fondachelli Fantina | – | – | 0 % |
 | Fondi 🔒 | 0 | 0 | 70 % |
@@ -1888,15 +2225,18 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Fontana Liri | – | – | 0 % |
 | Fontanarosa | 4,8 | 9,1 | 36,7 % |
 | Fontanella 🔒 | 0 | 0 | 70 % |
+| Fontanelle 🔒 | 0 | 0 | 40 % |
 | Fontaneto D'Agogna | – | – | 0 % |
 | Fontanetto Po | – | – | 0 % |
 | Fontanigorda 🔒 | 0 | 0 | 70 % |
 | Fontanile | 0 | 0 | 36,7 % |
+| Fonte 🔒 | 0 | 0 | 70 % |
 | Fonte Nuova 🔒 | 0 | 0 | 40 % |
 | Fontecchio | – | – | 0 % |
 | Fontechiari | – | – | 0 % |
 | Fontegreca 🔒 | 0 | 0 | 40 % |
 | Fonteno | – | – | 0 % |
+| Fonzaso 🔒 | 0 | 0 | 70 % |
 | Foppolo 🔒 | 0 | 0 | 70 % |
 | Forano | 59,7 | 100 | 40 % |
 | Forchia | – | – | 0 % |
@@ -1910,16 +2250,21 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Formello | 55,6 | 100 | 26,7 % |
 | Formia 🔒 | 0 | 0 | 40 % |
 | Formicola 🔒 | 0 | 0 | 70 % |
+| Formigara | – | – | 0 % |
 | Formigliana | 0 | 0 | 30 % |
+| Fornace | – | – | 0 % |
 | Fornelli 🔒 | 0 | 0 | 40 % |
 | Forno Canavese | – | – | 0 % |
 | Fornovo San Giovanni | – | – | 0 % |
+| Fortezza | – | – | 0 % |
+| Fortunago | – | – | 0 % |
 | Forza D'Agro' | – | – | 0 % |
 | Fossa 🔒 | 0 | 0 | 70 % |
 | Fossacesia | 58,8 | 83,3 | 40 % |
 | Fossalto 🔒 | 0 | 0 | 40 % |
 | Fossano | 63,9 | 90 | 33,3 % |
 | Fossato Serralta 🔒 | 0 | 0 | 70 % |
+| Foza 🔒 | 0 | 0 | 70 % |
 | Frabosa Soprana | 9 | 9,1 | 36,7 % |
 | Frabosa Sottana | – | – | 0 % |
 | Fraconalto | – | – | 0 % |
@@ -1939,8 +2284,10 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Francofonte 🔒 | 0 | 0 | 70 % |
 | Francolise 🔒 | 0 | 0 | 70 % |
 | Frascaro | 16,1 | 20 | 16,7 % |
+| Frascarolo | – | – | 0 % |
 | Frascati 🔒 | 0 | 0 | 70 % |
 | Frascineto | 0 | 0 | 30 % |
+| Frassilongo | – | – | 0 % |
 | Frassinello Monferrato | – | – | 0 % |
 | Frassineto Po | – | – | 0 % |
 | Frassinetto | – | – | 0 % |
@@ -1950,6 +2297,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Frattamaggiore | – | – | 0 % |
 | Frattaminore | – | – | 0 % |
 | Frazzano' 🔒 | 0 | 0 | 40 % |
+| Fregona 🔒 | 0 | 0 | 40 % |
 | Fresagrandinaria 🔒 | 0 | 0 | 70 % |
 | Fresonara 🔒 | 0 | 0 | 40 % |
 | Frigento 🔒 | 0 | 0 | 70 % |
@@ -1963,7 +2311,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Frugarolo 🔒 | 0 | 0 | 70 % |
 | Fubine Monferrato | – | – | 0 % |
 | Fuipiano Valle Imagna | – | – | 0 % |
+| Fumane 🔒 | 0 | 0 | 40 % |
 | Fumone | 0 | 0 | 36,7 % |
+| Funes | – | – | 0 % |
 | Furci | 58,3 | 100 | 23,3 % |
 | Furci Siculo | – | – | 0 % |
 | Furnari | 0 | 0 | 30 % |
@@ -1972,18 +2322,22 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Fuscaldo | 60,9 | 100 | 33,3 % |
 | Fusine 🔒 | 0 | 0 | 70 % |
 | Futani 🔒 | 0 | 0 | 40 % |
+| Gabbioneta Binanuova | – | – | 0 % |
 | Gabiano | – | – | 0 % |
 | Gaby 🔒 | 0 | 0 | 40 % |
+| Gadesco Pieve Delmona | – | – | 0 % |
 | Gadoni | – | – | 0 % |
 | Gaeta | – | – | 0 % |
 | Gaggi 🔒 | 0 | 0 | 70 % |
-| Gaggiano 🔒 | 0 | 0 | 40 % |
+| Gaggiano 🔒 | 70,3 | 100 | 40 % |
 | Gagliano Aterno | – | – | 0 % |
 | Gagliano Castelferrato | – | – | 0 % |
 | Gagliano del Capo | – | – | 0 % |
 | Gagliato | 41,3 | 87,5 | 26,7 % |
+| Gaiarine 🔒 | 0 | 0 | 40 % |
 | Gaiola | 0 | 0 | 33,3 % |
 | Gairo 🔒 | 0 | 0 | 70 % |
+| Gais | – | – | 0 % |
 | Galati Mamertino | 58,9 | 90,9 | 36,7 % |
 | Galatina 🔒 | 0 | 0 | 40 % |
 | Galatone 🔒 | 0 | 0 | 70 % |
@@ -1992,9 +2346,11 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Gallese 🔒 | 0 | 0 | 70 % |
 | Galliate | – | – | 0 % |
 | Galliate Lombardo | – | – | 0 % |
+| Galliavola 🔒 | 0 | 0 | 70 % |
 | Gallicano nel Lazio 🔒 | 0 | 0 | 70 % |
 | Gallicchio 🔒 | 0 | 0 | 40 % |
 | Gallinaro 🔒 | 0 | 0 | 70 % |
+| Gallio 🔒 | 0 | 0 | 70 % |
 | Gallipoli | – | – | 0 % |
 | Gallo Matese 🔒 | 0 | 0 | 40 % |
 | Gallodoro | – | – | 0 % |
@@ -2002,9 +2358,12 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Galtelli | – | – | 0 % |
 | Gamalero | – | – | 0 % |
 | Gambara 🔒 | 0 | 0 | 40 % |
+| Gambarana | – | – | 0 % |
 | Gambasca | – | – | 0 % |
 | Gambatesa 🔒 | 0 | 0 | 70 % |
+| Gambellara | – | – | 0 % |
 | Gamberale | 13,3 | 28,6 | 23,3 % |
+| Gambolo' | – | – | 0 % |
 | Gandellino | – | – | 0 % |
 | Gandino 🔒 | 0 | 0 | 40 % |
 | Gandosso 🔒 | 0 | 0 | 70 % |
@@ -2013,12 +2372,16 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Garbagna | – | – | 0 % |
 | Garbagna Novarese | – | – | 0 % |
 | Garbagnate Milanese 🔒 | 0 | 0 | 70 % |
+| Garda | – | – | 0 % |
 | Gardone Riviera | – | – | 0 % |
 | Gardone Val Trompia 🔒 | 0 | 0 | 40 % |
 | Garessio | – | – | 0 % |
 | Gargallo | – | – | 0 % |
+| Gargazzone - Gemeinde Gargazon | – | – | 0 % |
 | Gargnano | – | – | 0 % |
+| Garlasco | – | – | 0 % |
 | Garlenda 🔒 | 0 | 0 | 70 % |
+| Garniga Terme | – | – | 0 % |
 | Garzeno 🔒 | 0 | 0 | 40 % |
 | Garzigliana | – | – | 0 % |
 | Gasperina 🔒 | 0 | 0 | 70 % |
@@ -2031,11 +2394,15 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Gavignano | – | – | 0 % |
 | Gavirate | – | – | 0 % |
 | Gavoi | – | – | 0 % |
+| Gazoldo Degli Ippoliti | – | – | 0 % |
 | Gazzada Schianno 🔒 | 0 | 0 | 40 % |
 | Gazzaniga 🔒 | 0 | 0 | 40 % |
+| Gazzo Veronese 🔒 | 0 | 0 | 70 % |
+| Gazzuolo | – | – | 0 % |
 | Gela 🔒 | 0 | 0 | 40 % |
 | Gemonio 🔒 | 0 | 0 | 70 % |
 | Genazzano 🔒 | 0 | 0 | 40 % |
+| Genivolta | – | – | 0 % |
 | Genola | – | – | 0 % |
 | Genoni | – | – | 0 % |
 | Genova | – | – | 0 % |
@@ -2046,12 +2413,14 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Gerace 🔒 | 0 | 0 | 70 % |
 | Geraci Siculo | 64,1 | 100 | 30 % |
 | Gerano | – | – | 0 % |
+| Gerenzago | – | – | 0 % |
 | Gerenzano 🔒 | 0 | 0 | 40 % |
 | Gergei 🔒 | 0 | 0 | 40 % |
 | Germagnano | – | – | 0 % |
 | Germignaga | – | – | 0 % |
 | Gerocarne | 30,4 | 37,5 | 26,7 % |
 | Gerola Alta 🔒 | 0 | 0 | 70 % |
+| Gerre de' Caprioli | – | – | 0 % |
 | Gesico 🔒 | 0 | 0 | 70 % |
 | Gessate | – | – | 0 % |
 | Gessopalena | – | – | 0 % |
@@ -2060,7 +2429,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Ghedi | – | – | 0 % |
 | Ghemme | – | – | 0 % |
 | Ghilarza | – | – | 0 % |
-| Ghisalba | – | – | 0 % |
+| Ghisalba | 49,2 | 100 | 40 % |
 | Ghislarengo 🔒 | 0 | 0 | 70 % |
 | Giaglione | – | – | 0 % |
 | Gianico | – | – | 0 % |
@@ -2072,6 +2441,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Giarre | 57 | 100 | 40 % |
 | Giave | – | – | 0 % |
 | Giaveno | – | – | 0 % |
+| Giavera del Montello 🔒 | 0 | 0 | 70 % |
 | Giba | 37 | 66,7 | 40 % |
 | Gibellina 🔒 | 0 | 0 | 40 % |
 | Giffone 🔒 | 0 | 0 | 40 % |
@@ -2091,6 +2461,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Gioiosa Jonica 🔒 | 0 | 0 | 40 % |
 | Gioiosa Marea 🔒 | 0 | 0 | 70 % |
 | Giovinazzo | – | – | 0 % |
+| Giovo | – | – | 0 % |
 | Girasole | – | – | 0 % |
 | Girifalco | 59,5 | 100 | 36,7 % |
 | Gissi 🔒 | 0 | 0 | 70 % |
@@ -2102,21 +2473,31 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Giulianova 🔒 | 0 | 0 | 40 % |
 | Giungano | – | – | 0 % |
 | Giurdignano | – | – | 0 % |
+| Giussago | – | – | 0 % |
 | Giustenice 🔒 | 0 | 0 | 70 % |
+| Giustino | – | – | 0 % |
 | Giusvalla | – | – | 0 % |
 | Givoletto | – | – | 0 % |
 | Gizzeria | 49,1 | 87,5 | 26,7 % |
+| Glorenza | – | – | 0 % |
+| Godega di Sant'Urbano | – | – | 0 % |
+| Godiasco Salice Terme | 8,3 | 8,3 | 40 % |
 | Godrano 🔒 | 0 | 0 | 70 % |
+| Goito | – | – | 0 % |
 | Golasecca | – | – | 0 % |
+| Golferenzo | – | – | 0 % |
 | Golfo Aranci 🔒 | 0 | 0 | 70 % |
+| Gombito | – | – | 0 % |
 | Goni 🔒 | 0 | 0 | 70 % |
 | Gonnesa | – | – | 0 % |
 | Gonnoscodina 🔒 | 0 | 0 | 40 % |
 | Gonnosfanadiga | 72,6 | 100 | 30 % |
 | Gonnosno' | – | – | 0 % |
 | Gonnostramatza | – | – | 0 % |
+| Gonzaga | – | – | 0 % |
 | Gordona 🔒 | 0 | 0 | 70 % |
 | Gorga 🔒 | 0 | 0 | 70 % |
+| Gorgo al Monticano 🔒 | 0 | 0 | 70 % |
 | Gorgoglione 🔒 | 0 | 0 | 40 % |
 | Gorgonzola 🔒 | 0 | 0 | 40 % |
 | Goriano Sicoli 🔒 | 0 | 0 | 40 % |
@@ -2128,8 +2509,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Gorno 🔒 | 0 | 0 | 70 % |
 | Gorreto 🔒 | 0 | 0 | 70 % |
 | Gorzegno | 4,6 | 9,1 | 36,7 % |
+| Gosaldo | – | – | 0 % |
 | Gottasecca | 7,9 | 9,1 | 36,7 % |
-| Gottolengo 🔒 | 0 | 0 | 40 % |
+| Gottolengo 🔒 | 66,8 | 100 | 40 % |
 | Govone | 10,8 | 11,1 | 30 % |
 | Gozzano | 0 | 0 | 40 % |
 | Gradoli | 63 | 100 | 36,7 % |
@@ -2146,6 +2528,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Grassobbio | – | – | 0 % |
 | Gratteri 🔒 | 0 | 0 | 70 % |
 | Gravedona Ed Uniti 🔒 | 0 | 0 | 70 % |
+| Gravellona Lomellina | – | – | 0 % |
 | Gravere | – | – | 0 % |
 | Gravina In Puglia | 68,4 | 100 | 33,3 % |
 | Gravina di Catania | – | – | 0 % |
@@ -2159,16 +2542,21 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Gressoney-Saint-Jean | – | – | 0 % |
 | Gressoney-la-trinite' | – | – | 0 % |
 | Grezzago | – | – | 0 % |
+| Grezzana | – | – | 0 % |
 | Griante | 61,9 | 88,9 | 30 % |
 | Gricignano di Aversa 🔒 | 0 | 0 | 70 % |
 | Grignasco | – | – | 0 % |
+| Grigno 🔒 | 0 | 0 | 70 % |
 | Grimaldi | 41,5 | 88,9 | 30 % |
 | Grinzane Cavour | 7,9 | 9,1 | 36,7 % |
+| Grisignano di Zocco | – | – | 0 % |
 | Grisolia 🔒 | 0 | 0 | 70 % |
 | Grognardo | – | – | 0 % |
-| Gromo | – | – | 0 % |
+| Gromo | 58,9 | 100 | 36,7 % |
 | Grondona | – | – | 0 % |
 | Grone | – | – | 0 % |
+| Grontardo 🔒 | 0 | 0 | 40 % |
+| Gropello Cairoli | – | – | 0 % |
 | Groscavallo | – | – | 0 % |
 | Grosio 🔒 | 0 | 0 | 40 % |
 | Grosotto 🔒 | 0 | 0 | 40 % |
@@ -2182,10 +2570,12 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Grottole 🔒 | 0 | 0 | 70 % |
 | Grottolella 🔒 | 0 | 0 | 70 % |
 | Grugliasco | 68,6 | 100 | 30 % |
+| Grumello Cremonese ed Uniti | – | – | 0 % |
 | Grumello del Monte | – | – | 0 % |
 | Grumento Nova 🔒 | 0 | 0 | 70 % |
 | Grumo Appula 🔒 | 0 | 0 | 70 % |
 | Grumo Nevano 🔒 | 0 | 0 | 40 % |
+| Grumolo delle Abbadesse 🔒 | 0 | 0 | 70 % |
 | Guagnano | 66 | 91,7 | 40 % |
 | Gualtieri Sicamino' | – | – | 0 % |
 | Guamaggiore | 41,9 | 70 | 33,3 % |
@@ -2205,16 +2595,20 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Guazzora | – | – | 0 % |
 | Gudo Visconti 🔒 | 0 | 0 | 70 % |
 | Guglionesi 🔒 | 0 | 0 | 70 % |
+| Guidizzolo 🔒 | 0 | 0 | 40 % |
 | Guidonia Montecelio | – | – | 0 % |
 | Guilmi | 36 | 66,7 | 20 % |
 | Guspini | – | – | 0 % |
 | Gussago 🔒 | 0 | 0 | 70 % |
+| Gussola 🔒 | 0 | 0 | 40 % |
 | Hone 🔒 | 0 | 0 | 40 % |
 | Idro 🔒 | 0 | 0 | 70 % |
 | Iglesias | – | – | 0 % |
 | Igliano | 0 | 0 | 33,3 % |
 | Ilbono 🔒 | 0 | 0 | 70 % |
+| Illasi 🔒 | 0 | 0 | 70 % |
 | Illorai | – | – | 0 % |
+| Imer | – | – | 0 % |
 | Imperia | – | – | 0 % |
 | Inarzo | 68,5 | 100 | 33,3 % |
 | Incisa Scapaccino | – | – | 0 % |
@@ -2224,6 +2618,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Introd 🔒 | 0 | 0 | 70 % |
 | Introdacqua 🔒 | 0 | 0 | 40 % |
 | Inverigo 🔒 | 0 | 0 | 70 % |
+| Inverno e Monteleone | 6,6 | 9,1 | 36,7 % |
 | Inverso Pinasca | 0 | 0 | 30 % |
 | Inveruno 🔒 | 0 | 0 | 70 % |
 | Invorio | – | – | 0 % |
@@ -2237,14 +2632,19 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Ischia di Castro 🔒 | 0 | 0 | 70 % |
 | Ischitella 🔒 | 0 | 0 | 70 % |
 | Iseo 🔒 | 0 | 0 | 70 % |
+| Isera | – | – | 0 % |
 | Isernia | – | – | 0 % |
 | Isili 🔒 | 0 | 0 | 40 % |
 | Isnello 🔒 | 0 | 0 | 70 % |
 | Isola D'Asti | 8,5 | 10 | 33,3 % |
+| Isola Dovarese 🔒 | 0 | 0 | 40 % |
+| Isola Rizza 🔒 | 0 | 0 | 40 % |
 | Isola Sant'Antonio | 55,8 | 90,9 | 36,7 % |
+| Isola Vicentina 🔒 | 0 | 0 | 70 % |
 | Isola del Cantone 🔒 | 0 | 0 | 40 % |
 | Isola del Gran Sasso | – | – | 0 % |
 | Isola del Liri 🔒 | 0 | 0 | 40 % |
+| Isola della Scala | – | – | 0 % |
 | Isola delle Femmine 🔒 | 0 | 0 | 70 % |
 | Isola di Capo Rizzuto | 61,5 | 100 | 36,7 % |
 | Isola di Fondra 🔒 | 0 | 0 | 70 % |
@@ -2259,11 +2659,13 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Issime 🔒 | 0 | 0 | 40 % |
 | Isso | – | – | 0 % |
 | Issogne 🔒 | 0 | 0 | 40 % |
+| Istrana 🔒 | 0 | 0 | 70 % |
 | Itala | – | – | 0 % |
 | Itri 🔒 | 0 | 0 | 40 % |
 | Ittireddu 🔒 | 0 | 0 | 40 % |
 | Ittiri | – | – | 0 % |
 | Ivrea 🔒 | 0 | 0 | 70 % |
+| Izano 🔒 | 0 | 0 | 70 % |
 | Jacurso | – | – | 0 % |
 | Jelsi 🔒 | 0 | 0 | 70 % |
 | Jenne | – | – | 0 % |
@@ -2282,43 +2684,57 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | La Salle 🔒 | 0 | 0 | 40 % |
 | La Spezia | – | – | 0 % |
 | La Thuile 🔒 | 0 | 0 | 40 % |
+| La Valle | – | – | 0 % |
+| La Valle Agordina 🔒 | 0 | 0 | 70 % |
 | Labico | 56,7 | 90,9 | 36,7 % |
 | Labro | – | – | 0 % |
-| Lacchiarella 🔒 | 0 | 0 | 40 % |
+| Lacchiarella 🔒 | 65,9 | 100 | 40 % |
 | Lacco Ameno | – | – | 0 % |
 | Lacedonia 🔒 | 0 | 0 | 70 % |
+| Laces | – | – | 0 % |
 | Laconi | 4,4 | 8,3 | 40 % |
 | Ladispoli 🔒 | 0 | 0 | 70 % |
 | Laerru 🔒 | 0 | 0 | 40 % |
 | Laganadi 🔒 | 0 | 0 | 70 % |
+| Laghi 🔒 | 0 | 0 | 70 % |
 | Laglio 🔒 | 0 | 0 | 70 % |
 | Lagnasco | – | – | 0 % |
 | Lago 🔒 | 0 | 0 | 70 % |
 | Lagonegro 🔒 | 0 | 0 | 40 % |
+| Lagundo | – | – | 0 % |
 | Laigueglia | – | – | 0 % |
 | Lainate 🔒 | 0 | 0 | 40 % |
 | Laino | – | – | 0 % |
 | Laino Borgo 🔒 | 0 | 0 | 70 % |
 | Laino Castello 🔒 | 0 | 0 | 70 % |
+| Laion | – | – | 0 % |
+| Laives | – | – | 0 % |
 | Lallio 🔒 | 0 | 0 | 70 % |
 | Lama Dei Peligni | – | – | 0 % |
 | Lambrugo 🔒 | 0 | 0 | 70 % |
 | Lamezia Terme | 15,5 | 25 | 26,7 % |
+| Lamon 🔒 | 0 | 0 | 70 % |
 | Lampedusa e Linosa 🔒 | 0 | 0 | 70 % |
 | Lamporo | – | – | 0 % |
+| Lana | – | – | 0 % |
 | Lanciano | – | – | 0 % |
 | Landiona | – | – | 0 % |
+| Landriano 🔒 | 0 | 0 | 40 % |
+| Langosco 🔒 | 0 | 0 | 70 % |
 | Lanusei | – | – | 0 % |
 | Lanuvio | 64,1 | 100 | 33,3 % |
 | Lanzada 🔒 | 0 | 0 | 70 % |
 | Lanzo Torinese | 0 | 0 | 40 % |
 | Lapio | 28,6 | 50 | 40 % |
 | Lappano | 40 | 66,7 | 30 % |
+| Lardirago | – | – | 0 % |
 | Lariano 🔒 | 0 | 0 | 70 % |
 | Larino 🔒 | 0 | 0 | 70 % |
 | Las Plassas | 4,4 | 8,3 | 40 % |
+| Lasa | – | – | 0 % |
 | Lascari 🔒 | 0 | 0 | 70 % |
 | Lasnigo 🔒 | 0 | 0 | 70 % |
+| Lastebasse 🔒 | 0 | 0 | 70 % |
 | Latera | – | – | 0 % |
 | Laterza 🔒 | 0 | 0 | 70 % |
 | Latiano 🔒 | 0 | 0 | 40 % |
@@ -2327,6 +2743,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Lattarico | 35,8 | 63,6 | 36,7 % |
 | Laureana Cilento 🔒 | 0 | 0 | 70 % |
 | Laureana di Borrello | – | – | 0 % |
+| Lauregno | – | – | 0 % |
 | Laurenzana 🔒 | 0 | 0 | 70 % |
 | Lauria 🔒 | 0 | 0 | 70 % |
 | Lauriano | 0 | 0 | 36,7 % |
@@ -2334,15 +2751,21 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Laurito 🔒 | 0 | 0 | 70 % |
 | Lauro 🔒 | 0 | 0 | 70 % |
 | Lavagna | – | – | 0 % |
+| Lavagno | – | – | 0 % |
+| Lavarone 🔒 | 0 | 0 | 40 % |
 | Lavello | – | – | 0 % |
 | Lavena Ponte Tresa | – | – | 0 % |
 | Laveno Mombello 🔒 | 0 | 0 | 40 % |
 | Lavenone 🔒 | 0 | 0 | 70 % |
 | Laviano | 0 | 0 | 36,7 % |
+| Lavis | – | – | 0 % |
+| Lazise 🔒 | 0 | 0 | 70 % |
 | Lecce | – | – | 0 % |
 | Lecce nei Marsi | – | – | 0 % |
-| Leffe 🔒 | 0 | 0 | 40 % |
+| Ledro | – | – | 0 % |
+| Leffe 🔒 | 65,1 | 91,7 | 40 % |
 | Leggiuno | – | – | 0 % |
+| Legnago 🔒 | 0 | 0 | 70 % |
 | Legnano | – | – | 0 % |
 | Lei 🔒 | 0 | 0 | 70 % |
 | Leini' | – | – | 0 % |
@@ -2350,7 +2773,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Lemie | 0 | 0 | 30 % |
 | Leni | 0 | 0 | 36,7 % |
 | Lenna 🔒 | 0 | 0 | 70 % |
-| Leno 🔒 | 0 | 0 | 40 % |
+| Leno 🔒 | 59,4 | 83,3 | 40 % |
 | Lenola | 47,2 | 66,7 | 30 % |
 | Lenta | 0 | 0 | 33,3 % |
 | Lentella 🔒 | 0 | 0 | 70 % |
@@ -2377,6 +2800,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Levate 🔒 | 0 | 0 | 70 % |
 | Leverano | – | – | 0 % |
 | Levice | 0 | 0 | 36,7 % |
+| Levico Terme | – | – | 0 % |
 | Levone | – | – | 0 % |
 | Lezzeno 🔒 | 0 | 0 | 70 % |
 | Liberi 🔒 | 0 | 0 | 70 % |
@@ -2386,13 +2810,15 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Licodia Eubea | – | – | 0 % |
 | Lignana 🔒 | 0 | 0 | 70 % |
 | Lillianes 🔒 | 0 | 0 | 40 % |
+| Limana | – | – | 0 % |
 | Limatola 🔒 | 0 | 0 | 70 % |
 | Limbadi 🔒 | 0 | 0 | 40 % |
 | Limido Comasco 🔒 | 0 | 0 | 70 % |
 | Limina | – | – | 0 % |
 | Limone Piemonte | – | – | 0 % |
-| Limone sul Garda 🔒 | 0 | 0 | 40 % |
+| Limone sul Garda 🔒 | 42,6 | 58,3 | 40 % |
 | Limosano 🔒 | 0 | 0 | 40 % |
+| Linarolo | 63,4 | 100 | 40 % |
 | Linguaglossa 🔒 | 0 | 0 | 70 % |
 | Lioni 🔒 | 0 | 0 | 70 % |
 | Lipari 🔒 | 0 | 0 | 70 % |
@@ -2402,7 +2828,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Lisio 🔒 | 0 | 0 | 70 % |
 | Liveri | – | – | 0 % |
 | Livigno 🔒 | 0 | 0 | 40 % |
+| Livinallongo del Col di Lana | – | – | 0 % |
 | Livo (CO) 🔒 | 0 | 0 | 70 % |
+| Livo TN | – | – | 0 % |
 | Livorno Ferraris | – | – | 0 % |
 | Lizzanello 🔒 | 0 | 0 | 70 % |
 | Lizzano 🔒 | 0 | 0 | 40 % |
@@ -2424,18 +2852,25 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Lomazzo 🔒 | 0 | 0 | 70 % |
 | Lombardore | – | – | 0 % |
 | Lombriasco | 0 | 0 | 30 % |
+| Lomello | 7,6 | 8,3 | 40 % |
+| Lona-lases | – | – | 0 % |
 | Lonate Ceppino | 5 | 9,1 | 36,7 % |
 | Lonate Pozzolo | – | – | 0 % |
 | Lonato del Garda | – | – | 0 % |
 | Longano | – | – | 0 % |
-| Longhena 🔒 | 0 | 0 | 40 % |
+| Longare | – | – | 0 % |
+| Longarone | – | – | 0 % |
+| Longhena 🔒 | 47,7 | 75 | 40 % |
 | Longi | – | – | 0 % |
 | Longobardi | – | – | 0 % |
 | Longobucco 🔒 | 0 | 0 | 40 % |
 | Longone Sabino 🔒 | 0 | 0 | 40 % |
 | Longone al Segrino | – | – | 0 % |
+| Lonigo 🔒 | 0 | 0 | 70 % |
 | Loranze' 🔒 | 0 | 0 | 70 % |
+| Lorenzago di Cadore | – | – | 0 % |
 | Loreto Aprutino 🔒 | 0 | 0 | 70 % |
+| Loria 🔒 | 0 | 0 | 40 % |
 | Lorsica 🔒 | 0 | 0 | 70 % |
 | Losine | – | – | 0 % |
 | Lotzorai | – | – | 0 % |
@@ -2443,6 +2878,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Lovero 🔒 | 0 | 0 | 70 % |
 | Lozio | – | – | 0 % |
 | Lozza 🔒 | 0 | 0 | 70 % |
+| Lozzo di Cadore | – | – | 0 % |
 | Lozzolo | – | – | 0 % |
 | Lu e Cuccaro Monferrato 🔒 | 0 | 0 | 70 % |
 | Lubriano 🔒 | 0 | 0 | 70 % |
@@ -2452,12 +2888,14 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Lucito | – | – | 0 % |
 | Luco Dei Marsi 🔒 | 0 | 0 | 40 % |
 | Lucoli | – | – | 0 % |
+| Lugo di Vicenza 🔒 | 0 | 0 | 70 % |
 | Luino | – | – | 0 % |
 | Luisago | – | – | 0 % |
 | Lula 🔒 | 0 | 0 | 40 % |
 | Lumarzo | – | – | 0 % |
 | Lumezzane 🔒 | 0 | 0 | 40 % |
 | Lunamatrona | 8 | 8,3 | 40 % |
+| Lungavilla | – | – | 0 % |
 | Lungro | – | – | 0 % |
 | Luni | – | – | 0 % |
 | Luogosano | – | – | 0 % |
@@ -2469,9 +2907,12 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Luras | – | – | 0 % |
 | Lurate Caccivio 🔒 | 0 | 0 | 40 % |
 | Lusciano 🔒 | 0 | 0 | 70 % |
+| Luserna | – | – | 0 % |
 | Luserna San Giovanni | – | – | 0 % |
 | Lusernetta | – | – | 0 % |
+| Lusiana Conco 🔒 | 0 | 0 | 70 % |
 | Lusiglie' 🔒 | 0 | 0 | 70 % |
+| Luson | – | – | 0 % |
 | Lustra 🔒 | 0 | 0 | 70 % |
 | Luvinate 🔒 | 0 | 0 | 70 % |
 | Luzzana 🔒 | 0 | 0 | 40 % |
@@ -2489,12 +2930,15 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Macra | 0 | 0 | 36,7 % |
 | Maddaloni | – | – | 0 % |
 | Madesimo 🔒 | 0 | 0 | 70 % |
+| Madignano 🔒 | 0 | 0 | 70 % |
 | Madone | – | – | 0 % |
+| Madruzzo | – | – | 0 % |
 | Maenza | – | – | 0 % |
 | Mafalda | 55,1 | 100 | 36,7 % |
 | Magasa 🔒 | 0 | 0 | 70 % |
 | Magenta 🔒 | 0 | 0 | 40 % |
 | Maggiora | – | – | 0 % |
+| Magherno | – | – | 0 % |
 | Magisano 🔒 | 0 | 0 | 70 % |
 | Magliano Alfieri | – | – | 0 % |
 | Magliano Alpi | 0 | 0 | 40 % |
@@ -2505,21 +2949,28 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Maglie 🔒 | 0 | 0 | 70 % |
 | Magliolo | – | – | 0 % |
 | Maglione | – | – | 0 % |
+| Magnacavallo | – | – | 0 % |
 | Magnago | – | – | 0 % |
 | Magomadas | – | – | 0 % |
+| Magre' Sulla Strada Del Vino | – | – | 0 % |
 | Magreglio | – | – | 0 % |
 | Maida | – | – | 0 % |
 | Maiera' 🔒 | 0 | 0 | 70 % |
 | Maierato 🔒 | 0 | 0 | 70 % |
 | Maiori | – | – | 0 % |
-| Mairano | – | – | 0 % |
+| Mairano | 65,1 | 100 | 40 % |
 | Maissana | – | – | 0 % |
+| Malagnino | – | – | 0 % |
+| Malcesine | – | – | 0 % |
+| Male' | – | – | 0 % |
 | Malegno | – | – | 0 % |
 | Maletto 🔒 | 0 | 0 | 70 % |
 | Malfa | 45,2 | 80 | 33,3 % |
 | Malito 🔒 | 0 | 0 | 70 % |
 | Mallare | 8 | 8,3 | 40 % |
+| Malles Venosta | – | – | 0 % |
 | Malnate | – | – | 0 % |
+| Malo | – | – | 0 % |
 | Malonno | – | – | 0 % |
 | Malvagna | 30,6 | 72,7 | 36,7 % |
 | Malvicino | – | – | 0 % |
@@ -2540,8 +2991,10 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Maniace | 24,7 | 54,5 | 36,7 % |
 | Manocalzati 🔒 | 0 | 0 | 70 % |
 | Manoppello | – | – | 0 % |
+| Mansue' 🔒 | 0 | 0 | 40 % |
 | Manta | – | – | 0 % |
 | Mantello 🔒 | 0 | 0 | 70 % |
+| Mantova 🔒 | 0 | 0 | 40 % |
 | Manziana | 51,6 | 90 | 33,3 % |
 | Mapello 🔒 | 0 | 0 | 70 % |
 | Mappano | 0 | 0 | 36,7 % |
@@ -2551,10 +3004,13 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Marano Marchesato | – | – | 0 % |
 | Marano Principato | 64,5 | 100 | 33,3 % |
 | Marano Ticino | – | – | 0 % |
+| Marano Vicentino 🔒 | 0 | 0 | 70 % |
 | Marano di Napoli 🔒 | 0 | 0 | 40 % |
+| Marano di Valpolicella | – | – | 0 % |
 | Maranzana | – | – | 0 % |
 | Maratea | 0 | 0 | 40 % |
 | Marcallo con Casone | – | – | 0 % |
+| Marcaria | – | – | 0 % |
 | Marcedusa | 19,5 | 27,3 | 36,7 % |
 | Marcellina 🔒 | 0 | 0 | 70 % |
 | Marcellinara | – | – | 0 % |
@@ -2562,11 +3018,15 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Marcheno | – | – | 0 % |
 | Marchirolo | 9,4 | 10 | 33,3 % |
 | Marcianise 🔒 | 0 | 0 | 40 % |
+| Marcignago 🔒 | 0 | 0 | 70 % |
+| Marebbe | – | – | 0 % |
 | Marene | – | – | 0 % |
+| Mareno di Piave | – | – | 0 % |
 | Marentino | 0 | 0 | 30 % |
 | Maretto | 0 | 0 | 30 % |
 | Margarita | – | – | 0 % |
 | Margherita di Savoia | 58 | 100 | 33,3 % |
+| Mariana Mantovana 🔒 | 0 | 0 | 70 % |
 | Mariano Comense | – | – | 0 % |
 | Marianopoli 🔒 | 0 | 0 | 70 % |
 | Mariglianella 🔒 | 0 | 0 | 70 % |
@@ -2574,11 +3034,14 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Marina di Gioiosa Ionica 🔒 | 0 | 0 | 70 % |
 | Marineo 🔒 | 0 | 0 | 70 % |
 | Marino 🔒 | 0 | 0 | 70 % |
-| Marmentino | – | – | 0 % |
+| Marlengo | – | – | 0 % |
+| Marmentino | 25,9 | 45,5 | 36,7 % |
+| Marmirolo | – | – | 0 % |
 | Marmora | 0 | 0 | 33,3 % |
 | Marnate 🔒 | 0 | 0 | 40 % |
 | Marone | – | – | 0 % |
 | Maropati | 32,7 | 81,8 | 36,7 % |
+| Marostica 🔒 | 0 | 0 | 40 % |
 | Marrubiu | 71,3 | 100 | 33,3 % |
 | Marsaglia | 9 | 10 | 33,3 % |
 | Marsala | 67,9 | 100 | 36,7 % |
@@ -2586,6 +3049,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Marsicovetere | – | – | 0 % |
 | Marta 🔒 | 0 | 0 | 40 % |
 | Martano | 59,6 | 100 | 36,7 % |
+| Martello - Gemeinde Martell | – | – | 0 % |
+| Martignana di Po | – | – | 0 % |
 | Martignano | 56 | 81,8 | 36,7 % |
 | Martina Franca 🔒 | 0 | 0 | 40 % |
 | Martinengo | – | – | 0 % |
@@ -2596,6 +3061,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Martis | – | – | 0 % |
 | Martone 🔒 | 0 | 0 | 40 % |
 | Maruggio 🔒 | 0 | 0 | 40 % |
+| Marzano 🔒 | 0 | 0 | 70 % |
 | Marzano Appio 🔒 | 0 | 0 | 70 % |
 | Marzano di Nola | 0 | 0 | 36,7 % |
 | Marzi | 35,4 | 70 | 33,3 % |
@@ -2606,6 +3072,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Mascalucia | 70,1 | 100 | 40 % |
 | Maschito | – | – | 0 % |
 | Masciago Primo 🔒 | 0 | 0 | 70 % |
+| Maser 🔒 | 0 | 0 | 40 % |
+| Maserada sul Piave | – | – | 0 % |
 | Masio | – | – | 0 % |
 | Maslianico | – | – | 0 % |
 | Masone 🔒 | 0 | 0 | 70 % |
@@ -2614,6 +3082,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Massa di Somma 🔒 | 0 | 0 | 40 % |
 | Massafra 🔒 | 0 | 0 | 40 % |
 | Massello | – | – | 0 % |
+| Massimeno | – | – | 0 % |
 | Massimino | 10,8 | 12,5 | 26,7 % |
 | Massino Visconti | – | – | 0 % |
 | Masullas 🔒 | 0 | 0 | 40 % |
@@ -2630,11 +3099,15 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Mazzarra' Sant'Andrea | – | – | 0 % |
 | Mazzarrone 🔒 | 0 | 0 | 40 % |
 | Mazze' | – | – | 0 % |
+| Mazzin | – | – | 0 % |
 | Mazzo di Valtellina 🔒 | 0 | 0 | 40 % |
 | Meana Sardo | – | – | 0 % |
 | Meana di Susa | – | – | 0 % |
+| Mede 🔒 | 0 | 0 | 70 % |
 | Mediglia 🔒 | 0 | 0 | 40 % |
 | Medolago 🔒 | 0 | 0 | 70 % |
+| Medole | – | – | 0 % |
+| Meduna di Livenza 🔒 | 0 | 0 | 40 % |
 | Meina 🔒 | 0 | 0 | 40 % |
 | Melazzo | – | – | 0 % |
 | Mele | – | – | 0 % |
@@ -2653,13 +3126,16 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Melle | – | – | 0 % |
 | Mello 🔒 | 0 | 0 | 70 % |
 | Melpignano 🔒 | 0 | 0 | 70 % |
-| Melzo | – | – | 0 % |
+| Meltina | – | – | 0 % |
+| Melzo | 64,4 | 100 | 40 % |
 | Menaggio 🔒 | 0 | 0 | 70 % |
+| Menconico | – | – | 0 % |
 | Mendatica | – | – | 0 % |
 | Mendicino | – | – | 0 % |
 | Menfi 🔒 | 0 | 0 | 40 % |
 | Mentana | – | – | 0 % |
 | Merana | – | – | 0 % |
+| Merano | – | – | 0 % |
 | Mercallo | – | – | 0 % |
 | Mercato San Severino | 51,3 | 100 | 36,7 % |
 | Mercenasco | – | – | 0 % |
@@ -2673,11 +3149,20 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Mesoraca 🔒 | 0 | 0 | 70 % |
 | Messina | 71,1 | 100 | 30 % |
 | Meta 🔒 | 0 | 0 | 70 % |
+| Mezzana | – | – | 0 % |
+| Mezzana Bigli | – | – | 0 % |
+| Mezzana Rabattone | – | – | 0 % |
+| Mezzane di Sotto 🔒 | 0 | 0 | 70 % |
 | Mezzanego 🔒 | 0 | 0 | 70 % |
+| Mezzanino 🔒 | 0 | 0 | 70 % |
+| Mezzano | – | – | 0 % |
 | Mezzenile | 0 | 0 | 40 % |
+| Mezzocorona | – | – | 0 % |
 | Mezzojuso 🔒 | 0 | 0 | 70 % |
 | Mezzoldo 🔒 | 0 | 0 | 70 % |
+| Mezzolombardo | – | – | 0 % |
 | Mezzomerico | – | – | 0 % |
+| Miane 🔒 | 0 | 0 | 40 % |
 | Miasino | 0 | 0 | 40 % |
 | Micigliano 🔒 | 0 | 0 | 40 % |
 | Miggiano 🔒 | 0 | 0 | 70 % |
@@ -2697,6 +3182,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Milo 🔒 | 0 | 0 | 70 % |
 | Milzano | – | – | 0 % |
 | Mineo 🔒 | 0 | 0 | 40 % |
+| Minerbe 🔒 | 0 | 0 | 70 % |
 | Minervino Murge | – | – | 0 % |
 | Minervino di Lecce 🔒 | 0 | 0 | 70 % |
 | Minori 🔒 | 0 | 0 | 70 % |
@@ -2706,6 +3192,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Mirabella Imbaccari 🔒 | 0 | 0 | 70 % |
 | Mirabello Monferrato | – | – | 0 % |
 | Mirabello Sannitico 🔒 | 0 | 0 | 70 % |
+| Miradolo Terme | – | – | 0 % |
 | Miranda 🔒 | 0 | 0 | 40 % |
 | Mirto | – | – | 0 % |
 | Misano di Gera D'Adda | – | – | 0 % |
@@ -2718,6 +3205,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Modica 🔒 | 0 | 0 | 70 % |
 | Modolo 🔒 | 0 | 0 | 40 % |
 | Modugno 🔒 | 0 | 0 | 70 % |
+| Moena | – | – | 0 % |
+| Moglia | – | – | 0 % |
+| Mogliano Veneto | – | – | 0 % |
 | Mogorella | – | – | 0 % |
 | Mogoro 🔒 | 0 | 0 | 40 % |
 | Moiano 🔒 | 0 | 0 | 70 % |
@@ -2737,6 +3227,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Mollia | 7,2 | 8,3 | 40 % |
 | Molochio | – | – | 0 % |
 | Moltrasio 🔒 | 0 | 0 | 70 % |
+| Molveno | – | – | 0 % |
 | Mombaldone | 0 | 0 | 20 % |
 | Mombarcaro | – | – | 0 % |
 | Mombaruzzo | 9,8 | 10 | 33,3 % |
@@ -2757,6 +3248,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Monasterolo Casotto | 0 | 0 | 33,3 % |
 | Monasterolo del Castello 🔒 | 0 | 0 | 70 % |
 | Monasterolo di Savigliano | – | – | 0 % |
+| Monastier di Treviso 🔒 | 0 | 0 | 40 % |
 | Monastir 🔒 | 0 | 0 | 70 % |
 | Moncalieri | 66,6 | 100 | 33,3 % |
 | Moncalvo | – | – | 0 % |
@@ -2771,13 +3263,14 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Monesiglio | 7,5 | 9,1 | 36,7 % |
 | Monforte San Giorgio | 45,7 | 100 | 33,3 % |
 | Monforte d'Alba | 8,6 | 9,1 | 36,7 % |
+| Monfumo 🔒 | 0 | 0 | 70 % |
 | Mongardino 🔒 | 0 | 0 | 70 % |
 | Mongiana 🔒 | 0 | 0 | 40 % |
 | Mongiardino Ligure 🔒 | 0 | 0 | 40 % |
 | Mongiuffi Melia | – | – | 0 % |
 | Mongrassano | 56,8 | 83,3 | 40 % |
 | Monguzzo 🔒 | 0 | 0 | 70 % |
-| Moniga del Garda 🔒 | 0 | 0 | 40 % |
+| Moniga del Garda 🔒 | 68,5 | 100 | 40 % |
 | Monleale 🔒 | 0 | 0 | 40 % |
 | Monno | – | – | 0 % |
 | Monopoli | 72 | 100 | 40 % |
@@ -2789,6 +3282,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Montafia | 8,5 | 10 | 33,3 % |
 | Montagano 🔒 | 0 | 0 | 40 % |
 | Montagna in Valtellina 🔒 | 0 | 0 | 70 % |
+| Montagna sulla strada del vino | – | – | 0 % |
 | Montagnareale 🔒 | 0 | 0 | 70 % |
 | Montaguto 🔒 | 0 | 0 | 70 % |
 | Montalbano Elicona 🔒 | 0 | 0 | 40 % |
@@ -2803,6 +3297,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Montallegro | 53,5 | 100 | 36,7 % |
 | Montalto Carpasio | 5 | 9,1 | 36,7 % |
 | Montalto Dora | – | – | 0 % |
+| Montalto Pavese | – | – | 0 % |
 | Montalto Uffugo | 58,8 | 100 | 33,3 % |
 | Montalto di Castro 🔒 | 0 | 0 | 70 % |
 | Montanaro | – | – | 0 % |
@@ -2814,6 +3309,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Montauro 🔒 | 0 | 0 | 70 % |
 | Montazzoli | 58,5 | 100 | 26,7 % |
 | Monte Compatri 🔒 | 0 | 0 | 70 % |
+| Monte Cremasco | – | – | 0 % |
 | Monte Isola | – | – | 0 % |
 | Monte Porzio Catone | – | – | 0 % |
 | Monte Romano 🔒 | 0 | 0 | 40 % |
@@ -2822,14 +3318,22 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Monte San Giovanni Campano 🔒 | 0 | 0 | 40 % |
 | Monte San Giovanni in Sabina | – | – | 0 % |
 | Monte Sant'Angelo | 63,6 | 91,7 | 40 % |
+| Monte di Malo | – | – | 0 % |
 | Monte di Procida 🔒 | 0 | 0 | 40 % |
 | Montebello Ionico 🔒 | 0 | 0 | 40 % |
+| Montebello Vicentino | – | – | 0 % |
+| Montebello della Battaglia | – | – | 0 % |
 | Montebello di Bertona 🔒 | 0 | 0 | 40 % |
 | Montebello sul Sangro 🔒 | 0 | 0 | 70 % |
+| Montebelluna 🔒 | 0 | 0 | 70 % |
 | Montebruno 🔒 | 0 | 0 | 40 % |
 | Montebuono | 72,4 | 100 | 33,3 % |
 | Montecalvo Irpino | – | – | 0 % |
+| Montecalvo Versiggia | – | – | 0 % |
 | Montecastello 🔒 | 0 | 0 | 70 % |
+| Montecchia di Crosara | – | – | 0 % |
+| Montecchio Maggiore | – | – | 0 % |
+| Montecchio Precalcino 🔒 | 0 | 0 | 40 % |
 | Montechiaro D'Asti | 0 | 0 | 36,7 % |
 | Montechiaro d'Acqui | – | – | 0 % |
 | Montecilfone 🔒 | 0 | 0 | 70 % |
@@ -2845,9 +3349,12 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Montefino 🔒 | 0 | 0 | 70 % |
 | Monteflavio | – | – | 0 % |
 | Monteforte Cilento 🔒 | 0 | 0 | 40 % |
+| Monteforte D'Alpone | – | – | 0 % |
 | Monteforte Irpino 🔒 | 0 | 0 | 70 % |
 | Montefredane | – | – | 0 % |
 | Montefusco | – | – | 0 % |
+| Montegalda 🔒 | 0 | 0 | 70 % |
+| Montegaldella 🔒 | 0 | 0 | 70 % |
 | Montegioco 🔒 | 0 | 0 | 40 % |
 | Montegiordano | – | – | 0 % |
 | Montegrino Valtravaglia | – | – | 0 % |
@@ -2896,19 +3403,25 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Montesano sulla Marcellana 🔒 | 0 | 0 | 70 % |
 | Montesarchio 🔒 | 0 | 0 | 40 % |
 | Montescaglioso | – | – | 0 % |
+| Montescano | – | – | 0 % |
+| Montesegale | – | – | 0 % |
 | Montesilvano 🔒 | 0 | 0 | 40 % |
 | Monteu Roero | – | – | 0 % |
 | Monteu da Po | – | – | 0 % |
 | Montevago 🔒 | 0 | 0 | 70 % |
 | Monteverde 🔒 | 0 | 0 | 70 % |
+| Monteviale 🔒 | 0 | 0 | 40 % |
 | Montezemolo 🔒 | 0 | 0 | 70 % |
 | Monti | – | – | 0 % |
-| Monticelli Brusati | – | – | 0 % |
+| Monticelli Brusati | 68,5 | 90 | 33,3 % |
+| Monticelli Pavese | – | – | 0 % |
+| Monticello Conte Otto | – | – | 0 % |
 | Monticello D'Alba 🔒 | 0 | 0 | 70 % |
 | Montichiari 🔒 | 0 | 0 | 40 % |
 | Montiglio Monferrato | 8,3 | 8,3 | 40 % |
 | Montirone 🔒 | 0 | 0 | 40 % |
 | Montjovet 🔒 | 0 | 0 | 70 % |
+| Montodine | – | – | 0 % |
 | Montoggio | – | – | 0 % |
 | Montopoli di Sabina | 52 | 100 | 33,3 % |
 | Montorfano 🔒 | 0 | 0 | 70 % |
@@ -2916,8 +3429,11 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Montorio Nei Frentani | – | – | 0 % |
 | Montorio Romano 🔒 | 0 | 0 | 70 % |
 | Montoro | – | – | 0 % |
+| Montorso Vicentino 🔒 | 0 | 0 | 70 % |
 | Montresta 🔒 | 0 | 0 | 40 % |
+| Montu' Beccaria 🔒 | 0 | 0 | 70 % |
 | Monvalle 🔒 | 0 | 0 | 70 % |
+| Monzambano 🔒 | 0 | 0 | 70 % |
 | Morano Calabro | – | – | 0 % |
 | Morano Sul Po | – | – | 0 % |
 | Morazzone 🔒 | 0 | 0 | 40 % |
@@ -2925,11 +3441,14 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Morbello | – | – | 0 % |
 | Morciano di Leuca | 37,6 | 60 | 33,3 % |
 | Morcone | – | – | 0 % |
-| Morengo | – | – | 0 % |
+| Morengo | 63,4 | 90 | 33,3 % |
 | Mores 🔒 | 0 | 0 | 40 % |
 | Moretta | – | – | 0 % |
+| Morgano 🔒 | 0 | 0 | 40 % |
 | Morgex 🔒 | 0 | 0 | 70 % |
 | Morgongiori 🔒 | 0 | 0 | 70 % |
+| Mori | – | – | 0 % |
+| Moriago della Battaglia 🔒 | 0 | 0 | 70 % |
 | Moricone 🔒 | 0 | 0 | 40 % |
 | Morigerati 🔒 | 0 | 0 | 70 % |
 | Morimondo | – | – | 0 % |
@@ -2939,6 +3458,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Mormanno 🔒 | 0 | 0 | 70 % |
 | Mornago 🔒 | 0 | 0 | 70 % |
 | Mornese | – | – | 0 % |
+| Mornico Losana | – | – | 0 % |
 | Mornico al Serio 🔒 | 0 | 0 | 70 % |
 | Morolo | – | – | 0 % |
 | Morozzo | – | – | 0 % |
@@ -2946,9 +3466,13 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Morro D'Oro 🔒 | 0 | 0 | 40 % |
 | Morrone del Sannio 🔒 | 0 | 0 | 70 % |
 | Morsasco | – | – | 0 % |
+| Mortara 🔒 | 0 | 0 | 70 % |
+| Moscazzano | – | – | 0 % |
 | Moschiano | – | – | 0 % |
 | Mosciano Sant'Angelo | – | – | 0 % |
 | Moscufo | 53 | 90,9 | 36,7 % |
+| Moso in Passiria | – | – | 0 % |
+| Motta Baluffi | – | – | 0 % |
 | Motta Camastra 🔒 | 0 | 0 | 40 % |
 | Motta De' Conti | – | – | 0 % |
 | Motta Montecorvino | 56,7 | 91,7 | 40 % |
@@ -2957,11 +3481,14 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Motta Santa Lucia 🔒 | 0 | 0 | 70 % |
 | Motta Visconti | – | – | 0 % |
 | Motta d'Affermo | – | – | 0 % |
+| Motta di Livenza | – | – | 0 % |
 | Mottafollone | 0 | 0 | 33,3 % |
+| Motteggiana | – | – | 0 % |
 | Mottola 🔒 | 0 | 0 | 40 % |
 | Mozzagrogna | – | – | 0 % |
 | Mozzanica 🔒 | 0 | 0 | 40 % |
 | Mozzate 🔒 | 0 | 0 | 70 % |
+| Mozzecane 🔒 | 0 | 0 | 40 % |
 | Mozzo | – | – | 0 % |
 | Mugnano del Cardinale 🔒 | 0 | 0 | 40 % |
 | Mugnano di Napoli | – | – | 0 % |
@@ -2977,7 +3504,10 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Muscoline 🔒 | 0 | 0 | 70 % |
 | Musei 🔒 | 0 | 0 | 70 % |
 | Musso 🔒 | 0 | 0 | 70 % |
+| Mussolente | – | – | 0 % |
 | Mussomeli 🔒 | 0 | 0 | 70 % |
+| Nago-Torbole | – | – | 0 % |
+| Nalles | – | – | 0 % |
 | Napoli | – | – | 0 % |
 | Narbolia 🔒 | 0 | 0 | 70 % |
 | Narcao 🔒 | 0 | 0 | 40 % |
@@ -2987,11 +3517,14 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Narzole | 4,8 | 9,1 | 36,7 % |
 | Nasino 🔒 | 0 | 0 | 40 % |
 | Naso | – | – | 0 % |
+| Naturno | – | – | 0 % |
 | Nave 🔒 | 0 | 0 | 40 % |
 | Navelli 🔒 | 0 | 0 | 40 % |
+| Naz Sciaves | – | – | 0 % |
 | Nazzano | 38 | 50 | 26,7 % |
 | Ne | 55,3 | 100 | 26,7 % |
 | Nebbiuno 🔒 | 0 | 0 | 70 % |
+| Negrar di Valpolicella 🔒 | 0 | 0 | 70 % |
 | Neirone | – | – | 0 % |
 | Neive | – | – | 0 % |
 | Nembro | – | – | 0 % |
@@ -3001,6 +3534,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Nepi | 47,9 | 70 | 33,3 % |
 | Nereto 🔒 | 0 | 0 | 40 % |
 | Nerola 🔒 | 0 | 0 | 70 % |
+| Nervesa della Battaglia 🔒 | 0 | 0 | 70 % |
 | Nerviano 🔒 | 0 | 0 | 70 % |
 | Nespolo 🔒 | 0 | 0 | 70 % |
 | Nesso | – | – | 0 % |
@@ -3011,6 +3545,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Nibbiola | – | – | 0 % |
 | Nichelino | – | – | 0 % |
 | Nicolosi | 58,9 | 100 | 33,3 % |
+| Nicorvo 🔒 | 0 | 0 | 70 % |
 | Nicosia 🔒 | 0 | 0 | 40 % |
 | Nicotera 🔒 | 0 | 0 | 70 % |
 | Niella Belbo | 0 | 0 | 33,3 % |
@@ -3028,29 +3563,40 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Noci 🔒 | 0 | 0 | 70 % |
 | Nociglia 🔒 | 0 | 0 | 40 % |
 | Noepoli 🔒 | 0 | 0 | 70 % |
+| Nogara 🔒 | 0 | 0 | 70 % |
+| Nogaredo | – | – | 0 % |
+| Nogarole Rocca 🔒 | 0 | 0 | 40 % |
+| Nogarole Vicentino 🔒 | 0 | 0 | 70 % |
 | Noicattaro | 69,6 | 100 | 40 % |
 | Nola 🔒 | 0 | 0 | 70 % |
 | Nole | – | – | 0 % |
 | Noli | – | – | 0 % |
 | Nomaglio | – | – | 0 % |
+| Nomi | – | – | 0 % |
 | None | 0 | 0 | 33,3 % |
 | Noragugume | – | – | 0 % |
 | Norbello 🔒 | 0 | 0 | 70 % |
 | Norma | – | – | 0 % |
-| Nosate | – | – | 0 % |
+| Nosate | 0 | 0 | 36,7 % |
 | Notaresco | – | – | 0 % |
 | Noto | – | – | 0 % |
+| Nova Levante | – | – | 0 % |
+| Nova Ponente | – | – | 0 % |
 | Nova Siri | – | – | 0 % |
+| Novaledo | – | – | 0 % |
 | Novalesa | – | – | 0 % |
 | Novara | 71,7 | 100 | 40 % |
 | Novara di Sicilia | 44,3 | 88,9 | 30 % |
 | Novate Mezzola | – | – | 0 % |
 | Novate Milanese | – | – | 0 % |
+| Nove 🔒 | 0 | 0 | 70 % |
 | Novedrate 🔒 | 0 | 0 | 40 % |
+| Novella | – | – | 0 % |
 | Novello | 7,9 | 9,1 | 36,7 % |
+| Noventa Vicentina | – | – | 0 % |
 | Novi Ligure | – | – | 0 % |
 | Novi Velia 🔒 | 0 | 0 | 40 % |
-| Noviglio | – | – | 0 % |
+| Noviglio | 67,8 | 100 | 40 % |
 | Novoli | – | – | 0 % |
 | Nucetto | – | – | 0 % |
 | Nughedu San Nicolo' 🔒 | 0 | 0 | 70 % |
@@ -3073,9 +3619,11 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Ocre 🔒 | 0 | 0 | 40 % |
 | Odalengo Grande | – | – | 0 % |
 | Odalengo Piccolo | – | – | 0 % |
+| Oderzo | – | – | 0 % |
 | Odolo 🔒 | 0 | 0 | 70 % |
 | Ofena 🔒 | 0 | 0 | 70 % |
-| Offlaga 🔒 | 0 | 0 | 40 % |
+| Offanengo | – | – | 0 % |
+| Offlaga 🔒 | 45,5 | 75 | 40 % |
 | Oggiona con Santo Stefano 🔒 | 0 | 0 | 70 % |
 | Oglianico | – | – | 0 % |
 | Ogliastro Cilento 🔒 | 0 | 0 | 70 % |
@@ -3085,10 +3633,12 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Oleggio | – | – | 0 % |
 | Oleggio Castello | 0 | 0 | 33,3 % |
 | Olevano Romano 🔒 | 0 | 0 | 70 % |
+| Olevano di Lomellina | – | – | 0 % |
 | Olevano sul Tusciano 🔒 | 0 | 0 | 70 % |
 | Olgiate Comasco | – | – | 0 % |
 | Olgiate Olona | – | – | 0 % |
 | Oliena | – | – | 0 % |
+| Oliva Gessi | – | – | 0 % |
 | Olivadi | – | – | 0 % |
 | Oliveri | 62,8 | 100 | 33,3 % |
 | Oliveto Citra | – | – | 0 % |
@@ -3099,8 +3649,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Ollolai | 60,8 | 100 | 33,3 % |
 | Ollomont 🔒 | 0 | 0 | 40 % |
 | Olmedo | – | – | 0 % |
+| Olmeneta 🔒 | 0 | 0 | 40 % |
 | Olmo Gentile | 5 | 10 | 33,3 % |
-| Olmo al Brembo | – | – | 0 % |
+| Olmo al Brembo | 55,3 | 90,9 | 36,7 % |
 | Oltre il Colle | – | – | 0 % |
 | Oltressenda Alta 🔒 | 0 | 0 | 70 % |
 | Oltrona di San Mamette | – | – | 0 % |
@@ -3114,34 +3665,39 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Onifai | – | – | 0 % |
 | Oniferi 🔒 | 0 | 0 | 40 % |
 | Ono San Pietro | – | – | 0 % |
-| Onore | – | – | 0 % |
+| Onore | 5,2 | 9,1 | 36,7 % |
 | Onzo | 0 | 0 | 30 % |
 | Opera 🔒 | 0 | 0 | 70 % |
 | Opi 🔒 | 0 | 0 | 70 % |
+| Oppeano 🔒 | 0 | 0 | 70 % |
 | Oppido Lucano | – | – | 0 % |
 | Oppido Mamertina | 30 | 71,4 | 23,3 % |
+| Ora | – | – | 0 % |
 | Orani 🔒 | 0 | 0 | 40 % |
 | Oratino 🔒 | 0 | 0 | 40 % |
 | Orbassano | 61,5 | 91,7 | 40 % |
 | Orco Feglino | – | – | 0 % |
 | Ordona | 47,9 | 63,6 | 36,7 % |
 | Orero 🔒 | 0 | 0 | 70 % |
+| Orgiano 🔒 | 0 | 0 | 40 % |
 | Orgosolo | – | – | 0 % |
 | Oria | 63,8 | 100 | 36,7 % |
 | Oricola | – | – | 0 % |
 | Origgio | – | – | 0 % |
 | Orino | – | – | 0 % |
-| Orio Al Serio 🔒 | 0 | 0 | 40 % |
+| Orio Al Serio 🔒 | 62,1 | 91,7 | 40 % |
 | Orio Canavese | – | – | 0 % |
 | Oriolo | – | – | 0 % |
 | Oriolo Romano | – | – | 0 % |
 | Oristano | 66,1 | 91,7 | 40 % |
 | Ormea | – | – | 0 % |
+| Ormelle 🔒 | 0 | 0 | 40 % |
 | Ornica 🔒 | 0 | 0 | 70 % |
 | Orosei | – | – | 0 % |
 | Orotelli | – | – | 0 % |
 | Orria 🔒 | 0 | 0 | 70 % |
 | Orroli 🔒 | 0 | 0 | 40 % |
+| Orsago 🔒 | 0 | 0 | 40 % |
 | Orsara Bormida | – | – | 0 % |
 | Orsara di Puglia | 57,9 | 90,9 | 36,7 % |
 | Orsenigo 🔒 | 0 | 0 | 70 % |
@@ -3153,6 +3709,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Ortacesus 🔒 | 0 | 0 | 40 % |
 | Orte | 0 | 0 | 36,7 % |
 | Ortelle | – | – | 0 % |
+| Ortisei | – | – | 0 % |
 | Ortona | – | – | 0 % |
 | Ortona Dei Marsi | – | – | 0 % |
 | Ortovero | – | – | 0 % |
@@ -3160,8 +3717,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Ortueri 🔒 | 0 | 0 | 40 % |
 | Orune | – | – | 0 % |
 | Orvinio 🔒 | 0 | 0 | 70 % |
-| Orzinuovi 🔒 | 0 | 0 | 40 % |
-| Orzivecchi 🔒 | 0 | 0 | 40 % |
+| Orzinuovi 🔒 | 66 | 100 | 40 % |
+| Orzivecchi 🔒 | 61,2 | 91,7 | 40 % |
 | Osasco 🔒 | 0 | 0 | 70 % |
 | Osasio | 0 | 0 | 33,3 % |
 | Oschiri | – | – | 0 % |
@@ -3169,21 +3726,27 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Osiglia 🔒 | 0 | 0 | 70 % |
 | Osilo | – | – | 0 % |
 | Osini 🔒 | 0 | 0 | 70 % |
-| Osio Sopra 🔒 | 0 | 0 | 40 % |
-| Osio Sotto 🔒 | 0 | 0 | 40 % |
+| Osio Sopra 🔒 | 54,8 | 91,7 | 40 % |
+| Osio Sotto 🔒 | 66,4 | 100 | 40 % |
 | Ospedaletti | – | – | 0 % |
+| Ospedaletto (TN) | – | – | 0 % |
 | Ospedaletto D' Alpinolo | – | – | 0 % |
+| Ospitale di Cadore 🔒 | 0 | 0 | 70 % |
 | Ospitaletto | – | – | 0 % |
+| Ossana | – | – | 0 % |
 | Ossi 🔒 | 0 | 0 | 40 % |
 | Ossimo | – | – | 0 % |
-| Ossona | – | – | 0 % |
+| Ossona | 46,2 | 88,9 | 30 % |
 | Ostana | – | – | 0 % |
+| Ostiano 🔒 | 0 | 0 | 40 % |
+| Ostiglia 🔒 | 0 | 0 | 70 % |
 | Ostuni | – | – | 0 % |
 | Otranto 🔒 | 0 | 0 | 40 % |
 | Ottana 🔒 | 0 | 0 | 70 % |
 | Ottati 🔒 | 0 | 0 | 70 % |
 | Ottaviano | 43,3 | 75 | 40 % |
 | Ottiglio | – | – | 0 % |
+| Ottobiano 🔒 | 0 | 0 | 70 % |
 | Oulx | 49,1 | 81,8 | 36,7 % |
 | Ovada 🔒 | 0 | 0 | 70 % |
 | Oviglio | – | – | 0 % |
@@ -3203,12 +3766,14 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Padenghe sul Garda | – | – | 0 % |
 | Paderna | – | – | 0 % |
 | Paderno Dugnano 🔒 | 0 | 0 | 70 % |
-| Paderno Franciacorta | – | – | 0 % |
+| Paderno Franciacorta | 0 | 0 | 36,7 % |
+| Paderno Ponchielli | – | – | 0 % |
 | Padria 🔒 | 0 | 0 | 70 % |
 | Padru 🔒 | 0 | 0 | 40 % |
 | Padula 🔒 | 0 | 0 | 70 % |
 | Paduli 🔒 | 0 | 0 | 70 % |
 | Paesana | – | – | 0 % |
+| Paese | – | – | 0 % |
 | Pagani | 70,9 | 100 | 33,3 % |
 | Paganico Sabino 🔒 | 0 | 0 | 70 % |
 | Pagazzano | – | – | 0 % |
@@ -3228,6 +3793,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Palazzago | – | – | 0 % |
 | Palazzo Adriano | 46,7 | 80 | 33,3 % |
 | Palazzo Canavese | – | – | 0 % |
+| Palazzo Pignano 🔒 | 0 | 0 | 70 % |
 | Palazzo San Gervasio | – | – | 0 % |
 | Palazzolo Acreide 🔒 | 0 | 0 | 40 % |
 | Palazzolo Sull'Oglio | – | – | 0 % |
@@ -3236,6 +3802,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Palermiti 🔒 | 0 | 0 | 70 % |
 | Palermo | – | – | 0 % |
 | Palestrina | – | – | 0 % |
+| Palestro 🔒 | 0 | 0 | 70 % |
 | Paliano 🔒 | 0 | 0 | 70 % |
 | Palizzi 🔒 | 0 | 0 | 70 % |
 | Pallagorio | 39,4 | 71,4 | 23,3 % |
@@ -3250,10 +3817,15 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Palombara Sabina 🔒 | 0 | 0 | 70 % |
 | Palombaro 🔒 | 0 | 0 | 70 % |
 | Palomonte 🔒 | 0 | 0 | 40 % |
-| Palosco 🔒 | 0 | 0 | 40 % |
+| Palosco 🔒 | 51,9 | 66,7 | 40 % |
+| Palu' 🔒 | 0 | 0 | 40 % |
+| Palu' del Fersina | – | – | 0 % |
 | Paludi | – | – | 0 % |
 | Pamparato 🔒 | 0 | 0 | 70 % |
 | Pancalieri | 0 | 0 | 36,7 % |
+| Pancarana | 55,2 | 100 | 36,7 % |
+| Panchia' | – | – | 0 % |
+| Pandino | – | – | 0 % |
 | Panettieri 🔒 | 0 | 0 | 40 % |
 | Pannarano | – | – | 0 % |
 | Panni 🔒 | 0 | 0 | 70 % |
@@ -3265,6 +3837,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Parabiago 🔒 | 0 | 0 | 70 % |
 | Parabita | 55,6 | 90,9 | 36,7 % |
 | Paratico | – | – | 0 % |
+| Parcines | – | – | 0 % |
 | Parella | – | – | 0 % |
 | Parenti | – | – | 0 % |
 | Parete | – | – | 0 % |
@@ -3273,6 +3846,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Parodi Ligure | – | – | 0 % |
 | Paroldo | 0 | 0 | 23,3 % |
 | Parolise 🔒 | 0 | 0 | 70 % |
+| Parona | – | – | 0 % |
 | Parre 🔒 | 0 | 0 | 70 % |
 | Partanna 🔒 | 0 | 0 | 70 % |
 | Partinico 🔒 | 0 | 0 | 40 % |
@@ -3283,6 +3857,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Passirano | – | – | 0 % |
 | Pastena | – | – | 0 % |
 | Pastorano 🔒 | 0 | 0 | 70 % |
+| Pastrengo 🔒 | 0 | 0 | 70 % |
 | Pasturana | – | – | 0 % |
 | Paterno 🔒 | 0 | 0 | 40 % |
 | Paterno Calabro 🔒 | 0 | 0 | 40 % |
@@ -3295,22 +3870,30 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Pau 🔒 | 0 | 0 | 40 % |
 | Pauli Arbarei 🔒 | 0 | 0 | 70 % |
 | Paulilatino 🔒 | 0 | 0 | 70 % |
-| Paullo 🔒 | 0 | 0 | 40 % |
+| Paullo 🔒 | 54,9 | 100 | 40 % |
 | Paupisi 🔒 | 0 | 0 | 70 % |
 | Pavarolo | – | – | 0 % |
+| Pavia | – | – | 0 % |
 | Pavone Canavese | – | – | 0 % |
 | Pavone del Mella 🔒 | 0 | 0 | 70 % |
 | Pazzano 🔒 | 0 | 0 | 70 % |
 | Pecetto Torinese | 0 | 0 | 36,7 % |
 | Pecetto di Valenza 🔒 | 0 | 0 | 70 % |
 | Pedara | – | – | 0 % |
+| Pedavena 🔒 | 0 | 0 | 40 % |
+| Pedemonte 🔒 | 0 | 0 | 70 % |
+| Pederobba 🔒 | 0 | 0 | 70 % |
 | Pedesina | – | – | 0 % |
 | Pedivigliano 🔒 | 0 | 0 | 70 % |
-| Pedrengo 🔒 | 0 | 0 | 40 % |
+| Pedrengo 🔒 | 62 | 91,7 | 40 % |
 | Peglio 🔒 | 0 | 0 | 70 % |
+| Pegognaga 🔒 | 0 | 0 | 70 % |
 | Peia | – | – | 0 % |
+| Peio | – | – | 0 % |
 | Pella | 0 | 0 | 40 % |
 | Pellezzano | 63,2 | 100 | 40 % |
+| Pellizzano | – | – | 0 % |
+| Pelugo | – | – | 0 % |
 | Penango | 0 | 0 | 33,3 % |
 | Penna Sant'Andrea 🔒 | 0 | 0 | 70 % |
 | Pennadomo | – | – | 0 % |
@@ -3318,31 +3901,38 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Penne 🔒 | 0 | 0 | 40 % |
 | Pentone | 0 | 0 | 36,7 % |
 | Perano | – | – | 0 % |
+| Perarolo di Cadore | – | – | 0 % |
+| Perca | – | – | 0 % |
 | Percile 🔒 | 0 | 0 | 70 % |
 | Perdasdefogu 🔒 | 0 | 0 | 40 % |
 | Perdaxius 🔒 | 0 | 0 | 70 % |
 | Perdifumo | – | – | 0 % |
 | Pereto 🔒 | 0 | 0 | 40 % |
 | Perfugas 🔒 | 0 | 0 | 40 % |
+| Pergine Valsugana | – | – | 0 % |
 | Perinaldo | 0 | 0 | 30 % |
 | Perito 🔒 | 0 | 0 | 70 % |
 | Perletto | 0 | 0 | 33,3 % |
 | Perlo | – | – | 0 % |
 | Perloz 🔒 | 0 | 0 | 40 % |
-| Pero 🔒 | 0 | 0 | 40 % |
+| Pero 🔒 | 69,1 | 100 | 40 % |
 | Perosa Argentina | 49,8 | 81,8 | 36,7 % |
 | Perosa Canavese | – | – | 0 % |
 | Perrero | – | – | 0 % |
+| Persico Dosimo | – | – | 0 % |
 | Pertengo | 50,6 | 100 | 33,3 % |
 | Pertica Alta 🔒 | 0 | 0 | 70 % |
 | Pertica Bassa 🔒 | 0 | 0 | 70 % |
 | Pertosa | – | – | 0 % |
 | Pertusio | – | – | 0 % |
+| Pescantina 🔒 | 0 | 0 | 70 % |
 | Pescara | – | – | 0 % |
+| Pescarolo Ed Uniti | – | – | 0 % |
 | Pescasseroli 🔒 | 0 | 0 | 40 % |
 | Pesche 🔒 | 0 | 0 | 70 % |
 | Peschici 🔒 | 0 | 0 | 70 % |
 | Peschiera Borromeo | – | – | 0 % |
+| Peschiera del Garda | – | – | 0 % |
 | Pescina | – | – | 0 % |
 | Pesco Sannita 🔒 | 0 | 0 | 70 % |
 | Pescocostanzo 🔒 | 0 | 0 | 70 % |
@@ -3352,7 +3942,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Pescorocchiano | 41,8 | 70 | 33,3 % |
 | Pescosansonesco 🔒 | 0 | 0 | 70 % |
 | Pescosolido | – | – | 0 % |
-| Pessano Con Bornago | – | – | 0 % |
+| Pessano Con Bornago | 56,8 | 100 | 33,3 % |
+| Pessina Cremonese | – | – | 0 % |
 | Pessinetto | – | – | 0 % |
 | Petacciato | – | – | 0 % |
 | Petilia Policastro 🔒 | 0 | 0 | 70 % |
@@ -3371,20 +3962,23 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Pettorano sul Gizio | – | – | 0 % |
 | Peveragno | 43,1 | 50 | 40 % |
 | Pezzana | 0 | 0 | 33,3 % |
-| Pezzaze | – | – | 0 % |
+| Pezzaze | 61,5 | 100 | 40 % |
 | Pezzolo Valle Uzzone | 5,7 | 10 | 33,3 % |
+| Piadena Drizzona 🔒 | 0 | 0 | 70 % |
 | Piaggine 🔒 | 0 | 0 | 40 % |
 | Pian Camuno | – | – | 0 % |
 | Piana Crixia | – | – | 0 % |
 | Piana Degli Albanesi 🔒 | 0 | 0 | 40 % |
 | Piana di Monte Verna 🔒 | 0 | 0 | 70 % |
-| Piancogno 🔒 | 0 | 0 | 40 % |
+| Piancogno 🔒 | 72 | 100 | 40 % |
 | Piane Crati | – | – | 0 % |
 | Pianella 🔒 | 0 | 0 | 70 % |
 | Pianello del Lario 🔒 | 0 | 0 | 70 % |
+| Pianengo | – | – | 0 % |
 | Pianezza | – | – | 0 % |
+| Pianezze 🔒 | 0 | 0 | 70 % |
 | Pianfei | 9,4 | 10 | 33,3 % |
-| Pianico | – | – | 0 % |
+| Pianico | 0 | 0 | 33,3 % |
 | Piano di Sorrento | 64,2 | 100 | 36,7 % |
 | Pianopoli | – | – | 0 % |
 | Piansano | – | – | 0 % |
@@ -3404,6 +3998,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Piedimonte Etneo 🔒 | 0 | 0 | 40 % |
 | Piedimonte Matese 🔒 | 0 | 0 | 40 % |
 | Piedimonte San Germano | 51,4 | 100 | 26,7 % |
+| Pieranica | – | – | 0 % |
+| Pietra De' Giorgi | 0 | 0 | 26,7 % |
 | Pietra Ligure | – | – | 0 % |
 | Pietra Marazzi | – | – | 0 % |
 | Pietrabbondante 🔒 | 0 | 0 | 70 % |
@@ -3426,8 +4022,18 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Pietrastornina 🔒 | 0 | 0 | 70 % |
 | Pietravairano | – | – | 0 % |
 | Pietrelcina 🔒 | 0 | 0 | 70 % |
-| Pieve Emanuele 🔒 | 0 | 0 | 40 % |
+| Pieve Albignola | – | – | 0 % |
+| Pieve D'Olmi | – | – | 0 % |
+| Pieve Emanuele 🔒 | 63,8 | 100 | 40 % |
 | Pieve Ligure 🔒 | 0 | 0 | 70 % |
+| Pieve Porto Morone | – | – | 0 % |
+| Pieve San Giacomo | – | – | 0 % |
+| Pieve Tesino | – | – | 0 % |
+| Pieve del Cairo | – | – | 0 % |
+| Pieve del Grappa 🔒 | 0 | 0 | 70 % |
+| Pieve di Bono-Prezzo | – | – | 0 % |
+| Pieve di Cadore | – | – | 0 % |
+| Pieve di Soligo 🔒 | 0 | 0 | 70 % |
 | Pieve di Teco 🔒 | 0 | 0 | 70 % |
 | Piglio | – | – | 0 % |
 | Pigna | 0 | 0 | 36,7 % |
@@ -3439,17 +4045,20 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Pila | – | – | 0 % |
 | Pimentel | – | – | 0 % |
 | Pimonte 🔒 | 0 | 0 | 70 % |
+| Pinarolo Po | – | – | 0 % |
 | Pinasca | – | – | 0 % |
 | Pinerolo | – | – | 0 % |
 | Pineto | – | – | 0 % |
 | Pino D'Asti | 0 | 0 | 30 % |
 | Pino Torinese 🔒 | 0 | 0 | 40 % |
+| Pinzolo | – | – | 0 % |
 | Piobesi D'Alba | 0 | 0 | 40 % |
 | Piobesi Torinese | 0 | 0 | 36,7 % |
 | Piode | – | – | 0 % |
-| Pioltello 🔒 | 0 | 0 | 40 % |
+| Pioltello 🔒 | 59,2 | 83,3 | 40 % |
 | Piossasco | – | – | 0 % |
 | Piova' Massaia | 7,9 | 9,1 | 36,7 % |
+| Piovene Rocchette 🔒 | 0 | 0 | 40 % |
 | Piozzo | 0 | 0 | 36,7 % |
 | Piraino 🔒 | 0 | 0 | 70 % |
 | Pisano | 0 | 0 | 26,7 % |
@@ -3459,8 +4068,11 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Pisogne 🔒 | 0 | 0 | 70 % |
 | Pisoniano 🔒 | 0 | 0 | 70 % |
 | Pisticci | – | – | 0 % |
+| Piubega | – | – | 0 % |
 | Piuro 🔒 | 0 | 0 | 70 % |
 | Piverone | – | – | 0 % |
+| Pizzale | – | – | 0 % |
+| Pizzighettone | – | – | 0 % |
 | Pizzo | 45 | 75 | 26,7 % |
 | Pizzoferrato 🔒 | 0 | 0 | 70 % |
 | Pizzoli 🔒 | 0 | 0 | 70 % |
@@ -3470,6 +4082,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Plataci | 0 | 0 | 33,3 % |
 | Platania | 29,9 | 50 | 26,7 % |
 | Plati' | 47,1 | 77,8 | 30 % |
+| Plaus | – | – | 0 % |
 | Plesio 🔒 | 0 | 0 | 70 % |
 | Ploaghe 🔒 | 0 | 0 | 40 % |
 | Plodio | 0 | 0 | 33,3 % |
@@ -3483,6 +4096,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Poggio Moiano 🔒 | 0 | 0 | 70 % |
 | Poggio Nativo | 45,4 | 83,3 | 40 % |
 | Poggio Picenze | – | – | 0 % |
+| Poggio Rusco 🔒 | 0 | 0 | 40 % |
 | Poggio San Lorenzo | – | – | 0 % |
 | Poggio Sannita 🔒 | 0 | 0 | 70 % |
 | Poggiofiorito 🔒 | 0 | 0 | 70 % |
@@ -3494,6 +4108,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Pognana Lario 🔒 | 0 | 0 | 70 % |
 | Pognano | – | – | 0 % |
 | Pogno | – | – | 0 % |
+| Poiana Maggiore 🔒 | 0 | 0 | 40 % |
 | Poirino 🔒 | 0 | 0 | 70 % |
 | Polaveno | – | – | 0 % |
 | Poli | – | – | 0 % |
@@ -3513,12 +4128,14 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Pomaretto | – | – | 0 % |
 | Pomarico | – | – | 0 % |
 | Pomaro Monferrato 🔒 | 0 | 0 | 70 % |
+| Pomarolo | – | – | 0 % |
 | Pombia | 0 | 0 | 40 % |
 | Pomezia | 60 | 100 | 40 % |
 | Pomigliano D'Arco 🔒 | 0 | 0 | 70 % |
 | Pompei 🔒 | 0 | 0 | 40 % |
 | Pompeiana 🔒 | 0 | 0 | 70 % |
 | Pompiano 🔒 | 0 | 0 | 40 % |
+| Pomponesco 🔒 | 0 | 0 | 70 % |
 | Pompu 🔒 | 0 | 0 | 40 % |
 | Poncarale 🔒 | 0 | 0 | 40 % |
 | Ponna | – | – | 0 % |
@@ -3526,11 +4143,15 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Pont-Saint-Martin 🔒 | 0 | 0 | 70 % |
 | Pontboset 🔒 | 0 | 0 | 40 % |
 | Ponte 🔒 | 0 | 0 | 70 % |
+| Ponte Gardena | – | – | 0 % |
 | Ponte In Valtellina 🔒 | 0 | 0 | 70 % |
 | Ponte Lambro 🔒 | 0 | 0 | 40 % |
+| Ponte Nizza | – | – | 0 % |
 | Ponte Nossa | – | – | 0 % |
 | Ponte San Pietro 🔒 | 0 | 0 | 70 % |
 | Ponte di Legno | – | – | 0 % |
+| Ponte di Piave | – | – | 0 % |
+| Ponte nelle Alpi 🔒 | 0 | 0 | 70 % |
 | Pontecagnano Faiano | – | – | 0 % |
 | Pontechianale | – | – | 0 % |
 | Pontecorvo | – | – | 0 % |
@@ -3543,6 +4164,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Pontevico 🔒 | 0 | 0 | 70 % |
 | Pontey 🔒 | 0 | 0 | 40 % |
 | Ponti | – | – | 0 % |
+| Ponti sul Mincio 🔒 | 0 | 0 | 70 % |
 | Pontida | – | – | 0 % |
 | Pontinia 🔒 | 0 | 0 | 70 % |
 | Pontinvrea | 0 | 0 | 23,3 % |
@@ -3551,38 +4173,51 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Ponza 🔒 | 0 | 0 | 40 % |
 | Ponzano Monferrato | – | – | 0 % |
 | Ponzano Romano | 10,7 | 20 | 33,3 % |
+| Ponzano Veneto | – | – | 0 % |
 | Ponzone | – | – | 0 % |
 | Porlezza | – | – | 0 % |
 | Pornassio | – | – | 0 % |
 | Portacomaro | 8,2 | 9,1 | 36,7 % |
+| Portalbera | – | – | 0 % |
 | Porte | – | – | 0 % |
+| Porte di Rendena | – | – | 0 % |
 | Portici 🔒 | 0 | 0 | 70 % |
 | Portico di Caserta 🔒 | 0 | 0 | 70 % |
 | Portigliola 🔒 | 0 | 0 | 70 % |
 | Porto Ceresio 🔒 | 0 | 0 | 70 % |
 | Porto Cesareo 🔒 | 0 | 0 | 70 % |
 | Porto Empedocle 🔒 | 0 | 0 | 40 % |
+| Porto Mantovano | – | – | 0 % |
 | Porto Torres | – | – | 0 % |
 | Porto Valtravaglia | – | – | 0 % |
 | Porto Venere 🔒 | 0 | 0 | 70 % |
+| Portobuffole' 🔒 | 0 | 0 | 40 % |
 | Portocannone 🔒 | 0 | 0 | 40 % |
 | Portofino 🔒 | 0 | 0 | 70 % |
 | Portopalo di Capo Passero 🔒 | 0 | 0 | 40 % |
 | Portoscuso 🔒 | 0 | 0 | 40 % |
 | Posada 🔒 | 0 | 0 | 40 % |
+| Posina | – | – | 0 % |
 | Positano 🔒 | 0 | 0 | 70 % |
+| Possagno 🔒 | 0 | 0 | 70 % |
 | Posta | – | – | 0 % |
 | Posta Fibreno | – | – | 0 % |
+| Postal | – | – | 0 % |
 | Postalesio 🔒 | 0 | 0 | 70 % |
 | Postiglione 🔒 | 0 | 0 | 70 % |
 | Postua | – | – | 0 % |
 | Potenza 🔒 | 0 | 0 | 70 % |
+| Pove del Grappa 🔒 | 0 | 0 | 70 % |
+| Povegliano 🔒 | 0 | 0 | 40 % |
+| Povegliano Veronese 🔒 | 0 | 0 | 70 % |
 | Pozzaglia Sabina 🔒 | 0 | 0 | 70 % |
+| Pozzaglio ed Uniti 🔒 | 0 | 0 | 70 % |
 | Pozzallo | – | – | 0 % |
 | Pozzilli 🔒 | 0 | 0 | 40 % |
 | Pozzo D'Adda | – | – | 0 % |
 | Pozzol Groppo | – | – | 0 % |
 | Pozzolengo 🔒 | 0 | 0 | 70 % |
+| Pozzoleone 🔒 | 0 | 0 | 70 % |
 | Pozzolo Formigaro | – | – | 0 % |
 | Pozzomaggiore | – | – | 0 % |
 | Pozzuoli 🔒 | 0 | 0 | 40 % |
@@ -3607,23 +4242,30 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Pratella 🔒 | 0 | 0 | 70 % |
 | Pratiglione | – | – | 0 % |
 | Prato Sesia | – | – | 0 % |
+| Prato allo Stelvio | – | – | 0 % |
 | Pratola Peligna 🔒 | 0 | 0 | 70 % |
 | Pratola Serra | – | – | 0 % |
 | Prazzo | 0 | 0 | 40 % |
 | Pre'-saint-didier 🔒 | 0 | 0 | 70 % |
+| Predaia | – | – | 0 % |
+| Predazzo | – | – | 0 % |
+| Predoi | – | – | 0 % |
 | Predore | – | – | 0 % |
 | Predosa | – | – | 0 % |
+| Preganziol 🔒 | 0 | 0 | 70 % |
 | Pregnana Milanese | – | – | 0 % |
 | Prela' | 0 | 0 | 33,3 % |
 | Premolo 🔒 | 0 | 0 | 70 % |
 | Preseglie 🔒 | 0 | 0 | 70 % |
 | Presenzano 🔒 | 0 | 0 | 40 % |
-| Presezzo 🔒 | 0 | 0 | 40 % |
+| Presezzo 🔒 | 70,1 | 100 | 40 % |
+| Pressana 🔒 | 0 | 0 | 70 % |
 | Pretoro 🔒 | 0 | 0 | 70 % |
 | Prevalle | – | – | 0 % |
 | Prezza | – | – | 0 % |
 | Priero | 0 | 0 | 33,3 % |
 | Prignano Cilento | – | – | 0 % |
+| Primiero San Martino di Castrozza 🔒 | 0 | 0 | 40 % |
 | Priocca | – | – | 0 % |
 | Priola | 0 | 0 | 23,3 % |
 | Priolo Gargallo 🔒 | 0 | 0 | 70 % |
@@ -3636,9 +4278,10 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Prossedi 🔒 | 0 | 0 | 70 % |
 | Provaglio D'Iseo | – | – | 0 % |
 | Provagliovalsabbia 🔒 | 0 | 0 | 70 % |
+| Proves | – | – | 0 % |
 | Provvidenti 🔒 | 0 | 0 | 40 % |
 | Prunetto | 7,6 | 8,3 | 40 % |
-| Puegnago del Garda | – | – | 0 % |
+| Puegnago del Garda | 44,3 | 57,1 | 23,3 % |
 | Puglianello | – | – | 0 % |
 | Pula 🔒 | 0 | 0 | 70 % |
 | Pulsano 🔒 | 0 | 0 | 40 % |
@@ -3662,12 +4305,20 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Quiliano | – | – | 0 % |
 | Quincinetto | – | – | 0 % |
 | Quindici | – | – | 0 % |
+| Quingentole 🔒 | 0 | 0 | 40 % |
+| Quintano | – | – | 0 % |
 | Quinto Vercellese | – | – | 0 % |
+| Quinto Vicentino | – | – | 0 % |
+| Quinto di Treviso 🔒 | 0 | 0 | 70 % |
 | Quinzano d'Oglio 🔒 | 0 | 0 | 70 % |
+| Quistello | – | – | 0 % |
+| RUFFRE'-MENDOLA | – | – | 0 % |
+| Rabbi | – | – | 0 % |
 | Racale | 0 | 0 | 40 % |
 | Racalmuto 🔒 | 0 | 0 | 70 % |
 | Racconigi | – | – | 0 % |
 | Raccuja | 62,8 | 100 | 30 % |
+| Racines | – | – | 0 % |
 | Raddusa 🔒 | 0 | 0 | 70 % |
 | Raffadali 🔒 | 0 | 0 | 40 % |
 | Ragalna 🔒 | 0 | 0 | 40 % |
@@ -3685,26 +4336,36 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Rapolla 🔒 | 0 | 0 | 40 % |
 | Rapone | 57,2 | 100 | 33,3 % |
 | Rassa | – | – | 0 % |
+| Rasun Anterselva | – | – | 0 % |
 | Rasura | – | – | 0 % |
 | Ravanusa 🔒 | 0 | 0 | 40 % |
 | Ravello 🔒 | 0 | 0 | 40 % |
 | Raviscanina 🔒 | 0 | 0 | 70 % |
+| Rea | – | – | 0 % |
 | Realmonte | – | – | 0 % |
 | Reano | – | – | 0 % |
 | Recale 🔒 | 0 | 0 | 40 % |
 | Recco 🔒 | 0 | 0 | 70 % |
 | Recetto | – | – | 0 % |
+| Recoaro Terme 🔒 | 0 | 0 | 70 % |
+| Redavalle | – | – | 0 % |
+| Redondesco | – | – | 0 % |
 | Refrancore | 0 | 0 | 33,3 % |
+| Refrontolo 🔒 | 0 | 0 | 70 % |
 | Regalbuto | – | – | 0 % |
 | Reggio Calabria | – | – | 0 % |
 | Reino 🔒 | 0 | 0 | 70 % |
 | Reitano 🔒 | 0 | 0 | 40 % |
 | Remedello | – | – | 0 % |
 | Rende 🔒 | 0 | 0 | 40 % |
-| Rescaldina 🔒 | 0 | 0 | 40 % |
+| Renon | – | – | 0 % |
+| Resana 🔒 | 0 | 0 | 40 % |
+| Rescaldina 🔒 | 73,4 | 100 | 40 % |
 | Resuttano 🔒 | 0 | 0 | 70 % |
+| Retorbido | – | – | 0 % |
 | Revello | – | – | 0 % |
 | Revigliasco d'Asti | – | – | 0 % |
+| Revine Lago 🔒 | 0 | 0 | 40 % |
 | Rezzago 🔒 | 0 | 0 | 70 % |
 | Rezzato 🔒 | 0 | 0 | 70 % |
 | Rezzo | 6,4 | 9,1 | 36,7 % |
@@ -3722,13 +4383,16 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Ricaldone | – | – | 0 % |
 | Riccia 🔒 | 0 | 0 | 70 % |
 | Ricco' del Golfo di Spezia 🔒 | 0 | 0 | 70 % |
+| Ricengo | – | – | 0 % |
 | Ricigliano | – | – | 0 % |
+| Riese Pio X 🔒 | 0 | 0 | 70 % |
 | Riesi 🔒 | 0 | 0 | 70 % |
 | Rieti 🔒 | 0 | 0 | 70 % |
 | Rifreddo | – | – | 0 % |
 | Rignano Flaminio | 66,9 | 100 | 36,7 % |
 | Rignano Garganico | – | – | 0 % |
 | Rimella 🔒 | 0 | 0 | 70 % |
+| Rio di Pusteria | – | – | 0 % |
 | Riofreddo | – | – | 0 % |
 | Riola Sardo | 8,3 | 8,3 | 40 % |
 | Riomaggiore | – | – | 0 % |
@@ -3738,17 +4402,25 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Ripabottoni | – | – | 0 % |
 | Ripacandida 🔒 | 0 | 0 | 40 % |
 | Ripalimosani 🔒 | 0 | 0 | 70 % |
+| Ripalta Arpina 🔒 | 0 | 0 | 70 % |
+| Ripalta Cremasca | – | – | 0 % |
+| Ripalta Guerina | – | – | 0 % |
 | Ripi 🔒 | 0 | 0 | 70 % |
 | Riposto 🔒 | 0 | 0 | 70 % |
 | Rittana | 0 | 0 | 30 % |
 | Riva Ligure 🔒 | 0 | 0 | 70 % |
-| Riva di Solto | – | – | 0 % |
+| Riva del Garda | – | – | 0 % |
+| Riva di Solto | 0 | 0 | 36,7 % |
 | Riva presso Chieri | – | – | 0 % |
 | Rivalba | 0 | 0 | 36,7 % |
 | Rivalta Bormida | – | – | 0 % |
 | Rivalta di Torino | 55,4 | 90,9 | 36,7 % |
+| Rivamonte Agordino | – | – | 0 % |
+| Rivanazzano Terme | – | – | 0 % |
 | Rivara | – | – | 0 % |
 | Rivarolo Canavese | – | – | 0 % |
+| Rivarolo Mantovano | – | – | 0 % |
+| Rivarolo del Re Ed Uniti | – | – | 0 % |
 | Rivarone | – | – | 0 % |
 | Rivarossa | – | – | 0 % |
 | Rive | – | – | 0 % |
@@ -3756,13 +4428,19 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Rivisondoli | – | – | 0 % |
 | Rivodutri | – | – | 0 % |
 | Rivoli | – | – | 0 % |
+| Rivoli Veronese 🔒 | 0 | 0 | 70 % |
+| Rivolta D'Adda | – | – | 0 % |
 | Rizziconi 🔒 | 0 | 0 | 40 % |
+| Roana 🔒 | 0 | 0 | 70 % |
 | Roaschia | 0 | 0 | 30 % |
 | Roascio | 0 | 0 | 30 % |
 | Roasio | 0 | 0 | 33,3 % |
 | Roatto | 0 | 0 | 30 % |
 | Robassomero | 0 | 0 | 33,3 % |
+| Robbio | – | – | 0 % |
 | Robecchetto con Induno | – | – | 0 % |
+| Robecco D'Oglio 🔒 | 0 | 0 | 70 % |
+| Robecco Pavese | – | – | 0 % |
 | Robecco Sul Naviglio | – | – | 0 % |
 | Robella | – | – | 0 % |
 | Robilante | 9,4 | 9,1 | 36,7 % |
@@ -3773,16 +4451,19 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Rocca D' Evandro 🔒 | 0 | 0 | 70 % |
 | Rocca D'Arce 🔒 | 0 | 0 | 70 % |
 | Rocca De Baldi | 0 | 0 | 36,7 % |
+| Rocca De' Giorgi | – | – | 0 % |
 | Rocca Grimalda 🔒 | 0 | 0 | 70 % |
 | Rocca Imperiale | 9,2 | 16,7 | 20 % |
 | Rocca Massima 🔒 | 0 | 0 | 70 % |
 | Rocca Pia 🔒 | 0 | 0 | 70 % |
+| Rocca Pietore | – | – | 0 % |
 | Rocca Priora | – | – | 0 % |
 | Rocca San Felice | – | – | 0 % |
 | Rocca San Giovanni | – | – | 0 % |
 | Rocca Santa Maria 🔒 | 0 | 0 | 70 % |
 | Rocca Santo Stefano | – | – | 0 % |
 | Rocca Sinibalda | 36,4 | 80 | 33,3 % |
+| Rocca Susella | – | – | 0 % |
 | Rocca d'Arazzo | 0 | 0 | 36,7 % |
 | Rocca di Botte 🔒 | 0 | 0 | 70 % |
 | Rocca di Cambio | – | – | 0 % |
@@ -3843,15 +4524,18 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Roddi | 8 | 8,3 | 40 % |
 | Roddino | 8,6 | 9,1 | 36,7 % |
 | Rodello | 0 | 0 | 36,7 % |
+| Rodengo | – | – | 0 % |
 | Rodengo Saiano | – | – | 0 % |
 | Rodero 🔒 | 0 | 0 | 70 % |
 | Rodi Garganico 🔒 | 0 | 0 | 70 % |
 | Rodi' Milici | – | – | 0 % |
+| Rodigo 🔒 | 0 | 0 | 40 % |
 | Roe' Volciano 🔒 | 0 | 0 | 70 % |
 | Rofrano | – | – | 0 % |
 | Roggiano Gravina | 41,2 | 72,7 | 36,7 % |
 | Roghudi 🔒 | 0 | 0 | 70 % |
 | Rogliano | 5,6 | 11,1 | 30 % |
+| Rognano | – | – | 0 % |
 | Rogno | – | – | 0 % |
 | Rogolo 🔒 | 0 | 0 | 70 % |
 | Roiate 🔒 | 0 | 0 | 70 % |
@@ -3861,24 +4545,39 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Roma | – | – | 0 % |
 | Romagnano Sesia | – | – | 0 % |
 | Romagnano al Monte | 0 | 0 | 36,7 % |
+| Romagnese | – | – | 0 % |
 | Romana 🔒 | 0 | 0 | 40 % |
+| Romanengo | – | – | 0 % |
 | Romano Canavese | – | – | 0 % |
+| Romano D'Ezzelino | – | – | 0 % |
 | Romano di Lombardia 🔒 | 0 | 0 | 70 % |
 | Rombiolo 🔒 | 0 | 0 | 70 % |
+| Romeno | – | – | 0 % |
 | Romentino | – | – | 0 % |
 | Rometta | – | – | 0 % |
-| Roncadelle | – | – | 0 % |
+| Ronca' 🔒 | 0 | 0 | 40 % |
+| Roncade | – | – | 0 % |
+| Roncadelle | 65,7 | 100 | 40 % |
+| Roncaro | – | – | 0 % |
+| Roncegno Terme | – | – | 0 % |
+| Ronchi Valsugana | – | – | 0 % |
 | Ronciglione | 60,6 | 91,7 | 40 % |
 | Ronco Canavese | – | – | 0 % |
 | Ronco Scrivia | – | – | 0 % |
-| Roncobello | – | – | 0 % |
+| Ronco all'Adige 🔒 | 0 | 0 | 70 % |
+| Roncobello | 42,4 | 62,5 | 26,7 % |
+| Roncoferraro | – | – | 0 % |
 | Roncola | – | – | 0 % |
 | Rondanina 🔒 | 0 | 0 | 70 % |
 | Rondissone 🔒 | 0 | 0 | 70 % |
 | Ronsecco | 8 | 8,3 | 40 % |
+| Ronzo Chienis | – | – | 0 % |
+| Ronzone | – | – | 0 % |
 | Rora' | 6,5 | 8,3 | 40 % |
+| Rosa' | – | – | 0 % |
 | Rosarno 🔒 | 0 | 0 | 40 % |
-| Rosate 🔒 | 0 | 0 | 40 % |
+| Rosasco | – | – | 0 % |
+| Rosate 🔒 | 67,7 | 100 | 40 % |
 | Rosciano 🔒 | 0 | 0 | 70 % |
 | Roscigno 🔒 | 0 | 0 | 70 % |
 | Rose | – | – | 0 % |
@@ -3890,6 +4589,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Rosolini 🔒 | 0 | 0 | 70 % |
 | Rossa | – | – | 0 % |
 | Rossana | – | – | 0 % |
+| Rossano Veneto 🔒 | 0 | 0 | 70 % |
 | Rossiglione 🔒 | 0 | 0 | 70 % |
 | Rosta | – | – | 0 % |
 | Rota Greca | 38,8 | 88,9 | 30 % |
@@ -3898,12 +4598,20 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Rotonda 🔒 | 0 | 0 | 70 % |
 | Rotondella | – | – | 0 % |
 | Rotondi 🔒 | 0 | 0 | 70 % |
+| Rotzo 🔒 | 0 | 0 | 70 % |
 | Roure | – | – | 0 % |
 | Rovasenda | 0 | 0 | 30 % |
 | Rovato 🔒 | 0 | 0 | 40 % |
 | Rovegno | – | – | 0 % |
 | Rovellasca 🔒 | 0 | 0 | 70 % |
 | Rovello Porro 🔒 | 0 | 0 | 70 % |
+| Roverbella 🔒 | 0 | 0 | 40 % |
+| Roverchiara 🔒 | 0 | 0 | 40 % |
+| Rovere Veronese 🔒 | 0 | 0 | 70 % |
+| Rovere' della Luna | – | – | 0 % |
+| Roveredo di Gua' 🔒 | 0 | 0 | 70 % |
+| Rovereto | – | – | 0 % |
+| Rovescala | – | – | 0 % |
 | Rovetta | – | – | 0 % |
 | Roviano | – | – | 0 % |
 | Rovito 🔒 | 0 | 0 | 70 % |
@@ -3914,6 +4622,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Ruffano | – | – | 0 % |
 | Ruffia | 4,4 | 8,3 | 40 % |
 | Ruinas | 0 | 0 | 40 % |
+| Rumo | – | – | 0 % |
 | Ruoti 🔒 | 0 | 0 | 40 % |
 | Rutigliano | – | – | 0 % |
 | Rutino 🔒 | 0 | 0 | 70 % |
@@ -3921,12 +4630,15 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Ruvo del Monte | – | – | 0 % |
 | Ruvo di Puglia 🔒 | 0 | 0 | 40 % |
 | SAN NICOLA DELL'ALTO 🔒 | 0 | 0 | 40 % |
+| SOVIZZO 🔒 | 0 | 0 | 70 % |
 | Sabaudia | 50,9 | 91,7 | 40 % |
 | Sabbio Chiese 🔒 | 0 | 0 | 70 % |
+| Sabbioneta | – | – | 0 % |
 | Sacco 🔒 | 0 | 0 | 40 % |
 | Sacrofano | – | – | 0 % |
 | Sadali 🔒 | 0 | 0 | 70 % |
 | Sagama | – | – | 0 % |
+| Sagron Mis | – | – | 0 % |
 | Saint Rhemy en Bosses 🔒 | 0 | 0 | 40 % |
 | Saint-Christophe 🔒 | 0 | 0 | 40 % |
 | Saint-Marcel 🔒 | 0 | 0 | 70 % |
@@ -3943,6 +4655,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Salasco | 0 | 0 | 33,3 % |
 | Salassa | – | – | 0 % |
 | Salbertrand | – | – | 0 % |
+| Salcedo 🔒 | 0 | 0 | 70 % |
 | Salcito | – | – | 0 % |
 | Sale | – | – | 0 % |
 | Sale Delle Langhe | 0 | 0 | 36,7 % |
@@ -3952,17 +4665,21 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Salento | – | – | 0 % |
 | Salerano Canavese | – | – | 0 % |
 | Salerno | – | – | 0 % |
+| Salgareda 🔒 | 0 | 0 | 70 % |
 | Sali Vercellese 🔒 | 0 | 0 | 70 % |
 | Salice Salentino | 63,5 | 100 | 30 % |
 | Saliceto 🔒 | 0 | 0 | 70 % |
 | Salisano | – | – | 0 % |
+| Salizzole 🔒 | 0 | 0 | 70 % |
 | Salle 🔒 | 0 | 0 | 70 % |
 | Salmour | – | – | 0 % |
 | Salo' 🔒 | 0 | 0 | 70 % |
+| Salorno | – | – | 0 % |
 | Saltrio | – | – | 0 % |
 | Saluggia | – | – | 0 % |
 | Saluzzo | – | – | 0 % |
 | Salve | – | – | 0 % |
+| Salvirola | – | – | 0 % |
 | Salvitelle | 28,9 | 77,8 | 30 % |
 | Salza Irpina 🔒 | 0 | 0 | 70 % |
 | Salza di Pinerolo | – | – | 0 % |
@@ -3976,6 +4693,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Samo | 50,9 | 88,9 | 30 % |
 | Samolaco 🔒 | 0 | 0 | 70 % |
 | Samone | – | – | 0 % |
+| Samone | – | – | 0 % |
 | Sampeyre | – | – | 0 % |
 | Samugheo | – | – | 0 % |
 | San Bartolomeo Al Mare | – | – | 0 % |
@@ -3983,17 +4701,22 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | San Bartolomeo Val Cavargna | – | – | 0 % |
 | San Basile | – | – | 0 % |
 | San Basilio | – | – | 0 % |
+| San Bassano 🔒 | 0 | 0 | 70 % |
 | San Benedetto Belbo | 0 | 0 | 33,3 % |
 | San Benedetto Dei Marsi | – | – | 0 % |
+| San Benedetto Po | – | – | 0 % |
 | San Benedetto Ullano | 62,1 | 81,8 | 36,7 % |
 | San Benedetto in Perillis | – | – | 0 % |
 | San Benigno Canavese | – | – | 0 % |
 | San Biagio Platani 🔒 | 0 | 0 | 40 % |
 | San Biagio Saracinisco | – | – | 0 % |
 | San Biagio della Cima | – | – | 0 % |
+| San Biagio di Callalta 🔒 | 0 | 0 | 70 % |
 | San Biase 🔒 | 0 | 0 | 70 % |
+| San Bonifacio | – | – | 0 % |
 | San Buono | – | – | 0 % |
 | San Calogero 🔒 | 0 | 0 | 40 % |
+| San Candido | – | – | 0 % |
 | San Carlo Canavese | – | – | 0 % |
 | San Cassiano | – | – | 0 % |
 | San Cataldo | – | – | 0 % |
@@ -4004,6 +4727,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | San Cipirello | – | – | 0 % |
 | San Cipriano D' Aversa | 42,8 | 72,7 | 36,7 % |
 | San Cipriano Picentino | – | – | 0 % |
+| San Cipriano Po | – | – | 0 % |
 | San Colombano Belmonte | – | – | 0 % |
 | San Colombano Certenoli | – | – | 0 % |
 | San Colombano al Lambro 🔒 | 0 | 0 | 40 % |
@@ -4014,6 +4738,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | San Cristoforo | 49,6 | 70 | 33,3 % |
 | San Damiano D'Asti | 8 | 8,3 | 40 % |
 | San Damiano Macra | – | – | 0 % |
+| San Damiano al Colle | – | – | 0 % |
+| San Daniele Po | – | – | 0 % |
 | San Demetrio Corone 🔒 | 0 | 0 | 40 % |
 | San Demetrio Ne' Vestini 🔒 | 0 | 0 | 40 % |
 | San Didero | – | – | 0 % |
@@ -4025,17 +4751,20 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | San Fele | – | – | 0 % |
 | San Felice Circeo | – | – | 0 % |
 | San Felice a Cancello | – | – | 0 % |
-| San Felice del Benaco 🔒 | 0 | 0 | 40 % |
+| San Felice del Benaco 🔒 | 69 | 100 | 40 % |
 | San Felice del Molise 🔒 | 0 | 0 | 70 % |
 | San Ferdinando | 37,2 | 80 | 33,3 % |
 | San Ferdinando di Puglia | 45,5 | 63,6 | 36,7 % |
 | San Fermo della Battaglia 🔒 | 0 | 0 | 70 % |
 | San Fili 🔒 | 0 | 0 | 40 % |
 | San Filippo del Mela 🔒 | 0 | 0 | 70 % |
+| San Fior 🔒 | 0 | 0 | 70 % |
 | San Floro 🔒 | 0 | 0 | 40 % |
 | San Francesco al Campo | – | – | 0 % |
 | San Fratello | 54,9 | 100 | 33,3 % |
 | San Gavino Monreale 🔒 | 0 | 0 | 70 % |
+| San Genesio Atesino | – | – | 0 % |
+| San Genesio ed Uniti | – | – | 0 % |
 | San Gennaro Vesuviano | – | – | 0 % |
 | San Germano Chisone | 0 | 0 | 36,7 % |
 | San Germano Vercellese 🔒 | 0 | 0 | 70 % |
@@ -4043,8 +4772,10 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | San Giacomo Filippo 🔒 | 0 | 0 | 70 % |
 | San Giacomo Vercellese | – | – | 0 % |
 | San Giacomo degli Schiavoni | 55,7 | 100 | 36,7 % |
+| San Giacomo delle Segnate | – | – | 0 % |
 | San Gillio | 4,8 | 8,3 | 40 % |
 | San Giorgio Albanese | – | – | 0 % |
+| San Giorgio Bigarello | – | – | 0 % |
 | San Giorgio Canavese 🔒 | 0 | 0 | 40 % |
 | San Giorgio Ionico 🔒 | 0 | 0 | 70 % |
 | San Giorgio La Molara | – | – | 0 % |
@@ -4056,20 +4787,26 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | San Giorgio a Cremano | – | – | 0 % |
 | San Giorgio a Liri 🔒 | 0 | 0 | 40 % |
 | San Giorgio del Sannio 🔒 | 0 | 0 | 70 % |
+| San Giorgio di Lomellina | – | – | 0 % |
 | San Giorio di Susa | 4,6 | 9,1 | 36,7 % |
 | San Giovanni Bianco 🔒 | 0 | 0 | 70 % |
 | San Giovanni Gemini 🔒 | 0 | 0 | 70 % |
+| San Giovanni Ilarione 🔒 | 0 | 0 | 40 % |
+| San Giovanni In Croce | – | – | 0 % |
 | San Giovanni In Fiore 🔒 | 0 | 0 | 70 % |
 | San Giovanni Incarico | – | – | 0 % |
 | San Giovanni La Punta 🔒 | 0 | 0 | 40 % |
 | San Giovanni Lipioni | 26,8 | 50 | 40 % |
+| San Giovanni Lupatoto | – | – | 0 % |
 | San Giovanni Rotondo | – | – | 0 % |
 | San Giovanni Suergiu | – | – | 0 % |
 | San Giovanni Teatino 🔒 | 0 | 0 | 70 % |
 | San Giovanni a Piro | – | – | 0 % |
+| San Giovanni del Dosso | – | – | 0 % |
+| San Giovanni di Fassa-Sen Jan | – | – | 0 % |
 | San Giovanni di Gerace 🔒 | 0 | 0 | 70 % |
 | San Giovanni in Galdo | – | – | 0 % |
-| San Giuliano Milanese 🔒 | 0 | 0 | 40 % |
+| San Giuliano Milanese 🔒 | 65,8 | 100 | 40 % |
 | San Giuliano del Sannio | – | – | 0 % |
 | San Giuliano di Puglia 🔒 | 0 | 0 | 70 % |
 | San Giuseppe Jato 🔒 | 0 | 0 | 70 % |
@@ -4080,14 +4817,18 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | San Gregorio Matese 🔒 | 0 | 0 | 70 % |
 | San Gregorio da Sassola 🔒 | 0 | 0 | 70 % |
 | San Gregorio di Catania | 63,7 | 100 | 36,7 % |
+| San Gregorio nelle Alpi 🔒 | 0 | 0 | 40 % |
+| San Leonardo in Passiria | – | – | 0 % |
 | San Leucio del Sannio 🔒 | 0 | 0 | 70 % |
 | San Lorenzello 🔒 | 0 | 0 | 40 % |
 | San Lorenzo | 12 | 22,2 | 30 % |
 | San Lorenzo Bellizzi | 0 | 0 | 26,7 % |
+| San Lorenzo Dorsino | – | – | 0 % |
 | San Lorenzo Maggiore | – | – | 0 % |
 | San Lorenzo Nuovo | 45,2 | 72,7 | 36,7 % |
 | San Lorenzo al Mare | 8,7 | 9,1 | 36,7 % |
 | San Lorenzo del Vallo | 0 | 0 | 26,7 % |
+| San Lorenzo di Sebato | – | – | 0 % |
 | San Luca 🔒 | 0 | 0 | 70 % |
 | San Lucido | 47,6 | 81,8 | 36,7 % |
 | San Lupo 🔒 | 0 | 0 | 70 % |
@@ -4102,11 +4843,17 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | San Marco La Catola 🔒 | 0 | 0 | 70 % |
 | San Marco d'Alunzio 🔒 | 0 | 0 | 70 % |
 | San Martino Alfieri | 10,2 | 11,1 | 30 % |
+| San Martino Buon Albergo 🔒 | 0 | 0 | 40 % |
 | San Martino Canavese | – | – | 0 % |
 | San Martino D'Agri 🔒 | 0 | 0 | 40 % |
+| San Martino In Badia | – | – | 0 % |
 | San Martino Sannita 🔒 | 0 | 0 | 70 % |
+| San Martino Siccomario 🔒 | 0 | 0 | 70 % |
 | San Martino Valle Caudina 🔒 | 0 | 0 | 70 % |
+| San Martino dall'Argine | – | – | 0 % |
+| San Martino del Lago 🔒 | 0 | 0 | 40 % |
 | San Martino di Finita | 25,2 | 54,5 | 36,7 % |
+| San Martino in Passiria | – | – | 0 % |
 | San Martino in Pensilis 🔒 | 0 | 0 | 70 % |
 | San Martino sulla Marrucina | – | – | 0 % |
 | San Marzano Oliveto | – | – | 0 % |
@@ -4121,8 +4868,10 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | San Mauro La Bruca | 23,9 | 33,3 | 30 % |
 | San Mauro Marchesato | 48,2 | 70 | 33,3 % |
 | San Mauro Torinese | 68,6 | 100 | 40 % |
+| San Mauro di Saline 🔒 | 0 | 0 | 70 % |
 | San Michele Mondovi' 🔒 | 0 | 0 | 70 % |
 | San Michele Salentino 🔒 | 0 | 0 | 70 % |
+| San Michele all'Adige | – | – | 0 % |
 | San Michele di Ganzaria | – | – | 0 % |
 | San Michele di Serino | – | – | 0 % |
 | San Nazzaro 🔒 | 0 | 0 | 70 % |
@@ -4136,6 +4885,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | San Nicola Manfredi | – | – | 0 % |
 | San Nicolo' D'Arcidano | 26,9 | 33,3 | 10 % |
 | San Nicolo' Gerrei 🔒 | 0 | 0 | 40 % |
+| San Nicolo' di Comelico 🔒 | 0 | 0 | 70 % |
+| San Pancrazio | – | – | 0 % |
 | San Pancrazio Salentino | 69,9 | 100 | 33,3 % |
 | San Paolo 🔒 | 0 | 0 | 40 % |
 | San Paolo Albanese 🔒 | 0 | 0 | 70 % |
@@ -4150,18 +4901,24 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | San Pietro Apostolo | 49,2 | 81,8 | 36,7 % |
 | San Pietro Avellana 🔒 | 0 | 0 | 70 % |
 | San Pietro Clarenza | – | – | 0 % |
+| San Pietro In Cariano 🔒 | 0 | 0 | 70 % |
 | San Pietro In Lama | 62,6 | 100 | 36,7 % |
 | San Pietro Infine 🔒 | 0 | 0 | 40 % |
 | San Pietro Mosezzo | – | – | 0 % |
+| San Pietro Mussolino | – | – | 0 % |
 | San Pietro Val Lemina | 0 | 0 | 36,7 % |
 | San Pietro Vernotico | – | – | 0 % |
 | San Pietro a Maida | 35 | 58,3 | 40 % |
+| San Pietro di Cadore | – | – | 0 % |
 | San Pietro di Carida' 🔒 | 0 | 0 | 70 % |
+| San Pietro di Feletto 🔒 | 0 | 0 | 70 % |
+| San Pietro di Morubio 🔒 | 0 | 0 | 70 % |
 | San Pietro in Amantea | 22,2 | 44,4 | 30 % |
 | San Pietro in Guarano | – | – | 0 % |
 | San Pio Delle Camere | – | – | 0 % |
 | San Polo Dei Cavalieri 🔒 | 0 | 0 | 70 % |
 | San Polo Matese 🔒 | 0 | 0 | 70 % |
+| San Polo di Piave | – | – | 0 % |
 | San Ponso | – | – | 0 % |
 | San Potito Sannitico 🔒 | 0 | 0 | 70 % |
 | San Potito Ultra 🔒 | 0 | 0 | 70 % |
@@ -4188,8 +4945,10 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | San Tammaro | – | – | 0 % |
 | San Teodoro | – | – | 0 % |
 | San Teodoro - Sicilia 🔒 | 0 | 0 | 70 % |
+| San Tomaso Agordino | – | – | 0 % |
 | San Valentino Torio 🔒 | 0 | 0 | 40 % |
 | San Valentino in Abruzzo Citeriore 🔒 | 0 | 0 | 40 % |
+| San Vendemiano 🔒 | 0 | 0 | 40 % |
 | San Vero Milis 🔒 | 0 | 0 | 40 % |
 | San Vincenzo La Costa | 26,5 | 50 | 33,3 % |
 | San Vincenzo Valle Roveto 🔒 | 0 | 0 | 40 % |
@@ -4199,24 +4958,33 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | San Vito Lo Capo | 62,9 | 100 | 33,3 % |
 | San Vito Romano 🔒 | 0 | 0 | 40 % |
 | San Vito dei Normanni 🔒 | 0 | 0 | 70 % |
+| San Vito di Cadore | – | – | 0 % |
+| San Vito di Leguzzano 🔒 | 0 | 0 | 40 % |
 | San Vito sullo Ionio 🔒 | 0 | 0 | 70 % |
 | San Vittore Olona | – | – | 0 % |
 | San Vittore del Lazio | 50,7 | 90 | 33,3 % |
 | San Zeno Naviglio 🔒 | 0 | 0 | 70 % |
+| San Zeno di Montagna | – | – | 0 % |
 | San Zenone al Lambro 🔒 | 0 | 0 | 40 % |
+| San Zenone al Po | – | – | 0 % |
+| San Zenone degli Ezzelini 🔒 | 0 | 0 | 70 % |
 | Sanarica 🔒 | 0 | 0 | 70 % |
+| Sandrigo 🔒 | 0 | 0 | 70 % |
 | Sanfre' | 12 | 12,5 | 26,7 % |
 | Sanfront | – | – | 0 % |
 | Sangano 🔒 | 0 | 0 | 70 % |
 | Sangiano 🔒 | 0 | 0 | 70 % |
 | Sangineto | 49,8 | 66,7 | 30 % |
+| Sanguinetto 🔒 | 0 | 0 | 70 % |
 | Sanluri | 61,2 | 91,7 | 40 % |
+| Sannazzaro De' Burgondi | – | – | 0 % |
 | Sannicandro di Bari | – | – | 0 % |
 | Sannicola 🔒 | 0 | 0 | 70 % |
 | Sanremo 🔒 | 0 | 0 | 40 % |
 | Sant 'Agnello | 58,1 | 80 | 33,3 % |
 | Sant Angelo a Scala 🔒 | 0 | 0 | 70 % |
 | Sant' Agata Fossili | – | – | 0 % |
+| Sant' Alessio con Vialone | – | – | 0 % |
 | Sant' Egidio alla Vibrata | – | – | 0 % |
 | Sant' Eusanio Forconese 🔒 | 0 | 0 | 40 % |
 | Sant'Agapito 🔒 | 0 | 0 | 70 % |
@@ -4231,6 +4999,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Sant'Alessio in Aspromonte | 26,4 | 55,6 | 30 % |
 | Sant'Alfio 🔒 | 0 | 0 | 70 % |
 | Sant'Ambrogio di Torino | 0 | 0 | 26,7 % |
+| Sant'Ambrogio di Valpolicella 🔒 | 0 | 0 | 40 % |
 | Sant'Ambrogio sul Garigliano | 37,8 | 66,7 | 30 % |
 | Sant'Anastasia | 62,2 | 87,5 | 26,7 % |
 | Sant'Andrea Apostolo dello Jonio | 39,6 | 70 | 33,3 % |
@@ -4240,6 +5009,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Sant'Angelo Dei Lombardi | – | – | 0 % |
 | Sant'Angelo Le Fratte 🔒 | 0 | 0 | 40 % |
 | Sant'Angelo Limosano | – | – | 0 % |
+| Sant'Angelo Lomellina 🔒 | 0 | 0 | 70 % |
 | Sant'Angelo Muxaro 🔒 | 0 | 0 | 40 % |
 | Sant'Angelo Romano | – | – | 0 % |
 | Sant'Angelo a Cupolo | – | – | 0 % |
@@ -4271,7 +5041,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Sant'Omobono Terme 🔒 | 0 | 0 | 70 % |
 | Sant'Onofrio | 34,7 | 50 | 26,7 % |
 | Sant'Oreste 🔒 | 0 | 0 | 70 % |
+| Sant'Orsola Terme | – | – | 0 % |
 | Sant'angelo All'Esca | – | – | 0 % |
+| Sant'anna D'Alfaedo 🔒 | 0 | 0 | 70 % |
 | Santa Brigida | – | – | 0 % |
 | Santa Caterina Albanese 🔒 | 0 | 0 | 70 % |
 | Santa Caterina Villarmosa 🔒 | 0 | 0 | 70 % |
@@ -4279,6 +5051,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Santa Cesarea Terme | – | – | 0 % |
 | Santa Cristina D'Aspromonte 🔒 | 0 | 0 | 70 % |
 | Santa Cristina Gela | – | – | 0 % |
+| Santa Cristina Valgardena | – | – | 0 % |
+| Santa Cristina e Bissone 🔒 | 0 | 0 | 70 % |
 | Santa Croce Camerina 🔒 | 0 | 0 | 40 % |
 | Santa Croce del Sannio 🔒 | 0 | 0 | 70 % |
 | Santa Croce di Magliano 🔒 | 0 | 0 | 40 % |
@@ -4286,11 +5060,15 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Santa Domenica di Talao | – | – | 0 % |
 | Santa Elisabetta 🔒 | 0 | 0 | 70 % |
 | Santa Flavia 🔒 | 0 | 0 | 40 % |
+| Santa Giuletta | – | – | 0 % |
 | Santa Giusta | 0 | 0 | 33,3 % |
+| Santa Giustina 🔒 | 0 | 0 | 70 % |
 | Santa Lucia del Mela 🔒 | 0 | 0 | 70 % |
+| Santa Lucia di Piave | – | – | 0 % |
 | Santa Lucia di Serino | 63,5 | 100 | 40 % |
 | Santa Margherita Ligure | – | – | 0 % |
 | Santa Margherita di Belice 🔒 | 0 | 0 | 40 % |
+| Santa Margherita di Staffora | – | – | 0 % |
 | Santa Maria Capua Vetere 🔒 | 0 | 0 | 40 % |
 | Santa Maria Coghinas | 62,1 | 91,7 | 40 % |
 | Santa Maria Imbaro | – | – | 0 % |
@@ -4298,6 +5076,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Santa Maria a Vico 🔒 | 0 | 0 | 40 % |
 | Santa Maria del Cedro 🔒 | 0 | 0 | 70 % |
 | Santa Maria del Molise 🔒 | 0 | 0 | 40 % |
+| Santa Maria della Versa | – | – | 0 % |
 | Santa Maria di Licodia | 66,4 | 100 | 40 % |
 | Santa Maria la Fossa | – | – | 0 % |
 | Santa Marina 🔒 | 0 | 0 | 70 % |
@@ -4324,6 +5103,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Santo Stefano Ticino 🔒 | 0 | 0 | 40 % |
 | Santo Stefano al Mare | 5 | 9,1 | 36,7 % |
 | Santo Stefano del Sole | 58 | 100 | 40 % |
+| Santo Stefano di Cadore | – | – | 0 % |
 | Santo Stefano di Camastra 🔒 | 0 | 0 | 40 % |
 | Santo Stefano di Magra 🔒 | 0 | 0 | 70 % |
 | Santo Stefano di Rogliano | 58,7 | 100 | 40 % |
@@ -4331,22 +5111,30 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Santo Stefano in Aspromonte 🔒 | 0 | 0 | 70 % |
 | Santomenna | – | – | 0 % |
 | Santopadre | – | – | 0 % |
+| Santorso 🔒 | 0 | 0 | 40 % |
 | Santu Lussurgiu 🔒 | 0 | 0 | 40 % |
 | Sanza 🔒 | 0 | 0 | 70 % |
+| Sanzeno | – | – | 0 % |
 | Saponara | – | – | 0 % |
 | Sapri | 62 | 100 | 36,7 % |
 | Saracena | – | – | 0 % |
 | Saracinesco 🔒 | 0 | 0 | 70 % |
+| Sarcedo 🔒 | 0 | 0 | 70 % |
 | Sarconi 🔒 | 0 | 0 | 40 % |
 | Sardara 🔒 | 0 | 0 | 70 % |
 | Sardigliano | – | – | 0 % |
+| Sarego 🔒 | 0 | 0 | 70 % |
+| Sarentino | – | – | 0 % |
 | Sarezzano 🔒 | 0 | 0 | 70 % |
 | Sarezzo | – | – | 0 % |
-| Sarnico | – | – | 0 % |
+| Sarmede | – | – | 0 % |
+| Sarnico | 57,2 | 91,7 | 40 % |
 | Sarno | – | – | 0 % |
+| Sarnonico | – | – | 0 % |
 | Saronno 🔒 | 0 | 0 | 40 % |
 | Sarre 🔒 | 0 | 0 | 70 % |
 | Sarroch 🔒 | 0 | 0 | 40 % |
+| Sartirana Lomellina 🔒 | 0 | 0 | 70 % |
 | Sarule | – | – | 0 % |
 | Sarzana | – | – | 0 % |
 | Sassano | 53,4 | 91,7 | 40 % |
@@ -4373,11 +5161,14 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Scagnello | 9,3 | 11,1 | 30 % |
 | Scala 🔒 | 0 | 0 | 70 % |
 | Scala Coeli | 25,8 | 50 | 33,3 % |
+| Scaldasole | – | – | 0 % |
 | Scalea 🔒 | 0 | 0 | 40 % |
 | Scalenghe | – | – | 0 % |
 | Scaletta Zanclea | – | – | 0 % |
 | Scampitella | – | – | 0 % |
 | Scandale | 45,7 | 80 | 33,3 % |
+| Scandolara Ravara | – | – | 0 % |
+| Scandolara Ripa D'Oglio 🔒 | 0 | 0 | 40 % |
 | Scandriglia | – | – | 0 % |
 | Scanno 🔒 | 0 | 0 | 70 % |
 | Scano di Montiferro | – | – | 0 % |
@@ -4386,10 +5177,14 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Scapoli 🔒 | 0 | 0 | 70 % |
 | Scarmagno | – | – | 0 % |
 | Scarnafigi | – | – | 0 % |
+| Scena | – | – | 0 % |
 | Scerni | – | – | 0 % |
 | Schiavi Di Abruzzo | 67,6 | 100 | 30 % |
+| Schiavon 🔒 | 0 | 0 | 40 % |
 | Schignano 🔒 | 0 | 0 | 40 % |
 | Schilpario 🔒 | 0 | 0 | 70 % |
+| Schio | – | – | 0 % |
+| Schivenoglia 🔒 | 0 | 0 | 70 % |
 | Sciacca | – | – | 0 % |
 | Sciara | – | – | 0 % |
 | Scicli 🔒 | 0 | 0 | 70 % |
@@ -4407,30 +5202,42 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Scordia 🔒 | 0 | 0 | 40 % |
 | Scorrano | – | – | 0 % |
 | Scurcola Marsicana | – | – | 0 % |
+| Scurelle | – | – | 0 % |
 | Scurzolengo 🔒 | 0 | 0 | 70 % |
 | Seborga | 0 | 0 | 36,7 % |
 | Secinaro 🔒 | 0 | 0 | 70 % |
 | Secli' 🔒 | 0 | 0 | 70 % |
+| Sedico 🔒 | 0 | 0 | 40 % |
 | Sedilo | – | – | 0 % |
 | Sedini 🔒 | 0 | 0 | 40 % |
 | Sedriano | – | – | 0 % |
 | Sedrina 🔒 | 0 | 0 | 70 % |
 | Segariu 🔒 | 0 | 0 | 70 % |
 | Segni 🔒 | 0 | 0 | 70 % |
+| Segonzano | – | – | 0 % |
 | Segrate 🔒 | 0 | 0 | 40 % |
+| Segusino 🔒 | 0 | 0 | 70 % |
 | Selargius | – | – | 0 % |
 | Selci 🔒 | 0 | 0 | 70 % |
 | Selegas 🔒 | 0 | 0 | 70 % |
+| Sella Giudicarie 🔒 | 0 | 0 | 40 % |
 | Sellero | – | – | 0 % |
 | Sellia | – | – | 0 % |
 | Sellia Marina | 52,4 | 100 | 30 % |
+| Selva Dei Molini | – | – | 0 % |
+| Selva di Cadore | – | – | 0 % |
+| Selva di Progno | – | – | 0 % |
+| Selva di Val Gardena | – | – | 0 % |
 | Selvino | – | – | 0 % |
 | Semestene | – | – | 0 % |
+| Semiana 🔒 | 0 | 0 | 70 % |
 | Seminara | 57,8 | 83,3 | 40 % |
-| Senago 🔒 | 0 | 0 | 40 % |
+| Senago 🔒 | 70 | 100 | 40 % |
+| Senale - San Felice | – | – | 0 % |
+| Senales | – | – | 0 % |
 | Seneghe 🔒 | 0 | 0 | 70 % |
 | Senerchia 🔒 | 0 | 0 | 70 % |
-| Seniga | – | – | 0 % |
+| Seniga | 55,2 | 100 | 36,7 % |
 | Senis | – | – | 0 % |
 | Senise | – | – | 0 % |
 | Senna Comasco | – | – | 0 % |
@@ -4439,11 +5246,15 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Senorbi' 🔒 | 0 | 0 | 70 % |
 | Sepino | – | – | 0 % |
 | Serdiana 🔒 | 0 | 0 | 70 % |
+| Seren del Grappa 🔒 | 0 | 0 | 40 % |
+| Sergnano | – | – | 0 % |
 | Seriate | – | – | 0 % |
 | Serina 🔒 | 0 | 0 | 70 % |
 | Serino | 61,3 | 100 | 40 % |
 | Serle 🔒 | 0 | 0 | 70 % |
+| Sermide e Felonica 🔒 | 0 | 0 | 70 % |
 | Sermoneta | – | – | 0 % |
+| Sernaglia della Battaglia 🔒 | 0 | 0 | 70 % |
 | Sernio 🔒 | 0 | 0 | 40 % |
 | Serole | 7,9 | 9,1 | 36,7 % |
 | Serra D'Aiello | 40,4 | 80 | 33,3 % |
@@ -4462,6 +5273,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Serravalle Langhe 🔒 | 0 | 0 | 70 % |
 | Serravalle Scrivia | 67,4 | 100 | 36,7 % |
 | Serravalle Sesia | 0 | 0 | 36,7 % |
+| Serravalle a Po 🔒 | 0 | 0 | 70 % |
 | Serre 🔒 | 0 | 0 | 70 % |
 | Serrenti | – | – | 0 % |
 | Serri 🔒 | 0 | 0 | 70 % |
@@ -4474,12 +5286,15 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Sesta Godano 🔒 | 0 | 0 | 70 % |
 | Sesto Calende | – | – | 0 % |
 | Sesto Campano 🔒 | 0 | 0 | 40 % |
+| Sesto Ed Uniti 🔒 | 0 | 0 | 40 % |
+| Sesto Pusteria | – | – | 0 % |
 | Sesto San Giovanni | – | – | 0 % |
 | Sestri Levante | – | – | 0 % |
 | Sestriere | – | – | 0 % |
 | Sestu | – | – | 0 % |
 | Settala 🔒 | 0 | 0 | 70 % |
 | Settefrati | 54,2 | 90,9 | 36,7 % |
+| Setteville 🔒 | 0 | 0 | 40 % |
 | Settime 🔒 | 0 | 0 | 70 % |
 | Settimo Milanese 🔒 | 0 | 0 | 40 % |
 | Settimo Rottaro | – | – | 0 % |
@@ -4492,6 +5307,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Seulo | – | – | 0 % |
 | Sezzadio | – | – | 0 % |
 | Sezze 🔒 | 0 | 0 | 40 % |
+| Sfruz | – | – | 0 % |
 | Sgurgola 🔒 | 0 | 0 | 40 % |
 | Siamaggiore | 0 | 0 | 36,7 % |
 | Siamanna | – | – | 0 % |
@@ -4501,12 +5317,15 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Siculiana 🔒 | 0 | 0 | 70 % |
 | Siddi 🔒 | 0 | 0 | 70 % |
 | Siderno | 44,2 | 72,7 | 36,7 % |
+| Silandro | – | – | 0 % |
 | Silanus 🔒 | 0 | 0 | 40 % |
+| Silea 🔒 | 0 | 0 | 40 % |
 | Siligo | – | – | 0 % |
 | Siliqua | – | – | 0 % |
 | Silius 🔒 | 0 | 0 | 70 % |
 | Sillavengo | – | – | 0 % |
 | Silvano D'Orba 🔒 | 0 | 0 | 70 % |
+| Silvano Pietra | – | – | 0 % |
 | Silvi | 59,2 | 100 | 36,7 % |
 | Simala | – | – | 0 % |
 | Simaxis | – | – | 0 % |
@@ -4524,13 +5343,18 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Siris | 0 | 0 | 40 % |
 | Sirmione 🔒 | 0 | 0 | 40 % |
 | Siurgus Donigala 🔒 | 0 | 0 | 70 % |
+| Siziano | – | – | 0 % |
 | Sizzano | – | – | 0 % |
+| Sluderno | – | – | 0 % |
+| Soave 🔒 | 0 | 0 | 70 % |
 | Soddi' | 0 | 0 | 36,7 % |
 | Sogliano Cavour | – | – | 0 % |
 | Soglio | 7,2 | 8,3 | 40 % |
 | Soiano del Lago | – | – | 0 % |
+| Solagna 🔒 | 0 | 0 | 70 % |
 | Solarino | 4,4 | 9,1 | 36,7 % |
 | Solaro 🔒 | 0 | 0 | 70 % |
+| Solarolo Rainerio | – | – | 0 % |
 | Solarussa 🔒 | 0 | 0 | 40 % |
 | Solbiate Arno | 46 | 70 | 33,3 % |
 | Solbiate Con Cagno | – | – | 0 % |
@@ -4539,6 +5363,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Soleminis 🔒 | 0 | 0 | 40 % |
 | Solero | – | – | 0 % |
 | Soleto 🔒 | 0 | 0 | 40 % |
+| Solferino | – | – | 0 % |
 | Solofra | – | – | 0 % |
 | Solonghello | 42,7 | 75 | 26,7 % |
 | Solopaca 🔒 | 0 | 0 | 70 % |
@@ -4547,17 +5372,24 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Somano | 0 | 0 | 30 % |
 | Somma Lombardo | – | – | 0 % |
 | Somma Vesuviana 🔒 | 0 | 0 | 40 % |
+| Sommacampagna 🔒 | 0 | 0 | 40 % |
 | Sommariva Perno | – | – | 0 % |
 | Sommariva del Bosco | – | – | 0 % |
 | Sommatino 🔒 | 0 | 0 | 70 % |
+| Sommo 🔒 | 0 | 0 | 70 % |
+| Sona 🔒 | 0 | 0 | 70 % |
+| Soncino | – | – | 0 % |
 | Sondalo 🔒 | 0 | 0 | 40 % |
 | Sondrio | – | – | 0 % |
-| Songavazzo | – | – | 0 % |
+| Songavazzo | 9 | 9,1 | 36,7 % |
 | Sonico | – | – | 0 % |
 | Sonnino 🔒 | 0 | 0 | 70 % |
 | Sora | 68,8 | 100 | 40 % |
+| Soraga di Fassa | – | – | 0 % |
 | Sorbo San Basile 🔒 | 0 | 0 | 40 % |
 | Sorbo Serpico | – | – | 0 % |
+| Soresina | – | – | 0 % |
+| Sorga' | – | – | 0 % |
 | Sorgono 🔒 | 0 | 0 | 40 % |
 | Sori | – | – | 0 % |
 | Sorianello 🔒 | 0 | 0 | 40 % |
@@ -4571,11 +5403,17 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Sorrento 🔒 | 0 | 0 | 40 % |
 | Sorso | – | – | 0 % |
 | Sortino 🔒 | 0 | 0 | 70 % |
+| Sospiro 🔒 | 0 | 0 | 40 % |
+| Sospirolo 🔒 | 0 | 0 | 40 % |
+| Sossano 🔒 | 0 | 0 | 40 % |
 | Sotto il Monte Giovanni XXIII | – | – | 0 % |
+| Sover | – | – | 0 % |
 | Soverato 🔒 | 0 | 0 | 40 % |
 | Sovere | – | – | 0 % |
 | Soveria Mannelli | – | – | 0 % |
 | Soveria Simeri | 35,1 | 60 | 33,3 % |
+| Soverzene | – | – | 0 % |
+| Sovramonte 🔒 | 0 | 0 | 40 % |
 | Sozzago | – | – | 0 % |
 | Spadafora | – | – | 0 % |
 | Spadola | – | – | 0 % |
@@ -4585,23 +5423,32 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Sperlinga | – | – | 0 % |
 | Sperlonga 🔒 | 0 | 0 | 70 % |
 | Sperone | – | – | 0 % |
+| Spessa 🔒 | 0 | 0 | 70 % |
 | Spezzano Albanese 🔒 | 0 | 0 | 70 % |
 | Spezzano della Sila | 17,1 | 36,4 | 36,7 % |
+| Spiazzo | – | – | 0 % |
 | Spigno Monferrato | 0 | 0 | 23,3 % |
 | Spigno Saturnia | – | – | 0 % |
 | Spilinga 🔒 | 0 | 0 | 70 % |
+| Spinadesco | – | – | 0 % |
 | Spinazzola 🔒 | 0 | 0 | 40 % |
+| Spineda | – | – | 0 % |
 | Spinete | – | – | 0 % |
 | Spineto Scrivia | 0 | 0 | 26,7 % |
+| Spino d'Adda | – | – | 0 % |
 | Spinone Al  Lago 🔒 | 0 | 0 | 40 % |
 | Spinoso | – | – | 0 % |
 | Spirano | – | – | 0 % |
 | Spoltore 🔒 | 0 | 0 | 70 % |
 | Spongano 🔒 | 0 | 0 | 70 % |
+| Spormaggiore | – | – | 0 % |
+| Sporminore | – | – | 0 % |
 | Spotorno | – | – | 0 % |
+| Spresiano | – | – | 0 % |
 | Spriana 🔒 | 0 | 0 | 70 % |
 | Squillace | – | – | 0 % |
 | Squinzano | 53,8 | 100 | 36,7 % |
+| Stagno Lombardo 🔒 | 0 | 0 | 40 % |
 | Staiti 🔒 | 0 | 0 | 70 % |
 | Staletti' 🔒 | 0 | 0 | 70 % |
 | Statte | – | – | 0 % |
@@ -4611,6 +5458,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Stella 🔒 | 0 | 0 | 70 % |
 | Stella Cilento 🔒 | 0 | 0 | 70 % |
 | Stellanello 🔒 | 0 | 0 | 40 % |
+| Stelvio | – | – | 0 % |
+| Stenico | – | – | 0 % |
 | Sternatia | 0 | 0 | 33,3 % |
 | Stezzano | – | – | 0 % |
 | Stigliano 🔒 | 0 | 0 | 40 % |
@@ -4621,9 +5470,12 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Stio 🔒 | 0 | 0 | 70 % |
 | Stornara | 22,7 | 47,4 | 70 % |
 | Stornarella | – | – | 0 % |
+| Storo | – | – | 0 % |
+| Stradella | – | – | 0 % |
 | Strambinello | – | – | 0 % |
 | Strambino | – | – | 0 % |
 | Strangolagalli | – | – | 0 % |
+| Strembo | – | – | 0 % |
 | Strevi | – | – | 0 % |
 | Striano | – | – | 0 % |
 | Strongoli 🔒 | 0 | 0 | 70 % |
@@ -4631,6 +5483,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Stroppo | – | – | 0 % |
 | Strozza 🔒 | 0 | 0 | 70 % |
 | Sturno 🔒 | 0 | 0 | 70 % |
+| Suardi | – | – | 0 % |
 | Subiaco 🔒 | 0 | 0 | 40 % |
 | Succivo | – | – | 0 % |
 | Suelli 🔒 | 0 | 0 | 70 % |
@@ -4646,16 +5499,21 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Surano | – | – | 0 % |
 | Surbo | – | – | 0 % |
 | Susa | – | – | 0 % |
+| Susegana | – | – | 0 % |
+| Sustinente 🔒 | 0 | 0 | 70 % |
 | Sutera 🔒 | 0 | 0 | 70 % |
 | Sutri 🔒 | 0 | 0 | 70 % |
+| Suzzara 🔒 | 0 | 0 | 70 % |
 | Tadasuni | – | – | 0 % |
 | Taggia | 8 | 8,3 | 40 % |
 | Tagliacozzo 🔒 | 0 | 0 | 40 % |
 | Tagliolo Monferrato | 0 | 0 | 30 % |
+| Taibon Agordino | – | – | 0 % |
 | Taino 🔒 | 0 | 0 | 40 % |
 | Talamona 🔒 | 0 | 0 | 70 % |
 | Talana | – | – | 0 % |
 | Taleggio | – | – | 0 % |
+| Tambre | – | – | 0 % |
 | Taormina | 71,4 | 100 | 40 % |
 | Tarano | – | – | 0 % |
 | Taranta Peligna | – | – | 0 % |
@@ -4664,6 +5522,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Tarquinia | 71 | 100 | 33,3 % |
 | Tarsia | – | – | 0 % |
 | Tartano | – | – | 0 % |
+| Tarzo 🔒 | 0 | 0 | 40 % |
 | Tassarolo | – | – | 0 % |
 | Taurano 🔒 | 0 | 0 | 70 % |
 | Taurasi | – | – | 0 % |
@@ -4673,8 +5532,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Tavenna | 66,8 | 100 | 36,7 % |
 | Taverna 🔒 | 0 | 0 | 70 % |
 | Tavernerio 🔒 | 0 | 0 | 70 % |
-| Tavernola Bergamasca | – | – | 0 % |
-| Tavernole Sul Mella | – | – | 0 % |
+| Tavernola Bergamasca | 44,5 | 72,7 | 36,7 % |
+| Tavernole Sul Mella | 66 | 100 | 33,3 % |
 | Taviano 🔒 | 0 | 0 | 70 % |
 | Teana 🔒 | 0 | 0 | 40 % |
 | Teano 🔒 | 0 | 0 | 70 % |
@@ -4683,38 +5542,54 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Telese Terme | – | – | 0 % |
 | Telgate 🔒 | 0 | 0 | 70 % |
 | Telti | – | – | 0 % |
+| Telve | – | – | 0 % |
+| Telve di Sopra | – | – | 0 % |
 | Tempio Pausania | – | – | 0 % |
 | Temu' | – | – | 0 % |
+| Tenna | – | – | 0 % |
+| Tenno | – | – | 0 % |
 | Teora | – | – | 0 % |
 | Teramo 🔒 | 0 | 0 | 40 % |
 | Terdobbiate | – | – | 0 % |
 | Terelle 🔒 | 0 | 0 | 40 % |
+| Terento | – | – | 0 % |
 | Tergu 🔒 | 0 | 0 | 70 % |
+| Terlano | – | – | 0 % |
 | Terlizzi 🔒 | 0 | 0 | 70 % |
 | Terme Vigliatore | – | – | 0 % |
+| Termeno sulla Strada del Vino | – | – | 0 % |
 | Termini Imerese | 67,6 | 100 | 40 % |
 | Termoli 🔒 | 0 | 0 | 40 % |
 | Ternate 🔒 | 0 | 0 | 70 % |
 | Terno d'Isola | – | – | 0 % |
 | Terracina | – | – | 0 % |
+| Terragnolo | – | – | 0 % |
 | Terralba | 58,7 | 81,8 | 36,7 % |
 | Terranova Da Sibari | 0 | 0 | 30 % |
 | Terranova Sappo Minulio | 38 | 77,8 | 30 % |
 | Terranova di Pollino | – | – | 0 % |
 | Terrasini 🔒 | 0 | 0 | 40 % |
 | Terravecchia | 33,1 | 75 | 26,7 % |
+| Terrazzo 🔒 | 0 | 0 | 70 % |
+| Terre D'Adige | – | – | 0 % |
 | Terruggia | – | – | 0 % |
 | Tertenia | – | – | 0 % |
 | Terzigno | – | – | 0 % |
 | Terzo | 12,7 | 12,5 | 26,7 % |
+| Terzolas 🔒 | 0 | 0 | 40 % |
 | Terzorio | 0 | 0 | 36,7 % |
+| Tesero | – | – | 0 % |
+| Tesimo | – | – | 0 % |
 | Tessennano 🔒 | 0 | 0 | 40 % |
 | Testico 🔒 | 0 | 0 | 40 % |
 | Teti | 46,2 | 83,3 | 40 % |
 | Teulada | – | – | 0 % |
 | Teverola | – | – | 0 % |
+| Tezze sul Brenta 🔒 | 0 | 0 | 40 % |
+| Thiene | – | – | 0 % |
 | Thiesi 🔒 | 0 | 0 | 40 % |
 | Tiana 🔒 | 0 | 0 | 70 % |
+| Ticengo | – | – | 0 % |
 | Ticineto | – | – | 0 % |
 | Tiggiano | – | – | 0 % |
 | Tiglieto | – | – | 0 % |
@@ -4722,8 +5597,11 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Tignale | – | – | 0 % |
 | Tinnura 🔒 | 0 | 0 | 40 % |
 | Tione Degli Abruzzi | – | – | 0 % |
+| Tione di Trento | – | – | 0 % |
 | Tirano | – | – | 0 % |
+| Tires | – | – | 0 % |
 | Tiriolo 🔒 | 0 | 0 | 40 % |
+| Tirolo | – | – | 0 % |
 | Tissi | – | – | 0 % |
 | Tito | – | – | 0 % |
 | Tivoli | 56,5 | 90,9 | 36,7 % |
@@ -4734,12 +5612,15 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Tolfa | – | – | 0 % |
 | Tollo 🔒 | 0 | 0 | 40 % |
 | Tolve 🔒 | 0 | 0 | 70 % |
+| Ton | – | – | 0 % |
 | Tonara | 58,2 | 90 | 33,3 % |
 | Tonco | – | – | 0 % |
+| Tonezza del Cimone 🔒 | 0 | 0 | 70 % |
 | Tora e Piccilli 🔒 | 0 | 0 | 70 % |
 | Torano Castello | 48,8 | 100 | 36,7 % |
 | Torano Nuovo | – | – | 0 % |
 | Torbole Casaglia 🔒 | 0 | 0 | 40 % |
+| Torcegno | – | – | 0 % |
 | Torchiara 🔒 | 0 | 0 | 70 % |
 | Torchiarolo 🔒 | 0 | 0 | 70 % |
 | Torella dei Lombardi | – | – | 0 % |
@@ -4748,22 +5629,28 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Torino | – | – | 0 % |
 | Torino di Sangro | 27,2 | 50 | 26,7 % |
 | Toritto 🔒 | 0 | 0 | 70 % |
+| Torlino Vimercati | – | – | 0 % |
 | Tornaco | – | – | 0 % |
 | Tornareccio 🔒 | 0 | 0 | 70 % |
+| Tornata 🔒 | 0 | 0 | 40 % |
 | Tornimparte 🔒 | 0 | 0 | 40 % |
 | Torno 🔒 | 0 | 0 | 70 % |
 | Toro 🔒 | 0 | 0 | 70 % |
 | Torpe' | – | – | 0 % |
 | Torraca 🔒 | 0 | 0 | 70 % |
 | Torralba 🔒 | 0 | 0 | 40 % |
+| Torrazza Coste | – | – | 0 % |
 | Torrazza Piemonte | – | – | 0 % |
 | Torre Annunziata 🔒 | 0 | 0 | 40 % |
+| Torre Beretti e Castellaro | – | – | 0 % |
 | Torre Boldone | – | – | 0 % |
 | Torre Bormida | – | – | 0 % |
 | Torre Cajetani 🔒 | 0 | 0 | 40 % |
 | Torre Canavese | – | – | 0 % |
+| Torre D'Arese 🔒 | 0 | 0 | 40 % |
 | Torre De' Busi | – | – | 0 % |
 | Torre De' Passeri | – | – | 0 % |
+| Torre De' Picenardi | – | – | 0 % |
 | Torre Le Nocelle 🔒 | 0 | 0 | 70 % |
 | Torre Mondovi | 0 | 0 | 36,7 % |
 | Torre Orsaia 🔒 | 0 | 0 | 70 % |
@@ -4771,10 +5658,13 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Torre Pellice | – | – | 0 % |
 | Torre San Giorgio | – | – | 0 % |
 | Torre Santa Susanna 🔒 | 0 | 0 | 40 % |
+| Torre d'Isola | – | – | 0 % |
+| Torre de' Negri | – | – | 0 % |
 | Torre de' Roveri 🔒 | 0 | 0 | 70 % |
 | Torre del Greco 🔒 | 0 | 0 | 70 % |
 | Torre di Ruggiero | – | – | 0 % |
 | Torre di Santa Maria 🔒 | 0 | 0 | 70 % |
+| Torrebelvicino 🔒 | 0 | 0 | 40 % |
 | Torrebruna 🔒 | 0 | 0 | 70 % |
 | Torrecuso | – | – | 0 % |
 | Torregrotta 🔒 | 0 | 0 | 40 % |
@@ -4782,12 +5672,17 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Torrenova 🔒 | 0 | 0 | 40 % |
 | Torresina | – | – | 0 % |
 | Torretta | – | – | 0 % |
+| Torrevecchia Pia | – | – | 0 % |
 | Torrevecchia Teatina | – | – | 0 % |
+| Torri del Benaco | – | – | 0 % |
+| Torri di Quartesolo 🔒 | 0 | 0 | 70 % |
 | Torri in Sabina | – | – | 0 % |
 | Torrice | – | – | 0 % |
 | Torricella | – | – | 0 % |
 | Torricella Peligna | – | – | 0 % |
 | Torricella Sicura 🔒 | 0 | 0 | 70 % |
+| Torricella Verzate 🔒 | 0 | 0 | 70 % |
+| Torricella del Pizzo 🔒 | 0 | 0 | 40 % |
 | Torricella in Sabina 🔒 | 0 | 0 | 70 % |
 | Torriglia | – | – | 0 % |
 | Torrioni | – | – | 0 % |
@@ -4805,6 +5700,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Trabia 🔒 | 0 | 0 | 40 % |
 | Tradate 🔒 | 0 | 0 | 70 % |
 | Tramatza 🔒 | 0 | 0 | 40 % |
+| Trambileno | – | – | 0 % |
 | Tramonti | – | – | 0 % |
 | Tramutola | – | – | 0 % |
 | Trana | 0 | 0 | 33,3 % |
@@ -4814,35 +5710,43 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Trappeto 🔒 | 0 | 0 | 40 % |
 | Trasacco | – | – | 0 % |
 | Tratalias 🔒 | 0 | 0 | 40 % |
+| Travaco' Siccomario | – | – | 0 % |
 | Travagliato 🔒 | 0 | 0 | 70 % |
 | Travedona Monate 🔒 | 0 | 0 | 70 % |
 | Traversella | – | – | 0 % |
 | Traves | 0 | 0 | 33,3 % |
+| Tre Ville | – | – | 0 % |
 | Trebisacce | 0 | 0 | 26,7 % |
 | Trecase | – | – | 0 % |
 | Trecastagni 🔒 | 0 | 0 | 40 % |
 | Trecate | 66,7 | 100 | 36,7 % |
 | Trecchina 🔒 | 0 | 0 | 40 % |
 | Treglio 🔒 | 0 | 0 | 70 % |
+| Tregnago 🔒 | 0 | 0 | 40 % |
 | Treiso | – | – | 0 % |
 | Tremestieri Etneo | 61,2 | 83,3 | 40 % |
 | Tremezzina 🔒 | 0 | 0 | 70 % |
 | Tremosine sul Garda | – | – | 0 % |
 | Trentinara 🔒 | 0 | 0 | 70 % |
+| Trento | – | – | 0 % |
 | Trentola Ducenta | 25,3 | 50 | 26,7 % |
-| Trenzano | – | – | 0 % |
+| Trenzano | 57,6 | 91,7 | 40 % |
 | Trepuzzi | 33,8 | 50 | 33,3 % |
 | Trescore Balneario 🔒 | 0 | 0 | 70 % |
+| Trescore Cremasco | – | – | 0 % |
 | Tresivio 🔒 | 0 | 0 | 70 % |
 | Tresnuraghes 🔒 | 0 | 0 | 40 % |
+| Trevenzuolo 🔒 | 0 | 0 | 40 % |
 | Trevi nel Lazio 🔒 | 0 | 0 | 70 % |
 | Trevico | – | – | 0 % |
-| Treviglio 🔒 | 0 | 0 | 40 % |
+| Treviglio 🔒 | 55,3 | 83,3 | 40 % |
+| Trevignano | – | – | 0 % |
 | Trevignano Romano 🔒 | 0 | 0 | 40 % |
 | Treville | 0 | 0 | 40 % |
 | Treviolo 🔒 | 0 | 0 | 40 % |
+| Treviso | – | – | 0 % |
 | Treviso Bresciano 🔒 | 0 | 0 | 70 % |
-| Trezzano Rosa 🔒 | 0 | 0 | 40 % |
+| Trezzano Rosa 🔒 | 72,3 | 100 | 40 % |
 | Trezzano Sul Naviglio | – | – | 0 % |
 | Trezzo Sull'Adda | – | – | 0 % |
 | Trezzo Tinella | – | – | 0 % |
@@ -4854,6 +5758,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Tricerro | – | – | 0 % |
 | Triei | – | – | 0 % |
 | Triggiano | 58,9 | 88,9 | 30 % |
+| Trigolo | – | – | 0 % |
 | Trinita' | – | – | 0 % |
 | Trinita' D'Agultu e Vignola 🔒 | 0 | 0 | 40 % |
 | Trinitapoli 🔒 | 0 | 0 | 70 % |
@@ -4861,16 +5766,22 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Triora | 6,5 | 8,3 | 40 % |
 | Tripi | – | – | 0 % |
 | Trisobbio | 0 | 0 | 36,7 % |
+| Trissino 🔒 | 0 | 0 | 70 % |
 | Trivento 🔒 | 0 | 0 | 70 % |
 | Trivigliano | 27,8 | 55,6 | 30 % |
 | Trivigno 🔒 | 0 | 0 | 40 % |
+| Trivolzio 🔒 | 0 | 0 | 70 % |
+| Trodena nel Parco naturale - Truden im Naturpark | – | – | 0 % |
 | Trofarello | 4,4 | 8,3 | 40 % |
 | Troia | 62,6 | 100 | 36,7 % |
 | Troina | 64 | 100 | 40 % |
+| Tromello | – | – | 0 % |
 | Tronzano Lago Maggiore | – | – | 0 % |
 | Tronzano Vercellese | 10,8 | 11,1 | 30 % |
 | Tropea 🔒 | 0 | 0 | 40 % |
+| Trovo 🔒 | 0 | 0 | 70 % |
 | Truccazzano | – | – | 0 % |
+| Tubre | – | – | 0 % |
 | Tufara 🔒 | 0 | 0 | 70 % |
 | Tufillo | 53 | 85,7 | 23,3 % |
 | Tufino 🔒 | 0 | 0 | 70 % |
@@ -4895,6 +5806,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Uggiate con Ronago | – | – | 0 % |
 | Ula Tirso 🔒 | 0 | 0 | 40 % |
 | Ulassai | – | – | 0 % |
+| Ultimo | – | – | 0 % |
 | Umbriatico 🔒 | 0 | 0 | 70 % |
 | Urago D' Oglio | – | – | 0 % |
 | Uras 🔒 | 0 | 0 | 40 % |
@@ -4917,31 +5829,47 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Vaccarizzo Albanese | – | – | 0 % |
 | Vacone | – | – | 0 % |
 | Vacri 🔒 | 0 | 0 | 40 % |
+| Vadena | – | – | 0 % |
 | Vado Ligure | – | – | 0 % |
 | Vaglio Basilicata 🔒 | 0 | 0 | 40 % |
 | Vaglio Serra 🔒 | 0 | 0 | 40 % |
+| Vaiano Cremasco | – | – | 0 % |
 | Vaie | – | – | 0 % |
+| Vailate | – | – | 0 % |
 | Vairano Patenora | – | – | 0 % |
-| Val Brembilla 🔒 | 0 | 0 | 40 % |
+| Val Brembilla 🔒 | 43,3 | 83,3 | 40 % |
+| Val Liona 🔒 | 0 | 0 | 70 % |
 | Val Masino | – | – | 0 % |
 | Val Rezzo | – | – | 0 % |
 | Val della Torre | – | – | 0 % |
 | Val di Chy | – | – | 0 % |
-| Valbondione | – | – | 0 % |
+| Val di Nizza | – | – | 0 % |
+| Val di Vizze | – | – | 0 % |
+| Val di Zoldo 🔒 | 0 | 0 | 40 % |
+| Valbondione | 65,4 | 100 | 36,7 % |
 | Valbrembo | – | – | 0 % |
+| Valbrenta 🔒 | 0 | 0 | 70 % |
 | Valbrevenna 🔒 | 0 | 0 | 40 % |
 | Valbrona | – | – | 0 % |
 | Valchiusa | – | – | 0 % |
+| Valdagno | – | – | 0 % |
+| Valdaone | – | – | 0 % |
+| Valdaora | – | – | 0 % |
+| Valdastico 🔒 | 0 | 0 | 70 % |
 | Valderice | 58,9 | 100 | 40 % |
 | Valdidentro 🔒 | 0 | 0 | 40 % |
 | Valdieri | – | – | 0 % |
 | Valdina 🔒 | 0 | 0 | 70 % |
 | Valdisotto 🔒 | 0 | 0 | 40 % |
+| Valdobbiadene 🔒 | 0 | 0 | 70 % |
 | Valduggia | 7 | 9,1 | 36,7 % |
+| Valeggio 🔒 | 0 | 0 | 40 % |
+| Valeggio Sul Mincio | – | – | 0 % |
 | Valentano | – | – | 0 % |
 | Valenza | – | – | 0 % |
 | Valenzano 🔒 | 0 | 0 | 70 % |
 | Valfenera | 0 | 0 | 30 % |
+| Valfloriana | – | – | 0 % |
 | Valfurva 🔒 | 0 | 0 | 40 % |
 | Valganna | 0 | 0 | 33,3 % |
 | Valgioie | – | – | 0 % |
@@ -4949,10 +5877,17 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Valgrana 🔒 | 0 | 0 | 70 % |
 | Valgrisenche 🔒 | 0 | 0 | 70 % |
 | Valguarnera Caropepe 🔒 | 0 | 0 | 70 % |
+| Vallada Agordina | – | – | 0 % |
+| Vallarsa | – | – | 0 % |
 | Vallata 🔒 | 0 | 0 | 70 % |
 | Valle Agricola 🔒 | 0 | 0 | 70 % |
+| Valle Aurina | – | – | 0 % |
 | Valle Castellana | – | – | 0 % |
+| Valle Lomellina | – | – | 0 % |
+| Valle Salimbene | – | – | 0 % |
 | Valle dell'Angelo 🔒 | 0 | 0 | 40 % |
+| Valle di Cadore | – | – | 0 % |
+| Valle di Casies | – | – | 0 % |
 | Valle di Maddaloni | – | – | 0 % |
 | Vallebona | 4,6 | 9,1 | 36,7 % |
 | Vallecorsa 🔒 | 0 | 0 | 40 % |
@@ -4960,6 +5895,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Valledolmo 🔒 | 0 | 0 | 70 % |
 | Valledoria | – | – | 0 % |
 | Vallefiorita 🔒 | 0 | 0 | 40 % |
+| Vallelaghi | – | – | 0 % |
 | Vallelonga | 0 | 0 | 36,7 % |
 | Vallelunga Pratameno 🔒 | 0 | 0 | 70 % |
 | Vallemaio 🔒 | 0 | 0 | 70 % |
@@ -4969,6 +5905,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Vallerotonda 🔒 | 0 | 0 | 70 % |
 | Vallesaccarda 🔒 | 0 | 0 | 70 % |
 | Valleve 🔒 | 0 | 0 | 70 % |
+| Valli del Pasubio 🔒 | 0 | 0 | 40 % |
 | Vallinfreda | 59,6 | 88,9 | 30 % |
 | Vallio Terme 🔒 | 0 | 0 | 70 % |
 | Vallo Torinese | – | – | 0 % |
@@ -4989,6 +5926,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Valva 🔒 | 0 | 0 | 70 % |
 | Valverde CT 🔒 | 0 | 0 | 70 % |
 | Valvestino | – | – | 0 % |
+| Vandoies | – | – | 0 % |
 | Vanzaghello | – | – | 0 % |
 | Vanzago | – | – | 0 % |
 | Vaprio D'Agogna | – | – | 0 % |
@@ -5002,18 +5940,27 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Varese 🔒 | 0 | 0 | 70 % |
 | Varese Ligure | – | – | 0 % |
 | Varisella | – | – | 0 % |
+| Varna | – | – | 0 % |
+| Varzi | – | – | 0 % |
 | Vasanello | 0 | 0 | 40 % |
 | Vasia | 4,4 | 8,3 | 40 % |
 | Vasto | 62,8 | 100 | 33,3 % |
 | Vastogirardi 🔒 | 0 | 0 | 40 % |
 | Vauda Canavese | – | – | 0 % |
 | Vazzano | – | – | 0 % |
+| Vazzola | – | – | 0 % |
 | Vedano Olona | 61 | 87,5 | 26,7 % |
+| Vedelago 🔒 | 0 | 0 | 70 % |
 | Vedeseta 🔒 | 0 | 0 | 70 % |
 | Veglie | – | – | 0 % |
 | Vejano 🔒 | 0 | 0 | 70 % |
 | Veleso | – | – | 0 % |
+| Velezzo Lomellina | – | – | 0 % |
 | Velletri | 72,8 | 100 | 36,7 % |
+| Vellezzo Bellini | – | – | 0 % |
+| Velo D'Astico 🔒 | 0 | 0 | 40 % |
+| Velo Veronese | – | – | 0 % |
+| Velturno | – | – | 0 % |
 | Venafro | – | – | 0 % |
 | Venaria Reale | – | – | 0 % |
 | Venasca | – | – | 0 % |
@@ -5028,6 +5975,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Ventimiglia | – | – | 0 % |
 | Ventimiglia di Sicilia 🔒 | 0 | 0 | 70 % |
 | Ventotene 🔒 | 0 | 0 | 70 % |
+| Verano | – | – | 0 % |
 | Verbicaro 🔒 | 0 | 0 | 70 % |
 | Vercana 🔒 | 0 | 0 | 70 % |
 | Verceia 🔒 | 0 | 0 | 70 % |
@@ -5037,25 +5985,32 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Verduno 🔒 | 0 | 0 | 70 % |
 | Vergiate | – | – | 0 % |
 | Vermezzo Con Zelo | – | – | 0 % |
+| Vermiglio | – | – | 0 % |
 | Vernante | – | – | 0 % |
-| Vernate 🔒 | 0 | 0 | 40 % |
+| Vernate 🔒 | 64,3 | 100 | 40 % |
 | Vernazza | – | – | 0 % |
 | Vernole | – | – | 0 % |
 | Verolanuova 🔒 | 0 | 0 | 70 % |
-| Verolavecchia 🔒 | 0 | 0 | 40 % |
+| Verolavecchia 🔒 | 60,1 | 91,7 | 40 % |
 | Verolengo 🔒 | 0 | 0 | 70 % |
 | Veroli 🔒 | 0 | 0 | 40 % |
+| Verona | – | – | 0 % |
+| Veronella 🔒 | 0 | 0 | 70 % |
 | Verrayes 🔒 | 0 | 0 | 70 % |
 | Verres 🔒 | 0 | 0 | 70 % |
+| Verretto | – | – | 0 % |
+| Verrua Po | – | – | 0 % |
 | Verrua Savoia | 0 | 0 | 36,7 % |
 | Vertemate con Minoprio 🔒 | 0 | 0 | 70 % |
 | Vertova 🔒 | 0 | 0 | 70 % |
 | Vervio 🔒 | 0 | 0 | 40 % |
 | Verzino 🔒 | 0 | 0 | 40 % |
 | Verzuolo | – | – | 0 % |
+| Vescovato 🔒 | 0 | 0 | 70 % |
 | Vesime | 10,2 | 12,5 | 26,7 % |
 | Vespolate | – | – | 0 % |
 | Vessalico | 4,6 | 9,1 | 36,7 % |
+| Vestenanova | – | – | 0 % |
 | Vestigne' | 44 | 80 | 33,3 % |
 | Vestone 🔒 | 0 | 0 | 70 % |
 | Vetralla | 68,5 | 100 | 40 % |
@@ -5063,7 +6018,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Vezza d'Oglio | – | – | 0 % |
 | Vezzano Ligure 🔒 | 0 | 0 | 70 % |
 | Vezzi Portio | – | – | 0 % |
-| Viadanica | – | – | 0 % |
+| Viadana | – | – | 0 % |
+| Viadanica | 36,9 | 63,6 | 36,7 % |
 | Viagrande 🔒 | 0 | 0 | 70 % |
 | Viale | 5 | 9,1 | 36,7 % |
 | Vialfre' | – | – | 0 % |
@@ -5072,6 +6028,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Vibonati | – | – | 0 % |
 | Vicalvi | 60,7 | 90,9 | 36,7 % |
 | Vicari 🔒 | 0 | 0 | 40 % |
+| Vicenza | – | – | 0 % |
 | Vico Equense | 70,3 | 100 | 33,3 % |
 | Vico del Gargano | 58 | 83,3 | 40 % |
 | Vico nel Lazio 🔒 | 0 | 0 | 70 % |
@@ -5080,24 +6037,32 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Vicolungo | – | – | 0 % |
 | Vicovaro | – | – | 0 % |
 | Viddalba 🔒 | 0 | 0 | 40 % |
+| Vidigulfo | – | – | 0 % |
+| Vidor | – | – | 0 % |
 | Vidracco | – | – | 0 % |
 | Vieste 🔒 | 0 | 0 | 70 % |
 | Vietri Sul Mare | – | – | 0 % |
 | Vietri di Potenza 🔒 | 0 | 0 | 40 % |
 | Vigano San Martino | – | – | 0 % |
+| Vigasio 🔒 | 0 | 0 | 40 % |
+| Vigevano 🔒 | 0 | 0 | 40 % |
 | Viggianello | – | – | 0 % |
 | Viggiano 🔒 | 0 | 0 | 40 % |
 | Viggiu | – | – | 0 % |
 | Vigliano D'Asti | 0 | 0 | 36,7 % |
 | Vignale Monferrato 🔒 | 0 | 0 | 70 % |
 | Vignanello | 0 | 0 | 30 % |
-| Vignate 🔒 | 0 | 0 | 40 % |
+| Vignate 🔒 | 44 | 66,7 | 40 % |
+| Vignola Falesina | – | – | 0 % |
 | Vignole Borbera | 0 | 0 | 33,3 % |
 | Vignolo | – | – | 0 % |
-| Vigolo | – | – | 0 % |
+| Vigo di Cadore | – | – | 0 % |
+| Vigolo | 16,6 | 18,2 | 36,7 % |
 | Vigone | – | – | 0 % |
 | Viguzzolo 🔒 | 0 | 0 | 70 % |
-| Villa Carcina 🔒 | 0 | 0 | 40 % |
+| Villa Bartolomea 🔒 | 0 | 0 | 40 % |
+| Villa Biscossi | – | – | 0 % |
+| Villa Carcina 🔒 | 53,1 | 83,3 | 40 % |
 | Villa Castelli | 48,9 | 72,7 | 36,7 % |
 | Villa Celiera 🔒 | 0 | 0 | 70 % |
 | Villa Cortese 🔒 | 0 | 0 | 40 % |
@@ -5106,6 +6071,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Villa D'ogna | – | – | 0 % |
 | Villa Faraldi | 0 | 0 | 36,7 % |
 | Villa Guardia 🔒 | 0 | 0 | 40 % |
+| Villa Lagarina | – | – | 0 % |
 | Villa Latina 🔒 | 0 | 0 | 40 % |
 | Villa Literno | 0 | 0 | 36,7 % |
 | Villa San Giovanni 🔒 | 0 | 0 | 70 % |
@@ -5122,8 +6088,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Villa di Chiavenna 🔒 | 0 | 0 | 70 % |
 | Villa di Serio | – | – | 0 % |
 | Villa di Tirano 🔒 | 0 | 0 | 40 % |
+| Villabassa | – | – | 0 % |
 | Villabate 🔒 | 0 | 0 | 40 % |
-| Villachiara 🔒 | 0 | 0 | 40 % |
+| Villachiara 🔒 | 51,7 | 83,3 | 40 % |
 | Villacidro | – | – | 0 % |
 | Villadeati | – | – | 0 % |
 | Villafalletto | – | – | 0 % |
@@ -5131,7 +6098,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Villafranca Piemonte | – | – | 0 % |
 | Villafranca Sicula 🔒 | 0 | 0 | 70 % |
 | Villafranca Tirrena | – | – | 0 % |
+| Villafranca di Verona | – | – | 0 % |
 | Villafrati 🔒 | 0 | 0 | 70 % |
+| Villaga | – | – | 0 % |
 | Villagrande Strisaili 🔒 | 0 | 0 | 40 % |
 | Villalago | – | – | 0 % |
 | Villalba 🔒 | 0 | 0 | 70 % |
@@ -5142,8 +6111,10 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Villamar | – | – | 0 % |
 | Villamassargia 🔒 | 0 | 0 | 70 % |
 | Villamiroglio | 0 | 0 | 30 % |
+| Villandro | – | – | 0 % |
 | Villanova Canavese 🔒 | 0 | 0 | 70 % |
 | Villanova D'Albenga | 0 | 0 | 33,3 % |
+| Villanova D'Ardenghi | – | – | 0 % |
 | Villanova D'Asti | – | – | 0 % |
 | Villanova Mondovi | – | – | 0 % |
 | Villanova Monferrato | – | – | 0 % |
@@ -5154,6 +6125,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Villanova del Battista | – | – | 0 % |
 | Villanovaforru 🔒 | 0 | 0 | 70 % |
 | Villanovafranca 🔒 | 0 | 0 | 40 % |
+| Villanterio 🔒 | 0 | 0 | 70 % |
 | Villanuova sul Clisi 🔒 | 0 | 0 | 70 % |
 | Villaperuccio 🔒 | 0 | 0 | 70 % |
 | Villapiana 🔒 | 0 | 0 | 70 % |
@@ -5177,9 +6149,14 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Villata | 0 | 0 | 40 % |
 | Villaurbana | – | – | 0 % |
 | Villavallelonga | – | – | 0 % |
+| Villaverla 🔒 | 0 | 0 | 40 % |
+| Ville D'Anaunia | – | – | 0 % |
+| Ville di Fiemme | – | – | 0 % |
 | Villeneuve 🔒 | 0 | 0 | 70 % |
 | Villetta Barrea | 44,7 | 66,7 | 30 % |
+| Villimpenta | – | – | 0 % |
 | Villongo 🔒 | 0 | 0 | 40 % |
+| Villorba | – | – | 0 % |
 | Vilminore di Scalve 🔒 | 0 | 0 | 70 % |
 | Vimodrone 🔒 | 0 | 0 | 40 % |
 | Vinadio | – | – | 0 % |
@@ -5189,17 +6166,20 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Vinzaglio | – | – | 0 % |
 | Viola 🔒 | 0 | 0 | 70 % |
 | Vione | – | – | 0 % |
+| Vipiteno | – | – | 0 % |
 | Virle Piemonte | 4,8 | 9,1 | 36,7 % |
 | Visano 🔒 | 0 | 0 | 70 % |
 | Vische | – | – | 0 % |
 | Visciano 🔒 | 0 | 0 | 70 % |
 | Visone | 0 | 0 | 40 % |
+| Vistarino 🔒 | 0 | 0 | 70 % |
 | Vistrorio | – | – | 0 % |
 | Vita | – | – | 0 % |
 | Viterbo 🔒 | 0 | 0 | 70 % |
 | Viticuso 🔒 | 0 | 0 | 40 % |
 | Vitorchiano 🔒 | 0 | 0 | 70 % |
 | Vittoria | – | – | 0 % |
+| Vittorio Veneto 🔒 | 0 | 0 | 40 % |
 | Vittorito | – | – | 0 % |
 | Vittuone | – | – | 0 % |
 | Vitulano | – | – | 0 % |
@@ -5212,11 +6192,20 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Vobarno 🔒 | 0 | 0 | 70 % |
 | Vobbia 🔒 | 0 | 0 | 70 % |
 | Vocca | 8,7 | 11,1 | 30 % |
+| Vodo Cadore 🔒 | 0 | 0 | 70 % |
+| Voghera | – | – | 0 % |
+| Volano | – | – | 0 % |
 | Volla 🔒 | 0 | 0 | 70 % |
+| Volongo | – | – | 0 % |
+| Volpago del Montello 🔒 | 0 | 0 | 70 % |
+| Volpara | – | – | 0 % |
 | Volpedo | – | – | 0 % |
 | Volpeglino 🔒 | 0 | 0 | 40 % |
 | Volpiano | – | – | 0 % |
+| Volta Mantovana 🔒 | 0 | 0 | 70 % |
 | Voltaggio | – | – | 0 % |
+| Voltago Agordino | – | – | 0 % |
+| Voltido 🔒 | 0 | 0 | 40 % |
 | Volturara Appula | 32,7 | 45,5 | 36,7 % |
 | Volturara Irpina 🔒 | 0 | 0 | 70 % |
 | Volturino 🔒 | 0 | 0 | 70 % |
@@ -5228,18 +6217,35 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Zagarolo 🔒 | 0 | 0 | 70 % |
 | Zambrone 🔒 | 0 | 0 | 70 % |
 | Zandobbio | – | – | 0 % |
+| Zane' | – | – | 0 % |
 | Zanica 🔒 | 0 | 0 | 70 % |
 | Zapponeta | – | – | 0 % |
+| Zavattarello | – | – | 0 % |
+| Zeccone | – | – | 0 % |
 | Zeddiani | 0 | 0 | 30 % |
 | Zelbio | – | – | 0 % |
+| Zeme | – | – | 0 % |
+| Zenevredo 🔒 | 0 | 0 | 70 % |
+| Zenson di Piave | – | – | 0 % |
+| Zerbo 🔒 | 0 | 0 | 70 % |
+| Zerbolo' | – | – | 0 % |
 | Zerfaliu 🔒 | 0 | 0 | 70 % |
+| Zermeghedo 🔒 | 0 | 0 | 70 % |
+| Zero Branco 🔒 | 0 | 0 | 70 % |
+| Zevio 🔒 | 0 | 0 | 70 % |
+| Ziano di Fiemme | – | – | 0 % |
 | Zibido San Giacomo | – | – | 0 % |
 | Zignago 🔒 | 0 | 0 | 70 % |
+| Zimella 🔒 | 0 | 0 | 70 % |
+| Zinasco | – | – | 0 % |
 | Zoagli | – | – | 0 % |
 | Zogno 🔒 | 0 | 0 | 70 % |
 | Zollino 🔒 | 0 | 0 | 40 % |
 | Zone | – | – | 0 % |
+| Zoppe' di Cadore | – | – | 0 % |
+| Zovencedo 🔒 | 0 | 0 | 70 % |
 | Zuccarello 🔒 | 0 | 0 | 70 % |
+| Zugliano 🔒 | 0 | 0 | 70 % |
 | Zumpano | 43 | 55,6 | 30 % |
 | Zungoli | – | – | 0 % |
 | Zungri 🔒 | 0 | 0 | 70 % |
@@ -5249,7 +6255,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 
 In ordine alfabetico: comuni di dimensione diversa, e censiti in misura diversa, non sono confrontabili. 🏆 **[Classifiche](https://italian-open-data.github.io/italian-open-data/it/rankings.html)**: solo categoria A, stessa dimensione, solo comuni censiti per intero.
 
-**Censimento delle piattaforme** (5209 comuni): piattaforma riconosciuta per 3409, il robots.txt vieta l'accesso automatico per 1022, sito irraggiungibile dal cloud per 644 → [dettagli](survey/README.md)
+**Censimento delle piattaforme** (6215 comuni): piattaforma riconosciuta per 3785, il robots.txt vieta l'accesso automatico per 1115, sito irraggiungibile dal cloud per 805 → [dettagli](survey/README.md)
 
 📊 **[Apri la pagina delle statistiche](https://italian-open-data.github.io/italian-open-data/it/)**: grafici, storico e tutti i dati in formato aperto.
 <!-- iod:stats:end -->

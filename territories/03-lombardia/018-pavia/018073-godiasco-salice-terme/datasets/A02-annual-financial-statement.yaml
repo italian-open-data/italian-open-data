@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Godiasco Salice Terme"
+landing_page: https://www.comune.godiascosaliceterme.pv.it/Menu?IDDettaglio=114280
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.godiascosaliceterme.pv.it/portals/1347/SiscomArchivio/8/Godiasco%20DGC%2029%20del%2028_02_25%20ApprRendiconto24.pdf
+        declared_format: PDF
+      - url: https://www.comune.godiascosaliceterme.pv.it/portals/1347/SiscomArchivio/8/Godiasco%20DGC%2029%20del%2028_02_25%20Rendiconto24Quadro.pdf
+        declared_format: PDF
+      - url: https://www.comune.godiascosaliceterme.pv.it/portals/1347/SiscomArchivio/8/Godiasco%20DGC%2029%20del%2028_02_25%20Rendiconto24Rel.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.godiascosaliceterme.pv.it/portals/1347/SiscomArchivio/8/Godiasco%20DGC%2025%20del%2023_02_24%20Rendiconto23Relazione.pdf
+        declared_format: PDF
+      - url: https://www.comune.godiascosaliceterme.pv.it/portals/1347/SiscomArchivio/8/Godiasco%20DGC%2025%20del%2023_02_24%20Rendiconto23Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.godiascosaliceterme.pv.it/portals/1347/SiscomArchivio/8/Godiasco%20DGC%2025%20del%2023_02_24%20Rendiconto23Spese.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

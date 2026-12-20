@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "019087"
+name: "Salvirola"
+province:
+  istat_code: "019"
+  name: "Cremona"
+  code: "CR"
+region:
+  istat_code: "03"
+  name: "Lombardia"
+size_class: small
+population: { value: 1143, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.salvirola.cr.it/
+transparency_section: http://www.halleyweb.com/c019087/mc/mc_matri_gridev_messi.php?x=&servizio=&bck=http%253A%252F%252Fwww.comune.salvirola.cr.it%252Flayout%252Flayout8.asp%253Fcategorie%253D1648%252C%2526ordinamenti%253DAR%252CDD%2526stati%253DN%252CN%2526elenchi%253D8%2526M
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

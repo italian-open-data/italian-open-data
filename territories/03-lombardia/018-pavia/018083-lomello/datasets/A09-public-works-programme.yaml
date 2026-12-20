@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Lomello"
+landing_page: https://www.comune.lomello.pv.it/Menu?IDDettaglio=225914
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.lomello.pv.it/portals/1855/SiscomArchivio/8/allegato%20Piano%20opere%20pubbliche.pdf
+        declared_format: PDF
+      - url: https://www.comune.lomello.pv.it/portals/1855/SiscomArchivio/8/GC%20N312023%20PIANO%20TRIENNALE%20OOPP.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.lomello.pv.it/portals/1855/SiscomArchivio/8/ADOZIONE%20PROGRAMMA%20TRIENNALE%202020-2021-2022%20ED%20ELENCO%20ANNUALE%20LAVORI%20PUBBLICI.pdf
+        declared_format: PDF
+      - url: https://www.comune.lomello.pv.it/portals/1855/SiscomArchivio/8/ADOZIONE%20PROGRAMMA%20TRIENNALE%202020-2021-2022%20ED%20ELENCO%20ANNUALE%20LAVORI%20PUBBLICI_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.lomello.pv.it/portals/1855/SiscomArchivio/8/ADOZIONE%20PROGRAMMA%20TRIENNALE%202020-2021-2022%20ED%20ELENCO%20ANNUALE%20LAVORI%20PUBBLICI_002.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

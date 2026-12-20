@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Nosate"
+landing_page: https://www.comune.nosate.mi.it/Menu?IDDettaglio=269076
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.nosate.mi.it/portals/2077/SiscomArchivio/8/PIAO%202025-2027_approvato%20con%20delibera%20GC%20n%2025%20del%2026032025_003.pdf
+        declared_format: PDF
+      - url: https://www.comune.nosate.mi.it/portals/2077/SiscomArchivio/8/PIAO%202025-2027_approvato%20con%20delibera%20GC%20n%2025%20del%2026032025_005.pdf
+        declared_format: PDF
+      - url: https://www.comune.nosate.mi.it/portals/2077/SiscomArchivio/8/PIAO%202025-2027_approvato%20con%20delibera%20GC%20n%2025%20del%2026032025_004.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.nosate.mi.it/portals/2077/SiscomArchivio/8/PIAO%202024_2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.nosate.mi.it/portals/2077/SiscomArchivio/8/PIAO%202024_2026_002.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.nosate.mi.it/portals/2077/SiscomArchivio/8/PIAO%202023%202025.pdf
+        declared_format: PDF
+      - url: https://www.comune.nosate.mi.it/portals/2077/SiscomArchivio/8/PIAO%202023%202025_002.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

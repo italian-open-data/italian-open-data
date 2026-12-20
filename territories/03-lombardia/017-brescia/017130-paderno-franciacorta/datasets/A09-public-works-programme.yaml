@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Paderno Franciacorta"
+landing_page: https://www.comune.padernofranciacorta.bs.it/Menu?IDDettaglio=334684
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2023-94%20PROGRAMMA%20TRIENNALE%20LAVORI%20PUBBLICI%202024-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2023-94%20ADOZIONE%20PROGRAMMA%20TRIENNALE%20LAVORI%20PUBBLICI%20E%20PROGRAMMA%20TRIENNALE%20ACQUISTI%20DI%20FORNITURE%20E%20SERVIZI%202024-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2023-94%20PROGRAMMA%20TRIENNALE%20ACQUISTI%20DI%20FORNITURE%20E%20SERVIZI%202024-2026.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2022-095%20PROGRAMMA%20TRIENNALE%20OPERE%20PUBBLICHE%202023-2025%20OPERE%20PUBBLICHE.pdf
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2022-095%20PROGRAMMA%20TRIENNALE%20OPERE%20PUBBLICHE%202023-2025.PDF
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2022-007-PRIMA%20MODIFICA%20TRIENNALE%20OPERE%20PUBBLICHE%202022-2024%20OPERE%20PUBBLICHE.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2021-084-PROGRAMMA%20TRIENNALE%20OPERE%20PUBBLICHE%202022-2024%20E%20BIENNALE%20SERVIZI%202022-2023%20OPERE%20PUBBLICHE.pdf
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2021-084-PROGRAMMA%20TRIENNALE%20OPERE%20PUBBLICHE%202022-2024%20E%20BIENNALE%20SERVIZI%202022-2023%20FORNITURE%20SERVIZI.pdf
+        declared_format: PDF
+      - url: https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/DGC-2021-084-PROGRAMMA%20TRIENNALE%20OPERE%20PUBBLICHE%202022-2024%20E%20BIENNALE%20SERVIZI%202022-2023.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'PRIMA MODIFICA PROGRAMMA TRIENNALE LLPP E DELIBIBERA DI APPROVAZIONE'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

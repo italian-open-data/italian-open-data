@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Cervesina"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmscervesina/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=139
+license: null
+documented: false
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscervesina/portale/trasparenza/getfile.aspx?ref=5105
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscervesina/portale/trasparenza/getfile.aspx?ref=3572
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscervesina/portale/trasparenza/getfile.aspx?ref=4942
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 2 periods are listed. 2 more publications whose title gives no period, e.g. 'DELIBERA NR.59 ( GIUNTA COMUNALE) del: 18/11/2026 · Fascicolo documentale'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

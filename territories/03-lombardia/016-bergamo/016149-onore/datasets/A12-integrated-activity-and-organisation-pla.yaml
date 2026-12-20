@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Onore"
+landing_page: https://www.comune.onore.bg.it/Menu?IDDettaglio=206818
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Testo%20Delibera_005.PDF
+        declared_format: PDF
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Testo%20Delibera_006.PDF
+        declared_format: PDF
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Allegato%202%20-%20PIAO_Onore_2026_2028_001.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Testo%20Delibera_003.PDF
+        declared_format: PDF
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Allegato%202%20-%20PIAO_Onore_2025_2027_002.pdf
+        declared_format: PDF
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Testo%20Delibera_002.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Testo%20Delibera_004.PDF
+        declared_format: PDF
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Allegato%205%20-%20Piao-2024_2026_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.onore.bg.it/portals/1756/SiscomArchivio/8/Testo%20Delibera%20GC-2024-00040.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

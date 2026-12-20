@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Pietra De' Giorgi"
+landing_page: https://www.comune.pietradegiorgi.pv.it/Menu?IDDettaglio=330071
+license: null
+documented: false
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pietradegiorgi.pv.it/portals/2256/SiscomArchivio/8/CONTO%20DI%20BILANCIO_2024.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pietradegiorgi.pv.it/portals/2256/SiscomArchivio/8/RENDICONTO%20DELLA%20GESTIONE%20ANNO%202023.PDF
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.pietradegiorgi.pv.it/portals/2256/SiscomArchivio/8/CONTO%20DI%20BILANCIO_2022.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

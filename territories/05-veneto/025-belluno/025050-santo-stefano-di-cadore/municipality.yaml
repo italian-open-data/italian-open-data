@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "025050"
+name: "Santo Stefano di Cadore"
+province:
+  istat_code: "025"
+  name: "Belluno"
+  code: "BL"
+region:
+  istat_code: "05"
+  name: "Veneto"
+size_class: small
+population: { value: 2276, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.santostefanodicadore.bl.it/it
+transparency_section: https://servizionline.hspromilaprod.hypersicapp.net/cmsstefanodicadore/portale/trasparenza/trasparenzaamministrativa.aspx
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

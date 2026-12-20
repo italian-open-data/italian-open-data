@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A08 · Real estate and asset management (Beni immobili e gestione del patrimonio)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
+# Field reference: CONTRIBUTING.md
+expected: A08
+status: published
+holder: "Comune di Dorno"
+landing_page: https://www.comune.dorno.pv.it/Menu?IDDettaglio=220839
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.dorno.pv.it/portals/1820/SiscomArchivio/8/INVENTARIO%202025.rar
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.dorno.pv.it/portals/1820/SiscomArchivio/8/Delibera%20GC%20N31-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.dorno.pv.it/portals/1820/SiscomArchivio/8/Allegato%201%20GC%20n31-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.dorno.pv.it/portals/1820/SiscomArchivio/8/Inventario%202024.zip
+        declared_format: ZIP
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.dorno.pv.it/portals/1820/SiscomArchivio/8/Delibera%20GC%20N49-2023.pdf
+        declared_format: PDF
+      - url: https://www.comune.dorno.pv.it/portals/1820/SiscomArchivio/8/Allegato%202%20GCN49-2023.pdf
+        declared_format: PDF
+      - url: https://www.comune.dorno.pv.it/portals/1820/SiscomArchivio/8/Allegato%203%20GcN49-2023.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 5 more publications whose title gives no period, e.g. 'auto'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Morengo"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsmorengo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=113
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmorengo/portale/trasparenza/getfile.aspx?ref=1382
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmorengo/portale/trasparenza/getfile.aspx?ref=1383
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmorengo/portale/trasparenza/getfile.aspx?ref=1384
+        declared_format: null
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmorengo/portale/trasparenza/getfile.aspx?ref=748
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmorengo/portale/trasparenza/getfile.aspx?ref=749
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmorengo/portale/trasparenza/getfile.aspx?ref=750
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmorengo/portale/trasparenza/getfile.aspx?ref=763
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmorengo/portale/trasparenza/getfile.aspx?ref=764
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmorengo/portale/trasparenza/getfile.aspx?ref=765
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

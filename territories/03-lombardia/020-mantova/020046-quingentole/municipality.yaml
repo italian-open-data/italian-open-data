@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-20; website from IndicePA (AgID), population from ISTAT.
+istat_code: "020046"
+name: "Quingentole"
+province:
+  istat_code: "020"
+  name: "Mantova"
+  code: "MN"
+region:
+  istat_code: "03"
+  name: "Lombardia"
+size_class: small
+population: { value: 1016, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.quingentole.mn.it/
+transparency_section: https://trasparenza.apkappa.it/quingentole/
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Songavazzo"
+landing_page: https://www.comune.songavazzo.bg.it/Menu?IDDettaglio=206907
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.songavazzo.bg.it/portals/1757/SiscomArchivio/8/PIAO%20TRIENNIO%202025-2027.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.songavazzo.bg.it/portals/1757/SiscomArchivio/8/ilovepdf_merged%2011.pdf
+        declared_format: PDF
+      - url: https://www.comune.songavazzo.bg.it/portals/1757/SiscomArchivio/8/PIAO%202023-2025.PDF
+        declared_format: PDF
+      - url: https://www.comune.songavazzo.bg.it/portals/1757/SiscomArchivio/8/GC-2023-00022.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'ALLEGATI PIAO CORRETTI'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
