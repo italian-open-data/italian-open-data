@@ -445,7 +445,12 @@ async Task<int> RunDiscover()
         .ToList();
     var previousDiscoveries = DiscoveryWriter.Load(root).Municipalities.ToDictionary(m => m.IstatCode, StringComparer.Ordinal);
     var selected = MaxAge() is { } maxAge && istat is null
-        ? Rotation.Select(candidates, e => previousDiscoveries.GetValueOrDefault(e.IstatCode)?.Attempt(), e => e.IstatCode, maxAge, now)
+        ? Rotation.Select(
+            candidates,
+            e => previousDiscoveries.GetValueOrDefault(e.IstatCode) is { } previous && !discoverer.ReaderImproved(previous) ? previous.Attempt() : null,
+            e => e.IstatCode,
+            maxAge,
+            now)
         : candidates;
     Console.WriteLine($"discover: {selected.Count} municipalities on a platform with an adapter{Rotated(selected.Count, candidates.Count)}");
     if (selected.Count == 0)

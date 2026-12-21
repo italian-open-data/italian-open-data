@@ -25,6 +25,9 @@ public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
 {
     public string PlatformId => "wordpress-agid";
 
+    /// <summary>2: sections that are categories of posts, and lists of cards.</summary>
+    public int ReaderVersion => 2;
+
     /// <summary>Levels of pages read below a section (section → year → part).</summary>
     public const int MaxDepth = 3;
 
@@ -43,7 +46,17 @@ public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
         var page = PageOf(sectionUrl, html);
         if (page is null)
         {
-            return new SectionListing { Url = sectionUrl, Recognised = false };
+            if (TermOf(sectionUrl, html) is { } term)
+            {
+                return await ReadTermAsync(web, sectionUrl, term, cancellationToken);
+            }
+
+            if (IsCardArchive(html))
+            {
+                return await ReadCardsAsync(web, sectionUrl, html, cancellationToken);
+            }
+
+            return new SectionListing { Url = sectionUrl, Recognised = false, Note = "not a WordPress page, a category of posts or a list of cards" };
         }
 
         var (api, sectionId) = page.Value;
@@ -124,6 +137,18 @@ public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
 
     public async Task LoadDocumentsAsync(PoliteFetcher web, SectionListing listing, IReadOnlyList<Publication> items, CancellationToken cancellationToken)
     {
+        // A card's publication: its files are linked in its own page.
+        foreach (var item in items.Where(i => i.Documents.Count == 0 && i.DocumentsKey?.StartsWith(CardKey, StringComparison.Ordinal) == true))
+        {
+            var url = new Uri(item.DocumentsKey![CardKey.Length..]);
+            var page = await web.GetAsync(url, cancellationToken);
+            if (page.Ok)
+            {
+                item.Documents.AddRange(FileLinks(MainOf(page.Html!), page.FinalUrl ?? url));
+            }
+        }
+
+        items = items.Where(i => i.DocumentsKey?.StartsWith(CardKey, StringComparison.Ordinal) != true).ToList();
         var byPage = items
             .Where(i => i.DocumentsKey is not null && i.Documents.Count == 0)
             .GroupBy(i => int.Parse(i.DocumentsKey!.Split('|')[1], CultureInfo.InvariantCulture))
@@ -134,6 +159,10 @@ public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
         }
 
         var api = new Uri(items.First(i => i.DocumentsKey is not null).DocumentsKey!.Split('|')[0]);
+        var kinds = items.Where(i => i.DocumentsKey is not null)
+            .Select(i => i.DocumentsKey!.Split('|'))
+            .GroupBy(k => int.Parse(k[1], CultureInfo.InvariantCulture))
+            .ToDictionary(g => g.Key, g => g.First() is { Length: > 2 } k ? k[2] : "pages");
         foreach (var batch in byPage.Keys.Chunk(50))
         {
             var (json, _) = await GetAllAsync(web, api, "media", $"parent={Ids(batch)}", MediaFields, cancellationToken);
@@ -149,7 +178,7 @@ public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
         // No attached files: the page may link them in its text (uploaded to another page, or elsewhere on the site).
         foreach (var (id, owners) in byPage.Where(p => p.Value.All(o => o.Documents.Count == 0)))
         {
-            var page = await web.GetAsync(new Uri(api, $"wp/v2/pages/{id}?_fields=content"), cancellationToken);
+            var page = await web.GetAsync(new Uri(api, $"wp/v2/{kinds[id]}/{id}?_fields=content"), cancellationToken);
             if (!page.Ok)
             {
                 continue;
@@ -158,6 +187,271 @@ public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
             var documents = FileLinks(ContentOf(page.Html!), listing.Url).ToList();
             owners.ForEach(o => o.Documents.AddRange(documents));
         }
+    }
+
+    // ---- Sections that are a category (taxonomy term) of posts ----
+
+    /// <summary>Posts read at most in a category section.</summary>
+    public const int MaxPosts = 400;
+
+    /// <summary>
+    /// The REST API root, the taxonomy and the term of a page that lists the posts of a category, as themes that keep
+    /// "Amministrazione trasparente" as a custom post type do (<c>tax-ai4_amm_trasp_sezione term-200</c>,
+    /// <c>tax-tipologie term-475</c>); null otherwise. The taxonomy is its REST name when the page announces it, else its slug.
+    /// </summary>
+    internal static (Uri Api, string Taxonomy, int Id)? TermOf(Uri pageUrl, string html)
+    {
+        var api = ApiOf(pageUrl, html);
+        if (TermLinkRegex().Match(html) is { Success: true } link && link.Groups[1].Value is not ("pages" or "posts" or "media"))
+        {
+            return (api, link.Groups[1].Value, int.Parse(link.Groups[2].Value, CultureInfo.InvariantCulture));
+        }
+
+        var body = BodyClassRegex().Match(html);
+        if (!body.Success)
+        {
+            return null;
+        }
+
+        var classes = body.Groups[1].Value.Split(' ', StringSplitOptions.RemoveEmptyEntries);
+        var taxonomy = classes.FirstOrDefault(c => c.StartsWith("tax-", StringComparison.Ordinal))?[4..];
+        var term = classes.Select(c => TermClassRegex().Match(c)).FirstOrDefault(m => m.Success);
+        return taxonomy is { Length: > 0 } && term is not null
+            ? (api, taxonomy, int.Parse(term.Groups[1].Value, CultureInfo.InvariantCulture))
+            : null;
+    }
+
+    private async Task<SectionListing> ReadTermAsync(PoliteFetcher web, Uri sectionUrl, (Uri Api, string Taxonomy, int Id) term, CancellationToken cancellationToken)
+    {
+        var (api, taxonomy, id) = term;
+        var taxonomies = await web.GetAsync(new Uri(api, "wp/v2/taxonomies"), cancellationToken);
+        var types = await web.GetAsync(new Uri(api, "wp/v2/types"), cancellationToken);
+        if (!taxonomies.Ok || !types.Ok)
+        {
+            return new SectionListing { Url = sectionUrl, Recognised = false, Note = "the WordPress API (wp-json) did not answer with its categories" };
+        }
+
+        var found = Taxonomy(taxonomies.Html!, taxonomy);
+        if (found is null)
+        {
+            return new SectionListing { Url = sectionUrl, Recognised = false, Note = $"the section is a category ({taxonomy}) that the WordPress API does not publish" };
+        }
+
+        var (taxonomyBase, postTypes) = found.Value;
+        var bases = RestBases(types.Html!, postTypes);
+        if (bases.Count == 0)
+        {
+            return new SectionListing { Url = sectionUrl, Recognised = false, Note = $"the posts of the category {taxonomy} are not in the WordPress API" };
+        }
+
+        // Subcategories one level down ("Bilancio preventivo", "Bilancio consuntivo") hold the posts of the section too.
+        var (children, _) = await GetAllAsync(web, api, taxonomyBase, $"parent={id}", "id", cancellationToken);
+        var terms = (children ?? []).SelectMany(ParseIds).Prepend(id).Distinct().Take(50).ToList();
+        var items = new List<Publication>();
+        var partial = false;
+        foreach (var kind in bases)
+        {
+            var (json, complete) = await GetAllAsync(web, api, kind, $"{taxonomyBase}={Ids(terms)}", PageFields, cancellationToken);
+            if (json is null)
+            {
+                return new SectionListing { Url = sectionUrl, Recognised = false, Note = $"the WordPress API (wp-json) did not answer with the posts of the category {taxonomy}" };
+            }
+
+            partial |= !complete;
+            items.AddRange(json.SelectMany(ParsePages).DistinctBy(p => p.Id).Select(p => new Publication
+            {
+                Title = p.Title,
+                PublishedOn = p.Date,
+                ModifiedOn = p.Modified,
+                DocumentsKey = $"{api.AbsoluteUri}|{p.Id}|{kind}",
+            }));
+        }
+
+        return new SectionListing
+        {
+            Url = sectionUrl,
+            Recognised = true,
+            Items = items,
+            Note = partial ? $"the section is larger than the adapter reads ({MaxResultPages * PerPage} posts): only part of it was read" : null,
+        };
+    }
+
+    /// <summary>The REST name and the post types of a taxonomy, from <c>wp/v2/taxonomies</c>; null if it is not there.</summary>
+    internal static (string RestBase, List<string> Types)? Taxonomy(string json, string name)
+    {
+        using var document = Parse(json);
+        if (document?.RootElement.ValueKind != JsonValueKind.Object)
+        {
+            return null;
+        }
+
+        foreach (var entry in document.RootElement.EnumerateObject())
+        {
+            var restBase = entry.Value.TryGetProperty("rest_base", out var b) && b.ValueKind == JsonValueKind.String ? b.GetString()! : entry.Name;
+            if (entry.Name == name || restBase == name)
+            {
+                var types = entry.Value.TryGetProperty("types", out var t) && t.ValueKind == JsonValueKind.Array
+                    ? t.EnumerateArray().Where(x => x.ValueKind == JsonValueKind.String).Select(x => x.GetString()!).ToList()
+                    : [];
+                return (restBase, types);
+            }
+        }
+
+        return null;
+    }
+
+    /// <summary>The REST names of the given post types, from <c>wp/v2/types</c>.</summary>
+    internal static List<string> RestBases(string json, IReadOnlyCollection<string> postTypes)
+    {
+        using var document = Parse(json);
+        if (document?.RootElement.ValueKind != JsonValueKind.Object)
+        {
+            return [];
+        }
+
+        return document.RootElement.EnumerateObject()
+            .Where(e => postTypes.Contains(e.Name) && e.Name != "attachment")
+            .Select(e => e.Value.TryGetProperty("rest_base", out var b) && b.ValueKind == JsonValueKind.String ? b.GetString()! : e.Name)
+            .Where(b => b.Length > 0 && !b.Contains('/', StringComparison.Ordinal))
+            .ToList();
+    }
+
+    private static IEnumerable<int> ParseIds(string json)
+    {
+        using var document = Parse(json);
+        if (document?.RootElement.ValueKind != JsonValueKind.Array)
+        {
+            return [];
+        }
+
+        return document.RootElement.EnumerateArray()
+            .Select(e => e.TryGetProperty("id", out var id) && id.TryGetInt32(out var value) ? value : 0)
+            .Where(v => v > 0)
+            .ToList();
+    }
+
+    // ---- Sections that are a list of cards (Design Comuni themes whose sections are not in the API) ----
+
+    /// <summary>Pages of cards read at most per section.</summary>
+    public const int MaxCardPages = 10;
+
+    private const string CardKey = "card|";
+
+    private static bool IsCardArchive(string html) =>
+        BodyClassRegex().Match(html) is { Success: true } body && body.Groups[1].Value.Contains("archive", StringComparison.Ordinal)
+        && html.Contains("card-title", StringComparison.Ordinal);
+
+    private async Task<SectionListing> ReadCardsAsync(PoliteFetcher web, Uri sectionUrl, string html, CancellationToken cancellationToken)
+    {
+        var items = Cards(sectionUrl, html).ToList();
+        var pages = CardPages(sectionUrl, html).ToList();
+        foreach (var url in pages.Take(MaxCardPages - 1))
+        {
+            var page = await web.GetAsync(url, cancellationToken);
+            if (!page.Ok)
+            {
+                break;
+            }
+
+            items.AddRange(Cards(page.FinalUrl ?? url, page.Html!).Where(c => items.All(i => i.DocumentsKey != c.DocumentsKey)));
+        }
+
+        return new SectionListing
+        {
+            Url = sectionUrl,
+            Recognised = true,
+            Items = items,
+            Note = pages.Count >= MaxCardPages ? $"the section has more pages of cards than the adapter reads ({MaxCardPages}): only the most recent were read" : null,
+        };
+    }
+
+    /// <summary>The publications of one page of cards: "15 GEN 2026" above a linked title; their files are on the linked page.</summary>
+    internal static IEnumerable<Publication> Cards(Uri pageUrl, string html)
+    {
+        var main = MainOf(html);
+        var bodies = main.Split("card-body", StringSplitOptions.None).Skip(1);
+        foreach (var body in bodies)
+        {
+            var title = CardTitleRegex().Match(body);
+            if (!title.Success || !Uri.TryCreate(pageUrl, WebUtility.HtmlDecode(title.Groups[1].Value), out var url) || url.Scheme is not ("http" or "https"))
+            {
+                continue;
+            }
+
+            var name = Text(title.Groups[2].Value);
+            if (name.Length == 0)
+            {
+                continue;
+            }
+
+            var date = CardDateRegex().Match(body);
+            yield return new Publication
+            {
+                Title = name,
+                PublishedOn = date.Success ? ItalianDate(Text(date.Groups[1].Value)) : null,
+                DocumentsKey = CardKey + url.AbsoluteUri,
+            };
+        }
+    }
+
+    /// <summary>The other pages of a list of cards (<c>…/page/2/?…</c>), in order.</summary>
+    internal static IEnumerable<Uri> CardPages(Uri pageUrl, string html)
+    {
+        var numbers = new SortedDictionary<int, Uri>();
+        foreach (Match a in AnchorRegex().Matches(MainOf(html)))
+        {
+            var href = WebUtility.HtmlDecode(a.Groups[1].Value);
+            var page = PageNumberRegex().Match(href);
+            if (page.Success && Uri.TryCreate(pageUrl, href.Split('#')[0], out var url) && url.Host == pageUrl.Host)
+            {
+                var number = int.Parse(page.Groups[1].Value, CultureInfo.InvariantCulture);
+                numbers.TryAdd(number, url);
+            }
+        }
+
+        if (numbers.Count == 0)
+        {
+            return [];
+        }
+
+        // Pagers show a few numbers and the last one ("1 2 3 … 9"): fill the gaps from the address of one of them.
+        var (lastNumber, template) = numbers.Last();
+        return Enumerable.Range(2, Math.Max(0, lastNumber - 1))
+            .Select(n => numbers.TryGetValue(n, out var known) ? known : new Uri(PageNumberRegex().Replace(template.AbsoluteUri, $"/page/{n}/", 1)));
+    }
+
+    /// <summary>"15 GEN 2026", "3 set 2025" → the date; null if it is not one.</summary>
+    internal static DateOnly? ItalianDate(string text)
+    {
+        var m = ItalianDateRegex().Match(text);
+        if (!m.Success)
+        {
+            return null;
+        }
+
+        var month = Array.IndexOf(Months, m.Groups[2].Value[..3].ToLowerInvariant()) + 1;
+        var day = int.Parse(m.Groups[1].Value, CultureInfo.InvariantCulture);
+        var year = int.Parse(m.Groups[3].Value, CultureInfo.InvariantCulture);
+        return month > 0 && day <= DateTime.DaysInMonth(year, month) ? new DateOnly(year, month, day) : null;
+    }
+
+    private static readonly string[] Months = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"];
+
+    /// <summary>The page's main content (between &lt;main&gt; and &lt;/main&gt;), or the whole page when it has none.</summary>
+    private static string MainOf(string html)
+    {
+        var start = html.IndexOf("<main", StringComparison.OrdinalIgnoreCase);
+        var end = start < 0 ? -1 : html.IndexOf("</main>", start, StringComparison.OrdinalIgnoreCase);
+        return start >= 0 && end > start ? html[start..end] : html;
+    }
+
+    private static Uri ApiOf(Uri pageUrl, string html)
+    {
+        var announced = ApiRegex().Match(html);
+        var api = announced.Success && Uri.TryCreate(pageUrl, WebUtility.HtmlDecode(announced.Groups[1].Value), out var a) && a.Host == pageUrl.Host
+            ? a
+            : new Uri(pageUrl, "/wp-json/");
+        return api.AbsolutePath.EndsWith('/') ? api : new Uri(api.AbsoluteUri + "/");
     }
 
     private const string PageFields = "id,parent,date,modified,title,link";
@@ -181,16 +475,8 @@ public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
             return null;
         }
 
-        var announced = ApiRegex().Match(html);
-        var api = announced.Success && Uri.TryCreate(pageUrl, WebUtility.HtmlDecode(announced.Groups[1].Value), out var a) && a.Host == pageUrl.Host
-            ? a
-            : new Uri(pageUrl, "/wp-json/");
-        if (!api.AbsolutePath.EndsWith('/'))
-        {
-            api = new Uri(api.AbsoluteUri + "/"); // "?rest_route=" sites are not supported: their links would not end so
-        }
-
-        return (api, int.Parse(id, CultureInfo.InvariantCulture));
+        // "?rest_route=" sites are not supported: their links would not end with a slash.
+        return (ApiOf(pageUrl, html), int.Parse(id, CultureInfo.InvariantCulture));
     }
 
     /// <summary>The publications of a section from its tree of pages: the pages at the bottom, and the files attached higher up.</summary>
@@ -431,6 +717,27 @@ public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
 
     [GeneratedRegex(@"<link\b[^>]*href=""[^""]*/wp/v2/pages/(\d+)""", RegexOptions.IgnoreCase)]
     private static partial Regex PageLinkRegex();
+
+    [GeneratedRegex(@"<link\b[^>]*href=""[^""]*/wp/v2/([a-z0-9_-]+)/(\d+)""", RegexOptions.IgnoreCase)]
+    private static partial Regex TermLinkRegex();
+
+    [GeneratedRegex(@"<body\b[^>]*class=""([^""]*)""", RegexOptions.IgnoreCase)]
+    private static partial Regex BodyClassRegex();
+
+    [GeneratedRegex(@"^term-(\d+)$")]
+    private static partial Regex TermClassRegex();
+
+    [GeneratedRegex(@"<a\b[^>]*href=""([^""]+)""[^>]*>\s*<h\d\b[^>]*class=""[^""]*\bcard-title\b[^""]*""[^>]*>(.*?)</h\d>", RegexOptions.Singleline | RegexOptions.IgnoreCase)]
+    private static partial Regex CardTitleRegex();
+
+    [GeneratedRegex(@"class=""[^""]*\bcategory-top\b[^""]*""[^>]*>(.*?)</div>", RegexOptions.Singleline | RegexOptions.IgnoreCase)]
+    private static partial Regex CardDateRegex();
+
+    [GeneratedRegex(@"/page/(\d+)/")]
+    private static partial Regex PageNumberRegex();
+
+    [GeneratedRegex(@"\b(\d{1,2})\s+(gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)[a-z]*\.?\s+((?:19|20)\d{2})\b", RegexOptions.IgnoreCase)]
+    private static partial Regex ItalianDateRegex();
 
     [GeneratedRegex(@"<body\b[^>]*class=""[^""]*\bpage-id-(\d+)\b", RegexOptions.IgnoreCase)]
     private static partial Regex PageIdRegex();

@@ -225,4 +225,103 @@ public class WordPressPagesAdapterTests
         Assert.Equal(["https://www.comune.esempio.ba.it/wp-content/uploads/a.pdf", "https://altro.it/b.xlsx"], links.Select(l => l.Url));
         Assert.Equal("b.xlsx", links[1].Name);
     }
+
+    [Fact]
+    public void A_category_section_is_found_from_its_rest_link_or_body_classes()
+    {
+        var url = new Uri("https://www.comune.esempio.to.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/");
+        const string announced = """
+            <link rel="https://api.w.org/" href="https://www.comune.esempio.to.it/wp-json/" />
+            <link rel="alternate" title="JSON" type="application/json" href="https://www.comune.esempio.to.it/wp-json/wp/v2/ai4_amm_trasp_sezione/200" />
+            <body class="archive tax-ai4_amm_trasp_sezione term-bilancio-preventivo-e-consuntivo term-200">
+            """;
+        Assert.Equal((new Uri("https://www.comune.esempio.to.it/wp-json/"), "ai4_amm_trasp_sezione", 200), WordPressPagesAdapter.TermOf(url, announced));
+
+        const string classesOnly = """<body class="archive tax-tipi_cat_amm_trasp term-bilanci term-2262 wp-theme-design-comuni-wordpress-theme">""";
+        Assert.Equal((new Uri("https://www.comune.esempio.to.it/wp-json/"), "tipi_cat_amm_trasp", 2262), WordPressPagesAdapter.TermOf(url, classesOnly));
+
+        Assert.Null(WordPressPagesAdapter.TermOf(url, """<body class="archive post-type-archive post-type-archive-bilanci-cms">"""));
+    }
+
+    [Fact]
+    public void A_category_is_read_through_the_post_types_the_api_publishes()
+    {
+        const string taxonomies = """{"category":{"rest_base":"categories","types":["post"]},"tipologie":{"name":"Tipologie","rest_base":"tipologie","types":["amm-trasparente"]}}""";
+        const string types = """{"post":{"rest_base":"posts"},"amm-trasparente":{"rest_base":"amm-trasparente"},"attachment":{"rest_base":"media"}}""";
+
+        var found = WordPressPagesAdapter.Taxonomy(taxonomies, "tipologie");
+
+        Assert.NotNull(found);
+        Assert.Equal("tipologie", found.Value.RestBase);
+        Assert.Equal(["amm-trasparente"], WordPressPagesAdapter.RestBases(types, found.Value.Types));
+        Assert.Null(WordPressPagesAdapter.Taxonomy(taxonomies, "tipi_cat_amm_trasp")); // not in the API: unreadable, with that reason
+    }
+
+    // Excerpt of a section of a Design Comuni theme whose sections are custom post types not in the API (Appignano, December 2026).
+    private const string Cards = """
+        <body class="archive post-type-archive post-type-archive-bilanci-cms wp-theme-design-comuni-wordpress-theme-main">
+        <header><a href="/wp-content/uploads/statuto.pdf">Statuto</a></header>
+        <main>
+        <div class="row g-4" id="load-more">
+        <div class="col-md-8 col-xl-6"><div class="card-wrapper"><div class="card no-after rounded"><div class="card-body card-img-none rounded-top">
+          <div class="category-top"> 15 GEN 2026 </div>
+          <a class="text-decoration-none" href="https://www.comune.esempio.mc.it/amministrazione-trasparente/bilanci-cms/bilancio-2026-2028/?a=bilanci"> <h6 class="card-title">Bilancio 2026-2028</h6> </a>
+          <p class="card-text text-secondary"> </p>
+        </div></div></div></div>
+        <div class="col-md-8 col-xl-6"><div class="card-wrapper"><div class="card no-after rounded"><div class="card-body card-img-none rounded-top">
+          <div class="category-top"> 22 APR 2026 </div>
+          <a class="text-decoration-none" href="https://www.comune.esempio.mc.it/amministrazione-trasparente/bilanci-cms/rendiconto-2025-formato-aperto/?a=bilanci"> <h6 class="card-title">Rendiconto 2025 &#8211; Formato Aperto</h6> </a>
+        </div></div></div></div>
+        </div>
+        <nav class="pagination-wrapper"><ul class="pagination">
+          <li><a href="https://www.comune.esempio.mc.it/amministrazione-trasparente/bilanci-cms/page/2/?bil=bilanci&#038;a=bilanci#">2</a></li>
+          <li><a href="https://www.comune.esempio.mc.it/amministrazione-trasparente/bilanci-cms/page/4/?bil=bilanci&#038;a=bilanci#">4</a></li>
+          <li><a href="https://www.comune.esempio.mc.it/amministrazione-trasparente/bilanci-cms/page/2/?bil=bilanci&#038;a=bilanci#">»</a></li>
+        </ul></nav>
+        </main>
+        """;
+
+    [Fact]
+    public void Reads_a_list_of_cards_with_their_dates()
+    {
+        var url = new Uri("https://www.comune.esempio.mc.it/amministrazione-trasparente/bilanci-cms/?bil=bilanci&a=bilanci");
+
+        var items = WordPressPagesAdapter.Cards(url, Cards).ToList();
+
+        Assert.Equal(2, items.Count);
+        Assert.Equal("Bilancio 2026-2028", items[0].Title);
+        Assert.Equal(new DateOnly(2026, 1, 15), items[0].PublishedOn);
+        Assert.Equal("Rendiconto 2025 – Formato Aperto", items[1].Title);
+        Assert.Equal(new DateOnly(2026, 4, 22), items[1].PublishedOn);
+        Assert.All(items, i => Assert.Empty(i.Documents)); // on the card's own page, loaded only when needed
+    }
+
+    [Fact]
+    public void Follows_every_page_of_cards_even_the_ones_the_pager_skips()
+    {
+        var url = new Uri("https://www.comune.esempio.mc.it/amministrazione-trasparente/bilanci-cms/?bil=bilanci&a=bilanci");
+
+        var pages = WordPressPagesAdapter.CardPages(url, Cards).Select(u => u.AbsoluteUri).ToList();
+
+        Assert.Equal(
+        [
+            "https://www.comune.esempio.mc.it/amministrazione-trasparente/bilanci-cms/page/2/?bil=bilanci&a=bilanci",
+            "https://www.comune.esempio.mc.it/amministrazione-trasparente/bilanci-cms/page/3/?bil=bilanci&a=bilanci",
+            "https://www.comune.esempio.mc.it/amministrazione-trasparente/bilanci-cms/page/4/?bil=bilanci&a=bilanci",
+        ], pages);
+    }
+
+    [Theory]
+    [InlineData("15 GEN 2026", 2026, 1, 15)]
+    [InlineData("3 settembre 2025", 2025, 9, 3)]
+    [InlineData("31 dic. 2024", 2024, 12, 31)]
+    public void Reads_italian_dates(string text, int year, int month, int day) =>
+        Assert.Equal(new DateOnly(year, month, day), WordPressPagesAdapter.ItalianDate(text));
+
+    [Theory]
+    [InlineData("Bandi")]
+    [InlineData("31 FOO 2024")]
+    [InlineData("31 FEB 2024")]
+    public void Ignores_what_is_not_an_italian_date(string text) =>
+        Assert.Null(WordPressPagesAdapter.ItalianDate(text));
 }

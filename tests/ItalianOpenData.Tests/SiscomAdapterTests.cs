@@ -53,6 +53,34 @@ public class SiscomAdapterTests
     }
 
     [Fact]
+    public void Reads_the_portal_siscom_hosts_for_the_municipality()
+    {
+        // Excerpt of a section page on www.servizipubblicaamministrazione.it/cms/trasparenza/ (Invorio, December 2026):
+        // the module is "SiscomVociMenu", and each file has three anchors: icon, name, "(size - Pubblicato il …)".
+        const string page = """
+            <div id="dnn_ctr43281_SiscomVociMenu_Panel5" class="SiscomCenter"><h2>BILANCIO PREVENTIVO E CONSUNTIVO</h2></div>
+            <div id="dnn_ctr43281_SiscomVociMenu_Panel3" class="Table3">
+            <span class="SiscomDescrizione2">Sezione relativa al bilancio preventivo e consuntivo.</span>
+            <div class="TabellaAllegati"><div class="TabellaAllegatiRigaFileBordi">
+            <a title="File pdf" class="TabellaAllegatiImmagine" href="../../../../../portals/10007/SiscomArchivio/8/CONTOCONSUNTIVOANNO2012.pdf" target="_blank"><img title="File pdf" src="/cms/desktopmodules/SiscomVociMenu/image/pdf.png" alt="RENDICONTO ESERCIZIO FINANZIARIO 2012" /></a><a class="SiscomLinkGrande TabellaAllegatiFile" href="../../../../../portals/10007/SiscomArchivio/8/CONTOCONSUNTIVOANNO2012.pdf" target="_blank">RENDICONTO ESERCIZIO FINANZIARIO 2012</a><a class="SiscomLinkGrande TabellaAllegatiDimensione" href="../../../../../portals/10007/SiscomArchivio/8/CONTOCONSUNTIVOANNO2012.pdf" target="_blank"> (586,24 KB - Pubblicato il 26/09/2013)</a>
+            </div><br><div class="TabellaAllegatiRigaFileBordi">
+            <a title="File pdf" class="TabellaAllegatiImmagine" href="../../../../../portals/10007/SiscomArchivio/8/BILANCIODIPREVISIONE2013.pdf"><img alt="BILANCIO DI PREVISIONE ANNO 2013" /></a><a class="SiscomLinkGrande TabellaAllegatiFile" href="../../../../../portals/10007/SiscomArchivio/8/BILANCIODIPREVISIONE2013.pdf">BILANCIO DI PREVISIONE ANNO 2013</a><a class="SiscomLinkGrande TabellaAllegatiDimensione" href="../../../../../portals/10007/SiscomArchivio/8/BILANCIODIPREVISIONE2013.pdf"> (1,2 MB - Pubblicato il 27/09/2013)</a>
+            </div></div></div>
+            <div id="dnn_ctr43281_SiscomVociMenu_PanelCondivisione"><a href="../../../../../portals/10007/SiscomArchivio/8/other.pdf">not content</a></div>
+            """;
+        var section = new Uri("https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=25852&Portale=10007");
+
+        var listing = SiscomAdapter.Read(section, page);
+
+        Assert.True(listing.Recognised);
+        Assert.Equal(2, listing.Items.Count);
+        Assert.Equal("RENDICONTO ESERCIZIO FINANZIARIO 2012", listing.Items[0].Title);
+        Assert.Equal(new DateOnly(2013, 9, 26), listing.Items[0].PublishedOn);
+        Assert.Equal("https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/CONTOCONSUNTIVOANNO2012.pdf", Assert.Single(listing.Items[0].Documents).Url);
+        Assert.Equal("BILANCIO DI PREVISIONE ANNO 2013", listing.Items[1].Title);
+    }
+
+    [Fact]
     public void Other_pages_are_not_listings()
     {
         Assert.False(SiscomAdapter.Read(Section, "<html><body>Home</body></html>").Recognised);

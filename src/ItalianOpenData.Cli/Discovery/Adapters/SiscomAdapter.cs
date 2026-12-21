@@ -7,7 +7,8 @@ namespace ItalianOpenData.Discovery.Adapters;
 
 /// <summary>
 /// Siscom, the website software of some small municipalities (www.comune.&lt;nome&gt;.fg.it), whose
-/// "Amministrazione trasparente" is part of the site.
+/// "Amministrazione trasparente" is part of the site, or hosted by Siscom on
+/// <c>www.servizipubblicaamministrazione.it/cms/trasparenza/</c> (one portal per municipality, same pages).
 /// <list type="bullet">
 /// <item>The index, <c>Menu?IDVoceMenu=&lt;id&gt;</c>, links every section with its Allegato 1 name:
 /// <c>Menu?IDDettaglio=&lt;id&gt;</c>.</item>
@@ -22,6 +23,9 @@ namespace ItalianOpenData.Discovery.Adapters;
 public sealed partial class SiscomAdapter : ITransparencyAdapter
 {
     public string PlatformId => "siscom";
+
+    /// <summary>2: the portal Siscom hosts on servizipubblicaamministrazione.it.</summary>
+    public int ReaderVersion => 2;
 
     /// <summary>Subsections read at most per section.</summary>
     public const int MaxSubsections = 12;
@@ -65,9 +69,8 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
         }
 
         var items = new List<Publication>();
-        foreach (Match a in FileRegex().Matches(content))
+        foreach (var (href, label) in FileLinks(content))
         {
-            var label = Text(a.Groups[2].Value);
             var meta = LabelRegex().Match(label);
             var title = meta.Success ? meta.Groups[1].Value.Trim() : label;
             if (title.Length == 0)
@@ -75,7 +78,7 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
                 continue;
             }
 
-            var url = new Uri(sectionUrl, WebUtility.HtmlDecode(a.Groups[1].Value));
+            var url = new Uri(sectionUrl, WebUtility.HtmlDecode(href));
             var item = new Publication
             {
                 Title = context is null || Normalize(title).Contains(Normalize(context), StringComparison.Ordinal) ? title : $"{title} · {context}",
@@ -101,6 +104,37 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
         }
 
         return new SectionListing { Url = sectionUrl, Recognised = true, Items = items };
+    }
+
+    /// <summary>
+    /// The files a section links, each with its label. One file may be linked by consecutive anchors (the hosted
+    /// variant gives the icon, the name and "(size - Pubblicato il …)" one anchor each): their texts are joined.
+    /// </summary>
+    private static IEnumerable<(string Href, string Label)> FileLinks(string content)
+    {
+        string? href = null;
+        var label = string.Empty;
+        foreach (Match a in FileRegex().Matches(content))
+        {
+            var text = Text(a.Groups[2].Value);
+            if (a.Groups[1].Value == href)
+            {
+                label = $"{label} {text}".Trim();
+                continue;
+            }
+
+            if (href is not null)
+            {
+                yield return (href, label);
+            }
+
+            (href, label) = (a.Groups[1].Value, text);
+        }
+
+        if (href is not null)
+        {
+            yield return (href, label);
+        }
     }
 
     /// <summary>The section's description, where a municipality may have put a table as a picture.</summary>
@@ -144,14 +178,14 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
     /// <summary>The content of a section page, between its own panel and the "page updated" footer; null if absent.</summary>
     private static string? Content(string html)
     {
-        var start = html.IndexOf("SiscomVociMenu1_Panel3", StringComparison.Ordinal);
-        if (start < 0)
+        var start = ContentStartRegex().Match(html);
+        if (!start.Success)
         {
             return null;
         }
 
-        var end = html.IndexOf("SiscomVociMenu1_pnlFinale", start, StringComparison.Ordinal);
-        return end < 0 ? html[start..] : html[start..end];
+        var end = ContentEndRegex().Match(html, start.Index);
+        return end.Success ? html[start.Index..end.Index] : html[start.Index..];
     }
 
     private static string Normalize(string text) => text.ToLowerInvariant();
@@ -170,6 +204,13 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
 
     [GeneratedRegex(@"<img\b[^>]*?src=""([^""]*SiscomImmaginiMenu/[^""]*)""[^>]*?(?:alt=""([^""]*)"")?[^>]*>", RegexOptions.IgnoreCase)]
     private static partial Regex PictureRegex();
+
+    // The site's own module is "SiscomVociMenu1"; the hosted variant (servizipubblicaamministrazione.it/cms) "SiscomVociMenu".
+    [GeneratedRegex(@"SiscomVociMenu\d*_Panel3\b")]
+    private static partial Regex ContentStartRegex();
+
+    [GeneratedRegex(@"SiscomVociMenu\d*_(?:pnlFinale|PanelCondivisione)\b")]
+    private static partial Regex ContentEndRegex();
 
     [GeneratedRegex(@"\b(?:19|20)\d{2}\b")]
     private static partial Regex YearRegex();

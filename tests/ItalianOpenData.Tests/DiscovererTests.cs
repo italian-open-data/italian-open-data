@@ -115,4 +115,41 @@ public class DiscovererTests
         Assert.NotNull(result.Problem);
         Assert.Contains("none of the sections", result.Problem, StringComparison.Ordinal);
     }
+
+    [Fact]
+    public void An_unreadable_section_says_why()
+    {
+        var url = new Uri("https://www.comune.esempio.it/at/bilanci/");
+        Assert.Equal(
+            "the section page could not be downloaded: HTTP 503; the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish",
+            Discoverer.UnreadableNote(
+            [
+                new SectionListing { Url = url, Recognised = false, Note = "the section page could not be downloaded: HTTP 503" },
+                new SectionListing { Url = url, Recognised = false, Note = "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish" },
+                new SectionListing { Url = url, Recognised = false, Note = "the section page could not be downloaded: HTTP 503" },
+            ]));
+        Assert.Equal("the section page is not a listing the adapter knows", Discoverer.UnreadableNote([new SectionListing { Url = url, Recognised = false }]));
+    }
+
+    [Fact]
+    public void Unreadable_sections_are_read_again_once_the_adapter_reads_more()
+    {
+        using var client = new HttpClient(new FakePortal(Portal()));
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+        var discoverer = new Discoverer(web, [new HypersicAdapter(), new WordPressPagesAdapter()], Sections(), Fixtures.Catalog(), new DiscoveryOptions(),
+            () => new DateTimeOffset(2026, 12, 16, 0, 0, 0, TimeSpan.Zero), TextWriter.Null);
+        MunicipalityDiscovery Previous(string platform, string outcome, int version) => new()
+        {
+            IstatCode = "043003",
+            Name = "Esempio",
+            Platform = platform,
+            ReaderVersion = version,
+            Datasets = [new DatasetDiscovery { Dataset = "A01", Outcome = outcome }],
+        };
+
+        Assert.True(discoverer.ReaderImproved(Previous("wordpress-agid", "section_unreadable", 1)));
+        Assert.False(discoverer.ReaderImproved(Previous("wordpress-agid", "section_unreadable", 2))); // already read by this version
+        Assert.False(discoverer.ReaderImproved(Previous("wordpress-agid", "found", 1)));              // nothing to gain: its turn as usual
+        Assert.False(discoverer.ReaderImproved(Previous("apkappa-hypersic", "section_unreadable", 1))); // that adapter did not change
+    }
 }

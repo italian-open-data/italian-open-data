@@ -60,6 +60,12 @@ public sealed partial class Discoverer
 
     public bool HasAdapter(string? platform) => platform is not null && _adapters.ContainsKey(platform);
 
+    /// <summary>True when a discovery left sections unreadable and the platform's adapter has learnt to read more since.</summary>
+    public bool ReaderImproved(MunicipalityDiscovery previous) =>
+        _adapters.TryGetValue(previous.Platform, out var adapter)
+        && previous.ReaderVersion < adapter.ReaderVersion
+        && previous.Datasets.Any(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.SectionUnreadable));
+
     /// <param name="stop">Checked before each municipality: once true, the rest are left for the next run.</param>
     public async Task<IReadOnlyList<MunicipalityDiscovery>> RunAsync(IEnumerable<SurveyEntry> entries, CancellationToken cancellationToken, Func<bool>? stop = null)
     {
@@ -134,6 +140,7 @@ public sealed partial class Discoverer
             return result;
         }
 
+        result.ReaderVersion = adapter.ReaderVersion;
         var run = new Run(this, adapter);
         var root = adapter.Root(transparency);
         result.TransparencyUrl = root.AbsoluteUri;
@@ -166,6 +173,13 @@ public sealed partial class Discoverer
         return result;
     }
 
+    /// <summary>Why no section page could be read: what each attempt said, or, when none said anything, that the page is not a listing the adapter knows.</summary>
+    internal static string UnreadableNote(IReadOnlyList<SectionListing> listings)
+    {
+        var notes = listings.Select(l => l.Note).Where(n => !string.IsNullOrWhiteSpace(n)).Distinct(StringComparer.Ordinal).ToList();
+        return notes.Count > 0 ? string.Join("; ", notes) : "the section page is not a listing the adapter knows";
+    }
+
     private async Task<DatasetDiscovery> DiscoverDatasetAsync(Run run, WebPage rootPage, SectionTarget target, ExpectedDataset dataset, CancellationToken cancellationToken)
     {
         var discovery = new DatasetDiscovery { Dataset = target.Dataset, Outcome = EnumText.ToSnake(DiscoveryOutcome.SectionNotFound) };
@@ -191,7 +205,7 @@ public sealed partial class Discoverer
         if (listings.Count == 0 || listings.All(l => !l.Recognised))
         {
             discovery.Outcome = EnumText.ToSnake(DiscoveryOutcome.SectionUnreadable);
-            discovery.Note = "the section page is not a listing the adapter knows";
+            discovery.Note = UnreadableNote(listings);
             return discovery;
         }
 
@@ -370,7 +384,9 @@ public sealed partial class Discoverer
             }
 
             var page = await PageAsync(url, cancellationToken);
-            var listing = page.Ok ? await adapter.ReadSectionAsync(owner._web, page.FinalUrl!, page.Html!, cancellationToken) : null;
+            var listing = page.Ok
+                ? await adapter.ReadSectionAsync(owner._web, page.FinalUrl!, page.Html!, cancellationToken)
+                : new SectionListing { Url = url, Recognised = false, Note = $"the section page could not be downloaded: {page.Problem}" };
             _listings[url.AbsoluteUri] = listing;
             return listing;
         }

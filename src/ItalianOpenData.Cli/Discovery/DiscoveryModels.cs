@@ -51,6 +51,12 @@ public interface ITransparencyAdapter
     /// <summary>The platform id in catalog/platforms.yaml.</summary>
     string PlatformId { get; }
 
+    /// <summary>
+    /// The version of the adapter's reading. Raise it when the adapter learns to read pages it could not: the
+    /// municipalities with unreadable sections read by an older version are then due at once, not at their next turn.
+    /// </summary>
+    int ReaderVersion => 1;
+
     /// <summary>The page to start from, given the transparency address found by the survey.</summary>
     Uri Root(Uri transparencyUrl);
 
@@ -93,6 +99,9 @@ public sealed class MunicipalityDiscovery
 
     /// <summary>Discoveries in a row that stopped: the wait before the next one grows with it.</summary>
     public int Failures { get; set; }
+
+    /// <summary>The <see cref="ITransparencyAdapter.ReaderVersion"/> that made this discovery (1 for discoveries made before versions).</summary>
+    public int ReaderVersion { get; set; } = 1;
 
     public List<DatasetDiscovery> Datasets { get; set; } = [];
 
