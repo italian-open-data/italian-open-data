@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sagliano Micca"
+landing_page: https://www.comune.saglianomicca.bi.it/Menu?IDDettaglio=236582
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.saglianomicca.bi.it/portals/1847/SiscomArchivio/8/Stampa%203.csv
+        declared_format: CSV
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.saglianomicca.bi.it/portals/1847/SiscomArchivio/8/Stampa%202.csv
+        declared_format: CSV
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.saglianomicca.bi.it/portals/1847/SiscomArchivio/8/Stampa%201.csv
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

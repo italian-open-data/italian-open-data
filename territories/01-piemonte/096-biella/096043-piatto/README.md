@@ -6,9 +6,9 @@ ISTAT 096043 · Province of Biella · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 8 | 10 % | 33.3 % | 1 / 21 |
 
-Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 20:57 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 00:30 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,82 @@ Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 20:57 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Publish "Public works programme" as CSV.
+
+**A05 · Grants, subsidies and economic benefits** — score 58.7, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2025 edition (due since 2026-03).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Publish "Environmental information" as CSV.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A02 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/Rendiconto%202022.zip> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/Rendiconto2024_002.zip> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/PRGC-2026-00014-A21.pdf> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/PAGAMENTI%20III%20TRIM%202024.CSV> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/PAGAMENTIIVTRIM2024.CSV> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/Pagamenti2025-ComunediPiatto.CSV> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/TEMPESTIVITA%20I%20TRIM.%202024.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/TEMPESTIVITA%20II%20TRIM.%202024.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/TEMPESTIVITA%20III%20TRIM.%202024.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/conto%20annuale%202024.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/PIAO20252027.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/PIAO2025-2027.PDF> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/Comune_Piatto_tassi_assenza_presenza_2024.pdf> | blocked_by_robots | 2026-12-21 |
+| A10 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/Delibera%20C.C.%20n%2024%20del%2020-8-2024%20approvazione%20definitiva%20variante%20parziale%20n4%20-%20copia.pdf> | blocked_by_robots | 2026-12-21 |
+| A10 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/RELAZIONE%20Variante.pdf> | blocked_by_robots | 2026-12-21 |
+| A10 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/57_3VP_Def_2000_Bi.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/PIAO%202023-2025%20Allegato%20C%20-%20Procedura%20Whistleblowing_001.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/Copia%20di%20PIAO%202023-2025%20Allegato%20A%20%20-%20Piano%20dei%20Rischi_001.xls> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/Copia%20di%20PIAO%202023-2025%20Allegato%20B%20-%20Elenco%20obblighi%20pubblicazione%20-%20mappa%20trasparenza_001.xls> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/MODULO%20PRESENTAZIONE%20OSSERVAZIONI%20E%20PROPOSTE%20PIAO%202024-2026%20COMUNI.doc> | blocked_by_robots | 2026-12-21 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
 | A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2024 | 2025 | HTML | 1 / 1 | 58.7 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 1 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | missing | – | 2026 | – | – | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +113,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A01, A08, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Terranova Dei Passerini"
+landing_page: https://www.comune.terranovadeipasserini.lo.it/Menu?IDDettaglio=275916
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.terranovadeipasserini.lo.it/portals/1802/SiscomArchivio/8/2023-04-27_DET-60_impegno-spesa.pdf
+        declared_format: PDF
+      - url: https://www.comune.terranovadeipasserini.lo.it/portals/1802/SiscomArchivio/8/2023-04-29_DET-61_aggiudicazione-provvisoria.pdf
+        declared_format: PDF
+      - url: https://www.comune.terranovadeipasserini.lo.it/portals/1802/SiscomArchivio/8/2023-05-02_DET-063_approvazione-CRE.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.terranovadeipasserini.lo.it/portals/1802/SiscomArchivio/8/2022-12-01_UT_avviso-pubblico-indizione-procedura.pdf.p7m
+        declared_format: null
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.terranovadeipasserini.lo.it/portals/1802/SiscomArchivio/8/AVVISO%20DI%20DEPOSITO%20DEL%20PROGRAMMA%20TRIENNALE%20DELLE%20OPERE%20PUBBLICHE%202020-2022%20ED%20ELENCO%20ANNUALE%20DELLE%20OPERE%20PREVISTE%20PER%20IL%202020.pdf
+        declared_format: PDF
+      - url: https://www.comune.terranovadeipasserini.lo.it/portals/1802/SiscomArchivio/8/Programma%20triennale%20delle%20opere%20pubbliche%20per%20il%20triennio%202020-2022.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

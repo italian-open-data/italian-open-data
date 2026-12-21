@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A06 · Staff headcount and cost (Dotazione organica e costo del personale)
+# Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A06
+status: published
+holder: "Comune di Mulazzano"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsmulazzano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40
+license: null
+documented: false
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmulazzano/portale/trasparenza/getfile.aspx?ref=24727
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmulazzano/portale/trasparenza/getfile.aspx?ref=24728
+        declared_format: XLSX
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmulazzano/portale/trasparenza/getfile.aspx?ref=24737
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmulazzano/portale/trasparenza/getfile.aspx?ref=25370
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmulazzano/portale/trasparenza/getfile.aspx?ref=24729
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmulazzano/portale/trasparenza/getfile.aspx?ref=23088
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmulazzano/portale/trasparenza/getfile.aspx?ref=23089
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsmulazzano/portale/trasparenza/getfile.aspx?ref=23090
+        declared_format: null
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Costo del personale a tempo indeterminato · Fascicolo documentale · Costo personale tempo indeterminato'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

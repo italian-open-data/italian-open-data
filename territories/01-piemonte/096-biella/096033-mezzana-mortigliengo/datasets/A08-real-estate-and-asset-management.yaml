@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mezzana Mortigliengo"
+landing_page: https://www.comune.mezzanamortigliengo.bi.it/Menu?IDDettaglio=345089
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/GC-2017-00038.doc
+        declared_format: DOC
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/GC-2017-00039.doc
+        declared_format: DOC
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/CC-2017-00039_001.docx
+        declared_format: DOCX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. 2 more publications whose title gives no period, e.g. 'PATRIMONIO IMMOBILIARE FABBRICATI'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

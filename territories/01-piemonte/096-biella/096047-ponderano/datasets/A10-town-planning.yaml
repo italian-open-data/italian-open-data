@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ponderano"
+landing_page: https://www.comune.ponderano.bi.it/Menu?IDDettaglio=256480
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.ponderano.bi.it/portals/2018/SiscomArchivio/8/CC-2025-00003.PDF.P7M
+        declared_format: null
+      - url: https://www.comune.ponderano.bi.it/portals/2018/SiscomArchivio/8/tav_321_azzonamento%20della%20variante%20ne_2000_var_2023_pdfa.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.ponderano.bi.it/portals/2018/SiscomArchivio/8/tav_311_a_azzonamento%20della%20variante%205000_catastale_2023_pdfa.pdf.p7m
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

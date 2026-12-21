@@ -6,9 +6,9 @@ ISTAT 096028 · Province of Biella · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 9 | 9.1 % | 36.7 % | 1 / 43 |
 
-Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 20:57 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 00:30 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,106 @@ Method v0.2 · reference date 2026-12-20 · links checked 2026-12-20 20:57 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/DUP%202025%20-%202027.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/DUP%202025%20-%202027%20-%20NOTA%20DI%20AGGIORNAMENTO.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/DUP%202026%20-%202028.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/DUP%202026%20-%202028%20-%20NOTA%20DI%20AGGIORNAMENTO.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/DUP%202027%20-2029.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Nota%20aggiornamento%20DUP%202027_2029.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/8%20-%20esame%20e%20approvazione%20conto%20del%20bilancio%202013.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Bilancio%20consolidato%202017%20-%20Conto%20Economico.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Bilancio%20consolidato%202017%20-%20Stato%20Patrimoniale%20Attivo.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Bilancio%20consolidato%202017%20-%20Stato%20Patrimoniale%20Passivo.pdf> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Pagamenti%20aprile%202025.xls> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Pagamenti%20maggio%202025.xls> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Pagamenti%20giugno%202025.xls> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Pagamenti%20luglio%202025_001.xlsb> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Pagamenti%20agosto%202025.CSV> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Pagamenti%20settembre%202025.xls> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Pagamenti%20ottobre%202025.xls> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Pagamenti%20novembre%202025.xls> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Pagamenti%20dicembre%202025.xls> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/1%20trimestre%202026.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/2%20trimestre%202026_001.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/3%20trimestre%202026.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Conto%20annuale%20del%20personale%20-%20anno%202023.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/PIAO%202023%20-%202025%20_0_001.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/PIAO%202024%20-%202026%20_0.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/PIAO%202025%20-%202027%20_0.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Tassi%20di%20assenza%20-%202024.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Tassi%20di%20assenza-2025.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Tassi%20di%20assenza%202026.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Prog%20triennale%20beni-servizi%202024-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Programmazione%20opere%20triennali%20-%20triennio%202024%20-%202026.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Prog%20triennale%20beni-servizi%202025-2027.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Programma%20opere%20triennali%20-%20triennio%202025%20-%202027.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Prog%20triennale%20beni-servizi%202026-2028.pdf> | blocked_by_robots | 2026-12-21 |
+| A10 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/variante%20parziale%20n%204_002.zip> | blocked_by_robots | 2026-12-21 |
+| A10 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/P_06_Intero%20territorio.pdf> | blocked_by_robots | 2026-12-21 |
+| A11 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/Relazioni%20sullattuazione%20della%20legislazione_001.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/PIAO%202023%20-%202025_004.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/PIAO%202023%20-%202025%20_1_001.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/PIAO%202024%20-%202026_003.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/PIAO%202024%20-%202026%20_2.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.graglia.bi.it/portals/2213/SiscomArchivio/8/PIAO%202025%20-%202027%20_2.pdf> | blocked_by_robots | 2026-12-21 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 4 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 9 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2025 | 2025 | HTML | 1 / 1 | 75 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 4 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 5 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 2 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 1 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 5 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +137,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A08, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

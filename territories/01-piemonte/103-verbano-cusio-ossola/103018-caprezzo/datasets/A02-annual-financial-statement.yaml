@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Caprezzo"
+landing_page: https://www.comune.caprezzo.vb.it/Menu?IDDettaglio=300570
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.caprezzo.vb.it/portals/2199/SiscomArchivio/8/10_2025_Approvazione_Rendiconto_2024_001.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.caprezzo.vb.it/portals/2199/SiscomArchivio/8/RelazioneRendiconto_2024_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.caprezzo.vb.it/portals/2199/SiscomArchivio/8/Verifica_Equilibri.pdf
+        declared_format: PDF
+      - url: https://www.comune.caprezzo.vb.it/portals/2199/SiscomArchivio/8/Quadro_generale_riassuntivo_002.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.caprezzo.vb.it/portals/2199/SiscomArchivio/8/02_Rendiconto_2023_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.caprezzo.vb.it/portals/2199/SiscomArchivio/8/Allegato%2010_Riepilogo%20generale%20entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.caprezzo.vb.it/portals/2199/SiscomArchivio/8/Allegato%20a_Risultato%20amministrazione.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 17 subsections read. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

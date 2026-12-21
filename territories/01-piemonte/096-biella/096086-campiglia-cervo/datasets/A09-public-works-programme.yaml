@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Campiglia Cervo"
+landing_page: https://www.comune.campigliacervo.bi.it/Menu?IDDettaglio=310648
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.campigliacervo.bi.it/portals/2221/SiscomArchivio/8/GC-2021-00027-A2DUP2022-2024_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.campigliacervo.bi.it/portals/2221/SiscomArchivio/8/GC-2022-00008MODIFCADUP2022-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.campigliacervo.bi.it/portals/2221/SiscomArchivio/8/GC-2022-000492MODIFICADUP2022-2024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.campigliacervo.bi.it/portals/2221/SiscomArchivio/8/PIANOTRIENNALEOOPP2023-2025GC46DEL2872022APPRDUP2023-2025_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.campigliacervo.bi.it/portals/2221/SiscomArchivio/8/PIANOTRIENNALEOOPP2023-2025GC68DEL24112022AGGDUP2023-2025_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.campigliacervo.bi.it/portals/2221/SiscomArchivio/8/PIANOTRIENNALEOOPP2023-2025GC20-20231MODIFICADUP2023-2025_001.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.campigliacervo.bi.it/portals/2221/SiscomArchivio/8/GC-2021-00045AGGIORNAMENTODUP2022-2024NOVEMBRE.pdf
+        declared_format: PDF
+      - url: https://www.comune.campigliacervo.bi.it/portals/2221/SiscomArchivio/8/_CC-2022-00046-A2.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

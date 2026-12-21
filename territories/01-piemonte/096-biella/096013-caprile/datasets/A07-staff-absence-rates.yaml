@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Caprile"
+landing_page: https://www.comune.caprile.bi.it/Menu?IDDettaglio=216337
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/Assenze%20II%20Trimestre%20%202026.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/Assenze%20I%20Trimestre%20%202026.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/Assenze%20IV%20Trimestre%20%202025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

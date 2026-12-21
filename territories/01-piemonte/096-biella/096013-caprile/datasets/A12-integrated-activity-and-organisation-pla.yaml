@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Caprile"
+landing_page: https://www.comune.caprile.bi.it/Menu?IDDettaglio=216321
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/Deliberazione%20GC%20n05_2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/PIAO%202026_2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/Piano%20dei%20rischi_001.xls
+        declared_format: XLS
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/Deliberazione%20GC_01_2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/PIAO%202025_2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/Piano%20Triennale%20Fabbisogno%20Personale.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/Deliberazione%20GC-2024-00010.pdf
+        declared_format: PDF
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/PIAO%202024_2026_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/Piano%20Obiettivi%202024_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

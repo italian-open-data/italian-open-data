@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Coggiola"
+landing_page: https://www.comune.coggiola.bi.it/Menu?IDDettaglio=207403
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/PIAO%202026_2028_003.zip
+        declared_format: ZIP
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/PIAO%202026_2028_002.zip
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/PIAO%202025_2027__003.PDF
+        declared_format: PDF
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/PIAO%202025_2027_sezione3_003.PDF
+        declared_format: PDF
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/PIAO%202025_2027__002.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/_GC-2024-00026_003.PDF
+        declared_format: PDF
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/_GC-2024-00026_002.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

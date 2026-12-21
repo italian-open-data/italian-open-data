@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Andorno Micca"
+landing_page: https://www.comune.andornomicca.bi.it/Menu?IDDettaglio=267832
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/Allegati%20Conto%20Consuntivo%202022.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/ARendiconto.pdf
+        declared_format: PDF
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/BQuadririassuntivi.pdf
+        declared_format: PDF
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/Allegato2_Rendiconto_003.XLS
+        declared_format: XLS
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/cc-2021-00027-ok.pdf
+        declared_format: PDF
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/Contoconsuntivo2020.pdf
+        declared_format: PDF
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/Allegato2_Rendiconto_002.XLS
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Conto consuntivo'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

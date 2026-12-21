@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Tavigliano"
+landing_page: https://www.comune.tavigliano.bi.it/Menu?IDDettaglio=321845
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.tavigliano.bi.it/portals/2250/SiscomArchivio/8/CC-2023-00008.pdf
+        declared_format: PDF
+      - url: https://www.comune.tavigliano.bi.it/portals/2250/SiscomArchivio/8/CC-2023-00008-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.tavigliano.bi.it/portals/2250/SiscomArchivio/8/GC-2023-00013.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. 1 more publications whose title gives no period, e.g. 'triennale · programma triennale dei lavori pubblici e al programma biennale degli acquisti di beni e servizi'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

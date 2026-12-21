@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pettinengo"
+landing_page: https://www.comune.pettinengo.bi.it/Menu?IDDettaglio=231589
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.pettinengo.bi.it/portals/1890/SiscomArchivio/8/Tassi%20di%20assenza%20terzo%20trimestre%202026.xlsx
+        declared_format: XLSX
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.pettinengo.bi.it/portals/1890/SiscomArchivio/8/Tassi%20di%20assenza%20secondo%20trimestre%202026.xlsx
+        declared_format: XLSX
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.pettinengo.bi.it/portals/1890/SiscomArchivio/8/Tassi%20di%20assenza%20primo%20trimestre%202026.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

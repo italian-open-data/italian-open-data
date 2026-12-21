@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Orvieto"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=113
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3915
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3679
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1210
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1211
+        declared_format: PDF
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1212
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 2 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ternengo"
+landing_page: https://www.comune.ternengo.bi.it/Menu?IDDettaglio=333509
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/DUPS%202027-2029_001.PDF
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/PRCC-2025-00022-A1_002.PDF
+        declared_format: PDF
+      - url: https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/nota%20aggiornamento%20DUPS%202026-2028.PDF
+        declared_format: PDF
+      - url: https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/DUPS%202026-2028%20AGGIORNATO_001.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/Ternengo_DUP_2025_2027_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Ternengo_Value for Money 2'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

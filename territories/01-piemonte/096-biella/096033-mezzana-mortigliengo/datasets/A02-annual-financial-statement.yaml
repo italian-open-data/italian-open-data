@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mezzana Mortigliengo"
+landing_page: https://www.comune.mezzanamortigliengo.bi.it/Menu?IDDettaglio=345087
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/CC-2024-00002-A1_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/CC-2024-00002-A2_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/CC-2024-00002-A3_001.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/CC-2023-00002-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/CC-2023-00002-A2.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/ContoConsuntivo2021.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'CONSUNTIVO1'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

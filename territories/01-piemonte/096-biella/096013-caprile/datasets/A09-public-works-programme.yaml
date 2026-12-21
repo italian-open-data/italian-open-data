@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Caprile"
+landing_page: https://www.comune.caprile.bi.it/Menu?IDDettaglio=216377
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/DM%2030012020%20e%20%2011012020_Anno%202024_%20Investimento%20previsto%20Comune%20di%20CAPRILE.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/DM%2030012020_Anno%202023_%20Investimento%20previsto%20Comune%20di%20CAPRILE.pdf
+        declared_format: PDF
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/DM%2014012022_Anno%202023%20Investimento%20previsto%20Comune%20di%20CAPRILE.pdf
+        declared_format: PDF
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/Programmazione%20Investimenti%202023_2025.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.caprile.bi.it/portals/1799/SiscomArchivio/8/Programmazione%20Investimenti%202022_2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 7 more publications whose title gives no period, e.g. 'DM 20012023 Investimento previsto Comune di CAPRILE'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

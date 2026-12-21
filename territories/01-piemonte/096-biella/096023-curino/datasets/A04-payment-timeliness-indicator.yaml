@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Curino"
+landing_page: https://www.comune.curino.bi.it/Menu?IDDettaglio=329747
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.curino.bi.it/portals/2259/SiscomArchivio/8/Indicatore%20tempestivit%20dei%20pagamenti_2%20trimestre%202026.xls
+        declared_format: XLS
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.curino.bi.it/portals/2259/SiscomArchivio/8/REPORT%20ITP%20-%20Fatture%20Incluse%20-%202026-1.xlsx
+        declared_format: XLSX
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.curino.bi.it/portals/2259/SiscomArchivio/8/REPORTITP-FattureIncluse-2022.csv
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

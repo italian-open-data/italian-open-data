@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Netro"
+landing_page: https://www.comune.netro.bi.it/Menu?IDDettaglio=303038
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.netro.bi.it/portals/2204/SiscomArchivio/8/PIAO_2024_2026_0.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.netro.bi.it/portals/2204/SiscomArchivio/8/Conto%20annuale%202023.pdf
+        declared_format: PDF
+      - url: https://www.comune.netro.bi.it/portals/2204/SiscomArchivio/8/PIAO_2023_2025_2.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.netro.bi.it/portals/2204/SiscomArchivio/8/Conto%20annuale%202022.pdf
+        declared_format: PDF
+      - url: https://www.comune.netro.bi.it/portals/2204/SiscomArchivio/8/PIAO%202022%20-%202024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

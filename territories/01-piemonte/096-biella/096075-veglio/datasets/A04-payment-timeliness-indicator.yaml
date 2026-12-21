@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Veglio"
+landing_page: https://www.comune.veglio.bi.it/Menu?IDDettaglio=235098
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.veglio.bi.it/portals/1912/SiscomArchivio/8/INDICATORE%20TEMPESTIVITA%20PAGAMENTI_2026_TRIM2.docx
+        declared_format: DOCX
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.veglio.bi.it/portals/1912/SiscomArchivio/8/INDICATORE%20TEMPESTIVITA%20PAGAMENTI_2026_TRIM1.docx
+        declared_format: DOCX
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.veglio.bi.it/portals/1912/SiscomArchivio/8/COMUNICAZIONE%20STOK%20DEL%20DEBITO%20IV%20TRIM%202025.docx
+        declared_format: DOCX
+      - url: https://www.comune.veglio.bi.it/portals/1912/SiscomArchivio/8/INDICATORE%20TEMPESTIVITA%20PAGAMENTI_2025_TRIM4.docx
+        declared_format: DOCX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'COMUNICAZIONE STOK DEL DEBITO 31122024'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

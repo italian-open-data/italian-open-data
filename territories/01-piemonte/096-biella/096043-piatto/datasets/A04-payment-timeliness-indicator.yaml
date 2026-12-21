@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Piatto"
+landing_page: https://www.comune.piatto.bi.it/Menu?IDDettaglio=349341
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/TEMPESTIVITA%20III%20TRIM.%202024.pdf
+        declared_format: PDF
+  - period: "2024-Q2"
+    distributions:
+      - url: https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/TEMPESTIVITA%20II%20TRIM.%202024.pdf
+        declared_format: PDF
+  - period: "2024-Q1"
+    distributions:
+      - url: https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/TEMPESTIVITA%20I%20TRIM.%202024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

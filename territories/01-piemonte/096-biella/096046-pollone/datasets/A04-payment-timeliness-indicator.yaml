@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pollone"
+landing_page: https://www.comune.pollone.bi.it/Menu?IDDettaglio=211318
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.pollone.bi.it/portals/1772/SiscomArchivio/8/INDICA2.PDF
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.pollone.bi.it/portals/1772/SiscomArchivio/8/INDICA1.PDF
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.pollone.bi.it/portals/1772/SiscomArchivio/8/Indicatore%20tempestivit%20pagamenti%202025%20-%203%20trimestre.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Misure organizzative tempestivit dei pagamenti · ANNI PREGRESSI'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

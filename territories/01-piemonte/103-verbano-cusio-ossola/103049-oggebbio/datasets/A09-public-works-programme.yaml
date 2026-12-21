@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A09 · Public works programme (Opere pubbliche (programma triennale))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
+# Field reference: CONTRIBUTING.md
+expected: A09
+status: published
+holder: "Comune di Oggebbio"
+landing_page: https://www.comune.oggebbio.vb.it/Menu?IDDettaglio=308935
+license: null
+documented: false
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.oggebbio.vb.it/portals/2217/SiscomArchivio/8/Programma%20triennale%202023-2025%20elenco%20annuale%202023%20delle%20opere%20pubbliche%20e%20programma%20biennale%20acquisti%20e%20forniture%202023-2024.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

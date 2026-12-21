@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mezzana Mortigliengo"
+landing_page: https://www.comune.mezzanamortigliengo.bi.it/Menu?IDDettaglio=345087
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/CC-2021-00031.PDF
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/CC-2021-00010.PDF
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/GC-2020-00010.PDF
+        declared_format: PDF
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/2020-000016-2.pdf
+        declared_format: PDF
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/bilancio2020.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'PARERE REVISORE DUP'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

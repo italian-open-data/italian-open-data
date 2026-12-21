@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sagliano Micca"
+landing_page: https://www.comune.saglianomicca.bi.it/Menu?IDDettaglio=236566
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.saglianomicca.bi.it/portals/1847/SiscomArchivio/8/PIAO%202026-2028_001.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.saglianomicca.bi.it/portals/1847/SiscomArchivio/8/PIAO_2025_2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.saglianomicca.bi.it/portals/1847/SiscomArchivio/8/PIAO%202024%202026_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 15 subsections read. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

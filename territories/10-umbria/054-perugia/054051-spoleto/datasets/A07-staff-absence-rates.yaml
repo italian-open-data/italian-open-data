@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Spoleto"
+landing_page: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=45
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10824
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10825
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10826
+        declared_format: null
+  - period: "2026-Q2"
+    distributions:
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10692
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10694
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10695
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10513
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10514
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10515
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

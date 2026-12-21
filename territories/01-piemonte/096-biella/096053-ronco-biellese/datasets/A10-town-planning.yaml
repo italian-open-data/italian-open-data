@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ronco Biellese"
+landing_page: https://www.comune.roncobiellese.bi.it/Menu?IDDettaglio=206476
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.roncobiellese.bi.it/portals/1753/SiscomArchivio/8/Allegato%20a%20-%20DCC%2031-2014%20-%20catasto%20soprassuoli%20percorsi%20dal%20fuoco.pdf
+        declared_format: PDF
+      - url: https://www.comune.roncobiellese.bi.it/portals/1753/SiscomArchivio/8/Delibera%2032-2014.pdf
+        declared_format: PDF
+      - url: https://www.comune.roncobiellese.bi.it/portals/1753/SiscomArchivio/8/Delibera%20n.31-2014%20-%20catasto%20soprassuoli%20percorsi%20dal%20fuoco.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

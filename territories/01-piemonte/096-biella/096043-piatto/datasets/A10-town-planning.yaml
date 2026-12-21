@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Piatto"
+landing_page: https://www.comune.piatto.bi.it/Menu?IDDettaglio=349281
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/Delibera%20C.C.%20n%2024%20del%2020-8-2024%20approvazione%20definitiva%20variante%20parziale%20n4%20-%20copia.pdf
+        declared_format: PDF
+      - url: https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/RELAZIONE%20Variante.pdf
+        declared_format: PDF
+      - url: https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/57_3VP_Def_2000_Bi.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

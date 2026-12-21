@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T18:37:40+00:00",
+  "updated_at": "2026-12-20T22:23:27+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -14553,6 +14553,1411 @@
           ],
           "editions": [],
           "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
+      "istat_code": "046036",
+      "name": "Fabbriche di Vergemoli",
+      "platform": "apkappa-hypersic",
+      "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
+      "discovered_at": "2026-12-20T22:23:39+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=215"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO DI PREVISIONE FINANZIARIO PER IL TRIENNIO 2026-2027-2028 \u00B7 Bilancio Preventivo",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=172",
+                      "name": "BILANCIO DI PREVISIONE FINANZIARIO PER IL TRIENNIO 2026-2027-2028"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO DI PREVISIONE FINANZIARIO PER IL TRIENNIO 2025-2026-2027 \u00B7 Bilancio Preventivo",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=173",
+                      "name": "BILANCIO DI PREVISIONE FINANZIARIO PER IL TRIENNIO 2025-2026-2027"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO DI PREVISIONE FINANZIARIO PER IL TRIENNIO 2024-2025-2026 \u00B7 Bilancio Preventivo",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=171",
+                      "name": "BILANCIO DI PREVISIONE FINANZIARIO PER IL TRIENNIO 2024-2025-2026"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=215"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ESAME ED APPROVAZIONE RENDICONTO ESERCIZIO 2025 \u00B7 Bilancio Consuntivo",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=396",
+                      "name": "D000150538 015000 CCN 150538"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=397",
+                      "name": "D000150538 015000 OCN 150538"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=398",
+                      "name": "P000150586 001000 Nota Integrativa alla Contabilita Economico-Patrimoniale Semplificata 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=399",
+                      "name": "P000150586 002000 Relazione Tecnica al Rendiconto 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=400",
+                      "name": "P000150586 003000 Stampe Conto del Bilancio 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=401",
+                      "name": "P000150586 004000 Verbale 56 del 22 05 2026 Rendiconto della gestio"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ESAME ED APPROVAZIONE RENDICONTO ESERCIZIO 2024 \u00B7 Bilancio Consuntivo",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=391",
+                      "name": "D000150382 012000 CCN 150382"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=392",
+                      "name": "D000150382 012000 OCN 150382"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=393",
+                      "name": "P000150421 002000 Relazione sullo stato patrimoniale semplificato"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=394",
+                      "name": "P000150421 003000 Verbale 25 del 10 05 25 Rendiconto della gestione al 31 12 2024 Consiglio Comunale"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=395",
+                      "name": "P000150421 001000 2. ALLEGATI RENDICONTO 2024"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ESAME ED APPROVAZIONE RENDICONTO ESERCIZIO 2023 \u00B7 Bilancio Consuntivo",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=533",
+                      "name": "D000150162 045000 CCN 150162"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=534",
+                      "name": "D000150162 045000 OCN 150162"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=535",
+                      "name": "P000150179 003000 attestazgiovannetti"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=536",
+                      "name": "P000150179 004000 ATTESTAZVANNETTI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=537",
+                      "name": "P000150179 005000 composizFCDE"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=538",
+                      "name": "P000150179 006000 COMPOSIZIONEFPV"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=539",
+                      "name": "P000150179 007000 conto bilancioentrate"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=540",
+                      "name": "P000150179 008000 contobilanciospese"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=541",
+                      "name": "P000150179 009000 ELENCOANALITICORISORSEACCANT"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=542",
+                      "name": "P000150179 011000 ELENCOANALITICORISORSEVINCOLATE"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=543",
+                      "name": "P000150179 010000 ELENCOANALITICORISORSEDESTINVESPDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=544",
+                      "name": "P000150179 012000 elencoresidui (3)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=545",
+                      "name": "P000150179 013000 impegniass"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=546",
+                      "name": "P000150179 014000 indicatore tempestivita pagamenti annuale 2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=547",
+                      "name": "P000150179 015000 OBIETTIVI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=548",
+                      "name": "P000150179 016000 parametrideficit"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=549",
+                      "name": "P000150179 017000 pianodegliindicatoridibilancio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=550",
+                      "name": "P000150179 018000 prospettodimostrativorisultatoammin"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=551",
+                      "name": "P000150179 019000 prospettotitolitipologiecategorie"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=552",
+                      "name": "P000150179 020000 RELAZIONE"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=553",
+                      "name": "P000150179 021000 relazioneconsuntivogiunta"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=554",
+                      "name": "P000150179 022000 riepilogospesepertitoliemacroaggregati"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=555",
+                      "name": "P000150179 023000 siopeincass"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=556",
+                      "name": "P000150179 024000 siopepag"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=557",
+                      "name": "P000150179 025000 Siti internet"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=558",
+                      "name": "P000150179 026000 Situazione Patrimoniale"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=559",
+                      "name": "P000150179 027000 SPESERAPPREFIR"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=560",
+                      "name": "P000150179 029000 delibera n. 23 del 28.07.2023",
+                      "format": "2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=561",
+                      "name": "P000150179 030000 ALLEGATO NON CREDITI ESIGIBILI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=562",
+                      "name": "P000150179 031000 CONTO DEL BILANCIO GESTIONE DELLE SPESE fundelegdalle regioni"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=563",
+                      "name": "P000150179 032000 CONTO DEL BILANCIO GESTIONE SPESE utilizconrtibtrasferimUE"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=565",
+                      "name": "P000150179 033000 CONTO DEL BILANCIO GESTIONE SPESE PER MISSIONE"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=227"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti \u2013 Anno 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=506",
+                      "name": "Dati sui Pagamenti - SecondoTrimestre 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=507",
+                      "name": "dati sui pagamenti primo trimestre"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=597",
+                      "name": "Dati sui Pagamenti - Terzo Trimestre 2026"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tempestivit\u00E0 dei pagamenti \u2013 Anno 2026 \u00B7 Dati sui Pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=598",
+                      "name": "Tempestivita\u0300 dei Pagamenti - Terzo Trimestre 2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti \u2013 Anno 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=504",
+                      "name": "dati pagamento"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=505",
+                      "name": "dati sui pagamenti I trimestre 2024"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti \u2013 Anno 2023",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=501",
+                      "name": "DATI PAG I SEMESTRE 2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=502",
+                      "name": "DATI PAGAMENTI 3 TRIMESTRE 2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=503",
+                      "name": "dati sui pagamenti quarto trimestre 2023"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=230"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2026 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=512",
+                      "name": "indice tempestivita\u0300 pagamenti primo trimestre 2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2025 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=508",
+                      "name": "itp primo trimestre 2025 signed"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=509",
+                      "name": "itp quarto trimestre 2025 signed"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=510",
+                      "name": "itp secondo trimestre 2025 signed"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=511",
+                      "name": "itp terzo trimestre 2025 signed"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2024 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=513",
+                      "name": "scansione 20240701 121843"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=514",
+                      "name": "indicatore tempestivita\u0300 dei pagamenti 1\u00B0 trimestre 2024"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=214"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=186"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale 2024 \u00B7 Conto annuale del personale",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=420",
+                      "name": "Conto annuale 2024"
+                    }
+                  ]
+                },
+                {
+                  "title": "Costo annuale e oneri 2024 \u00B7 Costo personale tempo indeterminato",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=425",
+                      "name": "Costo annuale 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=426",
+                      "name": "Costo oneri 2024"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale 2023 \u00B7 Conto annuale del personale",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=419",
+                      "name": "Conto annuale 2023"
+                    }
+                  ]
+                },
+                {
+                  "title": "Costo annuale e oneri 2023 \u00B7 Costo personale tempo indeterminato",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=423",
+                      "name": "Costo annuale 2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=424",
+                      "name": "Costo oneri 2023"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale 2022 \u00B7 Conto annuale del personale",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=418",
+                      "name": "Conto annuale 2022"
+                    }
+                  ]
+                },
+                {
+                  "title": "Costo annuale e oneri 2022 \u00B7 Costo personale tempo indeterminato",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=421",
+                      "name": "Costo annuale 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=422",
+                      "name": "Costo oneri 2022"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=188"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=76",
+                      "name": "GEN.-FEB 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=77",
+                      "name": "APR.-GIU. 2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=72",
+                      "name": "GEN.-MAR. 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=73",
+                      "name": "APR.-GIU. 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=74",
+                      "name": "LUG.-SET. 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=75",
+                      "name": "OTT.-DIC. 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=68",
+                      "name": "GEN.-MAR. 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=69",
+                      "name": "APR.-GIU. 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=70",
+                      "name": "LUG.-SETT. 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=71",
+                      "name": "OTT.-DIC. 2024"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=217"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=232"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ANNO 2027/2029 \u00B7 Atti di programmazione delle opere pubbliche",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=660",
+                      "name": "DELIBERAZIONE GC N. 103 DEL 25.11.2026",
+                      "format": "2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=661",
+                      "name": "Programma triennale 2027-29 lavori"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=662",
+                      "name": "Programma triennale 2027-29 beni e servizi"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2024 \u00B7 Atti di programmazione delle opere pubbliche",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=531",
+                      "name": "GC 38 del 29.05.2023 modifica al piano triennale opere pubbliche 2023 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=532",
+                      "name": "LP023355304612025001(5)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2023 \u00B7 Atti di programmazione delle opere pubbliche",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=530",
+                      "name": "GC 38 del 29.05.2023 modifica al piano triennale opere pubbliche 2023 2024"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=167"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano Operativo Intercomunale \u00B7 Pianificazione e governo del territorio",
+                  "documents": []
+                },
+                {
+                  "title": "Piano di Protezione Civile \u00B7 Pianificazione e governo del territorio",
+                  "documents": []
+                },
+                {
+                  "title": "APPROVAZIONE DELLA VARIANTE AL PSI DEL POI \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=651",
+                      "name": "D000150536 021000 OCN 150536"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=652",
+                      "name": "P000150584 009000 ALLEGATO A - RELAZIONE GARANTE POI signed"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=653",
+                      "name": "P000150584 010000 ALLEGATO B - relazione rup POI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=654",
+                      "name": "P000150584 011000 ALLEGATO C - relazione rup POI OSS GALLICANO"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=655",
+                      "name": "P000150584 012000 LINK DRIVE ALLEGATI PIANO STRUTTURALE INTERCOMUNALE"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=656",
+                      "name": "P000150584 013000 PARERE PIANO STRUTTURALE INTERCOMUNALE P000150584 002000 PA 150584"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=657",
+                      "name": "P000150584 014000 tmp-Controdeduzioni PRIVATI2 20250202 COMUNE DI"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE PIANO COMUNALE DI PROTEZIONE CIVILE \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=658",
+                      "name": "APPROVAZIONE PIANO COMUNALE DI PROTEZIONE CIVILE"
+                    }
+                  ]
+                },
+                {
+                  "title": "Regolamento Urbanistico (non pi\u00F9 in vigore)",
+                  "documents": []
+                },
+                {
+                  "title": "Regolamento urbanistico (in vigore)",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=168"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 7,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INFORMAZIONI SUI LIVELLI DI OZONO (O3) Informazione sui livelli di ozono (O3) - Regione Toscana ARPAT REGIONE TOSCANA ARPAT \u2013 Agenzia regionale per la protezione ambientale della Toscana PARCO ALPI APUANE Parco regionale delle Alpi Apuane UNIONE COMUNI GARFAGNANA Unione Comuni Garfagnana AMBITO TURISTICO GARFAGNANA E MEDIAVALLE DEL SERCHIO Ambito Turistico Garfagnana Valle del Serchio | Turismo in Garfagnana CAI LUCCA Club Alpino Italiano \u2013 Sezione di Lucca \u00B7 Informazioni Ambientali",
+                  "documents": []
+                },
+                {
+                  "title": "INFORMAZIONI SUI LIVELLI DI OZONO (O3) Informazione sui livelli di ozono (O3) - Regione Toscana ARPAT REGIONE TOSCANA ARPAT \u2013 Agenzia regionale per la protezione ambientale della Toscana PARCO ALPI APUANE Parco regionale delle Alpi Apuane UNIONE COMUNI GARFAGNANA Unione Comuni Garfagnana AMBITO TURISTICO GARFAGNANA E MEDIAVALLE DEL SERCHIO Ambito Turistico Garfagnana Valle del Serchio | Turismo in Garfagnana CAI LUCCA Club Alpino Italiano \u2013 Sezione di Lucca \u00B7 Stato dell\u0027Ambiente",
+                  "documents": []
+                },
+                {
+                  "title": "Biodiversit\u00E0 Bonifica siti contaminati Campi elettromagnetici Fitofarmaci Radioattivit\u00E0 ambientale Rifiuti Rumore Sostanze chimiche \u00B7 Fattori Inquinanti",
+                  "documents": []
+                },
+                {
+                  "title": "L\u2019Unione Comuni Garfagnana (della quale fa parte il Comune di San Romano in Garfagnana) ha conseguito il Certificato di Conformit\u00E0 EMS 743 datato 29.09.04, attestante la rispondenza del sistema adottato alla norma UNI EN ISO 14001 di Certificazione Ambientale che rappresenta una scelta volontaria dell\u2019ente al fine di tenere sotto controllo gli impatti delle proprie attivit\u00E0 e di impegnarsi in modo sistematico per ridurlo. Per maggiori informazioni consultare il seguente link: http://www.ucgarfagnana.lu.it/menu-superiore/certificazione-ambientale-uni-en-iso-14001/ Si pubblicano di seguito le misure che incidono sull\u2019 ambiente: Regione Toscana \u2013 Misure incidenti sull\u2019 ambiente \u00B7 Misure incidenti sull\u0027ambiente e relative analisi di impatto",
+                  "documents": []
+                },
+                {
+                  "title": "Relazioni sull\u2019attuazione della legislazione \u2013 Ministero dell\u2019Ambiente e della Sicurezza energetica",
+                  "documents": []
+                },
+                {
+                  "title": "INFORMAZIONI SUI LIVELLI DI OZONO (O3) Informazione sui livelli di ozono (O3) - Regione Toscana ARPAT REGIONE TOSCANA ARPAT \u2013 Agenzia regionale per la protezione ambientale della Toscana PARCO ALPI APUANE Parco regionale delle Alpi Apuane UNIONE COMUNI GARFAGNANA Unione Comuni Garfagnana AMBITO TURISTICO GARFAGNANA E MEDIAVALLE DEL SERCHIO Ambito Turistico Garfagnana Valle del Serchio | Turismo in Garfagnana CAI LUCCA Club Alpino Italiano \u2013 Sezione di Lucca \u00B7 Stato della salute e della sicurezza umana",
+                  "documents": []
+                },
+                {
+                  "title": "Relazione sullo stato dell\u2019ambiente \u2013 Ministero dell\u2019Ambiente e della Sicurezza energetica \u00B7 Relazione sullo stato dell\u0027ambiente del Ministero dell\u0027Ambiente e della tutela del territorio",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=172",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=234",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=194"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0300 E ORGANIZZAZIONE (PIAO) 2026-2028. APPROVAZIONE \u00B7 Piano triennale per la prevenzione della corruzione e della trasparenza",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=203",
+                      "name": "D000150506 014000 CGN 150506"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=204",
+                      "name": "D000150506 014000 OGN 150506"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=205",
+                      "name": "P000150558 002000 PIAO 2026-2028 FABBRICHE DI VERGEMOLI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=206",
+                      "name": "P000150558 003000 ALLEGATO B - Piano Obiettivi Fabbriche 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=207",
+                      "name": "P000150558 004000 Verbale 50 del 27 03 2026 Piano integrato di atti"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0300 E ORGANIZZAZIONE (PIAO) 2026-2028",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=468",
+                      "name": "D000150506 014000 CGN 150506"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=469",
+                      "name": "P000150558 002000 PIAO 2026-2028 FABBRICHE DI VERGEMOLI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=470",
+                      "name": "P000150558 003000 ALLEGATO B - Piano Obiettivi Fabbriche 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=471",
+                      "name": "P000150558 004000 Verbale 50 del 27 03 2026 Piano integrato di atti"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0300 E ORGANIZZAZIONE 2025-2027. APPROVAZIONE \u00B7 Piano triennale per la prevenzione della corruzione e della trasparenza",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=216",
+                      "name": "D000150320 013000 CGN 150320"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=217",
+                      "name": "D000150320 013000 OGN 150320"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=218",
+                      "name": "P000150356 002000 Verbale 18 del 06 02 25 e fabbisogno personale-Pi"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=219",
+                      "name": "P000150356 005000 PIAO 2025 2027 FABBRICHE DI VERGEMOLI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=220",
+                      "name": "P000150356 006000 ALL. A Obblighi di pubblicazione aggiornati 2025"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0300 E ORGANIZZAZIONE (PIAO) 2025-2027",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=464",
+                      "name": "D000150320 013000 CGN 150320"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=465",
+                      "name": "P000150356 002000 Verbale 18 del 06 02 25 e fabbisogno personale-Pi"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=466",
+                      "name": "P000150356 005000 PIAO 2025 2027 FABBRICHE DI VERGEMOLI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=467",
+                      "name": "P000150356 006000 ALL. A Obblighi di pubblicazione aggiornati 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0300 E ORGANIZZAZIONE 2024-2026 \u00B7 Piano triennale per la prevenzione della corruzione e della trasparenza",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=208",
+                      "name": "D000150131 021000 CGN 150131"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=209",
+                      "name": "D000150131 021000 OGN 150131"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=210",
+                      "name": "P000150147 005000 ALLEGATO 1 - PIANO PERFORMANCE 2024 FABBRICHE"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=211",
+                      "name": "P000150147 006000 ALLEGATO 2 - Mappatura dei processi"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=212",
+                      "name": "P000150147 007000 ALLEGATO 3 - Analisi del rischio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=213",
+                      "name": "P000150147 008000 ALLEGATO 4 - Individuazione e programmazione delle misure"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=214",
+                      "name": "P000150147 009000 ALLEGATO 5 - tabella obblighi di pubblicazione"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=215",
+                      "name": "P000150147 023000 PIAO 2024 2026 FABBRICHE DI VERGEMOLI"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0300 E ORGANIZZAZIONE (PIAO) 2024-2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=457",
+                      "name": "D000150131 021000 CGN 150131"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=458",
+                      "name": "P000150147 005000 ALLEGATO 1 - PIANO PERFORMANCE 2024 FABBRICHE"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=459",
+                      "name": "P000150147 006000 ALLEGATO 2 - Mappatura dei processi"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=460",
+                      "name": "P000150147 007000 ALLEGATO 3 - Analisi del rischio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=461",
+                      "name": "P000150147 008000 ALLEGATO 4 - Individuazione e programmazione delle misure"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=462",
+                      "name": "P000150147 009000 ALLEGATO 5 - tabella obblighi di pubblicazione"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfabvergemoli/portale/trasparenza/getfile.aspx?ref=463",
+                      "name": "P000150147 023000 PIAO 2024 2026 FABBRICHE DI VERGEMOLI"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
+      "istat_code": "046037",
+      "name": "Sillano Giuncugnano",
+      "platform": "apkappa-hypersic",
+      "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
+      "discovered_at": "2026-12-20T22:23:39+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=212"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=212"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=224"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui Pagamenti 3\u00B0 trimestre 2026",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=227"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tempestivit\u00E0 pagamenti 3\u00B0 trimestre 2026 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/getfile.aspx?ref=22",
+                      "name": "Tempestivita dei pagamenti 3\u00B0 trimestre 2026"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=211"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "?"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=183"
+          ],
+          "editions": [],
+          "without_period": [
+            "PIANO INTEGRATO DI ATTIVITA\u0027 ED ORGANIZZAZIONE"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=185"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=214"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=229"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TRIENNIO 2027/2029 \u00B7 Atti di programmazione delle opere pubbliche",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/getfile.aspx?ref=35",
+                      "name": "Programma triennale 2027-2029 lavori"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/getfile.aspx?ref=36",
+                      "name": "Programma triennale 2027-2029 beni e servizi"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/getfile.aspx?ref=41",
+                      "name": "DELIBERA GIUNTA 93 DEL 27 NOVEMBRE 2026"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=164"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO OPERATIVO INTERCOMUNALE E VARIANTE AL PIANO STRUTTURALE Gli elaborati sono scaricabili tramite il seguente link: https://drive.google.com/drive/folders/1yszVXwW3ZD1BzPmUSVPYWiD8H9DoLYXg La pianificazione \u00E8 efficace dalla data di pubblicazione del relativo avviso sul Bollettino Ufficiale della Regione Toscana, ai sensi dell\u2019art. 23 bis e dell\u2019art. 23 comma 10 della L.R. 65/2014, e quindi dal 5 AGOSTO 2026 (BURT n. 31 del 5/8/2026) \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/getfile.aspx?ref=11",
+                      "name": "AVVISO APPROVAZIONE POI E VARIANTE PSI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/getfile.aspx?ref=12",
+                      "name": "Approvazione Delibera CC n 14 del 11.05.2026",
+                      "format": "2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/getfile.aspx?ref=13",
+                      "name": "Adozione Delibera CC 4 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/getfile.aspx?ref=14",
+                      "name": "allegato a delibera CC n. 4 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/getfile.aspx?ref=15",
+                      "name": "allegato b delibera CC n. 4 2024"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO PROTEZIONE CIVILE COMUNALE \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/getfile.aspx?ref=16",
+                      "name": "Approvazione Deliberazione Consiglio Comunale n 28 del 27.07.2026",
+                      "format": "2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/getfile.aspx?ref=17",
+                      "name": "C01-Piano Comunale"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/getfile.aspx?ref=18",
+                      "name": "GA01-Relazione generale rev4"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/getfile.aspx?ref=19",
+                      "name": "GA02-Procedure operative rev5"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/getfile.aspx?ref=20",
+                      "name": "Adozione Deliberazione Giunta Comunale n 26 del 13.04.2026",
+                      "format": "2026"
+                    }
+                  ]
+                },
+                {
+                  "title": "VARIANTE DI ADEGUAMENTO DEL PIANO STRUTTURALE COMUNALE AL PIANO REGIONALE CAVE AI SENSI DELL ART 9 DELLA LR 35 2015 E DELL ART 30 DELLA LR 65 2014 \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/getfile.aspx?ref=21",
+                      "name": "avviso ADOZIONE"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=165"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=169",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=231",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmssillano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=191"
+          ],
+          "editions": [],
+          "without_period": [
+            "PIANO INTEGRATO DI ATTIVITA\u0027 ED ORGANIZZAZIONE \u00B7 Fascicolo documentale",
+            "PIANO INTEGRATO DI ATTIVITA\u0027 ED ORGANIZZAZIONE \u00B7 Fascicolo documentale"
+          ],
           "without_period_withheld": 0,
           "withheld_formats": []
         }

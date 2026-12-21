@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Piatto"
+landing_page: https://www.comune.piatto.bi.it/Menu?IDDettaglio=349290
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/MODULO%20PRESENTAZIONE%20OSSERVAZIONI%20E%20PROPOSTE%20PIAO%202024-2026%20COMUNI.doc
+        declared_format: DOC
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/PIAO%202023-2025%20Allegato%20C%20-%20Procedura%20Whistleblowing_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/Copia%20di%20PIAO%202023-2025%20Allegato%20A%20%20-%20Piano%20dei%20Rischi_001.xls
+        declared_format: XLS
+      - url: https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/Copia%20di%20PIAO%202023-2025%20Allegato%20B%20-%20Elenco%20obblighi%20pubblicazione%20-%20mappa%20trasparenza_001.xls
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

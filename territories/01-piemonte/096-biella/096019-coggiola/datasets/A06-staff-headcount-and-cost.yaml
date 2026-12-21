@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Coggiola"
+landing_page: https://www.comune.coggiola.bi.it/Menu?IDDettaglio=207417
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/PIAO%202026_2028_001.zip
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/_GC-2025-00006_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/PIAO%202025_2027__001.PDF
+        declared_format: PDF
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/PIAO%202025_2027_sezione3_001.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/_GC-2024-00026_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/_GC-2024-00026-A11_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/Conto%20Annuale%202024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'organigramma_001docx · Dotazione organica'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

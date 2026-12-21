@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mezzana Mortigliengo"
+landing_page: https://www.comune.mezzanamortigliengo.bi.it/Menu?IDDettaglio=345044
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/GC-2026-00010-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/GC-2026-00010-A2.pdf
+        declared_format: PDF
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/GC-2026-00010-A3.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/MODULOPRESENTAZIONEPROPOSTEPIAO2025-2027COMUNI.pdf
+        declared_format: PDF
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/PIAO_2025_2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/ALLEGATOAPIAO25.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/GC-2024-00005-A1.PDF
+        declared_format: PDF
+      - url: https://www.comune.mezzanamortigliengo.bi.it/portals/2285/SiscomArchivio/8/GC-2024-00005.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

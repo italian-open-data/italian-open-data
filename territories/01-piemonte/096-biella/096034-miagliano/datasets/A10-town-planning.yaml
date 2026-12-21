@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Miagliano"
+landing_page: https://www.comune.miagliano.bi.it/Menu?IDDettaglio=306571
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.miagliano.bi.it/portals/2209/SiscomArchivio/8/Area%20pubblico%20spettacolo.pdf
+        declared_format: PDF
+      - url: https://www.comune.miagliano.bi.it/portals/2209/SiscomArchivio/8/carta%20Miagliano%20Fase%201%20_%20A4%20verticale.pdf
+        declared_format: PDF
+      - url: https://www.comune.miagliano.bi.it/portals/2209/SiscomArchivio/8/carta%20Miagliano%20Fase%202%20_%20A3%20orizzontale%2010000.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

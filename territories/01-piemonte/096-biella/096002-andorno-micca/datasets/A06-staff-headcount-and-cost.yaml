@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Andorno Micca"
+landing_page: https://www.comune.andornomicca.bi.it/Menu?IDDettaglio=267807
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/GC-2026-00014.PDF
+        declared_format: PDF
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/PIAO%202026%20-%202028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/modello_2025_C_436_1_RALN.pdf
+        declared_format: PDF
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/GC-2025-00013_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/1%20-%20OK%20-%20PIAO_001.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/modello_2024_C_436_1_RALN.pdf
+        declared_format: PDF
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/GC-2024-00025_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/ok%20PIAO%20COMPLETO_002.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Deliberazione G.C. nr. 34 del 31/05/2023 · Piano triennale di fabbisogno del personale'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

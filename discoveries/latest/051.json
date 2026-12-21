@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-20T22:23:27+00:00",
+  "sections_version": "0.1",
+  "municipalities": [
+    {
+      "istat_code": "051026",
+      "name": "Montevarchi",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://montevarchi.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-20T23:11:59+00:00",
+      "problem": "transparency root: HTTP 404",
+      "reason": "not_found",
+      "failures": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "051040",
+      "name": "Castelfranco Piandisco\u0027",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://castelfrancopiandisco.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-20T23:12:01+00:00",
+      "problem": "transparency root: HTTP 404",
+      "reason": "not_found",
+      "failures": 1,
+      "datasets": []
+    }
+  ]
+}

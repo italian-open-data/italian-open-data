@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Piedicavallo"
+landing_page: https://www.comune.piedicavallo.bi.it/Menu?IDDettaglio=258891
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.piedicavallo.bi.it/portals/2031/SiscomArchivio/8/INDIC.%20TEMP.%20III%20TRIM.2026.xlsx
+        declared_format: XLSX
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.piedicavallo.bi.it/portals/2031/SiscomArchivio/8/INDIC%20TEMP%20II%20TRIM2026.xlsx
+        declared_format: XLSX
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.piedicavallo.bi.it/portals/2031/SiscomArchivio/8/INDIC%20TEMP%20I%20TRIM2026.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

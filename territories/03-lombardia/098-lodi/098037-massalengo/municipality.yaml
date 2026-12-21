@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-21; website from IndicePA (AgID), population from ISTAT.
+istat_code: "098037"
+name: "Massalengo"
+province:
+  istat_code: "098"
+  name: "Lodi"
+  code: "LO"
+region:
+  istat_code: "03"
+  name: "Lombardia"
+size_class: small
+population: { value: 4456, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.massalengo.lo.it/
+transparency_section: https://www.halleyweb.com/c098037/zf/index.php/provvedimenti/index/list/categoria/114/tipoProvvedimento/0/tipo/2
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

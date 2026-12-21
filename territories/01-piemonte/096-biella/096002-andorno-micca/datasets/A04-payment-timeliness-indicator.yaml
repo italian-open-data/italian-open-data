@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Andorno Micca"
+landing_page: https://www.comune.andornomicca.bi.it/Menu?IDDettaglio=267846
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/INDICATORE%20TEMPESTIVITA%20DEI%20PAGAMENTI%20%203%20TRIMESTRE%202026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/INDICATORE%20TEMPESTIVITA%20DEI%20PAGAMENTI%20%202%20TRIMESTRE%202026.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/INDICATORE%20TEMPESTIVITA%20DEI%20PAGAMENTI%20%201%20TRIMESTRE%202026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

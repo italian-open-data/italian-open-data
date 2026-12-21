@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Masserano"
+landing_page: https://comune.masserano.bi.it/Menu?IDDettaglio=226301
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://comune.masserano.bi.it/portals/1851/SiscomArchivio/8/Indicatore%20di%20tempestivit%20dei%20pagamenti%20anno%202025%20-%20formato%20aperto.xls
+        declared_format: XLS
+      - url: https://comune.masserano.bi.it/portals/1851/SiscomArchivio/8/stock_001.pdf
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://comune.masserano.bi.it/portals/1851/SiscomArchivio/8/3%20trim%202025_001.docx
+        declared_format: DOCX
+  - period: "2025-Q2"
+    distributions:
+      - url: https://comune.masserano.bi.it/portals/1851/SiscomArchivio/8/2%20TRIM%202025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

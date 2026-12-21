@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Andorno Micca"
+landing_page: https://www.comune.andornomicca.bi.it/Menu?IDDettaglio=267759
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/Deliberazione%20G.C.%20n.%2016%20del%2016.02.2011.pdf
+        declared_format: PDF
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/Deliberazione%20G.C.%20n.%2057%20del%2030.11.2017.PDF
+        declared_format: PDF
+      - url: https://www.comune.andornomicca.bi.it/portals/2051/SiscomArchivio/8/GC-2025-00084.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

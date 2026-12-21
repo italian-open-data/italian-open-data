@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Intragna"
+landing_page: https://www.comune.intragna.vb.it/Menu?IDDettaglio=300481
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.intragna.vb.it/portals/2198/SiscomArchivio/8/07_2025_Approvazione_Rendiconto2024_001.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.intragna.vb.it/portals/2198/SiscomArchivio/8/Verifica_Equilibri.pdf
+        declared_format: PDF
+      - url: https://www.comune.intragna.vb.it/portals/2198/SiscomArchivio/8/Quadro_Generale_Riassuntivo.pdf
+        declared_format: PDF
+      - url: https://www.comune.intragna.vb.it/portals/2198/SiscomArchivio/8/Allegato_A_RisultatoAmministrazione.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.intragna.vb.it/portals/2198/SiscomArchivio/8/20240608153438107_Verifica%20Equilibri.pdf
+        declared_format: PDF
+      - url: https://www.comune.intragna.vb.it/portals/2198/SiscomArchivio/8/20240608153437523_Quadro%20Generale%20Riassuntivo.pdf
+        declared_format: PDF
+      - url: https://www.comune.intragna.vb.it/portals/2198/SiscomArchivio/8/20240608153436910_Allegato_a_Risultato_amministrazione.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 18 subsections read. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

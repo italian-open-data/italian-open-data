@@ -3,14 +3,24 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Piatto"
+landing_page: https://www.comune.piatto.bi.it/Menu?IDDettaglio=349304
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/PIAO20252027.pdf
+        declared_format: PDF
+      - url: https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/PIAO2025-2027.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.piatto.bi.it/portals/2293/SiscomArchivio/8/conto%20annuale%202024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. 2 more publications whose title gives no period, e.g. 'ORGANIGRAMMA'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

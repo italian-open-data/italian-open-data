@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pollone"
+landing_page: https://www.comune.pollone.bi.it/Menu?IDDettaglio=211321
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pollone.bi.it/portals/1772/SiscomArchivio/8/Programma%20triennale%20dei%20lavori%202024_2026.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pollone.bi.it/portals/1772/SiscomArchivio/8/Triennale%20OOPP%202023_2025.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.pollone.bi.it/portals/1772/SiscomArchivio/8/Programma_triennale%20LLPP%202022-2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Avviso concessione contributo ai sensi dellart 30 del decreto-legge 30 aprile 2019 n 34'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

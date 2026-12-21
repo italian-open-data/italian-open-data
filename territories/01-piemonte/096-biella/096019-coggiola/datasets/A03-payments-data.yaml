@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Coggiola"
+landing_page: https://www.comune.coggiola.bi.it/Menu?IDDettaglio=207454
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/Pagamenti2026_2_trimestre.csv
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/Pagamenti2026_1_trimestre.csv
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Coggiola_4TRIM_25.CSV
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'CertificazioneTempiPagamentoDcpm22-9-14_003'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

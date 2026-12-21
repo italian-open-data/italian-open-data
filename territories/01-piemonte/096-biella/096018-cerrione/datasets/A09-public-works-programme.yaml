@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cerrione"
+landing_page: https://www.comune.cerrione.bi.it/Menu?IDDettaglio=106351
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cerrione.bi.it/portals/1275/SiscomArchivio/8/LP810193600232023002.pdf
+        declared_format: PDF
+      - url: https://www.comune.cerrione.bi.it/portals/1275/SiscomArchivio/8/LP810193600232023001.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.cerrione.bi.it/portals/1275/SiscomArchivio/8/TRIENNALE%202022-2024%20AGGIORNAMENTO.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.cerrione.bi.it/portals/1275/SiscomArchivio/8/PROGRAMMA%20TRIENNALE%2020212023%20AGGIORNAMENTO%201911.pdf
+        declared_format: PDF
+      - url: https://www.comune.cerrione.bi.it/portals/1275/SiscomArchivio/8/allegato_140920201828.pdf
+        declared_format: PDF
+      - url: https://www.comune.cerrione.bi.it/portals/1275/SiscomArchivio/8/PUBBLICITCONTRIBUTI2021.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'FINANZIAMENTO L. 145/2018 - DECRETO DEL CAPO DEL DIP. PER GLI AFFARI INTERNI E TERR. 10/01/2019'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Spoleto"
+landing_page: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=113
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10566
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10567
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10637
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=8704
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=8705
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=8706
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=8717
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=8718
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=8719
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

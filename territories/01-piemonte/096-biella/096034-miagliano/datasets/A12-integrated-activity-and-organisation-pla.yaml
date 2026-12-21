@@ -3,14 +3,18 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Miagliano"
+landing_page: https://www.comune.miagliano.bi.it/Menu?IDDettaglio=306576
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.miagliano.bi.it/portals/2209/SiscomArchivio/8/GC%20n-45%20del%2014-11-2024-%20Approvazione%20Piano%20Performance%202024-%20Integrazione%20PIAO%202024-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. 1 more publications whose title gives no period, e.g. 'Delibera GC n5 del 31-01-2025 Conferma sottosezioni rischi corruttivi e trasparenza del piano integrato di azione · Piani triennali'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

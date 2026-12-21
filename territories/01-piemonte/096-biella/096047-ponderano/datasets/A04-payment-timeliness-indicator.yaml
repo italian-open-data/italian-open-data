@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ponderano"
+landing_page: https://www.comune.ponderano.bi.it/Menu?IDDettaglio=256545
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.ponderano.bi.it/portals/2018/SiscomArchivio/8/Pagamenti%202026%203%20trimestre%20Comune%20di%20Ponderano.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.ponderano.bi.it/portals/2018/SiscomArchivio/8/Pagamenti%202026%202%20trimestre%20Comune%20di%20Ponderano.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.ponderano.bi.it/portals/2018/SiscomArchivio/8/Pagamenti%202026%201%20trimestre%20Comune%20di%20Ponderano.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

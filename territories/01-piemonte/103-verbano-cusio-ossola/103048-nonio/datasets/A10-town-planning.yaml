@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Nonio"
+landing_page: https://www.comune.nonio.vb.it/Menu?IDDettaglio=349475
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.nonio.vb.it/portals/2294/SiscomArchivio/4/44640-3-Relazione_illustrativavarapr24.pdf
+        declared_format: PDF
+      - url: https://www.comune.nonio.vb.it/portals/2294/SiscomArchivio/4/44640-2-Relaz_Geol_e_Geotecnica_Nonio_VP4apr24.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.nonio.vb.it/portals/2294/SiscomArchivio/4/TavolaP4Vaggiornatavarianteapr2024.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

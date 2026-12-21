@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Portula"
+landing_page: https://www.comune.portula.bi.it/Menu?IDDettaglio=141291
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.portula.bi.it/portals/1488/SiscomArchivio/8/DELIBERAZIONE%20CONSIGLIO%20COMUNALE%20N.13-2011%20-%20PRGC.pdf
+        declared_format: PDF
+      - url: https://www.comune.portula.bi.it/portals/1488/SiscomArchivio/8/ALLEGATO%203.pdf
+        declared_format: PDF
+      - url: https://www.comune.portula.bi.it/portals/1488/SiscomArchivio/8/D%204.2.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

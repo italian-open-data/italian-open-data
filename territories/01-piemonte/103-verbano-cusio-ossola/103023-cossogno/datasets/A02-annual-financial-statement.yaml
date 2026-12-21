@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A02 · Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+# Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
+# Field reference: CONTRIBUTING.md
+expected: A02
+status: published
+holder: "Comune di Cossogno"
+landing_page: https://www.comune.cossogno.vb.it/Menu?IDDettaglio=311727
+license: null
+documented: false
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cossogno.vb.it/portals/2226/SiscomArchivio/8/Quadro%20generale%20riassuntivo%20-%202025.PDF
+        declared_format: PDF
+      - url: https://www.comune.cossogno.vb.it/portals/2226/SiscomArchivio/8/Prospetto%20riassuntivo%20risultato%20amministrazione%20-%20Bilancio%202025.PDF
+        declared_format: PDF
+      - url: https://www.comune.cossogno.vb.it/portals/2226/SiscomArchivio/8/Riepilogo%20generale%20spese%20-%20Conto%20del%20bilancio%202025.PDF
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

@@ -3,14 +3,20 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Camandona"
+landing_page: https://www.comune.camandona.bi.it/Menu?IDDettaglio=275545
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.camandona.bi.it/portals/2123/SiscomArchivio/8/DELIBERA%20APPROVAZIONE%20PIAO%202023-2025_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.camandona.bi.it/portals/2123/SiscomArchivio/8/DELIBERA%20APPROVAZIONE%20PIAO%202023-2025_002.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

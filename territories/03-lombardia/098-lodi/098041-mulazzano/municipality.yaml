@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` on 2026-12-21; website from IndicePA (AgID), population from ISTAT.
+istat_code: "098041"
+name: "Mulazzano"
+province:
+  istat_code: "098"
+  name: "Lodi"
+  code: "LO"
+region:
+  istat_code: "03"
+  name: "Lombardia"
+size_class: small
+population: { value: 5829, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.mulazzano.lo.it/it
+transparency_section: https://servizionline.hspromilaprod.hypersicapp.net/cmsmulazzano/portale/trasparenza/trasparenzaamministrativa.aspx
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

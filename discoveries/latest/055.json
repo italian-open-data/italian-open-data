@@ -1,0 +1,2925 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-20T22:23:27+00:00",
+  "sections_version": "0.1",
+  "municipalities": [
+    {
+      "istat_code": "055023",
+      "name": "Orvieto",
+      "platform": "apkappa-hypersic",
+      "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/trasparenzaamministrativa.aspx",
+      "discovered_at": "2026-12-20T23:23:56+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=113"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DELBERA C.C. 111 DEL 30/12/2025 APPROVAZIONE D.U.P. DOCUMENTO UNICO DI PROGRAMMAZIONE 2026-2028 \u00B7 DOCUMENTI DI PROGRAMMAZIONE ECONOMICO-FINANZIARIA 2026-2028",
+                  "published_on": "2026-01-31",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3915",
+                      "name": "20260305 1000805"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA C.C. N 112 DEL 30/12/2025 BILANCIO DI PREVISIONE 2026-2028 - APPROVAZIONE \u00B7 DOCUMENTI DI PROGRAMMAZIONE ECONOMICO-FINANZIARIA 2026-2028",
+                  "published_on": "2026-01-01",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3679",
+                      "name": "20260202 1000807"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio Preventivo Anno 2026",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DELIBERA NR.81 ( CONSIGLIO COMUNALE) del: 30/12/2024 - BILANCIO DI PREVISIONE 2025-2027 - APPROVAZIONE \u00B7 DOCUMENTI DI PROGRAMMAZIONE ECONOMICO-FINANZIARIA 2025-2027",
+                  "published_on": "2025-01-29",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1210",
+                      "name": "P001000225_001000_BILANCIO_DI_PREVISIONE_2025_2027.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1211",
+                      "name": "P001000225_002000_ALLEGATO_INDIRIZZI_INTERNET_AL_BIALNCIO_DI_PREVISIONE__2025_2027.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1212",
+                      "name": "P001000225_003000_NOTA_INTEGRATIVA_2025_2027.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1213",
+                      "name": "P001000225_011000_Emendamento_Bilancio_Prot._50495.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1214",
+                      "name": "P001000225_012000_Emendamento_Bilancio_Prot._50514.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1215",
+                      "name": "P001000225_013000_Emendamento_Bilancio_Prot._50527.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1216",
+                      "name": "P001000225_016000_BILANCIO_DI_PREVISIONE_2025_2027_EMENDATO.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1217",
+                      "name": "D001000213_022000_CN_1000213.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1218",
+                      "name": "D001000213_022000_CN_1000213.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio Preventivo Anno 2025",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio Preventivo Anno 2024",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=113"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DELIBERA NR.79 ( GIUNTA COMUNALE) del: 30/03/2026 \u00B7 Bilancio Consuntivo 2025",
+                  "published_on": "2026-03-31",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4047",
+                      "name": "P001000967_003000_ALLEGATO_1_-_RESIDUI_ATTIVI_CONSERVATI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4048",
+                      "name": "P001000967_004000_ALLEGATO_2.1_-_RESIDUI_ATTVI_INESIGIBILI_O_INSUSSISTENTI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4049",
+                      "name": "P001000967_005000_ALLEGATO_2.2_-_CREDITI_DI_DUBBIA_E_DIFFICILE_ESAZIONE_CON_PIU_DI_TRE_ANNI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4050",
+                      "name": "P001000967_006000_ALLEGATO_3_-_ACCERTAMENTI_REIMPUTATI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4051",
+                      "name": "P001000967_007000_ALLEGATO_4_-_RESIDUI_PASSIVI_CANCELLATI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4052",
+                      "name": "P001000967_008000_ALLEGATO_5_-_IMPEGNI_REIMPUTATI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4053",
+                      "name": "P001000967_009000_ALLEGATO_6_-_RESIDUI_PASSIVI_CONSERVATI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4054",
+                      "name": "P001000967_011000_ALLEGATO_8_-_COMPOSIZIONE_ACCANTONAMENTO_AL_FCDE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4055",
+                      "name": "P001000967_013000_ALLEGATO_7_VARIAZIONI_BILANCIO_PREVISIONE_2026-2028.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4056",
+                      "name": "D001000789_033000_GN_1000789.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4057",
+                      "name": "D001000789_033000_GN_1000789.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA NR.36 ( CONSIGLIO COMUNALE) del: 23/04/2026 \u00B7 Bilancio Consuntivo 2025",
+                  "published_on": "2026-08-25",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5086",
+                      "name": "P001000992_001000_CONTO_DEL_BILANCIO_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5087",
+                      "name": "P001000992_002000_STATO_PATRIMONIALE_ATTIVO_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5088",
+                      "name": "P001000992_003000_STATO_PATRIMONIALE_PASSIVO_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5089",
+                      "name": "P001000992_004000_CONTO_ECONOMICO_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5090",
+                      "name": "P001000992_005000_COSTI_PER_MISSIONE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5091",
+                      "name": "P001000992_006000_NOTA_INTEGRATIVA_ALLA_CONTABILITa_ECONOMICO-PATRIMONIALE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5092",
+                      "name": "P001000992_007000_CONTO_DEL_TESORIERE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5093",
+                      "name": "P001000992_008000_CONTI_DEGLI_AGENTI_CONTABILI.zip",
+                      "format": "ZIP"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5094",
+                      "name": "P001000992_009000_ELENCO_DEI__CREDITI_STRALCIATI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5095",
+                      "name": "P001000992_010000_ELENCO_RESIDUI_ATTIVI_MANTENUTI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5096",
+                      "name": "P001000992_011000_ELENCO_RESIDUI_PASSIVI_MANTENUTI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5097",
+                      "name": "P001000992_012000_INDICATORE_ANNUALE_TEMPESTIVITA_PAGAMENTI_-_ANNO_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5098",
+                      "name": "P001000992_013000_INDICATORE_TEMPO_MEDIO_DI_RITARDO_ANNO_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5099",
+                      "name": "P001000992_014000_AMMONTARE_COMPLESSIVO_DEI_DEBITI_SCADUTI_E_DA_PAGARE__AL_31-1-2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5100",
+                      "name": "P001000992_016000_ALLEGATO_INDIRIZZI_INTERNET.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5101",
+                      "name": "P001000992_017000_SIOPE_INCASSI_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5102",
+                      "name": "P001000992_018000_SIOPE_PAGAMENTI_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5103",
+                      "name": "P001000992_019000_COPERTURA_SERVIZI_A_DOMANDA_INDIVIDIDUALE_-_RENDICONTO_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5104",
+                      "name": "P001000992_020000_RELAZIONE_DELLA_GIUNTA_AL_RENDICONTO_DELLA_GESTIONE_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5105",
+                      "name": "P001000992_028000_ELENCO_CREDITI_DEBITI_SOC_PARTECIPATE_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5106",
+                      "name": "P001000992_029000_ELENCO_SPESE_DI_RAPPRESENTANZA_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5107",
+                      "name": "P001000992_032000_Relazione_rendiconto_2025_uv_signed_signed_signed.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5108",
+                      "name": "P001000992_033000_Verbale_n._65_del_210426_rendiconto_signed_signed.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5109",
+                      "name": "D001000830_042000_CN_1000830.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5110",
+                      "name": "D001000830_042000_CN_1000830.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio Consuntivo Anno 2025",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DELIBERA NR.41 ( CONSIGLIO COMUNALE) del: 30/04/2025 ESAME ED APPROVAZIONE DEL RENDICONTO DI GESTIONE ESERCIZIO 2024 \u00B7 Bilancio Consuntivo 2025",
+                  "published_on": "2025-05-20",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1870",
+                      "name": "P001000404_001000_434_comune_di_orvieto.txt.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1871",
+                      "name": "P001000404_002000_ALLEGATO_INDIRIZZI_INTERNET.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1872",
+                      "name": "P001000404_003000_AMMONTARE_COMPLESSIVO_DEI_DEBITI_SCADUTI_E_DA_PAGARE_AL_31-12-2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1873",
+                      "name": "P001000404_004000_CONTO_DEL_BILANCIO_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1874",
+                      "name": "P001000404_005000_CONTO_ECONOMICO_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1875",
+                      "name": "P001000404_006000_STATO_PATRIMONIALE_ATTIVO_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1876",
+                      "name": "P001000404_007000_STATO_PATRIMONIALE_PASSIVO_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1877",
+                      "name": "P001000404_008000_RELAZIONE_SULLA_GESTIONE_ECONOMICO_PATRIMONIALE_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1878",
+                      "name": "P001000404_009000_COPERTURA_SERVIZI_A_DOMANDA_INDIVIDUALE_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1879",
+                      "name": "P001000404_011000_ELENCO_DEI_CREDITI_STRALCIATI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1880",
+                      "name": "P001000404_012000_ELENCO_RESIDUI_ATTIVI_MANTENUTI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1881",
+                      "name": "P001000404_013000_ELENCO_RESIDUI_PASSIVI_MANTENUTI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1882",
+                      "name": "P001000404_014000_INDICATORE_ANNUALE_DI_TEMPESTIVITA_DEI_PAGAMENTI.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1883",
+                      "name": "P001000404_015000_INDICATORE_TEMPO_MEDIO_DI_RITARDO_ANNO_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1884",
+                      "name": "P001000404_016000_RELAZIONE_GIUNTA_AL_RENDICONTO_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1885",
+                      "name": "P001000404_017000_SIOPE_INCASSI_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1886",
+                      "name": "P001000404_018000_SIOPE_PAGAMENTI__2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1887",
+                      "name": "P001000404_020000_COSTI_PER_MISSIONE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1888",
+                      "name": "P001000404_027000_CREDITI_DEBITI_SOCIETA_AL_31.12.2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1889",
+                      "name": "P001000404_028000_SPESE_RAPPRESENTANZA_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1890",
+                      "name": "D001000345_033000_OCN_1000345.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1891",
+                      "name": "D001000345_033000_OCN_1000345.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio Consuntivo Anno 2024",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio Consuntivo Anno 2023",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=130"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TIPOLOGIA DEI PAGAMENTI III TRIMESTRE 2026 \u00B7 Dati sui Pagamenti",
+                  "published_on": "2026-10-30",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5484",
+                      "name": "TIPOLOGIA PAGAMENTI III TRIM"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TIPOLOGIA DEI PAGAMENTI II TRIMESTRE 2026 \u00B7 Dati sui Pagamenti",
+                  "published_on": "2026-07-24",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4931",
+                      "name": "TIPOLOGIA PAGAMENTI"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TIPOLOGIA DEI PAGAMENTI I TRIMESTRE 2026 \u00B7 Dati sui Pagamenti",
+                  "published_on": "2026-04-23",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4153",
+                      "name": "TIPOLOGIA PAG. 1 TRIM 2026"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=133"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=110"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 19,
+              "files_not_loaded": 11,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 24,
+              "files_not_loaded": 24,
+              "items": []
+            },
+            {
+              "period": "2003",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 3,
+              "files_not_loaded": 3,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 13,
+          "withheld_formats": [
+            "?",
+            "P7M",
+            "PDF"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE 2025 \u00B7 Conto annuale del personale",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5290",
+                      "name": "CONTO ANNUALE 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE 2024 \u00B7 Conto annuale del personale",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2853",
+                      "name": "CONTO ANNUALE 2024"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE 2023 \u00B7 Conto annuale del personale",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1242",
+                      "name": "CONTO_ANNUALE_2023"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE (PIAO)",
+            "COSTO DEL PERSONALE A TEMPO INTEDETERMINATO IN SERVIZIO AL 31/12/2024 \u00B7 Fascicolo documentale"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=45"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSO DI ASSENZA 2026 \u00B7 ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4106",
+                      "name": "tassi di assenza I trimestre 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5271",
+                      "name": "tassi di assenza II trimestre 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5272",
+                      "name": "tassi di assenza III trimestre 2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA 2025 \u00B7 ANNO 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2634",
+                      "name": "Tassi di assenza I trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2635",
+                      "name": "Tassi di assenza II trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2998",
+                      "name": "tassi di assenza III trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3686",
+                      "name": "tassi di assenza IV trimestre 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA 2024 \u00B7 ANNO 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2017",
+                      "name": "1\u00B0 trimestre"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2018",
+                      "name": "2\u00B0 trimestre"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2019",
+                      "name": "3\u00B0 trimestre"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2020",
+                      "name": "4\u00B0 trimestre"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=116"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BENI IMMOBILI \u00B7 BENI IMMOBILI ANNO 2024",
+                  "published_on": "2024-09-23",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=218",
+                      "name": "BENI IMMOBILI INDISPONIBILI ANNO 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=219",
+                      "name": "BENI IMMOBILI DEMANIALI ANNO 2024"
+                    }
+                  ]
+                },
+                {
+                  "title": "BENI IMMOBILI \u00B7 BENI IMMOBILI ANNO 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=220",
+                      "name": "BENI IMMOBILI DIPSONIBILI ANNO 2024"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BENI IMMOBILI \u00B7 BENI IMMOBILI ANNO 2023",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=212",
+                      "name": "BENI IMMOBILI DISPONIBILI 2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=213",
+                      "name": "BENI IMMOBILI INDISPONIBILI ANNO 2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=214",
+                      "name": "BENI_IMMOBILI_DEMANIALI_ANNO_2023.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=139"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE LAVORI PUBBLICI 2027 - 2029 \u00B7 Fascicolo documentale",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5714",
+                      "name": "Allegato-A-SchedeMinisteriali Adozione firmato"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ADOZIONE DELLO SCHEMA DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2026-2028 E DELL\u2019ELENCO ANNUALE 2026 AI SENSI DELL\u2019ART. 37 D.LGS. 36/2023 E DELL\u2019ALLEGATO I.5 DELLO STESSO.",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3292",
+                      "name": "Deliberazione G.C. n. 318 del 02/12/2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3293",
+                      "name": "Schede Ministeriali PT LL.PP. 2026-2028-Adozione Allegato DGC 318-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3602",
+                      "name": "DCC-104-30 12 2025-Approvazione"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3603",
+                      "name": "Allegato A - Schede Ministeriali - Approvazione (P7M)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3687",
+                      "name": "DGC-29-02_02_2026 Adozione prima modifica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3688",
+                      "name": "Allegato-DGC-29-02_02_26-Schede Ministeriali adozione prima modifica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4124",
+                      "name": "Deliberazione C.C. 23 del 30/03/2026 - Approvazione 1\u00B0 modifica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4125",
+                      "name": "Allegato-DCC-23-SchedeMinisteriali 1\u00B0 modifica (P7M)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4763",
+                      "name": "Adozione 2\u00B0 modifica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4765",
+                      "name": "Allegato A - Schede Ministeriali - Adozione 2\u00B0 modifica (P7M)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5144",
+                      "name": "DGC N. 255 DEL 02/09/2026 - ADOZIONE TERZA MODIFICA TRIENNALE LAVORI PUBBLICI (P7M)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5145",
+                      "name": "ALLEGATO A - schede ministeriali - adozione 3\u00B0 modifica (P7M)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5226",
+                      "name": "DCC-63-10_09_26 Approvazione 2\u00B0 modifica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5227",
+                      "name": "Allegato A - Schede Ministeriali Approvazione 2\u00B0 modifica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5228",
+                      "name": "DCC-64-10_09_26 Approvazione 3\u00B0 modifica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5229",
+                      "name": "Allegato A SchedeMinist Appr 3\u00B0 mod"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ADOZIONE DELLO SCHEMA DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2025-2027 E DELL\u2019ELENCO ANNUALE 2025 AI SENSI DELL\u2019ART. 37 D.LGS. 36/2023 E DELL\u2019ALLEGATO I.5 DELLO STESSO - DELIBERAZIONE G.C. 247 DEL 11/11/2024 \u00B7 TRIENNIO 2025/2027",
+                  "published_on": "2024-11-14",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=600",
+                      "name": "P001000138_001000_Allegato-SchedeMisteriali-PTLLPP-2025-2027-Delib-GC-Adozione.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=601",
+                      "name": "P001000138_002000_Allegato-SchedeMisteriali-PTLLPP-2025-2027-Delib-GC-Adozione-signed.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=602",
+                      "name": "D001000124_015000_GN_1000124.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=603",
+                      "name": "D001000124_015000_GN_1000124.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI PER GLI ANNI 2025-2026 2027 E DELL\u2019ELENCO ANNUALE 2025, AI SENSI DELL\u2019ART. 37 D.LGS. 36/2023 E DELL\u2019ALLEGATO I.5 DELLO STESSO. \u00B7 TRIENNIO 2025/2027",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1642",
+                      "name": "Deliberazione C.C. 73 del 30/12/2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1643",
+                      "name": "Schede Ministeriali PT LL.PP. 2025-2027- Approvazione- Allegato DCC 73-2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2273",
+                      "name": "Deliberazione G.C. 182 del 15/07/2025 - Adozione 1\u00B0 Modifica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2274",
+                      "name": "Allegato DGC 182 Schede Ministeriali"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2639",
+                      "name": "Delibera-GC-214_28_08_2025-Adozione_2\u00B0Modifica (P7M)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2640",
+                      "name": "Allegato_A-SchedeMinisteriali_2\u00B0Modifica_Adozione (P7M)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2968",
+                      "name": "Approvazione 1\u00B0 e 2\u00B0 modifica PT LL.PP. 2025-2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2969",
+                      "name": "Schede Ministeriali PT LL.PP. 2025-2027- Approvazione 1\u00B0 e 2\u00B0 modifica- Allegato DCC 87-2025 (P7M)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=141"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO ATTUATIVO DI INIZIATIVA PRIVATA, AI SENSI DELL\u2019ART. 56 (ADOZIONE E APPROVAZIONE DEL PIANO ATTUATIVO)DELLA L.R. 1/2015 TESTO UNICO GOVERNO DEL TERRITORIO E MATERIE CORRELATE, PER LA REALIZZAZIONE AI SENSI DEL COMMA 3 DELL\u2019ART. 66 CAPACIT\u00C0 EDIFICATORIA E DESTINAZIONE D\u2019USO DELLA L.R. 1/2015 PER LA REALIZZAZIONE AL DI SOTTO DEL LIVELLO DI TERRENO, DI LOCALI DA ADIBIRE AD AUTORIMESSE PRIVATERICHIEDENTE: ATYS GROUP S.R.L., CON SEDE LEGALE IN ORVIETO, PIAZZA DEL FANELLO N. 5, P.I. 01774020562, PROPRIETARIA DELL\u2019IMMOBILE SITO IN ORVIETO IN VIA DEI GUALTIERI N.1.ADOZIONE AI SENSI DEL COMMA 5 DELL\u2019ART. 56 (ADOZIONE E APPROVAZIONE DEL PIANO ATTUATIVO) DELLA L.R. 21 GENNAIO 2015, N. 1 TESTO UNICO GOVERNO DEL TERRITORIO E MATERIE CORRELATE - RENDE NOTO - PUBBLICAZIONE ART 56 COMMA 8 E 10 LR 1/2015 \u00B7 Pianificazione e governo del territorio",
+                  "published_on": "2025-05-06",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1725",
+                      "name": "All.1 Relazione generale.pdf.p7m.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1726",
+                      "name": "All.2 ATYS piano attuativo Rel geologica.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1727",
+                      "name": "All.2b Atys allegato prove geognostiche.pdf (P7M)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1728",
+                      "name": "All.3 Relazione storica.pdf.p7m.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1729",
+                      "name": "All.4 RELAZIONE PAESAGGISTICA.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1730",
+                      "name": "All.5 Relazione agroforestale.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1731",
+                      "name": "All.6 Relazione archeologica p.lla 332 au.pdf (P7M)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1732",
+                      "name": "All.7 NTA.pdf.p7m.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1733",
+                      "name": "All.8 Visure catastali.pdf.p7m.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1734",
+                      "name": "ATYS piano attuativo Rel geologica integrativa si"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1735",
+                      "name": "DD n 1179 del 24 10 2024 VAS All B"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1736",
+                      "name": "DELIBERA GIUNTA N. 66 DEL 04.04.2025 PARCHEGGIO TYSSERAN"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1737",
+                      "name": "Dichiar Conformita PA.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1738",
+                      "name": "Parere art 89 DPR 380 2001 Prot 29482 del 23 07 24 All C"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1739",
+                      "name": "Parere Commiss Qualit arch e Paesaggio comma 14 art 56 LR 1 25 All E"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1740",
+                      "name": "Parere Commiss Qualita archit e Paesagg All D"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1741",
+                      "name": "Parere Soprintendenza Piano Attuat Prot 6661 del 13 02 25 All F"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1742",
+                      "name": "Rapporto Preliminare PA.pdf.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1743",
+                      "name": "Rende noto.pdf (P7M)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1744",
+                      "name": "Tav.1 Inquadramento Territoriale.pdf.p7m.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1745",
+                      "name": "Tav.2 Documentazione fotografica.pdf.p7m.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1746",
+                      "name": "Tav.3 Stato di fatto.pdf.p7m.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1747",
+                      "name": "Tav.4 Individuazione catastale.pdf.p7m.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1748",
+                      "name": "Tav.5 Zoning.pdf.p7m.p7m",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1749",
+                      "name": "Tav.6 Progetto guida.pdf.p7m.p7m",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.F.T.E. dei lavori DI REALIZZAZIONE STRADA COMPLANARE - 2\u00B0 STRALCIO \u2013 2\u00B0 LOTTO in variante parziale al PRG (parte strutturale e parte operativa) ai sensi del comma 3 dell\u2019art. 212 (Attivit\u00E0 edilizia delle pubbliche amministrazioni e opere di interesse pubblico), e del comma 6 dell\u2019art. 32 (Varianti) della Legge regionale 21 gennaio 2015, n. 1 Testo unico Governo del territorio e materie correlate, in Comune di Orvieto. \u00B7 Pianificazione e governo del territorio",
+                  "published_on": "2026-02-24",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3813",
+                      "name": "Avviso di deposito"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3814",
+                      "name": "Verbale Conferenza di Servizi"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3815",
+                      "name": "Determinazione Dirigenziale approvazione verbale conclusivo Conferenza di Servizi"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3816",
+                      "name": "Determinazione Dirigenziale integrazione approvazione verbale conclusivo Conferenza di Servizi"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3817",
+                      "name": "Link per consultazione elaborati variante PRG"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3818",
+                      "name": "Fac simile modulo osservazioni"
+                    }
+                  ]
+                },
+                {
+                  "title": "Indizione CDS Badia PropCo srl DPR 160/2010 \u00B7 Pianificazione e governo del territorio",
+                  "published_on": "2026-07-27",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4940",
+                      "name": "260727-prot31279ComuneOrvieto-CDS-BadiaPropCo"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=142"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Link alla sezione del sito del Comune di Orvieto \u00B7 Stato dell\u0027ambiente",
+                  "documents": []
+                },
+                {
+                  "title": "Link collegati \u00B7 Stato dell\u0027ambiente",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2071",
+                      "name": "Stato dell\u0027Ambiente"
+                    }
+                  ]
+                },
+                {
+                  "title": "link collegati \u00B7 Fattori inquinanti",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2072",
+                      "name": "Link collegati"
+                    }
+                  ]
+                },
+                {
+                  "title": "link collegati \u00B7 Misure incidenti sull\u0027ambiente e relative analisi di impatto",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2073",
+                      "name": "Link collegati"
+                    }
+                  ]
+                },
+                {
+                  "title": "link collegati \u00B7 Misure a protezione dell\u0027ambiente e relative analisi di impatto",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2074",
+                      "name": "Link collegati"
+                    }
+                  ]
+                },
+                {
+                  "title": "link collegati \u00B7 Stato della salute e della sicurezza umana",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2075",
+                      "name": "Link collegati"
+                    }
+                  ]
+                },
+                {
+                  "title": "Link collegati \u00B7 Relazione sullo stato dell\u0027ambiente del Ministero dell\u0027Ambiente e della tutela del territorio",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2076",
+                      "name": "Link collegato"
+                    }
+                  ]
+                },
+                {
+                  "title": "Link collegato \u00B7 Relazioni sull\u0027attuazione della legislazione",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=146",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=55"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026/2028 \u00B7 ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4058",
+                      "name": "PIAO Comune di Orvieto 2026/2028"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4059",
+                      "name": "Allegato funzionale VPT1"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4060",
+                      "name": "Allegato funzionale VPT2"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4061",
+                      "name": "Allegato funzionale VPT3"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4062",
+                      "name": "Allegato funzionale VPT4"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4063",
+                      "name": "Allegato funzionale VPT5"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4064",
+                      "name": "Allegato funzionale VPT6"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4065",
+                      "name": "Allegato funzionale VPT7"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4066",
+                      "name": "Allegato funzionale VPT8"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4067",
+                      "name": "Allegato funzionale VPT9"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4068",
+                      "name": "Allegato funzionale VPT10"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4069",
+                      "name": "Allegato Profili professionali"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4070",
+                      "name": "Allegato Rischi corruttivi e Trasparenza"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4071",
+                      "name": "Allegato obiettivi performance individuale"
+                    }
+                  ]
+                },
+                {
+                  "title": "PRIMA MODIFICA PIAO 2026/2028 \u00B7 ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4779",
+                      "name": "PIAO 2026/2028 - PRIMA MODIFICA"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4780",
+                      "name": "ALLEGATO FUNZIONALE VPT1"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4781",
+                      "name": "ALLEGATO FUNZIONALE VPT2"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4782",
+                      "name": "ALLEGATO FUNZIONALE VPT3"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4783",
+                      "name": "ALLEGATO FUNZIONALE VPT4"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4784",
+                      "name": "ALLEGATO FUNZIONALE VPT5"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4785",
+                      "name": "ALLEGATO FUNZIONALE VPT6"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4786",
+                      "name": "ALLEGATO FUNZIONALE VPT7"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4787",
+                      "name": "ALLEGATO FUNZIONALE VPT8"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4788",
+                      "name": "ALLEGATO FUNZIONALE VPT9"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4789",
+                      "name": "ALLEGATO FUNZIONALE VPT10"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4790",
+                      "name": "ALLEGATO PROFILI PROFESSIONALI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4791",
+                      "name": "ALLEGATO RISCHI CORRUTTIVI E TRASPARENZA"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=4792",
+                      "name": "ALLEGATO OBIETTIVI PERFORMANCE INDIVIDUALE"
+                    }
+                  ]
+                },
+                {
+                  "title": "SECONDA MODIFICA PIAO 2026/2028 \u00B7 ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5170",
+                      "name": "Delibera GC approvazione seconda modifica PIAO"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5171",
+                      "name": "PIAO Comune di Orvieto 2026/2028 - Seconda modifica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5172",
+                      "name": "Allegato Profili professionali"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5173",
+                      "name": "Allegato Rischi corruttivi e Trasparenza"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5174",
+                      "name": "Allegato VPT1"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5175",
+                      "name": "Allegato VPT2"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5176",
+                      "name": "Allegato VPT3"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5177",
+                      "name": "Allegato VPT4"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5178",
+                      "name": "Allegato VPT5"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5179",
+                      "name": "Allegato VPT6"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5180",
+                      "name": "Allegato VPT7"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5181",
+                      "name": "Allegato VPT8"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5182",
+                      "name": "Allegato VPT9"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5183",
+                      "name": "Allegato VPT10"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5184",
+                      "name": "Allegato obiettivi performance individuale"
+                    }
+                  ]
+                },
+                {
+                  "title": "TERZA MODIFICA PIAO 2026/2028 \u00B7 ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5490",
+                      "name": "Deliberazione GC 328 del 02.11.2026",
+                      "format": "2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5491",
+                      "name": "PIAO 2026/2028 - TERZA MODIFICA"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5492",
+                      "name": "ALLEGATO FUNZIONALE VPT1"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5493",
+                      "name": "ALLEGATO FUNZIONALE VPT2"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5494",
+                      "name": "ALLEGATO FUNZIONALE VPT3"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5495",
+                      "name": "ALLEGATO FUNZIONALE VPT4"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5496",
+                      "name": "ALLEGATO FUNZIONALE VPT5"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5497",
+                      "name": "ALLEGATO FUNZIONALE VPT6"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5498",
+                      "name": "ALLEGATO FUNZIONALE VPT7"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5499",
+                      "name": "ALLEGATO FUNZIONALE VPT8"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5500",
+                      "name": "ALLEGATO FUNZIONALE VPT9"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5501",
+                      "name": "ALLEGATO FUNZIONALE VPT10"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5502",
+                      "name": "ALLEGATO PROFILI PROFESSIONALI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5503",
+                      "name": "ALLEGATO RISCHI CORRUTTIVI E TRASPARENZA"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=5504",
+                      "name": "ALLEGATO OBIETTIVI PERFORMANCE INDIVIDUALE"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025/2027 \u00B7 ANNO 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1935",
+                      "name": "AVVISO PUBBLICO P.T.P.C.T. 2025-2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1936",
+                      "name": "Deliberazione n. 62 del 30/03/2025 approvazione PIAO 2025/2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1937",
+                      "name": "PIAO 2025/2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1938",
+                      "name": "Allegato A - Piano dettagliato obiettivi 2025-2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1939",
+                      "name": "Allegato B - Funzionigramma"
+                    }
+                  ]
+                },
+                {
+                  "title": "MODIFICA PIAO 2025/2027 \u00B7 ANNO 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3114",
+                      "name": "Deliberazione n. 281 del 13/11/2025 modifica PIAO 2025/2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3115",
+                      "name": "PIAO 2025/2027 modifica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3116",
+                      "name": "Allegato A - Piano dettagliato obiettivi 2025/2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3117",
+                      "name": "Allegato B - Funzionigramma"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=3118",
+                      "name": "Allegato C - Profili professionali"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024/2026 \u00B7 ANNO 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2845",
+                      "name": "deliberazione di G.C. n. 244 del 08.11.2024 - terza modifica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2849",
+                      "name": "TERZA VARIAZIONE AL PIAO 2024-2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2850",
+                      "name": "Allegato a - piano performance"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2851",
+                      "name": "Allegato b - funzionigramma"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=2852",
+                      "name": "allegato C capacita DL 34-2019"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1940",
+                      "name": "Deliberazione n. 316 del 30.12.2024 approvazione PIAO 2024/2026 - ultima modifica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1941",
+                      "name": "PIAO 2024/2026 ultima modifica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1942",
+                      "name": "Allegato A - Piano dettagliato obiettivi 2024 - 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1943",
+                      "name": "Allegato B - Funzionigramma"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsorvieto/portale/trasparenza/getfile.aspx?ref=1944",
+                      "name": "Allegato C - capacit\u00E0 assunzionale"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "PIAO \u00B7 Fascicolo documentale"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
+      "istat_code": "055032",
+      "name": "Terni",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-20T23:24:13+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2480\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2481",
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2480\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2481"
+          ],
+          "editions": [
+            {
+              "period": "2013-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DATI SUI PAGAMENTI PAGAMENTI PER TIPOLOGIA DI SPESE EX ART. 4BIS D.LGS. 33 2013 QUARTO TRIMESTRE 2025",
+                  "published_on": "2026-01-31",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4119008\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2026000014506966 pagamenti per tipologia di spesa quarto trim 25 1769821301.ods]",
+                      "format": "ODS"
+                    }
+                  ]
+                },
+                {
+                  "title": "DATI SUI PAGAMENTI - PAGAMENTI PER TIPOLOGIA DI SPESE EX ART. 4-BIS - D.LGS. 33 2013 - QUARTO TRIMESTRE 2025",
+                  "published_on": "2026-01-31",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4107335\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PAGAMENTI PER TIPOLOGIA DI SPESA QUARTO TRIM 25",
+                      "format": "ODS"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4107336\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PAGAMENTI PER TIPOLOGIA DI SPESA QUARTO TRIM 25",
+                      "format": "ODS"
+                    }
+                  ]
+                },
+                {
+                  "title": "DATI SUI PAGAMENTI - PAGAMENTI PER TIPOLOGIA DI SPESE EX ART. 4-BIS - D.LGS. 33 2013 - QUARTO TRIMESTRE 2024",
+                  "published_on": "2025-01-31",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3910644\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2025000013387773 dati pagamenti quarto trimestre 2024 1738321699.ods]",
+                      "format": "ODS"
+                    }
+                  ]
+                },
+                {
+                  "title": "DATI SUI PAGAMENTI - PAGAMENTI PER TIPOLOGIA DI SPESE EX ART. 4-BIS - D.LGS. 33 2013 - QUARTO TRIMESTRE -2023",
+                  "published_on": "2024-01-31",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3909863\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2024000012485814 dati pagamenti quarto trimestre 2023 1706695051.ods]",
+                      "format": "ODS"
+                    }
+                  ]
+                },
+                {
+                  "title": "DATI SUI PAGAMENTI - PAGAMENTI PER TIPOLOGIA DI SPESE EX ART. 4-BIS - D.LGS. 33 2013 - QUARTO TRIMESTRE -2022",
+                  "published_on": "2023-01-30",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3908141\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2023000010850760 dati pagamenti iv trimestre 2022 1675089447.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2013-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 2,
+              "items": [
+                {
+                  "title": "DATI SUI PAGAMENTI PAGAMENTI PER TIPOLOGIA DI SPESE EX ART. 4BIS D.LGS. 33 2013 TERZO TRIMESTRE 2025",
+                  "published_on": "2025-10-31",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4118496\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2025000014505965 pagamenti per tipologia di spesa terzo trim 25 1769821104.ods]",
+                      "format": "ODS"
+                    }
+                  ]
+                },
+                {
+                  "title": "DATI SUI PAGAMENTI - PAGAMENTI PER TIPOLOGIA DI SPESE EX ART. 4-BIS - D.LGS. 33 2013 - TERZO TRIMESTRE 2024",
+                  "published_on": "2024-10-31",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3910358\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2024000013102477 dati pagamenti terzo trimestre 2024 1730386657.ods]",
+                      "format": "ODS"
+                    }
+                  ]
+                },
+                {
+                  "title": "DATI SUI PAGAMENTI - PAGAMENTI PER TIPOLOGIA DI SPESE EX ART. 4-BIS - D.LGS. 33 2013 - TERZO TRIMESTRE -2023",
+                  "published_on": "2023-10-31",
+                  "documents": []
+                },
+                {
+                  "title": "DATI SUI PAGAMENTI - PAGAMENTI PER TIPOLOGIA DI SPESE EX ART. 4-BIS - D.LGS. 33 2013 - TERZO TRIMESTRE-2022",
+                  "published_on": "2022-10-31",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2013-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 4,
+              "items": [
+                {
+                  "title": "DATI SUI PAGAMENTI PAGAMENTI PER TIPOLOGIA DI SPESE EX ART. 4BIS D.LGS. 33 2013 SECONDO TRIMESTRE 2026",
+                  "published_on": "2026-07-31",
+                  "documents": []
+                },
+                {
+                  "title": "DATI SUI PAGAMENTI - PAGAMENTI PER TIPOLOGIA DI SPESE EX ART. 4-BIS - D.LGS. 33 2013 - SECONDO TRIMESTRE 2025",
+                  "published_on": "2025-07-29",
+                  "documents": []
+                },
+                {
+                  "title": "DATI SUI PAGAMENTI - PAGAMENTI PER TIPOLOGIA DI SPESE EX ART. 4-BIS - D.LGS. 33 2013 - SECONDO TRIMESTRE 2024",
+                  "published_on": "2024-07-31",
+                  "documents": []
+                },
+                {
+                  "title": "DATI SUI PAGAMENTI - PAGAMENTI PER TIPOLOGIA DI SPESE EX ART. 4-BIS - D.LGS. 33 2013 - SECONDO TRIMESTRE -2023",
+                  "published_on": "2023-07-31",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "BANCA DATI \u0022SOLDI PUBBLICI\u0022"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of 2 read (newest publications)"
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2483\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=16908",
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2483\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=16908"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP PRIMO TRIMESTRE 2026",
+                  "published_on": "2026-04-30",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4275044\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ITP 2026 primo trim",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP QUARTO TRIMESTRE 2025",
+                  "published_on": "2026-01-31",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4119009\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2026000014508968 itp 2025 quarto trim 25 1769880709.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP TERZO TRIMESTRE 2025",
+                  "published_on": "2025-10-31",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4118497\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2025000014507967 itp 2025 terzo trim 1769878340.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2460\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2462",
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2460\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2462"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 20,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of 168 read (newest publications)"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2418\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=16611",
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2418\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=16612",
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2418\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=16611",
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2418\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=16612"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE 2025 DEL PERSONALE E RELATIVE SPESE",
+                  "published_on": "2026-09-02",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4575867\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "modello intero conto annuale 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "T13 COSTO DEL PERSONALE A TEMPO INDETERMINATO 2025",
+                  "published_on": "2026-09-02",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4575986\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "2025 C 7400 1 RALN T13",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "T12 COSTO DEL PERSONALE A TEMPO INDETERMINATO 2025",
+                  "published_on": "2026-09-02",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4575985\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "2025 C 7400 1 RALN T12",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE 2024 DEL PERSONALE E RELATIVE SPESE",
+                  "published_on": "2025-08-01",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3911106\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2025000014050488 modello 2024 c 7400 1 raln 1754033529.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "T13 COSTO DEL PERSONALE A TEMPO INDETERMINATO 2024",
+                  "published_on": "2025-08-01",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3911108\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2025000014052490 2024 c 7400 1 raln t13 1754033672.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "T12 COSTO DEL PERSONALE A TEMPO INDETERMINATO 2024",
+                  "published_on": "2025-08-01",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3911107\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2025000014051489 2024 c 7400 1 raln t12 1754033644.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 1,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE 2023 DEL PERSONALE E RELATIVE SPESE",
+                  "published_on": "2024-11-15",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3910445\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2024000013190565 modello 2023 c 7400 1 raln 6 1731660825.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "T13 COSTO DEL PERSONALE A TEMPO INDETERMINATO 2023",
+                  "published_on": "2024-11-15",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3910447\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2024000013192567 2023 c 7400 1 raln t13 1731660970.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "T12 COSTO DEL PERSONALE A TEMPO INDETERMINATO 2023",
+                  "published_on": "2024-11-15",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2414\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2420",
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2414\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2420"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 12,
+              "files_not_loaded": 4,
+              "items": [
+                {
+                  "title": "MESE DI OTTOBRE 2026",
+                  "published_on": "2026-11-26",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4951630\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Mese di Ottobre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "MESE DI SETTEMBRE 2026",
+                  "published_on": "2026-10-22",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4856738\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "MESE DI SETTEMBRE 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "MESE DI AGOSTO 2026",
+                  "published_on": "2026-09-30",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4805350\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Mese di Agosto 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "MESE DI LUGLIO 2026",
+                  "published_on": "2026-08-25",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4559621\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Mese di luglio 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "MESE DI GIUGNO 2026",
+                  "published_on": "2026-07-29",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4504651\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Mese di Giugno 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "MESE DI MAGGIO 2026",
+                  "published_on": "2026-07-01",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4443013\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Mese di Maggio 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "MESE DI APRILE 2026",
+                  "published_on": "2026-07-01",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4443011\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Mese di Aprile 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "MARZO 2026",
+                  "published_on": "2026-05-15",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4308698\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Mese di Marzo 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FEBBRAIO 2026",
+                  "published_on": "2026-05-15",
+                  "documents": []
+                },
+                {
+                  "title": "GENNAIO 2026",
+                  "published_on": "2026-05-15",
+                  "documents": []
+                },
+                {
+                  "title": "GENNAIO 2026",
+                  "published_on": "2026-05-15",
+                  "documents": []
+                },
+                {
+                  "title": "MESE DI GENNAIO 2026",
+                  "published_on": "2026-05-15",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 7,
+              "files_not_loaded": 7,
+              "items": [
+                {
+                  "title": "DICEMBRE 2025",
+                  "published_on": "2026-01-15",
+                  "documents": []
+                },
+                {
+                  "title": "NOVEMBRE 2025",
+                  "published_on": "2025-12-16",
+                  "documents": []
+                },
+                {
+                  "title": "OTTOBRE 2025",
+                  "published_on": "2025-12-04",
+                  "documents": []
+                },
+                {
+                  "title": "SETTEMBRE 2025",
+                  "published_on": "2025-10-28",
+                  "documents": []
+                },
+                {
+                  "title": "AGOSTO 2025",
+                  "published_on": "2025-09-24",
+                  "documents": []
+                },
+                {
+                  "title": "GIUGNO 2025",
+                  "published_on": "2025-07-22",
+                  "documents": []
+                },
+                {
+                  "title": "MAGGIO 2025",
+                  "published_on": "2025-06-19",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 1,
+              "items": [
+                {
+                  "title": "LUGLIO 2024",
+                  "published_on": "2025-08-28",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of 4 read (newest publications)"
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2466\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2467",
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2466\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2467"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PATRIMONIO 2025",
+                  "published_on": "2025-11-13",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4118566\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2025000014301740 immobili patrimonio 2025 1763047806.csv]"
+                    }
+                  ]
+                },
+                {
+                  "title": "IMPIANTI SPORTIVI CAMPO SCUOLA CASARANDE GRUPPO DI LAVORO AMPLIAMENTO PISTA",
+                  "published_on": "2026-05-19",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4317318\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "det 02392 27 08 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PATRIMONIO 2024",
+                  "published_on": "2024-05-31",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3910038\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2024000012763111 inventario patrimonio2024 1717135165.csv]"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PATRIMONIO 2023",
+                  "published_on": "2023-07-10",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3908903\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2023000011575867 inventario patrimonio luglio 2023 1688981349.csv]"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "CONSERVATORIO CAMPUS BRICCIALDI PRESSO P.LE BOSCO"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2485\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2487",
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2485\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2487"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ADOZIONE PROGRAMMA TRIENNALE LAVORI PUBBLICI 2027 \u2013 2029 ED ELENCO ANNUALE 2027 \u2013 ADOZIONE PROGRAMMA TRIENNALE 2027 \u2013 2029 DELLE ESIGENZE PUBBLICHE IDONEE AD ESSERE SODDISFATTE ATTRAVERSO FORME DI PARTENARIATO PUBBLICO \u2013 PRIVATO.",
+                  "published_on": "2026-06-26",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4432305\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Programma Triennale PPP 2027 2029",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4432306\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "LP001756605542027001 schede ministeriali Piano Triennale LLPP27 29",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4590133\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DGC 186 del 18 06 26 adozione piano 27 28 29",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4590167\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DCC 176 del 27 07 26 Approvazione Piano triennale 27 28 29",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE LAVORI PUBBLICI 2026 2028 ED ELENCO ANNUALE 2025 AGGIORNAMENTO APPROVATO CON D.C.C. N.240 DEL 15 12 2025",
+                  "published_on": "2025-12-17",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4118674\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2025000014368810 lp001756605542026002 programma triennale ll pp 2026 2028 schede min approvazione 1765977403.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PROGRAMMA TRIENNALE LAVORI PUBBLICI 2026 2028 ED ELENCO ANNUALE 2025 AGGIORNAMENTO ADOTTATO CON D.G.C. N.381 DEL 25 11 2025",
+                  "published_on": "2025-11-27",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4118608\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2025000014332774 lp001756605542026002 programmatriennalellpp2026 2028schedemin 1764252698.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PROGRAMMA TRIENNALE LAVORI PUBBLICI 2026 2028 ED ELENCO ANNUALE 2026 APPROVATI CON DELIBERA DI CONSIGLIO COMUNALE N.174 DEL 04.08.2025",
+                  "published_on": "2025-08-20",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4118375\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2025000014261700 programma triennale oopp 2026 2028 elenco annuale 2026 approvazione lp001756605542026001 1762505265.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PROGRAMMA TRIENNALE LAVORI PUBBLICI 2026 - 2028 ED ELENCO ANNUALE 2026 - ADOTTATI CON DELIBERA DI GIUNTA COMUNALE N.194 DEL 27.06.2025",
+                  "published_on": "2025-07-02",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3911064\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2025000013963401 programma triennale lavori pubblici 2026 2028 elenco annuale 2026 schede ministeriali lp001756605542026001 1751465661.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 9,
+              "files_not_loaded": 8,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE LAVORI PUBBLICI 2025 2027 ED ELENCO ANNUALE 2025 AGGIORNAMENTO APPROVATO CON D.C.C. N.234 DEL 10 12 2025",
+                  "published_on": "2025-12-17",
+                  "documents": []
+                },
+                {
+                  "title": "DELIBERA DI CONSIGLIO COMUNALE N. 174 DEL 04 08 2025",
+                  "published_on": "2025-11-07",
+                  "documents": []
+                },
+                {
+                  "title": "PROGRAMMA TRIENNALE LAVORI PUBBLICI 2025 - 2027 - AGGIORNAMENTO",
+                  "published_on": "2025-09-02",
+                  "documents": []
+                },
+                {
+                  "title": "PROGRAMMA TRIENNALE LAVORI PUBBLICI 2025 2027 ED ELENCO ANNUALE 2025 AGGIORNAMENTO APPROVATO CON D.C.C. N.166 DEL 28 07 2025",
+                  "published_on": "2025-08-28",
+                  "documents": []
+                },
+                {
+                  "title": "DELIBERA DI GIUNTA COMUNALE N. 194 DEL 27 06 2025",
+                  "published_on": "2025-07-02",
+                  "documents": []
+                },
+                {
+                  "title": "PROGRAMMA TRIENNALE LAVORI PUBBLICI 2025 - 2027 ED ELENCO ANNUALE 2025 - APPROVATI CON DELIBERA DI CONSIGLIO COMUNALE N.252 DEL 18 12 2024",
+                  "published_on": "2025-01-14",
+                  "documents": []
+                },
+                {
+                  "title": "PROGRAMMA TRIENNALE LAVORI PUBBLICI 2025 - 2027 ED ELENCO ANNUALE 2025 - ADOTTATI CON DELIBERA DI GIUNTA COMUNALE N.438 DEL 21.11.2024",
+                  "published_on": "2024-11-25",
+                  "documents": []
+                },
+                {
+                  "title": "PROGRAMMA TRIENNALE LAVORI PUBBLICI 2025 - 2027 ED ELENCO ANNUALE 2025 - ADOTTATI CON DELIBERA DI GIUNTA COMUNALE N.244 DEL 18.07.2024",
+                  "published_on": "2024-07-25",
+                  "documents": []
+                },
+                {
+                  "title": "DELIBERA DI GIUNTA COMUNALE N. 381 DEL 25.11.2025",
+                  "published_on": "2025-11-27",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4118609\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2025000014333775 dlg 00381 25 11 2025 1764252866.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "DELIBERA DI CONSIGLIO COMUNALE N. 161 DEL 7.7.2025",
+            "DELIBERA DI GIUNTA COMUNALE N. 172 DEL 5.6.2025"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of 2 read (newest publications)"
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2489\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=29103",
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2489\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=29103"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 18,
+              "files_not_loaded": 10,
+              "items": [
+                {
+                  "title": "AREE PERCORSE DAL FUOCO 2025 APPROVAZIONE",
+                  "published_on": "2026-11-24",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4944305\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Elenco elaborati",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4944306\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "All 1 Scheda informativa n1",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4944307\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "All 2 Carta dei Vincoli",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4944308\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlc 00233 09 11 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "AREE PERCORSE DAL FUOCO 2024 CONFERMA",
+                  "published_on": "2026-10-30",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4878138\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlc 00213 05 10 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RICHIESTA DI VARIANTE PROT0134722_2026",
+                  "published_on": "2026-09-29",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4802766\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ric prot0134722 08 08 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RICHIESTA DI VARIANTE PROT0122791_2026",
+                  "published_on": "2026-08-18",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4548784\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ric prot0122791 13 08 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "AREE PERCORSE DAL FUOCO 2025 ADOZIONE",
+                  "published_on": "2026-08-17",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4546368\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlc 00196 03 08 2026 ori",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4546369\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Elenco elaborati",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4546370\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "All 1 Scheda informativa n1",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4546371\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "All 2 Carta dei Vincoli",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "AVVISO DI DEPOSITO AREE PERCORSE DAL FUOCO2025",
+                  "published_on": "2026-08-17",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4546304\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Aree percorse dal fuoco 2025 ALBO dal 12/08/2026 al 11/09/2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RICHIESTA DI VARIANTE PROT0083102_2026",
+                  "published_on": "2026-07-28",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4501182\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ric prot0083102 28 05 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RICHIESTA DI VARIANTE PROT0080016_2026",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4489996\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ric prot0080016 22 05 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "VERIFICHE VAS - AVVIO PROCEDURA DI VERIFICA DI ASSOGGETTABILIT\u00C0 A VAS DELLA VARIANTE URBANISTICA AL PRG PARTE OPERATIVA, DENOMINATA \u201CAGGIORNAMENTO PREVISIONI DEL VIGENTE PIANO REGOLATORE GENERALE PARTE OPERATIVA DI AMBITO LOCALE A SERVIZIO DI ATTIVITA\u2019 PRODUTTIVE IN LOC. COSPEA\u201D (03-PA-133). APPROVAZIONE DELLA DOCUMENTAZIONE PER L\u2019ATTIVAZIONE DELLA PROCEDURA DI VERIFICA DI ASSOGGETTABILIT\u00C0 A VAS (ART.12 DEL D.LGS. 152/2006) E INDIVIDUAZIONE DELL\u2019AUTORIT\u00C0 COMPETENTE.",
+                  "published_on": "2026-07-10",
+                  "documents": []
+                },
+                {
+                  "title": "VERIFICHE VAS - AVVIO PROCEDURA DI VERIFICA DI ASSOGGETTABILIT\u00C0 A VAS DELLA VARIANTE URBANISTICA AL PRG PARTE OPERATIVA, DENOMINATA \u201CAGGIORNAMENTO PREVISIONI DEL VIGENTE PIANO REGOLATORE GENERALE PARTE OPERATIVA DI AMBITO LOCALE A SERVIZIO DI ATTIVITA\u2019 PRODUTTIVE IN LOC. COSPEA\u201D (03-PA-133). APPROVAZIONE DELLA DOCUMENTAZIONE PER L\u2019ATTIVAZIONE DELLA PROCEDURA DI VERIFICA DI ASSOGGETTABILIT\u00C0 A VAS (ART.12 DEL D.LGS. 152/2006) E INDIVIDUAZIONE DELL\u2019AUTORIT\u00C0 COMPETENTE ANNULLATA",
+                  "published_on": "2026-07-10",
+                  "documents": []
+                },
+                {
+                  "title": "RICHIESTA DI VARIANTE PROT0091679_2026",
+                  "published_on": "2026-07-10",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO REGOLATORE",
+                  "published_on": "2026-07-06",
+                  "documents": []
+                },
+                {
+                  "title": "RICHIESTA DI VARIANTE",
+                  "published_on": "2026-06-30",
+                  "documents": []
+                },
+                {
+                  "title": "RICHIESTA DI VARIANTE",
+                  "published_on": "2026-06-30",
+                  "documents": []
+                },
+                {
+                  "title": "AVVISO DI DEPOSITO",
+                  "published_on": "2026-05-20",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO ATTUATIVO AREA NUCLEO BC 6 BORGO RIVO ZONA B DI RISTRUTTURAZIONE URBANISTICA 368-BONUS APPROVAZIONE",
+                  "published_on": "2026-05-19",
+                  "documents": []
+                },
+                {
+                  "title": "03-OP-134 VARIANTE PARZIALE ALLE NTA DEL PRG PARTE OPERATIVA TULIPANO",
+                  "published_on": "2026-05-14",
+                  "documents": []
+                },
+                {
+                  "title": "AREE PERCORSE DAL FUOCO 2024",
+                  "published_on": "2026-05-07",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2490\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=16910",
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2490\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=16910"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ALLEGATO DELIBERA DI GIUNTA COMUNALE N. 82 2023",
+                  "published_on": "2023-03-23",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3908374\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2023000011069998 protocollo 0048529 allegato 1679584090.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA DI GIUNTA COMUNALE 82 APPROVAZIONE BILANCIO ARBOREO",
+                  "published_on": "2023-03-23",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3908373\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2023000011066995 protocollo 0048529 23 mar dg c bilancio arboreo 1679583975.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2494\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=16601",
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2494\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=16601",
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2429\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2431",
+            "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2429\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2431"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE PIAO 2026 /2028 SOTTOSEZIONE \u201C RISCHI CORRUTTIVI E TRASPARENZA\u201D MONITORAGGIO 2026",
+                  "published_on": "2026-08-27",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4563337\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "MONITORAGGIO MISURE GENERALI 1 SEM. 2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4563338\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Monitoraggio misure specifiche 1 SEM. 2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4563339\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "AT ELENCO OBBLIGHI E REFERENTI I SEM. 2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4563712\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Relazione monitoraggio anticorruzione I sem. 2026 Prot.N.0129083 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026 - 2028.",
+                  "published_on": "2026-02-17",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4014705\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PIAO 2026 2028",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4014360\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4014361\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg 00031 29 01 2026 ori",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026 - 2028.",
+                  "published_on": "2026-02-17",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4014704\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PIAO 2026 2028",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4014358\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegato A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4014359\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg 00031 29 01 2026 ori",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025 2027 APPROVATO CON DGC N. 31 30.01.2025",
+                  "published_on": "2025-02-07",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3910701\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2025000013444842 2025 31 30.01.2025 1738931973 1738934448.pdf]",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4381408\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DELIBERA DI GIUNTA N. 31 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024 - 2026",
+                  "published_on": "2024-01-31",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3909861\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2024000012483811 piao 30 01 2024 ore 12.53 1706777485.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA ED ORGANIZZAZIONE - PIAO 2024 - 2026",
+                  "published_on": "2024-07-23",
+                  "documents": [
+                    {
+                      "url": "https://terni.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3910168\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DESCRIZONE MANCANTE [file=2024000012898248 p.i.a.o 2024 2026 approvato 1721724225.pdf]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di Oggebbio"
+landing_page: https://www.comune.oggebbio.vb.it/Menu?IDDettaglio=308874
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.oggebbio.vb.it/portals/2217/SiscomArchivio/8/Oggebbio%20-%20Indice%20N%20di%20A%20vigente%20al%2015-02-2016.pdf
+        declared_format: PDF
+      - url: https://www.comune.oggebbio.vb.it/portals/2217/SiscomArchivio/8/Oggebbio%20-%20PRG%20al%20gennaio%202016%20-%20Tav%2010a%20-%202000.pdf
+        declared_format: PDF
+      - url: https://www.comune.oggebbio.vb.it/portals/2217/SiscomArchivio/8/Oggebbio%20-%20PRG%20al%20gennaio%202016%20-%20Tav%2010b%20-%202000.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Adapter note: only the 12 most recent of 18 subsections read. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

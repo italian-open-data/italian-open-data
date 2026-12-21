@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-21; website from IndicePA (AgID), population from ISTAT.
+istat_code: "108045"
+name: "Varedo"
+province:
+  istat_code: "108"
+  name: "Monza e della Brianza"
+  code: "MB"
+region:
+  istat_code: "03"
+  name: "Lombardia"
+size_class: medium
+population: { value: 14039, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.varedo.mb.it/servizi/notizie/notizie_homepage.aspx
+transparency_section: https://www.comune.varedo.mb.it/servizi/Menu/dinamica.aspx?idSezione=22403&idArea=22403&idCat=22403&ID=22403&TipoElemento=sezione
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

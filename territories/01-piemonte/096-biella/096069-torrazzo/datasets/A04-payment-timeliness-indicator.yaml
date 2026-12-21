@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torrazzo"
+landing_page: https://www.comune.torrazzo.bi.it/Menu?IDDettaglio=311196
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.torrazzo.bi.it/portals/2223/SiscomArchivio/8/SKM_C257i26100213240.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.torrazzo.bi.it/portals/2223/SiscomArchivio/8/SKM_C257i26070805300.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.torrazzo.bi.it/portals/2223/SiscomArchivio/8/SKM_C257i26040314310.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'SKM_C257i26012106150'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

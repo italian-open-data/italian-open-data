@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Tollegno"
+landing_page: https://www.comune.tollegno.bi.it/Menu.aspx?IDDettaglio=121439
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.tollegno.bi.it/portals/1376/SiscomArchivio/8/Pagamenti2023-ComunediTollegno.CSV
+        declared_format: CSV
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.tollegno.bi.it/portals/1376/SiscomArchivio/8/Pagamenti2022-ComunediTollegno.CSV
+        declared_format: CSV
+  - period: "2021-Q4"
+    distributions:
+      - url: https://www.comune.tollegno.bi.it/portals/1376/SiscomArchivio/8/Pagamenti2021-ComunediTollegno.CSV
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ponderano"
+landing_page: https://www.comune.ponderano.bi.it/Menu?IDDettaglio=256492
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.ponderano.bi.it/portals/2018/SiscomArchivio/8/GC_N_%2038_del_19-03-2026_003.zip
+        declared_format: ZIP
+      - url: https://www.comune.ponderano.bi.it/portals/2018/SiscomArchivio/8/GC_N_%2038_del_19-03-2026_002.zip
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ponderano.bi.it/portals/2018/SiscomArchivio/8/GC_N_%2035_del_27-03-2025_003.zip
+        declared_format: ZIP
+      - url: https://www.comune.ponderano.bi.it/portals/2018/SiscomArchivio/8/GC_N_%2035_del_27-03-2025_002.zip
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ponderano.bi.it/portals/2018/SiscomArchivio/8/DGC%201352024%20variazione%20PIAO_003.pdf
+        declared_format: PDF
+      - url: https://www.comune.ponderano.bi.it/portals/2018/SiscomArchivio/8/Delibera%20e%20PIAO%202024-2026%201_002.zip
+        declared_format: ZIP
+      - url: https://www.comune.ponderano.bi.it/portals/2018/SiscomArchivio/8/DGC%201352024%20variazione%20PIAO_002.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

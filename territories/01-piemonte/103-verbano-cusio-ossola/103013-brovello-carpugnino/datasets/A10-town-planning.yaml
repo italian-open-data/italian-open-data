@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A10 · Town planning (Pianificazione e governo del territorio)
+# Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
+# Field reference: CONTRIBUTING.md
+expected: A10
+status: published
+holder: "Comune di BROVELLO CARPUGNINO"
+landing_page: https://www.comune.brovellocarpugnino.vb.it/Menu?IDDettaglio=234326
+license: null
+documented: false
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.brovellocarpugnino.vb.it/portals/1902/SiscomArchivio/8/NORME%20TECNICHE%20DI%20ATTUAZIONE%20-%20VARIANTE%20N%205_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.brovellocarpugnino.vb.it/portals/1902/SiscomArchivio/8/TAVOLA%20VP1%20-%20VARIANTE%20N%205%20ZONIZZAZIONE%201a%2025000_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.brovellocarpugnino.vb.it/portals/1902/SiscomArchivio/8/TAVOLA%20VP2%20-%20VARIANTE%20N%205%20ZONIZZAZIONE%201a5000_001.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

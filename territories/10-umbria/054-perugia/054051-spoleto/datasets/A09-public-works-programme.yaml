@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Spoleto"
+landing_page: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=139
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10878
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10879
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10880
+        declared_format: null
+  - period: "2026"
+    distributions:
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10527
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10528
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10158
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10159
+        declared_format: null
+      - url: https://online.comune.spoleto.pg.it/cmsspoleto/portale/trasparenza/getfile.aspx?ref=10160
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

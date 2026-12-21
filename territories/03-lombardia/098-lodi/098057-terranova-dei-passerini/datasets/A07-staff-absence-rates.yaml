@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../../../schema/dataset.schema.json
+# A07 · Staff absence rates (Tassi di assenza del personale)
+# Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
+# Field reference: CONTRIBUTING.md
+expected: A07
+status: published
+holder: "Comune di Terranova Dei Passerini"
+landing_page: https://www.comune.terranovadeipasserini.lo.it/Menu?IDDettaglio=216957
+license: null
+documented: false
+editions:
+  - period: "2020-Q2"
+    distributions:
+      - url: https://www.comune.terranovadeipasserini.lo.it/portals/1802/SiscomArchivio/8/TASSI%20DI%20ASSENZA%20DEL%20PERSONALE%20DIPENDENTE%20-%202%20TRIMESTRE%202020.pdf
+        declared_format: PDF
+  - period: "2020-Q1"
+    distributions:
+      - url: https://www.comune.terranovadeipasserini.lo.it/portals/1802/SiscomArchivio/8/TASSI%20DI%20ASSENZA%20DEL%20PERSONALE%20DIPENDENTE%20-%201%20TRIMESTRE%202020.pdf
+        declared_format: PDF
+  - period: "2019-Q4"
+    distributions:
+      - url: https://www.comune.terranovadeipasserini.lo.it/portals/1802/SiscomArchivio/8/TASSI%20DI%20ASSENZA%20DEL%20PERSONALE%20DIPENDENTE%20-%204%20TRIMESTRE%202019.pdf
+        declared_format: PDF
+other_sources: []
+curation:
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

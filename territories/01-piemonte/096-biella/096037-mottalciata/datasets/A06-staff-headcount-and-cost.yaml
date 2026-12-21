@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mottalciata"
+landing_page: https://www.comune.mottalciata.bi.it/Menu?IDDettaglio=226353
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.mottalciata.bi.it/portals/1852/SiscomArchivio/8/modello_2024_C_4774_1_RALN.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.mottalciata.bi.it/portals/1852/SiscomArchivio/8/GC-2022-00051.pdf
+        declared_format: PDF
+      - url: https://www.comune.mottalciata.bi.it/portals/1852/SiscomArchivio/8/51%20GC%20%20allegato%20a%20alla%20delibera.pdf
+        declared_format: PDF
+      - url: https://www.comune.mottalciata.bi.it/portals/1852/SiscomArchivio/8/51%20GC%20allegato%20b%20alla%20delibera%20piano%20assunzioni.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.mottalciata.bi.it/portals/1852/SiscomArchivio/8/modello_2022_C_4774_1_RALN%201.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

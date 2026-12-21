@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../../schema/municipality.schema.json
+# Created by `iod apply` from the survey on 2026-12-21; website from IndicePA (AgID), population from ISTAT.
+istat_code: "103010"
+name: "Belgirate"
+province:
+  istat_code: "103"
+  name: "Verbano-Cusio-Ossola"
+  code: "VB"
+region:
+  istat_code: "01"
+  name: "Piemonte"
+size_class: small
+population: { value: 450, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
+website: https://www.comune.belgirate.vb.it/
+transparency_section: https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200259a
+open_data_portal: null
+federated_catalogs: []
+services:
+  urban_public_transport: null   # not checked yet

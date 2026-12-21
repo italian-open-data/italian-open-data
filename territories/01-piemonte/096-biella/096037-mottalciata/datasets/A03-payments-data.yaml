@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mottalciata"
+landing_page: https://www.comune.mottalciata.bi.it/Menu?IDDettaglio=226390
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.mottalciata.bi.it/portals/1852/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Mottalciata5.CSV
+        declared_format: CSV
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.mottalciata.bi.it/portals/1852/SiscomArchivio/8/Pagamenti2024-Comune%20di%20Mottalciata.CSV
+        declared_format: CSV
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.mottalciata.bi.it/portals/1852/SiscomArchivio/8/Dati%20sui%20pagamenti%20II%20semestre%202023.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-20
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
