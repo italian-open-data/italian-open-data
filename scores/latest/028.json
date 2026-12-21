@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T10:36:16+00:00",
+  "generated_at": "2026-12-21T12:53:39+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T10:36:28+00:00",
+  "links_checked_at": "2026-12-21T12:53:46+00:00",
   "municipalities": [
     {
       "istat_code": "028001",
@@ -16040,22 +16040,22 @@
       "region": "Veneto",
       "size_class": "small",
       "directory": "territories/05-veneto/028-padova/028030-cervarese-santa-croce",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 33.3,
+      "publication_index": 7.9,
+      "coverage_index": 9.1,
+      "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 7.9,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 10,
+      "published": 11,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 38,
-      "links_working": 0,
+      "links_total": 39,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -16305,16 +16305,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/05-veneto/028-padova/028030-cervarese-santa-croce/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -32455,19 +32484,19 @@
       "directory": "territories/05-veneto/028-padova/028056-montagnana",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 11,
+      "published": 12,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 60,
+      "links_total": 61,
       "links_working": 0,
       "datasets": [
         {
@@ -32778,16 +32807,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/028-padova/028056-montagnana/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.montagnana.pd.it/Menu?IDDettaglio=290313",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",

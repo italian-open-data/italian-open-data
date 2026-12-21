@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1620,10 +1620,10 @@
       "name": "Arborio",
       "platform": "siscom",
       "transparency_url": "https://www.comune.arborio.vc.it/Menu?IDVoceMenu=248792",
-      "discovered_at": "2026-12-21T08:50:38+00:00",
+      "discovered_at": "2026-12-21T11:44:07+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -1814,15 +1814,25 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.arborio.vc.it/Menu?IDDettaglio=248898"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -3066,6 +3076,2351 @@
       ]
     },
     {
+      "istat_code": "002009",
+      "name": "Balocco",
+      "platform": "siscom",
+      "transparency_url": "https://www.comune.balocco.vc.it/Menu?IDVoceMenu=260160",
+      "discovered_at": "2026-12-21T11:45:19+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 3,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.balocco.vc.it/Menu?IDDettaglio=260236"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Allegato B_Fondo Pluriennale Vincolato 2027 \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20B_Fondo%20Pluriennale%20Vincolato%202027.pdf",
+                      "name": "Allegato B_Fondo Pluriennale Vincolato 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato C_Fondo Crediti Dubbia Esigibilit 2027 \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20C_Fondo%20Crediti%20Dubbia%20Esigibilit%202027.pdf",
+                      "name": "Allegato C_Fondo Crediti Dubbia Esigibilit 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FONDO PLURIENNALE VINCOLATO DELLESERCIZIO 2027 \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/FONDO%20PLURIENNALE%20VINCOLATO%20DELLESERCIZIO%202027.pdf",
+                      "name": "FONDO PLURIENNALE VINCOLATO DELLESERCIZIO 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FONDO CREDITI DI DUBBIA ESIGIBILITA 2027 \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/FONDO%20CREDITI%20DI%20DUBBIA%20ESIGIBILITA%202027.pdf",
+                      "name": "FONDO CREDITI DI DUBBIA ESIGIBILITA 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 29,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Delibera di consiglio comunale 28 \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/CC-2025-00028%202.PDF",
+                      "name": "Delibera di consiglio comunale 28",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "nota integrativa al bilancio di previsione \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/nota%20integrativa%20al%20bilancio%20di%20previsione.PDF",
+                      "name": "nota integrativa al bilancio di previsione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Parere organo revisione sul bilancio 2026 2028 \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Parere%20organo%20revisione%20sul%20bilancio%202026%202028.pdf",
+                      "name": "Parere organo revisione sul bilancio 2026 2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato A_Risultato di Amministrazione Presunto \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20A_Risultato%20di%20Amministrazione%20Presunto.pdf",
+                      "name": "Allegato A_Risultato di Amministrazione Presunto",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato A1_Risultato di Amministrazione Accantonato Presunto \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20A1_Risultato%20di%20Amministrazione%20Accantonato%20Presunto.pdf",
+                      "name": "Allegato A1_Risultato di Amministrazione Accantonato Presunto",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato A2_Risultato di Amministrazione Vicolato Presunto \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20A2_Risultato%20di%20Amministrazione%20Vicolato%20Presunto.pdf",
+                      "name": "Allegato A2_Risultato di Amministrazione Vicolato Presunto",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato A3_Risultato di Amministrazione destinato agli invesrimenti Presunto \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20A3_Risultato%20di%20Amministrazione%20destinato%20agli%20invesrimenti%20Presunto.pdf",
+                      "name": "Allegato A3_Risultato di Amministrazione destinato agli invesrimenti Presunto",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato B_Fondo Pluriennale Vincolato 2026 \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20B_Fondo%20Pluriennale%20Vincolato%202026.pdf",
+                      "name": "Allegato B_Fondo Pluriennale Vincolato 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato B_Fondo Pluriennale Vincolato 2028 \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20B_Fondo%20Pluriennale%20Vincolato%202028.pdf",
+                      "name": "Allegato B_Fondo Pluriennale Vincolato 2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato C_Fondo Crediti Dubbia Esigibilit 2026 \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20C_Fondo%20Crediti%20Dubbia%20Esigibilit%202026.pdf",
+                      "name": "Allegato C_Fondo Crediti Dubbia Esigibilit 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato C_Fondo Crediti Dubbia Esigibilit 2028 \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20C_Fondo%20Crediti%20Dubbia%20Esigibilit%202028.pdf",
+                      "name": "Allegato C_Fondo Crediti Dubbia Esigibilit 2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato D_Limiti di Indebitamento \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20D_Limiti%20di%20Indebitamento.pdf",
+                      "name": "Allegato D_Limiti di Indebitamento",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato E_Utilizzo contriuti UE e internazionali \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20E_Utilizzo%20contriuti%20UE%20e%20internazionali.pdf",
+                      "name": "Allegato E_Utilizzo contriuti UE e internazionali",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato F_Spese per funzioni delegate da Regioni \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20F_Spese%20per%20funzioni%20delegate%20da%20Regioni.pdf",
+                      "name": "Allegato F_Spese per funzioni delegate da Regioni",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato G_Parametri deficitariet \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20G_Parametri%20deficitariet.pdf",
+                      "name": "Allegato G_Parametri deficitariet",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato I_Entrate per titoli tipologie e categorie \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20I_Entrate%20per%20titoli%20tipologie%20e%20categorie.pdf",
+                      "name": "Allegato I_Entrate per titoli tipologie e categorie",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato I_Spese per titoli e macroaggregati \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20I_Spese%20per%20titoli%20e%20macroaggregati.pdf",
+                      "name": "Allegato I_Spese per titoli e macroaggregati",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di previsione 2026_2028_Entrata \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Bilancio%20di%20previsione%202026_2028_Entrata.PDF",
+                      "name": "Bilancio di previsione 2026_2028_Entrata",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano degli indicatori_Allegato 1c \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Piano%20degli%20indicatori_Allegato%201c.pdf",
+                      "name": "Piano degli indicatori_Allegato 1c",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano degli indicatori_Allegato 1b \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Piano%20degli%20indicatori_Allegato%201b.pdf",
+                      "name": "Piano degli indicatori_Allegato 1b",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano degli indicatori_Allegato 1a \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Piano%20degli%20indicatori_Allegato%201a.pdf",
+                      "name": "Piano degli indicatori_Allegato 1a",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di previsione 2026-2028_Spesa \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Bilancio%20di%20previsione%202026-2028_Spesa.pdf",
+                      "name": "Bilancio di previsione 2026-2028_Spesa",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di previsione 2026-2028_Equilibri di bilancio \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Bilancio%20di%20previsione%202026-2028_Equilibri%20di%20bilancio.pdf",
+                      "name": "Bilancio di previsione 2026-2028_Equilibri di bilancio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di previsione 2026_2028_Riepilogo generale spese per titoli \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Bilancio%20di%20previsione%202026_2028_Riepilogo%20generale%20spese%20per%20titoli.pdf",
+                      "name": "Bilancio di previsione 2026_2028_Riepilogo generale spese per titoli",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di previsione 2026_2028_Riepilogo generale spese per missioni \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Bilancio%20di%20previsione%202026_2028_Riepilogo%20generale%20spese%20per%20missioni.pdf",
+                      "name": "Bilancio di previsione 2026_2028_Riepilogo generale spese per missioni",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di previsione 2026_2028_Riepilogo generale entrate per titoli \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Bilancio%20di%20previsione%202026_2028_Riepilogo%20generale%20entrate%20per%20titoli.pdf",
+                      "name": "Bilancio di previsione 2026_2028_Riepilogo generale entrate per titoli",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di previsione 2026_2028_Quadro generale riassuntivo \u00B7 Bilancio di previsione 2026/2028",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Bilancio%20di%20previsione%202026_2028_Quadro%20generale%20riassuntivo.pdf",
+                      "name": "Bilancio di previsione 2026_2028_Quadro generale riassuntivo",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FONDO PLURIENNALE VINCOLATO DELLESERCIZIO 2026 \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/FONDO%20PLURIENNALE%20VINCOLATO%20DELLESERCIZIO%202026.pdf",
+                      "name": "FONDO PLURIENNALE VINCOLATO DELLESERCIZIO 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FONDO CREDITI DI DUBBIA ESIGIBILITA 2026 \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/FONDO%20CREDITI%20DI%20DUBBIA%20ESIGIBILITA%202026.pdf",
+                      "name": "FONDO CREDITI DI DUBBIA ESIGIBILITA 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 19,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Nota integrativa Bilancio di previsione 20252027_001 \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Nota%20integrativa%20Bilancio%20di%20previsione%2020252027_001.pdf",
+                      "name": "Nota integrativa Bilancio di previsione 20252027_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "BILANCIO DI PREVISIONE Anno 2025-2027 Spese_001 \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/BILANCIO%20DI%20PREVISIONE%20Anno%202025-2027%20Spese_001.PDF",
+                      "name": "BILANCIO DI PREVISIONE Anno 2025-2027 Spese_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "BILANCIO DI PREVISIONE Anno 2025-2027 Entrate A2_001 \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/BILANCIO%20DI%20PREVISIONE%20Anno%202025-2027%20Entrate%20A2_001.PDF",
+                      "name": "BILANCIO DI PREVISIONE Anno 2025-2027 Entrate A2_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Spese titoli_001 \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Spese%20titoli_001.PDF",
+                      "name": "Spese titoli_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RISULTATO DI AMMINISTRAZIONE PRESUNTO \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/RISULTATO%20DI%20AMMINISTRAZIONE%20PRESUNTO.pdf",
+                      "name": "RISULTATO DI AMMINISTRAZIONE PRESUNTO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RIEPILOGO GENERALE DELLE SPESE PER MISSIONI \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/RIEPILOGO%20GENERALE%20DELLE%20SPESE%20PER%20MISSIONI.PDF",
+                      "name": "RIEPILOGO GENERALE DELLE SPESE PER MISSIONI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "QUADRO GENERALE RIASSUNTIVO Anno 2025-2027 \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/QUADRO%20GENERALE%20RIASSUNTIVO%20Anno%202025-2027.PDF",
+                      "name": "QUADRO GENERALE RIASSUNTIVO Anno 2025-2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "EQUILIBRI DI BILANCIO Anno 2025-2027 \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/EQUILIBRI%20DI%20BILANCIO%20Anno%202025-2027.pdf",
+                      "name": "EQUILIBRI DI BILANCIO Anno 2025-2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Entrate titoli_001 \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Entrate%20titoli_001.PDF",
+                      "name": "Entrate titoli_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FONDO PLURIENNALE VINCOLATO DELLESERCIZIO 2025 \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/FONDO%20PLURIENNALE%20VINCOLATO%20DELLESERCIZIO%202025.pdf",
+                      "name": "FONDO PLURIENNALE VINCOLATO DELLESERCIZIO 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FONDO CREDITI DI DUBBIA ESIGIBILITA2025 \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/FONDO%20CREDITI%20DI%20DUBBIA%20ESIGIBILITA2025.pdf",
+                      "name": "FONDO CREDITI DI DUBBIA ESIGIBILITA2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ENTRATE PER TITOLI TIPOLOGIE E CATEGORIE \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/ENTRATE%20PER%20TITOLI%20TIPOLOGIE%20E%20CATEGORIE.PDF",
+                      "name": "ENTRATE PER TITOLI TIPOLOGIE E CATEGORIE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "SPESE PER TITOLI TIPOLOGIE E CATEGORIE \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/SPESE%20PER%20TITOLI%20TIPOLOGIE%20E%20CATEGORIE.PDF",
+                      "name": "SPESE PER TITOLI TIPOLOGIE E CATEGORIE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PARAMETRI OBIETTIVI PER I COMUNI \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/PARAMETRI%20OBIETTIVI%20PER%20I%20COMUNI.pdf",
+                      "name": "PARAMETRI OBIETTIVI PER I COMUNI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "limiti indebitamento \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/limiti%20indebitamento.pdf",
+                      "name": "limiti indebitamento",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Parere dellOrgano di revisione \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Parere%20dellOrgano%20di%20revisione.PDF",
+                      "name": "Parere dellOrgano di revisione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Indicatori Sintetici \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Indicatori%20Sintetici.PDF",
+                      "name": "Indicatori Sintetici",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Indicatori analitici concernenti la composizione delle spese per missioni e programmi e la capacit dellamministrazione di pagare i debiti negli esercizi di riferimento \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Indicatori%20analitici%20concernenti%20la%20composizione%20delle%20spese%20per%20missioni%20e%20programmi%20e%20la%20capacit%20dellamministrazione%20di%20pagare%20i%20debiti%20negli%20esercizi%20di%20riferimento.PDF",
+                      "name": "Indicatori analitici concernenti la composizione delle spese per missioni e programmi e la capacit dellamministrazione di pagare i debiti negli esercizi di riferimento",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Indicatori analitici concernenti la composizione delle entrate e la capacita di riscossione \u00B7 Bilancio di previsione 2025/2027",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Indicatori%20analitici%20concernenti%20la%20composizione%20delle%20entrate%20e%20la%20capacita%20di%20riscossione.PDF",
+                      "name": "Indicatori analitici concernenti la composizione delle entrate e la capacita di riscossione",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.balocco.vc.it/Menu?IDDettaglio=260236"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CC-2026-00003 Delibera \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/CC-2026-00003%20Delibera.PDF",
+                      "name": "CC-2026-00003 Delibera",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 25,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Allegato b al Rendiconto - Fondo pluriennale vincolato \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20b%20al%20Rendiconto%20-%20Fondo%20pluriennale%20vincolato.PDF",
+                      "name": "Allegato b al Rendiconto - Fondo pluriennale vincolato",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato d al Rendiconto - Entrate per categorie \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20d%20al%20Rendiconto%20-%20Entrate%20per%20categorie.PDF",
+                      "name": "Allegato d al Rendiconto - Entrate per categorie",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato e al Rendiconto - Spese per macroaggregati SPESE PER SERVIZI PER CONTO TERZI E PARTITE DI GIRO - IMPEGNI \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20e%20al%20Rendiconto%20-%20Spese%20per%20macroaggregati%20SPESE%20PER%20SERVIZI%20PER%20CONTO%20TERZI%20E%20PARTITE%20DI%20GIRO%20-%20IMPEGNI.PDF",
+                      "name": "Allegato e al Rendiconto - Spese per macroaggregati SPESE PER SERVIZI PER CONTO TERZI E PARTITE DI GIRO - IMPEGNI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato e al Rendiconto - Spese per macroaggregati SPESE PER RIMBORSO DI PRESTITI - IMPEGNI (63,85 KB - Pubblicato il 07/04/2026) Allegato e al Rendiconto - Spese per macroaggregati SPESE PER RIMBORSO DI PRESTITI - IMPEGNI \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20e%20al%20Rendiconto%20-%20Spese%20per%20macroaggregati%20SPESE%20PER%20RIMBORSO%20DI%20PRESTITI%20-%20IMPEGNI.PDF",
+                      "name": "Allegato e al Rendiconto - Spese per macroaggregati SPESE PER RIMBORSO DI PRESTITI - IMPEGNI (63,85 KB - Pubblicato il 07/04/2026) Allegato e al Rendiconto - Spese per macroaggregati SPESE PER RIMBORSO DI PRESTITI - IMPEGNI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato e al Rendiconto - Spese per macroaggregati SPESE CORRENTI IMPEGNI \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20e%20al%20Rendiconto%20-%20Spese%20per%20macroaggregati%20SPESE%20CORRENTI%20IMPEGNI.PDF",
+                      "name": "Allegato e al Rendiconto - Spese per macroaggregati SPESE CORRENTI IMPEGNI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato e al Rendiconto - Spese per macroaggregati SPESE CORRENTI - PAGAMENTI IN CRESIDUI \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20e%20al%20Rendiconto%20-%20Spese%20per%20macroaggregati%20SPESE%20CORRENTI%20-%20PAGAMENTI%20IN%20CRESIDUI.PDF",
+                      "name": "Allegato e al Rendiconto - Spese per macroaggregati SPESE CORRENTI - PAGAMENTI IN CRESIDUI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato e al Rendiconto - Spese per macroaggregati SPESE CORRENTI - PAGAMENTI IN CCOMPETENZA \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20e%20al%20Rendiconto%20-%20Spese%20per%20macroaggregati%20SPESE%20CORRENTI%20-%20PAGAMENTI%20IN%20CCOMPETENZA.PDF",
+                      "name": "Allegato e al Rendiconto - Spese per macroaggregati SPESE CORRENTI - PAGAMENTI IN CCOMPETENZA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato e al Rendiconto - Spese per macroaggregati PAGAMENTI \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20e%20al%20Rendiconto%20-%20Spese%20per%20macroaggregati%20PAGAMENTI.PDF",
+                      "name": "Allegato e al Rendiconto - Spese per macroaggregati PAGAMENTI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato e al Rendiconto - Spese per macroaggregati IMPEGNI \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20e%20al%20Rendiconto%20-%20Spese%20per%20macroaggregati%20IMPEGNI.PDF",
+                      "name": "Allegato e al Rendiconto - Spese per macroaggregati IMPEGNI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato E al Rendiconto - Spese per macroaggregati RIEPILOGO SPESE PER TITOLI E MACROAGGREGATI \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20E%20%20al%20Rendiconto%20-%20Spese%20per%20macroaggregati%20RIEPILOGO%20SPESE%20PER%20TITOLI%20E%20MACROAGGREGATI.PDF",
+                      "name": "Allegato E al Rendiconto - Spese per macroaggregati RIEPILOGO SPESE PER TITOLI E MACROAGGREGATI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato f al Rendiconto - Accertamenti pluriennali ACCERTAMENTI ASSUNTI NELLESERCIZIO DI RIFERIMENTO E NEGLI ESERCIZI PRECEDENTI IMPUTATI ALLANNO SUCCESSIVO CUI SI RIFERISCE IL (80,41 KB - Pubblicato il 07/04/2026) Allegato f al Rendiconto - Accertamenti pluriennali ACCERTAMENTI ASSUNTI NELLESERCIZIO DI RIFERIMENTO E NEGLI ESERCIZI PRECEDENTI IMPUTATI ALLANNO SUCCESSIVO CUI SI RIFERISCE IL \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20f%20al%20Rendiconto%20-%20Accertamenti%20pluriennali%20ACCERTAMENTI%20ASSUNTI%20NELLESERCIZIO%20DI%20RIFERIMENTO%20E%20NEGLI%20ESERCIZI%20PRECEDENTI%20IMPUTATI%20ALLANNO%20SUCCESSIVO%20CUI%20SI%20RIFERISCE%20IL.PDF",
+                      "name": "Allegato f al Rendiconto - Accertamenti pluriennali ACCERTAMENTI ASSUNTI NELLESERCIZIO DI RIFERIMENTO E NEGLI ESERCIZI PRECEDENTI IMPUTATI ALLANNO SUCCESSIVO CUI SI RIFERISCE IL (80,41 KB - Pubblicato il 07/04/2026) Allegato f al Rendiconto - Accertamenti pluriennali ACCERTAMENTI ASSUNTI NELLESERCIZIO DI RIFERIMENTO E NEGLI ESERCIZI PRECEDENTI IMPUTATI ALLANNO SUCCESSIVO CUI SI RIFERISCE IL",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione al Rendiconto della Gestione redatta dalla Giunta Comunale \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Relazione%20al%20Rendiconto%20della%20Gestione%20redatta%20%20dalla%20Giunta%20Comunale.PDF",
+                      "name": "Relazione al Rendiconto della Gestione redatta dalla Giunta Comunale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato g al Rendiconto - Impegni pluriennali \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20g%20al%20Rendiconto%20-%20Impegni%20pluriennali.PDF",
+                      "name": "Allegato g al Rendiconto - Impegni pluriennali",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato j al Rendiconto - Spese contributi UE e internazion \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20j%20al%20Rendiconto%20-%20Spese%20contributi%20UE%20e%20internazion.PDF",
+                      "name": "Allegato j al Rendiconto - Spese contributi UE e internazion",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato n10 - Rendiconto della gestione delle entrate \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20n10%20-%20Rendiconto%20della%20gestione%20delle%20entrate.PDF",
+                      "name": "Allegato n10 - Rendiconto della gestione delle entrate",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato n10 - Rendiconto della gestione delle spese \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20n10%20-%20Rendiconto%20della%20gestione%20delle%20spese.PDF",
+                      "name": "Allegato n10 - Rendiconto della gestione delle spese",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RIEPILOGO GENERALE DELLE ENTRATE \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/RIEPILOGO%20GENERALE%20DELLE%20ENTRATE.PDF",
+                      "name": "RIEPILOGO GENERALE DELLE ENTRATE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Quadro Generale Riassuntivo Anno 2025 \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Quadro%20Generale%20Riassuntivo%20Anno%202025.PDF",
+                      "name": "Quadro Generale Riassuntivo Anno 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RIEPILOGO GENERALE DELLE SPESE \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/RIEPILOGO%20GENERALE%20DELLE%20SPESE.PDF",
+                      "name": "RIEPILOGO GENERALE DELLE SPESE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATO N 10 RIEPILOGO GENERALE DELLE SPESE PER MISSIONI \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/ALLEGATO%20N%2010%20RIEPILOGO%20GENERALE%20DELLE%20SPESE%20PER%20MISSIONI.PDF",
+                      "name": "ALLEGATO N 10 RIEPILOGO GENERALE DELLE SPESE PER MISSIONI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "VERIFICA EQUILIBRI \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/VERIFICA%20EQUILIBRI.PDF",
+                      "name": "VERIFICA EQUILIBRI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CONTO DEL TESORIERE \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/CONTO%20DEL%20TESORIERE.pdf",
+                      "name": "CONTO DEL TESORIERE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato a Risultato di amministrazione \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20a%20Risultato%20di%20amministrazione.PDF",
+                      "name": "Allegato a Risultato di amministrazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "STATO PATRIMONIALE SEMPLIFICATO \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/STATO%20PATRIMONIALE%20SEMPLIFICATO.xls",
+                      "name": "STATO PATRIMONIALE SEMPLIFICATO",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione Organo di Revisione \u00B7 Rendiconto 2025",
+                  "published_on": "2026-04-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Relazione%20Organo%20di%20Revisione.pdf",
+                      "name": "Relazione Organo di Revisione",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 25,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "VERBALE DI DELIBERAZIONE CC N 3 \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/VERBALE%20DI%20DELIBERAZIONE%20CC%20N%203.PDF",
+                      "name": "VERBALE DI DELIBERAZIONE CC N 3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione revisore 2024 \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Relazione%20revisore%202024.pdf",
+                      "name": "Relazione revisore 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PROSPETTO DIMOSTRATIVO DEL RISULTATO DI AMMINISTRAZIONE Anno 2024 \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/PROSPETTO%20DIMOSTRATIVO%20DEL%20RISULTATO%20DI%20AMMINISTRAZIONE%20Anno%202024.pdf",
+                      "name": "PROSPETTO DIMOSTRATIVO DEL RISULTATO DI AMMINISTRAZIONE Anno 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano degli indicatori di bilancio 2a \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Piano%20degli%20indicatori%20di%20bilancio%202a.PDF",
+                      "name": "Piano degli indicatori di bilancio 2a",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano degli indicatori di bilancio 2 d \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Piano%20degli%20indicatori%20di%20bilancio%202%20d.PDF",
+                      "name": "Piano degli indicatori di bilancio 2 d",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano degli indicatori di bilancio 2 c \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Piano%20degli%20indicatori%20di%20bilancio%202%20c.PDF",
+                      "name": "Piano degli indicatori di bilancio 2 c",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano degli indicatori di bilancio 2 b \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Piano%20degli%20indicatori%20di%20bilancio%202%20b.PDF",
+                      "name": "Piano degli indicatori di bilancio 2 b",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CONTO DEL BILANCIO Anno 2024 - RIEPILOGO GENERALE DELLE SPESE PER MISSIONI \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/CONTO%20DEL%20BILANCIO%20Anno%202024%20-%20RIEPILOGO%20GENERALE%20DELLE%20SPESE%20PER%20MISSIONI.PDF",
+                      "name": "CONTO DEL BILANCIO Anno 2024 - RIEPILOGO GENERALE DELLE SPESE PER MISSIONI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "conto del bilancio 2024 \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/conto%20del%20bilancio%202024.PDF",
+                      "name": "conto del bilancio 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato n10 - Rendiconto della gestione gestione entrate \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20n10%20-%20Rendiconto%20della%20gestione%20gestione%20entrate.PDF",
+                      "name": "Allegato n10 - Rendiconto della gestione gestione entrate",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato n10 - Rendiconto della gestione entrate \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20n10%20-%20Rendiconto%20della%20gestione%20entrate.PDF",
+                      "name": "Allegato n10 - Rendiconto della gestione entrate",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato l al Rendiconto - Parametri comuni \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20l%20al%20Rendiconto%20-%20Parametri%20comuni.pdf",
+                      "name": "Allegato l al Rendiconto - Parametri comuni",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "allegato k funzioni delegate dalle regioni \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/allegato%20k%20funzioni%20delegate%20dalle%20regioni.PDF",
+                      "name": "allegato k funzioni delegate dalle regioni",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato f al Rendiconto - Accertamenti pluriennali \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20f%20al%20Rendiconto%20-%20Accertamenti%20pluriennali.pdf",
+                      "name": "Allegato f al Rendiconto - Accertamenti pluriennali",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato E al Rendiconto - Spese per macroaggregati \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20E%20%20al%20Rendiconto%20-%20Spese%20per%20macroaggregati.pdf",
+                      "name": "Allegato E al Rendiconto - Spese per macroaggregati",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato d al Rendiconto - Entrate per categorie 2024 \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20d%20al%20Rendiconto%20-%20Entrate%20per%20categorie%202024.PDF",
+                      "name": "Allegato d al Rendiconto - Entrate per categorie 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "allegato c - Fondo crediti di dubbia esigibilit \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/allegato%20c%20-%20Fondo%20crediti%20di%20dubbia%20esigibilit.pdf",
+                      "name": "allegato c - Fondo crediti di dubbia esigibilit",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato b al Rendiconto - Fondo pluriennale vincolato 2024 \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20b%20al%20Rendiconto%20-%20Fondo%20pluriennale%20vincolato%202024.pdf",
+                      "name": "Allegato b al Rendiconto - Fondo pluriennale vincolato 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato a3 Risultato di amministrazione \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20a3%20Risultato%20di%20amministrazione.pdf",
+                      "name": "Allegato a3 Risultato di amministrazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato a2 Risultato di amministrazione - quote vincolate \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20a2%20Risultato%20di%20amministrazione%20-%20quote%20vincolate.pdf",
+                      "name": "Allegato a2 Risultato di amministrazione - quote vincolate",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato a1 Risultato di amministrazione - quote accantonate \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20a1%20Risultato%20di%20amministrazione%20-%20quote%20accantonate.pdf",
+                      "name": "Allegato a1 Risultato di amministrazione - quote accantonate",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "allegato 10 verifica equilibri \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/allegato%2010%20verifica%20equilibri.pdf",
+                      "name": "allegato 10 verifica equilibri",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "allegato 10 Stato Patrimoniale - Attivo Anno 2024 Semplificato \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/allegato%2010%20Stato%20Patrimoniale%20-%20Attivo%20Anno%202024%20Semplificato.pdf",
+                      "name": "allegato 10 Stato Patrimoniale - Attivo Anno 2024 Semplificato",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "allegato 10 Quadro Generale Riassuntivo Anno 2024 \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/allegato%2010%20Quadro%20Generale%20Riassuntivo%20Anno%202024.pdf",
+                      "name": "allegato 10 Quadro Generale Riassuntivo Anno 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "allegato 10 CONTO DEL BILANCIO Anno 2024 - GESTIONE DELLE SPESE \u00B7 Rendiconto 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/allegato%2010%20CONTO%20DEL%20BILANCIO%20Anno%202024%20-%20GESTIONE%20DELLE%20SPESE.PDF",
+                      "name": "allegato 10 CONTO DEL BILANCIO Anno 2024 - GESTIONE DELLE SPESE",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.balocco.vc.it/Menu?IDDettaglio=260248"
+          ],
+          "editions": [
+            {
+              "period": "2018",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2018",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20200123_Pagamenti2018.CSV",
+                      "name": "Pagamenti 2018",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.balocco.vc.it/Menu?IDDettaglio=260250"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Elenco Fatture Pagate - Periodo 01/01/2020 - 31/12/2020",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20210205_certificazionetempipagamentodcpm22-9-14.xls",
+                      "name": "Elenco Fatture Pagate - Periodo 01/01/2020 - 31/12/2020",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "Indicatore Tempestivit\u00E0 dei Pagamenti",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20210205_tempestivita_anno_2020_001.xls",
+                      "name": "Indicatore Tempestivit\u00E0 dei Pagamenti",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco Fatture Pagate - Periodo 01/01/2019 - 31/12/2019",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20200610_CertificazioneTempiPagamentoDcpm22-9-14_anno_2019.pdf",
+                      "name": "Elenco Fatture Pagate - Periodo 01/01/2019 - 31/12/2019",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco Fatture Pagate - Periodo 01/01/2018 - 31/12/2018",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20200123_TEMPESTIVITA_PAGAMENTI_2018.xls",
+                      "name": "Elenco Fatture Pagate - Periodo 01/01/2018 - 31/12/2018",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP III TRIM 2026",
+                  "published_on": "2026-10-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/ITP%20III%20TRIM%202026.pdf",
+                      "name": "ITP III TRIM 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP II TRIM 2026",
+                  "published_on": "2026-07-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/ITP%20II%20TRIM%202026.pdf",
+                      "name": "ITP II TRIM 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.balocco.vc.it/Menu?IDDettaglio=260235"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.balocco.vc.it/Menu?IDDettaglio=260211"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Organizzazione dell\u0027Ente e del suo personale",
+                  "published_on": "2020-01-23",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20200123_Dotazione_organica.docx",
+                      "name": "Organizzazione dell\u0027Ente e del suo personale",
+                      "format": "DOCX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2025 \u00B7 Dotazione organica - anno 2025",
+                  "published_on": "2026-10-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Anno%202025.pdf",
+                      "name": "Anno 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2024 \u00B7 Dotazione organica - anno 2024",
+                  "published_on": "2026-10-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Anno%202024.pdf",
+                      "name": "Anno 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.balocco.vc.it/Menu?IDDettaglio=260213"
+          ],
+          "editions": [
+            {
+              "period": "2012",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza del Personale Dicembre 2012",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_dic_2012.pdf",
+                      "name": "Tassi di assenza del Personale Dicembre 2012",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Novembre 2012",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_nov_2012.pdf",
+                      "name": "Tassi di assenza del Personale Novembre 2012",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Ottobre 2012",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_ott_2012.pdf",
+                      "name": "Tassi di assenza del Personale Ottobre 2012",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Settembre 2012",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_set_2012.pdf",
+                      "name": "Tassi di assenza del Personale Settembre 2012",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Agosto 2012",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_ago_2012.pdf",
+                      "name": "Tassi di assenza del Personale Agosto 2012",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Luglio 2012",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_lug_2012.pdf",
+                      "name": "Tassi di assenza del Personale Luglio 2012",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Giugno 2012",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_giu_2012.pdf",
+                      "name": "Tassi di assenza del Personale Giugno 2012",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Maggio 2012",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_mag_2012.pdf",
+                      "name": "Tassi di assenza del Personale Maggio 2012",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Aprile 2012",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_apr_2012.pdf",
+                      "name": "Tassi di assenza del Personale Aprile 2012",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Marzo 2012",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_mar_2012.pdf",
+                      "name": "Tassi di assenza del Personale Marzo 2012",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Febbraio 2012",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_feb_2012.pdf",
+                      "name": "Tassi di assenza del Personale Febbraio 2012",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Gennaio 2012",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_gen_2012.pdf",
+                      "name": "Tassi di assenza del Personale Gennaio 2012",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2011",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza del Personale Dicembre 2011",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_dic_2011.pdf",
+                      "name": "Tassi di assenza del Personale Dicembre 2011",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Novembre 2011",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_nov_2011.pdf",
+                      "name": "Tassi di assenza del Personale Novembre 2011",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Ottobre 2011",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/201110-assenze_personale.pdf",
+                      "name": "Tassi di assenza del Personale Ottobre 2011",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Settembre 2011",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/201109-assenze_personale.pdf",
+                      "name": "Tassi di assenza del Personale Settembre 2011",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Agosto 2011",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/201108-assenze-personale.pdf",
+                      "name": "Tassi di assenza del Personale Agosto 2011",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Luglio 2011",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/201107-assenze-personale.pdf",
+                      "name": "Tassi di assenza del Personale Luglio 2011",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Giugno 2011",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_201106.pdf",
+                      "name": "Tassi di assenza del Personale Giugno 2011",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Maggio 2011",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_mag_2011.pdf",
+                      "name": "Tassi di assenza del Personale Maggio 2011",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Aprile 2011",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_apr_2011.pdf",
+                      "name": "Tassi di assenza del Personale Aprile 2011",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenza del Personale Marzo 2011",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_mar_2011.pdf",
+                      "name": "Tassi di assenza del Personale Marzo 2011",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenze del Personale Febbraio 2011",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_feb_2011.pdf",
+                      "name": "Tassi di assenze del Personale Febbraio 2011",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenze del Personale Gennaio 2011",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_gen_2011.pdf",
+                      "name": "Tassi di assenze del Personale Gennaio 2011",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2010",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenze del Personale Dicembre 2010",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_dic_2010.pdf",
+                      "name": "Tassi di assenze del Personale Dicembre 2010",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenze del Personale Novembre 2010",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_nov_2010.pdf",
+                      "name": "Tassi di assenze del Personale Novembre 2010",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenze del Personale Ottobre 2010",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_ott_2010.pdf",
+                      "name": "Tassi di assenze del Personale Ottobre 2010",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenze del Personale Settembre 2010",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_set_2010.pdf",
+                      "name": "Tassi di assenze del Personale Settembre 2010",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenze del Personale Agosto 2010",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_ago_2010.pdf",
+                      "name": "Tassi di assenze del Personale Agosto 2010",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenze del Personale Luglio 2010",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_lug_2010.pdf",
+                      "name": "Tassi di assenze del Personale Luglio 2010",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenze del Personale Giugno 2010",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_giu_2010.pdf",
+                      "name": "Tassi di assenze del Personale Giugno 2010",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di assenze del Personale da Gennaio a Maggio 2010",
+                  "published_on": "2021-05-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_gen-mag_2010.pdf",
+                      "name": "Tassi di assenze del Personale da Gennaio a Maggio 2010",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.balocco.vc.it/Menu?IDDettaglio=260238"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "20200123_MODELLO_A_PATRIMONIO_IMMOBILIARE",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20200123_MODELLO_A_PATRIMONIO_IMMOBILIARE.pdf",
+                      "name": "20200123_MODELLO_A_PATRIMONIO_IMMOBILIARE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "20200123_MODELLO_B_PATRIMONIO_IMMOBILIARE",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20200123_MODELLO_B_PATRIMONIO_IMMOBILIARE.pdf",
+                      "name": "20200123_MODELLO_B_PATRIMONIO_IMMOBILIARE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "20200123_MODELLO_C_PATRIMONIO_IMMOBILIARE",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20200123_MODELLO_C_PATRIMONIO_IMMOBILIARE.pdf",
+                      "name": "20200123_MODELLO_C_PATRIMONIO_IMMOBILIARE",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.balocco.vc.it/Menu?IDDettaglio=354785",
+            "https://www.comune.balocco.vc.it/Menu?IDDettaglio=260253"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Approvazione Progetto definitivo lavori di \u0022Rifacimento Servizi Igienici e docce Area festeggiamenti",
+                  "published_on": "2020-08-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20200810_delibera_progetto_definitivo_servizi_igienici_area_ex_motocross.pdf",
+                      "name": "Approvazione Progetto definitivo lavori di \u0022Rifacimento Servizi Igienici e docce Area festeggiamenti",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera Giunta Comunale N. 38",
+                  "published_on": "2020-08-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20200810_delibera_studio_fattibilita_servizi_igienici_area_ex_motocross.pdf",
+                      "name": "Delibera Giunta Comunale N. 38",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Approvazione Progetto definitivo lavori di messa in sicurezza \u0022Rifacimento recinzione area parco gio",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20200810_delibera_progetto_definitivo_recinzione_parco_giochi.pdf",
+                      "name": "Approvazione Progetto definitivo lavori di messa in sicurezza \u0022Rifacimento recinzione area parco gio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rifacimento recinzione area parco giochi Frazione Bastia",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20200810_delibera_studio_fattibilita_recinzione_parco_giochi.pdf",
+                      "name": "Rifacimento recinzione area parco giochi Frazione Bastia",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programmazione investimenti e Piano triennale delle opere pubbliche",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20200123_TRIENNALE_TEMPI_E_COSTI.docx",
+                      "name": "Programmazione investimenti e Piano triennale delle opere pubbliche",
+                      "format": "DOCX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera N. 18 indirizzo Giunta",
+                  "published_on": "2019-03-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20190322_delibera_18.pdf",
+                      "name": "Delibera N. 18 indirizzo Giunta",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale delle opere pubbliche 2024/2026",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/programma%20triennale%20delle%20opere%20pubbliche_001.pdf",
+                      "name": "Programma triennale delle opere pubbliche 2024/2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma Triennale delle Opere Pubbliche 2020 - 2022",
+                  "published_on": "2021-05-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20200123_PROGRAMMAZIONE_LAVORI.pdf",
+                      "name": "Programma Triennale delle Opere Pubbliche 2020 - 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.balocco.vc.it/Menu?IDDettaglio=260190"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 21,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "GC-2026-00006 \u00B7 Verbale di deliberazione della Giunta Comunale n.6 del 4 febbraio 2026: Approvazione progetto esecutivo, completamento di ripristino ambientale della cava in sabbia e ghiaia, Trigo / Sari ,sita nel comune di Balocco (VC), localita\u0027 Cascina Reale.",
+                  "published_on": "2026-02-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/GC-2026-00006.PDF",
+                      "name": "GC-2026-00006",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "GC-2026-00006.PDF.P7M \u00B7 Verbale di deliberazione della Giunta Comunale n.6 del 4 febbraio 2026: Approvazione progetto esecutivo, completamento di ripristino ambientale della cava in sabbia e ghiaia, Trigo / Sari ,sita nel comune di Balocco (VC), localita\u0027 Cascina Reale.",
+                  "published_on": "2026-02-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/GC-2026-00006.PDF.P7M",
+                      "name": "GC-2026-00006.PDF.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elab A - Elenco elaborati.pdf.p7m \u00B7 Verbale di deliberazione della Giunta Comunale n.6 del 4 febbraio 2026: Approvazione progetto esecutivo, completamento di ripristino ambientale della cava in sabbia e ghiaia, Trigo / Sari ,sita nel comune di Balocco (VC), localita\u0027 Cascina Reale.",
+                  "published_on": "2026-02-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Elab%20A%20-%20Elenco%20elaborati.pdf.p7m",
+                      "name": "Elab A - Elenco elaborati.pdf.p7m",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elab B - Relazione tecnica generale.pdf.p7m \u00B7 Verbale di deliberazione della Giunta Comunale n.6 del 4 febbraio 2026: Approvazione progetto esecutivo, completamento di ripristino ambientale della cava in sabbia e ghiaia, Trigo / Sari ,sita nel comune di Balocco (VC), localita\u0027 Cascina Reale.",
+                  "published_on": "2026-02-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Elab%20B%20-%20Relazione%20tecnica%20generale.pdf.p7m",
+                      "name": "Elab B - Relazione tecnica generale.pdf.p7m",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elab E - Quadro economico.pdf.p7m \u00B7 Verbale di deliberazione della Giunta Comunale n.6 del 4 febbraio 2026: Approvazione progetto esecutivo, completamento di ripristino ambientale della cava in sabbia e ghiaia, Trigo / Sari ,sita nel comune di Balocco (VC), localita\u0027 Cascina Reale.",
+                  "published_on": "2026-02-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Elab%20E%20-%20Quadro%20economico.pdf.p7m",
+                      "name": "Elab E - Quadro economico.pdf.p7m",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elab I - Cronoprogramma.pdf.p7m \u00B7 Verbale di deliberazione della Giunta Comunale n.6 del 4 febbraio 2026: Approvazione progetto esecutivo, completamento di ripristino ambientale della cava in sabbia e ghiaia, Trigo / Sari ,sita nel comune di Balocco (VC), localita\u0027 Cascina Reale.",
+                  "published_on": "2026-02-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Elab%20I%20-%20Cronoprogramma.pdf.p7m",
+                      "name": "Elab I - Cronoprogramma.pdf.p7m",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav01 Corografia cava Trigo.pdf.p7m \u00B7 Verbale di deliberazione della Giunta Comunale n.6 del 4 febbraio 2026: Approvazione progetto esecutivo, completamento di ripristino ambientale della cava in sabbia e ghiaia, Trigo / Sari ,sita nel comune di Balocco (VC), localita\u0027 Cascina Reale.",
+                  "published_on": "2026-02-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Tav01%20Corografia%20cava%20Trigo.pdf.p7m",
+                      "name": "Tav01 Corografia cava Trigo.pdf.p7m",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav02 Stato di fatto cava Trigo.pdf.p7m \u00B7 Verbale di deliberazione della Giunta Comunale n.6 del 4 febbraio 2026: Approvazione progetto esecutivo, completamento di ripristino ambientale della cava in sabbia e ghiaia, Trigo / Sari ,sita nel comune di Balocco (VC), localita\u0027 Cascina Reale.",
+                  "published_on": "2026-02-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Tav02%20Stato%20di%20fatto%20cava%20Trigo.pdf.p7m",
+                      "name": "Tav02 Stato di fatto cava Trigo.pdf.p7m",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav03 Planimetria di confronto cava Trigo.pdf.p7m \u00B7 Verbale di deliberazione della Giunta Comunale n.6 del 4 febbraio 2026: Approvazione progetto esecutivo, completamento di ripristino ambientale della cava in sabbia e ghiaia, Trigo / Sari ,sita nel comune di Balocco (VC), localita\u0027 Cascina Reale.",
+                  "published_on": "2026-02-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Tav03%20Planimetria%20di%20confronto%20cava%20Trigo.pdf.p7m",
+                      "name": "Tav03 Planimetria di confronto cava Trigo.pdf.p7m",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav04 Planimetria di progetto cava Trigo.pdf.p7m \u00B7 Verbale di deliberazione della Giunta Comunale n.6 del 4 febbraio 2026: Approvazione progetto esecutivo, completamento di ripristino ambientale della cava in sabbia e ghiaia, Trigo / Sari ,sita nel comune di Balocco (VC), localita\u0027 Cascina Reale.",
+                  "published_on": "2026-02-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Tav04%20Planimetria%20di%20progetto%20cava%20Trigo.pdf.p7m",
+                      "name": "Tav04 Planimetria di progetto cava Trigo.pdf.p7m",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav05 Sezioni di progetto cava Trigo.pdf.p7m \u00B7 Verbale di deliberazione della Giunta Comunale n.6 del 4 febbraio 2026: Approvazione progetto esecutivo, completamento di ripristino ambientale della cava in sabbia e ghiaia, Trigo / Sari ,sita nel comune di Balocco (VC), localita\u0027 Cascina Reale.",
+                  "published_on": "2026-02-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Tav05%20Sezioni%20di%20progetto%20cava%20Trigo.pdf.p7m",
+                      "name": "Tav05 Sezioni di progetto cava Trigo.pdf.p7m",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "_CC-2025-00002 \u00B7 VARIANTE PARZIALE N. 10 AL VIGENTE P.R.G.C.",
+                  "published_on": "2025-05-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/_CC-2025-00002.PDF",
+                      "name": "_CC-2025-00002",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "_CC-2025-00002 Firmata Digitalmente \u00B7 VARIANTE PARZIALE N. 10 AL VIGENTE P.R.G.C.",
+                  "published_on": "2025-05-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/CC-2025-00002.PDF.P7M",
+                      "name": "_CC-2025-00002 Firmata Digitalmente",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegati Prg Variante 10 \u00B7 VARIANTE PARZIALE N. 10 AL VIGENTE P.R.G.C.",
+                  "published_on": "2025-05-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegati%20Prg%20Variante%2010.zip",
+                      "name": "Allegati Prg Variante 10",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "Provvedimento finale organo tecnico \u00B7 VARIANTE PARZIALE N. 10 AL VIGENTE P.R.G.C.",
+                  "published_on": "2025-05-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/02%20provvedimento%20finale%20organo%20tecnico-signed.pdf",
+                      "name": "Provvedimento finale organo tecnico",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CC-2026-00006 \u00B7 Variante parziale n. 11 al vigente P.R.G.C.",
+                  "published_on": "2026-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/CC-2026-00006.PDF",
+                      "name": "CC-2026-00006",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CC-2026-00006.PDF.P7M \u00B7 Variante parziale n. 11 al vigente P.R.G.C.",
+                  "published_on": "2026-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/CC-2026-00006.PDF.P7M",
+                      "name": "CC-2026-00006.PDF.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione illustrativa \u00B7 Variante parziale n. 11 al vigente P.R.G.C.",
+                  "published_on": "2026-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Relazione%20illustrativa.pdf",
+                      "name": "Relazione illustrativa",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rapporto ambientale \u00B7 Variante parziale n. 11 al vigente P.R.G.C.",
+                  "published_on": "2026-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Rapporto%20ambientale.pdf",
+                      "name": "Rapporto ambientale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Verbale_OTC_VAS_variante_parziale_11-signed \u00B7 Variante parziale n. 11 al vigente P.R.G.C.",
+                  "published_on": "2026-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Verbale_OTC_VAS_variante_parziale_11-signed.pdf",
+                      "name": "Verbale_OTC_VAS_variante_parziale_11-signed",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Provvedimento_finale_OTC_VAS_variante_parziale_11-signed \u00B7 Variante parziale n. 11 al vigente P.R.G.C.",
+                  "published_on": "2026-04-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Provvedimento_finale_OTC_VAS_variante_parziale_11-signed.pdf",
+                      "name": "Provvedimento_finale_OTC_VAS_variante_parziale_11-signed",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.balocco.vc.it/Menu?IDDettaglio=260191",
+            "https://www.comune.balocco.vc.it/Menu?IDDettaglio=260256"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Informazioni ambientali_001",
+                  "published_on": "2026-10-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Informazioni%20ambientali_001.pdf",
+                      "name": "Informazioni ambientali_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Informazioni ambientali_001",
+                  "published_on": "2026-10-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Informazioni%20ambientali_001.pdf",
+                      "name": "Informazioni ambientali_001",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.balocco.vc.it/Menu?IDDettaglio=260197",
+            "https://www.comune.balocco.vc.it/Menu?IDDettaglio=260259",
+            "https://www.comune.balocco.vc.it/Menu?IDDettaglio=260220"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
       "istat_code": "002011",
       "name": "Bianze\u0027",
       "platform": "siscom",
@@ -4247,10 +6602,10 @@
       "name": "Borgo D\u0027Ale",
       "platform": "siscom",
       "transparency_url": "https://comune.borgodale.vc.it/Menu?IDVoceMenu=210594",
-      "discovered_at": "2026-12-21T08:51:45+00:00",
+      "discovered_at": "2026-12-21T11:46:01+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -4558,15 +6913,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://comune.borgodale.vc.it/Menu?IDDettaglio=210655"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -5907,10 +8281,10 @@
       "name": "Borgosesia",
       "platform": "siscom",
       "transparency_url": "https://www.comune.borgosesia.vc.it/Menu?IDVoceMenu=285107",
-      "discovered_at": "2026-12-21T08:52:26+00:00",
+      "discovered_at": "2026-12-21T11:46:02+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -6015,15 +8389,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.borgosesia.vc.it/Menu?IDDettaglio=285238"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 44,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 76,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -9864,10 +12257,10 @@
       "name": "Buronzo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.buronzo.vc.it/Menu?IDVoceMenu=257702",
-      "discovered_at": "2026-12-21T08:52:27+00:00",
+      "discovered_at": "2026-12-21T11:46:03+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -10130,15 +12523,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.buronzo.vc.it/Menu?IDDettaglio=257821"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 15,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -12721,10 +15133,10 @@
       "name": "Casanova Elvo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.casanovaelvo.vc.it/Menu?IDVoceMenu=254499",
-      "discovered_at": "2026-12-21T08:52:34+00:00",
+      "discovered_at": "2026-12-21T11:46:54+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -12736,7 +15148,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -12748,7 +15160,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -12856,7 +15268,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.casanovaelvo.vc.it/Menu?IDDettaglio=254582"
           ],
@@ -12864,7 +15276,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-18)"
         },
         {
           "dataset": "A06",
@@ -14005,10 +16417,10 @@
       "name": "Costanzana",
       "platform": "siscom",
       "transparency_url": "https://www.comune.costanzana.vc.it/Menu?IDVoceMenu=269821",
-      "discovered_at": "2026-12-21T08:52:51+00:00",
+      "discovered_at": "2026-12-21T11:46:54+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -14178,15 +16590,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.costanzana.vc.it/Menu?IDDettaglio=269893"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 17,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 15,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -19633,10 +22064,10 @@
       "name": "Formigliana",
       "platform": "siscom",
       "transparency_url": "https://www.comune.formigliana.vc.it/Menu?IDVoceMenu=279575",
-      "discovered_at": "2026-12-21T08:53:55+00:00",
+      "discovered_at": "2026-12-21T11:47:36+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -19908,15 +22339,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.formigliana.vc.it/Menu?IDDettaglio=279652"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -26667,10 +29117,10 @@
       "name": "Olcenengo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.olcenengo.vc.it/Menu?IDVoceMenu=274750",
-      "discovered_at": "2026-12-21T08:54:13+00:00",
+      "discovered_at": "2026-12-21T11:48:13+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -26682,7 +29132,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -26694,7 +29144,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -26847,7 +29297,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.olcenengo.vc.it/Menu?IDDettaglio=274828"
           ],
@@ -26855,7 +29305,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
         },
         {
           "dataset": "A06",
@@ -28864,10 +31314,10 @@
       "name": "Pertengo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.pertengo.vc.it/Menu?IDVoceMenu=360748",
-      "discovered_at": "2026-12-21T08:54:23+00:00",
+      "discovered_at": "2026-12-21T11:48:25+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -29139,15 +31589,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.pertengo.vc.it/Menu?IDDettaglio=360821"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -31115,10 +33584,10 @@
       "name": "Pezzana",
       "platform": "siscom",
       "transparency_url": "https://www.comune.pezzana.vc.it/Menu?IDVoceMenu=269344",
-      "discovered_at": "2026-12-21T08:54:43+00:00",
+      "discovered_at": "2026-12-21T11:48:31+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -31390,15 +33859,25 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.pezzana.vc.it/Menu?IDDettaglio=269412"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -32101,10 +34580,10 @@
       "name": "Prarolo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.prarolo.vc.it/Menu?IDVoceMenu=231217",
-      "discovered_at": "2026-12-21T08:55:03+00:00",
+      "discovered_at": "2026-12-21T11:48:35+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -32340,7 +34819,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.prarolo.vc.it/Menu?IDDettaglio=231288"
           ],
@@ -32348,7 +34827,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-17)"
         },
         {
           "dataset": "A06",
@@ -34511,11 +36990,11 @@
       "name": "Rassa",
       "platform": "siscom",
       "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=149934\u0026Portale=10166",
-      "discovered_at": "2026-12-21T05:44:49+00:00",
+      "discovered_at": "2026-12-21T12:49:02+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 3,
-      "reader_version": 1,
+      "failures": 4,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -34644,10 +37123,10 @@
       "name": "Roasio",
       "platform": "siscom",
       "transparency_url": "https://www.comune.roasio.vc.it/Menu?IDVoceMenu=240846",
-      "discovered_at": "2026-12-21T08:55:42+00:00",
+      "discovered_at": "2026-12-21T11:49:43+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -34939,15 +37418,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.roasio.vc.it/Menu?IDDettaglio=240982"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 14,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 19,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -37091,10 +39589,10 @@
       "name": "Rovasenda",
       "platform": "siscom",
       "transparency_url": "https://www.comune.rovasenda.vc.it/Menu?IDVoceMenu=348632",
-      "discovered_at": "2026-12-21T08:55:55+00:00",
+      "discovered_at": "2026-12-21T11:49:43+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -37106,7 +39604,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -37118,7 +39616,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -37764,10 +40262,10 @@
       "name": "Salasco",
       "platform": "siscom",
       "transparency_url": "https://www.comune.salasco.vc.it/Menu?IDVoceMenu=236201",
-      "discovered_at": "2026-12-21T08:55:56+00:00",
+      "discovered_at": "2026-12-21T11:49:47+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -37937,15 +40435,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.salasco.vc.it/Menu?IDDettaglio=236272"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 10,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -43932,10 +46449,10 @@
       "name": "Scopello",
       "platform": "siscom",
       "transparency_url": "https://www.comune.scopello.vc.it/Menu?IDVoceMenu=258288",
-      "discovered_at": "2026-12-21T08:56:38+00:00",
+      "discovered_at": "2026-12-21T11:50:03+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -43947,7 +46464,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -43959,7 +46476,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -45474,10 +47991,10 @@
       "name": "Serravalle Sesia",
       "platform": "siscom",
       "transparency_url": "https://www.comune.serravallesesia.vc.it/Menu?IDVoceMenu=95868",
-      "discovered_at": "2026-12-21T08:57:31+00:00",
+      "discovered_at": "2026-12-21T11:50:59+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -45868,15 +48385,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.serravallesesia.vc.it/Menu?IDDettaglio=96022"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 46,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 45,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -55259,10 +57795,10 @@
       "name": "Vocca",
       "platform": "siscom",
       "transparency_url": "https://www.comune.vocca.vc.it/Menu?IDVoceMenu=260791",
-      "discovered_at": "2026-12-21T08:57:41+00:00",
+      "discovered_at": "2026-12-21T11:51:33+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -55274,7 +57810,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -55286,7 +57822,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -56332,10 +58868,10 @@
       "name": "Cellioconbreia",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cellioconbreia.vc.it/Menu?IDVoceMenu=222712",
-      "discovered_at": "2026-12-21T08:58:12+00:00",
+      "discovered_at": "2026-12-21T11:52:01+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -56347,7 +58883,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -56359,7 +58895,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1796,10 +1796,10 @@
       "name": "Broni",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://broni.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T06:49:54+00:00",
+      "discovered_at": "2026-12-21T12:50:03+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 3,
+      "failures": 4,
       "reader_version": 1,
       "datasets": [
         {
@@ -1917,10 +1917,10 @@
       "name": "Casatisma",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscasatisma/listaservizi.aspx?U=1\u0026S=500",
-      "discovered_at": "2026-12-21T06:49:55+00:00",
+      "discovered_at": "2026-12-21T12:50:05+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 3,
+      "failures": 4,
       "reader_version": 1,
       "datasets": [
         {
@@ -4641,10 +4641,10 @@
       "name": "Cergnago",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cergnago.pv.it/Menu?IDVoceMenu=357732",
-      "discovered_at": "2026-12-21T09:36:43+00:00",
+      "discovered_at": "2026-12-21T12:21:36+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -4656,7 +4656,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -4668,7 +4668,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -11262,10 +11262,10 @@
       "name": "Cilavegna",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cilavegna.pv.it/Menu?IDVoceMenu=306909",
-      "discovered_at": "2026-12-21T09:36:58+00:00",
+      "discovered_at": "2026-12-21T12:21:48+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -11437,15 +11437,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.cilavegna.pv.it/Menu?IDDettaglio=306970"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -32489,10 +32508,10 @@
       "name": "Vidigulfo",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://vidigulfo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T06:49:58+00:00",
+      "discovered_at": "2026-12-21T12:50:08+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 3,
+      "failures": 4,
       "reader_version": 1,
       "datasets": [
         {
@@ -34091,10 +34110,10 @@
       "name": "Voghera",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://voghera.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T06:49:59+00:00",
+      "discovered_at": "2026-12-21T12:50:10+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 3,
+      "failures": 4,
       "reader_version": 1,
       "datasets": [
         {

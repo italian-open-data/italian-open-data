@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T10:36:16+00:00",
+  "generated_at": "2026-12-21T12:53:39+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T10:36:28+00:00",
+  "links_checked_at": "2026-12-21T12:53:46+00:00",
   "municipalities": [
     {
       "istat_code": "009001",
@@ -3771,25 +3771,19 @@
       "directory": "territories/07-liguria/009-savona/009007-arnasco",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 40,
       "categories": {
         "A": 0,
-        "B": 0,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 3,
+      "missing": 9,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
-      "access": {
-        "scope": "website",
-        "reason": "unreachable",
-        "problem": "website: HTTP 301",
-        "surveyed_at": "2026-12-21T05:43:20+00:00"
-      },
-      "links_total": 0,
+      "to_verify": 18,
+      "unreadable": 0,
+      "links_total": 7,
       "links_working": 0,
       "datasets": [
         {
@@ -3800,7 +3794,7 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026",
@@ -3811,7 +3805,7 @@
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
           ]
         },
         {
@@ -3822,7 +3816,7 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2025",
@@ -3833,7 +3827,7 @@
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
           ]
         },
         {
@@ -3844,18 +3838,56 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/A03-payments-data.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://amministrazionetrasparente.comune.arnasco.sv.it/portals/20047/SiscomArchivio/8/ELENCO_FATTURE_1TRIM2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://amministrazionetrasparente.comune.arnasco.sv.it/portals/20047/SiscomArchivio/8/ELENCO_FATTURE_2TRIM2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://amministrazionetrasparente.comune.arnasco.sv.it/portals/20047/SiscomArchivio/8/ELENCO_FATTURE_3TRIM2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -3866,18 +3898,56 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://amministrazionetrasparente.comune.arnasco.sv.it/portals/20047/SiscomArchivio/8/STOCK_DEBITO_1TRIM2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://amministrazionetrasparente.comune.arnasco.sv.it/portals/20047/SiscomArchivio/8/STOCK_DEBITO_2TRIM2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://amministrazionetrasparente.comune.arnasco.sv.it/portals/20047/SiscomArchivio/8/STOCK_DEBITO_3TRIM2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -3888,7 +3958,7 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2025",
@@ -3899,7 +3969,7 @@
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
           ]
         },
         {
@@ -3910,18 +3980,46 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://amministrazionetrasparente.comune.arnasco.sv.it/portals/20047/SiscomArchivio/8/GC-2025-00016-A1_002.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -3932,7 +4030,7 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026-Q3",
@@ -3943,7 +4041,7 @@
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Publish \u0022Staff absence rates\u0022 as CSV."
           ]
         },
         {
@@ -3954,7 +4052,7 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2025",
@@ -3965,7 +4063,7 @@
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
           ]
         },
         {
@@ -3976,7 +4074,7 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026",
@@ -3987,7 +4085,7 @@
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Publish \u0022Public works programme\u0022 as CSV."
           ]
         },
         {
@@ -3998,7 +4096,7 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "links_total": 0,
@@ -4007,7 +4105,7 @@
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
           ]
         },
         {
@@ -4018,7 +4116,7 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "links_total": 0,
@@ -4027,7 +4125,7 @@
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Publish \u0022Environmental information\u0022 as CSV."
           ]
         },
         {
@@ -4038,7 +4136,7 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026",
@@ -4049,7 +4147,7 @@
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Publish \u0022Integrated activity and organisation plan (PIAO)\u0022 as PDF."
           ]
         },
         {
@@ -4060,17 +4158,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -4080,17 +4175,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -4100,9 +4192,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -4110,9 +4201,7 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -4122,17 +4211,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -4142,17 +4228,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -4162,17 +4245,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -4182,17 +4262,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -4202,17 +4279,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -4222,17 +4296,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009007-arnasco/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -7723,7 +7794,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-21T05:43:20+00:00"
+        "surveyed_at": "2026-12-21T11:05:14+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -10279,19 +10350,19 @@
       "directory": "territories/07-liguria/009-savona/009016-calice-ligure",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 11,
+      "published": 12,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 40,
+      "links_total": 41,
       "links_working": 0,
       "datasets": [
         {
@@ -10562,16 +10633,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009016-calice-ligure/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.calice-ligure.sv.it/Menu?IDDettaglio=239577",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -11332,8 +11437,8 @@
       "access": {
         "scope": "website",
         "reason": "unreachable",
-        "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T05:43:21+00:00"
+        "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS)",
+        "surveyed_at": "2026-12-21T11:05:15+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -12564,7 +12669,7 @@
       "directory": "territories/07-liguria/009-savona/009019-casanova-lerrone",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
@@ -12572,9 +12677,9 @@
       },
       "datasets_total": 30,
       "published": 4,
-      "missing": 5,
+      "missing": 6,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
       "links_total": 10,
       "links_working": 0,
@@ -12707,8 +12812,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -12716,7 +12822,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009019-casanova-lerrone/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -13317,7 +13425,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T05:43:21+00:00"
+        "surveyed_at": "2026-12-21T11:05:15+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -13927,7 +14035,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T05:43:24+00:00"
+        "surveyed_at": "2026-12-21T11:05:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -16306,7 +16414,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T05:43:28+00:00"
+        "surveyed_at": "2026-12-21T11:05:18+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -26188,8 +26296,8 @@
       "access": {
         "scope": "website",
         "reason": "unreachable",
-        "problem": "website: HTTP 302",
-        "surveyed_at": "2026-12-21T05:43:28+00:00"
+        "problem": "website: no answer within 25 s",
+        "surveyed_at": "2026-12-21T11:05:20+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -26826,7 +26934,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T05:43:30+00:00"
+        "surveyed_at": "2026-12-21T11:05:21+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -30530,7 +30638,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T05:43:30+00:00"
+        "surveyed_at": "2026-12-21T11:05:24+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -34956,7 +35064,7 @@
       "directory": "territories/07-liguria/009-savona/009054-roccavignale",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
@@ -34964,9 +35072,9 @@
       },
       "datasets_total": 30,
       "published": 3,
-      "missing": 6,
+      "missing": 7,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
       "links_total": 5,
       "links_working": 0,
@@ -35064,8 +35172,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -35073,7 +35182,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009054-roccavignale/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -37357,9 +37468,9 @@
       "unreadable": 21,
       "access": {
         "scope": "website",
-        "reason": "unreachable",
-        "problem": "website: HTTP 301",
-        "surveyed_at": "2026-12-21T05:43:31+00:00"
+        "reason": "refused",
+        "problem": "website: HTTP 401",
+        "surveyed_at": "2026-12-21T11:05:27+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -37383,7 +37494,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37405,7 +37516,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37427,7 +37538,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37449,7 +37560,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37471,7 +37582,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37493,7 +37604,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37515,7 +37626,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37537,7 +37648,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37559,7 +37670,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37579,7 +37690,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37599,7 +37710,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37621,7 +37732,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37641,7 +37752,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37661,7 +37772,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37683,7 +37794,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37703,7 +37814,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37723,7 +37834,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37743,7 +37854,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37763,7 +37874,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37783,7 +37894,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -37803,7 +37914,7 @@
           "record_file": "territories/07-liguria/009-savona/009058-stella/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {

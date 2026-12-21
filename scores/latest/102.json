@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T10:36:16+00:00",
+  "generated_at": "2026-12-21T12:53:39+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T10:36:28+00:00",
+  "links_checked_at": "2026-12-21T12:53:46+00:00",
   "municipalities": [
     {
       "istat_code": "102001",
@@ -28162,7 +28162,7 @@
       "directory": "territories/18-calabria/102-vibo-valentia/102045-vallelonga",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
@@ -28170,9 +28170,9 @@
       },
       "datasets_total": 30,
       "published": 3,
-      "missing": 8,
+      "missing": 9,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
       "links_total": 4,
       "links_working": 0,
@@ -28334,8 +28334,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -28343,7 +28344,9 @@
           "available_anywhere": false,
           "record_file": "territories/18-calabria/102-vibo-valentia/102045-vallelonga/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",

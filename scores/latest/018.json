@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T10:36:16+00:00",
+  "generated_at": "2026-12-21T12:53:39+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T10:36:28+00:00",
+  "links_checked_at": "2026-12-21T12:53:46+00:00",
   "municipalities": [
     {
       "istat_code": "018001",
@@ -4193,7 +4193,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T05:58:59+00:00"
+        "surveyed_at": "2026-12-21T11:07:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -28912,22 +28912,22 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/018-pavia/018050-cilavegna",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 30,
+      "publication_index": 9.8,
+      "coverage_index": 10,
+      "census_progress": 33.3,
       "categories": {
-        "A": 0,
+        "A": 9.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
+      "published": 10,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 34,
-      "links_working": 0,
+      "links_total": 35,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -29095,16 +29095,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/018-pavia/018050-cilavegna/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -31018,7 +31047,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T05:59:00+00:00"
+        "surveyed_at": "2026-12-21T11:07:45+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -45100,7 +45129,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T05:59:06+00:00"
+        "surveyed_at": "2026-12-21T11:07:45+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -87150,7 +87179,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
-        "surveyed_at": "2026-12-21T05:59:06+00:00"
+        "surveyed_at": "2026-12-21T11:07:48+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -96616,7 +96645,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid)",
-        "surveyed_at": "2026-12-21T05:59:08+00:00"
+        "surveyed_at": "2026-12-21T11:07:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -99022,7 +99051,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T05:59:09+00:00"
+        "surveyed_at": "2026-12-21T11:07:50+00:00"
       },
       "links_total": 0,
       "links_working": 0,

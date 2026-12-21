@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T10:36:16+00:00",
+  "generated_at": "2026-12-21T12:53:39+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T10:36:28+00:00",
+  "links_checked_at": "2026-12-21T12:53:46+00:00",
   "municipalities": [
     {
       "istat_code": "005001",
@@ -6958,7 +6958,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T05:25:35+00:00"
+        "surveyed_at": "2026-12-21T10:47:06+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -11876,22 +11876,22 @@
       "region": "Piemonte",
       "size_class": "medium",
       "directory": "territories/01-piemonte/005-asti/005017-canelli",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 30,
+      "publication_index": 9.3,
+      "coverage_index": 10,
+      "census_progress": 33.3,
       "categories": {
-        "A": 0,
+        "A": 9.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 4,
+      "published": 5,
       "missing": 5,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 11,
-      "links_working": 0,
+      "links_total": 12,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -11983,16 +11983,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005017-canelli/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -12620,19 +12649,19 @@
       "directory": "territories/01-piemonte/005-asti/005018-cantarana",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 4,
+      "published": 5,
       "missing": 5,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 17,
+      "links_total": 18,
       "links_working": 0,
       "datasets": [
         {
@@ -12817,16 +12846,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005018-cantarana/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.cantarana.at.it/Menu?IDDettaglio=242337",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -15392,7 +15455,7 @@
         "scope": "website",
         "reason": "server_error",
         "problem": "website: HTTP 500",
-        "surveyed_at": "2026-12-21T05:25:35+00:00"
+        "surveyed_at": "2026-12-21T10:47:06+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -19370,19 +19433,19 @@
       "directory": "territories/01-piemonte/005-asti/005026-castellero",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 33.3,
+      "census_progress": 36.7,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 29,
+      "links_total": 30,
       "links_working": 0,
       "datasets": [
         {
@@ -19567,16 +19630,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005026-castellero/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.castellero.at.it/Menu?IDDettaglio=244537",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -31063,7 +31160,7 @@
       "directory": "territories/01-piemonte/005-asti/005040-cisterna-d-asti",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 26.7,
+      "census_progress": 30,
       "categories": {
         "A": 0,
         "B": null,
@@ -31071,9 +31168,9 @@
       },
       "datasets_total": 30,
       "published": 6,
-      "missing": 2,
+      "missing": 3,
       "not_applicable": 0,
-      "to_verify": 22,
+      "to_verify": 21,
       "unreadable": 0,
       "links_total": 27,
       "links_working": 0,
@@ -31244,8 +31341,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -31253,7 +31351,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005040-cisterna-d-asti/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -38836,19 +38936,19 @@
       "directory": "territories/01-piemonte/005-asti/005051-cunico",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 26.7,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
-      "missing": 2,
+      "published": 7,
+      "missing": 3,
       "not_applicable": 0,
-      "to_verify": 22,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 20,
+      "links_total": 21,
       "links_working": 0,
       "datasets": [
         {
@@ -38979,8 +39079,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -38988,7 +39089,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005051-cunico/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -39318,16 +39421,47 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005051-cunico/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.cunico.at.it/portals/2015/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_Cunico.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -48095,19 +48229,19 @@
       "directory": "territories/01-piemonte/005-asti/005062-maretto",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 4,
+      "published": 5,
       "missing": 5,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 17,
+      "links_total": 18,
       "links_working": 0,
       "datasets": [
         {
@@ -48292,16 +48426,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005062-maretto/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.maretto.at.it/Menu?IDDettaglio=245580",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -48867,19 +49035,19 @@
       "directory": "territories/01-piemonte/005-asti/005063-moasca",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 23.3,
+      "census_progress": 26.7,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 5,
+      "published": 6,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 23,
+      "to_verify": 22,
       "unreadable": 0,
-      "links_total": 10,
+      "links_total": 11,
       "links_working": 0,
       "datasets": [
         {
@@ -48997,16 +49165,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005063-moasca/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.moasca.at.it/Menu?IDDettaglio=93011",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -49621,7 +49823,7 @@
       "directory": "territories/01-piemonte/005-asti/005064-mombaldone",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 20,
+      "census_progress": 23.3,
       "categories": {
         "A": 0,
         "B": null,
@@ -49629,9 +49831,9 @@
       },
       "datasets_total": 30,
       "published": 3,
-      "missing": 3,
+      "missing": 4,
       "not_applicable": 0,
-      "to_verify": 24,
+      "to_verify": 23,
       "unreadable": 0,
       "links_total": 10,
       "links_working": 0,
@@ -49779,8 +49981,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -49788,7 +49991,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005064-mombaldone/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -52297,19 +52502,19 @@
       "directory": "territories/01-piemonte/005-asti/005067-monale",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 28,
+      "links_total": 29,
       "links_working": 0,
       "datasets": [
         {
@@ -52494,16 +52699,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005067-monale/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.monale.at.it/Menu?IDDettaglio=242502",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -59021,19 +59260,19 @@
       "directory": "territories/01-piemonte/005-asti/005075-montechiaro-d-asti",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
+      "published": 10,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 42,
+      "links_total": 43,
       "links_working": 0,
       "datasets": [
         {
@@ -59256,16 +59495,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005075-montechiaro-d-asti/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.montechiarodasti.at.it/Menu?IDDettaglio=136631",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -63208,7 +63481,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T05:25:38+00:00"
+        "surveyed_at": "2026-12-21T10:47:08+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -63829,7 +64102,7 @@
       "directory": "territories/01-piemonte/005-asti/005083-penango",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 33.3,
+      "census_progress": 36.7,
       "categories": {
         "A": 0,
         "B": null,
@@ -63837,9 +64110,9 @@
       },
       "datasets_total": 30,
       "published": 7,
-      "missing": 3,
+      "missing": 4,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
       "links_total": 34,
       "links_working": 0,
@@ -64127,8 +64400,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -64136,7 +64410,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005083-penango/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -71224,19 +71500,19 @@
       "directory": "territories/01-piemonte/005-asti/005091-roatto",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 5,
+      "published": 6,
       "missing": 4,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 22,
+      "links_total": 23,
       "links_working": 0,
       "datasets": [
         {
@@ -71421,16 +71697,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005091-roatto/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.roatto.at.it/Menu?IDDettaglio=244723",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -79750,19 +80060,19 @@
       "directory": "territories/01-piemonte/005-asti/005101-san-paolo-solbrito",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 26.7,
+      "census_progress": 30,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
+      "published": 7,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 22,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 26,
+      "links_total": 27,
       "links_working": 0,
       "datasets": [
         {
@@ -79982,16 +80292,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005101-san-paolo-solbrito/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.sanpaolosolbrito.at.it/Menu?IDDettaglio=244870",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -80626,7 +80970,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T05:25:39+00:00"
+        "surveyed_at": "2026-12-21T10:47:09+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -82183,7 +82527,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T05:25:39+00:00"
+        "surveyed_at": "2026-12-21T10:47:09+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -85487,7 +85831,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T05:25:40+00:00"
+        "surveyed_at": "2026-12-21T10:47:10+00:00"
       },
       "links_total": 0,
       "links_working": 0,

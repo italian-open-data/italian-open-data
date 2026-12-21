@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -6735,157 +6735,589 @@
       "name": "Gallodoro",
       "platform": "siscom",
       "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10211",
-      "discovered_at": "2026-12-17T18:24:57+00:00",
+      "discovered_at": "2026-12-21T12:30:35+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=230222\u0026Portale=10211"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "delibera di giunta bilancio di previsione 2025",
+                  "published_on": "2025-03-13",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/deliberadigiunta.PDF",
+                      "name": "delibera di giunta bilancio di previsione 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "bilancio di previsione 2025",
+                  "published_on": "2025-08-19",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/bilancio2025_001.pdf",
+                      "name": "bilancio di previsione 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "bilancio di previsione 2024",
+                  "published_on": "2024-11-14",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/bilanciodiprevisione2024.pdf",
+                      "name": "bilancio di previsione 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "bilancio di previsione anno 2023",
+                  "published_on": "2024-11-14",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/bilanciodiprevisione2023.pdf",
+                      "name": "bilancio di previsione anno 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=230222\u0026Portale=10211"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "rendiconto di gestione anno 2024",
+                  "published_on": "2025-08-19",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/allegatirendiconto.pdf",
+                      "name": "rendiconto di gestione anno 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "rendiconto di gestione 2023",
+                  "published_on": "2024-11-14",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/rendicontodigestione2023.pdf",
+                      "name": "rendiconto di gestione 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "rendiconto di gestione anno 2022",
+                  "published_on": "2024-11-14",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/rendicontodigestione2022.pdf",
+                      "name": "rendiconto di gestione anno 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "determina rendiconto di gestione"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=230234\u0026Portale=10211"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "dati pagamenti 2022",
+                  "published_on": "2024-11-20",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/datipagamenti2022.pdf",
+                      "name": "dati pagamenti 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "dati pagamenti 2021",
+                  "published_on": "2024-11-20",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/datipagamenti2021.pdf",
+                      "name": "dati pagamenti 2021",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=230236\u0026Portale=10211"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "tempestivit\u00E0 dei pagamenti 2024",
+                  "published_on": "2024-11-19",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/tempestivitpagamenti2024.pdf",
+                      "name": "tempestivit\u00E0 dei pagamenti 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "tempestiv\u00E0 pagamenti 2024",
+                  "published_on": "2024-11-19",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/ammtrasp_130_0_29044.pdf",
+                      "name": "tempestiv\u00E0 pagamenti 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "tempestivit\u00E0 dei pagamenti 2023",
+                  "published_on": "2024-11-19",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/tempestivitpagamenti2023.pdf",
+                      "name": "tempestivit\u00E0 dei pagamenti 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "tempestivit\u00E0 dei pagamenti 2022",
+                  "published_on": "2024-11-19",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/tempestivitpagamenti2022.pdf",
+                      "name": "tempestivit\u00E0 dei pagamenti 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=230221\u0026Portale=10211"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "without_period_withheld": 17,
+          "withheld_formats": [
+            "PDF"
+          ]
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=230197\u0026Portale=10211"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=230199\u0026Portale=10211"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "tassi di assenza",
+            "tassi di assenza 2"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=230224\u0026Portale=10211"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "piano di valorizzazione e alienazione 2024",
+                  "published_on": "2024-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/pianovalorizzazioniealienazioni2024.pdf",
+                      "name": "piano di valorizzazione e alienazione 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "inventario 2023",
+                  "published_on": "2024-11-21",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/inventarioanno2023.pdf",
+                      "name": "inventario 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "piano di valorizzazione e alienazione 2023",
+                  "published_on": "2024-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/pianovalizzazioniealienazioni2023.pdf",
+                      "name": "piano di valorizzazione e alienazione 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "inventario 2022",
+                  "published_on": "2024-11-21",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/inventario2022.pdf",
+                      "name": "inventario 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "patrimonio immobiliare 2022",
+                  "published_on": "2024-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/pianovalorizzazioniealienazioni2022.pdf",
+                      "name": "patrimonio immobiliare 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=230239\u0026Portale=10211"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "lavori pubblici 2024-2026",
+                  "published_on": "2024-11-19",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/lavoripubblici2024-2026.pdf",
+                      "name": "lavori pubblici 2024-2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "lavori pubblici 2023-2025",
+                  "published_on": "2024-11-19",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/ammtrasp_2023-2025.pdf",
+                      "name": "lavori pubblici 2023-2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "lavori pubblici",
+                  "published_on": "2024-11-19",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/lavoripubblici2022-2024_001.pdf",
+                      "name": "lavori pubblici",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=230178\u0026Portale=10211"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=230179\u0026Portale=10211"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=230183\u0026Portale=10211",
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=230245\u0026Portale=10211",
             "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/SCHEMAPIAO26-28.pdf",
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=230206\u0026Portale=10211"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "piao 2023-2025",
+                  "published_on": "2024-11-21",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/piao2023-25.pdf",
+                      "name": "piao 2023-2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: blocked by robots.txt"
         }
       ]
     },
@@ -10180,10 +10612,10 @@
       "name": "Mandanici",
       "platform": "wordpress-agid",
       "transparency_url": "https://comune.mandanici.me.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T18:30:14+00:00",
+      "discovered_at": "2026-12-21T12:30:41+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -10195,7 +10627,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A02",
@@ -10207,7 +10639,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A03",
@@ -10219,7 +10651,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A04",
@@ -10232,7 +10664,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A05",
@@ -10255,7 +10687,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A07",
@@ -10267,7 +10699,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A08",
@@ -10279,7 +10711,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A09",
@@ -10291,7 +10723,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A10",
@@ -10303,7 +10735,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A11",
@@ -10315,7 +10747,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A12",
@@ -10329,7 +10761,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         }
       ]
     },
@@ -10338,10 +10770,10 @@
       "name": "Mazzarra\u0027 Sant\u0027Andrea",
       "platform": "wordpress-agid",
       "transparency_url": "https://comune.mazzarrasantandrea.me.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T18:31:02+00:00",
+      "discovered_at": "2026-12-21T12:30:54+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -10353,7 +10785,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A02",
@@ -10365,7 +10797,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A03",
@@ -10377,7 +10809,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A04",
@@ -10390,7 +10822,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A05",
@@ -10413,7 +10845,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A07",
@@ -10425,7 +10857,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A08",
@@ -10437,7 +10869,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A09",
@@ -10449,7 +10881,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A10",
@@ -10461,7 +10893,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A11",
@@ -10473,7 +10905,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A12",
@@ -10487,7 +10919,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         }
       ]
     },
@@ -20368,10 +20800,10 @@
       "name": "Roccalumera",
       "platform": "wordpress-agid",
       "transparency_url": "https://comune.roccalumera.me.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T18:56:39+00:00",
+      "discovered_at": "2026-12-21T12:31:30+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -20383,7 +20815,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A02",
@@ -20395,7 +20827,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A03",
@@ -20407,7 +20839,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A04",
@@ -20420,7 +20852,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A05",
@@ -20443,7 +20875,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A07",
@@ -20455,7 +20887,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A08",
@@ -20467,7 +20899,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A09",
@@ -20479,7 +20911,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A10",
@@ -20491,7 +20923,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A11",
@@ -20503,7 +20935,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A12",
@@ -20517,7 +20949,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         }
       ]
     },
@@ -20526,34 +20958,32 @@
       "name": "Rometta",
       "platform": "siscom",
       "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10192",
-      "discovered_at": "2026-12-17T18:57:29+00:00",
+      "discovered_at": "2026-12-21T12:31:47+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222632\u0026Portale=10192"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222632\u0026Portale=10192"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
@@ -20566,112 +20996,247 @@
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222646\u0026Portale=10192"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222631\u0026Portale=10192"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222607\u0026Portale=10192"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222609\u0026Portale=10192"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222634\u0026Portale=10192"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano delle alienazioni e valorizzazioni 2027",
+                  "published_on": "2026-11-19",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10192/SiscomArchivio/8/2027_Pianodellealienazionievalorizzazioni.pdf",
+                      "name": "Piano delle alienazioni e valorizzazioni 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ELENCO BENI IMMOBILI",
+                  "published_on": "2023-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10192/SiscomArchivio/8/2020_Pianodellealienazionievalorizzazioni_agg_SET_2020_all_proposta_CC.pdf",
+                      "name": "ELENCO BENI IMMOBILI",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2017",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto Patrimonio 2017",
+                  "published_on": "2023-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10192/SiscomArchivio/8/_CONTODELPATRIMONIO_agg_2017_con_allegati.pdf",
+                      "name": "Conto Patrimonio 2017",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "inventario beni immobili"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222649\u0026Portale=10192"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222588\u0026Portale=10192"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222589\u0026Portale=10192"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222655\u0026Portale=10192",
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222616\u0026Portale=10192"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024 - 2026",
+                  "published_on": "2024-05-21",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10192/SiscomArchivio/8/PIAO2024-2026_001.pdf",
+                      "name": "PIAO 2024 - 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (P.I.A.O.) 2023-2025",
+                  "published_on": "2023-12-29",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10192/SiscomArchivio/8/01-2023-84.rar",
+                      "name": "APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (P.I.A.O.) 2023-2025",
+                      "format": "RAR"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u2019 ED ORGANIZZAZIONE (P.I.A.O.)",
+                  "published_on": "2023-12-29",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10192/SiscomArchivio/8/02-PIAO2022.pdf",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u2019 ED ORGANIZZAZIONE (P.I.A.O.)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     },
@@ -24682,10 +25247,10 @@
       "name": "Saponara",
       "platform": "wordpress-agid",
       "transparency_url": "https://amministrazionetrasparente.servizipa.cloud/saponara/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T19:06:10+00:00",
+      "discovered_at": "2026-12-21T12:32:44+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -24697,7 +25262,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A02",
@@ -24709,7 +25274,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A03",
@@ -24721,7 +25286,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A04",
@@ -24734,7 +25299,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A05",
@@ -24746,7 +25311,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A06",
@@ -24760,7 +25325,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A07",
@@ -24772,7 +25337,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A08",
@@ -24784,7 +25349,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A09",
@@ -24796,7 +25361,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A10",
@@ -24808,7 +25373,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A11",
@@ -24820,7 +25385,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A12",
@@ -24834,7 +25399,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         }
       ]
     },
@@ -29630,10 +30195,10 @@
       "name": "Terme Vigliatore",
       "platform": "wordpress-agid",
       "transparency_url": "https://comune.termevigliatore.me.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T19:10:45+00:00",
+      "discovered_at": "2026-12-21T12:32:45+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -29645,7 +30210,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A02",
@@ -29657,7 +30222,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A03",
@@ -29669,7 +30234,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A04",
@@ -29682,7 +30247,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A05",
@@ -29694,7 +30259,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A06",
@@ -29708,7 +30273,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A07",
@@ -29720,7 +30285,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A08",
@@ -29732,7 +30297,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A09",
@@ -29744,7 +30309,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A10",
@@ -29756,7 +30321,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A11",
@@ -29768,7 +30333,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A12",
@@ -29782,7 +30347,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         }
       ]
     }

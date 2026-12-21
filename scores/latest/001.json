@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T10:36:16+00:00",
+  "generated_at": "2026-12-21T12:53:39+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T10:36:28+00:00",
+  "links_checked_at": "2026-12-21T12:53:46+00:00",
   "municipalities": [
     {
       "istat_code": "001001",
@@ -20351,7 +20351,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-21T05:25:04+00:00"
+        "surveyed_at": "2026-12-21T10:46:36+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -39752,19 +39752,19 @@
       "directory": "territories/01-piemonte/001-torino/001064-castagneto-po",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 26.7,
+      "census_progress": 30,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 22,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 30,
+      "links_total": 31,
       "links_working": 0,
       "datasets": [
         {
@@ -39933,16 +39933,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001064-castagneto-po/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.castagnetopo.to.it/Menu?IDDettaglio=107345",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -42916,19 +42950,19 @@
       "directory": "territories/01-piemonte/001-torino/001068-castiglione-torinese",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 28,
+      "links_total": 29,
       "links_working": 0,
       "datasets": [
         {
@@ -43097,16 +43131,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001068-castiglione-torinese/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.castiglionetorinese.to.it/Menu?IDDettaglio=240147",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -54573,19 +54641,19 @@
       "directory": "territories/01-piemonte/001-torino/001085-cinzano",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 23.3,
+      "census_progress": 26.7,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
+      "published": 7,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 23,
+      "to_verify": 22,
       "unreadable": 0,
-      "links_total": 19,
+      "links_total": 20,
       "links_working": 0,
       "datasets": [
         {
@@ -54754,16 +54822,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001085-cinzano/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.cinzano.to.it/Menu?IDDettaglio=267431",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -62448,19 +62550,19 @@
       "directory": "territories/01-piemonte/001-torino/001097-cumiana",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 33.3,
+      "census_progress": 36.7,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 38,
+      "links_total": 39,
       "links_working": 0,
       "datasets": [
         {
@@ -62675,16 +62777,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001097-cumiana/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.cumiana.to.it/Menu?IDDettaglio=263083",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -63945,22 +64081,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/001-torino/001099-druento",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 26.7,
+      "publication_index": 10.2,
+      "coverage_index": 11.1,
+      "census_progress": 30,
       "categories": {
-        "A": 0,
+        "A": 10.2,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 22,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 38,
-      "links_working": 0,
+      "links_total": 39,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -64128,16 +64264,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/001-torino/001099-druento/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -77934,22 +78099,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/001-torino/001122-inverso-pinasca",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 30,
+      "publication_index": 9.3,
+      "coverage_index": 10,
+      "census_progress": 33.3,
       "categories": {
-        "A": 0,
+        "A": 9.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 22,
-      "links_working": 0,
+      "links_total": 23,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -78168,16 +78333,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/001-torino/001122-inverso-pinasca/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -78810,7 +79004,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-21T05:25:06+00:00"
+        "surveyed_at": "2026-12-21T10:46:38+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -83155,22 +83349,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/001-torino/001129-lauriano",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 36.7,
+      "publication_index": 7.6,
+      "coverage_index": 8.3,
+      "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 7.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
+      "published": 10,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 29,
-      "links_working": 0,
+      "links_total": 30,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -83344,16 +83538,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/001-torino/001129-lauriano/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -84660,19 +84883,19 @@
       "directory": "territories/01-piemonte/001-torino/001131-lemie",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 29,
+      "links_total": 30,
       "links_working": 0,
       "datasets": [
         {
@@ -84846,16 +85069,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001131-lemie/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.lemie.to.it/Menu?IDDettaglio=211392",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -87840,19 +88097,19 @@
       "directory": "territories/01-piemonte/001-torino/001136-lombriasco",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 36.7,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 10,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 25,
+      "links_total": 34,
       "links_working": 0,
       "datasets": [
         {
@@ -88014,16 +88271,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001136-lombriasco/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.lombriasco.to.it/Menu?IDDettaglio=237496",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -88056,39 +88347,54 @@
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2024",
+          "latest_listed_period": "2027",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "format_class": "none",
-          "links_total": 5,
+          "links_total": 8,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001136-lombriasco/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [
             {
-              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/modello_2022_C_3881_1_RALN.pdf",
+              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027%20-%20Lombriasco.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-21T12:53:46+00:00"
             },
             {
-              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/gc-2023-00033.pdf",
+              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027.docx",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-21T12:53:46+00:00"
             },
             {
-              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/PRGC-2023-00034-A1.pdf",
+              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Piao%20%202025%202027.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-21T12:53:46+00:00"
             },
             {
-              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/modello_2023_C_3881_1_RALN.pdf",
+              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Avviso%20di%20pubblicazione.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-21T12:53:46+00:00"
             },
             {
-              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/modello_2024_C_3881_1_RALN.pdf",
+              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_Lombriasco.docx",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-15.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Avviso%20definitivo.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Modello%20definitivo.doc",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
             }
           ],
           "actions": [
@@ -88388,16 +88694,67 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001136-lombriasco/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/PIAO%202024-2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Piao%20%202025%202027.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-15.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/piao%20%202026%202028_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-3.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -88744,7 +89101,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T05:25:08+00:00"
+        "surveyed_at": "2026-12-21T10:46:38+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -91150,7 +91507,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T05:25:08+00:00"
+        "surveyed_at": "2026-12-21T10:46:38+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -106405,19 +106762,19 @@
       "directory": "territories/01-piemonte/001-torino/001168-none",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 33.3,
+      "census_progress": 36.7,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 26,
+      "links_total": 27,
       "links_working": 0,
       "datasets": [
         {
@@ -106592,16 +106949,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001168-none/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.none.to.it/Menu?IDDettaglio=210308",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -115379,19 +115770,19 @@
       "directory": "territories/01-piemonte/001-torino/001181-pavone-canavese",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 4,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 26,
+      "links_total": 27,
       "links_working": 0,
       "datasets": [
         {
@@ -115566,16 +115957,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001181-pavone-canavese/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=48702\u0026Portale=10081",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -116271,19 +116696,19 @@
       "directory": "territories/01-piemonte/001-torino/001183-pecetto-torinese",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 31,
+      "links_total": 32,
       "links_working": 0,
       "datasets": [
         {
@@ -116420,16 +116845,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001183-pecetto-torinese/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://amministrazionetrasparente.comune.pecetto.to.it/Menu?IDDettaglio=320826",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -122595,19 +123054,19 @@
       "directory": "territories/01-piemonte/001-torino/001193-piobesi-torinese",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
+      "published": 10,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 33,
+      "links_total": 34,
       "links_working": 0,
       "datasets": [
         {
@@ -122782,16 +123241,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001193-piobesi-torinese/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.piobesi.to.it/Menu?IDDettaglio=218419",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -134993,19 +135486,19 @@
       "directory": "territories/01-piemonte/001-torino/001213-rivalba",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 36,
+      "links_total": 37,
       "links_working": 0,
       "datasets": [
         {
@@ -135190,16 +135683,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001213-rivalba/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.rivalba.to.it/Menu?IDDettaglio=214745",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -141095,19 +141622,19 @@
       "directory": "territories/01-piemonte/001-torino/001222-roletto",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 28,
+      "links_total": 29,
       "links_working": 0,
       "datasets": [
         {
@@ -141271,16 +141798,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001222-roletto/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.roletto.to.it/Menu?IDDettaglio=261357",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -156299,7 +156860,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T05:25:13+00:00"
+        "surveyed_at": "2026-12-21T10:46:39+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -160449,19 +161010,19 @@
       "directory": "territories/01-piemonte/001-torino/001250-san-pietro-val-lemina",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
+      "published": 10,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 42,
+      "links_total": 43,
       "links_working": 0,
       "datasets": [
         {
@@ -160656,16 +161217,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001250-san-pietro-val-lemina/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.sanpietrovallemina.to.it/Menu?IDDettaglio=248160",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -162017,19 +162612,19 @@
       "directory": "territories/01-piemonte/001-torino/001252-san-raffaele-cimena",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 26.7,
+      "census_progress": 30,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 22,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 35,
+      "links_total": 36,
       "links_working": 0,
       "datasets": [
         {
@@ -162203,16 +162798,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001252-san-raffaele-cimena/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.sanraffaelecimena.to.it/Menu?IDDettaglio=219869",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -162952,19 +163581,19 @@
       "directory": "territories/01-piemonte/001-torino/001253-san-sebastiano-da-po",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 33.3,
+      "census_progress": 36.7,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 10,
+      "published": 11,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 43,
+      "links_total": 44,
       "links_working": 0,
       "datasets": [
         {
@@ -163169,16 +163798,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001253-san-sebastiano-da-po/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.sansebastianodapo.to.it/Menu?IDDettaglio=268048",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -163977,22 +164640,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/001-torino/001254-san-secondo-di-pinerolo",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 26.7,
+      "publication_index": 9.8,
+      "coverage_index": 11.1,
+      "census_progress": 30,
       "categories": {
-        "A": 0,
+        "A": 9.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 22,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 32,
-      "links_working": 0,
+      "links_total": 33,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -164206,16 +164869,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/001-torino/001254-san-secondo-di-pinerolo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -164899,19 +165591,19 @@
       "directory": "territories/01-piemonte/001-torino/001255-sant-ambrogio-di-torino",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 26.7,
+      "census_progress": 30,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
+      "published": 7,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 22,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 16,
+      "links_total": 17,
       "links_working": 0,
       "datasets": [
         {
@@ -165080,16 +165772,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001255-sant-ambrogio-di-torino/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.santambrogioditorino.to.it/Menu.aspx?IDDettaglio=151072",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -182130,22 +182856,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/001-torino/001281-usseaux",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 26.7,
+      "publication_index": 10.8,
+      "coverage_index": 11.1,
+      "census_progress": 30,
       "categories": {
-        "A": 0,
+        "A": 10.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 1,
+      "published": 2,
       "missing": 7,
       "not_applicable": 0,
-      "to_verify": 22,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 1,
-      "links_working": 0,
+      "links_total": 2,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -182237,16 +182963,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/001-torino/001281-usseaux/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -189946,22 +190701,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/001-torino/001294-verrua-savoia",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 36.7,
+      "publication_index": 7.6,
+      "coverage_index": 8.3,
+      "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 7.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 33,
-      "links_working": 0,
+      "links_total": 34,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -190135,16 +190890,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/001-torino/001294-verrua-savoia/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -195566,19 +196350,19 @@
       "directory": "territories/01-piemonte/001-torino/001303-villar-dora",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
+      "published": 10,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 40,
+      "links_total": 41,
       "links_working": 0,
       "datasets": [
         {
@@ -195747,16 +196531,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001303-villar-dora/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villardora.to.it/Menu?IDDettaglio=237822",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -196550,22 +197368,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/001-torino/001304-villareggia",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 36.7,
+      "publication_index": 7.6,
+      "coverage_index": 8.3,
+      "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 7.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 34,
-      "links_working": 0,
+      "links_total": 35,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -196749,16 +197567,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/001-torino/001304-villareggia/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -203577,19 +204424,19 @@
       "directory": "territories/01-piemonte/001-torino/001313-viu",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 23.3,
+      "census_progress": 26.7,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 23,
+      "to_verify": 22,
       "unreadable": 0,
-      "links_total": 21,
+      "links_total": 22,
       "links_working": 0,
       "datasets": [
         {
@@ -203758,16 +204605,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001313-viu/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.viu.to.it/Menu?IDDettaglio=212351",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -205619,19 +206500,19 @@
       "directory": "territories/01-piemonte/001-torino/001316-mappano",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 10,
+      "published": 11,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 47,
+      "links_total": 48,
       "links_working": 0,
       "datasets": [
         {
@@ -205892,16 +206773,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001316-mappano/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.mappano.to.it/Menu?IDDettaglio=284911",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",

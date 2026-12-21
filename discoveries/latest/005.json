@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -6811,10 +6811,10 @@
       "name": "Canelli",
       "platform": "siscom",
       "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10184",
-      "discovered_at": "2026-12-21T09:15:13+00:00",
+      "discovered_at": "2026-12-21T12:08:43+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -6858,15 +6858,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=201287\u0026Portale=10184"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 273,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 201,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: no answer within 25 s"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -7181,10 +7200,10 @@
       "name": "Cantarana",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cantarana.at.it/Menu?IDVoceMenu=242276",
-      "discovered_at": "2026-12-21T09:15:17+00:00",
+      "discovered_at": "2026-12-21T12:09:08+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -7376,15 +7395,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.cantarana.at.it/Menu?IDDettaglio=242337"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 16,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 9,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -14467,10 +14505,10 @@
       "name": "Castellero",
       "platform": "siscom",
       "transparency_url": "https://www.comune.castellero.at.it/Menu?IDVoceMenu=244459",
-      "discovered_at": "2026-12-21T09:16:20+00:00",
+      "discovered_at": "2026-12-21T12:09:52+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -14662,15 +14700,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.castellero.at.it/Menu?IDDettaglio=244537"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -24722,10 +24779,10 @@
       "name": "Cisterna d\u0027Asti",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cisterna.at.it/Menu?IDVoceMenu=253721",
-      "discovered_at": "2026-12-21T09:20:08+00:00",
+      "discovered_at": "2026-12-21T12:09:54+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -24737,7 +24794,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -24749,7 +24806,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -24897,7 +24954,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.cisterna.at.it/Menu?IDDettaglio=253808"
           ],
@@ -24905,7 +24962,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-19)"
         },
         {
           "dataset": "A06",
@@ -25244,7 +25301,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 8,
+              "item_count": 24,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -25288,6 +25345,182 @@
                       "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/Tav3URB.pdf.p7m",
                       "name": "Tav. 3 URB",
                       "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC Approvazione \u00B7 PROGETTO DEFINITIVO DELLA VARIANTE PARZIALE N. 5 AL P.R.G.C.",
+                  "published_on": "2017-08-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/1.pdf",
+                      "name": "DCC Approvazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Osservazioni - Valutazioni \u00B7 PROGETTO DEFINITIVO DELLA VARIANTE PARZIALE N. 5 AL P.R.G.C.",
+                  "published_on": "2017-08-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/2.pdf",
+                      "name": "Osservazioni - Valutazioni",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione illustrativa \u00B7 PROGETTO DEFINITIVO DELLA VARIANTE PARZIALE N. 5 AL P.R.G.C.",
+                  "published_on": "2017-08-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/3.pdf",
+                      "name": "Relazione illustrativa",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Verifica compatibilt\u00E0 acustica \u00B7 PROGETTO DEFINITIVO DELLA VARIANTE PARZIALE N. 5 AL P.R.G.C.",
+                  "published_on": "2017-08-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/4.pdf",
+                      "name": "Verifica compatibilt\u00E0 acustica",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione di compatibilit\u00E0 geologica \u00B7 PROGETTO DEFINITIVO DELLA VARIANTE PARZIALE N. 5 AL P.R.G.C.",
+                  "published_on": "2017-08-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/5.pdf",
+                      "name": "Relazione di compatibilit\u00E0 geologica",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 3 URB \u00B7 PROGETTO DEFINITIVO DELLA VARIANTE PARZIALE N. 5 AL P.R.G.C.",
+                  "published_on": "2017-08-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/6.pdf",
+                      "name": "Tavola 3 URB",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 4.1 URB \u00B7 PROGETTO DEFINITIVO DELLA VARIANTE PARZIALE N. 5 AL P.R.G.C.",
+                  "published_on": "2017-08-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/7.pdf",
+                      "name": "Tavola 4.1 URB",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 5 URB \u00B7 PROGETTO DEFINITIVO DELLA VARIANTE PARZIALE N. 5 AL P.R.G.C.",
+                  "published_on": "2017-08-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/8.pdf",
+                      "name": "Tavola 5 URB",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "NTA Stralcio pre-vigente \u00B7 PROGETTO DEFINITIVO DELLA VARIANTE PARZIALE N. 5 AL P.R.G.C.",
+                  "published_on": "2017-08-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/9.pdf",
+                      "name": "NTA Stralcio pre-vigente",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "NTA Testo coordinato \u00B7 PROGETTO DEFINITIVO DELLA VARIANTE PARZIALE N. 5 AL P.R.G.C.",
+                  "published_on": "2017-08-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/10.pdf",
+                      "name": "NTA Testo coordinato",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rapporto Ambientale \u00B7 PROGETTO DEFINITIVO DELLA VARIANTE PARZIALE N. 5 AL P.R.G.C.",
+                  "published_on": "2017-08-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/11.pdf",
+                      "name": "Rapporto Ambientale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rapporto Ambientale Tavola 1 \u00B7 PROGETTO DEFINITIVO DELLA VARIANTE PARZIALE N. 5 AL P.R.G.C.",
+                  "published_on": "2017-08-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/12.pdf",
+                      "name": "Rapporto Ambientale Tavola 1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rapporto Ambientale Tavola 2 \u00B7 PROGETTO DEFINITIVO DELLA VARIANTE PARZIALE N. 5 AL P.R.G.C.",
+                  "published_on": "2017-08-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/13.pdf",
+                      "name": "Rapporto Ambientale Tavola 2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rapporto Ambientale Tavola 3 \u00B7 PROGETTO DEFINITIVO DELLA VARIANTE PARZIALE N. 5 AL P.R.G.C.",
+                  "published_on": "2017-08-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/14.pdf",
+                      "name": "Rapporto Ambientale Tavola 3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rapporto Ambientale Tavola 4 \u00B7 PROGETTO DEFINITIVO DELLA VARIANTE PARZIALE N. 5 AL P.R.G.C.",
+                  "published_on": "2017-08-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/15.pdf",
+                      "name": "Rapporto Ambientale Tavola 4",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano di Monitoraggio \u00B7 PROGETTO DEFINITIVO DELLA VARIANTE PARZIALE N. 5 AL P.R.G.C.",
+                  "published_on": "2017-08-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cisterna.at.it/portals/2006/SiscomArchivio/8/16.pdf",
+                      "name": "Piano di Monitoraggio",
+                      "format": "PDF"
                     }
                   ]
                 },
@@ -30296,10 +30529,10 @@
       "name": "Cunico",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cunico.at.it/Menu?IDVoceMenu=255741",
-      "discovered_at": "2026-12-21T09:21:04+00:00",
+      "discovered_at": "2026-12-21T12:09:59+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -30311,7 +30544,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -30323,7 +30556,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -30410,7 +30643,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.cunico.at.it/Menu?IDDettaglio=255821"
           ],
@@ -30418,7 +30651,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
         },
         {
           "dataset": "A06",
@@ -30959,13 +31192,56 @@
         },
         {
           "dataset": "A12",
-          "outcome": "no_matching_items",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.cunico.at.it/Menu?IDDettaglio=255783",
             "https://www.comune.cunico.at.it/Menu?IDDettaglio=255845",
             "https://www.comune.cunico.at.it/Menu?IDDettaglio=255806"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Modulo proposte e osservazioni - PIAO 2026-2028 \u00B7 Piano integrato di attivit\u00E0 e organizzazione - PIAO",
+                  "published_on": "2025-12-03",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cunico.at.it/portals/2015/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_Cunico.docx",
+                      "name": "Modulo proposte e osservazioni - PIAO 2026-2028",
+                      "format": "DOCX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Modulo proposte e osservazioni - PIAO 2026-2028 \u00B7 Piano integrato di attivit\u00E0 e organizzazione - PIAO",
+                  "published_on": "2025-12-03",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cunico.at.it/portals/2015/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_Cunico.docx",
+                      "name": "Modulo proposte e osservazioni - PIAO 2026-2028",
+                      "format": "DOCX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Modulo proposte e osservazioni - PIAO 2026-2028 \u00B7 Piano integrato di attivit\u00E0 e organizzazione - PIAO",
+                  "published_on": "2025-12-03",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cunico.at.it/portals/2015/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_Cunico.docx",
+                      "name": "Modulo proposte e osservazioni - PIAO 2026-2028",
+                      "format": "DOCX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -30977,10 +31253,10 @@
       "name": "Ferrere",
       "platform": "siscom",
       "transparency_url": "https://amministrazionetrasparente.comune.ferrere.at.it/Menu?IDDettaglio=331242",
-      "discovered_at": "2026-12-21T09:21:10+00:00",
+      "discovered_at": "2026-12-21T12:10:28+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -30992,7 +31268,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -31004,7 +31280,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -38394,10 +38670,10 @@
       "name": "Maretto",
       "platform": "siscom",
       "transparency_url": "https://www.comune.maretto.at.it/Menu?IDVoceMenu=245519",
-      "discovered_at": "2026-12-21T09:22:03+00:00",
+      "discovered_at": "2026-12-21T12:11:13+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -38589,15 +38865,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.maretto.at.it/Menu?IDDettaglio=245580"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 10,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -38844,10 +39139,10 @@
       "name": "Moasca",
       "platform": "siscom",
       "transparency_url": "https://www.comune.moasca.at.it/Menu?IDVoceMenu=92939",
-      "discovered_at": "2026-12-21T09:22:04+00:00",
+      "discovered_at": "2026-12-21T12:11:20+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -38859,7 +39154,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -38871,7 +39166,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -38920,15 +39215,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.moasca.at.it/Menu?IDDettaglio=93011"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -39202,10 +39516,10 @@
       "name": "Mombaldone",
       "platform": "siscom",
       "transparency_url": "https://www.comune.mombaldone.at.it/Menu?IDVoceMenu=262151",
-      "discovered_at": "2026-12-21T09:22:39+00:00",
+      "discovered_at": "2026-12-21T12:11:21+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -39217,7 +39531,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -39229,7 +39543,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -39355,7 +39669,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.mombaldone.at.it/Menu?IDDettaglio=262230"
           ],
@@ -39363,7 +39677,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-01)"
         },
         {
           "dataset": "A06",
@@ -42091,10 +42405,10 @@
       "name": "Monale",
       "platform": "siscom",
       "transparency_url": "https://www.comune.monale.at.it/Menu?IDVoceMenu=242441",
-      "discovered_at": "2026-12-21T09:23:07+00:00",
+      "discovered_at": "2026-12-21T12:12:14+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -42286,15 +42600,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.monale.at.it/Menu?IDDettaglio=242502"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -48403,10 +48736,10 @@
       "name": "Montechiaro D\u0027Asti",
       "platform": "siscom",
       "transparency_url": "https://www.comune.montechiarodasti.at.it/Menu?IDVoceMenu=136560",
-      "discovered_at": "2026-12-21T09:23:17+00:00",
+      "discovered_at": "2026-12-21T12:12:15+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -48670,15 +49003,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.montechiarodasti.at.it/Menu?IDDettaglio=136631"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -51663,10 +52015,10 @@
       "name": "Penango",
       "platform": "siscom",
       "transparency_url": "https://www.comune.penango.at.it/Menu?IDVoceMenu=337093",
-      "discovered_at": "2026-12-21T09:23:39+00:00",
+      "discovered_at": "2026-12-21T12:12:28+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -52049,7 +52401,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.penango.at.it/Menu?IDDettaglio=337163"
           ],
@@ -52057,7 +52409,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-18)"
         },
         {
           "dataset": "A06",
@@ -60155,10 +60507,10 @@
       "name": "Roatto",
       "platform": "siscom",
       "transparency_url": "https://www.comune.roatto.at.it/Menu?IDVoceMenu=244662",
-      "discovered_at": "2026-12-21T09:24:21+00:00",
+      "discovered_at": "2026-12-21T12:12:43+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -60350,15 +60702,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.roatto.at.it/Menu?IDDettaglio=244723"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -70794,10 +71165,10 @@
       "name": "San Paolo Solbrito",
       "platform": "siscom",
       "transparency_url": "https://www.comune.sanpaolosolbrito.at.it/Menu?IDVoceMenu=244808",
-      "discovered_at": "2026-12-21T09:25:25+00:00",
+      "discovered_at": "2026-12-21T12:13:15+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -71032,15 +71403,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.sanpaolosolbrito.at.it/Menu?IDDettaglio=244870"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",

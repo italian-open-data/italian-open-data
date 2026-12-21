@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -9761,10 +9761,10 @@
       "name": "Cipressa",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cipressa.im.it/Menu?IDVoceMenu=274587",
-      "discovered_at": "2026-12-21T09:33:33+00:00",
+      "discovered_at": "2026-12-21T12:18:01+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -9996,15 +9996,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.cipressa.im.it/Menu?IDDettaglio=274671"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",

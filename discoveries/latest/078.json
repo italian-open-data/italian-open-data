@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8,10 +8,10 @@
       "name": "Acquaformosa",
       "platform": "siscom",
       "transparency_url": "https://www.comune.acquaformosa.cs.it/Menu?IDVoceMenu=228155",
-      "discovered_at": "2026-12-21T10:25:15+00:00",
+      "discovered_at": "2026-12-21T12:25:08+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -120,7 +120,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.acquaformosa.cs.it/Menu?IDDettaglio=228216"
           ],
@@ -128,7 +128,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-18)"
         },
         {
           "dataset": "A06",
@@ -1265,10 +1265,10 @@
       "name": "Alessandria del Carretto",
       "platform": "siscom",
       "transparency_url": "https://www.comune.alessandriadelcarretto.cs.it/Menu?IDVoceMenu=299550",
-      "discovered_at": "2026-12-21T10:26:25+00:00",
+      "discovered_at": "2026-12-21T12:25:27+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -1280,7 +1280,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -1292,7 +1292,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -1360,15 +1360,26 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.alessandriadelcarretto.cs.it/Menu?IDDettaglio=299631"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -1751,10 +1762,10 @@
       "name": "Altomonte",
       "platform": "siscom",
       "transparency_url": "https://www.comune.altomonte.cs.it/Menu?IDVoceMenu=130850",
-      "discovered_at": "2026-12-21T10:27:10+00:00",
+      "discovered_at": "2026-12-21T12:25:40+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -1766,7 +1777,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -1778,7 +1789,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -1922,15 +1933,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.altomonte.cs.it/Menu.aspx?IDDettaglio=130916"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 7,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 13,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -9825,10 +9855,10 @@
       "name": "Canna",
       "platform": "siscom",
       "transparency_url": "https://www.comune.canna.cs.it/Menu?IDVoceMenu=365266",
-      "discovered_at": "2026-12-21T10:27:53+00:00",
+      "discovered_at": "2026-12-21T12:26:15+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -9876,15 +9906,25 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.canna.cs.it/Menu?IDDettaglio=365329"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -14774,10 +14814,10 @@
       "name": "Castroregio",
       "platform": "siscom",
       "transparency_url": "https://www.comune.castroregio.cs.it/Menu?IDVoceMenu=289064",
-      "discovered_at": "2026-12-21T10:27:57+00:00",
+      "discovered_at": "2026-12-21T12:26:18+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -15008,7 +15048,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.castroregio.cs.it/Menu?IDDettaglio=289144"
           ],
@@ -15016,7 +15056,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-18)"
         },
         {
           "dataset": "A06",
@@ -17221,10 +17261,10 @@
       "name": "Cerchiara di Calabria",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cerchiaradicalabria.cs.it/Menu?IDVoceMenu=228244",
-      "discovered_at": "2026-12-21T10:28:11+00:00",
+      "discovered_at": "2026-12-21T12:26:20+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -17549,7 +17589,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.cerchiaradicalabria.cs.it/Menu?IDDettaglio=228305"
           ],
@@ -17557,7 +17597,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
         },
         {
           "dataset": "A06",
@@ -21216,10 +21256,10 @@
       "name": "Civita",
       "platform": "siscom",
       "transparency_url": "https://www.comune.civita.cs.it/Menu?IDVoceMenu=268246",
-      "discovered_at": "2026-12-21T10:28:30+00:00",
+      "discovered_at": "2026-12-21T12:26:46+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -21231,7 +21271,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -21243,7 +21283,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -21267,7 +21307,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.civita.cs.it/Menu?IDDettaglio=268333"
           ],
@@ -21275,7 +21315,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
         },
         {
           "dataset": "A06",
@@ -27120,10 +27160,10 @@
       "name": "Francavilla Marittima",
       "platform": "siscom",
       "transparency_url": "https://amministrazionetrasparente.comune.francavillamarittima.cs.it/Menu?IDDettaglio=342923",
-      "discovered_at": "2026-12-21T10:28:34+00:00",
+      "discovered_at": "2026-12-21T12:27:00+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -27135,7 +27175,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -27147,7 +27187,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -27295,15 +27335,26 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazionetrasparente.comune.francavillamarittima.cs.it/Menu?IDDettaglio=342999"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -27553,10 +27604,10 @@
       "name": "Frascineto",
       "platform": "siscom",
       "transparency_url": "https://www.comune.frascineto.cs.it/Menu?IDDettaglio=219256",
-      "discovered_at": "2026-12-21T10:28:52+00:00",
+      "discovered_at": "2026-12-21T12:27:17+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -27731,7 +27782,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.frascineto.cs.it/Menu?IDDettaglio=219375"
           ],
@@ -27739,7 +27790,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
         },
         {
           "dataset": "A06",
@@ -41067,10 +41118,10 @@
       "name": "Mottafollone",
       "platform": "siscom",
       "transparency_url": "https://comune.mottafollone.cs.it/Menu?IDVoceMenu=286910",
-      "discovered_at": "2026-12-21T10:29:18+00:00",
+      "discovered_at": "2026-12-21T12:27:37+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -41551,15 +41602,25 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://comune.mottafollone.cs.it/Menu?IDDettaglio=286986"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 32,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -44628,10 +44689,10 @@
       "name": "Plataci",
       "platform": "siscom",
       "transparency_url": "https://www.comune.plataci.cs.it/Menu?IDVoceMenu=289807",
-      "discovered_at": "2026-12-21T10:29:27+00:00",
+      "discovered_at": "2026-12-21T12:27:47+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -44804,7 +44865,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.plataci.cs.it/Menu?IDDettaglio=289883"
           ],
@@ -44812,7 +44873,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
         },
         {
           "dataset": "A06",
@@ -45142,10 +45203,10 @@
       "name": "Rocca Imperiale",
       "platform": "siscom",
       "transparency_url": "https://www.comune.roccaimperiale.cs.it/Menu?IDVoceMenu=265661",
-      "discovered_at": "2026-12-21T10:29:28+00:00",
+      "discovered_at": "2026-12-21T12:27:57+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -45157,7 +45218,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -45169,7 +45230,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -49084,10 +49145,10 @@
       "name": "San Donato di Ninea",
       "platform": "siscom",
       "transparency_url": "https://www.comune.sandonatodininea.cs.it/Menu?IDVoceMenu=265806",
-      "discovered_at": "2026-12-21T10:30:00+00:00",
+      "discovered_at": "2026-12-21T12:28:35+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -49259,7 +49320,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.sandonatodininea.cs.it/Menu?IDDettaglio=265882"
           ],
@@ -49267,7 +49328,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
         },
         {
           "dataset": "A06",
@@ -51483,10 +51544,10 @@
       "name": "San Lorenzo Bellizzi",
       "platform": "siscom",
       "transparency_url": "https://www.comune.sanlorenzobellizzi.cs.it/Menu?IDVoceMenu=289970",
-      "discovered_at": "2026-12-21T10:30:11+00:00",
+      "discovered_at": "2026-12-21T12:28:42+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -51498,7 +51559,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -51510,7 +51571,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -51669,15 +51730,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.sanlorenzobellizzi.cs.it/Menu?IDDettaglio=290043"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 13,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -51914,10 +51994,10 @@
       "name": "San Lorenzo del Vallo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.sanlorenzodelvallo.cs.it/Menu?IDVoceMenu=220528",
-      "discovered_at": "2026-12-21T10:30:28+00:00",
+      "discovered_at": "2026-12-21T12:28:52+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -51929,7 +52009,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -51941,7 +52021,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -52149,7 +52229,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.sanlorenzodelvallo.cs.it/Menu?IDDettaglio=220612"
           ],
@@ -52157,7 +52237,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
         },
         {
           "dataset": "A06",
@@ -62714,10 +62794,10 @@
       "name": "Terranova Da Sibari",
       "platform": "siscom",
       "transparency_url": "https://amministrazionetrasparente.comune.terranova-da-sibari.cs.it/Menu?IDDettaglio=330207",
-      "discovered_at": "2026-12-21T10:30:44+00:00",
+      "discovered_at": "2026-12-21T12:29:10+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -62889,15 +62969,26 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazionetrasparente.comune.terranova-da-sibari.cs.it/Menu?IDDettaglio=330268"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 18,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -66760,10 +66851,10 @@
       "name": "Trebisacce",
       "platform": "siscom",
       "transparency_url": "https://www.comune.trebisacce.cs.it/Menu?IDVoceMenu=287132",
-      "discovered_at": "2026-12-21T10:30:47+00:00",
+      "discovered_at": "2026-12-21T12:29:26+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -66775,7 +66866,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -66787,7 +66878,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -66834,15 +66925,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.trebisacce.cs.it/Menu?IDDettaglio=287284"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 202,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 160,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",

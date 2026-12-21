@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8,10 +8,10 @@
       "name": "Arco",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://www.comune.arco.tn.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T07:56:55+00:00",
+      "discovered_at": "2026-12-21T12:48:46+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "reader_version": 1,
       "datasets": []
     },
@@ -20,10 +20,10 @@
       "name": "Borgo Valsugana",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://borgovalsugana.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T07:56:57+00:00",
+      "discovered_at": "2026-12-21T12:48:47+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "reader_version": 1,
       "datasets": []
     },

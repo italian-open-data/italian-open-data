@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -3465,10 +3465,10 @@
       "name": "Casaloldo",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://casaloldo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T07:43:32+00:00",
+      "discovered_at": "2026-12-21T12:48:35+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "reader_version": 1,
       "datasets": []
     },
@@ -6048,10 +6048,10 @@
       "name": "Castellucchio",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscastellucchio/listaservizi.aspx?U=1\u0026S=500",
-      "discovered_at": "2026-12-21T06:50:07+00:00",
+      "discovered_at": "2026-12-21T12:50:18+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 3,
+      "failures": 4,
       "reader_version": 1,
       "datasets": [
         {
@@ -17028,10 +17028,10 @@
       "name": "Marmirolo",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://marmirolo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T06:50:09+00:00",
+      "discovered_at": "2026-12-21T12:50:23+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 3,
+      "failures": 4,
       "reader_version": 1,
       "datasets": [
         {
@@ -25875,10 +25875,10 @@
       "name": "San Giorgio Bigarello",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://sangiorgiobigarello.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T07:54:31+00:00",
+      "discovered_at": "2026-12-21T12:48:45+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "reader_version": 1,
       "datasets": []
     },

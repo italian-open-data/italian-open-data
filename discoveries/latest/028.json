@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8,10 +8,10 @@
       "name": "Cervarese Santa Croce",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cervarese.pd.it/Menu?IDVoceMenu=233595",
-      "discovered_at": "2026-12-21T09:40:19+00:00",
+      "discovered_at": "2026-12-21T12:22:10+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -303,15 +303,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.cervarese.pd.it/Menu?IDDettaglio=233733"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 43,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 38,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -15786,10 +15805,10 @@
       "name": "Montagnana",
       "platform": "siscom",
       "transparency_url": "https://www.comune.montagnana.pd.it/Menu?IDVoceMenu=290182",
-      "discovered_at": "2026-12-21T09:40:28+00:00",
+      "discovered_at": "2026-12-21T12:23:34+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -16365,15 +16384,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.montagnana.pd.it/Menu?IDDettaglio=290313"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 56,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 97,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -33929,10 +33967,10 @@
       "name": "Pozzonovo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.pozzonovo.pd.it/Menu?IDVoceMenu=296745",
-      "discovered_at": "2026-12-21T09:41:03+00:00",
+      "discovered_at": "2026-12-21T12:23:42+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -33944,7 +33982,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -33956,7 +33994,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",

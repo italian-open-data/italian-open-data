@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -2918,10 +2918,10 @@
       "name": "Comignago",
       "platform": "siscom",
       "transparency_url": "https://www.comune.comignago.no.it/Menu?IDVoceMenu=257914",
-      "discovered_at": "2026-12-21T08:58:36+00:00",
+      "discovered_at": "2026-12-21T11:52:04+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -3924,9 +3924,20 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 1,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
+                {
+                  "title": "PIAO 2026-2028_001",
+                  "published_on": "2026-04-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/PIAO%202026-2028_001.pdf",
+                      "name": "PIAO 2026-2028_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
                 {
                   "title": "PIAO 2026-2028_001",
                   "published_on": "2026-04-27",
@@ -3944,9 +3955,42 @@
               "period": "2023",
               "whole_year": false,
               "withheld": false,
-              "item_count": 8,
+              "item_count": 12,
               "files_not_loaded": 0,
               "items": [
+                {
+                  "title": "PIAO 2023-2025",
+                  "published_on": "2023-10-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/2023-000377-1_004.PDF",
+                      "name": "PIAO 2023-2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2023-2025 ALLEGATO",
+                  "published_on": "2023-10-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/AllegatoPIAO_004.pdf",
+                      "name": "PIAO 2023-2025 ALLEGATO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2023-2025 - ALLEGATO A",
+                  "published_on": "2023-10-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/AllegatoA_004.xlsx",
+                      "name": "PIAO 2023-2025 - ALLEGATO A",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
                 {
                   "title": "PIAO 2023-2025",
                   "published_on": "2023-10-21",
@@ -4029,6 +4073,17 @@
                   "published_on": "2023-11-27",
                   "documents": [
                     {
+                      "url": "https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/MODIFICAPIAO2023-000465-1_002.PDF",
+                      "name": "MODIFICA PIAO 23-25",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "MODIFICA PIAO 23-25",
+                  "published_on": "2023-11-27",
+                  "documents": [
+                    {
                       "url": "https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/MODIFICAPIAO2023-000465-1_001.PDF",
                       "name": "MODIFICA PIAO 23-25",
                       "format": "PDF"
@@ -4040,8 +4095,7 @@
           ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": []
         }
       ]
     },
@@ -6189,10 +6243,10 @@
       "name": "Dormelletto",
       "platform": "siscom",
       "transparency_url": "https://www.comune.dormelletto.no.it/Menu?IDVoceMenu=361862",
-      "discovered_at": "2026-12-21T08:58:57+00:00",
+      "discovered_at": "2026-12-21T11:52:37+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -6375,15 +6429,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.dormelletto.no.it/Menu?IDDettaglio=361923"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 11,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -16937,10 +17010,10 @@
       "name": "Orta San Giulio",
       "platform": "siscom",
       "transparency_url": "https://www.comune.ortasangiulio.no.it/Menu?IDVoceMenu=272975",
-      "discovered_at": "2026-12-21T08:59:20+00:00",
+      "discovered_at": "2026-12-21T11:52:48+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -17260,15 +17333,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.ortasangiulio.no.it/Menu?IDDettaglio=273062"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 21,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 29,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -18899,10 +18991,10 @@
       "name": "Paruzzaro",
       "platform": "siscom",
       "transparency_url": "https://www.comune.paruzzaro.no.it/Menu?IDVoceMenu=335170",
-      "discovered_at": "2026-12-21T09:00:06+00:00",
+      "discovered_at": "2026-12-21T11:52:49+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -19238,15 +19330,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.paruzzaro.no.it/Menu?IDDettaglio=335256"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 10,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -21126,10 +21237,10 @@
       "name": "Pisano",
       "platform": "siscom",
       "transparency_url": "https://www.comune.pisano.novara.it/Menu?IDVoceMenu=235200",
-      "discovered_at": "2026-12-21T09:00:27+00:00",
+      "discovered_at": "2026-12-21T11:53:50+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -21141,7 +21252,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -21153,7 +21264,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -21301,15 +21412,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.pisano.novara.it/Menu?IDDettaglio=235261"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 9,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",

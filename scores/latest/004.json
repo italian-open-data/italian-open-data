@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T10:36:16+00:00",
+  "generated_at": "2026-12-21T12:53:39+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T10:36:28+00:00",
+  "links_checked_at": "2026-12-21T12:53:46+00:00",
   "municipalities": [
     {
       "istat_code": "004001",
@@ -12,22 +12,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004001-acceglio",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 30,
+      "publication_index": 9.8,
+      "coverage_index": 10,
+      "census_progress": 33.3,
       "categories": {
-        "A": 0,
+        "A": 9.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
+      "published": 7,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 36,
-      "links_working": 0,
+      "links_total": 37,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -157,16 +157,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004001-acceglio/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -5976,19 +6005,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004008-bagnasco",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 20,
+      "links_total": 21,
       "links_working": 0,
       "datasets": [
         {
@@ -6239,16 +6268,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004008-bagnasco/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.bagnasco.cn.it/Menu?IDDettaglio=349701",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -10507,19 +10570,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004014-bastia-mondovi",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 34,
+      "links_total": 35,
       "links_working": 0,
       "datasets": [
         {
@@ -10688,16 +10751,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004014-bastia-mondovi/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.bastiamondovi.cn.it/Menu?IDDettaglio=257033",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -13524,7 +13621,7 @@
       "directory": "territories/01-piemonte/004-cuneo/004018-belvedere-langhe",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 26.7,
+      "census_progress": 30,
       "categories": {
         "A": 0,
         "B": null,
@@ -13532,9 +13629,9 @@
       },
       "datasets_total": 30,
       "published": 4,
-      "missing": 4,
+      "missing": 5,
       "not_applicable": 0,
-      "to_verify": 22,
+      "to_verify": 21,
       "unreadable": 0,
       "links_total": 12,
       "links_working": 0,
@@ -13746,8 +13843,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -13755,7 +13853,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004018-belvedere-langhe/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -21248,19 +21348,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004028-boves",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 34,
+      "links_total": 35,
       "links_working": 0,
       "datasets": [
         {
@@ -21434,16 +21534,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004028-boves/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.boves.cn.it/Menu?IDDettaglio=272073",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -23887,19 +24021,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004032-brondello",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 21,
+      "links_total": 22,
       "links_working": 0,
       "datasets": [
         {
@@ -24119,16 +24253,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004032-brondello/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.brondello.cn.it/Menu?IDDettaglio=319236",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -26756,22 +26924,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004037-canale",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 30,
+      "publication_index": 8.5,
+      "coverage_index": 10,
+      "census_progress": 33.3,
       "categories": {
-        "A": 0,
+        "A": 8.5,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 5,
+      "published": 6,
       "missing": 4,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 16,
-      "links_working": 0,
+      "links_total": 17,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -26985,16 +27153,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004037-canale/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -27546,22 +27743,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004038-canosio",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 36.7,
+      "publication_index": 7.6,
+      "coverage_index": 8.3,
+      "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 7.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
+      "published": 10,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 28,
-      "links_working": 0,
+      "links_total": 29,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -27750,16 +27947,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004038-canosio/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -30391,19 +30617,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004041-caramagna-piemonte",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 26.7,
+      "census_progress": 30,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 22,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 31,
+      "links_total": 32,
       "links_working": 0,
       "datasets": [
         {
@@ -30572,16 +30798,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004041-caramagna-piemonte/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.caramagnapiemonte.cn.it/Menu?IDDettaglio=347308",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -37306,19 +37566,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004051-castellinaldo",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 4,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 18,
+      "links_total": 19,
       "links_working": 0,
       "datasets": [
         {
@@ -37483,16 +37743,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004051-castellinaldo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.castellinaldo.cn.it/Menu?IDDettaglio=206049",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -39282,7 +39576,7 @@
       "directory": "territories/01-piemonte/004-cuneo/004054-castelnuovo-di-ceva",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
@@ -39290,9 +39584,9 @@
       },
       "datasets_total": 30,
       "published": 9,
-      "missing": 0,
+      "missing": 1,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
       "links_total": 30,
       "links_working": 0,
@@ -39509,8 +39803,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -39518,7 +39813,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004054-castelnuovo-di-ceva/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -42497,21 +42794,21 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004058-cavallerleone",
-      "publication_index": 28.1,
-      "coverage_index": 55.6,
-      "census_progress": 30,
+      "publication_index": 24.4,
+      "coverage_index": 50,
+      "census_progress": 33.3,
       "categories": {
-        "A": 28.1,
+        "A": 24.4,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 5,
+      "published": 6,
       "missing": 4,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 13,
+      "links_total": 14,
       "links_working": 13,
       "datasets": [
         {
@@ -42633,16 +42930,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004058-cavallerleone/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comunecavallerleone.it/Menu?IDDettaglio=355795",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -43783,19 +44114,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004060-celle-di-macra",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
+      "published": 7,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 15,
+      "links_total": 16,
       "links_working": 0,
       "datasets": [
         {
@@ -44010,16 +44341,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004060-celle-di-macra/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.celledimacra.cn.it/Menu?IDDettaglio=260755",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -44591,19 +44956,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004061-centallo",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 23.3,
+      "census_progress": 26.7,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
+      "published": 7,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 23,
+      "to_verify": 22,
       "unreadable": 0,
-      "links_total": 17,
+      "links_total": 18,
       "links_working": 0,
       "datasets": [
         {
@@ -44762,16 +45127,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004061-centallo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.centallo.cn.it/Menu?IDDettaglio=256264",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -48784,19 +49183,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004066-ceva",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 33.3,
+      "census_progress": 36.7,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
+      "published": 10,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 34,
+      "links_total": 35,
       "links_working": 0,
       "datasets": [
         {
@@ -49011,16 +49410,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004066-ceva/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.ceva.cn.it/Menu?IDDettaglio=234459",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -61272,7 +61705,7 @@
       "directory": "territories/01-piemonte/004-cuneo/004083-elva",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 20,
+      "census_progress": 23.3,
       "categories": {
         "A": 0,
         "B": null,
@@ -61280,9 +61713,9 @@
       },
       "datasets_total": 30,
       "published": 5,
-      "missing": 1,
+      "missing": 2,
       "not_applicable": 0,
-      "to_verify": 24,
+      "to_verify": 23,
       "unreadable": 0,
       "links_total": 13,
       "links_working": 0,
@@ -61453,8 +61886,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -61462,7 +61896,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004083-elva/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -75876,7 +76312,7 @@
       "directory": "territories/01-piemonte/004-cuneo/004102-igliano",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 33.3,
+      "census_progress": 36.7,
       "categories": {
         "A": 0,
         "B": null,
@@ -75884,9 +76320,9 @@
       },
       "datasets_total": 30,
       "published": 10,
-      "missing": 0,
+      "missing": 1,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
       "links_total": 31,
       "links_working": 0,
@@ -76098,8 +76534,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -76107,7 +76544,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004102-igliano/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -77975,19 +78414,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004105-la-morra",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 33.3,
+      "census_progress": 36.7,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 23,
+      "links_total": 24,
       "links_working": 0,
       "datasets": [
         {
@@ -78162,16 +78601,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004105-la-morra/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.lamorra.cn.it/Menu?IDDettaglio=351822",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -82778,19 +83251,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004112-macra",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 4,
+      "published": 5,
       "missing": 7,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 12,
+      "links_total": 13,
       "links_working": 0,
       "datasets": [
         {
@@ -82927,16 +83400,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004112-macra/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.macra.cn.it/Menu?IDDettaglio=256912",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -92931,19 +93438,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004126-monastero-di-vasco",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
+      "published": 10,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 30,
+      "links_total": 31,
       "links_working": 0,
       "datasets": [
         {
@@ -93112,16 +93619,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004126-monastero-di-vasco/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.monasterodivasco.cn.it/Menu?IDDettaglio=217432",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -93867,7 +94408,7 @@
       "directory": "territories/01-piemonte/004-cuneo/004127-monasterolo-casotto",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 33.3,
+      "census_progress": 36.7,
       "categories": {
         "A": 0,
         "B": null,
@@ -93875,9 +94416,9 @@
       },
       "datasets_total": 30,
       "published": 7,
-      "missing": 3,
+      "missing": 4,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
       "links_total": 21,
       "links_working": 0,
@@ -94135,8 +94676,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -94144,7 +94686,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004127-monasterolo-casotto/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -111141,7 +111685,7 @@
       "directory": "territories/01-piemonte/004-cuneo/004151-niella-tanaro",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
@@ -111149,9 +111693,9 @@
       },
       "datasets_total": 30,
       "published": 4,
-      "missing": 5,
+      "missing": 6,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
       "links_total": 10,
       "links_working": 0,
@@ -111353,8 +111897,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -111362,7 +111907,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004151-niella-tanaro/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -116752,19 +117299,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004160-paroldo",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 23.3,
+      "census_progress": 26.7,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 4,
+      "published": 5,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 23,
+      "to_verify": 22,
       "unreadable": 0,
-      "links_total": 12,
+      "links_total": 13,
       "links_working": 0,
       "datasets": [
         {
@@ -116892,16 +117439,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004160-paroldo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.paroldo.cn.it/Menu?IDDettaglio=318637",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -123648,19 +124229,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004169-piozzo",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 4,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 28,
+      "links_total": 29,
       "links_working": 0,
       "datasets": [
         {
@@ -123850,16 +124431,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004169-piozzo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.piozzo.cn.it/Menu?IDDettaglio=270435",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -124542,19 +125157,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004170-pocapaglia",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 26.7,
+      "census_progress": 30,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
+      "published": 7,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 22,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 26,
+      "links_total": 27,
       "links_working": 0,
       "datasets": [
         {
@@ -124682,16 +125297,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004170-pocapaglia/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.pocapaglia.cn.it/Menu?IDDettaglio=252085",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -129952,7 +130601,7 @@
       "directory": "territories/01-piemonte/004-cuneo/004177-priola",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 23.3,
+      "census_progress": 26.7,
       "categories": {
         "A": 0,
         "B": null,
@@ -129960,9 +130609,9 @@
       },
       "datasets_total": 30,
       "published": 5,
-      "missing": 2,
+      "missing": 3,
       "not_applicable": 0,
-      "to_verify": 23,
+      "to_verify": 22,
       "unreadable": 0,
       "links_total": 15,
       "links_working": 0,
@@ -130054,8 +130703,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -130063,7 +130713,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004177-priola/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -135203,7 +135855,7 @@
       "directory": "territories/01-piemonte/004-cuneo/004184-roascio",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
         "A": 0,
         "B": null,
@@ -135211,9 +135863,9 @@
       },
       "datasets_total": 30,
       "published": 4,
-      "missing": 5,
+      "missing": 6,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
       "links_total": 11,
       "links_working": 0,
@@ -135387,8 +136039,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -135396,7 +136049,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004184-roascio/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -147193,19 +147848,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004199-sale-delle-langhe",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 10,
+      "published": 11,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 36,
+      "links_total": 37,
       "links_working": 0,
       "datasets": [
         {
@@ -147481,16 +148136,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004199-sale-delle-langhe/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.saledellelanghe.cn.it/Menu?IDDettaglio=312975",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -149135,7 +149824,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T05:25:32+00:00"
+        "surveyed_at": "2026-12-21T10:46:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -154743,7 +155432,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors)",
-        "surveyed_at": "2026-12-21T05:25:32+00:00"
+        "surveyed_at": "2026-12-21T10:46:59+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -156494,28 +157183,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 70,
+      "publication_index": 8.5,
+      "coverage_index": 9.1,
+      "census_progress": 36.7,
       "categories": {
-        "A": 0,
-        "B": 0,
+        "A": 8.5,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 9,
+      "missing": 2,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
-      "access": {
-        "scope": "website",
-        "reason": "unreachable",
-        "problem": "website: HTTP 302",
-        "surveyed_at": "2026-12-21T05:25:33+00:00"
-      },
-      "links_total": 0,
-      "links_working": 0,
+      "to_verify": 19,
+      "unreadable": 0,
+      "links_total": 37,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -156525,9 +157208,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -156535,9 +157217,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -156547,18 +157227,61 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/RelazioneGiuntaRendiconto.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Nota%20integrativaRendiconto2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/RelazioneRendiconto118_anno%202025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/NotaIntegrativaRendiconto2025%20Santo%20Stefano%20Belbo.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -156569,18 +157292,56 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/A03-payments-data.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Santo%20Stefano%20Belbo_2trimestre2025.xlsx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Santo%20Stefano%20Belbo_3trimestre2025.xlsx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Santo%20Stefano%20Belbo_4trimestre2025_Delibera%20ANAC%20481%20del%203%20dicembre%202025.xlsx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -156591,7 +157352,7 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026-Q3",
@@ -156602,7 +157363,7 @@
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Publish \u0022Payment timeliness indicator\u0022 as CSV."
           ]
         },
         {
@@ -156613,18 +157374,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -156635,18 +157422,81 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 8,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_GC-2025-00033.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_GC-2025-00033-A1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_GC-2025-00033-A2.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028_S%20Stefano%20Belbo.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_%20S%20Stefano%20Belbo.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_2026-000358-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_SantoStefanoBelbo.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_SantoStefanoBelbo.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -156657,7 +157507,7 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026-Q3",
@@ -156668,7 +157518,7 @@
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Publish \u0022Staff absence rates\u0022 as CSV."
           ]
         },
         {
@@ -156679,18 +157529,56 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/alienazioni2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/alienazioni2025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/alienazioni2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -156701,18 +157589,66 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/TRIENNALE%20OOPP.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/TRIENNALE%20FS.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_2025-000855-7.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_2025-000854-7.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/PROGRAMMA%20TRIENNALE%20OO.PP.%202027-2029.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -156723,16 +157659,46 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
-          "links_total": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/A10-town-planning.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "http://www.santostefanobelbo.it/portals/1314/SiscomArchivio/7/REGOLAMENTOEDILIZIOPUBBLICATOBURN26DEL28062018.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/NTA%20testo%20coordinato.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Tabella%20PT1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -156743,16 +157709,46 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
-          "links_total": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/A11-environmental-information.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/2024-000002-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/2024-000002-5.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/2022-000282-3.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -156763,18 +157759,76 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 7,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/PIAO%202024_2026_SANTO%20STEFANO%20BELBO.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_GC-2025-00033.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_GC-2025-00033-A1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_GC-2025-00033-A2.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_2026-000358-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_2026-000358-5.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_2026-000358-6.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -156785,17 +157839,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -156805,17 +157856,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -156825,9 +157873,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -156835,9 +157882,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -156847,17 +157892,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -156867,17 +157909,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -156887,17 +157926,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -156907,17 +157943,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -156927,17 +157960,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -156947,17 +157977,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004213-santo-stefano-belbo/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -159563,19 +160590,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004218-serralunga-d-alba",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 33.3,
+      "census_progress": 36.7,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 5,
+      "published": 6,
       "missing": 5,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 11,
+      "links_total": 12,
       "links_working": 0,
       "datasets": [
         {
@@ -159709,16 +160736,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004218-serralunga-d-alba/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.serralungadalba.cn.it/Menu?IDDettaglio=304051",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -160331,25 +161392,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 36.7,
       "categories": {
         "A": 0,
-        "B": 0,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 9,
+      "missing": 2,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
-      "access": {
-        "scope": "website",
-        "reason": "unreachable",
-        "problem": "website: HTTP 302",
-        "surveyed_at": "2026-12-21T05:25:33+00:00"
-      },
-      "links_total": 0,
+      "to_verify": 19,
+      "unreadable": 0,
+      "links_total": 44,
       "links_working": 0,
       "datasets": [
         {
@@ -160360,18 +161415,86 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20DCC%2025%20del%2019_12_23%20ApprBilPrev24_26.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20L%20BilPrev24_26Entrate.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20L%20BilPrev24_26Spese.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20L%20DCC%2029%20del%2024_12_24%20ApprBilPrev25_27.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20L%20DCC%2029%20del%2024_12_24%20BilPrev25_27Entrate.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20L%20DCC%2029%20del%2024_12_24%20BilPrev25_27Spese.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20DCC%2016%20del%2030_12_25%20ApprBilPrev26_28.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20DCC%2016%20del%2030_12_25%20BilPrev26_28Entrate.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20DCC%2016%20del%2030_12_25%20BilPrev26_28Spese.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -160382,18 +161505,86 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20L%20DGC%2010%20del%2009_04_23%20ApprRendiconto23.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20L%20DCC%201%20del%2023_04_23%20ApprRendiconto23.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20L%20DGC%2010%20del%2009_04_23%20Rendiconto23Risultato.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20L%20DCC%201%20del%2029_04_25%20ApprRendiconto24.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20L%20DCC%201%20del%2029_04_25%20Rendiconto24Quadro.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20L%20DCC%201%20del%2029_04_25%20Rendiconto24Prospetto.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20DGC%209%20del%2005_03_25%20ApprRendiconto25.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20DGC%209%20del%2005_03_25%20Rendiconto25Quadro.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20DGC%209%20del%2005_03_25%20Rendiconto25Risultato.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -160404,18 +161595,46 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2021-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/A03-payments-data.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Pagamenti2021-ComunediSerravalleLanghe1.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -160426,18 +161645,56 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q1",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20l%20I%20trimestre_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Itp%20annuale%202025.pdf.p7m",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/I%20trimestre_002.pdf.p7m",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -160448,9 +161705,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -160458,9 +161714,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -160470,18 +161724,81 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 8,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle_Langhe_relaz_ann_rif_2024_certificazione.pdf.p7m",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202024-2026%20Serravalle%20Langhe.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202024-2026%20Serravalle%20L.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20Langhe_relaz.pdf.p7m",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027%20Serravalle%20L.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027%20Serravalle%20L.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_bozza_SerravalleLanghe.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_bozza_SerravalleLanghe.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -160492,7 +161809,7 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026-Q3",
@@ -160503,7 +161820,7 @@
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Publish \u0022Staff absence rates\u0022 as CSV."
           ]
         },
         {
@@ -160514,7 +161831,7 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2025",
@@ -160525,7 +161842,7 @@
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
           ]
         },
         {
@@ -160536,18 +161853,56 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/SerravalleLDGC26del04_12_2021ManutRiproperedrenaggio.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/SerravalleL-DGC4del10_02_2021SalonepolifunzionalProgFattTecnica.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/SerravalleLDGC31del09_09_2022EffIlluminazionePubbliConcentricoProgFattTec.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -160558,16 +161913,46 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
-          "links_total": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/A10-town-planning.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/SerravalleDCC26del30_12_22ApprVarPRGC.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/2019-05-09_BUR_aa_aa_comunediserravallelanghe_2019-04-30_68173.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/DCC-10-2019.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -160578,16 +161963,46 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
-          "links_total": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/A11-environmental-information.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/SerravalleLDCC8del25_05_22ApprovazionePEF22_25.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/SerravalleLDCC8del25_05_22PEF22_25PDF.xlsx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/SerravalleLDCC8del25_05_22PEF22_25TariffeTARI22.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -160598,18 +162013,66 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/SERRAVALLE%20LANGHE%20PIAO%202024_2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20DGC%2010%20del%2027_03_25%20ApprPIAO25_27.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20DGC%2010%20del%2027_03_25%20PIAO25_27.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20DGC%2010%20del%2027_03_25%20PIAO25_27PrevCorr.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_bozza_SerravalleLanghe.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -160620,17 +162083,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -160640,17 +162100,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -160660,9 +162117,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -160670,9 +162126,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -160682,17 +162136,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -160702,17 +162153,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -160722,17 +162170,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -160742,17 +162187,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -160762,17 +162204,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -160782,17 +162221,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004219-serravalle-langhe/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -163939,22 +165375,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004224-stroppo",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 36.7,
+      "publication_index": 7.6,
+      "coverage_index": 8.3,
+      "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 7.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 4,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 25,
-      "links_working": 0,
+      "links_total": 26,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -164229,16 +165665,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004224-stroppo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -164818,22 +166283,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004225-tarantasca",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 33.3,
+      "publication_index": 8.5,
+      "coverage_index": 9.1,
+      "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 8.5,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
+      "published": 7,
       "missing": 4,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 19,
-      "links_working": 0,
+      "links_total": 20,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -164966,16 +166431,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004225-tarantasca/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -166209,19 +167703,19 @@
       "directory": "territories/01-piemonte/004-cuneo/004227-torre-mondovi",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 11,
+      "published": 12,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 47,
+      "links_total": 48,
       "links_working": 0,
       "datasets": [
         {
@@ -166482,16 +167976,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004227-torre-mondovi/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.torremondovi.cn.it/Menu?IDDettaglio=320342",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -175368,7 +176896,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "no usable website address in IndicePA",
-        "surveyed_at": "2026-12-21T05:25:35+00:00"
+        "surveyed_at": "2026-12-21T10:47:05+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -181526,7 +183054,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Authentication failed, see inner exception.)",
-        "surveyed_at": "2026-12-21T05:25:35+00:00"
+        "surveyed_at": "2026-12-21T10:47:05+00:00"
       },
       "links_total": 0,
       "links_working": 0,

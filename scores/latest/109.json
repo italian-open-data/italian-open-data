@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T10:36:16+00:00",
+  "generated_at": "2026-12-21T12:53:39+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T10:36:28+00:00",
+  "links_checked_at": "2026-12-21T12:53:46+00:00",
   "municipalities": [
     {
       "istat_code": "109001",
@@ -6522,20 +6522,22 @@
       "region": "Marche",
       "size_class": "small",
       "directory": "territories/11-marche/109-fermo/109012-monsampietro-morico",
-      "census_progress": 0,
+      "publication_index": 7.9,
+      "coverage_index": 12.5,
+      "census_progress": 26.7,
       "categories": {
-        "A": null,
+        "A": 7.9,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
+      "published": 8,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 22,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 39,
+      "links_working": 3,
       "datasets": [
         {
           "id": "A01",
@@ -6545,16 +6547,87 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/11-marche/109-fermo/109012-monsampietro-morico/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PARERE-DELLORGANO-DI-REVISORE.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/NOTA-INTEGRATIVA.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PROSPETTO-DIMOSTRATIVO-DEL-RISPETTO-DEI-VINCOLI-DI-INDEBITAMENTO-DEGLI-ENTI-LOCALI-ESERCIZIO-2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-2.pdf?t=1797857115",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Nota_integrativa_previsione_2025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PARERE-REVISORE.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Approvazione-bilancio-di-previsione-2026-2028.pdf?t=1797857112",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Nota_integrativa_previsione_2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PARERE-REVISORE-VERBALE-N.-14-DEL-19.12.2025-BILANCIO-PREVISIONE-2026-2028.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A02",
@@ -6564,16 +6637,87 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/11-marche/109-fermo/109012-monsampietro-morico/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2023.pdf?t=1797857127",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/4.-Parere-su-Rendiconto-2023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/stampe_bilancio_2023.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2024.pdf?t=1797857124",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Relazione-rendiconto-2024-1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/parere-revisore-2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-3.pdf?t=1797857121",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Relazione-rendiconto-2025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/presentazione-rendiconto-2025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A03",
@@ -6583,16 +6727,46 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 50,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 18,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022-Q4",
+          "latest_available_period": "2022-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "XLSX",
+          "format_class": "spreadsheet",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/11-marche/109-fermo/109012-monsampietro-morico/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026-Q3 edition (due since 2026-11).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A04",
@@ -6602,16 +6776,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q2",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/11-marche/109-fermo/109012-monsampietro-morico/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/IV-trimestre-2022.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/INDICATORE-TEMPESTIVITA-PAGAMENTI-1-TRIM-2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/INDICATORE-TEMPESTIVITA-PAGAMENTI-2-TRIM-2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -6640,16 +6855,62 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/11-marche/109-fermo/109012-monsampietro-morico/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PIAO.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/RISCHI-ANTICORRUZIONE-ALLEGATO-B.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/DICHIARAZIONE-ALLEGATO-C.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PIAO-2025-27-monsampietro-morico.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -6697,16 +6958,72 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/11-marche/109-fermo/109012-monsampietro-morico/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Programma-OO.PP_.-2025_2027.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera_-Opere-Pubbliche.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Opere-Pubbliche-2026-2028.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/OPERE-PUBBLICHE-2027-2029-1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-Opere-Pubbliche-2027-2029.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -6733,14 +7050,37 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/11-marche/109-fermo/109012-monsampietro-morico/datasets/A11-environmental-information.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/DG_11_06.07.2020.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A12",
@@ -6750,16 +7090,62 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/11-marche/109-fermo/109012-monsampietro-morico/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PIAO.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/RISCHI-ANTICORRUZIONE-ALLEGATO-B.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/DICHIARAZIONE-ALLEGATO-C.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            },
+            {
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PIAO-2025-27-monsampietro-morico.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T12:53:46+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",

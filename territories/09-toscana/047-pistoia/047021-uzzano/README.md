@@ -8,7 +8,7 @@ ISTAT 047021 · Province of Pistoia · Toscana · small municipality
 |---|---|---|---|
 | 25.5 | 40 % | 33.3 % | 17 / 17 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 12:53 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.

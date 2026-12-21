@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T10:36:28+00:00",
+  "updated_at": "2026-12-21T12:53:46+00:00",
   "urls": {
     "http://casalbore.openacta.it/index.php?action=index\u0026p=367\u0026event=vediallegato\u0026id=98\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=696": {
       "url": "http://casalbore.openacta.it/index.php?action=index\u0026p=367\u0026event=vediallegato\u0026id=98\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=696",
@@ -1898,11 +1898,11 @@
     "http://www.anci.it/wp-content/uploads/Quaderno-CILA-superbonus_fin-def.pdf": {
       "url": "http://www.anci.it/wp-content/uploads/Quaderno-CILA-superbonus_fin-def.pdf",
       "first_seen_at": "2026-12-21T10:36:28+00:00",
-      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
       "outcome": "timeout",
       "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "no answer within 30 s"
     },
     "https://abbadia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1484581\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
@@ -2882,6 +2882,21 @@
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
+    },
+    "https://amministrazionetrasparente.comune.cossato.bi.it/Menu.aspx?IDDettaglio=238214\u0026Portale=10227": {
+      "url": "https://amministrazionetrasparente.comune.cossato.bi.it/Menu.aspx?IDDettaglio=238214\u0026Portale=10227",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "final_url": "https://www.servizipubblicaamministrazione.it/servizi/saturnwebaffid/Home.aspx?ce=csst1680",
+      "content_type": "text/html",
+      "detected_format": "HTML",
+      "bytes": 589319,
+      "sha256": "6a62f0d95432faff1e1be8322c258345b0eed14e09375eb7b5d1841332613253",
+      "last_changed_at": "2026-12-21T12:53:46+00:00",
+      "reason": "ok",
+      "failures": 0
     },
     "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/DCC41del12112025.zip": {
       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/DCC41del12112025.zip",
@@ -29875,6 +29890,76 @@
       "reason": "ok",
       "failures": 0
     },
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1854": {
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1854",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/unknown",
+      "detected_format": "PDF-TEXT",
+      "bytes": 3297917,
+      "sha256": "eecb58eb167b74a477db56b919db6ce0dd5b2fb2cf3a902b6ab2c5a0e45ecf5d",
+      "last_changed_at": "2026-12-21T12:53:46+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2521": {
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2521",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/unknown",
+      "detected_format": "PDF-TEXT",
+      "bytes": 91732,
+      "sha256": "a227ed8ad7736799c6d5044eacceabd6d0300d82bf2038462300d0d396c1ad99",
+      "last_changed_at": "2026-12-21T12:53:46+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2804": {
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2804",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/unknown",
+      "detected_format": "PDF-TEXT",
+      "bytes": 524901,
+      "sha256": "5734c69d8a44f7effcb25b88614ada9df5c6edfc180f005ac1934fe7aa7337f4",
+      "last_changed_at": "2026-12-21T12:53:46+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3024": {
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3024",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/unknown",
+      "detected_format": "PDF-TEXT",
+      "bytes": 254528,
+      "sha256": "d84f05fa13535ed81d0cddfdd6f9d3ef0c49f12009439531ecb50ea015fe7575",
+      "last_changed_at": "2026-12-21T12:53:46+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3039": {
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3039",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/unknown",
+      "detected_format": "PDF-TEXT",
+      "bytes": 178241,
+      "sha256": "8cb94084cf5363e7c7ca08fc5a19e6f964d9f3cb53142ca2e49530261020f7c0",
+      "last_changed_at": "2026-12-21T12:53:46+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
     "https://servizionline.hspromilaprod.hypersicapp.net/cmstrivigliano/portale/trasparenza/getfile.aspx?ref=123": {
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstrivigliano/portale/trasparenza/getfile.aspx?ref=123",
       "first_seen_at": "2026-12-19T02:14:22+00:00",
@@ -35175,6 +35260,34 @@
       "reason": "ok",
       "failures": 0
     },
+    "https://vizzolopredabissi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24933555\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://vizzolopredabissi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24933555\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/x-pkcs7-mime",
+      "detected_format": "BINARY",
+      "bytes": 125085,
+      "sha256": "9eec2fd457593f7bf8837827b89707bce29431d40332ea93d1668b293435aada",
+      "last_changed_at": "2026-12-21T12:53:46+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://vizzolopredabissi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25956751\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://vizzolopredabissi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25956751\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/zip",
+      "detected_format": "ZIP",
+      "bytes": 4156749,
+      "sha256": "c7013c00d9229d39866304cbba94b0aee7f5dc13058ae02c6ea23666ceeca825",
+      "last_changed_at": "2026-12-21T12:53:46+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
     "https://web.comune.santangelolodigiano.lo.it/cmssangelodigiano/portale/trasparenza/getfile.aspx?ref=1158": {
       "url": "https://web.comune.santangelolodigiano.lo.it/cmssangelodigiano/portale/trasparenza/getfile.aspx?ref=1158",
       "first_seen_at": "2026-12-21T00:30:21+00:00",
@@ -35615,6 +35728,18 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.arborio.vc.it/Menu?IDDettaglio=248898": {
+      "url": "https://www.comune.arborio.vc.it/Menu?IDDettaglio=248898",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "broken_link",
+      "http_status": 302,
+      "content_type": "text/html",
+      "failing_since": "2026-12-21T12:53:46+00:00",
+      "reason": "unreachable",
+      "failures": 1,
+      "detail": "too many redirects or unsupported redirect"
+    },
     "https://www.comune.arborio.vc.it/portals/1983/SiscomArchivio/8/PIAO%20ARBORIO%20DEFINITIVO%20%202025-2027_001.pdf": {
       "url": "https://www.comune.arborio.vc.it/portals/1983/SiscomArchivio/8/PIAO%20ARBORIO%20DEFINITIVO%20%202025-2027_001.pdf",
       "first_seen_at": "2026-12-19T10:42:39+00:00",
@@ -35781,6 +35906,26 @@
       "last_checked_at": "2026-12-19T10:42:39+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-19T10:42:39+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20200123_MODELLO_A_PATRIMONIO_IMMOBILIARE.pdf": {
+      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/20200123_MODELLO_A_PATRIMONIO_IMMOBILIARE.pdf",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T12:53:46+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_dic_2012.pdf": {
+      "url": "https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/tassi_assenze_personale_dic_2012.pdf",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -38690,6 +38835,18 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.costanzana.vc.it/Menu?IDDettaglio=269893": {
+      "url": "https://www.comune.costanzana.vc.it/Menu?IDDettaglio=269893",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "broken_link",
+      "http_status": 302,
+      "content_type": "text/html",
+      "failing_since": "2026-12-21T12:53:46+00:00",
+      "reason": "unreachable",
+      "failures": 1,
+      "detail": "too many redirects or unsupported redirect"
+    },
     "https://www.comune.costanzana.vc.it/portals/2084/SiscomArchivio/8/Presenze_Assenze%20-%203%20trimestre%202026.pdf": {
       "url": "https://www.comune.costanzana.vc.it/portals/2084/SiscomArchivio/8/Presenze_Assenze%20-%203%20trimestre%202026.pdf",
       "first_seen_at": "2026-12-19T10:42:39+00:00",
@@ -40020,16 +40177,6 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
-    "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/modello_2024_C_3881_1_RALN.pdf": {
-      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/modello_2024_C_3881_1_RALN.pdf",
-      "first_seen_at": "2026-12-19T10:42:39+00:00",
-      "last_checked_at": "2026-12-19T10:42:39+00:00",
-      "outcome": "blocked_by_robots",
-      "failing_since": "2026-12-19T10:42:39+00:00",
-      "reason": "robots_txt",
-      "failures": 1,
-      "detail": "disallowed by robots.txt"
-    },
     "https://www.comune.lomello.pv.it/portals/1855/SiscomArchivio/8/Allegato2_Rendiconto_001.XLS": {
       "url": "https://www.comune.lomello.pv.it/portals/1855/SiscomArchivio/8/Allegato2_Rendiconto_001.XLS",
       "first_seen_at": "2026-12-20T04:48:53+00:00",
@@ -40149,6 +40296,18 @@
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.macra.cn.it/Menu?IDDettaglio=256912": {
+      "url": "https://www.comune.macra.cn.it/Menu?IDDettaglio=256912",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "broken_link",
+      "http_status": 302,
+      "content_type": "text/html",
+      "failing_since": "2026-12-21T12:53:46+00:00",
+      "reason": "unreachable",
+      "failures": 1,
+      "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.macra.cn.it/portals/2020/SiscomArchivio/8/Parere%20del%20revisore_001.pdf": {
       "url": "https://www.comune.macra.cn.it/portals/2020/SiscomArchivio/8/Parere%20del%20revisore_001.pdf",
@@ -40786,6 +40945,16 @@
       "last_checked_at": "2026-12-19T10:42:39+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-19T10:42:39+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/INDICATORE-TEMPESTIVITA-PAGAMENTI-1-TRIM-2026.pdf": {
+      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/INDICATORE-TEMPESTIVITA-PAGAMENTI-1-TRIM-2026.pdf",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -41955,6 +42124,18 @@
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.omegna.vb.it/Menu?IDDettaglio=327534": {
+      "url": "https://www.comune.omegna.vb.it/Menu?IDDettaglio=327534",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "broken_link",
+      "http_status": 302,
+      "content_type": "text/html",
+      "failing_since": "2026-12-21T12:53:46+00:00",
+      "reason": "unreachable",
+      "failures": 1,
+      "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.omegna.vb.it/portals/2253/SiscomArchivio/8/.Tempestivita3trimestre2026.p7m": {
       "url": "https://www.comune.omegna.vb.it/portals/2253/SiscomArchivio/8/.Tempestivita3trimestre2026.p7m",
@@ -44258,6 +44439,18 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.salasco.vc.it/Menu?IDDettaglio=236272": {
+      "url": "https://www.comune.salasco.vc.it/Menu?IDDettaglio=236272",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "broken_link",
+      "http_status": 302,
+      "content_type": "text/html",
+      "failing_since": "2026-12-21T12:53:46+00:00",
+      "reason": "unreachable",
+      "failures": 1,
+      "detail": "too many redirects or unsupported redirect"
+    },
     "https://www.comune.salasco.vc.it/portals/1922/SiscomArchivio/8/Piano%20del%20Colore.pdf": {
       "url": "https://www.comune.salasco.vc.it/portals/1922/SiscomArchivio/8/Piano%20del%20Colore.pdf",
       "first_seen_at": "2026-12-19T10:42:39+00:00",
@@ -44277,6 +44470,18 @@
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.saledellelanghe.cn.it/Menu?IDDettaglio=312975": {
+      "url": "https://www.comune.saledellelanghe.cn.it/Menu?IDDettaglio=312975",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "broken_link",
+      "http_status": 302,
+      "content_type": "text/html",
+      "failing_since": "2026-12-21T12:53:46+00:00",
+      "reason": "unreachable",
+      "failures": 1,
+      "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.saledellelanghe.cn.it/portals/2229/SiscomArchivio/8/AllegatoGC_9-2024_approvazionePIAO2024-2026_SaleLanghe.pdf": {
       "url": "https://www.comune.saledellelanghe.cn.it/portals/2229/SiscomArchivio/8/AllegatoGC_9-2024_approvazionePIAO2024-2026_SaleLanghe.pdf",
@@ -44347,6 +44552,21 @@
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.salussola.bi.it/Menu?IDDettaglio=300308": {
+      "url": "https://www.comune.salussola.bi.it/Menu?IDDettaglio=300308",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "final_url": "https://www.servizipubblicaamministrazione.it/servizi/saturnwebaffid/Home.aspx?Ce=slssl066",
+      "content_type": "text/html",
+      "detected_format": "HTML",
+      "bytes": 68750,
+      "sha256": "12b5c9eed708acdd4df18c98ec49b73edf6cc46fd0b965bbbdd2b966cb153414",
+      "last_changed_at": "2026-12-21T12:53:46+00:00",
+      "reason": "ok",
+      "failures": 0
     },
     "https://www.comune.salussola.bi.it/portals/2197/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Salussola%204.CSV": {
       "url": "https://www.comune.salussola.bi.it/portals/2197/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Salussola%204.CSV",
@@ -44878,6 +45098,16 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/2024-000002-5.pdf": {
+      "url": "https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/2024-000002-5.pdf",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T12:53:46+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.sardigliano.al.it/portals/1960/SiscomArchivio/8/STOK_DEBITO_2025.pdf": {
       "url": "https://www.comune.sardigliano.al.it/portals/1960/SiscomArchivio/8/STOK_DEBITO_2025.pdf",
       "first_seen_at": "2026-12-21T04:00:55+00:00",
@@ -45044,6 +45274,26 @@
       "last_checked_at": "2026-12-21T10:36:28+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027%20Serravalle%20L.docx": {
+      "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027%20Serravalle%20L.docx",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T12:53:46+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20L%20DCC%2029%20del%2024_12_24%20BilPrev25_27Entrate.pdf": {
+      "url": "https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20L%20DCC%2029%20del%2024_12_24%20BilPrev25_27Entrate.pdf",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -47428,6 +47678,56 @@
       "last_checked_at": "2026-12-21T10:36:28+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10186/SiscomArchivio/8/IndicatoreIIItrim2026.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10186/SiscomArchivio/8/IndicatoreIIItrim2026.pdf",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T12:53:46+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/inventarioanno2023.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/inventarioanno2023.pdf",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T12:53:46+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/pianovalizzazioniealienazioni2023.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/pianovalizzazioniealienazioni2023.pdf",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T12:53:46+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/rendicontodigestione2023.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/rendicontodigestione2023.pdf",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T12:53:46+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/tempestivitpagamenti2022.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10211/SiscomArchivio/8/tempestivitpagamenti2022.pdf",
+      "first_seen_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"

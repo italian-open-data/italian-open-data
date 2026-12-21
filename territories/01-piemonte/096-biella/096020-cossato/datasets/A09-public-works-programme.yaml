@@ -29,10 +29,8 @@ editions:
     distributions:
       - url: https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/Variazione2_001.zip
         declared_format: ZIP
-      - url: https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/gc-2025-00164.zip
-        declared_format: ZIP
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-20
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 15 more publications whose title gives no period, e.g. 'Pubblicato il 26/11/2025(2,71 MB)'. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

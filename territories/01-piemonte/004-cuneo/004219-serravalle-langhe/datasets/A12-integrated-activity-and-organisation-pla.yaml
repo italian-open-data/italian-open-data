@@ -3,14 +3,30 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Serravalle Langhe"
+landing_page: https://www.comune.serravallelanghe.cn.it/Menu?IDDettaglio=133210
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_bozza_SerravalleLanghe.docx
+        declared_format: DOCX
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20DGC%2010%20del%2027_03_25%20ApprPIAO25_27.pdf
+        declared_format: PDF
+      - url: https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20DGC%2010%20del%2027_03_25%20PIAO25_27.pdf
+        declared_format: PDF
+      - url: https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/Serravalle%20DGC%2010%20del%2027_03_25%20PIAO25_27PrevCorr.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/SERRAVALLE%20LANGHE%20PIAO%202024_2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

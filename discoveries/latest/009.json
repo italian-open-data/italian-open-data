@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -972,6 +972,298 @@
       "failures": 1,
       "reader_version": 2,
       "datasets": []
+    },
+    {
+      "istat_code": "009007",
+      "name": "Arnasco",
+      "platform": "siscom",
+      "transparency_url": "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338632",
+      "discovered_at": "2026-12-21T12:18:04+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 3,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338694"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338694"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338706"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ELENCO_FATTURE_3TRIM2026",
+                  "published_on": "2026-10-28",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.arnasco.sv.it/portals/20047/SiscomArchivio/8/ELENCO_FATTURE_3TRIM2026.pdf",
+                      "name": "ELENCO_FATTURE_3TRIM2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ELENCO_FATTURE_2TRIM2026",
+                  "published_on": "2026-10-28",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.arnasco.sv.it/portals/20047/SiscomArchivio/8/ELENCO_FATTURE_2TRIM2026.pdf",
+                      "name": "ELENCO_FATTURE_2TRIM2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ELENCO_FATTURE_1TRIM2026",
+                  "published_on": "2026-10-28",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.arnasco.sv.it/portals/20047/SiscomArchivio/8/ELENCO_FATTURE_1TRIM2026.pdf",
+                      "name": "ELENCO_FATTURE_1TRIM2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338708"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "STOCK_DEBITO_3TRIM2026",
+                  "published_on": "2026-10-28",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.arnasco.sv.it/portals/20047/SiscomArchivio/8/STOCK_DEBITO_3TRIM2026.pdf",
+                      "name": "STOCK_DEBITO_3TRIM2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "STOCK_DEBITO_2TRIM2026",
+                  "published_on": "2026-10-28",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.arnasco.sv.it/portals/20047/SiscomArchivio/8/STOCK_DEBITO_2TRIM2026.pdf",
+                      "name": "STOCK_DEBITO_2TRIM2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "STOCK_DEBITO_1TRIM2026",
+                  "published_on": "2026-10-28",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.arnasco.sv.it/portals/20047/SiscomArchivio/8/STOCK_DEBITO_1TRIM2026.pdf",
+                      "name": "STOCK_DEBITO_1TRIM2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338693"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338669"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "GC-2025-00016-A1_002",
+                  "published_on": "2026-09-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.arnasco.sv.it/portals/20047/SiscomArchivio/8/GC-2025-00016-A1_002.PDF",
+                      "name": "GC-2025-00016-A1_002",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338671"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338696"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338711"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338650",
+            "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338713"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338651",
+            "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338714"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338655",
+            "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338717",
+            "https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338678"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "009008",
@@ -5594,10 +5886,10 @@
       "name": "Calice Ligure",
       "platform": "siscom",
       "transparency_url": "https://www.comune.calice-ligure.sv.it/Menu?IDVoceMenu=239482",
-      "discovered_at": "2026-12-21T09:33:49+00:00",
+      "discovered_at": "2026-12-21T12:18:43+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -5926,15 +6218,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.calice-ligure.sv.it/Menu?IDDettaglio=239577"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -7457,10 +7768,10 @@
       "name": "Casanova Lerrone",
       "platform": "siscom",
       "transparency_url": "https://www.comune.casanovalerrone.sv.it/Menu?IDVoceMenu=250721",
-      "discovered_at": "2026-12-21T09:34:06+00:00",
+      "discovered_at": "2026-12-21T12:18:50+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -7573,7 +7884,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.casanovalerrone.sv.it/Menu?IDDettaglio=250792"
           ],
@@ -7581,7 +7892,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-16)"
         },
         {
           "dataset": "A06",
@@ -12569,10 +12880,10 @@
       "name": "Roccavignale",
       "platform": "siscom",
       "transparency_url": "https://www.comune.roccavignale.sv.it/Menu?IDVoceMenu=132652",
-      "discovered_at": "2026-12-21T09:34:17+00:00",
+      "discovered_at": "2026-12-21T12:18:54+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -12622,7 +12933,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.roccavignale.sv.it/Menu?IDDettaglio=132758"
           ],
@@ -12630,7 +12941,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
         },
         {
           "dataset": "A06",

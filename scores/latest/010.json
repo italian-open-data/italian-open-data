@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T10:36:16+00:00",
+  "generated_at": "2026-12-21T12:53:39+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T10:36:28+00:00",
+  "links_checked_at": "2026-12-21T12:53:46+00:00",
   "municipalities": [
     {
       "istat_code": "010001",
@@ -3214,8 +3214,8 @@
       "access": {
         "scope": "website",
         "reason": "unreachable",
-        "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T05:43:32+00:00"
+        "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS)",
+        "surveyed_at": "2026-12-21T11:05:31+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -16112,7 +16112,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T05:43:33+00:00"
+        "surveyed_at": "2026-12-21T11:05:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -20259,8 +20259,8 @@
       "access": {
         "scope": "website",
         "reason": "unreachable",
-        "problem": "website: HTTP 301",
-        "surveyed_at": "2026-12-21T05:43:40+00:00"
+        "problem": "website: no answer within 25 s",
+        "surveyed_at": "2026-12-21T11:05:34+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -30228,8 +30228,8 @@
       "access": {
         "scope": "website",
         "reason": "unreachable",
-        "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T05:43:41+00:00"
+        "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS)",
+        "surveyed_at": "2026-12-21T11:05:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -35014,7 +35014,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T05:43:41+00:00"
+        "surveyed_at": "2026-12-21T11:05:51+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -39162,7 +39162,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T05:43:50+00:00"
+        "surveyed_at": "2026-12-21T11:05:52+00:00"
       },
       "links_total": 0,
       "links_working": 0,

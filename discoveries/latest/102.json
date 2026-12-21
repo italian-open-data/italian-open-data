@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -5013,10 +5013,10 @@
       "name": "Vallelonga",
       "platform": "siscom",
       "transparency_url": "https://www.comune.vallelonga.vv.it/Menu?IDVoceMenu=285860",
-      "discovered_at": "2026-12-18T02:46:30+00:00",
+      "discovered_at": "2026-12-21T12:41:12+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -5126,7 +5126,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.vallelonga.vv.it/Menu?IDDettaglio=285921"
           ],
@@ -5134,7 +5134,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-18)"
         },
         {
           "dataset": "A06",

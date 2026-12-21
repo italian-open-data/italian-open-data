@@ -6,9 +6,9 @@ ISTAT 004213 · Province of Cuneo · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 70 % | 0 / 0 |
+| 8.5 | 9.1 % | 36.7 % | 1 / 37 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 12:53 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,95 +16,109 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
 **A02 · Annual financial statement** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A03 · Payments data** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**A05 · Grants, subsidies and economic benefits** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A09 · Public works programme** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
-**B01 · Urban public transport timetables and stops** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**B03 · Waste collection calendar and zones** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A05 · Grants, subsidies and economic benefits** — score 68.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Publish "Payment timeliness indicator" as CSV.
 
 **A06 · Staff headcount and cost** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A08 · Real estate and asset management** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A10 · Town planning** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A11 · Environmental information** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**B02 · Urban public transport real-time positions** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**B04 · Municipal facilities (offices, sports facilities, libraries)** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**B05 · Parking, limited traffic zones and disabled parking spaces** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**B06 · Public defibrillators (AED)** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A07 · Staff absence rates** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Publish "Staff absence rates" as CSV.
 
 **A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
-**B07 · Events and culture** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
 
-**B08 · Public Wi-Fi hotspots** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+## Links that do not work
 
-**B09 · Markets and fairs** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A02 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/RelazioneGiuntaRendiconto.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Nota%20integrativaRendiconto2024.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/RelazioneRendiconto118_anno%202025.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/NotaIntegrativaRendiconto2025%20Santo%20Stefano%20Belbo.pdf> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Santo%20Stefano%20Belbo_2trimestre2025.xlsx> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Santo%20Stefano%20Belbo_3trimestre2025.xlsx> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Santo%20Stefano%20Belbo_4trimestre2025_Delibera%20ANAC%20481%20del%203%20dicembre%202025.xlsx> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_GC-2025-00033.PDF> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_GC-2025-00033-A1.PDF> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_GC-2025-00033-A2.PDF> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028_S%20Stefano%20Belbo.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_%20S%20Stefano%20Belbo.docx> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_2026-000358-1.PDF> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_SantoStefanoBelbo.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_SantoStefanoBelbo.docx> | blocked_by_robots | 2026-12-21 |
+| A08 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/alienazioni2024.pdf> | blocked_by_robots | 2026-12-21 |
+| A08 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/alienazioni2025.pdf> | blocked_by_robots | 2026-12-21 |
+| A08 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/alienazioni2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/TRIENNALE%20OOPP.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/TRIENNALE%20FS.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_2025-000855-7.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_2025-000854-7.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/PROGRAMMA%20TRIENNALE%20OO.PP.%202027-2029.pdf> | blocked_by_robots | 2026-12-21 |
+| A10 | <http://www.santostefanobelbo.it/portals/1314/SiscomArchivio/7/REGOLAMENTOEDILIZIOPUBBLICATOBURN26DEL28062018.pdf> | blocked_by_robots | 2026-12-21 |
+| A10 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/NTA%20testo%20coordinato.pdf> | blocked_by_robots | 2026-12-21 |
+| A10 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/Tabella%20PT1.pdf> | blocked_by_robots | 2026-12-21 |
+| A11 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/2024-000002-1.PDF> | blocked_by_robots | 2026-12-21 |
+| A11 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/2024-000002-5.pdf> | blocked_by_robots | 2026-12-21 |
+| A11 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/2022-000282-3.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/PIAO%202024_2026_SANTO%20STEFANO%20BELBO.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_GC-2025-00033.PDF> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_GC-2025-00033-A1.PDF> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_GC-2025-00033-A2.PDF> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_2026-000358-1.PDF> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_2026-000358-5.PDF> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.santostefanobelbo.cn.it/portals/1843/SiscomArchivio/8/_2026-000358-6.PDF> | blocked_by_robots | 2026-12-21 |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | unreadable | – | 2026 | – | – | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | unreadable | – | 2026-Q3 | – | – | 0 |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | unreadable | – | 2026-Q3 | – | – | 0 |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | unreadable | – | 2026-Q3 | – | – | 0 |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | unreadable | – | 2026 | – | – | 0 |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | unreadable | – | – | – | – | 0 |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | unreadable | – | – | – | – | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | unreadable | – | 2026 | – | – | 0 |
-| B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | unreadable | – | – | – | – | 0 |
-| B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | unreadable | – | – | – | – | 0 |
-| B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | unreadable | – | 2026 | – | – | 0 |
-| B04 | [Municipal facilities (offices, sports facilities, libraries)](datasets/B04-municipal-facilities-offices-sports-faci.yaml) | unreadable | – | – | – | – | 0 |
-| B05 | [Parking, limited traffic zones and disabled parking spaces](datasets/B05-parking-limited-traffic-zones-and-disabl.yaml) | unreadable | – | – | – | – | 0 |
-| B06 | [Public defibrillators (AED)](datasets/B06-public-defibrillators-aed.yaml) | unreadable | – | – | – | – | 0 |
-| B07 | [Events and culture](datasets/B07-events-and-culture.yaml) | unreadable | – | – | – | – | 0 |
-| B08 | [Public Wi-Fi hotspots](datasets/B08-public-wi-fi-hotspots.yaml) | unreadable | – | – | – | – | 0 |
-| B09 | [Markets and fairs](datasets/B09-markets-and-fairs.yaml) | unreadable | – | – | – | – | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 4 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | missing | – | 2026-Q3 | – | – | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 68.3 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 8 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 5 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 7 | 0 |
+| B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
+| B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
+| B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
+| B04 | [Municipal facilities (offices, sports facilities, libraries)](datasets/B04-municipal-facilities-offices-sports-faci.yaml) | to verify | – | – | – | – | – |
+| B05 | [Parking, limited traffic zones and disabled parking spaces](datasets/B05-parking-limited-traffic-zones-and-disabl.yaml) | to verify | – | – | – | – | – |
+| B06 | [Public defibrillators (AED)](datasets/B06-public-defibrillators-aed.yaml) | to verify | – | – | – | – | – |
+| B07 | [Events and culture](datasets/B07-events-and-culture.yaml) | to verify | – | – | – | – | – |
+| B08 | [Public Wi-Fi hotspots](datasets/B08-public-wi-fi-hotspots.yaml) | to verify | – | – | – | – | – |
+| B09 | [Markets and fairs](datasets/B09-markets-and-fairs.yaml) | to verify | – | – | – | – | – |
 | C01 | [Resident population](datasets/C01-resident-population.yaml) | to verify | – | 2025 | – | – | – |
 | C02 | [Harmonised budgets](datasets/C02-harmonised-budgets.yaml) | to verify | – | 2025 | – | – | – |
 | C03 | [Receipts and payments (SIOPE)](datasets/C03-receipts-and-payments-siope.yaml) | to verify | – | 2026-09 | – | – | – |
@@ -117,5 +131,5 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC �
 
 ## Not researched yet
 
-9 datasets still have to be researched: C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A01, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

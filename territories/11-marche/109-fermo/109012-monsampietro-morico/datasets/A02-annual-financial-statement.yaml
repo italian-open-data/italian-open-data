@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Monsampietro Morico"
 landing_page: https://www.comune.monsampietromorico.fm.it/amministrazione-trasparente/bilanci-cms/?bil=bilanci&a=bilanci
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-3.pdf?t=1797857121
+        declared_format: PDF
+      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Relazione-rendiconto-2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/presentazione-rendiconto-2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2024.pdf?t=1797857124
+        declared_format: PDF
+      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Relazione-rendiconto-2024-1.pdf
+        declared_format: PDF
+      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/parere-revisore-2024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2023.pdf?t=1797857127
+        declared_format: PDF
+      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/4.-Parere-su-Rendiconto-2023.pdf
+        declared_format: PDF
+      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/stampe_bilancio_2023.zip
+        declared_format: ZIP
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-21
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

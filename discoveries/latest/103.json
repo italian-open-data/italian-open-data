@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -2007,10 +2007,10 @@
       "name": "Cambiasca",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cambiasca.vb.it/Menu?IDVoceMenu=231343",
-      "discovered_at": "2026-12-21T00:17:18+00:00",
+      "discovered_at": "2026-12-21T12:41:13+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -2295,10 +2295,10 @@
       "name": "Cannobio",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscannobio/servizionline.aspx",
-      "discovered_at": "2026-12-21T06:51:00+00:00",
+      "discovered_at": "2026-12-21T12:51:37+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 3,
+      "failures": 4,
       "reader_version": 1,
       "datasets": [
         {
@@ -4140,10 +4140,10 @@
       "name": "Cossogno",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cossogno.vb.it/Menu?IDVoceMenu=311639",
-      "discovered_at": "2026-12-21T00:17:30+00:00",
+      "discovered_at": "2026-12-21T12:41:33+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -4597,7 +4597,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.cossogno.vb.it/Menu?IDDettaglio=311726"
           ],
@@ -4605,7 +4605,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
         },
         {
           "dataset": "A06",
@@ -11167,10 +11167,10 @@
       "name": "Omegna",
       "platform": "siscom",
       "transparency_url": "https://www.comune.omegna.vb.it/Menu?IDVoceMenu=327414",
-      "discovered_at": "2026-12-21T00:19:59+00:00",
+      "discovered_at": "2026-12-21T12:41:58+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -11344,15 +11344,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.omegna.vb.it/Menu?IDDettaglio=327534"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 29,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 47,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -12295,10 +12314,10 @@
       "name": "Pallanzeno",
       "platform": "siscom",
       "transparency_url": "https://www.comune.pallanzeno.vb.it/Menu?IDVoceMenu=238651",
-      "discovered_at": "2026-12-21T00:20:18+00:00",
+      "discovered_at": "2026-12-21T12:42:04+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -12454,15 +12473,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.pallanzeno.vb.it/Menu?IDDettaglio=238712"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -13159,10 +13197,10 @@
       "name": "Premosello Chiovenda",
       "platform": "siscom",
       "transparency_url": "https://www.comune.premosello.vb.it/Menu?IDVoceMenu=235378",
-      "discovered_at": "2026-12-21T00:20:35+00:00",
+      "discovered_at": "2026-12-21T12:42:06+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -13336,7 +13374,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "a SaturnWeb page without its search by date"
         },
         {
           "dataset": "A06",
@@ -13983,10 +14021,10 @@
       "name": "Quarna Sopra",
       "platform": "siscom",
       "transparency_url": "https://www.comune.quarnasopra.vb.it/Menu?IDVoceMenu=238918",
-      "discovered_at": "2026-12-21T00:20:42+00:00",
+      "discovered_at": "2026-12-21T12:42:23+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -14529,10 +14567,10 @@
       "name": "Quarna Sotto",
       "platform": "siscom",
       "transparency_url": "https://www.comune.quarnasotto.vb.it/Menu?IDVoceMenu=238829",
-      "discovered_at": "2026-12-21T00:21:42+00:00",
+      "discovered_at": "2026-12-21T12:42:47+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -18473,10 +18511,10 @@
       "name": "Borgomezzavalle",
       "platform": "traspare",
       "transparency_url": "https://comuneborgomezzavalle.traspare.com/transparency",
-      "discovered_at": "2026-12-21T02:33:17+00:00",
+      "discovered_at": "2026-12-21T12:48:50+00:00",
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
-      "failures": 1,
+      "failures": 2,
       "reader_version": 1,
       "datasets": []
     }

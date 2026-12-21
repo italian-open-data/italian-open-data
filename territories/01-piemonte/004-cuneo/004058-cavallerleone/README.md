@@ -6,9 +6,9 @@ ISTAT 004058 · Province of Cuneo · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 28.1 | 55.6 % | 30 % | 13 / 13 |
+| 24.4 | 50 % | 33.3 % | 13 / 14 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 12:53 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -21,6 +21,12 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC �
 
 **A02 · Annual financial statement** — score 0, high priority
 - Publish "Annual financial statement" as CSV or XLSX.
+
+**A05 · Grants, subsidies and economic benefits** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2025 edition (due since 2026-03).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A09 · Public works programme** — score 40, high priority
 - Also publish it in a machine-readable format (CSV).
@@ -55,6 +61,13 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC �
 - Describe the content and the date of the last update on the landing page.
 
 
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A05 | <https://www.comunecavallerleone.it/Menu?IDDettaglio=355795> | broken_link | 2026-12-21 |
+
+
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
@@ -63,7 +76,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC �
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | missing | – | 2025 | – | – | 0 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2024-Q4 | 2026-Q3 | CSV | 3 / 3 | 57 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2014 | 2025 | PDF-TEXT | 4 / 4 | 40 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
@@ -92,5 +105,5 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC �
 
 ## Not researched yet
 
-21 datasets still have to be researched: A04, A05, A08, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A04, A08, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -7267,11 +7267,11 @@
       "name": "Banchette",
       "platform": "siscom",
       "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglioPagina=28904\u0026Portale=10022",
-      "discovered_at": "2026-12-21T05:44:48+00:00",
+      "discovered_at": "2026-12-21T12:49:01+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 3,
-      "reader_version": 1,
+      "failures": 4,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -21801,10 +21801,10 @@
       "name": "Castagneto Po",
       "platform": "siscom",
       "transparency_url": "https://www.comune.castagnetopo.to.it/Menu?IDVoceMenu=107280",
-      "discovered_at": "2026-12-21T08:33:25+00:00",
+      "discovered_at": "2026-12-21T11:29:07+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -21974,15 +21974,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.castagnetopo.to.it/Menu?IDDettaglio=107345"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 13,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -24506,10 +24525,10 @@
       "name": "Castiglione Torinese",
       "platform": "siscom",
       "transparency_url": "https://www.comune.castiglionetorinese.to.it/Menu?IDVoceMenu=239980",
-      "discovered_at": "2026-12-21T08:33:25+00:00",
+      "discovered_at": "2026-12-21T11:29:07+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -24521,7 +24540,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -24533,7 +24552,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -24683,15 +24702,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.castiglionetorinese.to.it/Menu?IDDettaglio=240147"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 39,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 29,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -33123,10 +33161,10 @@
       "name": "Cinzano",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cinzano.to.it/Menu?IDVoceMenu=267330",
-      "discovered_at": "2026-12-21T08:34:18+00:00",
+      "discovered_at": "2026-12-21T11:29:07+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -33138,7 +33176,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -33150,7 +33188,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -33298,15 +33336,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.cinzano.to.it/Menu?IDDettaglio=267431"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 11,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -35621,10 +35678,10 @@
       "name": "Cumiana",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cumiana.to.it/Menu?IDVoceMenu=262943",
-      "discovered_at": "2026-12-21T08:35:13+00:00",
+      "discovered_at": "2026-12-21T11:29:07+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -35904,15 +35961,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.cumiana.to.it/Menu?IDDettaglio=263083"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 18,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 20,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -37176,10 +37252,10 @@
       "name": "Druento",
       "platform": "siscom",
       "transparency_url": "https://www.comune.druento.to.it/Menu?IDVoceMenu=299239",
-      "discovered_at": "2026-12-21T08:35:24+00:00",
+      "discovered_at": "2026-12-21T11:30:10+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -37191,7 +37267,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -37203,7 +37279,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -37352,15 +37428,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.druento.to.it/Menu?IDDettaglio=299381"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 45,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 66,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: no answer within 25 s"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -44756,10 +44851,10 @@
       "name": "Inverso Pinasca",
       "platform": "siscom",
       "transparency_url": "https://www.comune.inversopinasca.to.it/Menu?IDVoceMenu=315892",
-      "discovered_at": "2026-12-21T08:36:05+00:00",
+      "discovered_at": "2026-12-21T11:30:20+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -44996,15 +45091,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.inversopinasca.to.it/Menu?IDDettaglio=315953"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: no answer within 25 s"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -48683,10 +48797,10 @@
       "name": "Lauriano",
       "platform": "siscom",
       "transparency_url": "https://www.comune.lauriano.to.it/Menu?IDVoceMenu=349771",
-      "discovered_at": "2026-12-21T08:37:42+00:00",
+      "discovered_at": "2026-12-21T11:31:45+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -48856,15 +48970,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.lauriano.to.it/Menu?IDDettaglio=349890"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 55,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 45,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: no answer within 25 s"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -49877,10 +50010,10 @@
       "name": "Lemie",
       "platform": "siscom",
       "transparency_url": "https://www.comune.lemie.to.it/Menu?IDVoceMenu=211331",
-      "discovered_at": "2026-12-21T08:37:45+00:00",
+      "discovered_at": "2026-12-21T11:31:59+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -49892,7 +50025,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -49904,7 +50037,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -50071,15 +50204,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.lemie.to.it/Menu?IDDettaglio=211392"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -51153,10 +51305,10 @@
       "name": "Lombriasco",
       "platform": "siscom",
       "transparency_url": "https://www.comune.lombriasco.to.it/Menu?IDVoceMenu=237388",
-      "discovered_at": "2026-12-21T08:38:42+00:00",
+      "discovered_at": "2026-12-21T11:32:36+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -51286,15 +51438,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.lombriasco.to.it/Menu?IDDettaglio=237496"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -51304,19 +51475,215 @@
           ],
           "editions": [
             {
-              "period": "2024",
+              "period": "2027",
               "whole_year": false,
               "withheld": false,
-              "item_count": 1,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Conto annuale 2024",
-                  "published_on": "2026-03-30",
+                  "title": "Avviso consultazione sezione anticorruzione per redazione PIAO 2027/2029",
+                  "published_on": "2026-11-30",
                   "documents": [
                     {
-                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/modello_2024_C_3881_1_RALN.pdf",
-                      "name": "Conto annuale 2024",
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Avviso%20definitivo.pdf",
+                      "name": "Avviso consultazione sezione anticorruzione per redazione PIAO 2027/2029",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Avviso consultazione sezione anticorruzione per redazione PIAO 2027/2029 - Modulo",
+                  "published_on": "2026-11-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Modello%20definitivo.doc",
+                      "name": "Avviso consultazione sezione anticorruzione per redazione PIAO 2027/2029 - Modulo",
+                      "format": "DOC"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 16,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Avviso consultazione sezione anticorruzione per redazione PIAO 2026/2028",
+                  "published_on": "2025-11-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Avviso%20di%20pubblicazione.pdf",
+                      "name": "Avviso consultazione sezione anticorruzione per redazione PIAO 2026/2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Avviso consultazione sezione anticorruzione per redazione PIAO 2026/2028 - Modulo",
+                  "published_on": "2025-11-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_Lombriasco.docx",
+                      "name": "Avviso consultazione sezione anticorruzione per redazione PIAO 2026/2028 - Modulo",
+                      "format": "DOCX"
+                    }
+                  ]
+                },
+                {
+                  "title": "DGC 22/2026 - PIAO 2026/2028 - Approvazione",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-15.PDF",
+                      "name": "DGC 22/2026 - PIAO 2026/2028 - Approvazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026 2028",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/piao%20%202026%202028_001.pdf",
+                      "name": "PIAO 2026 2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano azioni positive",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-3.pdf",
+                      "name": "PIAO 2026/2028 - Piano azioni positive",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale fabbisogno del personale",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-4.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale fabbisogno del personale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Regolamento performance",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-5.pdf",
+                      "name": "PIAO 2026/2028 - Regolamento performance",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Regolamento lavoro agile",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-6.pdf",
+                      "name": "PIAO 2026/2028 - Regolamento lavoro agile",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Regolamento lavoro agile - Allegato A",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-7.pdf",
+                      "name": "PIAO 2026/2028 - Regolamento lavoro agile - Allegato A",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Regolamento lavoro agile - Allegato B",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-8.pdf",
+                      "name": "PIAO 2026/2028 - Regolamento lavoro agile - Allegato B",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Obiettivi performance",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/2026-000177-9.zip",
+                      "name": "PIAO 2026/2028 - Obiettivi performance",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-10.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato A",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-11.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato A",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato B",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-12.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato B",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato C",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-13.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato C",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato D",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-14.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato D",
                       "format": "PDF"
                     }
                   ]
@@ -51324,61 +51691,41 @@
               ]
             },
             {
-              "period": "2023",
+              "period": "2025",
               "whole_year": false,
               "withheld": false,
               "item_count": 3,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "DGC 33/2023 - Applicazione nuovi profili professionali",
-                  "published_on": "2024-08-16",
+                  "title": "Avviso consultazione sezione anticorruzione per redazione PIAO 2025/2027",
+                  "published_on": "2024-11-14",
                   "documents": [
                     {
-                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/gc-2023-00033.pdf",
-                      "name": "DGC 33/2023 - Applicazione nuovi profili professionali",
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027%20-%20Lombriasco.pdf",
+                      "name": "Avviso consultazione sezione anticorruzione per redazione PIAO 2025/2027",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "DGC 33/2023 - Applicazione nuovi profili professionali - Allegato",
-                  "published_on": "2024-08-16",
+                  "title": "Avviso consultazione sezione anticorruzione per redazione PIAO 2025/2027 - Modulo",
+                  "published_on": "2024-11-14",
                   "documents": [
                     {
-                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/PRGC-2023-00034-A1.pdf",
-                      "name": "DGC 33/2023 - Applicazione nuovi profili professionali - Allegato",
-                      "format": "PDF"
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027.docx",
+                      "name": "Avviso consultazione sezione anticorruzione per redazione PIAO 2025/2027 - Modulo",
+                      "format": "DOCX"
                     }
                   ]
                 },
                 {
-                  "title": "Conto annuale 2023",
-                  "published_on": "2025-04-24",
+                  "title": "PIAO 2025/2027",
+                  "published_on": "2025-03-26",
                   "documents": [
                     {
-                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/modello_2023_C_3881_1_RALN.pdf",
-                      "name": "Conto annuale 2023",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "period": "2022",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "Conto annuale 2022",
-                  "published_on": "2025-04-24",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/modello_2022_C_3881_1_RALN.pdf",
-                      "name": "Conto annuale 2022",
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Piao%20%202025%202027.pdf",
+                      "name": "PIAO 2025/2027",
                       "format": "PDF"
                     }
                   ]
@@ -52579,13 +52926,393 @@
         },
         {
           "dataset": "A12",
-          "outcome": "no_matching_items",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.lombriasco.to.it/Menu?IDDettaglio=237458",
             "https://www.comune.lombriasco.to.it/Menu?IDDettaglio=237520",
             "https://www.comune.lombriasco.to.it/Menu?IDDettaglio=237481"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 28,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DGC 22/2026 - PIAO 2026/2028 - Approvazione",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-15.PDF",
+                      "name": "DGC 22/2026 - PIAO 2026/2028 - Approvazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026 2028",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/piao%20%202026%202028_001.pdf",
+                      "name": "PIAO 2026 2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano azioni positive",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-3.pdf",
+                      "name": "PIAO 2026/2028 - Piano azioni positive",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale fabbisogno del personale",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-4.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale fabbisogno del personale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Regolamento performance",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-5.pdf",
+                      "name": "PIAO 2026/2028 - Regolamento performance",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Regolamento lavoro agile",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-6.pdf",
+                      "name": "PIAO 2026/2028 - Regolamento lavoro agile",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Regolamento lavoro agile - Allegato A",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-7.pdf",
+                      "name": "PIAO 2026/2028 - Regolamento lavoro agile - Allegato A",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Regolamento lavoro agile - Allegato B",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-8.pdf",
+                      "name": "PIAO 2026/2028 - Regolamento lavoro agile - Allegato B",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Obiettivi performance",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/2026-000177-9.zip",
+                      "name": "PIAO 2026/2028 - Obiettivi performance",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-10.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato A",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-11.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato A",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato B",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-12.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato B",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato C",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-13.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato C",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato D",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-14.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato D",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DGC 22/2026 - PIAO 2026/2028 - Approvazione",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-15.PDF",
+                      "name": "DGC 22/2026 - PIAO 2026/2028 - Approvazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026 2028",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/piao%20%202026%202028_001.pdf",
+                      "name": "PIAO 2026 2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano azioni positive",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-3.pdf",
+                      "name": "PIAO 2026/2028 - Piano azioni positive",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale fabbisogno del personale",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-4.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale fabbisogno del personale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Regolamento performance",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-5.pdf",
+                      "name": "PIAO 2026/2028 - Regolamento performance",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Regolamento lavoro agile",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-6.pdf",
+                      "name": "PIAO 2026/2028 - Regolamento lavoro agile",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Regolamento lavoro agile - Allegato A",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-7.pdf",
+                      "name": "PIAO 2026/2028 - Regolamento lavoro agile - Allegato A",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Regolamento lavoro agile - Allegato B",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-8.pdf",
+                      "name": "PIAO 2026/2028 - Regolamento lavoro agile - Allegato B",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Obiettivi performance",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/2026-000177-9.zip",
+                      "name": "PIAO 2026/2028 - Obiettivi performance",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-10.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato A",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-11.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato A",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato B",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-12.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato B",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato C",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-13.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato C",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato D",
+                  "published_on": "2026-03-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/_2026-000177-14.pdf",
+                      "name": "PIAO 2026/2028 - Piano triennale anticorruzione e trasparenza - Allegato D",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025/2027",
+                  "published_on": "2025-03-26",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Piao%20%202025%202027.pdf",
+                      "name": "PIAO 2025/2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2025/2027",
+                  "published_on": "2025-03-26",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/Piao%20%202025%202027.pdf",
+                      "name": "PIAO 2025/2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024-2026 GC 2024-16",
+                  "published_on": "2024-03-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/PIAO%202024-2026.pdf",
+                      "name": "PIAO 2024-2026 GC 2024-16",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2024-2026 GC 2024-16",
+                  "published_on": "2024-03-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lombriasco.to.it/portals/1923/SiscomArchivio/8/PIAO%202024-2026.pdf",
+                      "name": "PIAO 2024-2026 GC 2024-16",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -55516,10 +56243,10 @@
       "name": "Monastero di Lanzo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.monasterodilanzo.to.it/Menu?IDVoceMenu=87803",
-      "discovered_at": "2026-12-21T08:39:07+00:00",
+      "discovered_at": "2026-12-21T11:33:25+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -57554,10 +58281,10 @@
       "name": "None",
       "platform": "siscom",
       "transparency_url": "https://www.comune.none.to.it/Menu?IDVoceMenu=211086",
-      "discovered_at": "2026-12-21T08:39:42+00:00",
+      "discovered_at": "2026-12-21T11:33:39+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -57727,15 +58454,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.none.to.it/Menu?IDDettaglio=210308"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 78,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 57,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -59062,9 +59808,20 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 1,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
+                {
+                  "title": "PIAO 2025 - 2027",
+                  "published_on": "2025-04-02",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.none.to.it/portals/1767/SiscomArchivio/8/PIAO%202025-2027_001.pdf",
+                      "name": "PIAO 2025 - 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
                 {
                   "title": "PIAO 2025 - 2027",
                   "published_on": "2025-04-02",
@@ -59082,9 +59839,20 @@
               "period": "2024",
               "whole_year": false,
               "withheld": false,
-              "item_count": 1,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
+                {
+                  "title": "PIAO 2024 - 2026 Comune di None",
+                  "published_on": "2024-03-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.none.to.it/portals/1767/SiscomArchivio/8/PIAO%202024%20-%202026%20Comune%20di%20None.pdf",
+                      "name": "PIAO 2024 - 2026 Comune di None",
+                      "format": "PDF"
+                    }
+                  ]
+                },
                 {
                   "title": "PIAO 2024 - 2026 Comune di None",
                   "published_on": "2024-03-28",
@@ -59102,9 +59870,20 @@
               "period": "2023",
               "whole_year": false,
               "withheld": false,
-              "item_count": 1,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
+                {
+                  "title": "PIAO_002 \u00B7 2023",
+                  "published_on": "2023-10-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.none.to.it/portals/1767/SiscomArchivio/8/PIAO_002.pdf",
+                      "name": "PIAO_002",
+                      "format": "PDF"
+                    }
+                  ]
+                },
                 {
                   "title": "PIAO_002 \u00B7 2023",
                   "published_on": "2023-10-31",
@@ -59122,7 +59901,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302; only the 12 most recent of 14 subsections read"
+          "note": "only the 12 most recent of 14 subsections read"
         }
       ]
     },
@@ -64561,10 +65340,10 @@
       "name": "Pavone Canavese",
       "platform": "siscom",
       "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10081",
-      "discovered_at": "2026-12-21T08:39:57+00:00",
+      "discovered_at": "2026-12-21T11:34:01+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -64736,15 +65515,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=48702\u0026Portale=10081"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 22,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 16,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -65220,10 +66018,10 @@
       "name": "Pecetto Torinese",
       "platform": "siscom",
       "transparency_url": "https://amministrazionetrasparente.comune.pecetto.to.it/Menu?IDDettaglio=320760",
-      "discovered_at": "2026-12-21T08:40:07+00:00",
+      "discovered_at": "2026-12-21T11:34:26+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -65332,15 +66130,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazionetrasparente.comune.pecetto.to.it/Menu?IDDettaglio=320826"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 14,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 31,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -67190,10 +68007,10 @@
       "name": "Piobesi Torinese",
       "platform": "siscom",
       "transparency_url": "https://www.comune.piobesi.to.it/Menu?IDVoceMenu=218304",
-      "discovered_at": "2026-12-21T08:40:56+00:00",
+      "discovered_at": "2026-12-21T11:35:19+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -67363,15 +68180,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.piobesi.to.it/Menu?IDDettaglio=218419"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 28,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 46,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -70721,10 +71557,10 @@
       "name": "Rivalba",
       "platform": "siscom",
       "transparency_url": "https://www.comune.rivalba.to.it/Menu?IDVoceMenu=214684",
-      "discovered_at": "2026-12-21T08:41:11+00:00",
+      "discovered_at": "2026-12-21T11:35:40+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -70918,15 +71754,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.rivalba.to.it/Menu?IDDettaglio=214745"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 26,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -76342,10 +77197,10 @@
       "name": "Roletto",
       "platform": "siscom",
       "transparency_url": "https://www.comune.roletto.to.it/Menu?IDVoceMenu=261236",
-      "discovered_at": "2026-12-21T08:41:33+00:00",
+      "discovered_at": "2026-12-21T11:35:45+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -76357,7 +77212,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -76369,7 +77224,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -76501,15 +77356,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.roletto.to.it/Menu?IDDettaglio=261357"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 11,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 20,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -76861,7 +77735,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 160,
+              "item_count": 211,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -78191,6 +79065,567 @@
                     {
                       "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/PRCC-2022-00093-A2.pdf",
                       "name": "tav. c6",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 1: Azzonamenti \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-30092022-1819660_0TAVOLA1.pdf",
+                      "name": "Tavola 1: Azzonamenti",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 1: Azzonamenti.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-30092022-1819660_0TAVOLA1.pdf.p7m",
+                      "name": "Tavola 1: Azzonamenti.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 2a: Verifica distanze viabilit\u00E0 \u2013 limiti edificabilit\u00E0 \u2013 piano quotato \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_5TAVOLA2A.pdf",
+                      "name": "Tavola 2a: Verifica distanze viabilit\u00E0 \u2013 limiti edificabilit\u00E0 \u2013 piano quotato",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 2a: Verifica distanze viabilit\u00E0 \u2013 limiti edificabilit\u00E0 \u2013 piano quotato.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_5TAVOLA2A.pdf.p7m",
+                      "name": "Tavola 2a: Verifica distanze viabilit\u00E0 \u2013 limiti edificabilit\u00E0 \u2013 piano quotato.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 2b: Sezioni planimetriche \u2013 Stato di fatto \u2013 Progetto \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_6TAVOLA2B.pdf",
+                      "name": "Tavola 2b: Sezioni planimetriche \u2013 Stato di fatto \u2013 Progetto",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 2b: Sezioni planimetriche \u2013 Stato di fatto \u2013 Progetto.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_6TAVOLA2B.pdf.p7m",
+                      "name": "Tavola 2b: Sezioni planimetriche \u2013 Stato di fatto \u2013 Progetto.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 2c: Planimetrie progetto \u2013 Lotti funzionali 1 e 2 \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_7TAVOLA2C.pdf",
+                      "name": "Tavola 2c: Planimetrie progetto \u2013 Lotti funzionali 1 e 2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 2c: Planimetrie progetto \u2013 Lotti funzionali 1 e 2.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_7TAVOLA2C.pdf.p7m",
+                      "name": "Tavola 2c: Planimetrie progetto \u2013 Lotti funzionali 1 e 2.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 3a: Progetto Illuminotecnico \u2013 Schemi unifilari e particolari \u2013 Collegamento impianti \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_8Tavola3A.pdf",
+                      "name": "Tavola 3a: Progetto Illuminotecnico \u2013 Schemi unifilari e particolari \u2013 Collegamento impianti",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 3a: Progetto Illuminotecnico \u2013 Schemi unifilari e particolari \u2013 Collegamento impianti.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_8Tavola3A.pdf.p7m",
+                      "name": "Tavola 3a: Progetto Illuminotecnico \u2013 Schemi unifilari e particolari \u2013 Collegamento impianti.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 3b: Progetto rete raccolta acque bianche \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_9Tavola3b.pdf",
+                      "name": "Tavola 3b: Progetto rete raccolta acque bianche",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 3b: Progetto rete raccolta acque bianche.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_9Tavola3b.pdf.p7m",
+                      "name": "Tavola 3b: Progetto rete raccolta acque bianche.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 3c: Progetto viabilit\u00E0 - Segnaletica \u2013 piantumazioni \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_10TAVOLA3C.pdf",
+                      "name": "Tavola 3c: Progetto viabilit\u00E0 - Segnaletica \u2013 piantumazioni",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 3c: Progetto viabilit\u00E0 - Segnaletica \u2013 piantumazioni.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_10TAVOLA3C.pdf.p7m",
+                      "name": "Tavola 3c: Progetto viabilit\u00E0 - Segnaletica \u2013 piantumazioni.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 3d: Progetto reti: idrica \u2013 fognatura - elettrica - gas \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_11TAVOLA3d.pdf",
+                      "name": "Tavola 3d: Progetto reti: idrica \u2013 fognatura - elettrica - gas",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 3d: Progetto reti: idrica \u2013 fognatura - elettrica - gas.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_11TAVOLA3d.pdf.p7m",
+                      "name": "Tavola 3d: Progetto reti: idrica \u2013 fognatura - elettrica - gas.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 4: Dismissioni ed assoggettamenti \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_12TAVOLA4.pdf",
+                      "name": "Tavola 4: Dismissioni ed assoggettamenti",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 4: Dismissioni ed assoggettamenti.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_12TAVOLA4.pdf.p7m",
+                      "name": "Tavola 4: Dismissioni ed assoggettamenti.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 5: Sezione stradale \u2013 Dettaglio peso \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-30092022-1819660_9TAVOLA5.pdf",
+                      "name": "Tavola 5: Sezione stradale \u2013 Dettaglio peso",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 5: Sezione stradale \u2013 Dettaglio peso.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-30092022-1819660_9TAVOLA5.pdf.p7m",
+                      "name": "Tavola 5: Sezione stradale \u2013 Dettaglio peso.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 6: Planimetrie \u2013 Calcoli e verifiche \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_13TAVOLA6.pdf",
+                      "name": "Tavola 6: Planimetrie \u2013 Calcoli e verifiche",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 6: Planimetrie \u2013 Calcoli e verifiche.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_13TAVOLA6.pdf.p7m",
+                      "name": "Tavola 6: Planimetrie \u2013 Calcoli e verifiche.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 7: Progetto capannone tipo \u2013 Piante \u2013 Prospetti e Sezioni \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-30092022-1819660_11TAVOLA7.pdf",
+                      "name": "Tavola 7: Progetto capannone tipo \u2013 Piante \u2013 Prospetti e Sezioni",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 7: Progetto capannone tipo \u2013 Piante \u2013 Prospetti e Sezioni.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-30092022-1819660_11TAVOLA7.pdf.p7m",
+                      "name": "Tavola 7: Progetto capannone tipo \u2013 Piante \u2013 Prospetti e Sezioni.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 8: Progetto stradale \u2013 Intervento in fascia di rispetto S.S. 589 \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-30092022-1819660_12TAVOLA8.pdf",
+                      "name": "Tavola 8: Progetto stradale \u2013 Intervento in fascia di rispetto S.S. 589",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 8: Progetto stradale \u2013 Intervento in fascia di rispetto S.S. 589.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-30092022-1819660_12TAVOLA8.pdf.p7m",
+                      "name": "Tavola 8: Progetto stradale \u2013 Intervento in fascia di rispetto S.S. 589.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 1: Relazione tecnica generale \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_0Allegato1.pdf",
+                      "name": "Allegato 1: Relazione tecnica generale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 1: Relazione tecnica generale.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_0Allegato1.pdf.p7m",
+                      "name": "Allegato 1: Relazione tecnica generale.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 2: Relazione Fotografica \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-21012022-1837020_2Allegato2-RELAZIONEFOTOGRAFICA.pdf",
+                      "name": "Allegato 2: Relazione Fotografica",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 2: Relazione Fotografica.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-21012022-1837020_2Allegato2-RELAZIONEFOTOGRAFICA.pdf.p7m",
+                      "name": "Allegato 2: Relazione Fotografica.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 3: Norme tecniche di attuazione \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_1Allegato3.pdf",
+                      "name": "Allegato 3: Norme tecniche di attuazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 3: Norme tecniche di attuazione.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_1Allegato3.pdf.p7m",
+                      "name": "Allegato 3: Norme tecniche di attuazione.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 4: Computo metrico estimativo \u2013 Opere a scomputo \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_2Allegato4.pdf",
+                      "name": "Allegato 4: Computo metrico estimativo \u2013 Opere a scomputo",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 4: Computo metrico estimativo \u2013 Opere a scomputo.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_2Allegato4.pdf.p7m",
+                      "name": "Allegato 4: Computo metrico estimativo \u2013 Opere a scomputo.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 5: Elenco prezzi \u2013 Opere a scomputo \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-30092022-1819660_18Allegato5.pdf",
+                      "name": "Allegato 5: Elenco prezzi \u2013 Opere a scomputo",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 5: Elenco prezzi \u2013 Opere a scomputo.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-30092022-1819660_18Allegato5_001.pdf.p7m",
+                      "name": "Allegato 5: Elenco prezzi \u2013 Opere a scomputo.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 6: Quadro economico \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_3Allegato6.pdf",
+                      "name": "Allegato 6: Quadro economico",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 6: Quadro economico.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_3Allegato6.pdf.p7m",
+                      "name": "Allegato 6: Quadro economico.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 7: Relazione Finanziaria \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-17022023-1121660_4Allegato7.pdf",
+                      "name": "Allegato 7: Relazione Finanziaria",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 7: Relazione Finanziaria.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-30092022-1819660_11TAVOLA7_001.pdf.p7m",
+                      "name": "Allegato 7: Relazione Finanziaria.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 8: Bozza di convenzione \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-21022023-1158660_0Allegato_8-bozzaconvenzione.pdf",
+                      "name": "Allegato 8: Bozza di convenzione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 8: Bozza di convenzione.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-21022023-1158660_0Allegato_8-bozzaconvenzione.pdf.p7m",
+                      "name": "Allegato 8: Bozza di convenzione.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 9: Relazione Geologico \u2013 Geotecnica \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-21012022-18370140_7Allegato9-RELAZIONEGEOLOGICOGEOTECNICA.pdf",
+                      "name": "Allegato 9: Relazione Geologico \u2013 Geotecnica",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 9: Relazione Geologico \u2013 Geotecnica.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-21012022-18370140_7Allegato9-RELAZIONEGEOLOGICOGEOTECNICA.pdf.p7m",
+                      "name": "Allegato 9: Relazione Geologico \u2013 Geotecnica.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 10: Relazione Idraulica \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-30092022-1819660_21Allegato10.pdf",
+                      "name": "Allegato 10: Relazione Idraulica",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 10: Relazione Idraulica.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-30092022-1819660_21Allegato10.pdf.p7m",
+                      "name": "Allegato 10: Relazione Idraulica.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 11: Relazione di progetto illuminotecnico \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-21012022-1837050_4Allegato11-RELAZIONECALCOLOILLUMINOTECNICO.pdf",
+                      "name": "Allegato 11: Relazione di progetto illuminotecnico",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 11: Relazione di progetto illuminotecnico-P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-21012022-1837050_4Allegato11-RELAZIONECALCOLOILLUMINOTECNICO.pdf.p7m",
+                      "name": "Allegato 11: Relazione di progetto illuminotecnico-P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 12: Relazione tecnica \u2013 Progetto stradale intervento in fascia rispetto SS 589 \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-21012022-18370140_5Allegato12-RELAZIONETECNICAPROGETTOSTRADALE.pdf",
+                      "name": "Allegato 12: Relazione tecnica \u2013 Progetto stradale intervento in fascia rispetto SS 589",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 12: Relazione tecnica \u2013 Progetto stradale intervento in fascia rispetto SS 589.P7M \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/01483240691-21012022-18370140_5Allegato12-RELAZIONETECNICAPROGETTOSTRADALE.pdf.p7m",
+                      "name": "Allegato 12: Relazione tecnica \u2013 Progetto stradale intervento in fascia rispetto SS 589.P7M",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Determina n. 44 del 21/02/2023 \u00B7 Piano Esecutivo Convenzionato - P.E.C. - AREA D13",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/Determinan44del21_02_23.pdf",
+                      "name": "Determina n. 44 del 21/02/2023",
                       "format": "PDF"
                     }
                   ]
@@ -80382,10 +81817,10 @@
       "name": "Rubiana",
       "platform": "siscom",
       "transparency_url": "https://www.comune.rubiana.to.it/Menu?IDVoceMenu=217038",
-      "discovered_at": "2026-12-21T08:41:53+00:00",
+      "discovered_at": "2026-12-21T11:36:33+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -80397,7 +81832,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -80409,7 +81844,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -89069,10 +90504,10 @@
       "name": "San Pietro Val Lemina",
       "platform": "siscom",
       "transparency_url": "https://www.comune.sanpietrovallemina.to.it/Menu?IDVoceMenu=248073",
-      "discovered_at": "2026-12-21T08:43:13+00:00",
+      "discovered_at": "2026-12-21T11:36:48+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -89288,15 +90723,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.sanpietrovallemina.to.it/Menu?IDDettaglio=248160"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -90721,10 +92175,10 @@
       "name": "San Raffaele Cimena",
       "platform": "siscom",
       "transparency_url": "https://www.comune.sanraffaelecimena.to.it/Menu?IDVoceMenu=219766",
-      "discovered_at": "2026-12-21T08:43:18+00:00",
+      "discovered_at": "2026-12-21T11:37:50+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -90923,15 +92377,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.sanraffaelecimena.to.it/Menu?IDDettaglio=219869"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 32,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 44,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -94141,10 +95614,10 @@
       "name": "San Sebastiano da Po",
       "platform": "siscom",
       "transparency_url": "https://www.comune.sansebastianodapo.to.it/Menu?IDVoceMenu=267965",
-      "discovered_at": "2026-12-21T08:44:40+00:00",
+      "discovered_at": "2026-12-21T11:39:11+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -94348,15 +95821,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.sansebastianodapo.to.it/Menu?IDDettaglio=268048"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -96543,10 +98035,10 @@
       "name": "San Secondo di Pinerolo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.sansecondodipinerolo.to.it/Menu?IDVoceMenu=249968",
-      "discovered_at": "2026-12-21T08:44:42+00:00",
+      "discovered_at": "2026-12-21T11:39:20+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -96780,15 +98272,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.sansecondodipinerolo.to.it/Menu?IDDettaglio=250029"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 13,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 11,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -101358,10 +102869,10 @@
       "name": "Sant\u0027Ambrogio di Torino",
       "platform": "siscom",
       "transparency_url": "https://www.comune.santambrogioditorino.to.it/Menu?IDVoceMenu=151003",
-      "discovered_at": "2026-12-21T08:45:38+00:00",
+      "discovered_at": "2026-12-21T11:40:07+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -101534,15 +103045,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.santambrogioditorino.to.it/Menu.aspx?IDDettaglio=151072"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 23,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 31,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -108064,10 +109594,10 @@
       "name": "Trana",
       "platform": "siscom",
       "transparency_url": "https://www.comune.trana.to.it/Menu?IDVoceMenu=222622",
-      "discovered_at": "2026-12-21T08:47:46+00:00",
+      "discovered_at": "2026-12-21T11:40:15+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -114790,10 +116320,10 @@
       "name": "Usseaux",
       "platform": "siscom",
       "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10177",
-      "discovered_at": "2026-12-21T08:48:27+00:00",
+      "discovered_at": "2026-12-21T11:41:13+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -114843,15 +116373,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=189300\u0026Portale=10177"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 15,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -117464,10 +119013,10 @@
       "name": "Venaria Reale",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://venariareale.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T05:44:49+00:00",
+      "discovered_at": "2026-12-21T12:49:02+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 3,
+      "failures": 4,
       "reader_version": 1,
       "datasets": [
         {
@@ -117585,10 +119134,10 @@
       "name": "Verrua Savoia",
       "platform": "siscom",
       "transparency_url": "https://www.comune.verruasavoia.to.it/Menu?IDVoceMenu=263966",
-      "discovered_at": "2026-12-21T08:48:44+00:00",
+      "discovered_at": "2026-12-21T11:41:18+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -117762,15 +119311,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.verruasavoia.to.it/Menu?IDDettaglio=264093"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 11,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 14,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -119719,9 +121287,20 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
+                {
+                  "title": "PIAO 2026-2028_001 \u00B7 Piano triennale per la prevenzione della corruzione e della trasparenza",
+                  "published_on": "2026-03-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.verruasavoia.to.it/portals/2053/SiscomArchivio/8/PIAO%202026-2028_001.pdf",
+                      "name": "PIAO 2026-2028_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
                 {
                   "title": "PIAO 2026-2028_001 \u00B7 Piano triennale per la prevenzione della corruzione e della trasparenza",
                   "published_on": "2026-03-30",
@@ -119770,9 +121349,20 @@
               "period": "2023",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 4,
               "files_not_loaded": 0,
               "items": [
+                {
+                  "title": "ALLEGATO AL PIANO INTEGRATO DI ATTIVITA\u2019 E ORGANIZZAZIONE 2023-2025_PTPCT 2023-2025 \u00B7 Piano triennale per la prevenzione della corruzione e della trasparenza",
+                  "published_on": "2023-06-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.verruasavoia.to.it/portals/2053/SiscomArchivio/8/GC-2023-00029-A6Aggiornamento2023_002.pdf",
+                      "name": "ALLEGATO AL PIANO INTEGRATO DI ATTIVITA\u2019 E ORGANIZZAZIONE 2023-2025_PTPCT 2023-2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
                 {
                   "title": "ALLEGATO AL PIANO INTEGRATO DI ATTIVITA\u2019 E ORGANIZZAZIONE 2023-2025_PTPCT 2023-2025 \u00B7 Piano triennale per la prevenzione della corruzione e della trasparenza",
                   "published_on": "2023-06-15",
@@ -119813,8 +121403,7 @@
             "PIAO - PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE"
           ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": []
         }
       ]
     },
@@ -122793,10 +124382,10 @@
       "name": "Villar Dora",
       "platform": "siscom",
       "transparency_url": "https://www.comune.villardora.to.it/Menu?IDVoceMenu=237761",
-      "discovered_at": "2026-12-21T08:49:04+00:00",
+      "discovered_at": "2026-12-21T11:42:18+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -122808,7 +124397,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -122820,7 +124409,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -122968,15 +124557,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.villardora.to.it/Menu?IDDettaglio=237822"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 21,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 24,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -123949,10 +125557,10 @@
       "name": "Villareggia",
       "platform": "siscom",
       "transparency_url": "https://www.comune.villareggia.to.it/Menu?IDVoceMenu=220359",
-      "discovered_at": "2026-12-21T08:49:35+00:00",
+      "discovered_at": "2026-12-21T11:42:53+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -124168,15 +125776,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.villareggia.to.it/Menu?IDDettaglio=220456"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 16,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 41,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -131749,10 +133376,10 @@
       "name": "Viu\u0027",
       "platform": "siscom",
       "transparency_url": "https://www.comune.viu.to.it/Menu?IDVoceMenu=212287",
-      "discovered_at": "2026-12-21T08:49:58+00:00",
+      "discovered_at": "2026-12-21T11:43:00+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -131764,7 +133391,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -131776,7 +133403,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -131924,15 +133551,26 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.viu.to.it/Menu?IDDettaglio=212351"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 7,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -133407,10 +135045,10 @@
       "name": "Mappano",
       "platform": "siscom",
       "transparency_url": "https://www.comune.mappano.to.it/Menu?IDVoceMenu=284773",
-      "discovered_at": "2026-12-21T08:50:25+00:00",
+      "discovered_at": "2026-12-21T11:43:48+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -133787,15 +135425,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.mappano.to.it/Menu?IDDettaglio=284911"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 56,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 68,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",

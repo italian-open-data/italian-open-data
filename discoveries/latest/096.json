@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -5815,10 +5815,10 @@
       "name": "Brusnengo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.brusnengo.bi.it/Menu?IDVoceMenu=226820",
-      "discovered_at": "2026-12-20T23:28:33+00:00",
+      "discovered_at": "2026-12-21T12:32:56+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -6093,7 +6093,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: no answer within 25 s"
         },
         {
           "dataset": "A06",
@@ -7887,10 +7887,10 @@
       "name": "Camandona",
       "platform": "siscom",
       "transparency_url": "https://www.comune.camandona.bi.it/Menu?IDVoceMenu=275494",
-      "discovered_at": "2026-12-20T23:29:25+00:00",
+      "discovered_at": "2026-12-21T12:33:37+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -8177,7 +8177,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 8,
+              "item_count": 9,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -8231,6 +8231,17 @@
                     {
                       "url": "https://www.comune.camandona.bi.it/portals/2123/SiscomArchivio/8/Elaborato%20PR5%20-NAF%20Guida%20agli%20interventi%20di%20recupero%20nei%20nuclei%20di%20antica%20formazione.pdf",
                       "name": "Elaborato PR5 -NAF Guida agli interventi di recupero nei nuclei di antica formazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "NTA Norme tecniche di attuazione",
+                  "published_on": "2021-01-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.camandona.bi.it/portals/2123/SiscomArchivio/8/7000010Norme_tecniche_d.pdf",
+                      "name": "NTA Norme tecniche di attuazione",
                       "format": "PDF"
                     }
                   ]
@@ -11043,10 +11054,10 @@
       "name": "Coggiola",
       "platform": "siscom",
       "transparency_url": "https://www.comune.coggiola.bi.it/Menu?IDVoceMenu=207380",
-      "discovered_at": "2026-12-20T23:32:05+00:00",
+      "discovered_at": "2026-12-21T12:34:53+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -11222,15 +11233,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.coggiola.bi.it/Menu?IDDettaglio=207441"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 61,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 105,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -12201,10 +12231,10 @@
       "name": "Cossato",
       "platform": "siscom",
       "transparency_url": "https://amministrazionetrasparente.comune.cossato.bi.it/Menu",
-      "discovered_at": "2026-12-20T23:32:06+00:00",
+      "discovered_at": "2026-12-21T12:35:05+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -12239,11 +12269,11 @@
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "ELENCO DEI PAGAMENTI EFFETTUATI - TERZO TRIMESTRE 2026",
+                  "title": "ELENCO DEI PAGAMENTI EFFETTUATI - TERZO TRIMESTRE 2026 Pubblicato il 30/09/2026(117,36 KB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/pagamentiterzotrim2026.pdf",
-                      "name": "ELENCO DEI PAGAMENTI EFFETTUATI - TERZO TRIMESTRE 2026",
+                      "name": "ELENCO DEI PAGAMENTI EFFETTUATI - TERZO TRIMESTRE 2026 Pubblicato il 30/09/2026(117,36 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -12258,11 +12288,11 @@
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "ELENCO DEI PAGAMENTI EFFETTUATI - SECONDO TRIMESTRE 2026",
+                  "title": "ELENCO DEI PAGAMENTI EFFETTUATI - SECONDO TRIMESTRE 2026 Pubblicato il 30/06/2026(107,31 KB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/elencopagamentisecondotrim2026.pdf",
-                      "name": "ELENCO DEI PAGAMENTI EFFETTUATI - SECONDO TRIMESTRE 2026",
+                      "name": "ELENCO DEI PAGAMENTI EFFETTUATI - SECONDO TRIMESTRE 2026 Pubblicato il 30/06/2026(107,31 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -12270,38 +12300,18 @@
               ]
             },
             {
-              "period": "2026",
-              "whole_year": true,
+              "period": "2026-Q1",
+              "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Pubblicato il 31/03/2026(101,17 KB)",
+                  "title": "ELENCO DEI PAGAMENTI EFFETTUATI -PRIMO TRIMESTRE 2026 Pubblicato il 31/03/2026(101,17 KB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/elencodeipagamentiprimotrim2026.pdf",
-                      "name": "Pubblicato il 31/03/2026(101,17 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 30/06/2026(107,31 KB)",
-                  "documents": [
-                    {
-                      "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/elencopagamentisecondotrim2026.pdf",
-                      "name": "Pubblicato il 30/06/2026(107,31 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 30/09/2026(117,36 KB)",
-                  "documents": [
-                    {
-                      "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/pagamentiterzotrim2026.pdf",
-                      "name": "Pubblicato il 30/09/2026(117,36 KB)",
+                      "name": "ELENCO DEI PAGAMENTI EFFETTUATI -PRIMO TRIMESTRE 2026 Pubblicato il 31/03/2026(101,17 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -12324,25 +12334,15 @@
               "period": "2026",
               "whole_year": true,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "INDICE DI TEMPESTIVITA\u0027 2026 - DATI TRIMESTRALI",
+                  "title": "INDICE DI TEMPESTIVITA\u0027 2026 - DATI TRIMESTRALI Pubblicato il 30/09/2026(55,68 KB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/RIEPILOGOalterzotrimANNO2026.pdf",
-                      "name": "INDICE DI TEMPESTIVITA\u0027 2026 - DATI TRIMESTRALI",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 30/09/2026(55,68 KB)",
-                  "documents": [
-                    {
-                      "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/RIEPILOGOalterzotrimANNO2026.pdf",
-                      "name": "Pubblicato il 30/09/2026(55,68 KB)",
+                      "name": "INDICE DI TEMPESTIVITA\u0027 2026 - DATI TRIMESTRALI Pubblicato il 30/09/2026(55,68 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -12356,15 +12356,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazionetrasparente.comune.cossato.bi.it/Menu.aspx?IDDettaglio=238214\u0026Portale=10227"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 111,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 41,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -12414,61 +12433,61 @@
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "programma triennale LLPP 2027*2029 - adozione DGC 130 del 30/06/2026",
+                  "title": "programma triennale LLPP 2027*2029 - adozione DGC 130 del 30/06/2026 Pubblicato il 01/07/2026(8,22 MB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/GC_N_130_del_30-06-2026.zip",
-                      "name": "programma triennale LLPP 2027*2029 - adozione DGC 130 del 30/06/2026",
+                      "name": "programma triennale LLPP 2027*2029 - adozione DGC 130 del 30/06/2026 Pubblicato il 01/07/2026(8,22 MB)",
                       "format": "ZIP"
                     }
                   ]
                 },
                 {
-                  "title": "programma triennale lavori 2027-2029_Approvazione - DCC 17 del 29/07/2026",
+                  "title": "programma triennale lavori 2027-2029_Approvazione - DCC 17 del 29/07/2026 Pubblicato il 25/08/2026(5,81 MB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/CC_N_17_del_29-07-2026.zip",
-                      "name": "programma triennale lavori 2027-2029_Approvazione - DCC 17 del 29/07/2026",
+                      "name": "programma triennale lavori 2027-2029_Approvazione - DCC 17 del 29/07/2026 Pubblicato il 25/08/2026(5,81 MB)",
                       "format": "ZIP"
                     }
                   ]
                 },
                 {
-                  "title": "progr. trien. lavori 2027-2029 - variaz. 1 DGC 166 del 18/09/2026 - RATIFICA DCC 24 DEL 7/10/2026",
+                  "title": "progr. trien. lavori 2027-2029 - variaz. 1 DGC 166 del 18/09/2026 - RATIFICA DCC 24 DEL 7/10/2026 Pubblicato il 12/11/2026(27,87 MB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/CC_N_24_del_07-10-2026_002.zip",
-                      "name": "progr. trien. lavori 2027-2029 - variaz. 1 DGC 166 del 18/09/2026 - RATIFICA DCC 24 DEL 7/10/2026",
+                      "name": "progr. trien. lavori 2027-2029 - variaz. 1 DGC 166 del 18/09/2026 - RATIFICA DCC 24 DEL 7/10/2026 Pubblicato il 12/11/2026(27,87 MB)",
                       "format": "ZIP"
                     }
                   ]
                 },
                 {
-                  "title": "programma triennale lavori 2027-2029 - variazione 1 DGC 166 del 18/09/2026",
+                  "title": "programma triennale lavori 2027-2029 - variazione 1 DGC 166 del 18/09/2026 Pubblicato il 29/09/2026(10,11 MB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/GC_N_166_del_18-09-2026_001.zip",
-                      "name": "programma triennale lavori 2027-2029 - variazione 1 DGC 166 del 18/09/2026",
+                      "name": "programma triennale lavori 2027-2029 - variazione 1 DGC 166 del 18/09/2026 Pubblicato il 29/09/2026(10,11 MB)",
                       "format": "ZIP"
                     }
                   ]
                 },
                 {
-                  "title": "programma triennale servizi forniture 2027-2029 - adozione DGC 130 del 30/06/2026",
+                  "title": "programma triennale servizi forniture 2027-2029 - adozione DGC 130 del 30/06/2026 Pubblicato il 01/07/2026(8,22 MB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/GC_N_130_del_30-06-2026_001.zip",
-                      "name": "programma triennale servizi forniture 2027-2029 - adozione DGC 130 del 30/06/2026",
+                      "name": "programma triennale servizi forniture 2027-2029 - adozione DGC 130 del 30/06/2026 Pubblicato il 01/07/2026(8,22 MB)",
                       "format": "ZIP"
                     }
                   ]
                 },
                 {
-                  "title": "programma triennale FS 2027-2029 - Approvazione - DCC 17 del 29/07/2026",
+                  "title": "programma triennale FS 2027-2029 - Approvazione - DCC 17 del 29/07/2026 Pubblicato il 25/08/2026(5,81 MB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/CC_N_17_del_29-07-2026_001.zip",
-                      "name": "programma triennale FS 2027-2029 - Approvazione - DCC 17 del 29/07/2026",
+                      "name": "programma triennale FS 2027-2029 - Approvazione - DCC 17 del 29/07/2026 Pubblicato il 25/08/2026(5,81 MB)",
                       "format": "ZIP"
                     }
                   ]
@@ -12483,91 +12502,91 @@
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "programma triennale 2026-2027-2028",
+                  "title": "programma triennale 2026-2027-2028 Pubblicato il 20/10/2025(258,75 KB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/gc-2025-00164.zip",
-                      "name": "programma triennale 2026-2027-2028",
+                      "name": "programma triennale 2026-2027-2028 Pubblicato il 20/10/2025(258,75 KB)",
                       "format": "ZIP"
                     }
                   ]
                 },
                 {
-                  "title": "programma triennale 2026-2027-2028 aggiornamento DCC 41 del 12/11/2025",
+                  "title": "programma triennale 2026-2027-2028 aggiornamento DCC 41 del 12/11/2025 Pubblicato il 26/11/2025(2,71 MB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/DCC41del12112025.zip",
-                      "name": "programma triennale 2026-2027-2028 aggiornamento DCC 41 del 12/11/2025",
+                      "name": "programma triennale 2026-2027-2028 aggiornamento DCC 41 del 12/11/2025 Pubblicato il 26/11/2025(2,71 MB)",
                       "format": "ZIP"
                     }
                   ]
                 },
                 {
-                  "title": "programma triennali lavori 2026-2028 - variazione 2 DGC 131 del 30/06/2026",
+                  "title": "programma triennali lavori 2026-2028 - variazione 2 DGC 131 del 30/06/2026 Pubblicato il 01/07/2026(8,91 MB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/GC_N_131_del_30-06-2026.zip",
-                      "name": "programma triennali lavori 2026-2028 - variazione 2 DGC 131 del 30/06/2026",
+                      "name": "programma triennali lavori 2026-2028 - variazione 2 DGC 131 del 30/06/2026 Pubblicato il 01/07/2026(8,91 MB)",
                       "format": "ZIP"
                     }
                   ]
                 },
                 {
-                  "title": "progr. trien. lavori 2026-2028 - variaz. 2 DGC 131 del 30/06/2026 - Ratifica DCC 14 del 29/07/2026",
+                  "title": "progr. trien. lavori 2026-2028 - variaz. 2 DGC 131 del 30/06/2026 - Ratifica DCC 14 del 29/07/2026 Pubblicato il 25/08/2026(10,09 MB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/CC_N_14_del_29-07-2026.zip",
-                      "name": "progr. trien. lavori 2026-2028 - variaz. 2 DGC 131 del 30/06/2026 - Ratifica DCC 14 del 29/07/2026",
+                      "name": "progr. trien. lavori 2026-2028 - variaz. 2 DGC 131 del 30/06/2026 - Ratifica DCC 14 del 29/07/2026 Pubblicato il 25/08/2026(10,09 MB)",
                       "format": "ZIP"
                     }
                   ]
                 },
                 {
-                  "title": "programma triennale lavori 2026-2028 - variazione 3 DGC 166 del 18/09/2026",
+                  "title": "programma triennale lavori 2026-2028 - variazione 3 DGC 166 del 18/09/2026 Pubblicato il 29/09/2026(10,11 MB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/GC_N_166_del_18-09-2026.zip",
-                      "name": "programma triennale lavori 2026-2028 - variazione 3 DGC 166 del 18/09/2026",
+                      "name": "programma triennale lavori 2026-2028 - variazione 3 DGC 166 del 18/09/2026 Pubblicato il 29/09/2026(10,11 MB)",
                       "format": "ZIP"
                     }
                   ]
                 },
                 {
-                  "title": "progr. trien. lavori 2026-2028 - variaz. 3 DGC 166 del 18/09/2026 - Ratifica DCC 24 del 7/10/2026",
+                  "title": "progr. trien. lavori 2026-2028 - variaz. 3 DGC 166 del 18/09/2026 - Ratifica DCC 24 del 7/10/2026 Pubblicato il 12/11/2026(27,87 MB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/CC_N_24_del_07-10-2026.zip",
-                      "name": "progr. trien. lavori 2026-2028 - variaz. 3 DGC 166 del 18/09/2026 - Ratifica DCC 24 del 7/10/2026",
+                      "name": "progr. trien. lavori 2026-2028 - variaz. 3 DGC 166 del 18/09/2026 - Ratifica DCC 24 del 7/10/2026 Pubblicato il 12/11/2026(27,87 MB)",
                       "format": "ZIP"
                     }
                   ]
                 },
                 {
-                  "title": "progr. trien. lavori 2026-2028 - variaz. 4 DGC 181 del 30/09/2026 - Ratifica DCC 24 del 7/10/2026",
+                  "title": "progr. trien. lavori 2026-2028 - variaz. 4 DGC 181 del 30/09/2026 - Ratifica DCC 24 del 7/10/2026 Pubblicato il 12/11/2026(27,87 MB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/CC_N_24_del_07-10-2026_001.zip",
-                      "name": "progr. trien. lavori 2026-2028 - variaz. 4 DGC 181 del 30/09/2026 - Ratifica DCC 24 del 7/10/2026",
+                      "name": "progr. trien. lavori 2026-2028 - variaz. 4 DGC 181 del 30/09/2026 - Ratifica DCC 24 del 7/10/2026 Pubblicato il 12/11/2026(27,87 MB)",
                       "format": "ZIP"
                     }
                   ]
                 },
                 {
-                  "title": "programma triennali servizi forniture 2026-2028 - variazione 2 DGC 131 del 30/06/2026",
+                  "title": "programma triennali servizi forniture 2026-2028 - variazione 2 DGC 131 del 30/06/2026 Pubblicato il 01/07/2026(8,91 MB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/GC_N_131_del_30-06-2026_001.zip",
-                      "name": "programma triennali servizi forniture 2026-2028 - variazione 2 DGC 131 del 30/06/2026",
+                      "name": "programma triennali servizi forniture 2026-2028 - variazione 2 DGC 131 del 30/06/2026 Pubblicato il 01/07/2026(8,91 MB)",
                       "format": "ZIP"
                     }
                   ]
                 },
                 {
-                  "title": "progr. trien. FS 2026-2028 - variaz. 2 DGC 131 del 30/06/2026 - Ratifica DCC 14 del 29/07/2026",
+                  "title": "progr. trien. FS 2026-2028 - variaz. 2 DGC 131 del 30/06/2026 - Ratifica DCC 14 del 29/07/2026 Pubblicato il 25/08/2026(10,09 MB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/CC_N_14_del_29-07-2026_001.zip",
-                      "name": "progr. trien. FS 2026-2028 - variaz. 2 DGC 131 del 30/06/2026 - Ratifica DCC 14 del 29/07/2026",
+                      "name": "progr. trien. FS 2026-2028 - variaz. 2 DGC 131 del 30/06/2026 - Ratifica DCC 14 del 29/07/2026 Pubblicato il 25/08/2026(10,09 MB)",
                       "format": "ZIP"
                     }
                   ]
@@ -12578,25 +12597,15 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "PROGRAMMA ACQUISTI FORNITURE E SERVIZI 2025/2026/2027 - VARIAZ. N.2 - DGC N. 230/2025 E DCC 55/2025",
+                  "title": "PROGRAMMA ACQUISTI FORNITURE E SERVIZI 2025/2026/2027 - VARIAZ. N.2 - DGC N. 230/2025 E DCC 55/2025 Pubblicato il 19/01/2026(2,75 MB)",
                   "documents": [
                     {
                       "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/Variazione2_001.zip",
-                      "name": "PROGRAMMA ACQUISTI FORNITURE E SERVIZI 2025/2026/2027 - VARIAZ. N.2 - DGC N. 230/2025 E DCC 55/2025",
-                      "format": "ZIP"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 20/10/2025(258,75 KB)",
-                  "documents": [
-                    {
-                      "url": "https://amministrazionetrasparente.comune.cossato.bi.it/portals/10227/SiscomArchivio/8/gc-2025-00164.zip",
-                      "name": "Pubblicato il 20/10/2025(258,75 KB)",
+                      "name": "PROGRAMMA ACQUISTI FORNITURE E SERVIZI 2025/2026/2027 - VARIAZ. N.2 - DGC N. 230/2025 E DCC 55/2025 Pubblicato il 19/01/2026(2,75 MB)",
                       "format": "ZIP"
                     }
                   ]
@@ -12604,23 +12613,7 @@
               ]
             }
           ],
-          "without_period": [
-            "Pubblicato il 26/11/2025(2,71 MB)",
-            "Pubblicato il 01/07/2026(8,91 MB)",
-            "Pubblicato il 25/08/2026(10,09 MB)",
-            "Pubblicato il 29/09/2026(10,11 MB)",
-            "Pubblicato il 12/11/2026(27,87 MB)",
-            "Pubblicato il 12/11/2026(27,87 MB)",
-            "Pubblicato il 01/07/2026(8,91 MB)",
-            "Pubblicato il 25/08/2026(10,09 MB)",
-            "Pubblicato il 01/07/2026(8,22 MB)",
-            "Pubblicato il 25/08/2026(5,81 MB)",
-            "Pubblicato il 12/11/2026(27,87 MB)",
-            "Pubblicato il 29/09/2026(10,11 MB)",
-            "Pubblicato il 01/07/2026(8,22 MB)",
-            "Pubblicato il 25/08/2026(5,81 MB)",
-            "Pubblicato il 19/01/2026(2,75 MB)"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -13267,146 +13260,257 @@
       "name": "Gaglianico",
       "platform": "siscom",
       "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10186",
-      "discovered_at": "2026-12-20T23:33:01+00:00",
+      "discovered_at": "2026-12-21T12:35:20+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=208351\u0026Portale=10186"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=208351\u0026Portale=10186"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=208363\u0026Portale=10186"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 3\u00B0 trimestre 2026",
+                  "published_on": "2026-10-19",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10186/SiscomArchivio/8/Pagamenti2026-ComunediGaglianico3trim2026.CSV",
+                      "name": "Pagamenti 3\u00B0 trimestre 2026",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2\u00B0 trimestre 2026",
+                  "published_on": "2026-08-10",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10186/SiscomArchivio/8/Pagamenti2026-ComunediGaglianico2trim2026.CSV",
+                      "name": "Pagamenti 2\u00B0 trimestre 2026",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 1\u00B0 trimestre 2026",
+                  "published_on": "2026-08-10",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10186/SiscomArchivio/8/Pagamenti2026-ComunediGaglianico1trim2026.CSV",
+                      "name": "Pagamenti 1\u00B0 trimestre 2026",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=208365\u0026Portale=10186"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore III trimestre 2026",
+                  "published_on": "2026-10-19",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10186/SiscomArchivio/8/IndicatoreIIItrim2026.pdf",
+                      "name": "Indicatore III trimestre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore II trimestre 2026",
+                  "published_on": "2026-07-28",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10186/SiscomArchivio/8/IndicatoreIItrim2026.pdf",
+                      "name": "Indicatore II trimestre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore I trimestre 2026",
+                  "published_on": "2026-04-14",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10186/SiscomArchivio/8/IndicatoreItrim2026.pdf",
+                      "name": "Indicatore I trimestre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=208350\u0026Portale=10186"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=208326\u0026Portale=10186"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=208328\u0026Portale=10186"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=208353\u0026Portale=10186"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=208368\u0026Portale=10186"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=208307\u0026Portale=10186"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=208308\u0026Portale=10186"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=208312\u0026Portale=10186",
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=208374\u0026Portale=10186",
@@ -13415,8 +13519,7 @@
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     },
@@ -18425,10 +18528,10 @@
       "name": "Miagliano",
       "platform": "siscom",
       "transparency_url": "https://www.comune.miagliano.bi.it/Menu?IDVoceMenu=306553",
-      "discovered_at": "2026-12-20T23:34:20+00:00",
+      "discovered_at": "2026-12-21T12:35:48+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -23804,10 +23907,10 @@
       "name": "Occhieppo Superiore",
       "platform": "siscom",
       "transparency_url": "https://www.comune.occhieppo-superiore.bi.it/Menu?IDVoceMenu=239633",
-      "discovered_at": "2026-12-20T23:35:39+00:00",
+      "discovered_at": "2026-12-21T12:36:15+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -24038,15 +24141,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.occhieppo-superiore.bi.it/Menu?IDDettaglio=239741"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 23,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 39,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -26639,10 +26761,10 @@
       "name": "Piedicavallo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.piedicavallo.bi.it/Menu?IDVoceMenu=258839",
-      "discovered_at": "2026-12-20T23:37:29+00:00",
+      "discovered_at": "2026-12-21T12:36:25+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -26825,7 +26947,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.piedicavallo.bi.it/Menu?IDDettaglio=258915"
           ],
@@ -26833,7 +26955,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-16)"
         },
         {
           "dataset": "A06",
@@ -28367,10 +28489,10 @@
       "name": "Ponderano",
       "platform": "siscom",
       "transparency_url": "https://www.comune.ponderano.bi.it/Menu?IDVoceMenu=256424",
-      "discovered_at": "2026-12-20T23:37:43+00:00",
+      "discovered_at": "2026-12-21T12:37:12+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -28582,15 +28704,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.ponderano.bi.it/Menu?IDDettaglio=256530"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 64,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 97,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -31216,10 +31357,10 @@
       "name": "Portula",
       "platform": "siscom",
       "transparency_url": "https://www.comune.portula.bi.it/Menu?IDVoceMenu=141273",
-      "discovered_at": "2026-12-20T23:38:21+00:00",
+      "discovered_at": "2026-12-21T12:37:16+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -31542,15 +31683,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.portula.bi.it/Menu?IDDettaglio=141334"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 33,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 17,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -38382,10 +38542,10 @@
       "name": "Salussola",
       "platform": "siscom",
       "transparency_url": "https://www.comune.salussola.bi.it/Menu?IDVoceMenu=300247",
-      "discovered_at": "2026-12-20T23:40:07+00:00",
+      "discovered_at": "2026-12-21T12:37:22+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -38592,15 +38752,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.salussola.bi.it/Menu?IDDettaglio=300308"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 7,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 46,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -41123,10 +41302,10 @@
       "name": "Strona",
       "platform": "siscom",
       "transparency_url": "https://www.comune.strona.bi.it/Menu?IDVoceMenu=269479",
-      "discovered_at": "2026-12-20T23:40:43+00:00",
+      "discovered_at": "2026-12-21T12:38:09+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -41296,7 +41475,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.strona.bi.it/Menu?IDDettaglio=269587"
           ],
@@ -41304,7 +41483,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-20)"
         },
         {
           "dataset": "A06",
@@ -42639,10 +42818,10 @@
       "name": "Ternengo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.ternengo.bi.it/Menu?IDVoceMenu=333380",
-      "discovered_at": "2026-12-20T23:42:19+00:00",
+      "discovered_at": "2026-12-21T12:38:53+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -42811,15 +42990,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.ternengo.bi.it/Menu?IDDettaglio=333470"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -43343,7 +43541,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 22,
+              "item_count": 56,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -43540,6 +43738,380 @@
                     {
                       "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/VP2020_DEF_002.pdf",
                       "name": "VP 2020",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "sintesi delle osservazioni e delle relative controdeduzioni \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/CTR_096067_CTR_CompressPdf_001.pdf",
+                      "name": "sintesi delle osservazioni e delle relative controdeduzioni",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione illustrativa \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/R_096067_Rel_CompressPdf_001.pdf",
+                      "name": "Relazione illustrativa",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "scheda quantitativa dati urbani \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/SQU_096067_SQU_opt_CompressPdf_001.pdf",
+                      "name": "scheda quantitativa dati urbani",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "rapporto ambientale \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/RA_096067_VAS_RA_CompressPdf_001.pdf",
+                      "name": "rapporto ambientale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "piano di monitoraggio ambientale \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/RA_PMA_096067_VAS_PMA_CompressPdf_001.pdf",
+                      "name": "piano di monitoraggio ambientale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "sintesi non tecnica del rapporto ambientale \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/RA_SNT_096067_VAS_RA_SNT_CompressPdf_001.pdf",
+                      "name": "sintesi non tecnica del rapporto ambientale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Norme tecniche di attuazione \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/1P_096067_NdA_CompressPdf.pdf",
+                      "name": "Norme tecniche di attuazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Planimetria intero territorio comunale \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/2P_096067_T10_CompressPdf.pdf",
+                      "name": "Planimetria intero territorio comunale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Planimetria intero territorio comunale morfologie insediative di progetto \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/2P1_096067_T10_1_CompressPdf.pdf",
+                      "name": "Planimetria intero territorio comunale morfologie insediative di progetto",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Sviluppi del PRG \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/3P_096067_T2000_CompressPdf_001.pdf",
+                      "name": "Sviluppi del PRG",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Sviluppi del PRG - morfologie di progetto - componenti paesaggistiche \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/3P1_096067_T2000_1_CompressPdf_001.pdf",
+                      "name": "Sviluppi del PRG - morfologie di progetto - componenti paesaggistiche",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "vincoli e tutele \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/4P_096067_TV1_CompressPdf_001.pdf",
+                      "name": "vincoli e tutele",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Sviluppi del PRG relativi ai centri storici \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/5P_096067_T1000_CompressPdf_001.pdf",
+                      "name": "Sviluppi del PRG relativi ai centri storici",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Planimetria sintetica del piano con PRG dei comuni contermini \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/6P_096067_T25_CompressPdf_001.pdf",
+                      "name": "Planimetria sintetica del piano con PRG dei comuni contermini",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "copertura del suolo in atto \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/A1_096067_COP_SUO_CompressPdf_001.pdf",
+                      "name": "copertura del suolo in atto",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rappresentazione schematica delle urbanizzazioni primarie \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/A21_096067_URB_1_CompressPdf_001.pdf",
+                      "name": "Rappresentazione schematica delle urbanizzazioni primarie",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rappresentazione schematica delle urbanizzazioni primarie 2 \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/A22_096067_URB_2_CompressPdf_001.pdf",
+                      "name": "Rappresentazione schematica delle urbanizzazioni primarie 2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Compatibilit\u00E0 delle aree oggetto di nuova previsione con classificazione acustica vig. - cartografia \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/A3_096067_ACU_R_CompressPdf_001.pdf",
+                      "name": "Compatibilit\u00E0 delle aree oggetto di nuova previsione con classificazione acustica vig. - cartografia",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Compatibilit\u00E0 delle aree oggetto di nuova previsione con classificazione acustica vig. - relazione \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/A4_096067_ACU_T_CompressPdf_001.pdf",
+                      "name": "Compatibilit\u00E0 delle aree oggetto di nuova previsione con classificazione acustica vig. - relazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Illustrazione del rapporto tra PRG e PPR (tavola dei beni paesaggistici) \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/P_PPR1_096067_CON_PPR_1_CompressPdf_001.pdf",
+                      "name": "Illustrazione del rapporto tra PRG e PPR (tavola dei beni paesaggistici)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Illustrazione del rapporto tra PRG e PPR (tavola delle componenti paesaggistiche) \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/P_PPR2_096067_CON_PPR_2_CompressPdf_001.pdf",
+                      "name": "Illustrazione del rapporto tra PRG e PPR (tavola delle componenti paesaggistiche)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Illustrazione del rapporto tra PRG e PPR (tavola della percezione visiva) \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/P_PPR3_096067_CON_PPR_3_CompressPdf_001.pdf",
+                      "name": "Illustrazione del rapporto tra PRG e PPR (tavola della percezione visiva)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Illustrazione del rapporto tra PRG e PPR (tavola di raffronto) \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/P_PPR4_096067_CON_PPR_4_CompressPdf_001.pdf",
+                      "name": "Illustrazione del rapporto tra PRG e PPR (tavola di raffronto)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "confronto tra le previsioni del PRG vigente e nuovo PRG - illustrazione dati consumo di suolo \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/P_PTR_096067_CON_PTR_CompressPdf_001.pdf",
+                      "name": "confronto tra le previsioni del PRG vigente e nuovo PRG - illustrazione dati consumo di suolo",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Illustrazione del rapporto tra PRG e PTP (Tavola di raffronto) \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/P_PPR4_096067_CON_PPR_4_CompressPdf_002.pdf",
+                      "name": "Illustrazione del rapporto tra PRG e PTP (Tavola di raffronto)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione e schede \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/TernengogeologiaPRGottobre2023G1relazione.pdf",
+                      "name": "Relazione e schede",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Carta dell\u0027acclivit\u00E0 in scala 1:5000 \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/TernengogeologiaPRGottobre2023G2acclivita.pdf",
+                      "name": "Carta dell\u0027acclivit\u00E0 in scala 1:5000",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Carta geologico-strutturale in scala 1:5000 \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/TernengogeologiaPRGottobre2023G3geologia.pdf",
+                      "name": "Carta geologico-strutturale in scala 1:5000",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Carta geomorfologica e dei dissesti in scala 1:5000 \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/TernengogeologiaPRGottobre2023G4morfologia-dissesti.pdf",
+                      "name": "Carta geomorfologica e dei dissesti in scala 1:5000",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Carta geoidrologica e sicod scala 1:5000 \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/TernengogeologiaPRGottobre2023G5idrogeologia.pdf",
+                      "name": "Carta geoidrologica e sicod scala 1:5000",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Carta litotecnica 1:5000 \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/TernengogeologiaPRGottobre2023G6litotecnica.pdf",
+                      "name": "Carta litotecnica 1:5000",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Carta di sintesi e idoneit\u00E0 alla utilizzazione urbanistica 1:5000 \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/TernengogeologiaPRGottobre2023G7sintesi-idoneita.pdf",
+                      "name": "Carta di sintesi e idoneit\u00E0 alla utilizzazione urbanistica 1:5000",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Aree di nuovo intervento \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/TernengogeologiaPRGottobre2023G8aree.pdf",
+                      "name": "Aree di nuovo intervento",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Schede sicod - frane - rete idrografica - prove geognostiche \u00B7 NUOVO PIANO REGOLATORE GENERALE COMUNALE",
+                  "published_on": "2024-01-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/TernengogeologiaPRGottobre2023G9schede.pdf",
+                      "name": "Schede sicod - frane - rete idrografica - prove geognostiche",
                       "format": "PDF"
                     }
                   ]
@@ -47154,10 +47726,10 @@
       "name": "Valle San Nicolao",
       "platform": "siscom",
       "transparency_url": "https://www.comune.vallesannicolao.bi.it/Menu?IDVoceMenu=124376",
-      "discovered_at": "2026-12-20T23:43:36+00:00",
+      "discovered_at": "2026-12-21T12:39:01+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -47264,15 +47836,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.vallesannicolao.bi.it/Menu?IDDettaglio=124447"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -47456,11 +48047,87 @@
         },
         {
           "dataset": "A10",
-          "outcome": "section_empty",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.vallesannicolao.bi.it/Menu?IDDettaglio=124401"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Norme attuazione \u00B7 PIANO REGOLATORE",
+                  "published_on": "2016-10-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallesannicolao.bi.it/portals/1394/SiscomArchivio/8/PRb_agg_VP5.pdf",
+                      "name": "Norme attuazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 3a \u00B7 PIANO REGOLATORE",
+                  "published_on": "2016-10-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallesannicolao.bi.it/portals/1394/SiscomArchivio/8/PR3a_agg_VP5.pdf",
+                      "name": "Tavola 3a",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 3b \u00B7 PIANO REGOLATORE",
+                  "published_on": "2016-10-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallesannicolao.bi.it/portals/1394/SiscomArchivio/8/PR3b_agg_VP5.pdf",
+                      "name": "Tavola 3b",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola vincoli idrogeologici \u00B7 PIANO REGOLATORE",
+                  "published_on": "2016-10-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallesannicolao.bi.it/portals/1394/SiscomArchivio/8/PR4_agg_VP5.pdf",
+                      "name": "Tavola vincoli idrogeologici",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Guida particolareggiata agli interventi di recupero nei nuclei di antica formazione \u00B7 PIANO REGOLATORE",
+                  "published_on": "2016-10-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallesannicolao.bi.it/portals/1394/SiscomArchivio/8/PR5_agg_VP5.pdf",
+                      "name": "Guida particolareggiata agli interventi di recupero nei nuclei di antica formazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elaborato addensamenti commerciali \u00B7 PIANO REGOLATORE",
+                  "published_on": "2011-02-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallesannicolao.bi.it/portals/1394/SiscomArchivio/8/Elaborato_addensamenti_commerciali.pdf",
+                      "name": "Elaborato addensamenti commerciali",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -49531,10 +50198,10 @@
       "name": "Villa del Bosco",
       "platform": "siscom",
       "transparency_url": "https://www.comune.villadelbosco.bi.it/Menu?IDVoceMenu=170820",
-      "discovered_at": "2026-12-20T23:43:52+00:00",
+      "discovered_at": "2026-12-21T12:39:55+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -50064,7 +50731,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 404"
         }
       ]
     },
@@ -53374,10 +54041,10 @@
       "name": "Campiglia Cervo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.campigliacervo.bi.it/Menu?IDVoceMenu=310520",
-      "discovered_at": "2026-12-20T23:45:34+00:00",
+      "discovered_at": "2026-12-21T12:39:59+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -53558,15 +54225,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.campigliacervo.bi.it/Menu?IDDettaglio=310634"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",

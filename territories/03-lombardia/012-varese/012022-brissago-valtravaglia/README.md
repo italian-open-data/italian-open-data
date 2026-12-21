@@ -6,15 +6,21 @@ ISTAT 012022 · Province of Varese · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 37 | 66.7 % | 30 % | 16 / 16 |
+| 32.4 | 60 % | 33.3 % | 16 / 17 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 12:53 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
 - **Census progress**: share of the catalog that has been researched so far.
 
 ## What is missing and how to fix it
+
+**A05 · Grants, subsidies and economic benefits** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2025 edition (due since 2026-03).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A09 · Public works programme** — score 40, high priority
 - Also publish it in a machine-readable format (CSV).
@@ -61,6 +67,13 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC �
 - Publish "Staff absence rates" as CSV.
 
 
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A05 | <https://www.comune.brissago-valtravaglia.va.it/Menu?IDDettaglio=358681> | broken_link | 2026-12-21 |
+
+
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
@@ -69,7 +82,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC �
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2024 | 2025 | BINARY | 3 / 3 | 50.7 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2021-Q4 | 2026-Q3 | XLS | 2 / 2 | 50 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2021-Q4 | 2026-Q3 | OLE2 | 3 / 3 | 40 |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | missing | – | 2025 | – | – | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
@@ -98,5 +111,5 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC �
 
 ## Not researched yet
 
-21 datasets still have to be researched: A05, A08, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A08, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8,58 +8,413 @@
       "name": "Monsampietro Morico",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.monsampietromorico.fm.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T02:50:06+00:00",
+      "discovered_at": "2026-12-21T12:45:01+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.monsampietromorico.fm.it/amministrazione-trasparente/bilanci-cms/?bil=bilanci\u0026a=bilanci"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2026 e pluriennale 2026-2028",
+                  "published_on": "2026-03-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Approvazione-bilancio-di-previsione-2026-2028.pdf?t=1797857112",
+                      "name": "Approvazione bilancio di previsione 2026-2028",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Nota_integrativa_previsione_2026.pdf",
+                      "name": "Nota integrativa previsione 2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PARERE-REVISORE-VERBALE-N.-14-DEL-19.12.2025-BILANCIO-PREVISIONE-2026-2028.pdf",
+                      "name": "PARERE REVISORE VERBALE N. 14 DEL 19.12.2025 BILANCIO PREVISIONE 2026-2028",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/ALLEGATO-9.zip",
+                      "name": "ALLEGATO 9",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2025 e pluriennale 2025-2027",
+                  "published_on": "2025-05-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-2.pdf?t=1797857115",
+                      "name": "Delibera copia uso amministrativo",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Nota_integrativa_previsione_2025.pdf",
+                      "name": "Nota integrativa previsione 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PARERE-REVISORE.pdf",
+                      "name": "PARERE REVISORE",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/stampe_previsione_2025-3-1.zip",
+                      "name": "stampe previsione 2025-3",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2024 e pluriennale 2024-2026",
+                  "published_on": "2024-02-26",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PARERE-DELLORGANO-DI-REVISORE.pdf",
+                      "name": "Parere dell\u0027organo di revisore",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/NOTA-INTEGRATIVA.pdf",
+                      "name": "Nota integrativa",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PROSPETTO-DIMOSTRATIVO-DEL-RISPETTO-DEI-VINCOLI-DI-INDEBITAMENTO-DEGLI-ENTI-LOCALI-ESERCIZIO-2024.pdf",
+                      "name": "Prospetto dimostrativo del rispetto dei vincoli di indebitamento degli enti locali esercizio 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/COMPOSIZIONE-PER-MISSIONI-E-PROGRAMMI-DEL-FONDO-PLURIENNALE-VINCOLATO.pdf",
+                      "name": "Composizione per missioni e programmi del fondo pluriennale vincolato",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Risultato-di-amministrazione-presunto-2024.pdf",
+                      "name": "Risultato di amministrazione presunto 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Equilibri-di-bilancio.pdf",
+                      "name": "Equilibri di bilancio",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Quadro-generale-riassuntivo.pdf",
+                      "name": "Quadro generale riassuntivo",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Bilancio-spese-riepilogo-titoli-2024.pdf",
+                      "name": "Bilancio spese riepilogo titoli 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Bilancio-entrate-riepilogo-titoli-2024.pdf",
+                      "name": "Bilancio entrate riepilogo titoli 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.monsampietromorico.fm.it/amministrazione-trasparente/bilanci-cms/?bil=bilanci\u0026a=bilanci"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto di gestione 2025",
+                  "published_on": "2026-05-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-3.pdf?t=1797857121",
+                      "name": "Deliberazione n.22 del 11/05/2026 - Approvazione del Rendiconto 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Relazione-rendiconto-2025.pdf",
+                      "name": "Relazione sulla gestione allegata al rendiconto - anno 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/presentazione-rendiconto-2025.pdf",
+                      "name": "Presentazione del Sindaco in occassione della discussione del Rendiconto di Gestione 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PARERE-REVISORE-RENDICONTO-2025.pdf",
+                      "name": "Parere del revisore sul Rendiconto di Gestione 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/stampe_bilancio_2025-effettive.zip",
+                      "name": "Documenti allegati al Rendiconto di Gestione 2025",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto di gestione 2024",
+                  "published_on": "2026-05-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2024.pdf?t=1797857124",
+                      "name": "Approvazione rendiconto di gestione esercizio finanziario anno 2024 e relativi allegati",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Relazione-rendiconto-2024-1.pdf",
+                      "name": "Relazione sulla gestione allegata al rendiconto - anno 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/parere-revisore-2024.pdf",
+                      "name": "Parere del revisore sul Rendiconto di Gestione 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/stampe_bilancio_2024.zip",
+                      "name": "Documenti allegati al Rendiconto di Gestione 2024",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto di gestione 2023",
+                  "published_on": "2026-05-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2023.pdf?t=1797857127",
+                      "name": "Approvazione rendiconto di gestione esercizio finanziario anno 2023 e relativi allegati",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/4.-Parere-su-Rendiconto-2023.pdf",
+                      "name": "Parere del revisore sul Rendiconto di Gestione 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/stampe_bilancio_2023.zip",
+                      "name": "Documenti allegati al Rendiconto di Gestione 2023",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.monsampietromorico.fm.it/amministrazione-trasparente/documenti-cms/?cat-documenti=dati-sui-pagamenti\u0026a=pagamenti"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2022-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 4\u00B0 trimestre 2022",
+                  "published_on": "2023-01-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/IV-trim.-2022-1.xlsx",
+                      "name": "IV\u00B0 trim. 2022",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 3\u00B0 trimestre 2022",
+                  "published_on": "2023-01-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/III-trim.-2022.xlsx",
+                      "name": "III\u00B0 trim. 2022",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2\u00B0 trimestre 2022",
+                  "published_on": "2023-01-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/II-trim.-2022.xlsx",
+                      "name": "II\u00B0 trim. 2022",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.monsampietromorico.fm.it/amministrazione-trasparente/documenti-cms/?cat-documenti=ind-tempestivita-pagamenti\u0026a=pagamenti"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore tempestivit\u00E0 pagamenti 2\u00B0 trimestre 2026",
+                  "published_on": "2026-07-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/INDICATORE-TEMPESTIVITA-PAGAMENTI-2-TRIM-2026.pdf",
+                      "name": "INDICATORE TEMPESTIVITA PAGAMENTI 2 TRIM 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore tempestivit\u00E0 dei pagamento 1\u00B0 trimestre 2026",
+                  "published_on": "2026-07-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/INDICATORE-TEMPESTIVITA-PAGAMENTI-1-TRIM-2026.pdf",
+                      "name": "INDICATORE TEMPESTIVITA PAGAMENTI 1 TRIM 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore tempestivit\u00E0 dei pagamento 4\u00B0 trimestre 2022",
+                  "published_on": "2023-01-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/IV-trimestre-2022.pdf",
+                      "name": "Indicatore tempestivit\u00E0 dei pagamento 4\u00B0 trimestre 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
@@ -71,19 +426,79 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "not a WordPress page, a category of posts or a list of cards"
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.monsampietromorico.fm.it/amministrazione-trasparente/documenti-cms/?cat-documenti=dotazione-organica\u0026a=personale"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO) 2025-2027",
+                  "published_on": "2025-04-23",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PIAO-2025-27-monsampietro-morico.pdf",
+                      "name": "PIAO 2025-27 monsampietro morico",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO) 2023-2025",
+                  "published_on": "2023-09-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PIAO.pdf",
+                      "name": "PIAO",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/RISCHI-ANTICORRUZIONE-ALLEGATO-B.pdf",
+                      "name": "Rischi anticorruzione -Allegato B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/DICHIARAZIONE-ALLEGATO-C.pdf",
+                      "name": "Dichiarazione-Allegato C",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/ALL.-A-PIAO-PROVINCIA-DI-FERMO.pdf",
+                      "name": "Contesto esterno",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/TRASPARENZA.pdf",
+                      "name": "Trasparenza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
@@ -95,31 +510,107 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "not a WordPress page, a category of posts or a list of cards"
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.monsampietromorico.fm.it/amministrazione-trasparente/documenti-cms/?cat-documenti=patrimonio-immobiliare\u0026a=beni-immobili"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Patrimonio immobiliare comune di Monsampietro Morico"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.monsampietromorico.fm.it/amministrazione-trasparente/documenti-cms/?cat-documenti=programma-triennale-oopp\u0026a=opere-pubbliche"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale opere pubbliche 2027/2029 e adozione programma annuale anno 2027",
+                  "published_on": "2026-12-02",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/OPERE-PUBBLICHE-2027-2029-1.pdf",
+                      "name": "OPERE PUBBLICHE 2027-2029",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-Opere-Pubbliche-2027-2029.pdf",
+                      "name": "Delibera Opere Pubbliche 2027-2029",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale opere pubbliche 2026/2028 e adozione programma annuale anno 2026",
+                  "published_on": "2025-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera_-Opere-Pubbliche.pdf",
+                      "name": "Delibera Opere Pubbliche",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Opere-Pubbliche-2026-2028.pdf",
+                      "name": "Opere Pubbliche 2026-2028",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Approvazione programma triennale opere pubbliche 2025/2027 e approvazione programma annuale anno 2025",
+                  "published_on": "2024-10-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Programma-OO.PP_.-2025_2027.pdf",
+                      "name": "Programma OO.PP. 2025-2027",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo.pdf",
+                      "name": "Delibera copia uso amministrativo",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
@@ -131,33 +622,114 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "not a WordPress page, a category of posts or a list of cards"
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.monsampietromorico.fm.it/amministrazione-trasparente/documenti-cms/?cat-documenti=informazioni-ambientali\u0026a=informazioni-ambientali"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Servizio di igiene urbana",
+                  "published_on": "2021-05-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/DG_11_06.07.2020.pdf",
+                      "name": "Delibera di Giunta n.11 06.07.2020",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.monsampietromorico.fm.it/amministrazione-trasparente/documenti-cms/?cat-documenti=piano-triennale-corruzione\u0026a=disposizioni-generali",
             "https://www.comune.monsampietromorico.fm.it/amministrazione-trasparente/documenti-cms/?cat-documenti=corruzione\u0026a=altri-contenuti",
             "https://www.comune.monsampietromorico.fm.it/amministrazione-trasparente/documenti-cms/?cat-documenti=piano-della-performance\u0026a=performance"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO) 2025-2027",
+                  "published_on": "2025-04-23",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PIAO-2025-27-monsampietro-morico.pdf",
+                      "name": "PIAO 2025-27 monsampietro morico",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO) 2023-2025",
+                  "published_on": "2023-09-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PIAO.pdf",
+                      "name": "PIAO",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/RISCHI-ANTICORRUZIONE-ALLEGATO-B.pdf",
+                      "name": "Rischi anticorruzione -Allegato B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/DICHIARAZIONE-ALLEGATO-C.pdf",
+                      "name": "Dichiarazione-Allegato C",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/ALL.-A-PIAO-PROVINCIA-DI-FERMO.pdf",
+                      "name": "Contesto esterno",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/TRASPARENZA.pdf",
+                      "name": "Trasparenza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "not a WordPress page, a category of posts or a list of cards"
         }
       ]
     },

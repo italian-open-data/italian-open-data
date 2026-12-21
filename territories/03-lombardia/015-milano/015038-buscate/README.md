@@ -6,9 +6,9 @@ ISTAT 015038 · Province of Milano · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 30 % | 0 / 27 |
+| 0 | 0 % | 33.3 % | 0 / 28 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 12:53 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -18,6 +18,12 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC �
 
 **A01 · Budget forecast** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2025 edition (due since 2026-03).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A09 · Public works programme** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -52,6 +58,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC �
 | A04 | <https://www.comune.buscate.mi.it/portals/2097/SiscomArchivio/8/indicatoretempestivitpagamenti2020.pdf> | blocked_by_robots | 2026-12-20 |
 | A04 | <https://www.comune.buscate.mi.it/portals/2097/SiscomArchivio/8/indicatoretempestivitpagamentiprimotrimestre2021.pdf> | blocked_by_robots | 2026-12-20 |
 | A04 | <https://www.comune.buscate.mi.it/portals/2097/SiscomArchivio/8/CERTIFICAZIONETEMPIDIPAGAMENTOPRIMOESECONDOTRIMESTRE2023.pdf> | blocked_by_robots | 2026-12-20 |
+| A05 | <https://www.comune.buscate.mi.it/Menu?IDDettaglio=269283> | broken_link | 2026-12-21 |
 | A06 | <https://www.comune.buscate.mi.it/portals/2097/SiscomArchivio/8/T1%20CONTO%20ANNUALE%20DATI%202023.pdf> | blocked_by_robots | 2026-12-20 |
 | A06 | <https://www.comune.buscate.mi.it/portals/2097/SiscomArchivio/8/Costo%20del%20personale%20a%20tempo%20indeterminato%20triennio%202023-2025%20estratto%20dal%20Conto%20Annuale%202025.pdf> | blocked_by_robots | 2026-12-20 |
 | A06 | <https://www.comune.buscate.mi.it/portals/2097/SiscomArchivio/8/CONTO%20ANNUALE%20DATI%202024%20CERTIFICATO.pdf> | blocked_by_robots | 2026-12-20 |
@@ -85,7 +92,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC �
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 6 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 7 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
@@ -114,5 +121,5 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC �
 
 ## Not researched yet
 
-21 datasets still have to be researched: A02, A03, A05, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A02, A03, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

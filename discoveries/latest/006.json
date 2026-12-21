@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -10429,10 +10429,10 @@
       "name": "Bosco Marengo",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsboscomarengo/listaservizi.aspx?U=1\u0026S=500",
-      "discovered_at": "2026-12-21T05:44:50+00:00",
+      "discovered_at": "2026-12-21T12:49:05+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 3,
+      "failures": 4,
       "reader_version": 1,
       "datasets": [
         {
@@ -12432,10 +12432,10 @@
       "name": "Carbonara Scrivia",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscarbonarascrivia/portale/gente77/consultaanticorruzione.aspx?P=6300",
-      "discovered_at": "2026-12-21T05:44:50+00:00",
+      "discovered_at": "2026-12-21T12:49:05+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 3,
+      "failures": 4,
       "reader_version": 1,
       "datasets": [
         {
@@ -17038,10 +17038,10 @@
       "name": "Cassinelle",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cassinelle.al.it/Menu?IDVoceMenu=213630",
-      "discovered_at": "2026-12-21T09:26:33+00:00",
+      "discovered_at": "2026-12-21T12:13:39+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -17424,15 +17424,26 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.cassinelle.al.it/Menu?IDDettaglio=213691"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -21140,10 +21151,10 @@
       "name": "Castelletto Monferrato",
       "platform": "siscom",
       "transparency_url": "https://www.comune.castellettomonferrato.al.it/it/page/amministrazione-trasparente",
-      "discovered_at": "2026-12-21T09:27:51+00:00",
+      "discovered_at": "2026-12-21T12:13:51+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -24655,10 +24666,10 @@
       "name": "Cavatore",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cavatore.al.it/Menu?IDVoceMenu=212973",
-      "discovered_at": "2026-12-21T09:28:15+00:00",
+      "discovered_at": "2026-12-21T12:14:18+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -24670,7 +24681,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -24682,7 +24693,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -25608,10 +25619,10 @@
       "name": "Cella Monte",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cellamonte.al.it/Menu?IDVoceMenu=147224",
-      "discovered_at": "2026-12-21T09:28:32+00:00",
+      "discovered_at": "2026-12-21T12:14:25+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -25655,7 +25666,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.cellamonte.al.it/Menu.aspx?IDDettaglio=147285"
           ],
@@ -25663,7 +25674,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-19)"
         },
         {
           "dataset": "A06",
@@ -26834,10 +26845,10 @@
       "name": "CERRINA MONFERRATO",
       "platform": "siscom",
       "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10226",
-      "discovered_at": "2026-12-21T09:28:38+00:00",
+      "discovered_at": "2026-12-21T12:15:04+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -27070,15 +27081,25 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=236057\u0026Portale=10226"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -38529,10 +38550,10 @@
       "name": "Frassinello Monferrato",
       "platform": "siscom",
       "transparency_url": "https://www.comune.frassinellomonferrato.al.it/Menu?IDVoceMenu=273275",
-      "discovered_at": "2026-12-21T09:30:34+00:00",
+      "discovered_at": "2026-12-21T12:15:28+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -38868,7 +38889,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.frassinellomonferrato.al.it/Menu?IDDettaglio=273340"
           ],
@@ -38876,7 +38897,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-18)"
         },
         {
           "dataset": "A06",
@@ -42452,10 +42473,10 @@
       "name": "Gamalero",
       "platform": "siscom",
       "transparency_url": "https://www.comune.gamalero.al.it/Menu?IDVoceMenu=217525",
-      "discovered_at": "2026-12-21T09:31:03+00:00",
+      "discovered_at": "2026-12-21T12:15:50+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -42647,15 +42668,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.gamalero.al.it/Menu?IDDettaglio=217615"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -53488,10 +53528,10 @@
       "name": "Mirabello Monferrato",
       "platform": "siscom",
       "transparency_url": "https://www.comune.mirabellomonferrato.al.it/Menu?IDVoceMenu=311484",
-      "discovered_at": "2026-12-21T09:31:22+00:00",
+      "discovered_at": "2026-12-21T12:16:11+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -53803,7 +53843,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.mirabellomonferrato.al.it/Menu?IDDettaglio=311587"
           ],
@@ -53811,7 +53851,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
         },
         {
           "dataset": "A06",
@@ -55021,10 +55061,10 @@
       "name": "Mombello Monferrato",
       "platform": "siscom",
       "transparency_url": "https://www.comune.mombellomonferrato.al.it/Menu?IDVoceMenu=145994",
-      "discovered_at": "2026-12-21T09:31:26+00:00",
+      "discovered_at": "2026-12-21T12:16:20+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -55036,7 +55076,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -55048,7 +55088,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -55218,15 +55258,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.mombellomonferrato.al.it/Menu?IDDettaglio=146055"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -56407,10 +56466,10 @@
       "name": "Moncestino",
       "platform": "siscom",
       "transparency_url": "https://www.comune.moncestino.al.it/Menu?IDVoceMenu=169876",
-      "discovered_at": "2026-12-21T09:31:51+00:00",
+      "discovered_at": "2026-12-21T12:16:21+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -56574,7 +56633,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.moncestino.al.it/Menu.aspx?IDDettaglio=169937"
           ],
@@ -56582,7 +56641,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-18)"
         },
         {
           "dataset": "A06",
@@ -60400,10 +60459,10 @@
       "name": "Mornese",
       "platform": "siscom",
       "transparency_url": "https://www.comune.mornese.al.it/Menu?IDVoceMenu=249586",
-      "discovered_at": "2026-12-21T09:32:13+00:00",
+      "discovered_at": "2026-12-21T12:16:51+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -60650,7 +60709,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.mornese.al.it/Menu?IDDettaglio=249659"
           ],
@@ -60658,7 +60717,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
         },
         {
           "dataset": "A06",
@@ -69205,10 +69264,10 @@
       "name": "Ponzano Monferrato",
       "platform": "siscom",
       "transparency_url": "https://www.comune.ponzanomonferrato.al.it/Menu?IDVoceMenu=146840",
-      "discovered_at": "2026-12-21T09:32:15+00:00",
+      "discovered_at": "2026-12-21T12:17:09+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -69220,7 +69279,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A02",
@@ -69232,7 +69291,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "note": "the section page is not a listing the adapter knows"
         },
         {
           "dataset": "A03",
@@ -85643,10 +85702,10 @@
       "name": "Tagliolo Monferrato",
       "platform": "siscom",
       "transparency_url": "https://www.comune.tagliolomonferrato.al.it/Menu?IDVoceMenu=229993",
-      "discovered_at": "2026-12-21T09:32:52+00:00",
+      "discovered_at": "2026-12-21T12:17:11+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -85984,15 +86043,26 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.tagliolomonferrato.al.it/Menu?IDDettaglio=230090"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 302"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -86340,10 +86410,10 @@
       "name": "Tassarolo",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstassarolo/listaservizi.aspx?U=1\u0026S=500",
-      "discovered_at": "2026-12-21T05:44:51+00:00",
+      "discovered_at": "2026-12-21T12:49:08+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 3,
+      "failures": 4,
       "reader_version": 1,
       "datasets": [
         {
@@ -90319,10 +90389,10 @@
       "name": "Vignole Borbera",
       "platform": "siscom",
       "transparency_url": "https://www.comune.vignoleborbera.al.it/Menu?IDVoceMenu=313542",
-      "discovered_at": "2026-12-21T09:32:53+00:00",
+      "discovered_at": "2026-12-21T12:17:25+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -90724,15 +90794,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.vignoleborbera.al.it/Menu?IDDettaglio=313620"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 10,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -91696,10 +91785,10 @@
       "name": "Villamiroglio",
       "platform": "siscom",
       "transparency_url": "https://www.comune.villamiroglio.al.it/Menu?IDVoceMenu=251008",
-      "discovered_at": "2026-12-21T09:32:56+00:00",
+      "discovered_at": "2026-12-21T12:17:45+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -91901,7 +91990,7 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.villamiroglio.al.it/Menu?IDDettaglio=251069"
           ],
@@ -91909,7 +91998,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-16)"
         },
         {
           "dataset": "A06",

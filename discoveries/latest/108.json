@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T11:28:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -2280,10 +2280,10 @@
       "name": "Arcore",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T05:44:43+00:00",
+      "discovered_at": "2026-12-21T12:48:36+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "reader_version": 1,
       "datasets": [
         {
@@ -3442,10 +3442,10 @@
       "name": "Bernareggio",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T05:44:43+00:00",
+      "discovered_at": "2026-12-21T12:48:38+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "reader_version": 1,
       "datasets": [
         {
@@ -14251,146 +14251,259 @@
       "name": "Cesano Maderno",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.cesano-maderno.mb.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T02:39:27+00:00",
+      "discovered_at": "2026-12-21T12:43:47+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.cesano-maderno.mb.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.cesano-maderno.mb.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.cesano-maderno.mb.it/amministrazione-trasparente/pagamenti/dati-sui-pagamenti/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.cesano-maderno.mb.it/amministrazione-trasparente/pagamenti/indicatore-di-tempestivita-dei-pagamenti/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.cesano-maderno.mb.it/amministrazione-trasparente/sovvenzioni-contributi-sussidi-vantaggi-economici/atti-di-concessione/"
           ],
           "editions": [],
           "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "without_period_withheld": 1,
+          "withheld_formats": []
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.cesano-maderno.mb.it/amministrazione-trasparente/personale/dotazione-organica/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Piano delle assunzioni e dotazione organica",
+            "Conto annuale del personale"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.cesano-maderno.mb.it/amministrazione-trasparente/personale/tassi-di-assenza/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.cesano-maderno.mb.it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.cesano-maderno.mb.it/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.cesano-maderno.mb.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 17,
+              "files_not_loaded": 9,
+              "items": [
+                {
+                  "title": "Registro delle cessioni dei diritti edificatori",
+                  "published_on": "2024-09-09",
+                  "documents": []
+                },
+                {
+                  "title": "Certificato di destinazione urbanistica",
+                  "published_on": "2024-09-05",
+                  "documents": []
+                },
+                {
+                  "title": "Piani cimiteriali ai sensi dell\u2019Art. 9, L.R. 22/2003 e R.R. 6/2004",
+                  "published_on": "2024-03-25",
+                  "documents": []
+                },
+                {
+                  "title": "Schema di convenzione tipo per piani attuativi",
+                  "published_on": "2024-03-25",
+                  "documents": []
+                },
+                {
+                  "title": "Banca della Terra Lombarda",
+                  "published_on": "2024-03-25",
+                  "documents": []
+                },
+                {
+                  "title": "Schema-tipo atto unilaterale d\u2019obbligo per l\u2019attuazione degli interventi da realizzare in regime di edilizia residenziale convenzionata",
+                  "published_on": "2024-03-25",
+                  "documents": []
+                },
+                {
+                  "title": "Ambito di trasformazione denominato AT2 (Villaggio Snia)",
+                  "published_on": "2024-03-25",
+                  "documents": []
+                },
+                {
+                  "title": "Proposte di trasformazione urbanistica",
+                  "published_on": "2024-03-25",
+                  "documents": [
+                    {
+                      "url": "https://old.comune.cesano-maderno.mb.it/documenti/allegati_atti/Delibere_GC/Allegati_Delibera_GC_Solferino.pdf",
+                      "name": "Allegati atto",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://old.comune.cesano-maderno.mb.it/documenti/allegati_atti/Delibere_GC/Allegati_Delibera_GC_132_2021.pdf",
+                      "name": "Allegati atto",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano di azione rete stradale comunale",
+                  "published_on": "2024-03-25",
+                  "documents": []
+                },
+                {
+                  "title": "PEBA \u2013 Piano Eliminazione Barriere Architettoniche",
+                  "published_on": "2024-03-25",
+                  "documents": []
+                },
+                {
+                  "title": "PdZA \u2013 Piano di zonizzazione acustica",
+                  "published_on": "2024-03-25",
+                  "documents": []
+                },
+                {
+                  "title": "PGTU \u2013 Piano Generale del Traffico Urbano",
+                  "published_on": "2024-03-25",
+                  "documents": []
+                },
+                {
+                  "title": "Documento di indirizzo per un nuovo Regolamento di Decoro urbano",
+                  "published_on": "2024-03-25",
+                  "documents": []
+                },
+                {
+                  "title": "PGT previgente (non pi\u00F9 efficace)",
+                  "published_on": "2024-03-25",
+                  "documents": []
+                },
+                {
+                  "title": "#PGT2030 \u2013 Variante PGT vigente",
+                  "published_on": "2024-03-25",
+                  "documents": []
+                },
+                {
+                  "title": "Registro degli atti liberatori relativi alle aree allagabili",
+                  "published_on": "2024-03-25",
+                  "documents": []
+                },
+                {
+                  "title": "Programmazione e governo del territorio",
+                  "published_on": "2024-03-25",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.cesano-maderno.mb.it/amministrazione-trasparente/informazioni-ambientali/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Registro degli atti liberatori relativi alle aree allagabili",
+                  "published_on": "2024-03-25",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://www.comune.cesano-maderno.mb.it/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione/",
             "https://www.comune.cesano-maderno.mb.it/amministrazione-trasparente/performance/piano-della-performance/"
@@ -14398,8 +14511,7 @@
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     },
@@ -22154,10 +22266,10 @@
       "name": "Muggio\u0027",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://muggio.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T05:44:45+00:00",
+      "discovered_at": "2026-12-21T12:48:40+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "reader_version": 1,
       "datasets": [
         {
@@ -34022,6 +34134,2184 @@
       ]
     },
     {
+      "istat_code": "108043",
+      "name": "Triuggio",
+      "platform": "apkappa-hypersic",
+      "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativa.aspx?P=6500",
+      "discovered_at": "2026-12-21T12:44:34+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 1,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=102"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2026 - 2028",
+                  "published_on": "2026-02-07",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2936",
+                      "name": "Delibera C.C. n. 43/25025 Nota aggiornamento Dup 2026 - 2028"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2937",
+                      "name": "Nota di aggiornamento DUP 2026 - 2028"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2943",
+                      "name": "Delibera C.C. N. 44/2025 Approvazione Bilancio 2026 - 2028"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2938",
+                      "name": "Allegato A"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2939",
+                      "name": "Allegato B"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2940",
+                      "name": "Allegato C"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2941",
+                      "name": "Allegato D - Nota integrativa al bilancio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2942",
+                      "name": "Allegato E"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio semplificato 2026 \u00B7 Bilancio di previsione",
+                  "published_on": "2026-02-07",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2944",
+                      "name": "Bilancio semplificato 2026 - Entrate"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2945",
+                      "name": "Bilancio semplificato 2026 - Spese"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati relativi Bilancio di previsione 2026-2028",
+                  "published_on": "2026-02-09",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2946",
+                      "name": "Entrate 2026-2028 xls"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2947",
+                      "name": "Entrate 2026-2028 ods"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2948",
+                      "name": "Bilancio spese 2026-2028 xls"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2949",
+                      "name": "Bilancio spese 2026-2028 ods"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2025-2027",
+                  "published_on": "2025-03-20",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2505",
+                      "name": "Delibera C.C. n. 59/2024 Appovazione bilancio 2025-2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2506",
+                      "name": "Delibera C.C. n.58/2024 Nota aggiornamento Dup 2025-2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2507",
+                      "name": "Allegato-NotadiaggiornamentoalDUP2025-2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2508",
+                      "name": "ALLEGATO A"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2509",
+                      "name": "ALLEGATO C"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2510",
+                      "name": "ALLEGATO D - Nota integrativa la Bilancio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2511",
+                      "name": "ALLEGATO E"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio semplificato 2025 \u00B7 Bilancio di previsione",
+                  "published_on": "2025-05-13",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2678",
+                      "name": "Bilancio semplificato 2025- Entrate"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2679",
+                      "name": "Bilancio semplificato 2025 - Spese"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati relativi Bilancio di previsione 2025-2027",
+                  "published_on": "2025-06-08",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2715",
+                      "name": "entrate 2025-2027 xls"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2716",
+                      "name": "entrate 2025-2027 ods"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2717",
+                      "name": "Bilancio spese 2025-2027 xls"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2718",
+                      "name": "Bilancio spese 2025-2027 ods"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2024-2026",
+                  "published_on": "2024-02-06",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=667",
+                      "name": "Delibera C.C. n. 45 del 21.12.2023 - Approvazione nota di aggiornamento (DUP) 2023-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=668",
+                      "name": "Nota di aggiornamento ad DUP 2024-2025-2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=669",
+                      "name": "Delibera C.C. n. 46 del 21.12.2023 - Approvazione del bilancio di previsione 2024-2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=670",
+                      "name": "ALLEGATO A - Bilancio di previsione 2024-2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=671",
+                      "name": "ALLEGATO B - Altri allegati"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=672",
+                      "name": "ALLEGATO C - Piano degli indicatori 2024-2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=673",
+                      "name": "ALLEGATO D - Nota integrativa al Bilancio di previsione 2024-2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=674",
+                      "name": "ALLEGATO E - Articolazione delle tipologie in categorie"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio semplificato 2024 \u00B7 Bilancio di previsione",
+                  "published_on": "2025-05-13",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2676",
+                      "name": "Bilancio semplificato 2024 - Entrate"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2677",
+                      "name": "Bilancio semplificato 2024 - Spese"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=102"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2025 \u00B7 Bilancio consuntivo",
+                  "published_on": "2026-05-11",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2985",
+                      "name": "Conto del bilancio 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2986",
+                      "name": "Allegati al rendiconto ministeriali"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2987",
+                      "name": "Altri allegarti al contro del bilancio 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2988",
+                      "name": "Piano degli indicatori di bilancio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2989",
+                      "name": "Attestazioni"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2990",
+                      "name": "Relazione sulla gestione 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2991",
+                      "name": "Rendiconto del tesoriere"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2992",
+                      "name": "Revisore Parere n. 6 - Relazione rendiconto 2025 (P7M)"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rendiconto 2025 Semplificato \u00B7 Bilancio consuntivo",
+                  "published_on": "2026-05-11",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2993",
+                      "name": "Rendiconto 2025 semplificato - Entrate"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2994",
+                      "name": "Rendiconto 2025 semplificato - Spese"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2024 \u00B7 Bilancio consuntivo",
+                  "published_on": "2025-05-13",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2680",
+                      "name": "Conto del Bilancio 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2681",
+                      "name": "Allegati rendiconto ministeriali"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2682",
+                      "name": "Altri allegati al conto del Bilancio 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2683",
+                      "name": "Piano degli indicatori di Bilancio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2684",
+                      "name": "Attestazioni"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2685",
+                      "name": "Relazione sulla gestione 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2686",
+                      "name": "Rendiconto del tesoriere"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2687",
+                      "name": "Revisore Parere n. 7 al rendiconto 2024"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rendiconto 2024 semplificato \u00B7 Bilancio consuntivo",
+                  "published_on": "2025-05-13",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2688",
+                      "name": "Rendiconto 2024 semplificato - Entrate"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2689",
+                      "name": "Rendiconto 2024 semplificato -"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2023 \u00B7 Bilancio consuntivo",
+                  "published_on": "2024-05-16",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1857",
+                      "name": "Relazione al rendiconto 2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1854",
+                      "name": "Allegati ministeriali"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1855",
+                      "name": "Altri allegati al conto del bilancio 2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1856",
+                      "name": "Piano degli indicatori di bilancio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1858",
+                      "name": "Relazione al rendiconto 2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1859",
+                      "name": "Rendiconto del tesoriere"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1860",
+                      "name": "Relazione del Revisore dei Conti"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rendiconto 2023 semplificato \u00B7 Bilancio consuntivo",
+                  "published_on": "2024-05-16",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1852",
+                      "name": "Rendiconto 2023 semplificato - entrate"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1853",
+                      "name": "Rendiconto 2023 semplificato - spese"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=119"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2026 \u00B7 Dati sui pagamenti per anno",
+                  "published_on": "2026-06-15",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3039",
+                      "name": "1 Trimestre 2026"
+                    }
+                  ]
+                },
+                {
+                  "title": "Anno 2026 \u00B7 Flussi di cassa",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3200",
+                      "name": "Delibera Giunta n.18 Piano annuale Flussi di cassa 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3201",
+                      "name": "Determina n.180 aggiornamento 1\u00B0 trimestre - Piano dei flussi di cassa"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3202",
+                      "name": "Determina n.347 aggiornamento 2\u00B0 trimestre - Piano dei flussi di cassa"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2025 \u00B7 Dati sui pagamenti per anno",
+                  "published_on": "2025-12-01",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2829",
+                      "name": "1 TRIMESTRE 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2830",
+                      "name": "2 TRIMESTRE 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2831",
+                      "name": "3 Trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2967",
+                      "name": "4 Trimestre 2025"
+                    }
+                  ]
+                },
+                {
+                  "title": "Anno 2025 \u00B7 Flussi di cassa",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3195",
+                      "name": "Delibera di Giunta n. 19 Piano annuale flussi di cassa 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3196",
+                      "name": "Determina n.180 aggiornamento 1\u00B0 trimestre _ Piano dei flussi di cassa"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3197",
+                      "name": "Determina n.347 aggiornamento 2\u00B0 trimestre - Piano dei flussi di cassa"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3198",
+                      "name": "Determina n.426 aggiornamento 3\u00B0 trimestre - Piano dei flussi di cassa"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3199",
+                      "name": "Determina n.62 aggiornamento a consuntivo 4\u00B0 trimestre - Piano dei flussi di cassa"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2024 \u00B7 Dati sui pagamenti per anno",
+                  "published_on": "2024-05-31",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1985",
+                      "name": "1\u00B0 trimestre 2024 (pdf)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1988",
+                      "name": "1\u00B0 trimestre 2024 (csv)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1986",
+                      "name": "1\u00B0 trimestre 2024 (ods)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Link al portale soldipubblici.gov.it"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=122"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2026 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti art.9 DPCM 22/09/2014",
+                  "published_on": "2026-04-02",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3171",
+                      "name": "Tempestivit\u00E0 dei pagamenti 1\u00B0 trim. 2026 e debito residuo al 31.03.2026",
+                      "format": "2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3170",
+                      "name": "indicatore tempestivit\u00E0 dei pagamenti - 2\u00B0 trimestre e debito residuo al 30.06.2026",
+                      "format": "2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3219",
+                      "name": "Tempestivit\u00E0 di pagamenti terzo trimestre 2026 e debito residuo al 30.09.2026",
+                      "format": "2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2025 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti art.9 DPCM 22/09/2014",
+                  "published_on": "2025-04-01",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2913",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti - 4\u00B0 trimestre e debito residuo al 31.12.2025",
+                      "format": "2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2795",
+                      "name": "Indicatore tempestivit\u00E0 dei pagamenti - 3 \u00B0 trimestre e debito residuo al 30.09.2025",
+                      "format": "2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2752",
+                      "name": "Indicatore tempestivit\u00E0 dei pagamenti - 2\u00B0 trimestre e debito residuo al 30.06.2025",
+                      "format": "2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2541",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti - 1\u00B0 trimestre e debito residuo al 31.03.2025",
+                      "format": "2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2024 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti art.9 DPCM 22/09/2014",
+                  "published_on": "2024-04-08",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2337",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti - 4\u00B0 trimestre e debito residuo al 31.12.2024",
+                      "format": "2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2270",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti - 3\u00B0 trimestre e debito residuo al 30.09.2024",
+                      "format": "2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2018",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti - 2\u00B0 trimestre e debito residuo al 30.06.2024",
+                      "format": "2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1538",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti - 1\u00B0 trimestre e debito residuo al 31.03.2024",
+                      "format": "2024"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=99"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 1,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026 - 2028 \u00B7 Fascicolo documentale",
+                  "published_on": "2026-02-20",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2960",
+                      "name": "PIAO 2026 - 2028"
+                    }
+                  ]
+                },
+                {
+                  "title": "MODIFICA SEZIONE 3.3 DEL PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE 2026/2028 \u00B7 Fascicolo documentale",
+                  "published_on": "2026-11-04",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3267",
+                      "name": "Delibera di Giunta n. 75 del 27/10/2026 - Modifica sezioni 3.2 piano della formazione e sezione 3.3 piano triennale dei fabbisogni di personale"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3266",
+                      "name": "Modifica _Sez. 3.3 Piano Fabbisogno Personale"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "MODIFICA SEZIONE 3.3 DEL PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE 2025/2027 \u00B7 Fascicolo documentale",
+                  "published_on": "2025-10-14",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2785",
+                      "name": "MODIFICA SEZIONE 3.3 DEL PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE 2025/2027"
+                    }
+                  ]
+                },
+                {
+                  "title": "MODIFICA SEZIONi 3.2 e 3.3 DEL PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE 2025/2027 \u00B7 Fascicolo documentale",
+                  "published_on": "2025-11-15",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2804",
+                      "name": "Modifiche sezioni 3.2 e 3.3 del Piano Integrato di attivit\u00E0 e organizzazione 2025/2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2805",
+                      "name": "Delibera 91 del 13.11.2025 - Modifiche sezioni 3.2 e 3.3 del Piano Integrato di attivit\u00E0 e organizza"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2024 \u00B7 Conto annuale del personale",
+                  "published_on": "2024-02-05",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2521",
+                      "name": "Conto annuale del personale 2024"
+                    }
+                  ]
+                },
+                {
+                  "title": "Anno 2024 \u00B7 Costo personale tempo indeterminato",
+                  "published_on": "2025-03-25",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2535",
+                      "name": "Anno 2024 - Costo del personale a tempo indeterminato PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2536",
+                      "name": "Anno 2024 - Costo del personale a tempo indeterminato CSV"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2537",
+                      "name": "Anno 2024 - Costo del personale a tempo indeterminato ODS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=45"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza 2026 \u00B7 art. 16 comma 3 - Tassi di assenza",
+                  "published_on": "2026-04-08",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2974",
+                      "name": "Tassi di assenza per settore - I Trimestre 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3168",
+                      "name": "Tassi di assenza per settore - II Trimestre 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3218",
+                      "name": "Tassi di assenza per settore - III trimestre 2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza 2025 \u00B7 art. 16 comma 3 - Tassi di assenza",
+                  "published_on": "2025-04-04",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2930",
+                      "name": "Tassi di assenza per settore - IV Trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2755",
+                      "name": "Tassi di assenza per settore - II Trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2779",
+                      "name": "Tassi di assenza per settore - III Trimenstre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2545",
+                      "name": "TASSI DI ASSENZA PER SETTORE - I trimestre 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza 2024 \u00B7 art. 16 comma 3 - Tassi di assenza",
+                  "published_on": "2024-04-11",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1568",
+                      "name": "TASSI ASSENZA PER SETTORE I Trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2027",
+                      "name": "TASSI ASSENZA PER SETTORE II Trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2268",
+                      "name": "TASSI ASSENZA PER SETTORE III Trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2504",
+                      "name": "TASSI ASSENZA PER SETTORE - VI Trimestre 2024"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=105"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano di alienazione e valorizzazione 2026/2028 \u00B7 Piani di alienazione e valorizzazione",
+                  "published_on": "2026-06-15",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3024",
+                      "name": "Piano di alienazione e valorizzazione 2026/2028"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2025 \u00B7 Informazioni identificative degli immobili posseduti",
+                  "published_on": "2026-06-22",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3065",
+                      "name": "Terreni patrimoniali"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3062",
+                      "name": "Fabbricati demaniali"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3063",
+                      "name": "Fabbricati patrimoniali"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3064",
+                      "name": "Terreni demaniali"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano di alienazione e valorizzazione 2025/2027 \u00B7 Piani di alienazione e valorizzazione",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2417",
+                      "name": "Piano di alienazione e valorizzazione 2025/2027 (deliberazione di C.C. N 28 del 30.07.2024)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2024 \u00B7 Informazioni identificative degli immobili posseduti",
+                  "published_on": "2026-06-22",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3066",
+                      "name": "Fabbricati demaniali"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3067",
+                      "name": "Fabbricati patrimoniali"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3068",
+                      "name": "Terreni demaniali"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3069",
+                      "name": "Terreni patrimoniali"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano di alienazione e valorizzazione 2024/2026 \u00B7 Piani di alienazione e valorizzazione",
+                  "published_on": "2024-02-09",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=851",
+                      "name": "Piano di alineazione e valorizzazione 2023/2025 (deliberazione di C.C. n. 45 del 21.12.2023)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=850",
+                      "name": "Piano di alineazione e valorizzazione 2024/2026 (deliberazione di C.C. n. 25 del 24.07.2023)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Atto costituzione di diritto di superficie (MIGB-22-EA-22368) MI517 - IT-MI-002563 - Comune di Triuggio \u00B7 Atti costituzione di diritto di superficie e di diritto di servit\u00F9",
+            "Atto costituzione di diritto di superficie e di diritto di servit\u00F9 (MIGB-22-EA-22370) MI192 - IT-MI-002127 - Comune di Triuggio \u00B7 Atti costituzione di diritto di superficie e di diritto di servit\u00F9"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=128"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma Triennale Opere Pubbliche 2026/2028",
+                  "published_on": "2026-06-15",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3027",
+                      "name": "Piano triennale 2026 28"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma Triennale Opere Pubbliche 2025/2027 Nel 2024 il programma triennale non \u00E8 stato fatto come risulta da quanto riportato nel DUP 2025/27 approvato con delibera n. 28 del CC 30.07.2024",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2416",
+                      "name": "Dup 2025-2027 approvato con Delibera C.C. n. 28 del 30.07.2024",
+                      "format": "2024"
+                    }
+                  ]
+                },
+                {
+                  "title": "Anno 2025 \u00B7 Relazione annuale Lavori pubblici",
+                  "published_on": "2026-06-15",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=3028",
+                      "name": "Relazione attivit\u00E0 svolta nel 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma Triennale Opere Pubbliche 2024/2026",
+                  "published_on": "2024-07-15",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2026",
+                      "name": "Programma adottato con delibera G.C. n. 57 del 13/07/2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2025",
+                      "name": "Programma approvato con delibera C.C. n. 25 del 24/07/2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2024",
+                      "name": "Programma adottato con delibera G.C. n. 84 del 16/11/2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2023",
+                      "name": "Programma approvato con delibera C.C. n. 45 del 21/12/2023"
+                    }
+                  ]
+                },
+                {
+                  "title": "Anno 2024 \u00B7 Relazione annuale Lavori pubblici",
+                  "published_on": "2025-02-06",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2411",
+                      "name": "Relazione attivit\u00E0 svolta nel 2024"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Link alla sotto-sezione \u0022Bandi di gara e contratti\u0022"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=130"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 46,
+              "files_not_loaded": 38,
+              "items": [
+                {
+                  "title": "Avviso di deposito e pubblicazione atti relativi all\u2019adozione del nuovo Regolamento Edilizio \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-03-01",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1331",
+                      "name": "Delibera di C. C. n. 3 del 15/02/2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1330",
+                      "name": "Avviso di deposito e pubblicazione atti Nuovo Regolamento Edilizio"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano eliminazione barriere architettoniche \u00B7 PEBA - Piano eliminazione delle barriere architettoniche \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-04-08",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1540",
+                      "name": "Delibera G.C. 32 del 04.04.2024 - Approvazione Peba"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1541",
+                      "name": "Elenco elaborati"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1542",
+                      "name": "A01 Relazione generale"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1543",
+                      "name": "A02 Cronoprogramma"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1544",
+                      "name": "Schede rilievi aree esterne parte 1 (P7M)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1545",
+                      "name": "S01 Schede rilievi aree esterne parte2 (P7M)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1546",
+                      "name": "S01 Schede rilievi aree esterne parte3 (P7M)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1547",
+                      "name": "S01 Schede rilievi aree esterne parte 4 (P7M)"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1548",
+                      "name": "S02 Schede rilievi edifici propriet\u00E0 comunale"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1549",
+                      "name": "S03 Schede progetti"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1550",
+                      "name": "TAV_01_Rilievi_1"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1551",
+                      "name": "TAV_01_Rilievi_2.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1552",
+                      "name": "TAV_01_Rilievi_3.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1553",
+                      "name": "TAV_01_Rilievi_4"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1554",
+                      "name": "TAV_01_Rilievi_5"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1555",
+                      "name": "TAV_01_Rilievi_6"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1556",
+                      "name": "TAV_02_Barriere_Criticit\u00E0_1"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1557",
+                      "name": "TAV_02_Barriere_Criticit\u00E0_2"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1558",
+                      "name": "TAV_02_Barriere_Criticit\u00E0_3"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1559",
+                      "name": "TAV_02_Barriere_Criticit\u00E0_4"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1561",
+                      "name": "TAV_02_Barriere_Criticit\u00E0_5"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1562",
+                      "name": "TAV_02_Barriere_Criticit\u00E0_6"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1560",
+                      "name": "TAV_03_Progetti_1"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1563",
+                      "name": "TAV_03_Progetti_2"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1564",
+                      "name": "TAV_03_Progetti_3"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1565",
+                      "name": "TAV_03_Progetti_4"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1567",
+                      "name": "TAV_03_Progetti_5"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1566",
+                      "name": "TAV_03_Progetti_6"
+                    }
+                  ]
+                },
+                {
+                  "title": "Avvenuta pubblicazione sul BURL regionale n. 15 del 09.04.2025 dell\u2019avviso di approvazione della variante PGT sul consumo del suolo \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2025-04-09",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2666",
+                      "name": "Estratto Burl n. 15 del 9.04.2025",
+                      "format": "2025"
+                    }
+                  ]
+                },
+                {
+                  "title": "Approvazione correzione di errori materiali agli atti del nuovo Documento di piano in adeguamento alle norme della L.R. n. 31/2014 e variante adeguamenti al Pdr e Pds del Pgt vigente, ai sensi art. 13 comma 14-bis della Legge regionale 11.03.2005, n. 12 \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2025-07-22",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2760",
+                      "name": "Avviso di deposito atti rettifica Pgt"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2756",
+                      "name": "Delibera CC 17 del 18.06.2025",
+                      "format": "2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2757",
+                      "name": "Norme di Attuazione Piano delle Regole"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2758",
+                      "name": "Correzione errori materiali"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2759",
+                      "name": "Carta del consumo di suolo"
+                    }
+                  ]
+                },
+                {
+                  "title": "Approvazione definitiva Variante Piano di Governo del Territorio \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2025-02-13",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2423",
+                      "name": "Delibera C.C. n. 50 del 5 dicembre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2477",
+                      "name": "Determina n. 57 del 11.02.2025",
+                      "format": "2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2422",
+                      "name": "Avviso di approvazione definitiva, di deposito e pubblicazione degli atti"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2424",
+                      "name": "Controdeduzione alle osservazioni e proposta di adeguamento ai pareri degli enti"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2425",
+                      "name": "PGT 2024 - 1-RELAZIONE GENERALE PGT TRIUGGIO 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2426",
+                      "name": "PGT 2024 - 2-NORME TECNICHE DI FATTIBILITA GEOLOGICA_TRIUGGIO 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2427",
+                      "name": "PGT 2024 - 3-STUDIO IDRAULICO_valutazione condizioni di pericolosit\u00E0 e rischio idraulico"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2428",
+                      "name": "PGT 2024 - Asseverazione_Triuggio agg novembre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2429",
+                      "name": "PGT 2024 - controdeduzioni PARERE ENTI settembre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2430",
+                      "name": "PGT 2024 - Tav 1 carta INDAGINI E STUDI ESTERNI 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2431",
+                      "name": "PGT 2024 - Tav 2a carta dei SINKHOLE pericolo 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2432",
+                      "name": "PGT 2024 - Tav 2b carta dei SINKHOLE rischio 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2433",
+                      "name": "PGT 2024 - Tav 3 carta stabilit\u00E0 - pendio indefinito 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2434",
+                      "name": "PGT 2024 - Tav 4 carta dei VINCOLI 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2435",
+                      "name": "PGT 2024 - Tav 5 cartaPAI - PGRA 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2436",
+                      "name": "PGT 2024 - Tav 6 carta di SINTESI 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2437",
+                      "name": "PGT 2024 - Tav 7 carta sismica 1\u00B0 livello PSL 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2438",
+                      "name": "PGT 2024 - Tav 8 carta sismica 2\u00B0 livello fattori amplificazione sismica 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2439",
+                      "name": "PGT 2024 - Tav 9 carta FATTIBILITA\u0027 GEOLOGICA 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2440",
+                      "name": "PGT 2024 - Tav_10 carta fattibilit\u00E0 - Ampl Sis 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2441",
+                      "name": "PRG 2003 - Estratto relazione geologica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2442",
+                      "name": "PRG 2003 - Tav 1 geologica 10000"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2443",
+                      "name": "PRG 2003 - Tav 3 morfologica 10000"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2444",
+                      "name": "PRG 2003 - Tav 3 pedologica 10000"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2445",
+                      "name": "PRG 2003 - Tav 4 bis sezioni idrologiche"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2446",
+                      "name": "PRG 2003 - Tav 4 idrologica 10000"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2447",
+                      "name": "01_QC.01_Infrastrutture e mobilit\u00E0"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2448",
+                      "name": "01_Relazione Vol1_QC"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2449",
+                      "name": "02_QC.02_Ambiente e paesaggio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2450",
+                      "name": "02_RelazioneVol2_DP"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2451",
+                      "name": "03_QC.03_Reti ecologiche"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2452",
+                      "name": "03a_Norme di attuazione DP"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2453",
+                      "name": "04_QC.04_Uso del suolo"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2454",
+                      "name": "05_QC_05_Stato di attuazione PGT"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2456",
+                      "name": "06_DP.01_Strategie di piano"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2457",
+                      "name": "07_DP.02_Carta della sensibilit\u00E0 paesistica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2458",
+                      "name": "08_DP.03_Carta del paesaggio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2459",
+                      "name": "All. 1 DP_Aree Agricole Strategiche_rettifiche"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2460",
+                      "name": "All. 2 DP_Rete verde_rettifiche"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2461",
+                      "name": "03b_Norme di attuazione PR"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2462",
+                      "name": "09_PR.01_Classificazione TUC e suolo libero"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2463",
+                      "name": "10_PR.02_Classificazione TUC e suolo libero_2000_a"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2464",
+                      "name": "10_PR.02_Classificazione TUC e suolo libero_2000_b"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2465",
+                      "name": "10_PR.02_Classificazione TUC e suolo libero_2000_c"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2466",
+                      "name": "10_PR.02_Classificazione TUC e suolo libero_2000_d"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2467",
+                      "name": "11_PR.03_Vincoli amministrativi e suolo"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2468",
+                      "name": "12_PR.04_Vincoli storico-architettonici e paesistici"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2469",
+                      "name": "13_PR.05_Carta del consumo di suolo"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2470",
+                      "name": "14_PR.06_Carta della qualit\u00E0 dei suoli liberi"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2471",
+                      "name": "03c_Norme di attuazione PS"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2472",
+                      "name": "15_PS.01_Servizi pubblici o di interesse pubblico e generale"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2473",
+                      "name": "16 PS.02 Rete Ecologica Comunale"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2474",
+                      "name": "02_RA_VAS_pubblicazione_Variante_PGT_Triuggio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2475",
+                      "name": "03_SnT_VAS_pubblicazione_Variante_PGT_Triuggio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=2476",
+                      "name": "04_addendum_conclusivo_RA_VAS_Variante_PGT_Triuggio"
+                    }
+                  ]
+                },
+                {
+                  "title": "Adozione Variante Piano di Governo del Territorio \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-04-19",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1849",
+                      "name": "Delibera C.C. n. 8 del 18.04.2024",
+                      "format": "2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1850",
+                      "name": "Variante al Pgt - Avviso deposito delibera e atti"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1579",
+                      "name": "01_QC.01_Infrastrutture e mobilit\u00E0"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1580",
+                      "name": "01_Relazione Vol1_QC"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1581",
+                      "name": "02_QC.02_Ambiente e paesaggio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1582",
+                      "name": "02_RelazioneVol2_DP"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1583",
+                      "name": "03_QC.03_Reti_ecologiche.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1584",
+                      "name": "03a_Norme di attuazione DP"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1585",
+                      "name": "04_QC.04_Uso del suolo"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1586",
+                      "name": "05_QC_05_Stato di attuazione PGT"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1587",
+                      "name": "06_DP.01_Strategie di piano"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1588",
+                      "name": "07_DP.02_Carta della sensibilit\u00E0 paesistica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1589",
+                      "name": "08_DP.03_Carta del paesaggio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1590",
+                      "name": "All. 1 DP_Aree Agricole Strategiche_rettifiche"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1591",
+                      "name": "All. 2 DP_Rete verde_rettifiche"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1592",
+                      "name": "03b_Norme di attuazione PR"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1593",
+                      "name": "09_PR.01_Classificazione TUC e suolo libero"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1594",
+                      "name": "10_PR.02_Classificazione TUC e suolo libero_2000_a"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1595",
+                      "name": "10_PR.02_Classificazione TUC e suolo libero_2000_b"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1596",
+                      "name": "10_PR.02_Classificazione TUC e suolo libero_2000_c"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1597",
+                      "name": "10_PR.02_Classificazione TUC e suolo libero_2000_d"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1598",
+                      "name": "11_PR.03_Vincoli amministrativi e suolo"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1599",
+                      "name": "12_PR.04_Vincoli e tutele paesaggistiche e ambientali"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1600",
+                      "name": "13_PR.05_Carta del consumo di suolo"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1601",
+                      "name": "14_PR.06_Carta della qualit\u00E0 dei suoli liberi"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1602",
+                      "name": "03c_Norme di attuazione PS"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1603",
+                      "name": "15_PS.01_Aree e attrezzature pubbliche"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1604",
+                      "name": "16_PS.02_Rete Ecologica Comunale"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1605",
+                      "name": "1-RELAZIONE_GENERALE_PGT TRIUGGIO 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1606",
+                      "name": "2-NORME TECNICHE DI FATTIBILITA GEOLOGICA_TRIUGGIO 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1607",
+                      "name": "3-STUDIO IDRAULICO_valutazione condizioni di pericolosit\u00E0 e rischio idraulico TRIUGGIO 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1608",
+                      "name": "Asseverazione_Triuggio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1609",
+                      "name": "PRG 2003 - Estratto relazione geologica"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1611",
+                      "name": "PRG 2003 - Tav 1 geologica 10000"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1610",
+                      "name": "PRG 2003 - Tav 3 morfologica 10000"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1612",
+                      "name": "PRG 2003 - Tav 3 pedologica 10000"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1613",
+                      "name": "PRG 2003 - Tav 4 idrologica 10000"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1614",
+                      "name": "Tav 1 carta INDAGINI E STUDI ESTERNI 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1615",
+                      "name": "Tav 2a carta dei SINKHOLE pericolo 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1616",
+                      "name": "Tav 2b carta dei SINKHOLE rischio 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1617",
+                      "name": "Tav 3 carta stabilit\u00E0 - pendio indefinito 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1618",
+                      "name": "Tav 4 carta dei VINCOLI 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1619",
+                      "name": "Tav_5_cartaPAI_-_PGRA_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1620",
+                      "name": "Tav 6 carta di SINTESI 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1621",
+                      "name": "Tav 7 carta sismica 1\u00B0 livello PSL 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1622",
+                      "name": "Tav 8 carta sismica 2\u00B0 livello fattori amplificazione sismica 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1623",
+                      "name": "Tav_9_carta_FATTIBILITA_GEOLOGICA_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1624",
+                      "name": "Tav_10 carta fattibilit\u00E0 - Ampl Sis 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1625",
+                      "name": "02_RA_VAS_adozione_Variante_PGT_Triuggio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1626",
+                      "name": "03_SnT_VAS_adozione_Variante_PGT_Triuggio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1627",
+                      "name": "NDICHIARAZIONE DI SINTESI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1628",
+                      "name": "NNPARERE MOTIVATO"
+                    }
+                  ]
+                },
+                {
+                  "title": "VALUTAZIONE AMBIENTALE STRATEGICA DEL NUOVO DOCUMENTO DI PIANO IN ADEGUAMENTO ALLE NORME DELLA L.R. 31/2014 E VARIANTE ADEGUAMENTI AL PDR E PDS DEL PGT VIGENTE DEL COMUNE DI TRIUGGIO (PROV. MB) - DICHIARAZIONE DI SINTESI \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-04-11",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1569",
+                      "name": "Dichiarazione di sintesi"
+                    }
+                  ]
+                },
+                {
+                  "title": "VALUTAZIONE AMBIENTALE STRATEGICA DEL NUOVO DOCUMENTO DI PIANO IN ADEGUAMENTO ALLE NORME DELLA L.R. 31/2014 E VARIANTE ADEGUAMENTI AL PDR E PDS DEL PGT VIGENTE DEL COMUNE DI TRIUGGIO (PROV. MB) - PARERE MOTIVATO \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-04-11",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/getfile.aspx?ref=1570",
+                      "name": "Parere motivato"
+                    }
+                  ]
+                },
+                {
+                  "title": "Avviso di modifica della data di convocazione della seconda (2^) Conferenza di Valutazione (VAS) \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-03-07",
+                  "documents": []
+                },
+                {
+                  "title": "Verbale seconda conferenza vas variante PGT consumo di suolo \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-04-08",
+                  "documents": []
+                },
+                {
+                  "title": "Avviso deposito documenti 2^ conferenza di Vas \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-16",
+                  "documents": []
+                },
+                {
+                  "title": "Avviso di consultazione delle parti sociali ed economiche \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-16",
+                  "documents": []
+                },
+                {
+                  "title": "Avviso di deposito della documentazione relativa alla proposta di piano, al Rapporto ambientale e Sintesi non Tecnica e convocazione della seconda (2^) Conferenza di Valutazione (VAS) \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-16",
+                  "documents": []
+                },
+                {
+                  "title": "VAS - Proposta di piano - Rapporto ambientale - Sintesi non Tecnica \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-16",
+                  "documents": []
+                },
+                {
+                  "title": "Quadro Conoscitivo \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-01-15",
+                  "documents": []
+                },
+                {
+                  "title": "Verbale della Prima Conferenzadi valutazione di cui al procedimento relativo al nuovo Documento di Piano in adeguamento alle norme della L.R. 31/2014 e variante adeguamenti al PDR E PDS del PGT vigente - Procedura Valutazione Ambientale strategica (VAS) \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2023-12-20",
+                  "documents": []
+                },
+                {
+                  "title": "Convocazione 1^ Conferenza di Valutazione \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2023-12-04",
+                  "documents": []
+                },
+                {
+                  "title": "Avviso messa a disposizione del pubblico Documento di scoping \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2023-12-01",
+                  "documents": []
+                },
+                {
+                  "title": "D.G. 89 del 30/11/2023 - Nuovo documento di Piano adeguamento norme L.R. 31/2014 - Valutazione positiva Documento di Scoping \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2023-12-01",
+                  "documents": []
+                },
+                {
+                  "title": "Allegato D.G. 89 del 30/11/2023 - Documento di Scoping \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2023-12-01",
+                  "documents": []
+                },
+                {
+                  "title": "Avviso Avvio procedimento VAS variante PGT consumo suolo \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2023-12-01",
+                  "documents": []
+                },
+                {
+                  "title": "Determina dirigenziale n. 260 del 07.07.2023 - Avvio procedura VAS ai sensi dell\u0027art. 4 L.R. 12/2005 e s.m.i. \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2023-12-01",
+                  "documents": []
+                },
+                {
+                  "title": "D.G. 42 DEL 27/04/2023 - Avvio procedimento redazione nuovo Documento di Piano in adeguamento alle norme della L.R. 31/2014 \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2023-12-01",
+                  "documents": []
+                },
+                {
+                  "title": "Avviso avvio procedimento redazione nuovo documento di piano in adeguamento alle norme della L.R. 31/2014 \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2023-12-01",
+                  "documents": []
+                },
+                {
+                  "title": "D.G. 37 DEL 20/04/2023 - Nuovo Documento di Piano adeguamento norme della L.R. 31/2014 - Atto di indirizzo \u00B7 Variante al Pgt - Consumo di suolo \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2023-12-01",
+                  "documents": []
+                },
+                {
+                  "title": "Approvazione Piano di Governo del territorio \u00B7 Piano di Governo del Territorio - PGT \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-15",
+                  "documents": []
+                },
+                {
+                  "title": "Documento di Piano \u00B7 Piano di Governo del Territorio - PGT \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-15",
+                  "documents": []
+                },
+                {
+                  "title": "Piano delle Regole \u00B7 Piano di Governo del Territorio - PGT \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-15",
+                  "documents": []
+                },
+                {
+                  "title": "Piano dei Servizi \u00B7 Piano di Governo del Territorio - PGT \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-15",
+                  "documents": []
+                },
+                {
+                  "title": "Valutazione Ambientale Strategica \u00B7 Piano di Governo del Territorio - PGT \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-15",
+                  "documents": []
+                },
+                {
+                  "title": "Studio per la valutazione di incidenza ambientale \u00B7 Piano di Governo del Territorio - PGT \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-16",
+                  "documents": []
+                },
+                {
+                  "title": "Studio geologico a supporto del Piano Regolatore Generale ai sensi della L.R. 41/97 \u00B7 Piano di Governo del Territorio - PGT \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-16",
+                  "documents": []
+                },
+                {
+                  "title": "Componente geologica, idrogeologica e sismica \u00B7 Piano di Governo del Territorio - PGT \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-16",
+                  "documents": []
+                },
+                {
+                  "title": "Individuazione del Reticolo Idrico Minore e determinazione delle relative fasce di rispetto \u00B7 Piano di Governo del Territorio - PGT \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-16",
+                  "documents": []
+                },
+                {
+                  "title": "Studio Idraulico per tracciamento fasce fluviali del fiume Lambro e valutazioni condizioni di rischio \u00B7 Piano di Governo del Territorio - PGT \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-16",
+                  "documents": []
+                },
+                {
+                  "title": "1^ Variante parziale al Pgt \u00B7 1^ Variante parziale al Piano di Governo del Territorio \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-15",
+                  "documents": []
+                },
+                {
+                  "title": "Studio comunale di gestione del rischio idraulico \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-13",
+                  "documents": []
+                },
+                {
+                  "title": "Istituzione catasto incendi boschivi \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "published_on": "2024-02-13",
+                  "documents": []
+                },
+                {
+                  "title": "Nuovo Piano Cimiteriale \u00B7 Atti di Governo del territorio e strumenti urbanistici generali",
+                  "documents": []
+                },
+                {
+                  "title": "Permesso di Costruire Convenzionato via Don Colli \u00B7 Piani attuativi",
+                  "published_on": "2025-06-30",
+                  "documents": []
+                },
+                {
+                  "title": "Approvazione controdeduzioni e approvazione definitiva del Piano attuativo - Piano di recupero Chiesuola Mulini \u00B7 Piano di recupero Chiesuola - Mulini in frazione Canonica (in variante al Pgt) \u00B7 Piani attuativi",
+                  "published_on": "2024-04-02",
+                  "documents": []
+                },
+                {
+                  "title": "Adozione del Piano Attuativo - Piano di recupero Chiesuola Mulini \u00B7 Piano di recupero Chiesuola - Mulini in frazione Canonica (in variante al Pgt) \u00B7 Piani attuativi",
+                  "published_on": "2024-02-15",
+                  "documents": []
+                },
+                {
+                  "title": "Verifica assoggettabilit\u00E0 alla Vas \u00B7 Piano di recupero Chiesuola - Mulini in frazione Canonica (in variante al Pgt) \u00B7 Piani attuativi",
+                  "published_on": "2024-02-15",
+                  "documents": []
+                },
+                {
+                  "title": "Avviso pubblico \u00B7 Piano di recupero Chiesuola - Mulini in frazione Canonica (in variante al Pgt) \u00B7 Piani attuativi",
+                  "published_on": "2024-02-15",
+                  "documents": []
+                },
+                {
+                  "title": "Piano attuativo ambito n. 2 via Vigan\u00F2 - Modifica Opere di urbanizzazione \u00B7 Piani attuativi",
+                  "published_on": "2025-07-01",
+                  "documents": []
+                },
+                {
+                  "title": "Piano attuativo ambito n.2 via Vigan\u00F2 \u00B7 Piani attuativi",
+                  "published_on": "2024-02-13",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=131",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=190"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 25,
+              "files_not_loaded": 18,
+              "items": [
+                {
+                  "title": "Consultazione servizi offerti da Gelsia Ambiente \u00B7 Informazioni ambientali",
+                  "documents": []
+                },
+                {
+                  "title": "Rapporto Arpa sullo stato dell\u0027ambiente in Lombardia",
+                  "documents": []
+                },
+                {
+                  "title": "Rapporto ISPRA sullo Stato dell\u0027Ambiente in Italia",
+                  "documents": []
+                },
+                {
+                  "title": "Relazioni Legambiente \u00B7 Stato dell\u0027ambiente",
+                  "documents": []
+                },
+                {
+                  "title": "Dati Istat - Ambiente ed Energia \u00B7 Stato dell\u0027ambiente",
+                  "documents": []
+                },
+                {
+                  "title": "Qualit\u00E0 dell\u0027acqua a Triuggio - Dati Brianzacque srl \u00B7 Stato dell\u0027ambiente",
+                  "documents": []
+                },
+                {
+                  "title": "Impianti di telefonia esistenti - Dati Arpa \u00B7 Stato dell\u0027ambiente",
+                  "documents": []
+                },
+                {
+                  "title": "Inquinanti nell\u0027aria - Dati Arpa Lombardia \u00B7 Emissioni nell\u0027aria \u00B7 Fattori inquinanti",
+                  "documents": []
+                },
+                {
+                  "title": "Analisi Arpa Lombardia \u00B7 Rumore \u00B7 Fattori inquinanti",
+                  "documents": []
+                },
+                {
+                  "title": "Analisi Arpa Lombardia \u00B7 Radiazioni \u00B7 Fattori inquinanti",
+                  "documents": []
+                },
+                {
+                  "title": "Relazioni Arpa Lombardia \u00B7 Rifiuti \u00B7 Fattori inquinanti",
+                  "documents": []
+                },
+                {
+                  "title": "Dati Arpa Lombardia \u00B7 Campi elettromagnetici \u00B7 Fattori inquinanti",
+                  "documents": []
+                },
+                {
+                  "title": "Piano Regionale degli interventi per la qualit\u00E0 dell\u0027aria \u00B7 Piano Regionale degli interventi per la qualit\u00E0 dell\u0027aria (PRIA) \u00B7 Misure incidenti sull\u0027ambiente e relative analisi di impatto",
+                  "documents": []
+                },
+                {
+                  "title": "PAES del Comune di Triuggio \u00B7 Misure incidenti sull\u0027ambiente e relative analisi di impatto",
+                  "documents": []
+                },
+                {
+                  "title": "Misure incidenti sull\u0027ambiente e relative analisi di impatto redatte da Regione Lombardia",
+                  "documents": []
+                },
+                {
+                  "title": "Misure a protezione dell\u0027ambiente e relative analisi di impatto \u00B7 Misure a protezione dell\u0027ambiente e relativa analisi di impatto",
+                  "documents": []
+                },
+                {
+                  "title": "Paes del Comune di Triuggio \u00B7 Misure a protezione dell\u0027ambiente e relative analisi di impatto \u00B7 Misure a protezione dell\u0027ambiente e relativa analisi di impatto",
+                  "documents": []
+                },
+                {
+                  "title": "Relazioni sull\u0027attuazione della legislazione ambientale",
+                  "documents": []
+                },
+                {
+                  "title": "REGIONE LOMBARDIA - Stato della salute e della sicurezza umana",
+                  "documents": []
+                },
+                {
+                  "title": "ATS BRIANZA - Dipartimento Igiene e prevenzione sanitaria \u00B7 Stato della salute e della sicurezza umana",
+                  "documents": []
+                },
+                {
+                  "title": "REGIONE LOMBARDIA - Guida al patrimonio culturale \u00B7 Stato della salute e della sicurezza umana",
+                  "documents": []
+                },
+                {
+                  "title": "REGIONE LOMBARDIA - Beni culturali \u00B7 Stato della salute e della sicurezza umana",
+                  "documents": []
+                },
+                {
+                  "title": "PORTALE OpenData DELLA PROVINCIA DI MONZA E DELLA BRIANZA \u00B7 Stato della salute e della sicurezza umana",
+                  "documents": []
+                },
+                {
+                  "title": "Relazione sullo stato dell\u0027Ambiente del Ministero dell\u0027Ambiente e della tutela del territorio",
+                  "documents": []
+                },
+                {
+                  "title": "Consultazione servizi offerti da Gelsia Ambiente \u00B7 Informazioni ambientali",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=135",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmstriuggio/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=55"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 1,
+              "items": [
+                {
+                  "title": "Piano Integrato di Attivit\u00E0 e Organizzazione (PIAO) 2026-2028",
+                  "published_on": "2026-02-20",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 2,
+              "items": [
+                {
+                  "title": "Piano Integrato di Attivit\u00E0 e Organizzazione (PIAO) 2025-2027",
+                  "published_on": "2025-02-15",
+                  "documents": []
+                },
+                {
+                  "title": "Piano Integrato di Attivit\u00E0 e Organizzazione (PIAO) 2025-2027",
+                  "published_on": "2025-02-15",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 3,
+              "items": [
+                {
+                  "title": "P iano Integrato di Attivit\u00E0 e Organizzazione (PIAO) 2024-2026 \u00B7 Piano Integrato di Attivit\u00E0 e Organizzazione (PIAO)",
+                  "published_on": "2024-02-05",
+                  "documents": []
+                },
+                {
+                  "title": "Piano Integrato di Attivit\u00E0 e Organizzazione (PIAO) 2024-2026",
+                  "published_on": "2024-02-05",
+                  "documents": []
+                },
+                {
+                  "title": "P iano Integrato di Attivit\u00E0 e Organizzazione (PIAO) 2024-2026 \u00B7 anno 2024",
+                  "published_on": "2024-02-05",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Piano Prevenzione della corruzione - Sez. 2.3 PIAO \u00B7 Piano Triennale"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
       "istat_code": "108047",
       "name": "Veduggio Con Colzano",
       "platform": "maggioli-jcitygov",
@@ -38633,10 +40923,10 @@
       "name": "Vimercate",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://vimercate.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T05:44:45+00:00",
+      "discovered_at": "2026-12-21T12:48:41+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "reader_version": 1,
       "datasets": [
         {
@@ -38754,10 +41044,10 @@
       "name": "Busnago",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://busnago.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T05:44:46+00:00",
+      "discovered_at": "2026-12-21T12:48:43+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "reader_version": 1,
       "datasets": [
         {

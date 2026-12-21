@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Balocco"
+landing_page: https://www.comune.balocco.vc.it/Menu?IDDettaglio=260236
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20B_Fondo%20Pluriennale%20Vincolato%202027.pdf
+        declared_format: PDF
+      - url: https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Allegato%20C_Fondo%20Crediti%20Dubbia%20Esigibilit%202027.pdf
+        declared_format: PDF
+      - url: https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/FONDO%20PLURIENNALE%20VINCOLATO%20DELLESERCIZIO%202027.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/CC-2025-00028%202.PDF
+        declared_format: PDF
+      - url: https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/nota%20integrativa%20al%20bilancio%20di%20previsione.PDF
+        declared_format: PDF
+      - url: https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Parere%20organo%20revisione%20sul%20bilancio%202026%202028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/Nota%20integrativa%20Bilancio%20di%20previsione%2020252027_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/BILANCIO%20DI%20PREVISIONE%20Anno%202025-2027%20Spese_001.PDF
+        declared_format: PDF
+      - url: https://www.comune.balocco.vc.it/portals/2027/SiscomArchivio/8/BILANCIO%20DI%20PREVISIONE%20Anno%202025-2027%20Entrate%20A2_001.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

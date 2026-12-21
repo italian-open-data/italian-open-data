@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-21 07:47 UTC · 7893 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-21 10:43 UTC · 7893 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,31 +10,31 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 3587 | 45 % |
-| Unknown platform: to study | 1516 | 19 % |
+| Known transparency platform | 3598 | 46 % |
+| Unknown platform: to study | 1515 | 19 % |
 | No 'Amministrazione trasparente' link found | 324 | 4 % |
-| robots.txt forbids automated access | 1364 | 17 % |
-| Website unreachable | 1102 | 14 % |
+| robots.txt forbids automated access | 1365 | 17 % |
+| Website unreachable | 1091 | 14 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 3115 | – |
-| Halley Informatica (`halley`) | 2102 | planned |
-| Maggioli JCityGov (`maggioli-jcitygov`) | 704 | available |
-| Siscom (`siscom`) | 672 | available |
+| *not recognised* | 3105 | – |
+| Halley Informatica (`halley`) | 2103 | planned |
+| Maggioli JCityGov (`maggioli-jcitygov`) | 707 | available |
+| Siscom (`siscom`) | 676 | available |
 | APKAPPA Hypersic (`apkappa-hypersic`) | 342 | available |
 | Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 209 | none |
 | ComuneWeb (comuneweb.it) (`comuneweb`) | 151 | none |
 | Asmenet (ASMEL consortium), AV2 Framework (`asmenet-av2`) | 100 | available |
 | DG eGov PA (`dg-egov`) | 68 | none |
-| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 65 | none |
+| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 66 | none |
 | WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 64 | available |
 | Tinn Vision TraspAmm (`tinnvision-traspamm`) | 59 | none |
 | eTrasparenza (`etrasparenza`) | 49 | none |
 | Parsec 3.26 (`parsec326`) | 42 | available |
-| Italsoft Nuvola PA (`italsoft-nuvolapa`) | 32 | none |
+| Italsoft Nuvola PA (`italsoft-nuvolapa`) | 33 | none |
 | ISWEB (PAT, Portale Amministrazione Trasparente) (`isweb`) | 25 | none |
 | OpenCity Italia (OpenContent) (`opencity`) | 17 | none |
 | PA33 / Enti33 (`pa33`) | 16 | none |
@@ -50,14 +50,14 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 4050 | – |
-| Halley Informatica (hosted website) (`halley`) | 1059 | planned |
+| *not recognised* | 4046 | – |
+| Halley Informatica (hosted website) (`halley`) | 1058 | planned |
 | Municipium (Maggioli) (`municipium`) | 1016 | planned |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 733 | planned |
-| WordPress (other theme) (`wordpress`) | 391 | none |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 734 | planned |
+| WordPress (other theme) (`wordpress`) | 396 | none |
 | OpenCity Italia (OpenContent) (`opencity`) | 360 | none |
 | Drupal (`drupal`) | 151 | none |
-| Siscom (`siscom`) | 83 | planned |
+| Siscom (`siscom`) | 82 | planned |
 | Joomla (`joomla`) | 47 | none |
 | Parsec 3.26 (WordPress, AGID theme) (`parsec326`) | 3 | planned |
 
@@ -269,7 +269,6 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 002003 | Albano Vercellese | unknown platform | [comune.albanovercellese.vc.it](https://comune.albanovercellese.vc.it/amministrazione-trasparente) | comune.albanovercellese.vc.it | – |
 | 002007 | Asigliano Vercellese | unknown platform | [www.comune.asiglianovercellese.vc.it](https://www.comune.asiglianovercellese.vc.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
 | 002008 | Balmuccia | unknown platform | [www.comune.balmuccia.vc.it](https://www.comune.balmuccia.vc.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
-| 002009 | Balocco | website unreachable | – | server: Microsoft-IIS/10.0 | website: HTTP 302 |
 | 002014 | Boccioleto | unknown platform | [www.comune.boccioleto.vc.it](https://www.comune.boccioleto.vc.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
 | 002025 | Campertogno | unknown platform | [www.comune.campertogno.vc.it](https://www.comune.campertogno.vc.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
 | 002029 | Carcoforo | unknown platform | [www.comune.carcoforo.vc.it](https://www.comune.carcoforo.vc.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
@@ -430,10 +429,8 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 004210 | San Michele Mondovi' | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
 | 004211 | Sant'Albano Stura | unknown platform | [comune.santalbanostura.cn.it](https://comune.santalbanostura.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
 | 004212 | Santa Vittoria d' Alba | unknown platform | [www.comune.santavittoriadalba.cn.it](https://www.comune.santavittoriadalba.cn.it/servizi/amministrazione-trasparente) | www.comune.santavittoriadalba.cn.it | – |
-| 004213 | Santo Stefano Belbo | website unreachable | – | server: Microsoft-IIS/10.0 | website: HTTP 302 |
 | 004215 | Savigliano | unknown platform | [comune.savigliano.cn.it](https://comune.savigliano.cn.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
 | 004217 | Scarnafigi | unknown platform | [www.comune.scarnafigi.cn.it](https://www.comune.scarnafigi.cn.it/servizi/amministrazione-trasparente) | www.comune.scarnafigi.cn.it | – |
-| 004219 | Serravalle Langhe | website unreachable | – | server: Microsoft-IIS/10.0 | website: HTTP 302 |
 | 004222 | Sommariva del Bosco | unknown platform | [www.comune.sommarivadelbosco.cn.it](https://www.comune.sommarivadelbosco.cn.it/servizi/amministrazione-trasparente) | www.comune.sommarivadelbosco.cn.it | – |
 | 004223 | Sommariva Perno | unknown platform | [www.comune.sommarivaperno.cn.it](https://www.comune.sommarivaperno.cn.it/servizi/amministrazione-trasparente) | www.comune.sommarivaperno.cn.it | – |
 | 004226 | Torre Bormida | unknown platform | [www.comune.torrebormida.cn.it](https://www.comune.torrebormida.cn.it/Home/Menu?IDVoceMenu=138717) | www.comune.torrebormida.cn.it | transparency page: HTTP 302 |
@@ -644,7 +641,6 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 008034 | Mendatica | unknown platform | [comune.mendatica.im.it](https://comune.mendatica.im.it/documenti/2688478/amministrazione-trasparente) | comune.mendatica.im.it | – |
 | 008039 | Ospedaletti | unknown platform | [www.comune.ospedaletti.im.it](https://www.comune.ospedaletti.im.it/amministrazione-trasparente-ospedaletti/) | WordPress 7.1.5 | – |
 | 008041 | Pietrabruna | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
-| 008042 | Pieve di Teco | website unreachable | – | server: aruba-proxy | website: HTTP 301 |
 | 008044 | Pompeiana | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
 | 008046 | Pornassio | unknown platform | [www.trasparenzaonline.info](http://www.trasparenzaonline.info/site/go907.asp?v=2684EC) | www.trasparenzaonline.info | – |
 | 008048 | Ranzo | unknown platform | [ranzo.diaphanum.it](https://ranzo.diaphanum.it/AmministrazioneTrasparente) | ranzo.diaphanum.it | transparency page: HTTP 403 |
@@ -654,13 +650,12 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 009001 | Alassio | unknown platform | [www.comune.alassio.sv.it](https://www.comune.alassio.sv.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
 | 009004 | Albisola Superiore | unknown platform | [comune.albisola-superiore.sv.it](https://comune.albisola-superiore.sv.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
 | 009006 | Andora | unknown platform | [www.comune.andora.sv.it](https://www.comune.andora.sv.it/it/page/amministrazione-trasparente-comune) | www.comune.andora.sv.it | – |
-| 009007 | Arnasco | website unreachable | – | server: BitNinja-WafPro | website: HTTP 301 |
 | 009009 | Bardineto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 009010 | Bergeggi | unknown platform | [comune.bergeggi.sv.it](https://comune.bergeggi.sv.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
 | 009011 | Boissano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 009012 | Borghetto Santo Spirito | unknown platform | [trasparenza.comune.borghettosantospirito.sv.it](https://trasparenza.comune.borghettosantospirito.sv.it/amministrazione-trasparente) | trasparenza.comune.borghettosantospirito.sv.it | – |
 | 009013 | Borgio Verezzi | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
-| 009017 | Calizzano | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
+| 009017 | Calizzano | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
 | 009018 | Carcare | robots blocked | [carcare.halleyegov.it](https://carcare.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
 | 009023 | Cengio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 009024 | Ceriale | unknown platform | [atceriale.diaphanum.it](https://atceriale.diaphanum.it/amministrazione-trasparente) | atceriale.diaphanum.it | – |
@@ -672,7 +667,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 009034 | Loano | unknown platform | [comune.loano.sv.it](https://comune.loano.sv.it/it/page/trasparenza-amministrativa) | comune.loano.sv.it | – |
 | 009038 | Millesimo | unknown platform | [at.hitekinformatica.it](https://at.hitekinformatica.it/?ente=KSIDS017) | at.hitekinformatica.it | – |
 | 009039 | Mioglia | robots blocked | [mioglia.halleyegov.it](https://mioglia.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
-| 009040 | Murialdo | website unreachable | – | server: aruba-proxy | website: HTTP 302 |
+| 009040 | Murialdo | website unreachable | – | – | website: no answer within 25 s |
 | 009044 | Orco Feglino | unknown platform | [comune.orcofeglino.sv.it](https://comune.orcofeglino.sv.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
 | 009045 | Ortovero | unknown platform | [amministrazionetrasparente.comune.ortovero.sv.it](https://amministrazionetrasparente.comune.ortovero.sv.it/) | amministrazionetrasparente.comune.ortovero.sv.it | transparency page: HTTP 302 |
 | 009047 | Pallare | website unreachable | – | – | website: no answer within 25 s |
@@ -681,7 +676,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 009053 | Rialto | unknown platform | [atrialto.diaphanum.it](https://atrialto.diaphanum.it/amministrazione-trasparente) | atrialto.diaphanum.it | – |
 | 009056 | Savona | unknown platform | [documentale.comune.savona.it](https://documentale.comune.savona.it/L190/) | documentale.comune.savona.it | – |
 | 009057 | Spotorno | unknown platform | [comune.spotorno.sv.it](https://comune.spotorno.sv.it/amm_trasp/) | All in One SEO (AIOSEO) 5.0.6.2 | – |
-| 009058 | Stella | website unreachable | – | server: LiteSpeed | website: HTTP 301 |
+| 009058 | Stella | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
 | 009059 | Stellanello | unknown platform | [stellanello.diaphanum.it](https://stellanello.diaphanum.it/AmministrazioneTrasparente) | stellanello.diaphanum.it | transparency page: HTTP 403 |
 | 009060 | Testico | robots blocked | [testico.halleyegov.it](https://testico.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
 | 009061 | Toirano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
@@ -693,7 +688,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 010003 | Bargagli | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010004 | Bogliasco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010005 | Borzonasca | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 010006 | Busalla | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
+| 010006 | Busalla | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
 | 010007 | Camogli | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010009 | Campomorone | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010010 | Carasco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
@@ -712,7 +707,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 010028 | Lavagna | unknown platform | [atlavagna.diaphanum.it](https://atlavagna.diaphanum.it/amministrazione-trasparente) | atlavagna.diaphanum.it | – |
 | 010030 | Lorsica | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010032 | Masone | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 010034 | Mezzanego | website unreachable | – | server: Apache | website: HTTP 301 |
+| 010034 | Mezzanego | website unreachable | – | – | website: no answer within 25 s |
 | 010035 | Mignanego | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010036 | Moconesi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010037 | Moneglia | robots blocked | – | – | website: robots.txt forbids automated access |
@@ -723,7 +718,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 010044 | Portofino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010047 | Recco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010048 | Rezzoaglio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 010050 | Rondanina | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
+| 010050 | Rondanina | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
 | 010051 | Rossiglione | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010056 | Santo Stefano D'Aveto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010059 | Sestri Levante | unknown platform | [atsestrilevante.diaphanum.it](https://atsestrilevante.diaphanum.it/amministrazione-trasparente) | atsestrilevante.diaphanum.it | – |
@@ -847,9 +842,9 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 013063 | Cerano D'Intelvi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 013065 | Cernobbio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 013068 | Cirimido | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 013077 | Corrido | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
+| 013077 | Corrido | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200424) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
 | 013083 | Cremia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 013085 | Cusino | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
+| 013085 | Cusino | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
 | 013089 | Domaso | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 013090 | Dongo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 013097 | Eupilio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
@@ -985,11 +980,9 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 015096 | Cuggiono | robots blocked | [dgegovpa.it](https://dgegovpa.it/Cuggiono/amministrazionetrasparente/amministrazionetrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
 | 015097 | Cusago | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 015098 | Cusano Milanino | unknown platform | [www.comune.cusano-milanino.mi.it](https://www.comune.cusano-milanino.mi.it/il-comune/amministrazione-trasparente-2/) | All in One SEO (AIOSEO) 5.0.6.1 | – |
-| 015105 | Garbagnate Milanese | website unreachable | – | – | website: no answer within 25 s |
 | 015112 | Gudo Visconti | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 015113 | Inveruno | robots blocked | [inveruno.halleyegov.it](https://inveruno.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
 | 015118 | Legnano | unknown platform | [comune.legnano.mi.it](https://comune.legnano.mi.it/amministrazione-trasparente) | comune.legnano.mi.it | – |
-| 015130 | Magenta | website unreachable | – | – | website: no answer within 25 s |
 | 015131 | Magnago | unknown platform | [comune.magnago.mi.it](https://comune.magnago.mi.it/amministrazione-trasparente/) | WordPress 7.1.5 | – |
 | 015146 | Milano | website unreachable | – | server: Microsoft-Azure-Application-Gateway/v2 | website: HTTP 403 |
 | 015150 | Morimondo | unknown platform | [www.comune.morimondo.mi.it](https://www.comune.morimondo.mi.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
@@ -1002,7 +995,6 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 015183 | Robecchetto con Induno | unknown platform | [comune.robecchetto-con-induno.mi.it](https://comune.robecchetto-con-induno.mi.it/documenti/2976155/pagina-reindirizzamento) | comune.robecchetto-con-induno.mi.it | – |
 | 015185 | Rodano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 015192 | San Donato Milanese | unknown platform | [www.comune.sandonatomilanese.mi.it](https://www.comune.sandonatomilanese.mi.it/amministrazione-trasparente) | www.comune.sandonatomilanese.mi.it | – |
-| 015206 | Senago | website unreachable | – | – | website: no answer within 25 s |
 | 015209 | Sesto San Giovanni | unknown platform | [servizi-sestosangiovanni.e-pal.it](https://servizi-sestosangiovanni.e-pal.it/L190/) | servizi-sestosangiovanni.e-pal.it | – |
 | 015211 | Settimo Milanese | robots blocked | [cloud.urbi.it](http://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n201744) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
 | 015213 | Solaro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
@@ -1011,7 +1003,6 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 015224 | Truccazzano | unknown platform | [www.comune.truccazzano.mi.it](https://www.comune.truccazzano.mi.it/amministrazione-trasparente/) | www.comune.truccazzano.mi.it | – |
 | 015230 | Vaprio d'Adda | robots blocked | [vapriodadda.halleyegov.it](https://vapriodadda.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
 | 015237 | Vignate | website unreachable | – | – | website: no answer within 25 s |
-| 015242 | Vimodrone | website unreachable | – | – | website: no answer within 25 s |
 | 015243 | Vittuone | unknown platform | [comune.vittuone.mi.it](https://comune.vittuone.mi.it/amministrazione-trasparente) | comune.vittuone.mi.it | – |
 | 015251 | Vermezzo Con Zelo | unknown platform | [www.comune.vermezzoconzelo.mi.it](https://www.comune.vermezzoconzelo.mi.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
 | 016003 | Albano Sant'Alessandro | unknown platform | [albano.e-pal.it](https://albano.e-pal.it/L190/) | albano.e-pal.it | – |
@@ -1030,7 +1021,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 016032 | Borgo di Terzo | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200399) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
 | 016035 | Bracca | unknown platform | [www.comune.bracca.bg.it](https://www.comune.bracca.bg.it/amministrazione-trasparente/) | www.comune.bracca.bg.it | – |
 | 016036 | Branzi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 016041 | Brumano | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
+| 016041 | Brumano | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
 | 016042 | Brusaporto | unknown platform | [www.comune.brusaporto.bg.it](https://www.comune.brusaporto.bg.it/amministrazione-trasparente/) | www.comune.brusaporto.bg.it | – |
 | 016043 | Calcinate | unknown platform | [www.comune.calcinate.bg.it](https://www.comune.calcinate.bg.it/amministrazione-trasparente/) | www.comune.calcinate.bg.it | – |
 | 016046 | Calusco D'Adda | unknown platform | [www.comune.caluscodadda.bg.it](https://www.comune.caluscodadda.bg.it/amministrazione/amministrazione-trasparente) | Drupal 9 (https://www.drupal.org) | – |
@@ -1047,7 +1038,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 016065 | Castro (BG) | unknown platform | [www.comune.castro.bg.it](https://www.comune.castro.bg.it/amministrazione/amministrazione-trasparente) | Drupal 9 (https://www.drupal.org) | – |
 | 016066 | Cavernago | unknown platform | [www.comune.cavernago.bg.it](https://www.comune.cavernago.bg.it/amministrazione-trasparente/) | www.comune.cavernago.bg.it | – |
 | 016067 | Cazzano Sant'Andrea | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 016068 | Cenate Sopra | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
+| 016068 | Cenate Sopra | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
 | 016069 | Cenate Sotto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 016073 | Chiuduno | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 016078 | Colere | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
@@ -1073,7 +1064,6 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 016129 | Lurano | unknown platform | [www.comune.lurano.bg.it](https://www.comune.lurano.bg.it/amministrazione-trasparente/) | www.comune.lurano.bg.it | – |
 | 016130 | Luzzana | robots blocked | [cloud.urbi.it](http://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200511) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
 | 016131 | Madone | unknown platform | [www.comune.madone.bg.it](https://www.comune.madone.bg.it/amministrazione-trasparente-esterna) | Drupal 9 (https://www.drupal.org) | – |
-| 016132 | Mapello | unknown platform | [www.comune.mapello.bg.it](https://www.comune.mapello.bg.it/amministrazione-trasparente/) | www.comune.mapello.bg.it | transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) |
 | 016134 | Mezzoldo | unknown platform | [www.comune.mezzoldo.bg.it](https://www.comune.mezzoldo.bg.it/amministrazione-trasparente/) | www.comune.mezzoldo.bg.it | – |
 | 016136 | Moio De' Calvi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 016137 | Monasterolo del Castello | unknown platform | [www.comune.monasterolo-del-castello.bg.it](https://www.comune.monasterolo-del-castello.bg.it/amministrazione-trasparente/) | www.comune.monasterolo-del-castello.bg.it | – |
@@ -1098,7 +1088,6 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 016183 | Romano di Lombardia | unknown platform | [www.comune.romano.bg.it](https://www.comune.romano.bg.it/amministrazione-trasparente/) | www.comune.romano.bg.it | – |
 | 016186 | Rota d'Imagna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 016188 | San Giovanni Bianco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 016189 | San Paolo D'Argon | unknown platform | [www.comune.sanpaolodargon.bg.it](https://www.comune.sanpaolodargon.bg.it/amministrazione-trasparente/) | www.comune.sanpaolodargon.bg.it | transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) |
 | 016195 | Schilpario | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 016197 | Selvino | unknown platform | [www.comune.selvino.bg.it](https://www.comune.selvino.bg.it/amministrazione/amministrazione-trasparente) | Drupal 9 (https://www.drupal.org) | – |
 | 016198 | Seriate | unknown platform | [comune.seriate.bg.it](https://comune.seriate.bg.it/amministrazione/amministrazione-trasparente/) | All in One SEO (AIOSEO) 5.0.7 | – |
@@ -1125,7 +1114,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 016248 | Algua | unknown platform | [www.comune.algua.bg.it](https://www.comune.algua.bg.it/amministrazione-trasparente/) | www.comune.algua.bg.it | – |
 | 016249 | Cornalba | unknown platform | [www.comune.cornalba.bg.it](https://www.comune.cornalba.bg.it/amministrazione-trasparente-old/) | www.comune.cornalba.bg.it | – |
 | 016250 | Medolago | unknown platform | [www.comune.medolago.bg.it](https://www.comune.medolago.bg.it/amministrazione-trasparente/) | www.comune.medolago.bg.it | transparency page: HTTP 404 |
-| 016252 | Sant'Omobono Terme | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
+| 016252 | Sant'Omobono Terme | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
 | 017006 | Angolo Terme | unknown platform | [www.comune.angolo-terme.bs.it](https://www.comune.angolo-terme.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.angolo-terme.bs.it | – |
 | 017008 | Azzano Mella | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 017009 | Bagnolo Mella | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
@@ -1204,7 +1193,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 017195 | Verolanuova | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 017198 | Vezza d'Oglio | unknown platform | [www.comune.vezza-d-oglio.bs.it](https://www.comune.vezza-d-oglio.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.vezza-d-oglio.bs.it | – |
 | 017202 | Vione | unknown platform | [www.comune.vione.bs.it](https://www.comune.vione.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.vione.bs.it | – |
-| 017203 | Visano | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
+| 017203 | Visano | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
 | 017205 | Zone | unknown platform | [www.comune.zone.bs.it](https://www.comune.zone.bs.it/Pages/amministrazione_trasparente_v3_0/) | www.comune.zone.bs.it | – |
 | 018001 | Alagna | unknown platform | [www.comune.alagna.pv.it](https://www.comune.alagna.pv.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
 | 018005 | Arena Po | unknown platform | [www.comune.arenapo.pv.it](https://www.comune.arenapo.pv.it/it-it/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
@@ -1757,7 +1746,6 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 024032 | Cogollo del Cengio | website unreachable | – | – | website: no answer within 25 s |
 | 024034 | Cornedo Vicentino | website unreachable | – | – | website: no answer within 25 s |
 | 024035 | Costabissara | no transparency link | – | – | the home page is built by JavaScript: it has no link a program can follow |
-| 024036 | Creazzo | website unreachable | – | – | website: no answer within 25 s |
 | 024037 | Crespadoro | website unreachable | – | – | website: no answer within 25 s |
 | 024038 | Dueville | website unreachable | – | – | website: no answer within 25 s |
 | 024040 | Fara Vicentino | website unreachable | – | – | website: no answer within 25 s |
@@ -4316,6 +4304,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 117024 | Ussaramanna | unknown platform | [comune.ussaramanna.su.it](https://comune.ussaramanna.su.it/it/amministrazione-trasparente/adempimenti) | comune.ussaramanna.su.it | – |
 | 117026 | Villamar | unknown platform | [www.comunevillamar.it](https://www.comunevillamar.it/ente/trasparenza) | www.comunevillamar.it | – |
 | 117027 | Villanovaforru | website unreachable | – | – | website: no answer within 25 s |
+| 117028 | Villanovafranca | website unreachable | – | server: Microsoft-IIS/8.5 | website: HTTP 401 |
 | 118001 | Armungia | website unreachable | – | – | website: no answer within 25 s |
 | 118003 | Ballao | robots blocked | [albo.comune.it](https://albo.comune.it/Ballao/AmministrazioneTrasparente/AmministrazioneTrasparente) | albo.comune.it | transparency page: robots.txt forbids automated access |
 | 118004 | Barrali | website unreachable | – | – | website: no answer within 25 s |
@@ -4361,7 +4350,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 119006 | Fluminimaggiore | robots blocked | [albo.comune.it](https://albo.comune.it/fluminimaggiore/AmministrazioneTrasparente/AmministrazioneTrasparente) | albo.comune.it | transparency page: robots.txt forbids automated access |
 | 119008 | Gonnesa | unknown platform | [www.comune.gonnesa.ca.it](https://www.comune.gonnesa.ca.it/it/89/amministrazione-trasparente/) | www.comune.gonnesa.ca.it | – |
 | 119009 | Iglesias | unknown platform | [www.comune.iglesias.ca.it](https://www.comune.iglesias.ca.it/it/amministrazione/voci-correlate/amministrazione-trasparente-00001/) | www.comune.iglesias.ca.it | – |
-| 119010 | Masainas | website unreachable | – | server: aruba-proxy | website: HTTP 301 |
+| 119010 | Masainas | unknown platform | [comune.masainas.su.it](https://comune.masainas.su.it/amministrazione-trasparente) | comune.masainas.su.it | – |
 | 119011 | Musei | website unreachable | – | – | website: no answer within 25 s |
 | 119012 | Narcao | robots blocked | [albo.comune.it](https://albo.comune.it/Narcao/AmministrazioneTrasparente/AmministrazioneTrasparente) | albo.comune.it | transparency page: robots.txt forbids automated access |
 | 119013 | Nuxis | website unreachable | – | – | website: no answer within 25 s |
@@ -4694,7 +4683,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 002006 | Arborio | [www.comune.arborio.vc.it](https://www.comune.arborio.vc.it/) | – | siscom | available |
 | 002007 | Asigliano Vercellese | [www.comune.asiglianovercellese.vc.it](https://www.comune.asiglianovercellese.vc.it/it-it/home) | – | – | – |
 | 002008 | Balmuccia | [www.comune.balmuccia.vc.it](https://www.comune.balmuccia.vc.it/it-it/home) | – | – | – |
-| 002009 | Balocco | [www.comunedibalocco.it](https://www.comunedibalocco.it/) | – | – | – |
+| 002009 | Balocco | [www.comune.balocco.vc.it](https://www.comune.balocco.vc.it/) | – | siscom | available |
 | 002011 | Bianze' | [www.comune.bianze.vc.it](https://www.comune.bianze.vc.it/) | – | siscom | available |
 | 002014 | Boccioleto | [www.comune.boccioleto.vc.it](https://www.comune.boccioleto.vc.it/it-it/home) | – | – | – |
 | 002015 | Borgo D'Ale | [comune.borgodale.vc.it](https://comune.borgodale.vc.it/) | – | siscom | available |
@@ -5067,13 +5056,13 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 004210 | San Michele Mondovi' | [www.comunesanmichelemondovi.it](https://www.comunesanmichelemondovi.it/) | – | – | – |
 | 004211 | Sant'Albano Stura | [comune.santalbanostura.cn.it](https://comune.santalbanostura.cn.it/) | wordpress-agid | – | – |
 | 004212 | Santa Vittoria d' Alba | [www.comune.santavittoriadalba.cn.it](https://www.comune.santavittoriadalba.cn.it/) | – | – | – |
-| 004213 | Santo Stefano Belbo | [www.santostefanobelbo.it](https://www.santostefanobelbo.it/) | – | – | – |
+| 004213 | Santo Stefano Belbo | [www.comune.santostefanobelbo.cn.it](https://www.comune.santostefanobelbo.cn.it/) | – | siscom | available |
 | 004214 | Santo Stefano Roero | [www.comune.santo-stefano-roero.cn.it](https://www.comune.santo-stefano-roero.cn.it/it-it/home) | – | soluzionipa-openweb | none |
 | 004215 | Savigliano | [comune.savigliano.cn.it](https://comune.savigliano.cn.it/) | wordpress-agid | – | – |
 | 004216 | Scagnello | [www.comune.scagnello.cn.it](https://www.comune.scagnello.cn.it/) | – | siscom | available |
 | 004217 | Scarnafigi | [www.comune.scarnafigi.cn.it](https://www.comune.scarnafigi.cn.it/) | – | – | – |
 | 004218 | Serralunga D'Alba | [www.comune.serralungadalba.cn.it](https://www.comune.serralungadalba.cn.it/) | – | siscom | available |
-| 004219 | Serravalle Langhe | [www.serravalle-langhe.com](https://www.serravalle-langhe.com/) | – | – | – |
+| 004219 | Serravalle Langhe | [www.comune.serravallelanghe.cn.it](https://www.comune.serravallelanghe.cn.it/) | – | siscom | available |
 | 004220 | Sinio | [www.comune.sinio.cn.it](https://www.comune.sinio.cn.it/) | siscom | siscom | available |
 | 004221 | Somano | [www.comune.somano.cn.it](https://www.comune.somano.cn.it/) | siscom | siscom | available |
 | 004222 | Sommariva del Bosco | [www.comune.sommarivadelbosco.cn.it](https://www.comune.sommarivadelbosco.cn.it/) | – | – | – |
@@ -5521,7 +5510,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 008039 | Ospedaletti | [www.comune.ospedaletti.im.it](https://www.comune.ospedaletti.im.it/) | wordpress | – | – |
 | 008040 | Perinaldo | [www.comune.perinaldo.im.it](https://www.comune.perinaldo.im.it/) | – | siscom | available |
 | 008041 | Pietrabruna | [www.comunepietrabruna.it](https://www.comunepietrabruna.it/) | – | – | – |
-| 008042 | Pieve di Teco | [www.comune.pievediteco.im.it](https://www.comune.pievediteco.im.it/) | – | – | – |
+| 008042 | Pieve di Teco | [www.comune.pievediteco.im.it](https://www.comune.pievediteco.im.it/wp/) | wordpress | gazzetta-amministrativa | none |
 | 008043 | Pigna | [www.comune.pigna.im.it](https://www.comune.pigna.im.it/) | – | siscom | available |
 | 008044 | Pompeiana | [www.comunedipompeiana.net](https://www.comunedipompeiana.net/) | – | – | – |
 | 008045 | Pontedassio | [www.comune.pontedassio.im.it](https://www.comune.pontedassio.im.it/it) | municipium | maggioli-jcitygov | available |
@@ -5554,7 +5543,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 009004 | Albisola Superiore | [comune.albisola-superiore.sv.it](https://comune.albisola-superiore.sv.it/) | wordpress-agid | – | – |
 | 009005 | Altare | [www.comune.altare.sv.it](https://www.comune.altare.sv.it/) | siscom | siscom | available |
 | 009006 | Andora | [www.comune.andora.sv.it](https://www.comune.andora.sv.it/it) | municipium | – | – |
-| 009007 | Arnasco | [www.comunearnasco.it](https://www.comunearnasco.it/) | – | – | – |
+| 009007 | Arnasco | [comune.arnasco.sv.it](https://comune.arnasco.sv.it/) | wordpress-agid | siscom | available |
 | 009008 | Balestrino | [www.comune.balestrino.sv.it](https://www.comune.balestrino.sv.it/) | – | siscom | available |
 | 009009 | Bardineto | [www.comune.bardineto.sv.it](https://www.comune.bardineto.sv.it/) | halley | halley | planned |
 | 009010 | Bergeggi | [comune.bergeggi.sv.it](https://comune.bergeggi.sv.it/) | wordpress-agid | – | – |
@@ -5587,7 +5576,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 009037 | Massimino | [www.comune.massimino.sv.it](https://www.comune.massimino.sv.it/) | – | siscom | available |
 | 009038 | Millesimo | [comune.millesimo.sv.it](https://comune.millesimo.sv.it/) | wordpress-agid | – | – |
 | 009039 | Mioglia | [www.comune.mioglia.sv.it](https://www.comune.mioglia.sv.it/) | – | halley | planned |
-| 009040 | Murialdo | [www.comunemurialdo.it](https://www.comunemurialdo.it/) | – | – | – |
+| 009040 | Murialdo | [www.comune.murialdo.sv.it](http://www.comune.murialdo.sv.it/) | – | – | – |
 | 009041 | Nasino | [comune.nasino.sv.it](https://comune.nasino.sv.it/) | wordpress-agid | gazzetta-amministrativa | none |
 | 009042 | Noli | [www.comune.noli.sv.it](https://www.comune.noli.sv.it/it) | – | gazzetta-amministrativa | none |
 | 009043 | Onzo | [www.comune.onzo.sv.it](https://www.comune.onzo.sv.it/) | – | siscom | available |
@@ -5605,7 +5594,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 009055 | Sassello | [www.comune.sassello.sv.it](https://www.comune.sassello.sv.it/hh/index.php) | – | halley | planned |
 | 009056 | Savona | [www.comune.savona.it](https://www.comune.savona.it/it) | municipium | – | – |
 | 009057 | Spotorno | [comune.spotorno.sv.it](https://comune.spotorno.sv.it/) | wordpress-agid | – | – |
-| 009058 | Stella | [www.comune.stella.sv.it](https://www.comune.stella.sv.it/) | – | – | – |
+| 009058 | Stella | [www.comunestella.it](http://www.comunestella.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
 | 009059 | Stellanello | [comune.stellanello.sv.it](https://comune.stellanello.sv.it/) | wordpress-agid | – | – |
 | 009060 | Testico | [www.comune.testico.sv.it](https://www.comune.testico.sv.it/) | wordpress-agid | halley | planned |
 | 009061 | Toirano | [www.comune.toirano.sv.it](https://www.comune.toirano.sv.it/) | halley | halley | planned |
@@ -5650,7 +5639,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 010031 | Lumarzo | [comune.lumarzo.genova.it](https://comune.lumarzo.genova.it/) | wordpress-agid | halley | planned |
 | 010032 | Masone | [www.comune.masone.ge.it](https://www.comune.masone.ge.it/) | halley | halley | planned |
 | 010033 | Mele | [comune.mele.ge.it](https://comune.mele.ge.it/) | wordpress-agid | halley | planned |
-| 010034 | Mezzanego | [comunemezzanego.it](https://comunemezzanego.it/) | – | – | – |
+| 010034 | Mezzanego | [www.comune.mezzanego.ge.it](http://www.comune.mezzanego.ge.it/) | – | – | – |
 | 010035 | Mignanego | [www.comune.mignanego.ge.it](https://www.comune.mignanego.ge.it/) | halley | halley | planned |
 | 010036 | Moconesi | [www.comune.moconesi.ge.it](https://www.comune.moconesi.ge.it/) | halley | halley | planned |
 | 010037 | Moneglia | [www.comune.moneglia.ge.it](https://www.comune.moneglia.ge.it/) | – | – | – |
@@ -5899,7 +5888,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 013071 | Claino con Osteno | [comune.clainoconosteno.co.it](https://comune.clainoconosteno.co.it/) | wordpress-agid | gazzetta-amministrativa | none |
 | 013074 | Colonno | [www.comune.colonno.co.it](https://www.comune.colonno.co.it/it) | municipium | apkappa-hypersic | available |
 | 013075 | Como | [www.comune.como.it](https://www.comune.como.it/) | – | halley | planned |
-| 013077 | Corrido | [www.comune.corrido.co.it](https://www.comune.corrido.co.it/) | halley | halley | planned |
+| 013077 | Corrido | [www.comune.corrido.co.it](https://www.comune.corrido.co.it/hh/index.php) | – | – | – |
 | 013083 | Cremia | [www.comune.cremia.co.it](https://www.comune.cremia.co.it/) | halley | halley | planned |
 | 013084 | Cucciago | [comune.cucciago.co.it](https://comune.cucciago.co.it/) | – | halley | planned |
 | 013085 | Cusino | [www.comune.cusino.co.it](https://www.comune.cusino.co.it/) | halley | halley | planned |
@@ -6127,7 +6116,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 015099 | Dairago | [comune.dairago.mi.it](https://comune.dairago.mi.it/) | wordpress | comuneweb | none |
 | 015101 | Dresano | [www.comune.dresano.mi.it](https://www.comune.dresano.mi.it/it) | municipium | maggioli-jcitygov | available |
 | 015103 | Gaggiano | [www.comune.gaggiano.mi.it](https://www.comune.gaggiano.mi.it/it) | municipium | maggioli-jcitygov | available |
-| 015105 | Garbagnate Milanese | [www.comune.garbagnate-milanese.mi.it](https://www.comune.garbagnate-milanese.mi.it/) | – | – | – |
+| 015105 | Garbagnate Milanese | [comune.garbagnate-milanese.mi.it](https://comune.garbagnate-milanese.mi.it/) | wordpress | maggioli-jcitygov | available |
 | 015106 | Gessate | [www.comune.gessate.mi.it](https://www.comune.gessate.mi.it/it) | municipium | halley | planned |
 | 015108 | Gorgonzola | [comune.gorgonzola.mi.it](https://comune.gorgonzola.mi.it/) | wordpress | maggioli-jcitygov | available |
 | 015110 | Grezzago | [www.comune.grezzago.mi.it](https://www.comune.grezzago.mi.it/hh/index.php) | – | halley | planned |
@@ -6139,7 +6128,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 015118 | Legnano | [comune.legnano.mi.it](https://comune.legnano.mi.it/) | – | – | – |
 | 015122 | Liscate | [www.comune.liscate.mi.it](https://www.comune.liscate.mi.it/) | wordpress | halley | planned |
 | 015125 | Locate di Triulzi | [www.comune.locateditriulzi.mi.it](https://www.comune.locateditriulzi.mi.it/) | – | soluzionipa-openweb | none |
-| 015130 | Magenta | [www.comune.magenta.mi.it](https://www.comune.magenta.mi.it/) | – | – | – |
+| 015130 | Magenta | [comune.magenta.mi.it](https://comune.magenta.mi.it/) | wordpress | maggioli-jcitygov | available |
 | 015131 | Magnago | [comune.magnago.mi.it](https://comune.magnago.mi.it/) | wordpress | – | – |
 | 015134 | Marcallo con Casone | [comune.marcalloconcasone.mi.it](https://comune.marcalloconcasone.mi.it/) | wordpress-agid | halley | planned |
 | 015136 | Masate | [www.unione.basianomasate.mi.it](https://www.unione.basianomasate.mi.it/site/home.xsp) | – | halley | planned |
@@ -6186,7 +6175,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 015202 | San Zenone al Lambro | [www.comune.sanzenoneallambro.mi.it](https://www.comune.sanzenoneallambro.mi.it/it) | municipium | maggioli-jcitygov | available |
 | 015204 | Sedriano | [comune.sedriano.mi.it](https://comune.sedriano.mi.it/) | wordpress | dg-egov | none |
 | 015205 | Segrate | [www.comune.segrate.mi.it](https://www.comune.segrate.mi.it/) | – | comuneweb | none |
-| 015206 | Senago | [www.comune.senago.mi.it](https://www.comune.senago.mi.it/) | – | – | – |
+| 015206 | Senago | [comune.senago.mi.it](https://comune.senago.mi.it/) | wordpress | maggioli-jcitygov | available |
 | 015209 | Sesto San Giovanni | [www.comune.sestosangiovanni.mi.it](https://www.comune.sestosangiovanni.mi.it/) | – | – | – |
 | 015210 | Settala | [www.comune.settala.mi.it](https://www.comune.settala.mi.it/) | wordpress | halley | planned |
 | 015211 | Settimo Milanese | [comune.settimomilanese.mi.it](https://comune.settimomilanese.mi.it/) | wordpress | – | – |
@@ -6201,7 +6190,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 015230 | Vaprio d'Adda | [www.comune.vapriodadda.mi.it](https://www.comune.vapriodadda.mi.it/it) | municipium | halley | planned |
 | 015236 | Vernate | [www.comune.vernate.mi.it](https://www.comune.vernate.mi.it/it) | municipium | maggioli-jcitygov | available |
 | 015237 | Vignate | [www.comune.vignate.mi.it](https://www.comune.vignate.mi.it/) | – | – | – |
-| 015242 | Vimodrone | [www.comune.vimodrone.mi.it](https://www.comune.vimodrone.mi.it/) | – | – | – |
+| 015242 | Vimodrone | [comune.vimodrone.mi.it](https://comune.vimodrone.mi.it/) | wordpress | italsoft-nuvolapa | none |
 | 015243 | Vittuone | [comune.vittuone.mi.it](https://comune.vittuone.mi.it/) | – | – | – |
 | 015244 | Vizzolo Predabissi | [comune.vizzolopredabissi.mi.it](https://comune.vizzolopredabissi.mi.it/) | wordpress | maggioli-jcitygov | available |
 | 015247 | Zibido San Giacomo | [www.comune.zibidosangiacomo.mi.it](https://www.comune.zibidosangiacomo.mi.it/it) | municipium | halley | planned |
@@ -6335,7 +6324,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 016129 | Lurano | [www.comune.lurano.bg.it](https://www.comune.lurano.bg.it/home/index.html) | – | – | – |
 | 016130 | Luzzana | [comune.luzzana.bg.it](https://comune.luzzana.bg.it/) | – | – | – |
 | 016131 | Madone | [www.comune.madone.bg.it](https://www.comune.madone.bg.it/) | drupal | – | – |
-| 016132 | Mapello | [www.comune.mapello.bg.it](https://www.comune.mapello.bg.it/home/index.html) | – | – | – |
+| 016132 | Mapello | [www.comune.mapello.bg.it](https://www.comune.mapello.bg.it/home/index.html) | – | halley | planned |
 | 016133 | Martinengo | [www.comune.martinengo.bg.it](https://www.comune.martinengo.bg.it/it) | municipium | halley | planned |
 | 016134 | Mezzoldo | [www.comune.mezzoldo.bg.it](https://www.comune.mezzoldo.bg.it/home/index.html) | – | – | – |
 | 016135 | Misano di Gera D'Adda | [www.comune.misano.bg.it](https://www.comune.misano.bg.it/hh/index.php) | – | halley | planned |
@@ -6390,7 +6379,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 016186 | Rota d'Imagna | [www.comune.rotadimagna.bg.it](https://www.comune.rotadimagna.bg.it/) | halley | halley | planned |
 | 016187 | Rovetta | [www.comune.rovetta.bg.it](https://www.comune.rovetta.bg.it/) | – | halley | planned |
 | 016188 | San Giovanni Bianco | [www.comune.sangiovannibianco.bg.it](https://www.comune.sangiovannibianco.bg.it/) | halley | halley | planned |
-| 016189 | San Paolo D'Argon | [www.comune.sanpaolodargon.bg.it](https://www.comune.sanpaolodargon.bg.it/home/index.html) | – | – | – |
+| 016189 | San Paolo D'Argon | [www.comune.sanpaolodargon.bg.it](https://www.comune.sanpaolodargon.bg.it/home/index.html) | – | halley | planned |
 | 016190 | San Pellegrino Terme | [www.comune.sanpellegrinoterme.bg.it](https://www.comune.sanpellegrinoterme.bg.it/it) | municipium | halley | planned |
 | 016191 | Santa Brigida | [comune.santabrigida.bg.it](https://comune.santabrigida.bg.it/) | – | halley | planned |
 | 016193 | Sarnico | [www.comune.sarnico.bg.it](https://www.comune.sarnico.bg.it/it) | municipium | apkappa-hypersic | available |
@@ -7427,7 +7416,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 024032 | Cogollo del Cengio | [www.comune.cogollodelcengio.vi.it](https://www.comune.cogollodelcengio.vi.it/) | – | – | – |
 | 024034 | Cornedo Vicentino | [www.comune.cornedo-vicentino.vi.it](https://www.comune.cornedo-vicentino.vi.it/) | – | – | – |
 | 024035 | Costabissara | [www.comune.costabissara.vi.it](https://www.comune.costabissara.vi.it/home) | – | – | – |
-| 024036 | Creazzo | [www.comune.creazzo.vi.it](https://www.comune.creazzo.vi.it/) | – | – | – |
+| 024036 | Creazzo | [www.comune.creazzo.vi.it](https://www.comune.creazzo.vi.it/) | – | halley | planned |
 | 024037 | Crespadoro | [www.comune.crespadoro.vi.it](https://www.comune.crespadoro.vi.it/) | – | – | – |
 | 024038 | Dueville | [www.comune.dueville.vi.it](https://www.comune.dueville.vi.it/) | – | – | – |
 | 024039 | Enego | [www.comune.enego.vi.it](https://www.comune.enego.vi.it/) | wordpress-agid | halley | planned |
@@ -12174,7 +12163,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 117025 | Villacidro | [comune.villacidro.su.it](https://comune.villacidro.su.it/) | – | halley | planned |
 | 117026 | Villamar | [www.comunevillamar.it](https://www.comunevillamar.it/) | – | – | – |
 | 117027 | Villanovaforru | [www.comune.villanovaforru.su.it](https://www.comune.villanovaforru.su.it/) | – | – | – |
-| 117028 | Villanovafranca | [www.comune.villanovafranca.ca.it](https://www.comune.villanovafranca.ca.it/) | siscom | halley | planned |
+| 117028 | Villanovafranca | [www.comune.villanovafranca.ca.it](https://www.comune.villanovafranca.ca.it/Login.aspx?ReturnUrl=%2f) | – | – | – |
 | 118001 | Armungia | [www.comune.armungia.ca.it](https://www.comune.armungia.ca.it/) | – | – | – |
 | 118002 | Assemini | [www.comune.assemini.ca.it](https://www.comune.assemini.ca.it/) | – | apkappa-hypersic | available |
 | 118003 | Ballao | [www.comune.ballao.su.it](https://www.comune.ballao.su.it/) | wordpress-agid | – | – |
@@ -12254,7 +12243,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 119007 | Giba | [www.comune.giba.su.it](https://www.comune.giba.su.it/it) | municipium | maggioli-jcitygov | available |
 | 119008 | Gonnesa | [www.comune.gonnesa.ca.it](https://www.comune.gonnesa.ca.it/it/) | – | – | – |
 | 119009 | Iglesias | [www.comune.iglesias.ca.it](https://www.comune.iglesias.ca.it/it/index.html) | – | – | – |
-| 119010 | Masainas | [www.comune.masainas.ci.it](https://www.comune.masainas.ci.it/) | – | – | – |
+| 119010 | Masainas | [comune.masainas.su.it](https://comune.masainas.su.it/) | – | – | – |
 | 119011 | Musei | [comune.musei.ci.it](https://comune.musei.ci.it/) | – | – | – |
 | 119012 | Narcao | [www.comune.narcao.su.it](https://www.comune.narcao.su.it/it) | municipium | – | – |
 | 119013 | Nuxis | [www.comune.nuxis.su.it](https://www.comune.nuxis.su.it/) | – | – | – |

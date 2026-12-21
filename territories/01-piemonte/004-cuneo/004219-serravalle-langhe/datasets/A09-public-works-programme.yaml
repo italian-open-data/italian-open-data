@@ -3,14 +3,24 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Serravalle Langhe"
+landing_page: https://www.comune.serravallelanghe.cn.it/Menu?IDDettaglio=133262
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/SerravalleLDGC31del09_09_2022EffIlluminazionePubbliConcentricoProgFattTec.PDF
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/SerravalleLDGC26del04_12_2021ManutRiproperedrenaggio.PDF
+        declared_format: PDF
+      - url: https://www.comune.serravallelanghe.cn.it/portals/1444/SiscomArchivio/8/SerravalleL-DGC4del10_02_2021SalonepolifunzionalProgFattTecnica.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. 9 more publications whose title gives no period, e.g. 'Lavori realizzazione nuova area sosta attrezzata per il turismo itinerante Prog Fatt Tecn/Econ'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."
