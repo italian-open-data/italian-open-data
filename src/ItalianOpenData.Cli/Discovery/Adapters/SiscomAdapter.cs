@@ -24,8 +24,8 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
 {
     public string PlatformId => "siscom";
 
-    /// <summary>2: the portal Siscom hosts on servizipubblicaamministrazione.it.</summary>
-    public int ReaderVersion => 2;
+    /// <summary>2: the portal Siscom hosts on servizipubblicaamministrazione.it. 3: SaturnWeb, for grants (A05).</summary>
+    public int ReaderVersion => 3;
 
     /// <summary>Subsections read at most per section.</summary>
     public const int MaxSubsections = 12;
@@ -34,6 +34,12 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
 
     public async Task<SectionListing> ReadSectionAsync(PoliteFetcher web, Uri sectionUrl, string html, CancellationToken cancellationToken)
     {
+        // "Atti di concessione" often leads to SaturnWeb, a separate application.
+        if (SaturnWeb.Is(sectionUrl))
+        {
+            return await SaturnWeb.ReadAsync(web, sectionUrl, html, cancellationToken);
+        }
+
         var listing = Read(sectionUrl, html);
         if (!listing.Recognised)
         {

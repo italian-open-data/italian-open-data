@@ -147,7 +147,7 @@ public sealed partial class Discoverer
         var rootPage = await run.PageAsync(root, cancellationToken);
         if (!rootPage.Ok)
         {
-            result.Problem = $"transparency root: {rootPage.Problem}";
+            result.Problem = $"transparency root: {rootPage.Problem}{(AsksForLogin(rootPage.FinalUrl) ? " (it asks for a login)" : string.Empty)}";
             return result;
         }
 
@@ -172,6 +172,10 @@ public sealed partial class Discoverer
 
         return result;
     }
+
+    /// <summary>True when a request ended on a login page (<c>/Login.aspx?ReturnUrl=…</c>): the section is closed to the public.</summary>
+    internal static bool AsksForLogin(Uri? url) =>
+        url is not null && (url.AbsolutePath.Contains("login", StringComparison.OrdinalIgnoreCase) || url.Query.Contains("ReturnUrl=", StringComparison.OrdinalIgnoreCase));
 
     /// <summary>Why no section page could be read: what each attempt said, or, when none said anything, that the page is not a listing the adapter knows.</summary>
     internal static string UnreadableNote(IReadOnlyList<SectionListing> listings)
@@ -386,7 +390,7 @@ public sealed partial class Discoverer
             var page = await PageAsync(url, cancellationToken);
             var listing = page.Ok
                 ? await adapter.ReadSectionAsync(owner._web, page.FinalUrl!, page.Html!, cancellationToken)
-                : new SectionListing { Url = url, Recognised = false, Note = $"the section page could not be downloaded: {page.Problem}" };
+                : new SectionListing { Url = url, Recognised = false, Note = $"the section page could not be downloaded: {page.Problem}{(AsksForLogin(page.FinalUrl) ? " (it asks for a login)" : string.Empty)}" };
             _listings[url.AbsoluteUri] = listing;
             return listing;
         }

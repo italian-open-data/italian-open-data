@@ -25,6 +25,9 @@ public sealed record WebPage(bool Ok, Uri? FinalUrl, int? Status, string? Html, 
 {
     /// <summary>robots.txt forbids this page: we never try another way in.</summary>
     public bool RobotsBlocked { get; init; }
+
+    /// <summary>Where a redirect the HTTP client did not follow leads (https to http, which .NET never follows by itself).</summary>
+    public Uri? RedirectTo { get; init; }
 }
 
 /// <summary>
@@ -74,7 +77,35 @@ public sealed class PoliteFetcher
         return first!;
     }
 
+    /// <summary>Redirects followed by hand at most, after the ones the HTTP client follows.</summary>
+    public const int MaxManualRedirects = 3;
+
+    /// <summary>
+    /// Downloads a page. A redirect from https to http (a municipality's site sending to a vendor's application) is
+    /// followed here, since the HTTP client never follows it: the address is public, robots.txt is checked again.
+    /// </summary>
     public async Task<WebPage> GetAsync(Uri url, CancellationToken cancellationToken)
+    {
+        var page = await SendAsync(url, () => new HttpRequestMessage(HttpMethod.Get, url), cancellationToken);
+        for (var hop = 0; hop < MaxManualRedirects && page.RedirectTo is { } next; hop++)
+        {
+            page = await SendAsync(next, () => new HttpRequestMessage(HttpMethod.Get, next), cancellationToken);
+        }
+
+        return page;
+    }
+
+    /// <summary>
+    /// Submits a page's public search form, as a person does with its button: same rules as <see cref="GetAsync"/>
+    /// (robots.txt, one request at a time per host, the pause between requests). Only for forms that need no login.
+    /// </summary>
+    public Task<WebPage> PostFormAsync(Uri url, IEnumerable<KeyValuePair<string, string>> fields, CancellationToken cancellationToken)
+    {
+        var body = fields.ToList();
+        return SendAsync(url, () => new HttpRequestMessage(HttpMethod.Post, url) { Content = new FormUrlEncodedContent(body) }, cancellationToken);
+    }
+
+    private async Task<WebPage> SendAsync(Uri url, Func<HttpRequestMessage> make, CancellationToken cancellationToken)
     {
         var robots = await _robots.GetOrAdd($"{url.Scheme}://{url.Authority}", _ => FetchRobotsAsync(url, cancellationToken));
         if (!robots.Rules.IsAllowed(url))
@@ -88,7 +119,7 @@ public sealed class PoliteFetcher
         {
             using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
             timeout.CancelAfter(_options.Timeout);
-            using var request = new HttpRequestMessage(HttpMethod.Get, url);
+            using var request = make();
             request.Headers.TryAddWithoutValidation("User-Agent", _options.UserAgent);
             request.Headers.TryAddWithoutValidation("Accept", "text/html,application/xhtml+xml;q=0.9,*/*;q=0.5");
             request.Headers.TryAddWithoutValidation("Accept-Language", "it-IT,it;q=0.9");
@@ -96,6 +127,12 @@ public sealed class PoliteFetcher
             var final = response.RequestMessage?.RequestUri ?? url;
             var status = (int)response.StatusCode;
             var server = ServerHeader(response);
+            if (status is 301 or 302 or 303 or 307 or 308 && response.Headers.Location is { } location
+                && Uri.TryCreate(final, location, out var target) && target.Scheme is "http" or "https")
+            {
+                return new WebPage(false, final, status, null, $"HTTP {status} to {target.GetLeftPart(UriPartial.Path)} (not followed)", server, robots) { RedirectTo = target };
+            }
+
             if (!response.IsSuccessStatusCode)
             {
                 return new WebPage(false, final, status, null, $"HTTP {status}", server, robots);
