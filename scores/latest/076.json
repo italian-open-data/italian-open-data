@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T06:51:44+00:00",
+  "generated_at": "2026-12-21T10:36:16+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T06:51:57+00:00",
+  "links_checked_at": "2026-12-21T10:36:28+00:00",
   "municipalities": [
     {
       "istat_code": "076001",
@@ -52054,19 +52054,21 @@
       "region": "Basilicata",
       "size_class": "small",
       "directory": "territories/17-basilicata/076-potenza/076084-savoia-di-lucania",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 26.7,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 5,
+      "missing": 3,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 22,
       "unreadable": 0,
-      "links_total": 0,
+      "links_total": 11,
       "links_working": 0,
       "datasets": [
         {
@@ -52115,16 +52117,60 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/17-basilicata/076-potenza/076084-savoia-di-lucania/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/Pagamenti2022-ComunediSavoiadiLucania.CSV",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/Pagamenti2023-ComunediSavoiadiLucania.CSV",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/Pagamenti2024-ComunediSavoiadiLucania.CSV",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2026-Q3 edition (due since 2026-11).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A04",
@@ -52134,16 +52180,60 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/17-basilicata/076-potenza/076084-savoia-di-lucania/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/TEMPESTIVITAPAGAMENTI1TRIM2025.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/TEMPESTIVITAPAGAMENTI2TRIM2025.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/TEMPESTIVITAPAGAMENTI3TRIM2025.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2026-Q3 edition (due since 2026-11).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A05",
@@ -52172,16 +52262,50 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/17-basilicata/076-potenza/076084-savoia-di-lucania/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/PIAO2022-2024_SAVOIADILUCANIA_001.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-07).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A07",
@@ -52191,16 +52315,60 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2017-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/17-basilicata/076-potenza/076084-savoia-di-lucania/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/TrasparenzaPresenzeAssenze2015.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/TrasparenzaPresenzeAssenze2016.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/TrasparenzaPresenzeAssenze2017.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2026-Q3 edition (due since 2026-12).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A08",
@@ -52229,8 +52397,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -52238,7 +52407,9 @@
           "available_anywhere": false,
           "record_file": "territories/17-basilicata/076-potenza/076084-savoia-di-lucania/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -52248,14 +52419,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/17-basilicata/076-potenza/076084-savoia-di-lucania/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -52265,14 +52439,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/17-basilicata/076-potenza/076084-savoia-di-lucania/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -52282,16 +52459,50 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/17-basilicata/076-potenza/076084-savoia-di-lucania/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/PIAO2022-2024_SAVOIADILUCANIA_004.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "B01",

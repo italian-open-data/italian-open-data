@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T18:37:40+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8,9 +8,10 @@
       "name": "Cervarese Santa Croce",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cervarese.pd.it/Menu?IDVoceMenu=233595",
-      "discovered_at": "2026-12-20T18:52:30+00:00",
+      "discovered_at": "2026-12-21T09:40:19+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -12448,6 +12449,7 @@
       "discovered_at": "2026-12-20T18:52:43+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -13106,6 +13108,7 @@
       "discovered_at": "2026-12-20T18:54:03+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -15783,9 +15786,10 @@
       "name": "Montagnana",
       "platform": "siscom",
       "transparency_url": "https://www.comune.montagnana.pd.it/Menu?IDVoceMenu=290182",
-      "discovered_at": "2026-12-20T18:54:53+00:00",
+      "discovered_at": "2026-12-21T09:40:28+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -16369,7 +16373,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -16923,8 +16927,7 @@
             "PROPOSTA DI DELIBERA",
             "DELIBERA",
             "PARERE TECNICO",
-            "PARERE CONTABILE",
-            "PARERE CONTABILE",
+            "PARERE CONTABILE (93,08 KB - Pubblicato il 14/06/2021) PARERE CONTABILE",
             "DELIBERA VARIAZIONE",
             "PARERE CONTABILE VARIAZIONE",
             "PARERE TECNICO VARIAZIONE",
@@ -16947,7 +16950,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 1070,
+              "item_count": 1068,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -17435,23 +17438,12 @@
                   ]
                 },
                 {
-                  "title": "All. 05.T_Inserimento urbanistico \u00B7 Pianificazione e governo del territorio",
+                  "title": "All. 05.T_Inserimento urbanistico (966,11 KB - Pubblicato il 31/01/2020) All. 05.T_Inserimento urbanistico \u00B7 Pianificazione e governo del territorio",
                   "published_on": "2020-01-31",
                   "documents": [
                     {
                       "url": "https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/All05T_Inserimentourbanistico.pdf",
-                      "name": "All. 05.T_Inserimento urbanistico",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "All. 05.T_Inserimento urbanistico \u00B7 Pianificazione e governo del territorio",
-                  "published_on": "2020-01-31",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/All05T_Inserimentourbanistico.pdf",
-                      "name": "All. 05.T_Inserimento urbanistico",
+                      "name": "All. 05.T_Inserimento urbanistico (966,11 KB - Pubblicato il 31/01/2020) All. 05.T_Inserimento urbanistico",
                       "format": "PDF"
                     }
                   ]
@@ -23320,23 +23312,12 @@
                   ]
                 },
                 {
-                  "title": "All. 05.T_Inserimento urbanistico",
+                  "title": "All. 05.T_Inserimento urbanistico (966,11 KB - Pubblicato il 31/01/2020) All. 05.T_Inserimento urbanistico",
                   "published_on": "2020-01-31",
                   "documents": [
                     {
                       "url": "https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/All05T_Inserimentourbanistico.pdf",
-                      "name": "All. 05.T_Inserimento urbanistico",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "All. 05.T_Inserimento urbanistico",
-                  "published_on": "2020-01-31",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.montagnana.pd.it/portals/2111/SiscomArchivio/8/All05T_Inserimentourbanistico.pdf",
-                      "name": "All. 05.T_Inserimento urbanistico",
+                      "name": "All. 05.T_Inserimento urbanistico (966,11 KB - Pubblicato il 31/01/2020) All. 05.T_Inserimento urbanistico",
                       "format": "PDF"
                     }
                   ]
@@ -29396,6 +29377,7 @@
       "discovered_at": "2026-12-20T18:54:58+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -30667,6 +30649,7 @@
       "discovered_at": "2026-12-20T18:55:18+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -32742,6 +32725,7 @@
       "discovered_at": "2026-12-20T18:56:42+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -33945,9 +33929,10 @@
       "name": "Pozzonovo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.pozzonovo.pd.it/Menu?IDVoceMenu=296745",
-      "discovered_at": "2026-12-20T18:56:42+00:00",
+      "discovered_at": "2026-12-21T09:41:03+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -33959,7 +33944,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -33971,7 +33956,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
@@ -34550,6 +34535,7 @@
       "discovered_at": "2026-12-20T18:58:28+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -37195,6 +37181,7 @@
       "discovered_at": "2026-12-20T18:58:58+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -37868,6 +37855,7 @@
       "discovered_at": "2026-12-20T18:59:34+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -39822,6 +39810,7 @@
       "discovered_at": "2026-12-20T19:01:01+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -41504,6 +41493,7 @@
       "discovered_at": "2026-12-20T19:01:18+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

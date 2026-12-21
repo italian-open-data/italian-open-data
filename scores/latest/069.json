@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T06:51:44+00:00",
+  "generated_at": "2026-12-21T10:36:16+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T06:51:57+00:00",
+  "links_checked_at": "2026-12-21T10:36:28+00:00",
   "municipalities": [
     {
       "istat_code": "069001",
@@ -1870,7 +1870,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T02:04:59+00:00"
+        "surveyed_at": "2026-12-21T08:16:21+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -13302,23 +13302,23 @@
       "directory": "territories/13-abruzzo/069-chieti/069022-chieti",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 70,
       "categories": {
         "A": 0,
-        "B": null,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
+      "to_verify": 9,
+      "unreadable": 21,
       "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T02:05:18+00:00"
+        "scope": "website",
+        "reason": "anti_bot",
+        "problem": "website: anti-bot challenge page instead of content (retry later)",
+        "surveyed_at": "2026-12-21T08:16:48+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -13342,7 +13342,7 @@
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -13364,7 +13364,7 @@
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -13386,7 +13386,7 @@
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -13408,7 +13408,7 @@
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -13430,7 +13430,7 @@
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -13452,7 +13452,7 @@
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -13474,7 +13474,7 @@
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -13496,7 +13496,7 @@
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -13518,7 +13518,7 @@
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -13538,7 +13538,7 @@
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -13558,7 +13558,7 @@
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -13580,7 +13580,7 @@
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -13591,14 +13591,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B02",
@@ -13608,14 +13611,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B03",
@@ -13625,8 +13631,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -13634,7 +13641,9 @@
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B04",
@@ -13644,14 +13653,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B05",
@@ -13661,14 +13673,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B06",
@@ -13678,14 +13693,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B07",
@@ -13695,14 +13713,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B08",
@@ -13712,14 +13733,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B09",
@@ -13729,14 +13753,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/069-chieti/069022-chieti/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "C01",
@@ -21932,7 +21959,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T02:05:23+00:00"
+        "surveyed_at": "2026-12-21T08:16:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -29404,7 +29431,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T02:05:24+00:00"
+        "surveyed_at": "2026-12-21T08:16:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -33340,20 +33367,22 @@
       "region": "Abruzzo",
       "size_class": "small",
       "directory": "territories/13-abruzzo/069-chieti/069054-montenerodomo",
-      "census_progress": 0,
+      "publication_index": 58.9,
+      "coverage_index": 100,
+      "census_progress": 23.3,
       "categories": {
-        "A": null,
+        "A": 58.9,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
+      "published": 7,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 23,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 32,
+      "links_working": 31,
       "datasets": [
         {
           "id": "A01",
@@ -33363,16 +33392,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069054-montenerodomo/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -33382,16 +33441,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069054-montenerodomo/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-06).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -33401,16 +33490,53 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 50,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 18,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024-Q4",
+          "latest_available_period": "2024-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "XLSX",
+          "format_class": "spreadsheet",
+          "links_total": 9,
+          "links_working": 8,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069054-montenerodomo/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti-3-trimestre-2024.xlsx",
+              "outcome": "corrupted",
+              "problem": "html_instead_of_file",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026-Q3 edition (due since 2026-11).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A04",
@@ -33458,16 +33584,45 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069054-montenerodomo/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A07",
@@ -33496,16 +33651,46 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 4,
+          "links_working": 4,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069054-montenerodomo/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV or GEOJSON).",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A09",
@@ -33515,16 +33700,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069054-montenerodomo/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A10",
@@ -33568,16 +33783,45 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 55.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069054-montenerodomo/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "B01",
@@ -38123,7 +38367,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T02:05:24+00:00"
+        "surveyed_at": "2026-12-21T08:16:50+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -38742,20 +38986,22 @@
       "region": "Abruzzo",
       "size_class": "small",
       "directory": "territories/13-abruzzo/069-chieti/069063-pennadomo",
-      "census_progress": 0,
+      "publication_index": 72.2,
+      "coverage_index": 100,
+      "census_progress": 20,
       "categories": {
-        "A": null,
+        "A": 72.2,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
+      "published": 6,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 24,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 25,
+      "links_working": 25,
       "datasets": [
         {
           "id": "A01",
@@ -38765,16 +39011,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069063-pennadomo/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -38784,16 +39059,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069063-pennadomo/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -38860,16 +39164,45 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 4,
+          "links_working": 4,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069063-pennadomo/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A07",
@@ -38898,16 +39231,46 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069063-pennadomo/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV or GEOJSON).",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A09",
@@ -38917,16 +39280,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069063-pennadomo/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A10",
@@ -38970,16 +39362,44 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069063-pennadomo/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "B01",
@@ -40458,7 +40878,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T02:05:24+00:00"
+        "surveyed_at": "2026-12-21T08:16:50+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -43155,20 +43575,22 @@
       "region": "Abruzzo",
       "size_class": "small",
       "directory": "territories/13-abruzzo/069-chieti/069070-quadri",
-      "census_progress": 0,
+      "publication_index": 61.6,
+      "coverage_index": 85.7,
+      "census_progress": 23.3,
       "categories": {
-        "A": null,
+        "A": 61.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
+      "published": 7,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 23,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 32,
+      "links_working": 27,
       "datasets": [
         {
           "id": "A01",
@@ -43178,16 +43600,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069070-quadri/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -43197,16 +43648,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069070-quadri/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -43216,16 +43696,45 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 78.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 18,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "XLSX",
+          "format_class": "spreadsheet",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069070-quadri/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A04",
@@ -43273,16 +43782,52 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 56.7,
+          "availability": {
+            "points": 15,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 4,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069070-quadri/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2026-2028.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "The 2026 edition is listed but its links do not work.",
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A07",
@@ -43311,16 +43856,50 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/069-chieti/069070-quadri/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Beni-immobili-e-gestione-patrimonio/Piano-alienazionie-valorizzazioni-immobiliari-Anno-2025.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A09",
@@ -43330,16 +43909,56 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069070-quadri/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2024-2026.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2025-2027.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A10",
@@ -43383,16 +44002,52 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 43.7,
+          "availability": {
+            "points": 15,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 2,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069070-quadri/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2026-2028.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "The 2026 edition is listed but its links do not work.",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "B01",
@@ -44305,7 +44960,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T02:05:25+00:00"
+        "surveyed_at": "2026-12-21T08:16:50+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -47914,7 +48569,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T02:05:25+00:00"
+        "surveyed_at": "2026-12-21T08:16:51+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -52552,7 +53207,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: HTTP 302",
-        "surveyed_at": "2026-12-21T02:05:26+00:00"
+        "surveyed_at": "2026-12-21T08:16:51+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -55962,7 +56617,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T02:05:29+00:00"
+        "surveyed_at": "2026-12-21T08:16:55+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -64259,7 +64914,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T02:05:49+00:00"
+        "surveyed_at": "2026-12-21T08:17:18+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -64851,20 +65506,22 @@
       "region": "Abruzzo",
       "size_class": "small",
       "directory": "territories/13-abruzzo/069-chieti/069104-fallo",
-      "census_progress": 0,
+      "publication_index": 25.9,
+      "coverage_index": 42.9,
+      "census_progress": 23.3,
       "categories": {
-        "A": null,
+        "A": 25.9,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
+      "published": 7,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 23,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 25,
+      "links_working": 6,
       "datasets": [
         {
           "id": "A01",
@@ -64874,16 +65531,66 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 2,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069104-fallo/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2024-2026-Delibera.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2025-2027.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2025-2027-Delibera.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2026-2028-Delibera.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -64893,16 +65600,75 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/069-chieti/069104-fallo/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2023.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2023-Delibera.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2025.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2024.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2024-Delibera.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2025-Delibera.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-06).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -64969,16 +65735,51 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 2,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069104-fallo/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2024-2026.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A07",
@@ -65007,16 +65808,50 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/069-chieti/069104-fallo/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Beni-immobili-e-gestione-patrimonio/Piano-alienazionie-valorizzazioni-immobiliari-Anno-2025.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A09",
@@ -65026,16 +65861,60 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/069-chieti/069104-fallo/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2024-2026.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2025-2027.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2026-2028.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A10",
@@ -65045,14 +65924,49 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/069-chieti/069104-fallo/datasets/A10-town-planning.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/PRG-Piano-regolatore-generale.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/PRG-Regolamento-edilizio.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/PRG-Norme-tecniche-di-attuazione-NTA.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A11",
@@ -65079,16 +65993,51 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 55.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 2,
+          "available_anywhere": true,
           "record_file": "territories/13-abruzzo/069-chieti/069104-fallo/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2024-2026.pdf",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "B01",

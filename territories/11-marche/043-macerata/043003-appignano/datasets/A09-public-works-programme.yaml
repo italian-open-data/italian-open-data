@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Appignano"
 landing_page: https://www.comune.appignano.mc.it/amministrazione-trasparente/documenti-cms/?cat-documenti=programma-triennale-oopp&a=opere-pubbliche
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Delibera-48_2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/SCHEDE-PROG.-ACQUISTI_FORNITURE.pdf
+        declared_format: PDF
+      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/SCHEDE-PROG.-OP.PUBBLICHE.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/DELIBERA_Num_220_Delibera-copia-uso-amministrativo.pdf
+        declared_format: PDF
+      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/DELIBERA_Num_220__Allegato1_PROGRAMMA-TRIENNALE-LAVORI-PUBBLICI-2025-2027-1.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/DELIBERA_Num_43_Delibera-copia-uso-amministrativo.pdf
+        declared_format: PDF
+      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/DELIBERA_Num_43__Allegato1_allegato_151220231427.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-20
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Piano Lavori Pubblici'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

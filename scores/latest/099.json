@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T06:51:44+00:00",
+  "generated_at": "2026-12-21T10:36:16+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T06:51:57+00:00",
+  "links_checked_at": "2026-12-21T10:36:28+00:00",
   "municipalities": [
     {
       "istat_code": "099001",
@@ -930,7 +930,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-20T22:15:35+00:00"
+        "surveyed_at": "2026-12-21T07:56:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -2133,7 +2133,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-20T22:15:35+00:00"
+        "surveyed_at": "2026-12-21T07:56:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -3336,7 +3336,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-20T22:15:40+00:00"
+        "surveyed_at": "2026-12-21T07:57:00+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -3973,7 +3973,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-20T22:15:41+00:00"
+        "surveyed_at": "2026-12-21T07:57:01+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -4610,7 +4610,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: HTTP 301",
-        "surveyed_at": "2026-12-20T22:15:41+00:00"
+        "surveyed_at": "2026-12-21T07:57:02+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -5247,7 +5247,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T22:15:42+00:00"
+        "surveyed_at": "2026-12-21T07:57:02+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -6423,7 +6423,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-20T22:15:42+00:00"
+        "surveyed_at": "2026-12-21T07:57:03+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -7060,7 +7060,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T22:15:46+00:00"
+        "surveyed_at": "2026-12-21T07:57:17+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -7670,7 +7670,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T22:16:05+00:00"
+        "surveyed_at": "2026-12-21T07:57:28+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -8262,11 +8262,9 @@
       "region": "Emilia-Romagna",
       "size_class": "small",
       "directory": "territories/08-emilia-romagna/099-rimini/099017-san-giovanni-in-marignano",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
+        "A": null,
         "B": null,
         "C": null
       },
@@ -8274,14 +8272,8 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T22:16:12+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -8293,9 +8285,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -8303,9 +8294,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099017-san-giovanni-in-marignano/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -8315,9 +8304,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -8325,9 +8313,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099017-san-giovanni-in-marignano/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -8337,9 +8323,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -8347,9 +8332,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099017-san-giovanni-in-marignano/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -8359,9 +8342,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -8369,9 +8351,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099017-san-giovanni-in-marignano/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -8381,9 +8361,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -8391,9 +8370,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099017-san-giovanni-in-marignano/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -8403,9 +8380,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -8413,9 +8389,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099017-san-giovanni-in-marignano/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -8425,9 +8399,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -8435,9 +8408,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099017-san-giovanni-in-marignano/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -8447,9 +8418,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -8457,9 +8427,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099017-san-giovanni-in-marignano/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -8469,9 +8437,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -8479,9 +8446,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099017-san-giovanni-in-marignano/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -8491,17 +8456,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099017-san-giovanni-in-marignano/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -8511,17 +8473,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099017-san-giovanni-in-marignano/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -8531,9 +8490,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -8541,9 +8499,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099017-san-giovanni-in-marignano/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -9790,7 +9746,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-20T22:16:20+00:00"
+        "surveyed_at": "2026-12-21T07:57:36+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -10409,11 +10365,9 @@
       "region": "Emilia-Romagna",
       "size_class": "small",
       "directory": "territories/08-emilia-romagna/099-rimini/099021-casteldelci",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
+        "A": null,
         "B": null,
         "C": null
       },
@@ -10421,14 +10375,8 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T22:16:20+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -10440,9 +10388,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -10450,9 +10397,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099021-casteldelci/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -10462,9 +10407,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -10472,9 +10416,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099021-casteldelci/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -10484,9 +10426,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -10494,9 +10435,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099021-casteldelci/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -10506,9 +10445,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -10516,9 +10454,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099021-casteldelci/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -10528,9 +10464,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -10538,9 +10473,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099021-casteldelci/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -10550,9 +10483,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -10560,9 +10492,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099021-casteldelci/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -10572,9 +10502,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -10582,9 +10511,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099021-casteldelci/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -10594,9 +10521,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -10604,9 +10530,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099021-casteldelci/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -10616,9 +10540,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -10626,9 +10549,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099021-casteldelci/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -10638,17 +10559,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099021-casteldelci/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -10658,17 +10576,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099021-casteldelci/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -10678,9 +10593,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -10688,9 +10602,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099021-casteldelci/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -11037,7 +10949,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T22:16:21+00:00"
+        "surveyed_at": "2026-12-21T07:57:38+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -12257,7 +12169,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-20T22:16:26+00:00"
+        "surveyed_at": "2026-12-21T07:57:52+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -13513,11 +13425,9 @@
       "region": "Emilia-Romagna",
       "size_class": "small",
       "directory": "territories/08-emilia-romagna/099-rimini/099026-sant-agata-feltria",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
+        "A": null,
         "B": null,
         "C": null
       },
@@ -13525,14 +13435,8 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T22:16:28+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -13544,9 +13448,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -13554,9 +13457,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099026-sant-agata-feltria/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -13566,9 +13467,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -13576,9 +13476,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099026-sant-agata-feltria/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -13588,9 +13486,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -13598,9 +13495,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099026-sant-agata-feltria/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -13610,9 +13505,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -13620,9 +13514,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099026-sant-agata-feltria/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -13632,9 +13524,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -13642,9 +13533,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099026-sant-agata-feltria/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -13654,9 +13543,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -13664,9 +13552,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099026-sant-agata-feltria/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -13676,9 +13562,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -13686,9 +13571,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099026-sant-agata-feltria/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -13698,9 +13581,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -13708,9 +13590,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099026-sant-agata-feltria/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -13720,9 +13600,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -13730,9 +13609,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099026-sant-agata-feltria/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -13742,17 +13619,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099026-sant-agata-feltria/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -13762,17 +13636,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099026-sant-agata-feltria/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -13782,9 +13653,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -13792,9 +13662,7 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/099-rimini/099026-sant-agata-feltria/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -14751,7 +14619,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-20T22:16:38+00:00"
+        "surveyed_at": "2026-12-21T07:58:00+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -15388,7 +15256,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T22:16:39+00:00"
+        "surveyed_at": "2026-12-21T07:58:01+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -15998,7 +15866,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T22:16:41+00:00"
+        "surveyed_at": "2026-12-21T07:58:01+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -16608,7 +16476,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T22:16:43+00:00"
+        "surveyed_at": "2026-12-21T07:58:11+00:00"
       },
       "links_total": 0,
       "links_working": 0,

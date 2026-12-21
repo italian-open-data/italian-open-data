@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Macerata"
 landing_page: https://www.comune.macerata.it/amministrazione-trasparente/bilanci-cms/?bil=bilanci&a=bilanci
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://cloud.urbi.it/urbi/progs/urp/ur2DE001.sto?StwEvent=101&DB_NAME=n1200377&IdDelibere=68112
+        declared_format: null
+      - url: https://www.comune.macerata.it/wp-content/blogs.dir/78/files/Bilancio-di-previsione-2026-2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.macerata.it/wp-content/blogs.dir/78/files/Bilancio-di-previsione-2026-2028-Spesa.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://asp.urbi.it/urbi/progs/urp/ur2DE001.sto?StwEvent=101&DB_NAME=n1200377&IdDelibere=60322
+        declared_format: null
+      - url: https://www.comune.macerata.it/wp-content/blogs.dir/78/files/Bilancio-completo-2025-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.macerata.it/wp-content/blogs.dir/78/files/Bilancio-di-previsione-entrata-2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://cloud.urbi.it/urbi/progs/urp/ur2DE001.sto?StwEvent=101&DB_NAME=n1200377&IdDelibere=52522
+        declared_format: null
+      - url: https://www.comune.macerata.it/wp-content/blogs.dir/78/files/Bilancio-di-previsone-entrate-2024-2026-1.pdf
+        declared_format: PDF
+      - url: https://www.comune.macerata.it/wp-content/blogs.dir/78/files/BILANCIODIPREVISIONEENTRATE-1.csv
+        declared_format: CSV
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-20
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

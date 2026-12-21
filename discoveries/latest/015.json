@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:35:39+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11,6 +11,7 @@
       "discovered_at": "2026-12-21T03:47:43+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -1816,6 +1817,7 @@
       "discovered_at": "2026-12-21T03:48:02+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -3950,6 +3952,7 @@
       "discovered_at": "2026-12-21T03:48:29+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -5401,147 +5404,405 @@
       "name": "Bareggio",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.bareggio.mi.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-20T00:57:05+00:00",
+      "discovered_at": "2026-12-21T09:35:54+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.bareggio.mi.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.bareggio.mi.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.bareggio.mi.it/amministrazione-trasparente/pagamenti-dellamministrazione/dati-sui-pagamenti/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Elenchi",
+            "Legende"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.bareggio.mi.it/amministrazione-trasparente/pagamenti-dellamministrazione/indicatore-di-tempestivita-dei-pagamenti/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Riepilogo indicatori di tempestivit\u00E0"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.bareggio.mi.it/amministrazione-trasparente/sovvenzioni-contributi-sussidi-vantaggi-economici/atti-di-concessione/"
           ],
           "editions": [],
           "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "without_period_withheld": 1,
+          "withheld_formats": []
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.bareggio.mi.it/amministrazione-trasparente/personale/dotazione-organica/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Costo personale tempo indeterminato",
+            "Piano Integrato di Attivit\u00E0 e Organizzazione (PIAO)",
+            "Dotazione organica e fabbisogni di personale",
+            "Conto annuale del personale"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.bareggio.mi.it/amministrazione-trasparente/personale/tassi-di-assenza/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.bareggio.mi.it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare anno 2024",
+                  "published_on": "2025-03-10",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare anno 2023",
+                  "published_on": "2024-08-30",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare anno 2022",
+                  "published_on": "2024-08-30",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.bareggio.mi.it/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.bareggio.mi.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio/",
             "https://www.comune.bareggio.mi.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio/pianificazione-e-governo-del-territorio-pianificazione-e-governo-del-territorio/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 30,
+              "files_not_loaded": 22,
+              "items": [
+                {
+                  "title": "Piano di Governo del Territorio (PGT) \u2013 definizione",
+                  "published_on": "2025-03-31",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 Variante 2025",
+                  "published_on": "2025-03-31",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 Variante Generale 2021",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 P.G.T. 2008 \u2013 Documento di piano",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 P.G.T. 2008 \u2013 Piano delle regole",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 P.G.T. 2008 \u2013 Piano dei servizi",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 P.G.T. 2008 \u2013 Componente geologica",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 P.G.T. 2008 \u2013 Valutazione ambientale e strategica",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 P.G.T. 2008 \u2013 Valutazione d\u2019incidenza per il s.i.c. e z.p.s.",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 P.G.T. 2008 \u2013 Altri documenti",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 Atti di rettifica",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 Ulteriori atti",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Piani attuativi",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Altri strumenti urbanistici",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Piano di Eliminazione delle Barriere Architettoniche \u2013 P.E.B.A.",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Piano di Governo del Territorio (PGT) \u2013 definizione",
+                  "published_on": "2025-03-31",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 Variante 2025",
+                  "published_on": "2025-03-31",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 Variante Generale 2021",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 P.G.T. 2008 \u2013 Documento di piano",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 P.G.T. 2008 \u2013 Piano delle regole",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 P.G.T. 2008 \u2013 Piano dei servizi",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 P.G.T. 2008 \u2013 Componente geologica",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 P.G.T. 2008 \u2013 Valutazione ambientale e strategica",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 P.G.T. 2008 \u2013 Valutazione d\u2019incidenza per il s.i.c. e z.p.s.",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 P.G.T. 2008 \u2013 Altri documenti",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 Atti di rettifica",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Atti di governo del territorio generali \u2013 Ulteriori atti",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Piani attuativi",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Altri strumenti urbanistici",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                },
+                {
+                  "title": "Piano di Eliminazione delle Barriere Architettoniche \u2013 P.E.B.A.",
+                  "published_on": "2024-09-12",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.bareggio.mi.it/amministrazione-trasparente/informazioni-ambientali/",
             "https://www.comune.bareggio.mi.it/amministrazione-trasparente/informazioni-ambientali/informazioni-ambientali-informazioni-ambientali/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 9,
+              "files_not_loaded": 1,
+              "items": [
+                {
+                  "title": "Tutela dell\u2019ambiente \u2013 Zanzare",
+                  "published_on": "2024-09-18",
+                  "documents": []
+                },
+                {
+                  "title": "Tutela dell\u2019ambiente \u2013 Impianti Termici",
+                  "published_on": "2024-09-18",
+                  "documents": []
+                },
+                {
+                  "title": "Tutela dell\u2019ambiente \u2013 Energia",
+                  "published_on": "2024-09-18",
+                  "documents": []
+                },
+                {
+                  "title": "Tutela dell\u2019ambiente \u2013 Elettromagnetismo",
+                  "published_on": "2024-09-18",
+                  "documents": []
+                },
+                {
+                  "title": "Tutela dell\u2019ambiente \u2013 Educazione ambientale",
+                  "published_on": "2024-09-18",
+                  "documents": []
+                },
+                {
+                  "title": "Tutela dell\u2019ambiente \u2013 Aria",
+                  "published_on": "2024-09-18",
+                  "documents": []
+                },
+                {
+                  "title": "Tutela dell\u2019ambiente \u2013 Amianto",
+                  "published_on": "2024-09-18",
+                  "documents": []
+                },
+                {
+                  "title": "Tutela dell\u2019ambiente \u2013 Acustica",
+                  "published_on": "2024-09-18",
+                  "documents": []
+                },
+                {
+                  "title": "Tutela dell\u2019ambiente \u2013 Acqua",
+                  "published_on": "2024-09-18",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://www.comune.bareggio.mi.it/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione/",
             "https://www.comune.bareggio.mi.it/amministrazione-trasparente/performance/piano-della-performance/"
@@ -5549,8 +5810,7 @@
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     },
@@ -5563,6 +5823,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -5683,6 +5944,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -5802,6 +6064,7 @@
       "discovered_at": "2026-12-20T00:57:39+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6999,6 +7262,7 @@
       "discovered_at": "2026-12-21T03:49:24+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -9094,9 +9358,10 @@
       "name": "Buscate",
       "platform": "siscom",
       "transparency_url": "https://www.comune.buscate.mi.it/Menu?IDVoceMenu=269200",
-      "discovered_at": "2026-12-20T00:58:02+00:00",
+      "discovered_at": "2026-12-21T09:36:15+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -9236,7 +9501,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -10700,6 +10965,7 @@
       "discovered_at": "2026-12-20T00:58:10+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -12514,6 +12780,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -12633,6 +12900,7 @@
       "discovered_at": "2026-12-20T02:37:58+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -14736,6 +15004,7 @@
       "discovered_at": "2026-12-20T02:37:58+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -16983,6 +17252,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -17103,6 +17373,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -17222,6 +17493,7 @@
       "discovered_at": "2026-12-20T02:38:00+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -19112,6 +19384,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -19123,6 +19396,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -19134,6 +19408,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -19253,6 +19528,7 @@
       "discovered_at": "2026-12-20T02:38:07+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -21433,6 +21709,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -21443,6 +21720,7 @@
       "discovered_at": "2026-12-20T02:41:28+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -23657,6 +23935,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -23668,6 +23947,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -23787,6 +24067,7 @@
       "discovered_at": "2026-12-20T02:41:42+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -25497,6 +25778,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -25617,6 +25899,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 2,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -25737,6 +26020,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -25747,6 +26031,7 @@
       "discovered_at": "2026-12-20T02:41:45+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -28012,6 +28297,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -28131,6 +28417,7 @@
       "discovered_at": "2026-12-20T02:41:46+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -29665,6 +29952,7 @@
       "discovered_at": "2026-12-20T02:42:56+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -31782,6 +32070,7 @@
       "discovered_at": "2026-12-20T02:45:07+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -33379,6 +33668,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -33498,6 +33788,7 @@
       "discovered_at": "2026-12-20T02:45:21+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -35666,6 +35957,7 @@
       "discovered_at": "2026-12-20T02:45:45+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -38007,6 +38299,7 @@
       "discovered_at": "2026-12-20T02:48:24+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -39188,6 +39481,7 @@
       "discovered_at": "2026-12-20T02:49:11+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -40897,6 +41191,7 @@
       "discovered_at": "2026-12-20T02:49:29+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -43016,6 +43311,7 @@
       "discovered_at": "2026-12-20T02:50:18+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -45052,6 +45348,7 @@
       "discovered_at": "2026-12-20T02:51:49+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -47422,6 +47719,7 @@
       "discovered_at": "2026-12-21T06:46:45+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -48927,6 +49225,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -48937,6 +49236,7 @@
       "discovered_at": "2026-12-20T02:52:36+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -52032,6 +52332,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -52151,6 +52452,7 @@
       "discovered_at": "2026-12-20T02:53:01+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -55148,6 +55450,7 @@
       "discovered_at": "2026-12-20T02:53:48+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -58654,157 +58957,12 @@
       "name": "Turbigo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.turbigo.mi.it/Home/Menu?IDVoceMenu=142170",
-      "discovered_at": "2026-12-20T02:55:24+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142264"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142264"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142370"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142272"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142263"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142240"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142234"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142266"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142381"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142196"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142197"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142221",
-            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142275",
-            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142465"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:36:31+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "015236",
@@ -58814,6 +58972,7 @@
       "discovered_at": "2026-12-20T02:56:25+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -61488,6 +61647,7 @@
       "discovered_at": "2026-12-20T02:56:42+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -62472,6 +62632,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -62592,6 +62753,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

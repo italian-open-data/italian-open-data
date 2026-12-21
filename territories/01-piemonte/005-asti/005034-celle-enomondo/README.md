@@ -6,9 +6,9 @@ ISTAT 005034 · Province of Asti · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 7.5 | 9.1 % | 36.7 % | 1 / 42 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,23 +16,104 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 65, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Publish "Town planning" as SHP or GEOJSON.
+
+**A11 · Environmental information** — score 0, medium priority
+- Publish "Environmental information" as CSV.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Publish "Staff absence rates" as CSV.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC69del15_11_23ApprBilPrev24_26.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDCC43del16_12_23ApprBilPrev24_26.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC69del15_11_23BilPrev24_26Entrate.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDGC69del14_11_24ApprBilPrev25_27.PDF> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDCC46del23_12_24ApprBilPrev25_27.PDF> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDGC69del14_11_24BilPrev25_27Entrate.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDGC66del18_11_25ApprBilPrev26_28.PDF> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDCC33del13_12_25ApprBilPrev26_28.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDGC66del18_11_25BilPrev26_28Entrate.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelelEDGC16del28_03_24Rendiconto23.PDF> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDCC3del19_04_24ApprRendiconto23.PDF> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelelEDGC16del28_03_24Rendiconto23Entrate.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC20del29_03_24ApprRendiconto24.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDCC10del26_04_25ApprRendiconto24.PDF> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC20del29_03_24Rendiconto24Entrate.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDCC4del28_04_25ApprRendiconto25.PDF> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDCC4del28_04_25Rendiconto25Entrate.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDCC4del28_04_25Rendiconto25Spese.pdf> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/Pagamenti2021-ComunediCelleEnomondo.csv> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/Pagamenti2022-ComunediCelleEnomondo.CSV> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEPagamenti2025.csv> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEITP1Trim26.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEITP2trim26.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleIndicatoretempestivitpagamenti3trim2026CE.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC61del15_11_23ApprFabbPers24_26.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC36del27_07_24AggPianoFabbPers24_26.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC36del27_07_24AggPianoFabbPers24_26DotOrg.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDGC60del14_11_24ApprPianoFabbPers25_27.PDF> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDGC61del14_11_24EccedPers.PDF> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleeDGC56del18_11_25FabbPers26_28.PDF> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleeDGC57del18_11_25RicEccPers.PDF> | blocked_by_robots | 2026-12-21 |
+| A08 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC65del15_11_23PianoAlieValorImm.pdf> | blocked_by_robots | 2026-12-21 |
+| A08 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC65del15_11_23PianoAlieValorImmImmobili.pdf> | blocked_by_robots | 2026-12-21 |
+| A08 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC65del15_11_23PianoAlieValorImmTerreni.pdf> | blocked_by_robots | 2026-12-21 |
+| A08 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDGC64del14_11_24ApprPianolValImm25_27.PDF> | blocked_by_robots | 2026-12-21 |
+| A08 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDGC64del14_11_24PianolValImm25_27.PDF> | blocked_by_robots | 2026-12-21 |
+| A08 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleeDGC62del18_11_25Alien26.PDF> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelelEDGC12del25_03_24Strade.PDF> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC66del15_11_23PianoOOPP24_26.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDGC65del14_11_24PianoOOPP25_27.PDF> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleeDGC63del18_11_25OOPP26_28.pdf> | blocked_by_robots | 2026-12-21 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 65 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 7 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 6 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
@@ -55,5 +136,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

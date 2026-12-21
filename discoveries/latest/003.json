@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:35:39+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11,6 +11,7 @@
       "discovered_at": "2026-12-19T09:32:58+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -763,6 +764,7 @@
       "discovered_at": "2026-12-19T09:33:06+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2896,6 +2898,7 @@
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -2907,6 +2910,7 @@
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -2914,9 +2918,10 @@
       "name": "Comignago",
       "platform": "siscom",
       "transparency_url": "https://www.comune.comignago.no.it/Menu?IDVoceMenu=257914",
-      "discovered_at": "2026-12-19T09:33:41+00:00",
+      "discovered_at": "2026-12-21T08:58:36+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -3904,7 +3909,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 404"
         },
         {
           "dataset": "A12",
@@ -4035,7 +4040,8 @@
           ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "the section page could not be downloaded: HTTP 302"
         }
       ]
     },
@@ -4047,6 +4053,7 @@
       "discovered_at": "2026-12-19T09:34:20+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6182,9 +6189,10 @@
       "name": "Dormelletto",
       "platform": "siscom",
       "transparency_url": "https://www.comune.dormelletto.no.it/Menu?IDVoceMenu=361862",
-      "discovered_at": "2026-12-19T09:34:47+00:00",
+      "discovered_at": "2026-12-21T08:58:57+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -8128,6 +8136,7 @@
       "discovered_at": "2026-12-19T09:36:38+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -9465,155 +9474,790 @@
       "name": "Invorio",
       "platform": "siscom",
       "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10007",
-      "discovered_at": "2026-12-19T09:36:38+00:00",
+      "discovered_at": "2026-12-21T08:59:00+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=25852\u0026Portale=10007"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2016",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "UNIONE DEI COMUNI DELLA VALLE DELL\u0027AGOGNA - DUP 2016",
+                  "published_on": "2016-06-03",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/dupunioneDEFINITIVO_001.odt",
+                      "name": "UNIONE DEI COMUNI DELLA VALLE DELL\u0027AGOGNA - DUP 2016",
+                      "format": "ODT"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2014",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO DI PREVISIONE Cap. P.E.G. ANNO 2014",
+                  "published_on": "2014-06-27",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/BILANCIODIPREVISIONECapPEGANNO2014.pdf",
+                      "name": "BILANCIO DI PREVISIONE Cap. P.E.G. ANNO 2014",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "BILANCIO DI PREVISIONE 2014",
+                  "published_on": "2014-07-02",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/BILANCIODIPREVISIONE2014.pdf",
+                      "name": "BILANCIO DI PREVISIONE 2014",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RELAZIONE PREVISIONALE E PROGRAMMATICA 2014-2016",
+                  "published_on": "2014-07-02",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/RELAZIONEPREVISIONALEEPROGRAMMATICA2014-2016.pdf",
+                      "name": "RELAZIONE PREVISIONALE E PROGRAMMATICA 2014-2016",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2013",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO DI PREVISIONE ANNO 2013",
+                  "published_on": "2013-09-26",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/BILANCIODIPREVISIONE2013.pdf",
+                      "name": "BILANCIO DI PREVISIONE ANNO 2013",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "BILANCIO PREVISIONI - OBIETTIVO PATTO"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=25852\u0026Portale=10007"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Relazione di gestione rendiconto 2021",
+                  "published_on": "2022-06-22",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/Relazione_Gestione.pdf",
+                      "name": "Relazione di gestione rendiconto 2021",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2013",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO CONSUNTIVO x P.E.G. ANNO 2013 GESTIONE ENTRATA",
+                  "published_on": "2014-06-19",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/BILANCIOCONSUNTIVOxPEGANNO2013GESTIONEENTRATA_001.pdf",
+                      "name": "BILANCIO CONSUNTIVO x P.E.G. ANNO 2013 GESTIONE ENTRATA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "BILANCIO CONSUNTIVO ANNO 2013 GESTIONE ENTRATA",
+                  "published_on": "2014-06-19",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/BILANCIOCONSUNTIVOANNO2013GESTIONEENTRATA.pdf",
+                      "name": "BILANCIO CONSUNTIVO ANNO 2013 GESTIONE ENTRATA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "BILANCIO CONSUNTIVO x P.E.G. ANNO 2013 GESTIONE SPESA",
+                  "published_on": "2014-06-19",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/BILANCIOCONSUNTIVOxPEGANNO2013GESTIONESPESA.pdf",
+                      "name": "BILANCIO CONSUNTIVO x P.E.G. ANNO 2013 GESTIONE SPESA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CONTO ECONOMICO ANNO 2013",
+                  "published_on": "2014-06-24",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/CONTOECONOMICOANNO2013.pdf",
+                      "name": "CONTO ECONOMICO ANNO 2013",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RELAZIONE CONTO CONSUNTIVO 2013",
+                  "published_on": "2014-06-24",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/RELAZIONEALRENDICONTODELLAGESTIONE2013.pdf",
+                      "name": "RELAZIONE CONTO CONSUNTIVO 2013",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2012",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "RENDICONTO ESERCIZIO FINANZIARIO 2012",
+                  "published_on": "2013-09-26",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/CONTOCONSUNTIVOANNO2012.pdf",
+                      "name": "RENDICONTO ESERCIZIO FINANZIARIO 2012",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "CONTO CONSUNTIVO"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=64628\u0026Portale=10007"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti al 31-03-2026",
+                  "published_on": "2026-04-28",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/Pagamenti2026-ComunediInvorio.pdf",
+                      "name": "Pagamenti al 31-03-2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pagamenti al 30-06-2026",
+                  "published_on": "2026-07-28",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/Pagamenti2026-ComunediInvorio1.xlsx",
+                      "name": "Pagamenti al 30-06-2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "pagamenti 4 TRIM 2025",
+                  "published_on": "2026-01-27",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/Pagamenti4-TRIMESTRE_2025-ComunediInvorio6.xlsx",
+                      "name": "pagamenti 4 TRIM 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "3_TRIM_2025_Pagamenti-Comune di Invorio",
+                  "published_on": "2025-11-22",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/Pagamenti2025-ComunediInvorio5.xlsx",
+                      "name": "3_TRIM_2025_Pagamenti-Comune di Invorio",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Pagamenti al 30/09/2026 art. 4 bis, c. 2 D.Lgs. 33/2013"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=25860\u0026Portale=10007"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2026_3_TRIM_Indice di tempestivit\u00E0 pagamenti",
+                  "published_on": "2026-10-27",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/3_TRIM_2026_Indiceditempestivitpagamenti.pdf",
+                      "name": "2026_3_TRIM_Indice di tempestivit\u00E0 pagamenti",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2026_2_TRIM_Indice di tempestivit\u00E0 pagamenti",
+                  "published_on": "2026-07-28",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/2_TRIM_Indiceditempestivitpagamenti_004.pdf",
+                      "name": "2026_2_TRIM_Indice di tempestivit\u00E0 pagamenti",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2026_1_TRIM_Indice di tempestivit\u00E0 pagamenti",
+                  "published_on": "2026-04-28",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/1_TRIM_Indiceditempestivitpagamenti_002.pdf",
+                      "name": "2026_1_TRIM_Indice di tempestivit\u00E0 pagamenti",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Comunicazione dello Stock del Debito Commerciale al 31 Dicembre alla Data del 31/12/2019"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=25851\u0026Portale=10007"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2012",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2011",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "without_period_withheld": 1,
+          "withheld_formats": [
+            "PDF"
+          ]
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=25828\u0026Portale=10007"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026/2028",
+                  "published_on": "2026-05-12",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/PIAO_PIANO_INTEGRATO_DI_ATTIVITA_ORGANIZZAZIONE_2026-2028_001.pdf",
+                      "name": "PIAO 2026/2028",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025/2027",
+                  "published_on": "2025-04-22",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/PIAO_2025-2027_001.pdf",
+                      "name": "PIAO 2025/2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE 2024-2026",
+                  "published_on": "2024-04-04",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/Invorio_PIAO_2024-2026_001.pdf",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE 2024-2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=25822\u0026Portale=10007"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2_TRIM_2026_tassi assenza",
+                  "published_on": "2026-08-13",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/2026_tassoassenza_2_TRIM.pdf",
+                      "name": "2_TRIM_2026_tassi assenza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "1_TRIM_2026_tassi assenza",
+                  "published_on": "2026-08-13",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/2026_tassoassenza_1_TRIM.pdf",
+                      "name": "1_TRIM_2026_tassi assenza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2013",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "dati assenze personale 2013",
+                  "published_on": "2014-01-28",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/Dati-assenzepersonale_2013.ods",
+                      "name": "dati assenze personale 2013",
+                      "format": "ODS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=25854\u0026Portale=10007"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ELENCO INVENTARIO anno 2023 MODELLO A -B - C",
+                  "published_on": "2024-05-14",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/ELENCO_INVENTARIO_MODELLO_A-B-C_USOPUBBLICO_PER_NATURA.XLS",
+                      "name": "ELENCO INVENTARIO anno 2023 MODELLO A -B - C",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "inventario 2020",
+                  "published_on": "2021-06-04",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/inventario2020.xlsx",
+                      "name": "inventario 2020",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "dettaglio interventi di manutenzione capitalizzati",
+            "fabbricati demaniali",
+            "fabbricati patrimoniali disponibili",
+            "fabbricati patrimoniali indisponibili",
+            "opere demaniali",
+            "terreni demaniali",
+            "terreni patrimoniali disponibili",
+            "terreni patrimoniali indisponibili"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=69750\u0026Portale=10007"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=25803\u0026Portale=10007"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=25804\u0026Portale=10007"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSSA RIFIUTI PIANO ECONOMICO FINANZIARIO PEF 2022-2025",
+                  "published_on": "2023-01-20",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/TASSA_RIFIUTI_PIANO_ECONOMICO_FINANZIARIO_PEF_2022-2025.pdf",
+                      "name": "TASSSA RIFIUTI PIANO ECONOMICO FINANZIARIO PEF 2022-2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PEF_2024/2025",
+                  "published_on": "2024-05-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/PEF_2024-2025.pdf",
+                      "name": "PEF_2024/2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=25808\u0026Portale=10007",
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=25863\u0026Portale=10007",
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=25832\u0026Portale=10007"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE (PIAO) 2026/2028.",
+                  "published_on": "2026-08-21",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/PIAO_2026.pdf",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE (PIAO) 2026/2028.",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE (PIAO) 2026/2028. - integrazione",
+                  "published_on": "2026-10-21",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/GC-2026-00121.PDF",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE (PIAO) 2026/2028. - integrazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028",
+                  "published_on": "2026-05-12",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/PIAO_PIANO_INTEGRATO_DI_ATTIVITA_ORGANIZZAZIONE_2026-2028_002.pdf",
+                      "name": "PIAO 2026/2028",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025/2027",
+                  "published_on": "2025-04-22",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/PIAO_2025-2027_002.pdf",
+                      "name": "PIAO 2025/2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE 2024-2026",
+                  "published_on": "2024-04-04",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/Invorio_PIAO_2024-2026_003.pdf",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE 2024-2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE 2024-2026",
+                  "published_on": "2024-04-04",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/Invorio_PIAO_2024-2026_002.pdf",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE 2024-2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     },
@@ -9625,6 +10269,7 @@
       "discovered_at": "2026-12-19T09:36:42+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11765,151 +12410,12 @@
       "name": "Nebbiuno",
       "platform": "siscom",
       "transparency_url": "https://www.comune.nebbiuno.no.it/Home/Menu?IDVoceMenu=95492",
-      "discovered_at": "2026-12-21T06:38:46+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": []
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": []
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95607"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95542"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95571"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95556"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95535"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95574"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95583"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95520"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95521"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95527",
-            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95595",
-            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95528"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T08:59:18+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "003106",
@@ -11919,6 +12425,7 @@
       "discovered_at": "2026-12-19T09:37:33+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -14652,6 +15159,7 @@
       "discovered_at": "2026-12-19T09:37:40+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -16429,9 +16937,10 @@
       "name": "Orta San Giulio",
       "platform": "siscom",
       "transparency_url": "https://www.comune.ortasangiulio.no.it/Menu?IDVoceMenu=272975",
-      "discovered_at": "2026-12-19T09:38:02+00:00",
+      "discovered_at": "2026-12-21T08:59:20+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -16759,7 +17268,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -16964,7 +17473,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 126,
+              "item_count": 124,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -17177,23 +17686,12 @@
                   ]
                 },
                 {
-                  "title": "Planimetria P.D.R. e delimitazione territorio interessato \u00B7 Pianificazione e governo del territorio",
+                  "title": "Planimetria P.D.R. e delimitazione territorio interessato (2,13 MB - Pubblicato il 22/02/2014) Planimetria P.D.R. e delimitazione territorio interessato \u00B7 Pianificazione e governo del territorio",
                   "published_on": "2014-02-22",
                   "documents": [
                     {
                       "url": "https://www.comune.ortasangiulio.no.it/portals/2101/SiscomArchivio/8/ELABORATON3PLANIMETRIADELIMITAZIONEAREADIINTERVENTO.pdf",
-                      "name": "Planimetria P.D.R. e delimitazione territorio interessato",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Planimetria P.D.R. e delimitazione territorio interessato \u00B7 Pianificazione e governo del territorio",
-                  "published_on": "2014-02-22",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.ortasangiulio.no.it/portals/2101/SiscomArchivio/8/ELABORATON3PLANIMETRIADELIMITAZIONEAREADIINTERVENTO.pdf",
-                      "name": "Planimetria P.D.R. e delimitazione territorio interessato",
+                      "name": "Planimetria P.D.R. e delimitazione territorio interessato (2,13 MB - Pubblicato il 22/02/2014) Planimetria P.D.R. e delimitazione territorio interessato",
                       "format": "PDF"
                     }
                   ]
@@ -18178,23 +18676,12 @@
                   ]
                 },
                 {
-                  "title": "Planimetria P.D.R. e delimitazione territorio interessato",
+                  "title": "Planimetria P.D.R. e delimitazione territorio interessato (2,13 MB - Pubblicato il 22/02/2014) Planimetria P.D.R. e delimitazione territorio interessato",
                   "published_on": "2014-02-22",
                   "documents": [
                     {
                       "url": "https://www.comune.ortasangiulio.no.it/portals/2101/SiscomArchivio/8/ELABORATON3PLANIMETRIADELIMITAZIONEAREADIINTERVENTO.pdf",
-                      "name": "Planimetria P.D.R. e delimitazione territorio interessato",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Planimetria P.D.R. e delimitazione territorio interessato",
-                  "published_on": "2014-02-22",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.ortasangiulio.no.it/portals/2101/SiscomArchivio/8/ELABORATON3PLANIMETRIADELIMITAZIONEAREADIINTERVENTO.pdf",
-                      "name": "Planimetria P.D.R. e delimitazione territorio interessato",
+                      "name": "Planimetria P.D.R. e delimitazione territorio interessato (2,13 MB - Pubblicato il 22/02/2014) Planimetria P.D.R. e delimitazione territorio interessato",
                       "format": "PDF"
                     }
                   ]
@@ -18412,9 +18899,10 @@
       "name": "Paruzzaro",
       "platform": "siscom",
       "transparency_url": "https://www.comune.paruzzaro.no.it/Menu?IDVoceMenu=335170",
-      "discovered_at": "2026-12-19T09:38:46+00:00",
+      "discovered_at": "2026-12-21T09:00:06+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -18758,7 +19246,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -19709,6 +20197,7 @@
       "discovered_at": "2026-12-19T09:39:06+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -20637,9 +21126,10 @@
       "name": "Pisano",
       "platform": "siscom",
       "transparency_url": "https://www.comune.pisano.novara.it/Menu?IDVoceMenu=235200",
-      "discovered_at": "2026-12-19T09:39:19+00:00",
+      "discovered_at": "2026-12-21T09:00:27+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -20651,7 +21141,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -20663,7 +21153,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
@@ -21299,6 +21789,7 @@
       "discovered_at": "2026-12-19T09:39:32+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -22443,6 +22934,7 @@
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -22453,6 +22945,7 @@
       "discovered_at": "2026-12-19T09:41:09+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

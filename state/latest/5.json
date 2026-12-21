@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:51:57+00:00",
+  "updated_at": "2026-12-21T10:36:28+00:00",
   "urls": {
     "http://casalbore.openacta.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=103\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=632": {
       "url": "http://casalbore.openacta.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=103\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=632",
@@ -2391,6 +2391,71 @@
       "reason": "ok",
       "failures": 0
     },
+    "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2024-2026-Delibera.pdf": {
+      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2024-2026-Delibera.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-TEXT",
+      "bytes": 653479,
+      "e_tag": "\u00229f8a7-645597e3c1254-gzip\u0022",
+      "last_modified": "2025-12-07T09:42:12+00:00",
+      "sha256": "4de9f44f47860bbc464bea210b79e45d86ff9b7c0299698e4b3fe782ca5b7c41",
+      "last_changed_at": "2026-12-21T10:36:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2023-Delibera.pdf": {
+      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2023-Delibera.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-TEXT",
+      "bytes": 1690204,
+      "e_tag": "\u002219ca5c-64559a3220a0a-gzip\u0022",
+      "last_modified": "2025-12-07T09:52:31+00:00",
+      "sha256": "ab6db94eb315c3297855ccae5ed974dc27c95ed360280afee4316d4dbf6d2cca",
+      "last_changed_at": "2026-12-21T10:36:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2023-2025.pdf": {
+      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2023-2025.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-IMAGE",
+      "bytes": 500842,
+      "e_tag": "\u00227a46a-6455aef58f05d-gzip\u0022",
+      "last_modified": "2025-12-07T11:25:25+00:00",
+      "sha256": "b685bf697c50cee810a21b3d5d5bf5f6adfd947410e421aaaa15c0d0c3486d09",
+      "last_changed_at": "2026-12-21T10:36:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Regolamento%20edilizio%20comunale.pdf": {
+      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Regolamento%20edilizio%20comunale.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "final_url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Regolamento edilizio comunale.pdf",
+      "content_type": "application/pdf",
+      "detected_format": "PDF-IMAGE",
+      "bytes": 34723529,
+      "e_tag": "\u0022211d6c9-6455ee470ce4c-gzip\u0022",
+      "last_modified": "2025-12-07T16:08:42+00:00",
+      "sha256": "cb1ed7e6787d4585076ec57e19e7c48f23517d5cbc93bb9cd10674c94dd1722d",
+      "last_changed_at": "2026-12-21T10:36:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
     "https://amministrazione-trasparente.comune.messina.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=594514\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
       "url": "https://amministrazione-trasparente.comune.messina.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=594514\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
       "first_seen_at": "2026-12-17T19:31:30+00:00",
@@ -2402,6 +2467,70 @@
       "bytes": 63062,
       "sha256": "1c236deacd51a763f5a5f83327e599dcc78ce687dfecea0e7868e29756ff1c44",
       "last_changed_at": "2026-12-17T19:31:30+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bandi-di-gara-e-contratti/Programma-triennale-OOPP-2025-2027.pdf": {
+      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bandi-di-gara-e-contratti/Programma-triennale-OOPP-2025-2027.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-TEXT",
+      "bytes": 44640,
+      "e_tag": "\u0022ae60-657250656e711-gzip\u0022",
+      "last_modified": "2026-07-21T20:39:52+00:00",
+      "sha256": "3c83d2414c60a5ab0c5cd19c7cd72591b1bc0606135762a7488f71d9ff2886c2",
+      "last_changed_at": "2026-12-21T10:36:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bandi-di-gara-e-contratti/Programma-triennale-OOPP-2026-2028.pdf": {
+      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bandi-di-gara-e-contratti/Programma-triennale-OOPP-2026-2028.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-TEXT",
+      "bytes": 296394,
+      "e_tag": "\u0022485ca-65725065bb93b-gzip\u0022",
+      "last_modified": "2026-07-21T20:39:52+00:00",
+      "sha256": "2e2585e1c23b4c6a8d14660356183059c0d03a8a65e46b0904813f46f8a9ce17",
+      "last_changed_at": "2026-12-21T10:36:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2024-2026.pdf": {
+      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2024-2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-TEXT",
+      "bytes": 2282147,
+      "e_tag": "\u002222d2a3-65df8c7ca1fc3-gzip\u0022",
+      "last_modified": "2026-10-16T17:49:05+00:00",
+      "sha256": "ede37f78b0f8287a02b47292808f8c0f669e89398607e35b52e389b8264f942e",
+      "last_changed_at": "2026-12-21T10:36:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2025-Delibera.pdf": {
+      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2025-Delibera.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-TEXT",
+      "bytes": 308357,
+      "e_tag": "\u00224b485-65df8df9a9325-gzip\u0022",
+      "last_modified": "2026-10-16T17:55:44+00:00",
+      "sha256": "ea41170d3ac4bbd2e59010a45b33ec13aa84e899e62de41404ffa925198d596b",
+      "last_changed_at": "2026-12-21T10:36:28+00:00",
       "reason": "ok",
       "failures": 0
     },
@@ -34826,6 +34955,22 @@
       "reason": "ok",
       "failures": 0
     },
+    "https://www.arpa.marche.it/images/pdf/indicatori_ambientali/DPSIR_site.png": {
+      "url": "https://www.arpa.marche.it/images/pdf/indicatori_ambientali/DPSIR_site.png",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "image/png",
+      "detected_format": "IMAGE",
+      "bytes": 493900,
+      "e_tag": "\u00227894c-5b6a416904a40\u0022",
+      "last_modified": "2020-12-17T07:39:13+00:00",
+      "sha256": "d14da8c0e2b58e566623de48d17d83b8920a8c2c3c2ede82e6ce962b54701441",
+      "last_changed_at": "2026-12-21T10:36:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
     "https://www.ataf.fg.it/wp-content/uploads/2026/08/ORARIO_2_aggiornato_7_settembre_2026.pdf": {
       "url": "https://www.ataf.fg.it/wp-content/uploads/2026/08/ORARIO_2_aggiornato_7_settembre_2026.pdf",
       "first_seen_at": "2026-12-16T16:15:08+00:00",
@@ -35127,6 +35272,46 @@
       "last_checked_at": "2026-12-19T10:42:39+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-19T10:42:39+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/DELIBERA_Num_46_Delibera-copia-conforme.pdf": {
+      "url": "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/DELIBERA_Num_46_Delibera-copia-conforme.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Delibera-35.pdf": {
+      "url": "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Delibera-35.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Patrimonio-indisponibile-Anno-2020.pdf": {
+      "url": "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Patrimonio-indisponibile-Anno-2020.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/tasso-presenze-assenze-4-TRIM.-2025.pdf": {
+      "url": "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/tasso-presenze-assenze-4-TRIM.-2025.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -35718,6 +35903,16 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.bolognola.mc.it/wp-content/blogs.dir/25/files/equilibri-14.pdf": {
+      "url": "https://www.comune.bolognola.mc.it/wp-content/blogs.dir/25/files/equilibri-14.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.bolzanonovarese.no.it/portals/2135/SiscomArchivio/8/BZN%20G6.pdf": {
       "url": "https://www.comune.bolzanonovarese.no.it/portals/2135/SiscomArchivio/8/BZN%20G6.pdf",
       "first_seen_at": "2026-12-19T10:42:39+00:00",
@@ -36194,6 +36389,36 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.camporotondodifiastrone.mc.it/wp-content/blogs.dir/26/files/03_Conto_del_bilancio_spese_2023.pdf": {
+      "url": "https://www.comune.camporotondodifiastrone.mc.it/wp-content/blogs.dir/26/files/03_Conto_del_bilancio_spese_2023.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.camporotondodifiastrone.mc.it/wp-content/blogs.dir/26/files/BeniImmobili-Terreni_CF-00243720430_Anno-2022.pdf": {
+      "url": "https://www.comune.camporotondodifiastrone.mc.it/wp-content/blogs.dir/26/files/BeniImmobili-Terreni_CF-00243720430_Anno-2022.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.camporotondodifiastrone.mc.it/wp-content/blogs.dir/26/files/DUPS-2024_2026_Nota-Aggiornamento.pdf": {
+      "url": "https://www.comune.camporotondodifiastrone.mc.it/wp-content/blogs.dir/26/files/DUPS-2024_2026_Nota-Aggiornamento.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Adozione%20Piano%20relativo%20alle%20alienazioni%20e%20valorizzazioni%20immobiliari2023-2025.PDF": {
       "url": "https://www.comune.canaro.ro.it/portals/1761/SiscomArchivio/8/Adozione%20Piano%20relativo%20alle%20alienazioni%20e%20valorizzazioni%20immobiliari2023-2025.PDF",
       "first_seen_at": "2026-12-20T20:57:40+00:00",
@@ -36274,6 +36499,22 @@
       "failing_since": "2026-12-17T07:53:15+00:00",
       "failures": 0,
       "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.candiolo.torino.it/wp-content/uploads/2026/06/Relazione-al-Rendiconto-e-nota-integrativa_2025.pdf": {
+      "url": "https://www.comune.candiolo.torino.it/wp-content/uploads/2026/06/Relazione-al-Rendiconto-e-nota-integrativa_2025.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-TEXT",
+      "bytes": 1415116,
+      "e_tag": "\u00221597cc-65353a36ae6b8\u0022",
+      "last_modified": "2026-06-03T06:35:49+00:00",
+      "sha256": "2798910f96027237df2f0269d24d2cd1ee5237fcdc46de6737bd09f35e679127",
+      "last_changed_at": "2026-12-21T10:36:28+00:00",
+      "reason": "ok",
+      "failures": 0
     },
     "https://www.comune.canna.cs.it/portals/2330/SiscomArchivio/8/PIAO2025-2027.pdf": {
       "url": "https://www.comune.canna.cs.it/portals/2330/SiscomArchivio/8/PIAO2025-2027.pdf",
@@ -36877,6 +37118,86 @@
       "last_checked_at": "2026-12-19T10:42:39+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-19T10:42:39+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.castelraimondo.mc.it/wp-content/blogs.dir/27/files/Delibera-Giunta-n.-73-del-11.04.2024-PIAO-2024-2026.pdf": {
+      "url": "https://www.comune.castelraimondo.mc.it/wp-content/blogs.dir/27/files/Delibera-Giunta-n.-73-del-11.04.2024-PIAO-2024-2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.castelraimondo.mc.it/wp-content/blogs.dir/27/files/II-TRIMESTRE-2026.pdf": {
+      "url": "https://www.comune.castelraimondo.mc.it/wp-content/blogs.dir/27/files/II-TRIMESTRE-2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.castelraimondo.mc.it/wp-content/blogs.dir/27/files/Nota-integrativa-previsione_2026_2028.pdf": {
+      "url": "https://www.comune.castelraimondo.mc.it/wp-content/blogs.dir/27/files/Nota-integrativa-previsione_2026_2028.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/DELIBERA_Num_47_Delibera-copia-uso-amministrativo.pdf?t=1797846445": {
+      "url": "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/DELIBERA_Num_47_Delibera-copia-uso-amministrativo.pdf?t=1797846445",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n%C2%B018-del-24-04-2025.pdf?t=1797846451": {
+      "url": "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n%C2%B018-del-24-04-2025.pdf?t=1797846451",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-del-Consiglio-Comunale-n%C2%B042-del-21-12-2023.pdf": {
+      "url": "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-del-Consiglio-Comunale-n%C2%B042-del-21-12-2023.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Indicatore-tempestivita-dei-pagamenti-1%C2%B0-trimestre-2026.pdf": {
+      "url": "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Indicatore-tempestivita-dei-pagamenti-1%C2%B0-trimestre-2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Tassi-di-assenza-e-presenza-Settembre-2026.pdf": {
+      "url": "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Tassi-di-assenza-e-presenza-Settembre-2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -37515,6 +37836,26 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.civitanova.mc.it/wp-content/blogs.dir/9/files/01-PR.-TRIENNALE-2025-2027-VAR.-N.-3.pdf": {
+      "url": "https://www.comune.civitanova.mc.it/wp-content/blogs.dir/9/files/01-PR.-TRIENNALE-2025-2027-VAR.-N.-3.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.civitanova.mc.it/wp-content/blogs.dir/9/files/PIAO-II-REV-DOTAZIONE-31.12.2025.pdf": {
+      "url": "https://www.comune.civitanova.mc.it/wp-content/blogs.dir/9/files/PIAO-II-REV-DOTAZIONE-31.12.2025.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.clavesana.cn.it/portals/2301/SiscomArchivio/8/CC-2021-00037.pdf": {
       "url": "https://www.comune.clavesana.cn.it/portals/2301/SiscomArchivio/8/CC-2021-00037.pdf",
       "first_seen_at": "2026-12-19T10:42:39+00:00",
@@ -37639,6 +37980,46 @@
       "last_checked_at": "2026-12-20T01:14:09+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-20T01:14:09+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Piano-degli-indicatori-di-bilancio-e-dei-risultati-attesi-rendiconto-di-gestione-anno-2023.zip": {
+      "url": "https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Piano-degli-indicatori-di-bilancio-e-dei-risultati-attesi-rendiconto-di-gestione-anno-2023.zip",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Prot_12655_2025_avviso_deposito_atti_propos_costit_consor_Cigliano.pdf.p7m": {
+      "url": "https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Prot_12655_2025_avviso_deposito_atti_propos_costit_consor_Cigliano.pdf.p7m",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Relazione-giunta-2024.pdf": {
+      "url": "https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Relazione-giunta-2024.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/all.-B-analisi-del-rischio-3.pdf": {
+      "url": "https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/all.-B-analisi-del-rischio-3.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -38171,12 +38552,52 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.fiastra.mc.it/wp-content/blogs.dir/33/files/DELIBERA_Num_17_Delibera-originale.pdf": {
+      "url": "https://www.comune.fiastra.mc.it/wp-content/blogs.dir/33/files/DELIBERA_Num_17_Delibera-originale.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.finodelmonte.bg.it/portals/1755/SiscomArchivio/8/Contabilit%20economica%20-%202020.pdf": {
       "url": "https://www.comune.finodelmonte.bg.it/portals/1755/SiscomArchivio/8/Contabilit%20economica%20-%202020.pdf",
       "first_seen_at": "2026-12-20T04:48:53+00:00",
       "last_checked_at": "2026-12-20T04:48:53+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-20T04:48:53+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/CONTO-ANNUALE-2023.pdf": {
+      "url": "https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/CONTO-ANNUALE-2023.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/DC-OO.PP_.-2021-2023.pdf": {
+      "url": "https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/DC-OO.PP_.-2021-2023.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/Ulteriori-allegati.pdf": {
+      "url": "https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/Ulteriori-allegati.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -38301,6 +38722,26 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/GC-2026-00025-A1.PDF": {
+      "url": "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/GC-2026-00025-A1.PDF",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/GC12-2025-Delibera_003.pdf": {
+      "url": "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/GC12-2025-Delibera_003.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/IndicatoreTrimTempestivitPagamenti%201-2024.pdf": {
       "url": "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/IndicatoreTrimTempestivitPagamenti%201-2024.pdf",
       "first_seen_at": "2026-12-20T01:14:09+00:00",
@@ -38327,6 +38768,36 @@
       "last_checked_at": "2026-12-20T01:14:09+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-20T01:14:09+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/PIAO%20Francavilla%202025%202027_002.pdf": {
+      "url": "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/PIAO%20Francavilla%202025%202027_002.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/FRASCARO_ORGANIGRAMMA%202026-2028%20anno%202026.pdf": {
+      "url": "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/FRASCARO_ORGANIGRAMMA%202026-2028%20anno%202026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/PIAO%202024-2026_001.pdf": {
+      "url": "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/PIAO%202024-2026_001.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -38457,6 +38928,16 @@
       "last_checked_at": "2026-12-17T19:31:30+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-17T19:31:30+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.gagliole.mc.it/wp-content/blogs.dir/36/files/Entrate-completa.pdf": {
+      "url": "https://www.comune.gagliole.mc.it/wp-content/blogs.dir/36/files/Entrate-completa.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -39224,6 +39705,36 @@
       "last_checked_at": "2026-12-19T02:14:22+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-19T02:14:22+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.macerata.it/wp-content/blogs.dir/78/files/2024primavari.pdf": {
+      "url": "https://www.comune.macerata.it/wp-content/blogs.dir/78/files/2024primavari.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.macerata.it/wp-content/blogs.dir/78/files/Bilancio-di-previsione-2026-2028-Spesa.pdf": {
+      "url": "https://www.comune.macerata.it/wp-content/blogs.dir/78/files/Bilancio-di-previsione-2026-2028-Spesa.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.macerata.it/wp-content/blogs.dir/78/files/Inventario-beni-immobili-2024-parte-1.pdf": {
+      "url": "https://www.comune.macerata.it/wp-content/blogs.dir/78/files/Inventario-beni-immobili-2024-parte-1.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -40168,6 +40679,16 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/Pagamenti-anno-2025-1.pdf": {
+      "url": "https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/Pagamenti-anno-2025-1.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.montechiarodacqui.al.it/portals/1821/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027.docx": {
       "url": "https://www.comune.montechiarodacqui.al.it/portals/1821/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027.docx",
       "first_seen_at": "2026-12-21T04:00:55+00:00",
@@ -40208,12 +40729,147 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/01_Conto_del_bilancio_entrate_2023.pdf": {
+      "url": "https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/01_Conto_del_bilancio_entrate_2023.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/05_Conto_del_bilancio_spese_riepilogo_titoli_2024.pdf": {
+      "url": "https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/05_Conto_del_bilancio_spese_riepilogo_titoli_2024.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/IMMOBILI-2.zip": {
+      "url": "https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/IMMOBILI-2.zip",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/modello_2025_C_4528_1_RALN-1.pdf": {
+      "url": "https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/modello_2025_C_4528_1_RALN-1.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/tassi-di-assenza-e-presenza-primo-trimestre-2026.pdf": {
+      "url": "https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/tassi-di-assenza-e-presenza-primo-trimestre-2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.montefano.mc.it/wp-content/blogs.dir/43/files/DATI-SUI-PAGAMENTI-1--TRIM.-2026.pdf": {
+      "url": "https://www.comune.montefano.mc.it/wp-content/blogs.dir/43/files/DATI-SUI-PAGAMENTI-1--TRIM.-2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.montefano.mc.it/wp-content/blogs.dir/43/files/Fabbisogno_personale_2021_2023.pdf": {
+      "url": "https://www.comune.montefano.mc.it/wp-content/blogs.dir/43/files/Fabbisogno_personale_2021_2023.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.montefano.mc.it/wp-content/blogs.dir/43/files/Programma-alienazioni-206_2018-DC-15-DEL-30_04_2016.pdf": {
+      "url": "https://www.comune.montefano.mc.it/wp-content/blogs.dir/43/files/Programma-alienazioni-206_2018-DC-15-DEL-30_04_2016.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.montefano.mc.it/wp-content/blogs.dir/43/files/Stampa-copia_rendiconto.pdf": {
+      "url": "https://www.comune.montefano.mc.it/wp-content/blogs.dir/43/files/Stampa-copia_rendiconto.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.montelupoalbese.cn.it/portals/2290/SiscomArchivio/4/NTA.pdf": {
       "url": "https://www.comune.montelupoalbese.cn.it/portals/2290/SiscomArchivio/4/NTA.pdf",
       "first_seen_at": "2026-12-19T10:42:39+00:00",
       "last_checked_at": "2026-12-19T10:42:39+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-19T10:42:39+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.montelupone.mc.it/amministrazione-trasparente/amm-aperta-cms?a=sovvenzioni": {
+      "url": "https://www.comune.montelupone.mc.it/amministrazione-trasparente/amm-aperta-cms?a=sovvenzioni",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "final_url": "https://www.comune.montelupone.mc.it/amministrazione-trasparente/amm-aperta-cms/?a=sovvenzioni",
+      "content_type": "text/html",
+      "detected_format": "HTML",
+      "bytes": 202845,
+      "sha256": "826f5eff820dfb72c0135f92500537a553413faea09cdda5e9a8773302026a76",
+      "last_changed_at": "2026-12-21T10:36:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://www.comune.montelupone.mc.it/wp-content/blogs.dir/13/files/Bilancio-di-previsione-2026-2028.zip": {
+      "url": "https://www.comune.montelupone.mc.it/wp-content/blogs.dir/13/files/Bilancio-di-previsione-2026-2028.zip",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.montelupone.mc.it/wp-content/blogs.dir/13/files/PIAO-2024-2026-II.pdf": {
+      "url": "https://www.comune.montelupone.mc.it/wp-content/blogs.dir/13/files/PIAO-2024-2026-II.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.montelupone.mc.it/wp-content/blogs.dir/13/files/Tassi-di-assenza-anno-2024.pdf": {
+      "url": "https://www.comune.montelupone.mc.it/wp-content/blogs.dir/13/files/Tassi-di-assenza-anno-2024.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -40254,6 +40910,26 @@
       "last_checked_at": "2026-12-19T10:42:39+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-19T10:42:39+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.montesangiusto.mc.it/wp-content/blogs.dir/41/files/Indicatore-tempestivita-dei-pagamenti-III-trimestre-2026.pdf": {
+      "url": "https://www.comune.montesangiusto.mc.it/wp-content/blogs.dir/41/files/Indicatore-tempestivita-dei-pagamenti-III-trimestre-2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.montesanmartino.mc.it/wp-content/blogs.dir/21/files/Piano-triennale-O.P.-2025-2027.pdf": {
+      "url": "https://www.comune.montesanmartino.mc.it/wp-content/blogs.dir/21/files/Piano-triennale-O.P.-2025-2027.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -40328,6 +41004,16 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/INDICATORE-TEMPESTIVITA-PAGAMENTI-I-TRIMESTRE-2026.pdf": {
+      "url": "https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/INDICATORE-TEMPESTIVITA-PAGAMENTI-I-TRIMESTRE-2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.morsasco.al.it/portals/1965/SiscomArchivio/8/delibera%20n%2031%20PIAO_Anticorruzione_001.pdf": {
       "url": "https://www.comune.morsasco.al.it/portals/1965/SiscomArchivio/8/delibera%20n%2031%20PIAO_Anticorruzione_001.pdf",
       "first_seen_at": "2026-12-21T04:00:55+00:00",
@@ -40354,6 +41040,46 @@
       "last_checked_at": "2026-12-21T00:30:21+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-21T00:30:21+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/02_Bilancio_spese_2026.pdf": {
+      "url": "https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/02_Bilancio_spese_2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/D.G.C.-n.54_23.10.26_Adoz.-progr.-triennale-OO.PP_.pdf": {
+      "url": "https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/D.G.C.-n.54_23.10.26_Adoz.-progr.-triennale-OO.PP_.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/Delibera-del-Commissario-Straordinario-con-i-poteri-di-Consiglio-n.-18-del-10.12.2025.pdf": {
+      "url": "https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/Delibera-del-Commissario-Straordinario-con-i-poteri-di-Consiglio-n.-18-del-10.12.2025.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/Tassi-assenza-3%C2%B0-trimestre-2026.pdf": {
+      "url": "https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/Tassi-assenza-3%C2%B0-trimestre-2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -41038,6 +41764,36 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/All.-A-PIAO-def.pdf": {
+      "url": "https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/All.-A-PIAO-def.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/DCC_PIANO-ALIEN.IMMOB-2016-2018.pdf": {
+      "url": "https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/DCC_PIANO-ALIEN.IMMOB-2016-2018.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/Delibera-CC-n.50-Approvazione-Bilancio-di-Previsione.pdf": {
+      "url": "https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/Delibera-CC-n.50-Approvazione-Bilancio-di-Previsione.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.pettinengo.bi.it/portals/1890/SiscomArchivio/8/CC-2025-00011.PDF": {
       "url": "https://www.comune.pettinengo.bi.it/portals/1890/SiscomArchivio/8/CC-2025-00011.PDF",
       "first_seen_at": "2026-12-21T00:30:21+00:00",
@@ -41178,6 +41934,16 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/QUADRO-GENERALE-RIASSUNTIVO-10.pdf": {
+      "url": "https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/QUADRO-GENERALE-RIASSUNTIVO-10.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/BilancioConsuntivo-2021-QuadroGeneraleRiassuntivo.pdf": {
       "url": "https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/BilancioConsuntivo-2021-QuadroGeneraleRiassuntivo.pdf",
       "first_seen_at": "2026-12-20T01:14:09+00:00",
@@ -41264,6 +42030,26 @@
       "last_checked_at": "2026-12-19T10:42:39+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-19T10:42:39+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.pioraco.mc.it/wp-content/blogs.dir/50/files/5_Maggio_2026.pdf": {
+      "url": "https://www.comune.pioraco.mc.it/wp-content/blogs.dir/50/files/5_Maggio_2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.pioraco.mc.it/wp-content/blogs.dir/50/files/PARERE-REVISORE-SUL-BILANCIO-PREV.-2026_2028-FIRMATO.pdf": {
+      "url": "https://www.comune.pioraco.mc.it/wp-content/blogs.dir/50/files/PARERE-REVISORE-SUL-BILANCIO-PREV.-2026_2028-FIRMATO.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -41394,6 +42180,26 @@
       "last_checked_at": "2026-12-20T20:57:40+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-20T20:57:40+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Allegato-1.-Sopralluoghi.pdf": {
+      "url": "https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Allegato-1.-Sopralluoghi.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Dati-sui-pagamenti-1%C2%B0-trimestre-2026.pdf": {
+      "url": "https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Dati-sui-pagamenti-1%C2%B0-trimestre-2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -41602,12 +42408,72 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/1-trimestre-2026.xlsx": {
+      "url": "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/1-trimestre-2026.xlsx",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Bilancio-2025_2027-Entrate-2025-formato-aperto-DPCM-22_09_2014.csv": {
+      "url": "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Bilancio-2025_2027-Entrate-2025-formato-aperto-DPCM-22_09_2014.csv",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Previsione-USCITE-2024_sintetico.pdf": {
+      "url": "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Previsione-USCITE-2024_sintetico.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Tempestivita-dei-pagamenti-4.pdf": {
+      "url": "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Tempestivita-dei-pagamenti-4.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/trasparenza/terreni-31-dicembre-2012.pdf": {
+      "url": "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/trasparenza/terreni-31-dicembre-2012.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.portula.bi.it/portals/1488/SiscomArchivio/8/DELIBERAZIONE%20CONSIGLIO%20COMUNALE%20N.13-2011%20-%20PRGC.pdf": {
       "url": "https://www.comune.portula.bi.it/portals/1488/SiscomArchivio/8/DELIBERAZIONE%20CONSIGLIO%20COMUNALE%20N.13-2011%20-%20PRGC.pdf",
       "first_seen_at": "2026-12-21T00:30:21+00:00",
       "last_checked_at": "2026-12-21T00:30:21+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-21T00:30:21+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.potenza-picena.mc.it/wp-content/blogs.dir/15/files/Dati-sui-pagamenti-1-trimestre-2026.pdf": {
+      "url": "https://www.comune.potenza-picena.mc.it/wp-content/blogs.dir/15/files/Dati-sui-pagamenti-1-trimestre-2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -42008,6 +42874,46 @@
       "last_checked_at": "2026-12-19T02:14:22+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-19T02:14:22+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.ripesanginesio.mc.it/wp-content/blogs.dir/54/files/Dati-sui-pagamenti-Trimestre-4-2025.pdf": {
+      "url": "https://www.comune.ripesanginesio.mc.it/wp-content/blogs.dir/54/files/Dati-sui-pagamenti-Trimestre-4-2025.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.ripesanginesio.mc.it/wp-content/blogs.dir/54/files/Indicatore-di-tempestivita-dei-pagamenti-trim-3-2025.pdf": {
+      "url": "https://www.comune.ripesanginesio.mc.it/wp-content/blogs.dir/54/files/Indicatore-di-tempestivita-dei-pagamenti-trim-3-2025.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.ripesanginesio.mc.it/wp-content/blogs.dir/54/files/Parere-Revisore-rendiconto-2024.pdf": {
+      "url": "https://www.comune.ripesanginesio.mc.it/wp-content/blogs.dir/54/files/Parere-Revisore-rendiconto-2024.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.ripesanginesio.mc.it/wp-content/blogs.dir/54/files/Tassi-assenza-presenza-personale-Trim-2-2024.pdf": {
+      "url": "https://www.comune.ripesanginesio.mc.it/wp-content/blogs.dir/54/files/Tassi-assenza-presenza-personale-Trim-2-2024.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -42690,6 +43596,16 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.sanfre.cn.it/portals/1819/SiscomArchivio/8/2022revocamassimapericolositgennaio.pdf": {
+      "url": "https://www.comune.sanfre.cn.it/portals/1819/SiscomArchivio/8/2022revocamassimapericolositgennaio.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.sanfre.cn.it/portals/1819/SiscomArchivio/8/modello_2023_C_6419_1_RALN.pdf": {
       "url": "https://www.comune.sanfre.cn.it/portals/1819/SiscomArchivio/8/modello_2023_C_6419_1_RALN.pdf",
       "first_seen_at": "2026-12-20T01:14:09+00:00",
@@ -43040,6 +43956,66 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.sanseverinomarche.mc.it/wp-content/blogs.dir/12/files/3_RESIDUI-ATTIVI-E-PASSIVI-AL-31.12.2024.pdf": {
+      "url": "https://www.comune.sanseverinomarche.mc.it/wp-content/blogs.dir/12/files/3_RESIDUI-ATTIVI-E-PASSIVI-AL-31.12.2024.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.sanseverinomarche.mc.it/wp-content/blogs.dir/12/files/DCC_00060_25-11-2024.pdf": {
+      "url": "https://www.comune.sanseverinomarche.mc.it/wp-content/blogs.dir/12/files/DCC_00060_25-11-2024.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.sanseverinomarche.mc.it/wp-content/blogs.dir/12/files/MODELLO-A-6.pdf": {
+      "url": "https://www.comune.sanseverinomarche.mc.it/wp-content/blogs.dir/12/files/MODELLO-A-6.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.sanseverinomarche.mc.it/wp-content/blogs.dir/12/files/Pagamenti-per-tipologia-di-spesa-1%C2%B0-trimestre-2026-2.csv": {
+      "url": "https://www.comune.sanseverinomarche.mc.it/wp-content/blogs.dir/12/files/Pagamenti-per-tipologia-di-spesa-1%C2%B0-trimestre-2026-2.csv",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.sanseverinomarche.mc.it/wp-content/blogs.dir/12/files/VARIANTE-GENERALE-AL-PIANO-DI-ZONIZZAZIONE-ACUSTICA-COMUNALE-2024-%E2%80%93-APPROVAZIONE.-.pdf": {
+      "url": "https://www.comune.sanseverinomarche.mc.it/wp-content/blogs.dir/12/files/VARIANTE-GENERALE-AL-PIANO-DI-ZONIZZAZIONE-ACUSTICA-COMUNALE-2024-%E2%80%93-APPROVAZIONE.-.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.sanseverinomarche.mc.it/wp-content/blogs.dir/12/files/dlc_00041_29-09-2025.pdf": {
+      "url": "https://www.comune.sanseverinomarche.mc.it/wp-content/blogs.dir/12/files/dlc_00041_29-09-2025.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/Immobili_CF-00072260953_Anno-2020.csv": {
       "url": "https://www.comune.santagiusta.or.it/portals/2169/SiscomArchivio/8/Immobili_CF-00072260953_Anno-2020.csv",
       "first_seen_at": "2026-12-19T02:14:22+00:00",
@@ -43210,6 +44186,36 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Bilancio-di-previsione-2024.pdf": {
+      "url": "https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Bilancio-di-previsione-2024.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/CALCOLO-CAPACITA-ASSUNZIONALE.pdf": {
+      "url": "https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/CALCOLO-CAPACITA-ASSUNZIONALE.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Nota_integrativa_previsione_2024.pdf": {
+      "url": "https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Nota_integrativa_previsione_2024.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.serole.at.it/portals/2048/SiscomArchivio/8/modello_2025_C_7024_1_RALN%202.pdf": {
       "url": "https://www.comune.serole.at.it/portals/2048/SiscomArchivio/8/modello_2025_C_7024_1_RALN%202.pdf",
       "first_seen_at": "2026-12-20T01:14:09+00:00",
@@ -43236,6 +44242,36 @@
       "last_checked_at": "2026-12-21T04:00:55+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-21T04:00:55+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/30_-indicatori-sintetici.pdf": {
+      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/30_-indicatori-sintetici.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/30_indicatori-sintetici-di-bilancio-1.pdf": {
+      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/30_indicatori-sintetici-di-bilancio-1.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/ALLEGATO-C-_Equilibri_di_bilancio_2024.pdf?t=1797848010": {
+      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/ALLEGATO-C-_Equilibri_di_bilancio_2024.pdf?t=1797848010",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -43726,6 +44762,36 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.tolentino.mc.it/wp-content/blogs.dir/2/files/Delibera-CC-90-2006.pdf": {
+      "url": "https://www.comune.tolentino.mc.it/wp-content/blogs.dir/2/files/Delibera-CC-90-2006.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.tolentino.mc.it/wp-content/blogs.dir/2/files/Elenco-beni-immobili-2026-1.pdf": {
+      "url": "https://www.comune.tolentino.mc.it/wp-content/blogs.dir/2/files/Elenco-beni-immobili-2026-1.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.tolentino.mc.it/wp-content/blogs.dir/2/files/stampe_bilancio_2024.zip": {
+      "url": "https://www.comune.tolentino.mc.it/wp-content/blogs.dir/2/files/stampe_bilancio_2024.zip",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.tollegno.bi.it/portals/1376/SiscomArchivio/8/piao2026-2028_001.pdf": {
       "url": "https://www.comune.tollegno.bi.it/portals/1376/SiscomArchivio/8/piao2026-2028_001.pdf",
       "first_seen_at": "2026-12-21T00:30:21+00:00",
@@ -43822,6 +44888,46 @@
       "last_checked_at": "2026-12-17T19:31:30+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-17T19:31:30+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/BeniImmobili-Terreni_CF-00138790431_Anno-2023.pdf": {
+      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/BeniImmobili-Terreni_CF-00138790431_Anno-2023.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/D.C.C.-45-2025.pdf": {
+      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/D.C.C.-45-2025.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-62-2025.pdf": {
+      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-62-2025.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/indicatore-3-trim2025.pdf": {
+      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/indicatore-3-trim2025.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -44061,6 +45167,36 @@
       "reason": "ok",
       "failures": 0
     },
+    "https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/DELIBERA_Num_17__Allegato1_Analisi-dei-rischi.xlsx": {
+      "url": "https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/DELIBERA_Num_17__Allegato1_Analisi-dei-rischi.xlsx",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Indicatore-tempestivita-dei-pagamenti-1%C2%B0-trimestre-2026.pdf": {
+      "url": "https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Indicatore-tempestivita-dei-pagamenti-1%C2%B0-trimestre-2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/MOBILI-1.zip": {
+      "url": "https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/MOBILI-1.zip",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.usellus.or.it/portals/1768/SiscomArchivio/8/Indicatore%20Tempestivit%20pagamenti%202%20Trimestre%202026_signed.pdf": {
       "url": "https://www.comune.usellus.or.it/portals/1768/SiscomArchivio/8/Indicatore%20Tempestivit%20pagamenti%202%20Trimestre%202026_signed.pdf",
       "first_seen_at": "2026-12-19T02:14:22+00:00",
@@ -44077,6 +45213,56 @@
       "last_checked_at": "2026-12-19T02:14:22+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-19T02:14:22+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/2021-02-08_mattm_rsa_web.pdf": {
+      "url": "https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/2021-02-08_mattm_rsa_web.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Costo-del-personale-a-tempo-ideterminato-anno-2024.pdf": {
+      "url": "https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Costo-del-personale-a-tempo-ideterminato-anno-2024.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/DELIBERA_Num_13_Delibera-copia-conforme.pdf": {
+      "url": "https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/DELIBERA_Num_13_Delibera-copia-conforme.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/PIAO_2025_2027-USSITA.pdf": {
+      "url": "https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/PIAO_2025_2027-USSITA.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Rendiconto-2025_n.47_allegati.zip": {
+      "url": "https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Rendiconto-2025_n.47_allegati.zip",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -45083,6 +46269,346 @@
       "last_changed_at": "2026-12-19T10:42:39+00:00",
       "reason": "ok",
       "failures": 0
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/PEF_2024-2025.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/PEF_2024-2025.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/PIAO_2025-2027_002.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/PIAO_2025-2027_002.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/Pagamenti2026-ComunediInvorio.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10007/SiscomArchivio/8/Pagamenti2026-ComunediInvorio.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10009/SiscomArchivio/8/DUP_2025_2027_001.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10009/SiscomArchivio/8/DUP_2025_2027_001.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10009/SiscomArchivio/8/LP002060700542024002triennalepubblicato.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10009/SiscomArchivio/8/LP002060700542024002triennalepubblicato.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10009/SiscomArchivio/8/MombercelliTassiDic22.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10009/SiscomArchivio/8/MombercelliTassiDic22.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10011/SiscomArchivio/8/indicatoretrimtemppagamenti3trim2021.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10011/SiscomArchivio/8/indicatoretrimtemppagamenti3trim2021.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10016/SiscomArchivio/8/VinchioDCC3del16_04_2025ApprRendiconto24.PDF": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10016/SiscomArchivio/8/VinchioDCC3del16_04_2025ApprRendiconto24.PDF",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10016/SiscomArchivio/8/VinchioDCC3del19_04_2024Rendiconto23Spese1.PDF": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10016/SiscomArchivio/8/VinchioDCC3del19_04_2024Rendiconto23Spese1.PDF",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10079/SiscomArchivio/8/PIAO2025_27_002.PDF": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10079/SiscomArchivio/8/PIAO2025_27_002.PDF",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10081/SiscomArchivio/8/Tassiassenza-presenzaAPRILE2026.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10081/SiscomArchivio/8/Tassiassenza-presenzaAPRILE2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10094/SiscomArchivio/8/PianotriennalePragelato2021_2023.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10094/SiscomArchivio/8/PianotriennalePragelato2021_2023.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10094/SiscomArchivio/8/indicatore_tempestivita_pagamenti_1_trimestre_2026.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10094/SiscomArchivio/8/indicatore_tempestivita_pagamenti_1_trimestre_2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10095/SiscomArchivio/8/DichiarazioneTempestivitpagamentiIIITrim2024.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10095/SiscomArchivio/8/DichiarazioneTempestivitpagamentiIIITrim2024.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10095/SiscomArchivio/8/biennale_cesana_2022-23_agg_nov22.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10095/SiscomArchivio/8/biennale_cesana_2022-23_agg_nov22.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10096/SiscomArchivio/8/biennale_sestriere_2022-23_agg_nov22.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10096/SiscomArchivio/8/biennale_sestriere_2022-23_agg_nov22.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10097/SiscomArchivio/8/1All10contodelbilancioentrate2018.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10097/SiscomArchivio/8/1All10contodelbilancioentrate2018.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10097/SiscomArchivio/8/4Gestionedellespese-All10.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10097/SiscomArchivio/8/4Gestionedellespese-All10.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10097/SiscomArchivio/8/Pagamential30_09_2022ComunediClaviere.CSV": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10097/SiscomArchivio/8/Pagamential30_09_2022ComunediClaviere.CSV",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10098/SiscomArchivio/8/Pagamenti2026-ComunediSauzedOulx3Trimestre2026.CSV": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10098/SiscomArchivio/8/Pagamenti2026-ComunediSauzedOulx3Trimestre2026.CSV",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10099/SiscomArchivio/8/DichiarazioneTempestivitpagamentiIVTrim2024.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10099/SiscomArchivio/8/DichiarazioneTempestivitpagamentiIVTrim2024.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10099/SiscomArchivio/8/trienn_sauze_cesana_23-25_mar23.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10099/SiscomArchivio/8/trienn_sauze_cesana_23-25_mar23.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/2023-000127-2.PDF": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/2023-000127-2.PDF",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/Pagamenti2025-ComunediCastelnuovoDonBosco2TRIMESTRE.CSV": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/Pagamenti2025-ComunediCastelnuovoDonBosco2TRIMESTRE.CSV",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/Pagamenti2026-ComunediCastellAlferoItrim2026.CSV": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/Pagamenti2026-ComunediCastellAlferoItrim2026.CSV",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC65del15_11_23PianoAlieValorImmImmobili.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC65del15_11_23PianoAlieValorImmImmobili.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10137/SiscomArchivio/8/RevigliascoDGC58del15_11_23BilPrev24_26Entrate.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10137/SiscomArchivio/8/RevigliascoDGC58del15_11_23BilPrev24_26Entrate.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10137/SiscomArchivio/8/Revigliascomodello_2023_C_5935_1_RALN.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10137/SiscomArchivio/8/Revigliascomodello_2023_C_5935_1_RALN.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10140/SiscomArchivio/8/modello_2022_C_6545_1_RALN.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10140/SiscomArchivio/8/modello_2022_C_6545_1_RALN.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10143/SiscomArchivio/8/2025IITRIMINDICATORETRIMESTRALEDITEMPESTIVITA.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10143/SiscomArchivio/8/2025IITRIMINDICATORETRIMESTRALEDITEMPESTIVITA.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10143/SiscomArchivio/8/4_Approvazionerendiconto2024estatopatrimoniale-.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10143/SiscomArchivio/8/4_Approvazionerendiconto2024estatopatrimoniale-.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10184/SiscomArchivio/8/PresenzeAssenze2026.pdf": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10184/SiscomArchivio/8/PresenzeAssenze2026.pdf",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/APPROVAZIONE%20DELLO%20SCHEMA%20DI%20RENDICONTO%202022.zip": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/APPROVAZIONE%20DELLO%20SCHEMA%20DI%20RENDICONTO%202022.zip",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/Documento%20unico%20di%20programmazione%20DUP%20-%20periodo%202023-2025.zip": {
+      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/Documento%20unico%20di%20programmazione%20DUP%20-%20periodo%202023-2025.zip",
+      "first_seen_at": "2026-12-21T10:36:28+00:00",
+      "last_checked_at": "2026-12-21T10:36:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-21T10:36:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
     },
     "https://zafferana-etnea.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13166089\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
       "url": "https://zafferana-etnea.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13166089\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",

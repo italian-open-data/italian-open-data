@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Quadri"
 landing_page: https://amministrazione-trasparente.comune.quadri.ch.it/trasparenza/dati-sui-pagamenti/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/1-trimestre-2026.xlsx
+        declared_format: XLSX
+      - url: https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/2-trimestre-2026.xlsx
+        declared_format: XLSX
+      - url: https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/3-trimestre-2026.xlsx
+        declared_format: XLSX
+  - period: "2025-Q3"
+    distributions:
+      - url: https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/1-trimestre-2025.xlsx
+        declared_format: XLSX
+      - url: https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/2-trimestre-2025.xlsx
+        declared_format: XLSX
+      - url: https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/3-trimestre-2025.xlsx
+        declared_format: XLSX
+  - period: "2024-Q4"
+    distributions:
+      - url: https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/1-trimestre-2024.xlsx
+        declared_format: XLSX
+      - url: https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/2-trimestre-2024.xlsx
+        declared_format: XLSX
+      - url: https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/3-trimestre-2024.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Celle Enomondo"
 landing_page: https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=90449&Portale=10136
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleeDGC63del18_11_25OOPP26_28.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDGC65del14_11_24PianoOOPP25_27.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelelEDGC12del25_03_24Strade.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC66del15_11_23PianoOOPP24_26.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 10 more publications whose title gives no period, e.g. 'Efficientamento energetico edifici comunali - Progetto esecutivo'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:43:20+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11,6 +11,7 @@
       "discovered_at": "2026-12-19T00:58:54+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -931,6 +932,7 @@
       "discovered_at": "2026-12-19T00:59:26+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2326,6 +2328,7 @@
       "discovered_at": "2026-12-19T01:00:46+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2899,6 +2902,7 @@
       "discovered_at": "2026-12-19T01:05:37+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4106,6 +4110,7 @@
       "discovered_at": "2026-12-19T01:08:15+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4843,6 +4848,7 @@
       "discovered_at": "2026-12-19T01:09:15+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -5111,6 +5117,7 @@
       "discovered_at": "2026-12-19T01:09:48+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -5503,6 +5510,7 @@
       "discovered_at": "2026-12-19T01:10:21+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6209,155 +6217,646 @@
       "name": "Montenerodomo",
       "platform": "wordpress-agid",
       "transparency_url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/",
-      "discovered_at": "2026-12-19T01:15:38+00:00",
+      "discovered_at": "2026-12-21T10:20:06+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.montenerodomo.ch.it/trasparenza/bilancio-preventivo-e-consuntivo/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2025-2027.pdf",
+                      "name": "Bilancio di previsione triennale 2025-2027",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2025-2027-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 7 del 24/02/2025)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2024-2026.pdf",
+                      "name": "Bilancio di previsione triennale 2024-2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2024-2026-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 8 del 11/04/2024)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2023-2025.pdf",
+                      "name": "Bilancio di previsione triennale 2023-2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2023-2025-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 10 del 28/04/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.montenerodomo.ch.it/trasparenza/bilancio-preventivo-e-consuntivo/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della gestione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2024.pdf",
+                      "name": "Conto consuntivo 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2024-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 11 del 05/05/2025)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della gestione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2023.pdf",
+                      "name": "Conto consuntivo 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2023-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 17 del 21/06/2024)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della gestione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2022.pdf",
+                      "name": "Conto consuntivo 2022",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2022-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 13 del 15/06/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.montenerodomo.ch.it/trasparenza/dati-sui-pagamenti/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti-1-trimestre-2024.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti-2-trimestre-2024.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti-3-trimestre-2024.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti-4-trimestre-2024.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti-1-trimestre-2023.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti-2-trimestre-2023.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti-3-trimestre-2023.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti-4-trimestre-2023.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti-1-trimestre-2022.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti-2-trimestre-2022.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti-3-trimestre-2022.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti-4-trimestre-2022.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.montenerodomo.ch.it/trasparenza/indicatore-di-tempestivita-dei-pagamenti/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Indicatore di tempestivit\u00E0 dei pagamenti"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.montenerodomo.ch.it/trasparenza/atti-di-concessione/"
           ],
           "editions": [],
           "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "without_period_withheld": 1,
+          "withheld_formats": []
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.montenerodomo.ch.it/trasparenza/dotazione-organica/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2025-2027.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dotazione organica",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Personale/Piano-triennale-dei-fabbisogni-di-personale-Annualita-2024-2026.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dotazione organica",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Personale/Piano-triennale-dei-fabbisogni-di-personale-Annualita-2023-2025.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.montenerodomo.ch.it/trasparenza/tassi-di-assenza/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Tassi di assenza"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.montenerodomo.ch.it/trasparenza/patrimonio-immobiliare/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Beni-immobili-e-gestione-patrimonio/Patrimonio-immobiliare-Anno-2024.pdf",
+                      "name": "Consulta l\u2019elenco del patrimonio immobiliare dell\u2019Ente riferito all\u2019anno 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Beni-immobili-e-gestione-patrimonio/Patrimonio-immobiliare-Anno-2023.pdf",
+                      "name": "Consulta l\u2019elenco del patrimonio immobiliare dell\u2019Ente riferito all\u2019anno 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Beni-immobili-e-gestione-patrimonio/Patrimonio-immobiliare-Anno-2022.pdf",
+                      "name": "Consulta l\u2019elenco del patrimonio immobiliare dell\u2019Ente riferito all\u2019anno 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Beni-immobili-e-gestione-patrimonio/Patrimonio-immobiliare-Anno-2021.pdf",
+                      "name": "Consulta l\u2019elenco del patrimonio immobiliare dell\u2019Ente riferito all\u2019anno 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Beni-immobili-e-gestione-patrimonio/Patrimonio-immobiliare-Anno-2020.pdf",
+                      "name": "Consulta l\u2019elenco del patrimonio immobiliare dell\u2019Ente riferito all\u2019anno 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.montenerodomo.ch.it/trasparenza/atti-di-programmazione-delle-opere-pubbliche/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2025-2027.pdf",
+                      "name": "visualizza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2024-2026.pdf",
+                      "name": "visualizza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2023-2025.pdf",
+                      "name": "visualizza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.montenerodomo.ch.it/trasparenza/pianificazione-e-governo-del-territorio/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pianificazione e governo del territorio",
+                  "published_on": "2025-11-05",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.montenerodomo.ch.it/trasparenza/informazioni-ambientali/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Informazioni ambientali",
+                  "published_on": "2025-11-05",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.montenerodomo.ch.it/trasparenza/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/",
             "https://amministrazione-trasparente.comune.montenerodomo.ch.it/trasparenza/prevenzione-della-corruzione/",
             "https://amministrazione-trasparente.comune.montenerodomo.ch.it/trasparenza/piano-della-performance/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2025-2027.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2025-2027.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     },
@@ -6369,6 +6868,7 @@
       "discovered_at": "2026-12-19T01:16:22+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7494,155 +7994,620 @@
       "name": "Pennadomo",
       "platform": "wordpress-agid",
       "transparency_url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/",
-      "discovered_at": "2026-12-19T01:17:10+00:00",
+      "discovered_at": "2026-12-21T10:23:19+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.pennadomo.ch.it/trasparenza/bilancio-preventivo-e-consuntivo/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2026-2028.pdf",
+                      "name": "Bilancio di previsione triennale 2026-2028",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2026-2028-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 6 del 24/02/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2025-2027.pdf",
+                      "name": "Bilancio di previsione triennale 2025-2027",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2025-2027-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 8 del 27/02/2025)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2024-2026.pdf",
+                      "name": "Bilancio di previsione triennale 2024-2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2024-2026-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 6 del 14/03/2024)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.pennadomo.ch.it/trasparenza/bilancio-preventivo-e-consuntivo/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della gestione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2025.pdf",
+                      "name": "Conto consuntivo 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2025-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 9 del 27/06/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della gestione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2024.pdf",
+                      "name": "Conto consuntivo 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2024-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 14 del 29/05/2025)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della gestione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2023.pdf",
+                      "name": "Conto consuntivo 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2023-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 10 del 06/06/2024)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.pennadomo.ch.it/trasparenza/dati-sui-pagamenti/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Dati sui pagamenti"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.pennadomo.ch.it/trasparenza/indicatore-di-tempestivita-dei-pagamenti/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Indicatore di tempestivit\u00E0 dei pagamenti"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.pennadomo.ch.it/trasparenza/atti-di-concessione/"
           ],
           "editions": [],
           "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "without_period_withheld": 1,
+          "withheld_formats": []
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.pennadomo.ch.it/trasparenza/dotazione-organica/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2026-2028.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2025-2027.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dotazione organica",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Personale/Conto-annuale-personale-Anno-2024.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2024-2026.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.pennadomo.ch.it/trasparenza/tassi-di-assenza/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Tassi di assenza"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.pennadomo.ch.it/trasparenza/patrimonio-immobiliare/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Beni-immobili-e-gestione-patrimonio/Patrimonio-immobiliare-Anno-2024.pdf",
+                      "name": "\u2013 Consulta l\u2019elenco del patrimonio immobiliare dell\u2019Ente riferito all\u2019anno 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Beni-immobili-e-gestione-patrimonio/Patrimonio-immobiliare-Anno-2023.pdf",
+                      "name": "\u2013 Consulta l\u2019elenco del patrimonio immobiliare dell\u2019Ente riferito all\u2019anno 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Beni-immobili-e-gestione-patrimonio/Patrimonio-immobiliare-Anno-2022.pdf",
+                      "name": "\u2013 Consulta l\u2019elenco del patrimonio immobiliare dell\u2019Ente riferito all\u2019anno 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.pennadomo.ch.it/trasparenza/atti-di-programmazione-delle-opere-pubbliche/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bandi-di-gara-e-contratti/Programma-triennale-OOPP-2026-2028.pdf",
+                      "name": "visualizza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bandi-di-gara-e-contratti/Programma-triennale-OOPP-2025-2027.pdf",
+                      "name": "visualizza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Bandi-di-gara-e-contratti/Programma-triennale-OOPP-2024-2026.pdf",
+                      "name": "visualizza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.pennadomo.ch.it/trasparenza/pianificazione-e-governo-del-territorio/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pianificazione e governo del territorio",
+                  "published_on": "2025-11-05",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.pennadomo.ch.it/trasparenza/informazioni-ambientali/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Informazioni ambientali",
+                  "published_on": "2025-11-05",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.pennadomo.ch.it/trasparenza/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/",
             "https://amministrazione-trasparente.comune.pennadomo.ch.it/trasparenza/prevenzione-della-corruzione/",
             "https://amministrazione-trasparente.comune.pennadomo.ch.it/trasparenza/piano-della-performance/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2026-2028.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2026-2028.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2025-2027.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2025-2027.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2024-2026.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.pennadomo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2024-2026.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     },
@@ -7654,6 +8619,7 @@
       "discovered_at": "2026-12-19T01:17:50+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -8228,155 +9194,679 @@
       "name": "Quadri",
       "platform": "wordpress-agid",
       "transparency_url": "https://amministrazione-trasparente.comune.quadri.ch.it/",
-      "discovered_at": "2026-12-19T01:18:02+00:00",
+      "discovered_at": "2026-12-21T10:23:20+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.quadri.ch.it/trasparenza/bilancio-preventivo-e-consuntivo/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2026-2028.pdf",
+                      "name": "Bilancio di previsione triennale 2026-2028",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2026-2028-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 3 del 20/03/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2025-2027.pdf",
+                      "name": "Bilancio di previsione triennale 2025-2027",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2025-2027-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 4 del 29/03/2025)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2024-2026.pdf",
+                      "name": "Bilancio di previsione triennale 2024-2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2024-2026-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 5 del 26/03/2024)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.quadri.ch.it/trasparenza/bilancio-preventivo-e-consuntivo/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della gestione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2025.pdf",
+                      "name": "Conto consuntivo 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2025-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 6 del 29/06/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della gestione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2024.pdf",
+                      "name": "Conto consuntivo 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2024-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 10 del 20/06/2025)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della gestione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2023.pdf",
+                      "name": "Conto consuntivo 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2023-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 10 del 08/07/2024)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.quadri.ch.it/trasparenza/dati-sui-pagamenti/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/1-trimestre-2026.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/2-trimestre-2026.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/3-trimestre-2026.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/1-trimestre-2025.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/2-trimestre-2025.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/3-trimestre-2025.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/4-trimestre-2025.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/1-trimestre-2024.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/2-trimestre-2024.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/3-trimestre-2024.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Pagamenti-dell-amministrazione/4-trimestre-2024.xlsx",
+                      "name": "Consulta elenco",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.quadri.ch.it/trasparenza/indicatore-di-tempestivita-dei-pagamenti/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Indicatore di tempestivit\u00E0 dei pagamenti"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.quadri.ch.it/trasparenza/atti-di-concessione/"
           ],
           "editions": [],
           "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "without_period_withheld": 1,
+          "withheld_formats": []
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.quadri.ch.it/trasparenza/dotazione-organica/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2026-2028.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2025-2027.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dotazione organica",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Personale/Conto-annuale-personale-Anno-2024.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2024-2026.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.quadri.ch.it/trasparenza/tassi-di-assenza/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Tassi di assenza"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.quadri.ch.it/trasparenza/patrimonio-immobiliare/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Beni-immobili-e-gestione-patrimonio/Piano-alienazionie-valorizzazioni-immobiliari-Anno-2025.pdf",
+                      "name": "Piano delle alienazioni e delle valorizzazioni immobiliari \u2013 Anno 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.quadri.ch.it/trasparenza/atti-di-programmazione-delle-opere-pubbliche/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Bandi-di-gara-e-contratti/Programma-triennale-OOPP-2026-2028.pdf",
+                      "name": "visualizza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2025-2027.pdf",
+                      "name": "visualizza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2024-2026.pdf",
+                      "name": "visualizza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.quadri.ch.it/trasparenza/pianificazione-e-governo-del-territorio/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pianificazione e governo del territorio",
+                  "published_on": "2025-11-05",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.quadri.ch.it/trasparenza/informazioni-ambientali/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Informazioni ambientali",
+                  "published_on": "2025-11-05",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.quadri.ch.it/trasparenza/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/",
             "https://amministrazione-trasparente.comune.quadri.ch.it/trasparenza/prevenzione-della-corruzione/",
             "https://amministrazione-trasparente.comune.quadri.ch.it/trasparenza/piano-della-performance/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2026-2028.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2026-2028.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2025-2027.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2025-2027.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2024-2026.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.quadri.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2024-2026.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     },
@@ -8388,6 +9878,7 @@
       "discovered_at": "2026-12-19T01:18:48+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -9089,6 +10580,7 @@
       "discovered_at": "2026-12-19T01:20:49+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -10681,6 +12173,7 @@
       "discovered_at": "2026-12-19T01:24:38+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11814,6 +13307,7 @@
       "discovered_at": "2026-12-19T01:28:29+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -12583,6 +14077,7 @@
       "discovered_at": "2026-12-19T01:31:20+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -13033,6 +14528,7 @@
       "discovered_at": "2026-12-19T01:35:49+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -13703,6 +15199,7 @@
       "discovered_at": "2026-12-19T01:37:02+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -14893,6 +16390,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 4,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -15009,155 +16507,617 @@
       "name": "Fallo",
       "platform": "wordpress-agid",
       "transparency_url": "https://amministrazione-trasparente.comune.fallo.ch.it/",
-      "discovered_at": "2026-12-19T01:39:49+00:00",
+      "discovered_at": "2026-12-21T10:24:20+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.fallo.ch.it/trasparenza/bilancio-preventivo-e-consuntivo/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2026-2028.pdf",
+                      "name": "Bilancio di previsione triennale 2026-2028",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2026-2028-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 55 del 19/12/2025)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2025-2027.pdf",
+                      "name": "Bilancio di previsione triennale 2025-2027",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2025-2027-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 9 del 20/01/2025)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2024-2026.pdf",
+                      "name": "Bilancio di previsione triennale 2024-2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2024-2026-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 12 del 17/01/2024)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.fallo.ch.it/trasparenza/bilancio-preventivo-e-consuntivo/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della gestione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2025-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 18 del 30/04/2025)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della gestione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2025.pdf",
+                      "name": "Conto consuntivo 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2024.pdf",
+                      "name": "Conto consuntivo 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2024-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 18 del 30/04/2025)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della gestione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2023.pdf",
+                      "name": "Conto consuntivo 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2023-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 25 del 02/05/2024)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.fallo.ch.it/trasparenza/dati-sui-pagamenti/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Dati sui pagamenti"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.fallo.ch.it/trasparenza/indicatore-di-tempestivita-dei-pagamenti/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Indicatore di tempestivit\u00E0 dei pagamenti"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.fallo.ch.it/trasparenza/atti-di-concessione/"
           ],
           "editions": [],
           "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "without_period_withheld": 1,
+          "withheld_formats": []
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.fallo.ch.it/trasparenza/dotazione-organica/"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2025-2027.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2024-2026.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2023-2025.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Dotazione organica"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.fallo.ch.it/trasparenza/tassi-di-assenza/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Tassi di assenza"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.fallo.ch.it/trasparenza/patrimonio-immobiliare/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Beni-immobili-e-gestione-patrimonio/Piano-alienazionie-valorizzazioni-immobiliari-Anno-2025.pdf",
+                      "name": "Piano delle alienazioni e delle valorizzazioni immobiliari \u2013 Anno 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.fallo.ch.it/trasparenza/atti-di-programmazione-delle-opere-pubbliche/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2026-2028.pdf",
+                      "name": "visualizza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2025-2027.pdf",
+                      "name": "visualizza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2024-2026.pdf",
+                      "name": "visualizza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.fallo.ch.it/trasparenza/pianificazione-e-governo-del-territorio/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pianificazione e governo del territorio",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/PRG-Piano-regolatore-generale.pdf",
+                      "name": "Piano regolatore generale",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/PRG-Regolamento-edilizio.pdf",
+                      "name": "Regolamento edilizio",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/PRG-Norme-tecniche-di-attuazione-NTA.pdf",
+                      "name": "Norme tecniche di attuazione",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Piano-di-Classificazione-Acustica-Delibera.pdf",
+                      "name": "Delibera di approvazione",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Piano-di-Classificazione-Acustica-Fascicolo-misure.pdf",
+                      "name": "Fasciolo delle misure",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Piano-di-Classificazione-Acustica-Regolamento-acustico.pdf",
+                      "name": "Regolamento acustico",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Piano-di-Classificazione-Acustica-Relazione-tecnica.pdf",
+                      "name": "Relazione tecnica generale",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Piano-di-Classificazione-Acustica-Tavole-tecniche.pdf",
+                      "name": "Tavole tecniche",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.itcreative.it/pnrr/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Microzonazione-sismica-Cartografie.pdf",
+                      "name": "Cartografie",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.fallo.ch.it/trasparenza/informazioni-ambientali/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Informazioni ambientali",
+                  "published_on": "2025-11-05",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.fallo.ch.it/trasparenza/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/",
             "https://amministrazione-trasparente.comune.fallo.ch.it/trasparenza/prevenzione-della-corruzione/",
             "https://amministrazione-trasparente.comune.fallo.ch.it/trasparenza/piano-della-performance/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2025-2027.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2025-2027.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2024-2026.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2024-2026.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2023-2025.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.fallo.ch.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2023-2025.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     }

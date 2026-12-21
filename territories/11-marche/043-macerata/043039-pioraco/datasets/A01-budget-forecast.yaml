@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Pioraco"
 landing_page: https://www.comune.pioraco.mc.it/amministrazione-trasparente/bilanci-cms/?bil=bilanci&a=bilanci
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pioraco.mc.it/wp-content/blogs.dir/50/files/D.C.-n.-6-del-27.02.2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.pioraco.mc.it/wp-content/blogs.dir/50/files/NOTA-INTEGRATIVA-BILANCIO-2026_2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.pioraco.mc.it/wp-content/blogs.dir/50/files/PARERE-REVISORE-SUL-BILANCIO-PREV.-2026_2028-FIRMATO.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pioraco.mc.it/wp-content/blogs.dir/50/files/D.C.-n.-6-del-21.02.2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.pioraco.mc.it/wp-content/blogs.dir/50/files/NOTA-INTEGRATIVA-BILANCIO-2025_2027-Consiglio.pdf
+        declared_format: PDF
+      - url: https://www.comune.pioraco.mc.it/wp-content/blogs.dir/50/files/PARERE-REVISORE-BIL-PREVISIONE-25-27-COMUNE-DI-PIORACO.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pioraco.mc.it/wp-content/blogs.dir/50/files/D.C.-n.-4-del-23.02.2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.pioraco.mc.it/wp-content/blogs.dir/50/files/NOTA-INTEGRATIVA-BILANCIO-2024_2026-1.pdf
+        declared_format: PDF
+      - url: https://www.comune.pioraco.mc.it/wp-content/blogs.dir/50/files/Parere_Bilancio_Previsione_2024-2026-firmato.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-20
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

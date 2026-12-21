@@ -6,9 +6,9 @@ ISTAT 043010 · Province of Macerata · Marche · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 8.9 | 10 % | 33.3 % | 1 / 46 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,106 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 68.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/DELIBERA_Num_47_Delibera-copia-uso-amministrativo.pdf?t=1797846445> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Allegati-bilancio-2024-2026.zip> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Parere_Bilancio_Previsione_2024-2026-Catelsantangelo.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n%C2%B052-del-12-12-2024.pdf?t=1797846441> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Allegati-Bilancio-di-Previsione-2025-2027.zip> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Parere-del-Revisiore-Unico-Bilancio-di-Previsione-2025-2027.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Allegati-al-Bilancio-di-Previsione-2026-2028.zip> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Parere-n.17_Bilancio_Previsione_2026-2028.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Deliberazione-del-Consiglio-Comunale-n%C2%B011-del-18-04-2024.pdf?t=1797846454> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Allegati-al-Rendiconto-di-Gestione-2023.zip> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Relazione-dellorgano-di-Revisione.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n%C2%B018-del-24-04-2025.pdf?t=1797846451> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Allegati.zip> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Allegati-1.zip> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Dati-sui-pagamenti-1%C2%B0-trimestre-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Dati-sui-pagamenti-2%C2%B0-trimestre-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Dati-sui-pagamenti-3%C2%B0-trimestre-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Indicatore-tempestivita-dei-pagamenti-1%C2%B0-trimestre-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Indicatore-tempestivita-dei-pagamenti-2%C2%B0-trimestre-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Indicatore-tempestivita-dei-pagamenti-3%C2%B0-trimestre-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/determina-n.306-del-03_12_2021.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Tabella-1-Conto-Annuale-del-personale-anno-2022.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Tabella-12-Conto-Annuale-del-personale-anno-2022.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Tabella-13-Conto-Annuale-del-personale-anno-2022.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Conto-Annuale-2023.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Tassi-di-assenza-e-presenza-Giugno-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Tassi-di-assenza-e-presenza-Maggio-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Tassi-di-assenza-e-presenza-Aprile-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Tassi-di-assenza-e-presenza-Settembre-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Tassi-di-assenza-e-presenza-Agosto-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Tassi-di-assenza-e-presenza-Luglio-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Tassi-di-assenza-e-presenza-Novembre-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Tassi-di-assenza-e-presenza-Ottobre-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Programma-triennale-dei-lavori-2022-2024_2023-03-17_DCC-n6_Approvazione.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Programma-triennale-dei-lavori-2022-2024_2022-05-26_DCC-n25_Aggiornamento.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Programma-triennale-dei-lavori-2022-2024_2022-07-28_DCC-n32_Aggiornamento.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Programma-biennale-degli-acquisti-di-forniture-e-servizi-2023-2024.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Parere-ANAC.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-del-Consiglio-Comunale-n%C2%B042-del-21-12-2023.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Programma-triennale-dei-lavori-2024-2026_2023-07-13_DCC-n29_Approvazione.pdf> | blocked_by_robots | 2026-12-21 |
+| A11 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n.13-del-11-05-2023.pdf> | blocked_by_robots | 2026-12-21 |
+| A11 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/PEF-2022-2025.pdf> | blocked_by_robots | 2026-12-21 |
+| A11 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n.27-del-26-05-2022.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/PIAO-2023-2025-1.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/PIAO-2026_2028-CASTELSANTANGELO-SUL-NERA.pdf> | blocked_by_robots | 2026-12-21 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 6 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2025 | 2025 | HTML | 1 / 1 | 68.3 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 5 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 8 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 7 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 2 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +137,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A08, A10, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

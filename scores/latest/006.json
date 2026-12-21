@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T06:51:44+00:00",
+  "generated_at": "2026-12-21T10:36:16+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T06:51:57+00:00",
+  "links_checked_at": "2026-12-21T10:36:28+00:00",
   "municipalities": [
     {
       "istat_code": "006001",
@@ -39749,19 +39749,21 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/006-alessandria/006059-cerrina-monferrato",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 30,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 6,
+      "missing": 3,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 0,
+      "links_total": 18,
       "links_working": 0,
       "datasets": [
         {
@@ -39772,16 +39774,57 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2021",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006059-cerrina-monferrato/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/PROSPETTOSINTETICOBILANCIODIPREVISIONE2019.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/PROSPETTOSINTETICOBILANCIODIPREVISIONE2020.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/PROSPETTOSINTETICOBILANCIODIPREVISIONE2021.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A02",
@@ -39810,16 +39853,57 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006059-cerrina-monferrato/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/Pagamenti2026-ComunediCerrinaMonferrato_001.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/Pagamenti2026-ComunediCerrinaMonferrato_IItrim2026.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/58922-4-art4-bis-20210101-202609302.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -39829,16 +39913,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006059-cerrina-monferrato/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/indicatoretempestivitpagamentiITRIMESTRE2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/indicatoretempestivitpagamentiIITRIMESTRE2026.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/indicatore_tempestivita_pagamenti_III_TRIMESTRE_2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -39867,16 +39992,57 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006059-cerrina-monferrato/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/modello_2023_C_2212_1_RALN7.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/modello_2024_C_2212_1_RALN_certificato.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/modello_2025_C_2212_1_RALN8.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -39886,16 +40052,57 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q2",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006059-cerrina-monferrato/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/TrasparenzaPresenzeAssenze20244trimestre.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/TrasparenzaPresenzeAssenze2025PRIMOTRIMESTRE.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/MX-C304WH_20250716_165505.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -39905,16 +40112,57 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006059-cerrina-monferrato/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/elencoinventariomodelloc_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/elencoinventariomodelloc_003.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/MODELLO_C_PATRIM_DISP.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -39924,8 +40172,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -39933,7 +40182,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006059-cerrina-monferrato/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -39943,14 +40194,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006059-cerrina-monferrato/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -39960,14 +40214,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006059-cerrina-monferrato/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -45557,21 +45814,21 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/006-alessandria/006068-felizzano",
-      "publication_index": 8.9,
-      "coverage_index": 11.1,
-      "census_progress": 30,
+      "publication_index": 7.8,
+      "coverage_index": 9.1,
+      "census_progress": 36.7,
       "categories": {
-        "A": 8.9,
+        "A": 7.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
-      "missing": 1,
+      "published": 9,
+      "missing": 2,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 33,
+      "links_total": 34,
       "links_working": 1,
       "datasets": [
         {
@@ -46136,14 +46393,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006068-felizzano/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -46153,16 +46413,47 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006068-felizzano/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.felizzano.al.it/portals/2131/SiscomArchivio/8/piao%202022_2024%201.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -47057,21 +47348,21 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/006-alessandria/006070-francavilla-bisio",
-      "publication_index": 11.3,
-      "coverage_index": 11.1,
-      "census_progress": 30,
+      "publication_index": 10.7,
+      "coverage_index": 10,
+      "census_progress": 33.3,
       "categories": {
-        "A": 11.3,
+        "A": 10.7,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 49,
+      "links_total": 58,
       "links_working": 1,
       "datasets": [
         {
@@ -47725,16 +48016,87 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006070-francavilla-bisio/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/PIAO%202024%202026_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/GC-2024-00011_003.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/PIAO%202024%202026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/GC12-2025-Delibera_003.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/PIAO%20Francavilla%202025%202027_003.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/PIAO%20Francavilla%202025%202027_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/PIAO%202026-2028.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T01:14:09+00:00"
+            },
+            {
+              "url": "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/GC-2026-00025.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-20T01:14:09+00:00"
+            },
+            {
+              "url": "https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/GC-2026-00025-A1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -48063,21 +48425,21 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/006-alessandria/006071-frascaro",
-      "publication_index": 16.1,
-      "coverage_index": 20,
-      "census_progress": 16.7,
+      "publication_index": 8,
+      "coverage_index": 8.3,
+      "census_progress": 40,
       "categories": {
-        "A": 16.1,
+        "A": 8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 5,
-      "missing": 0,
+      "published": 9,
+      "missing": 3,
       "not_applicable": 0,
-      "to_verify": 25,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 13,
+      "links_total": 27,
       "links_working": 1,
       "datasets": [
         {
@@ -48330,7 +48692,7 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 75,
+          "score": 71.7,
           "availability": {
             "points": 30,
             "max": 30
@@ -48344,15 +48706,15 @@
             "max": 25
           },
           "completeness": {
-            "points": 10,
+            "points": 6.7,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2025",
-          "latest_available_period": "2025",
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "best_format": "HTML",
@@ -48376,16 +48738,62 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006071-frascaro/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/GC-2024-00012_001.doc",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/PIAO%202024-2026_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/PIAO_2025-2027_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/FRASCARO_ORGANIGRAMMA%202026-2028%20anno%202026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -48395,16 +48803,57 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006071-frascaro/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/Tasso%20Assenze%20I%20Trimestre%202026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/Tasso%20Assenze%20II%20Trimestre%202026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/Tasso%20Assenze%20III%20Trimestre%202026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -48414,8 +48863,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -48423,7 +48873,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006071-frascaro/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
+          ]
         },
         {
           "id": "A09",
@@ -48433,8 +48885,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -48442,7 +48895,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006071-frascaro/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -48452,14 +48907,42 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006071-frascaro/datasets/A10-town-planning.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/DichUffTecnart39c1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/DichUffTecnart39c2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A11",
@@ -48469,14 +48952,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006071-frascaro/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -48486,16 +48972,67 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006071-frascaro/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/GC-2023-00015.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/PIAO.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/TabellaAMappaturadeiprocessi2023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/PIAO_2025-2027_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.comune.frascaro.al.it/portals/1978/SiscomArchivio/8/GC%20n%208_2026_Approvazione%20PIAO%202026-2028.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",

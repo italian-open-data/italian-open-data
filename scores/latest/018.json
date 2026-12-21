@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T07:45:31+00:00",
+  "generated_at": "2026-12-21T10:36:16+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T06:51:57+00:00",
+  "links_checked_at": "2026-12-21T10:36:28+00:00",
   "municipalities": [
     {
       "istat_code": "018001",
@@ -94042,20 +94042,22 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/018-pavia/018159-torre-d-isola",
-      "census_progress": 0,
+      "publication_index": 8,
+      "coverage_index": 8.3,
+      "census_progress": 40,
       "categories": {
-        "A": null,
+        "A": 8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 5,
+      "missing": 7,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 14,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -94065,8 +94067,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -94074,7 +94077,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/018-pavia/018159-torre-d-isola/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A02",
@@ -94084,8 +94089,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -94093,7 +94099,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/018-pavia/018159-torre-d-isola/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A03",
@@ -94103,16 +94111,62 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/018-pavia/018159-torre-d-isola/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/II_dati_sui_pagamenti_tipo_spesa_2021.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/III_dati_sui_pagamenti_tipo_spesa_2021.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/IV_dati_sui_pagamenti_tipo_spesa_2021.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/I_dati_sui_pagamenti_tipo_spesa_2022.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -94122,16 +94176,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/018-pavia/018159-torre-d-isola/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/Indice%20di%20tempestivit%20I%20trimestre%202026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/Indice%20di%20tempestivit%20II%20trimestre%202026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/IndiceditempestivitIIItrimestre2026_signed.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -94141,16 +94236,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/018-pavia/018159-torre-d-isola/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -94160,8 +94284,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -94169,7 +94294,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/018-pavia/018159-torre-d-isola/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff headcount and cost\u0022 as CSV."
+          ]
         },
         {
           "id": "A07",
@@ -94179,16 +94306,57 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/018-pavia/018159-torre-d-isola/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/assenze_gennaio-febbraio_marzo_2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/assenze_aprile-maggio-giugno_2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/assenze_luglio-agosto-settembre_2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -94198,16 +94366,57 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/018-pavia/018159-torre-d-isola/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/BeniImmobili-Fabbricati_CF-80000930182_Anno-2023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/BeniImmobili-Terreni_CF-80000930182_Anno-2023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/AffittiISEM23_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -94217,8 +94426,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -94226,7 +94436,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/018-pavia/018159-torre-d-isola/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -94236,14 +94448,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/018-pavia/018159-torre-d-isola/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -94253,14 +94468,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/018-pavia/018159-torre-d-isola/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -94270,8 +94488,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -94279,7 +94498,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/018-pavia/018159-torre-d-isola/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Integrated activity and organisation plan (PIAO)\u0022 as PDF."
+          ]
         },
         {
           "id": "B01",

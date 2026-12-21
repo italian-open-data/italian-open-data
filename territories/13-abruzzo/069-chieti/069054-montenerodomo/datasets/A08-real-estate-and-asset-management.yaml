@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Montenerodomo"
 landing_page: https://amministrazione-trasparente.comune.montenerodomo.ch.it/trasparenza/patrimonio-immobiliare/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Beni-immobili-e-gestione-patrimonio/Patrimonio-immobiliare-Anno-2024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Beni-immobili-e-gestione-patrimonio/Patrimonio-immobiliare-Anno-2023.pdf
+        declared_format: PDF
+      - url: https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Beni-immobili-e-gestione-patrimonio/Patrimonio-immobiliare-Anno-2022.pdf
+        declared_format: PDF
+      - url: https://amministrazione-trasparente.comune.montenerodomo.ch.it/Amministrazione-trasparente/Beni-immobili-e-gestione-patrimonio/Patrimonio-immobiliare-Anno-2021.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 2 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

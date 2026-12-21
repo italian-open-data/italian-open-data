@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Sauze di Cesana"
 landing_page: https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=61793&Portale=10099
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10099/SiscomArchivio/8/SauzeC_Immobili_31_12_2023_001.csv
+        declared_format: CSV
+  - period: "2016"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10099/SiscomArchivio/8/Patimonio_immobiliare_SauzediCesana_2016.xls
+        declared_format: XLS
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

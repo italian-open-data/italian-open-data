@@ -6,9 +6,9 @@ ISTAT 001155 · Province of Torino · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 23.3 % | 0 / 9 |
+| 0 | 0 % | 23.3 % | 0 / 6 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -43,14 +43,11 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
 | A03 | <https://www.comune.monasterodilanzo.to.it/portals/1218/SiscomArchivio/8/Pagamenti2020-ComunediMonasterodiLanzo.CSV> | blocked_by_robots | 2026-12-19 |
-| A03 | <https://www.comune.monasterodilanzo.to.it/portals/1218/SiscomArchivio/8/certificazionedebiti2020_001.pdf> | blocked_by_robots | 2026-12-19 |
 | A03 | <https://www.comune.monasterodilanzo.to.it/portals/1218/SiscomArchivio/8/pagamentianno2021.CSV> | blocked_by_robots | 2026-12-19 |
-| A03 | <https://www.comune.monasterodilanzo.to.it/portals/1218/SiscomArchivio/8/certificazionedebitianno2021.pdf> | blocked_by_robots | 2026-12-19 |
 | A03 | <https://www.comune.monasterodilanzo.to.it/portals/1218/SiscomArchivio/8/Pagamenti2022.CSV> | blocked_by_robots | 2026-12-19 |
-| A03 | <https://www.comune.monasterodilanzo.to.it/portals/1218/SiscomArchivio/8/certificazionedebitianno2022_001.pdf> | blocked_by_robots | 2026-12-19 |
+| A04 | <https://www.comune.monasterodilanzo.to.it/portals/1218/SiscomArchivio/8/IndicatoreditempestivitdeipagamentiItrimestre2026.pdf> | blocked_by_robots | 2026-12-19 |
 | A04 | <https://www.comune.monasterodilanzo.to.it/portals/1218/SiscomArchivio/8/IndicatoreditempestivitdeipagamentiIItrimestre2026_002.pdf> | blocked_by_robots | 2026-12-19 |
 | A04 | <https://www.comune.monasterodilanzo.to.it/portals/1218/SiscomArchivio/8/IndicatoreditempestivitdeipagamentiIIItrimestre2026_001.pdf> | blocked_by_robots | 2026-12-19 |
-| A04 | <https://www.comune.monasterodilanzo.to.it/portals/1218/SiscomArchivio/8/IndicatoreditempestivitdeipagamentiItrimestre2026.pdf> | blocked_by_robots | 2026-12-19 |
 
 
 ## All datasets
@@ -59,7 +56,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 |---|---|---|---|---|---|---|---|
 | A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | missing | – | 2026 | – | – | 0 |
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | missing | – | 2025 | – | – | 0 |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 6 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |

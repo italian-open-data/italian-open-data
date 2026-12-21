@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:27:00+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -10,6 +10,7 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/arnesano/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:08:19+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -1265,6 +1266,7 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/carmiano/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:08:20+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2286,6 +2288,7 @@
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscarpignanosale/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
       "discovered_at": "2026-12-17T15:09:11+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2932,6 +2935,7 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/cavallino/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:10:20+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -3872,6 +3876,7 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/cursitrasparenza/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:11:16+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4800,6 +4805,7 @@
       "transparency_url": "https://www.comune.guagnano.le.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T15:11:18+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6301,6 +6307,7 @@
       "transparency_url": "https://www.comune.lequile.le.it/Menu?IDVoceMenu=276588",
       "discovered_at": "2026-12-17T15:12:27+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7023,6 +7030,7 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/martano/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:12:28+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -8636,6 +8644,7 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/martignano/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:13:01+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -9553,6 +9562,7 @@
       "transparency_url": "https://www.comune.morcianodileuca.le.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T15:13:27+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -10383,6 +10393,7 @@
       "transparency_url": "https://www.comune.nardo.le.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T15:14:18+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -12199,6 +12210,7 @@
       "transparency_url": "https://www.comune.parabita.le.it/amministrazione-trasparente/",
       "discovered_at": "2026-12-17T15:14:36+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -13663,6 +13675,7 @@
       "transparency_url": "https://www.comune.racale.le.it/Menu?IDVoceMenu=242977",
       "discovered_at": "2026-12-17T15:14:55+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -13809,6 +13822,7 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/salice-salentino/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:15:43+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -14785,6 +14799,7 @@
       "transparency_url": "https://www.comune.sandonatodilecce.le.it/Menu?IDVoceMenu=280066",
       "discovered_at": "2026-12-17T15:15:48+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -15906,6 +15921,7 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/san-pietro-in-lama/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:16:39+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -16924,6 +16940,7 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/squinzano/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:17:34+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -18041,6 +18058,7 @@
       "transparency_url": "https://www.comune.sternatia.le.it/Menu?IDVoceMenu=222130",
       "discovered_at": "2026-12-17T15:17:39+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -18810,6 +18828,7 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/trepuzzi/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:18:15+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -19263,6 +19282,7 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/ugento/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:18:20+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -20359,6 +20379,7 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/uggiano-la-chiesa/amministrazione-trasparente",
       "discovered_at": "2026-12-17T15:18:48+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -21538,6 +21559,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 5,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

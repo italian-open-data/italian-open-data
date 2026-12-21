@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:27:00+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8,9 +8,10 @@
       "name": "Acquaformosa",
       "platform": "siscom",
       "transparency_url": "https://www.comune.acquaformosa.cs.it/Menu?IDVoceMenu=228155",
-      "discovered_at": "2026-12-17T17:12:56+00:00",
+      "discovered_at": "2026-12-21T10:25:15+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -127,7 +128,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -334,6 +335,7 @@
       "discovered_at": "2026-12-17T17:12:56+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -1251,166 +1253,22 @@
       "name": "Albidona",
       "platform": "siscom",
       "transparency_url": "https://www.comune.albidona.cs.it/Home/Menu?IDVoceMenu=153283",
-      "discovered_at": "2026-12-18T01:55:08+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153368"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153368"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153403"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153343"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153367"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153351"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153336"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153370"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153380"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153313"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153314"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153328",
-            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153391",
-            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153329"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T10:26:23+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "078007",
       "name": "Alessandria del Carretto",
       "platform": "siscom",
       "transparency_url": "https://www.comune.alessandriadelcarretto.cs.it/Menu?IDVoceMenu=299550",
-      "discovered_at": "2026-12-17T17:12:56+00:00",
+      "discovered_at": "2026-12-21T10:26:25+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -1422,7 +1280,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -1434,7 +1292,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
@@ -1510,7 +1368,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -1893,9 +1751,10 @@
       "name": "Altomonte",
       "platform": "siscom",
       "transparency_url": "https://www.comune.altomonte.cs.it/Menu?IDVoceMenu=130850",
-      "discovered_at": "2026-12-17T17:12:56+00:00",
+      "discovered_at": "2026-12-21T10:27:10+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -1907,7 +1766,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -1919,7 +1778,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
@@ -1932,25 +1791,15 @@
               "period": "2025",
               "whole_year": true,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "PAGAMENTI ANNO 2025 - Comune di Altomonte",
+                  "title": "PAGAMENTI ANNO 2025 - Comune di Altomonte Pubblicato il 20/01/2026(103,89 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/Pagamenti2025-ComunediAltomonte.CSV",
-                      "name": "PAGAMENTI ANNO 2025 - Comune di Altomonte",
-                      "format": "CSV"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 20/01/2026(103,89 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/Pagamenti2025-ComunediAltomonte.CSV",
-                      "name": "Pubblicato il 20/01/2026(103,89 KB)",
+                      "name": "PAGAMENTI ANNO 2025 - Comune di Altomonte Pubblicato il 20/01/2026(103,89 KB)",
                       "format": "CSV"
                     }
                   ]
@@ -1961,25 +1810,15 @@
               "period": "2024",
               "whole_year": true,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "PAGAMENTI 2024 Comune di Altomonte",
+                  "title": "PAGAMENTI 2024 Comune di Altomonte Pubblicato il 21/02/2025(281,45 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/Pagamenti2024-ComunediAltomonte.CSV",
-                      "name": "PAGAMENTI 2024 Comune di Altomonte",
-                      "format": "CSV"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 21/02/2025(281,45 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/Pagamenti2024-ComunediAltomonte.CSV",
-                      "name": "Pubblicato il 21/02/2025(281,45 KB)",
+                      "name": "PAGAMENTI 2024 Comune di Altomonte Pubblicato il 21/02/2025(281,45 KB)",
                       "format": "CSV"
                     }
                   ]
@@ -1990,25 +1829,15 @@
               "period": "2023",
               "whole_year": true,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Pagamenti anno 2023 Comune di Altomonte",
+                  "title": "Pagamenti anno 2023 Comune di Altomonte Pubblicato il 31/01/2024(339,69 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/Pagamenti2023-ComunediAltomonte_001.CSV",
-                      "name": "Pagamenti anno 2023 Comune di Altomonte",
-                      "format": "CSV"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 31/01/2024(339,69 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/Pagamenti2023-ComunediAltomonte_001.CSV",
-                      "name": "Pubblicato il 31/01/2024(339,69 KB)",
+                      "name": "Pagamenti anno 2023 Comune di Altomonte Pubblicato il 31/01/2024(339,69 KB)",
                       "format": "CSV"
                     }
                   ]
@@ -2016,9 +1845,7 @@
               ]
             }
           ],
-          "without_period": [
-            "Pubblicato il 31/01/2024(118,5 KB)"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -2037,11 +1864,11 @@
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Indicatore trimestrale di tempestivit\u00E0 di pagamenti III trim 2026",
+                  "title": "Indicatore trimestrale di tempestivit\u00E0 di pagamenti III trim 2026 Pubblicato il 07/10/2026(428,28 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/IndicatoretrimestraleditempestivitdipagamentiIIItrim2026.pdf",
-                      "name": "Indicatore trimestrale di tempestivit\u00E0 di pagamenti III trim 2026",
+                      "name": "Indicatore trimestrale di tempestivit\u00E0 di pagamenti III trim 2026 Pubblicato il 07/10/2026(428,28 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -2056,11 +1883,11 @@
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Indicatore trimestrale di tempestivit\u00E0 di pagamenti II\u00B0trim.2026",
+                  "title": "Indicatore trimestrale di tempestivit\u00E0 di pagamenti II\u00B0trim.2026 Pubblicato il 06/07/2026(427,64 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/IndicatoretrimestraleditempestivitdipagamentiIItrim2026.pdf",
-                      "name": "Indicatore trimestrale di tempestivit\u00E0 di pagamenti II\u00B0trim.2026",
+                      "name": "Indicatore trimestrale di tempestivit\u00E0 di pagamenti II\u00B0trim.2026 Pubblicato il 06/07/2026(427,64 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -2068,38 +1895,18 @@
               ]
             },
             {
-              "period": "2026",
-              "whole_year": true,
+              "period": "2026-Q1",
+              "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Pubblicato il 03/04/2026(499,42 KB)",
+                  "title": "Indicatore trimestrale di tempestivit\u00E0 di pagamenti I\u00B0trim.2026 Pubblicato il 03/04/2026(499,42 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/IndicatoretrimestraleditempestivitdipagamentiItrim2026.pdf",
-                      "name": "Pubblicato il 03/04/2026(499,42 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 06/07/2026(427,64 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/IndicatoretrimestraleditempestivitdipagamentiIItrim2026.pdf",
-                      "name": "Pubblicato il 06/07/2026(427,64 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 07/10/2026(428,28 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/IndicatoretrimestraleditempestivitdipagamentiIIItrim2026.pdf",
-                      "name": "Pubblicato il 07/10/2026(428,28 KB)",
+                      "name": "Indicatore trimestrale di tempestivit\u00E0 di pagamenti I\u00B0trim.2026 Pubblicato il 03/04/2026(499,42 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -2108,10 +1915,7 @@
             }
           ],
           "without_period": [
-            "Tempestivit\u00E0 Pagamenti",
-            "Pubblicato il 24/06/2010(35,13 KB)",
-            "Pubblicato il 22/04/2015(19,28 KB)",
-            "Pubblicato il 27/04/2016(19,4 KB)"
+            "Tempestivit\u00E0 Pagamenti Pubblicato il 24/06/2010(35,13 KB)"
           ],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -2126,7 +1930,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -2150,45 +1954,25 @@
               "period": "2022",
               "whole_year": true,
               "withheld": false,
-              "item_count": 4,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Assenze del personale 1\u00B0semestre 2022",
+                  "title": "Assenze del personale 1\u00B0semestre 2022 Pubblicato il 15/11/2022(176,23 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/TassidiAssenzepersonale1semestre2022.pdf",
-                      "name": "Assenze del personale 1\u00B0semestre 2022",
+                      "name": "Assenze del personale 1\u00B0semestre 2022 Pubblicato il 15/11/2022(176,23 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Assenze del personale secondo semestre 2022",
+                  "title": "Assenze del personale secondo semestre 2022 Pubblicato il 28/06/2023(174,94 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/Assenzedelpersonalesecondosemestre2022.pdf",
-                      "name": "Assenze del personale secondo semestre 2022",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 15/11/2022(176,23 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/TassidiAssenzepersonale1semestre2022.pdf",
-                      "name": "Pubblicato il 15/11/2022(176,23 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 28/06/2023(174,94 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/Assenzedelpersonalesecondosemestre2022.pdf",
-                      "name": "Pubblicato il 28/06/2023(174,94 KB)",
+                      "name": "Assenze del personale secondo semestre 2022 Pubblicato il 28/06/2023(174,94 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -2203,11 +1987,11 @@
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Tassi di assenza del personale 4\u00B0 trimestre 2021",
+                  "title": "Tassi di assenza del personale 4\u00B0 trimestre 2021 Pubblicato il 30/05/2022(175,63 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/TassidiAssenzepersonale4trimestre2021.pdf",
-                      "name": "Tassi di assenza del personale 4\u00B0 trimestre 2021",
+                      "name": "Tassi di assenza del personale 4\u00B0 trimestre 2021 Pubblicato il 30/05/2022(175,63 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -2222,11 +2006,11 @@
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Tassi di assenza del personale 3\u00B0 trimestre 2021",
+                  "title": "Tassi di assenza del personale 3\u00B0 trimestre 2021 Pubblicato il 30/05/2022(176,24 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/TassidiAssenzepersonale3trimestre2021.pdf",
-                      "name": "Tassi di assenza del personale 3\u00B0 trimestre 2021",
+                      "name": "Tassi di assenza del personale 3\u00B0 trimestre 2021 Pubblicato il 30/05/2022(176,24 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -2253,11 +2037,11 @@
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Patrimonio immobiliare 2016 - Parte censita",
+                  "title": "Patrimonio immobiliare 2016 - Parte censita Pubblicato il 02/01/2017(13,66 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/IMMOBILI_001.pdf",
-                      "name": "Patrimonio immobiliare 2016 - Parte censita",
+                      "name": "Patrimonio immobiliare 2016 - Parte censita Pubblicato il 02/01/2017(13,66 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -2266,9 +2050,7 @@
             }
           ],
           "without_period": [
-            "Pubblicato il 02/01/2017(13,66 KB)",
-            "Patrimonio immobiliare terreni - parte censita",
-            "Pubblicato il 13/03/2018(47,96 KB)"
+            "Patrimonio immobiliare terreni - parte censita Pubblicato il 13/03/2018(47,96 KB)"
           ],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -2284,35 +2066,25 @@
               "period": "2021",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "adozione piano opere pubbliche 2021/2023",
+                  "title": "adozione piano opere pubbliche 2021/2023 Pubblicato il 04/06/2021(355,29 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2021-00036.pdf",
-                      "name": "adozione piano opere pubbliche 2021/2023",
+                      "name": "adozione piano opere pubbliche 2021/2023 Pubblicato il 04/06/2021(355,29 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "piano opere pubbliche 2021/2023",
+                  "title": "piano opere pubbliche 2021/2023 Pubblicato il 04/06/2021(41,65 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/allegato_100320211350.pdf",
-                      "name": "piano opere pubbliche 2021/2023",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 04/06/2021(355,29 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2021-00036.pdf",
-                      "name": "Pubblicato il 04/06/2021(355,29 KB)",
+                      "name": "piano opere pubbliche 2021/2023 Pubblicato il 04/06/2021(41,65 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -2323,85 +2095,55 @@
               "period": "2020",
               "whole_year": false,
               "withheld": false,
-              "item_count": 8,
+              "item_count": 5,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "adozione piano triennale opere pubbliche 2020/2022 e piana annuale 2020",
+                  "title": "adozione piano triennale opere pubbliche 2020/2022 e piana annuale 2020 Pubblicato il 15/06/2020(395,93 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2019-00077_001.pdf",
-                      "name": "adozione piano triennale opere pubbliche 2020/2022 e piana annuale 2020",
+                      "name": "adozione piano triennale opere pubbliche 2020/2022 e piana annuale 2020 Pubblicato il 15/06/2020(395,93 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "allegato adozione piano triennale lavori pubblici 2020/2022 e elenco annuale 2020",
+                  "title": "allegato adozione piano triennale lavori pubblici 2020/2022 e elenco annuale 2020 Pubblicato il 15/06/2020(395,93 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2019-00077_002.pdf",
-                      "name": "allegato adozione piano triennale lavori pubblici 2020/2022 e elenco annuale 2020",
+                      "name": "allegato adozione piano triennale lavori pubblici 2020/2022 e elenco annuale 2020 Pubblicato il 15/06/2020(395,93 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Modifican. 1 adozione piano triennale llpp 2020/22",
+                  "title": "Modifican. 1 adozione piano triennale llpp 2020/22 Pubblicato il 15/06/2020(550,92 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2020-00004_001.pdf",
-                      "name": "Modifican. 1 adozione piano triennale llpp 2020/22",
+                      "name": "Modifican. 1 adozione piano triennale llpp 2020/22 Pubblicato il 15/06/2020(550,92 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Modifica n. 3 adozione piano opere pubbliche 2020/22",
+                  "title": "Modifica n. 3 adozione piano opere pubbliche 2020/22 Pubblicato il 15/06/2020(552,3 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2020-00006_001.pdf",
-                      "name": "Modifica n. 3 adozione piano opere pubbliche 2020/22",
+                      "name": "Modifica n. 3 adozione piano opere pubbliche 2020/22 Pubblicato il 15/06/2020(552,3 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Modifican. 2 adozione piano triennale llpp 2020/22",
+                  "title": "Modifican. 2 adozione piano triennale llpp 2020/22 Pubblicato il 15/06/2020(552,06 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2020-00005_002.pdf",
-                      "name": "Modifican. 2 adozione piano triennale llpp 2020/22",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 15/06/2020(550,92 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2020-00004_001.pdf",
-                      "name": "Pubblicato il 15/06/2020(550,92 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 15/06/2020(552,3 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2020-00006_001.pdf",
-                      "name": "Pubblicato il 15/06/2020(552,3 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 15/06/2020(552,06 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2020-00005_002.pdf",
-                      "name": "Pubblicato il 15/06/2020(552,06 KB)",
+                      "name": "Modifican. 2 adozione piano triennale llpp 2020/22 Pubblicato il 15/06/2020(552,06 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -2409,28 +2151,18 @@
               ]
             },
             {
-              "period": "2019",
+              "period": "2013",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Pubblicato il 15/06/2020(395,93 KB)",
+                  "title": "Delibera Programma Triennale OO.PP. 2013-2015 ed elenco annuale 2013 Pubblicato il 22/01/2014(88,35 KB)",
                   "documents": [
                     {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2019-00077_001.pdf",
-                      "name": "Pubblicato il 15/06/2020(395,93 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 15/06/2020(395,93 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2019-00077_002.pdf",
-                      "name": "Pubblicato il 15/06/2020(395,93 KB)",
+                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/DeliberaProgrammaTriennaleOOPP2013-2015eElencoAnnuale2013.pdf",
+                      "name": "Delibera Programma Triennale OO.PP. 2013-2015 ed elenco annuale 2013 Pubblicato il 22/01/2014(88,35 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -2439,9 +2171,7 @@
             }
           ],
           "without_period": [
-            "Allegato Programma Triennale e Annuale OO.PP.",
-            "Pubblicato il 22/01/2014(1,14 MB)",
-            "Pubblicato il 04/06/2021(41,65 KB)"
+            "Allegato Programma Triennale e Annuale OO.PP. Pubblicato il 22/01/2014(1,14 MB)"
           ],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -2457,345 +2187,175 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 34,
+              "item_count": 17,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Nomina Commissione Assegnazione Area PIP",
+                  "title": "Nomina Commissione Assegnazione Area PIP Pubblicato il 15/06/2020(307,86 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/su-2019-00470-00089_NominaCommissioneAssegnazioneAreaPIP.pdf",
-                      "name": "Nomina Commissione Assegnazione Area PIP",
+                      "name": "Nomina Commissione Assegnazione Area PIP Pubblicato il 15/06/2020(307,86 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 15/06/2020(307,86 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/su-2019-00470-00089_NominaCommissioneAssegnazioneAreaPIP.pdf",
-                      "name": "Pubblicato il 15/06/2020(307,86 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Accertamento Oneri Gennaio-Maggio",
+                  "title": "Accertamento Oneri Gennaio-Maggio Pubblicato il 15/06/2020(372,51 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/su-2019-00395-00078_AccertamentoOneriGennaio-Maggio.pdf",
-                      "name": "Accertamento Oneri Gennaio-Maggio",
+                      "name": "Accertamento Oneri Gennaio-Maggio Pubblicato il 15/06/2020(372,51 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 15/06/2020(372,51 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/su-2019-00395-00078_AccertamentoOneriGennaio-Maggio.pdf",
-                      "name": "Pubblicato il 15/06/2020(372,51 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Accertamento Oneri Giugno-Dicembre",
+                  "title": "Accertamento Oneri Giugno-Dicembre Pubblicato il 15/06/2020(58,76 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/su-2019-01060-00171su-2019-00395-00078_AccertamentoOneriGiugno-Dicembre.pdf",
-                      "name": "Accertamento Oneri Giugno-Dicembre",
+                      "name": "Accertamento Oneri Giugno-Dicembre Pubblicato il 15/06/2020(58,76 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 15/06/2020(58,76 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/su-2019-01060-00171su-2019-00395-00078_AccertamentoOneriGiugno-Dicembre.pdf",
-                      "name": "Pubblicato il 15/06/2020(58,76 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Approvazione Piano delle Alienazioni 2019-2021",
+                  "title": "Approvazione Piano delle Alienazioni 2019-2021 Pubblicato il 12/06/2020(531,75 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/cp-2019-00006_ApprovazionePianodelleAlienazioni2019-2021.pdf",
-                      "name": "Approvazione Piano delle Alienazioni 2019-2021",
+                      "name": "Approvazione Piano delle Alienazioni 2019-2021 Pubblicato il 12/06/2020(531,75 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 12/06/2020(531,75 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/cp-2019-00006_ApprovazionePianodelleAlienazioni2019-2021.pdf",
-                      "name": "Pubblicato il 12/06/2020(531,75 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Piano delle Alienazioni 2019-2021_ALLEGATO1",
+                  "title": "Piano delle Alienazioni 2019-2021_ALLEGATO1 Pubblicato il 12/06/2020(130,95 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/CP-2019-00006-A1A-VALORIREALI2019_002.PDF",
-                      "name": "Piano delle Alienazioni 2019-2021_ALLEGATO1",
+                      "name": "Piano delle Alienazioni 2019-2021_ALLEGATO1 Pubblicato il 12/06/2020(130,95 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 12/06/2020(130,95 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/CP-2019-00006-A1A-VALORIREALI2019_002.PDF",
-                      "name": "Pubblicato il 12/06/2020(130,95 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Piano delle Alienazioni 2019-2021_ALLEGATO2",
+                  "title": "Piano delle Alienazioni 2019-2021_ALLEGATO2 Pubblicato il 12/06/2020(135,15 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/CP-2019-00006-A2-VALORIRIDOTTI2019_001.PDF",
-                      "name": "Piano delle Alienazioni 2019-2021_ALLEGATO2",
+                      "name": "Piano delle Alienazioni 2019-2021_ALLEGATO2 Pubblicato il 12/06/2020(135,15 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 12/06/2020(135,15 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/CP-2019-00006-A2-VALORIRIDOTTI2019_001.PDF",
-                      "name": "Pubblicato il 12/06/2020(135,15 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Adozione Piano delle Alienazioni 2020-2022",
+                  "title": "Adozione Piano delle Alienazioni 2020-2022 Pubblicato il 12/06/2020(126,79 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/GC-2019-00063-A1_PianoAlienazioni2020-2022_001.PDF",
-                      "name": "Adozione Piano delle Alienazioni 2020-2022",
+                      "name": "Adozione Piano delle Alienazioni 2020-2022 Pubblicato il 12/06/2020(126,79 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 12/06/2020(126,79 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/GC-2019-00063-A1_PianoAlienazioni2020-2022_001.PDF",
-                      "name": "Pubblicato il 12/06/2020(126,79 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Piano Alienazioni 2020-2022_ALLEGATO",
+                  "title": "Piano Alienazioni 2020-2022_ALLEGATO Pubblicato il 12/06/2020(126,79 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/GC-2019-00063-A1_PianoAlienazioni2020-2022_002.PDF",
-                      "name": "Piano Alienazioni 2020-2022_ALLEGATO",
+                      "name": "Piano Alienazioni 2020-2022_ALLEGATO Pubblicato il 12/06/2020(126,79 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 12/06/2020(126,79 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/GC-2019-00063-A1_PianoAlienazioni2020-2022_002.PDF",
-                      "name": "Pubblicato il 12/06/2020(126,79 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "avviso deposito atti di approvazione piano regolatore pubblica illuminazione PRIC",
+                  "title": "avviso deposito atti di approvazione piano regolatore pubblica illuminazione PRIC Pubblicato il 17/05/2021(305,98 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/AVVISO_002.pdf",
-                      "name": "avviso deposito atti di approvazione piano regolatore pubblica illuminazione PRIC",
+                      "name": "avviso deposito atti di approvazione piano regolatore pubblica illuminazione PRIC Pubblicato il 17/05/2021(305,98 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 17/05/2021(305,98 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/AVVISO_002.pdf",
-                      "name": "Pubblicato il 17/05/2021(305,98 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "DECRETO_6985_DEL_3_7_2020_-_SU_DET_DPAT_534_2020",
+                  "title": "DECRETO_6985_DEL_3_7_2020_-_SU_DET_DPAT_534_2020 Pubblicato il 03/06/2021(837,72 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/DECRETO_6985_DEL_3_7_2020_-_SU_DET_DPAT_534_2020.pdf",
-                      "name": "DECRETO_6985_DEL_3_7_2020_-_SU_DET_DPAT_534_2020",
+                      "name": "DECRETO_6985_DEL_3_7_2020_-_SU_DET_DPAT_534_2020 Pubblicato il 03/06/2021(837,72 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 03/06/2021(837,72 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/DECRETO_6985_DEL_3_7_2020_-_SU_DET_DPAT_534_2020.pdf",
-                      "name": "Pubblicato il 03/06/2021(837,72 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "NORME TECNICHE AREA PIP SERRAGIUMENTA",
+                  "title": "NORME TECNICHE AREA PIP SERRAGIUMENTA Pubblicato il 03/03/2021(49,88 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/NORMETECNICHEAREAPIP.pdf",
-                      "name": "NORME TECNICHE AREA PIP SERRAGIUMENTA",
+                      "name": "NORME TECNICHE AREA PIP SERRAGIUMENTA Pubblicato il 03/03/2021(49,88 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 03/03/2021(49,88 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/NORMETECNICHEAREAPIP.pdf",
-                      "name": "Pubblicato il 03/03/2021(49,88 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "REGOLAMENTO AREA PIP SERRAGIUMENTA",
+                  "title": "REGOLAMENTO AREA PIP SERRAGIUMENTA Pubblicato il 03/03/2021(520,84 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/REGOLAMENTOAREAPIP.pdf",
-                      "name": "REGOLAMENTO AREA PIP SERRAGIUMENTA",
+                      "name": "REGOLAMENTO AREA PIP SERRAGIUMENTA Pubblicato il 03/03/2021(520,84 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 03/03/2021(520,84 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/REGOLAMENTOAREAPIP.pdf",
-                      "name": "Pubblicato il 03/03/2021(520,84 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "PLANIMETRIA AREA PIP",
+                  "title": "PLANIMETRIA AREA PIP Pubblicato il 31/05/2022(555,54 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/PLANIMETRIAAREAPIP_001.pdf",
-                      "name": "PLANIMETRIA AREA PIP",
+                      "name": "PLANIMETRIA AREA PIP Pubblicato il 31/05/2022(555,54 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 31/05/2022(555,54 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/PLANIMETRIAAREAPIP_001.pdf",
-                      "name": "Pubblicato il 31/05/2022(555,54 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "2022-001212-2_PIANO ALIENAZIONI E VALORIZZAZIONI 2022-2024",
+                  "title": "2022-001212-2_PIANO ALIENAZIONI E VALORIZZAZIONI 2022-2024 Pubblicato il 31/05/2022(358,02 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/2022-001212-2_PIANOALIENAZIONIEVALORIZZAZIONI2022-2024_001.PDF",
-                      "name": "2022-001212-2_PIANO ALIENAZIONI E VALORIZZAZIONI 2022-2024",
+                      "name": "2022-001212-2_PIANO ALIENAZIONI E VALORIZZAZIONI 2022-2024 Pubblicato il 31/05/2022(358,02 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 31/05/2022(358,02 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/2022-001212-2_PIANOALIENAZIONIEVALORIZZAZIONI2022-2024_001.PDF",
-                      "name": "Pubblicato il 31/05/2022(358,02 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "gc-2022-00067_ADOZIONE PIANO ALIENAZIONI E VALORIZZAZIONI",
+                  "title": "gc-2022-00067_ADOZIONE PIANO ALIENAZIONI E VALORIZZAZIONI Pubblicato il 31/05/2022(543,7 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2022-00067_ADOZIONEPIANOALIENAZIONIEVALORIZZAZIONI_001.pdf",
-                      "name": "gc-2022-00067_ADOZIONE PIANO ALIENAZIONI E VALORIZZAZIONI",
+                      "name": "gc-2022-00067_ADOZIONE PIANO ALIENAZIONI E VALORIZZAZIONI Pubblicato il 31/05/2022(543,7 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 31/05/2022(543,7 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2022-00067_ADOZIONEPIANOALIENAZIONIEVALORIZZAZIONI_001.pdf",
-                      "name": "Pubblicato il 31/05/2022(543,7 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "BANDO LOTTI AREA PIP",
+                  "title": "BANDO LOTTI AREA PIP Pubblicato il 29/06/2023(3,52 MB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/BANDOAREAPIP.pdf",
-                      "name": "BANDO LOTTI AREA PIP",
+                      "name": "BANDO LOTTI AREA PIP Pubblicato il 29/06/2023(3,52 MB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 29/06/2023(3,52 MB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/BANDOAREAPIP.pdf",
-                      "name": "Pubblicato il 29/06/2023(3,52 MB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "PIANO ALIENAZIONI E VALORIZZAZIONE IMMOBILI",
+                  "title": "PIANO ALIENAZIONI E VALORIZZAZIONE IMMOBILI Pubblicato il 29/06/2023(350,4 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/PRCC-2023-00100-A1.PDF",
-                      "name": "PIANO ALIENAZIONI E VALORIZZAZIONE IMMOBILI",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 29/06/2023(350,4 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/PRCC-2023-00100-A1.PDF",
-                      "name": "Pubblicato il 29/06/2023(350,4 KB)",
+                      "name": "PIANO ALIENAZIONI E VALORIZZAZIONE IMMOBILI Pubblicato il 29/06/2023(350,4 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -2818,65 +2378,35 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 6,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Relazione sullo stato dell\u0027ambiente del Ministero dell\u0027Ambiente e della tutela del territorio",
+                  "title": "Relazione sullo stato dell\u0027ambiente del Ministero dell\u0027Ambiente e della tutela del territorio Pubblicato il 15/06/2020(211,42 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/RelazionesullostatodellambientedelMinisterodellAmbienteedellatuteladelterritorio.pdf",
-                      "name": "Relazione sullo stato dell\u0027ambiente del Ministero dell\u0027Ambiente e della tutela del territorio",
+                      "name": "Relazione sullo stato dell\u0027ambiente del Ministero dell\u0027Ambiente e della tutela del territorio Pubblicato il 15/06/2020(211,42 KB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 15/06/2020(211,42 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/RelazionesullostatodellambientedelMinisterodellAmbienteedellatuteladelterritorio.pdf",
-                      "name": "Pubblicato il 15/06/2020(211,42 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Relazione sullo stato dell\u0027ambiente 2020 - MATTM",
+                  "title": "Relazione sullo stato dell\u0027ambiente 2020 - MATTM Pubblicato il 31/03/2021(12,3 MB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/2021-02-08_mattm_rsa_web.pdf",
-                      "name": "Relazione sullo stato dell\u0027ambiente 2020 - MATTM",
+                      "name": "Relazione sullo stato dell\u0027ambiente 2020 - MATTM Pubblicato il 31/03/2021(12,3 MB)",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "Pubblicato il 31/03/2021(12,3 MB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/2021-02-08_mattm_rsa_web.pdf",
-                      "name": "Pubblicato il 31/03/2021(12,3 MB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Relazione Edison Qualit\u00E0 dell\u0027Aria 2020",
+                  "title": "Relazione Edison Qualit\u00E0 dell\u0027Aria 2020 Pubblicato il 31/05/2021(723,21 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/Relazione_Edison_2020.pdf",
-                      "name": "Relazione Edison Qualit\u00E0 dell\u0027Aria 2020",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Pubblicato il 31/05/2021(723,21 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/Relazione_Edison_2020.pdf",
-                      "name": "Pubblicato il 31/05/2021(723,21 KB)",
+                      "name": "Relazione Edison Qualit\u00E0 dell\u0027Aria 2020 Pubblicato il 31/05/2021(723,21 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -2905,11 +2435,11 @@
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "NOMINA REFERENTI DEL PIAO-RISCHI CORRUTTIVI E TRASPARENZA 2026",
+                  "title": "NOMINA REFERENTI DEL PIAO-RISCHI CORRUTTIVI E TRASPARENZA 2026 Pubblicato il 15/05/2026(682,38 KB)",
                   "documents": [
                     {
                       "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/doc05507020260515133956.pdf",
-                      "name": "NOMINA REFERENTI DEL PIAO-RISCHI CORRUTTIVI E TRASPARENZA 2026",
+                      "name": "NOMINA REFERENTI DEL PIAO-RISCHI CORRUTTIVI E TRASPARENZA 2026 Pubblicato il 15/05/2026(682,38 KB)",
                       "format": "PDF"
                     }
                   ]
@@ -2928,157 +2458,12 @@
       "name": "Amendolara",
       "platform": "siscom",
       "transparency_url": "https://www.comune.amendolara.cs.it/Home/Menu?IDVoceMenu=175810",
-      "discovered_at": "2026-12-18T01:55:08+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175931"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175931"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175970"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175939"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175930"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175907"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175901"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175933"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175963"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175859"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175860"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175888",
-            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175942",
-            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175911"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T10:27:50+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "078012",
@@ -3088,6 +2473,7 @@
       "discovered_at": "2026-12-18T15:47:08+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4328,6 +3714,7 @@
       "discovered_at": "2026-12-17T17:13:42+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -5657,6 +5044,7 @@
       "discovered_at": "2026-12-17T17:14:00+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6387,6 +5775,7 @@
       "discovered_at": "2026-12-18T15:47:08+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7199,6 +6588,7 @@
       "discovered_at": "2026-12-17T17:14:03+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -8707,6 +8097,7 @@
       "discovered_at": "2026-12-18T15:47:08+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -9152,6 +8543,7 @@
       "discovered_at": "2026-12-18T15:49:58+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -9985,6 +9377,7 @@
       "discovered_at": "2026-12-18T15:51:05+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -10432,9 +9825,10 @@
       "name": "Canna",
       "platform": "siscom",
       "transparency_url": "https://www.comune.canna.cs.it/Menu?IDVoceMenu=365266",
-      "discovered_at": "2026-12-17T17:15:13+00:00",
+      "discovered_at": "2026-12-21T10:27:53+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -10490,7 +9884,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -11146,6 +10540,7 @@
       "discovered_at": "2026-12-18T15:51:18+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11445,6 +10840,7 @@
       "discovered_at": "2026-12-17T17:16:10+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -13291,6 +12687,7 @@
       "discovered_at": "2026-12-17T17:16:42+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -15377,9 +14774,10 @@
       "name": "Castroregio",
       "platform": "siscom",
       "transparency_url": "https://www.comune.castroregio.cs.it/Menu?IDVoceMenu=289064",
-      "discovered_at": "2026-12-17T17:16:51+00:00",
+      "discovered_at": "2026-12-21T10:27:57+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -15567,27 +14965,16 @@
               "period": "2022-Q2",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Certificazione Tempi Pagamento Dcpm 22-9-14 Trim2_2022",
+                  "title": "Certificazione Tempi Pagamento Dcpm 22-9-14 Trim2_2022 (323,51 KB - Pubblicato il 29/10/2022) Certificazione Tempi Pagamento Dcpm 22-9-14 Trim2_2022",
                   "published_on": "2022-10-29",
                   "documents": [
                     {
                       "url": "https://www.comune.castroregio.cs.it/portals/2158/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim2_2022.pdf",
-                      "name": "Certificazione Tempi Pagamento Dcpm 22-9-14 Trim2_2022",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Certificazione Tempi Pagamento Dcpm 22-9-14 Trim2_2022",
-                  "published_on": "2022-10-29",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.castroregio.cs.it/portals/2158/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim2_2022.pdf",
-                      "name": "Certificazione Tempi Pagamento Dcpm 22-9-14 Trim2_2022",
+                      "name": "Certificazione Tempi Pagamento Dcpm 22-9-14 Trim2_2022 (323,51 KB - Pubblicato il 29/10/2022) Certificazione Tempi Pagamento Dcpm 22-9-14 Trim2_2022",
                       "format": "PDF"
                     }
                   ]
@@ -15629,7 +15016,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -15766,6 +15153,7 @@
       "discovered_at": "2026-12-17T17:17:25+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -17382,6 +16770,7 @@
       "discovered_at": "2026-12-17T17:17:43+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -17832,9 +17221,10 @@
       "name": "Cerchiara di Calabria",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cerchiaradicalabria.cs.it/Menu?IDVoceMenu=228244",
-      "discovered_at": "2026-12-17T17:19:36+00:00",
+      "discovered_at": "2026-12-21T10:28:11+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -18167,7 +17557,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -18459,6 +17849,7 @@
       "discovered_at": "2026-12-18T15:51:33+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -19385,6 +18776,7 @@
       "discovered_at": "2026-12-17T17:19:44+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -20627,6 +20019,7 @@
       "discovered_at": "2026-12-18T15:52:51+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -21823,9 +21216,10 @@
       "name": "Civita",
       "platform": "siscom",
       "transparency_url": "https://www.comune.civita.cs.it/Menu?IDVoceMenu=268246",
-      "discovered_at": "2026-12-17T17:20:16+00:00",
+      "discovered_at": "2026-12-21T10:28:30+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -21837,7 +21231,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -21849,7 +21243,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
@@ -21881,7 +21275,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -21913,7 +21307,7 @@
           ],
           "editions": [
             {
-              "period": "2094",
+              "period": "2021",
               "whole_year": false,
               "withheld": false,
               "item_count": 1,
@@ -22094,26 +21488,6 @@
           ],
           "editions": [
             {
-              "period": "2094",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "SCHEMA PIAO",
-                  "published_on": "2023-01-09",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.civita.cs.it/portals/2094/SiscomArchivio/8/Schema-PIAO.pdf",
-                      "name": "SCHEMA PIAO",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
               "period": "2026",
               "whole_year": false,
               "withheld": false,
@@ -22163,9 +21537,42 @@
                   ]
                 }
               ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024-2026_001",
+                  "published_on": "2024-05-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.civita.cs.it/portals/2094/SiscomArchivio/8/PIAO%202024-2026_001.pdf",
+                      "name": "PIAO 2024-2026_001",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2024-2026_001",
+                  "published_on": "2024-05-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.civita.cs.it/portals/2094/SiscomArchivio/8/PIAO%202024-2026.pdf",
+                      "name": "PIAO 2024-2026_001",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
             }
           ],
-          "without_period": [],
+          "without_period": [
+            "SCHEMA PIAO"
+          ],
           "without_period_withheld": 0,
           "withheld_formats": []
         }
@@ -22179,6 +21586,7 @@
       "discovered_at": "2026-12-18T15:53:18+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -22869,6 +22277,7 @@
       "discovered_at": "2026-12-18T15:53:44+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -23419,6 +22828,7 @@
       "discovered_at": "2026-12-18T15:53:53+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -23559,6 +22969,7 @@
       "discovered_at": "2026-12-18T15:54:11+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -24407,6 +23818,7 @@
       "discovered_at": "2026-12-17T17:21:01+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -25625,6 +25037,7 @@
       "discovered_at": "2026-12-18T15:54:49+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -27707,9 +27120,10 @@
       "name": "Francavilla Marittima",
       "platform": "siscom",
       "transparency_url": "https://amministrazionetrasparente.comune.francavillamarittima.cs.it/Menu?IDDettaglio=342923",
-      "discovered_at": "2026-12-17T17:21:02+00:00",
+      "discovered_at": "2026-12-21T10:28:34+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -27721,7 +27135,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -27733,7 +27147,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
@@ -27889,7 +27303,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -28065,12 +27479,44 @@
         },
         {
           "dataset": "A10",
-          "outcome": "section_empty",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazionetrasparente.comune.francavillamarittima.cs.it/Menu?IDDettaglio=342944",
             "https://amministrazionetrasparente.comune.francavillamarittima.cs.it/Menu?IDDettaglio=343012"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma di Fabbricazione \u00B7 Pianificazione e governo del territorio",
+                  "published_on": "2026-12-18",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.francavillamarittima.cs.it/portals/20049/SiscomArchivio/8/Programma%20di%20Fabbricazione.zip",
+                      "name": "Programma di Fabbricazione",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma di Fabbricazione",
+                  "published_on": "2026-12-18",
+                  "documents": [
+                    {
+                      "url": "https://amministrazionetrasparente.comune.francavillamarittima.cs.it/portals/20049/SiscomArchivio/8/Programma%20di%20Fabbricazione.zip",
+                      "name": "Programma di Fabbricazione",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -28107,9 +27553,10 @@
       "name": "Frascineto",
       "platform": "siscom",
       "transparency_url": "https://www.comune.frascineto.cs.it/Menu?IDDettaglio=219256",
-      "discovered_at": "2026-12-17T17:21:26+00:00",
+      "discovered_at": "2026-12-21T10:28:52+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -28292,7 +27739,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -28824,6 +28271,7 @@
       "discovered_at": "2026-12-17T17:21:45+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -30304,6 +29752,7 @@
       "discovered_at": "2026-12-18T15:56:29+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -31284,6 +30733,7 @@
       "discovered_at": "2026-12-18T15:56:49+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -32311,6 +31761,7 @@
       "discovered_at": "2026-12-17T17:22:02+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -32903,6 +32354,7 @@
       "discovered_at": "2026-12-17T17:22:49+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -33550,6 +33002,7 @@
       "discovered_at": "2026-12-17T17:24:07+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -35033,6 +34486,7 @@
       "discovered_at": "2026-12-17T17:24:10+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -35834,6 +35288,7 @@
       "discovered_at": "2026-12-17T17:25:02+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -36550,6 +36005,7 @@
       "discovered_at": "2026-12-17T17:25:12+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -38300,6 +37756,7 @@
       "discovered_at": "2026-12-18T15:57:25+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -38924,6 +38381,7 @@
       "discovered_at": "2026-12-17T17:26:44+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -39980,6 +39438,7 @@
       "discovered_at": "2026-12-17T17:27:11+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -41596,166 +41055,22 @@
       "name": "Morano Calabro",
       "platform": "siscom",
       "transparency_url": "https://www.comune.moranocalabro.cs.it/Home/Menu?IDVoceMenu=111951",
-      "discovered_at": "2026-12-18T01:55:10+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112013"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112013"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112025"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112027"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112012"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=111988"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=111990"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112015"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112030"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=111969"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=111970"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=111974",
-            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112036",
-            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=111997"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T10:29:16+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "078085",
       "name": "Mottafollone",
       "platform": "siscom",
       "transparency_url": "https://comune.mottafollone.cs.it/Menu?IDVoceMenu=286910",
-      "discovered_at": "2026-12-17T17:27:31+00:00",
+      "discovered_at": "2026-12-21T10:29:18+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -42139,27 +41454,16 @@
               "period": "2021",
               "whole_year": true,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "DATI PAGAMENTI ANNO 2021",
+                  "title": "DATI PAGAMENTI ANNO 2021 (3,86 MB - Pubblicato il 26/05/2022) DATI PAGAMENTI ANNO 2021",
                   "published_on": "2022-05-26",
                   "documents": [
                     {
                       "url": "https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/Stampadatisuipagamenti202111200217.pdf",
-                      "name": "DATI PAGAMENTI ANNO 2021",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "DATI PAGAMENTI ANNO 2021",
-                  "published_on": "2022-05-26",
-                  "documents": [
-                    {
-                      "url": "https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/Stampadatisuipagamenti202111200217.pdf",
-                      "name": "DATI PAGAMENTI ANNO 2021",
+                      "name": "DATI PAGAMENTI ANNO 2021 (3,86 MB - Pubblicato il 26/05/2022) DATI PAGAMENTI ANNO 2021",
                       "format": "PDF"
                     }
                   ]
@@ -42255,7 +41559,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -42459,7 +41763,7 @@
               "period": "2024",
               "whole_year": false,
               "withheld": false,
-              "item_count": 5,
+              "item_count": 4,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -42493,21 +41797,11 @@
                   ]
                 },
                 {
-                  "title": "CC-2024-00006-A3 progr triennale \u00B7 Anno 2024",
+                  "title": "CC-2024-00006-A3 progr triennale CC-2024-00006-A3 progr triennale \u00B7 Anno 2024",
                   "documents": [
                     {
                       "url": "https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/CC-2024-00006-A3%20progr%20triennale.pdf",
-                      "name": "CC-2024-00006-A3 progr triennale",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "CC-2024-00006-A3 progr triennale \u00B7 Anno 2024",
-                  "documents": [
-                    {
-                      "url": "https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/CC-2024-00006-A3%20progr%20triennale.pdf",
-                      "name": "CC-2024-00006-A3 progr triennale",
+                      "name": "CC-2024-00006-A3 progr triennale CC-2024-00006-A3 progr triennale",
                       "format": "PDF"
                     }
                   ]
@@ -44159,311 +43453,24 @@
       "name": "Nocara",
       "platform": "siscom",
       "transparency_url": "https://www.comune.nocara.cs.it/Home/Menu?IDVoceMenu=182054",
-      "discovered_at": "2026-12-18T01:56:45+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182140"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182140"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182163"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182148"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182139"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182116"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182110"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182142"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182171"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182077"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182078"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182096",
-            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182151",
-            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182120"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T10:29:23+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "078087",
       "name": "Oriolo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.oriolo.cs.it/Home/Menu?IDVoceMenu=185709",
-      "discovered_at": "2026-12-18T01:56:56+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185796"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185796"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185827"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185804"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": []
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185842"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185768"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185798"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185836"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185735"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185736"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185755",
-            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185807",
-            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185777"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T10:29:25+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "078092",
@@ -44473,6 +43480,7 @@
       "discovered_at": "2026-12-17T17:28:23+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -45620,9 +44628,10 @@
       "name": "Plataci",
       "platform": "siscom",
       "transparency_url": "https://www.comune.plataci.cs.it/Menu?IDVoceMenu=289807",
-      "discovered_at": "2026-12-17T17:28:55+00:00",
+      "discovered_at": "2026-12-21T10:29:27+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -45803,7 +44812,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -45816,27 +44825,16 @@
               "period": "2013",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Conto annuale del personale al 31.12.2013",
+                  "title": "Conto annuale del personale al 31.12.2013 (19,74 KB - Pubblicato il 27/10/2014) Conto annuale del personale al 31.12.2013",
                   "published_on": "2014-10-27",
                   "documents": [
                     {
                       "url": "https://www.comune.plataci.cs.it/portals/2155/SiscomArchivio/8/modello_2013_C_5547_1_RALN%5B1%5D.pdf",
-                      "name": "Conto annuale del personale al 31.12.2013",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Conto annuale del personale al 31.12.2013",
-                  "published_on": "2014-10-27",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.plataci.cs.it/portals/2155/SiscomArchivio/8/modello_2013_C_5547_1_RALN%5B1%5D.pdf",
-                      "name": "Conto annuale del personale al 31.12.2013",
+                      "name": "Conto annuale del personale al 31.12.2013 (19,74 KB - Pubblicato il 27/10/2014) Conto annuale del personale al 31.12.2013",
                       "format": "PDF"
                     }
                   ]
@@ -46080,27 +45078,16 @@
               "period": "2014",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Piano delle opere pubbliche 2014/2016",
+                  "title": "Piano delle opere pubbliche 2014/2016 (381 KB - Pubblicato il 27/10/2014) Piano delle opere pubbliche 2014/2016",
                   "published_on": "2014-10-27",
                   "documents": [
                     {
                       "url": "https://www.comune.plataci.cs.it/portals/2155/SiscomArchivio/8/pianotriennale.pdf",
-                      "name": "Piano delle opere pubbliche 2014/2016",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Piano delle opere pubbliche 2014/2016",
-                  "published_on": "2014-10-27",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.plataci.cs.it/portals/2155/SiscomArchivio/8/pianotriennale.pdf",
-                      "name": "Piano delle opere pubbliche 2014/2016",
+                      "name": "Piano delle opere pubbliche 2014/2016 (381 KB - Pubblicato il 27/10/2014) Piano delle opere pubbliche 2014/2016",
                       "format": "PDF"
                     }
                   ]
@@ -46155,9 +45142,10 @@
       "name": "Rocca Imperiale",
       "platform": "siscom",
       "transparency_url": "https://www.comune.roccaimperiale.cs.it/Menu?IDVoceMenu=265661",
-      "discovered_at": "2026-12-17T17:29:45+00:00",
+      "discovered_at": "2026-12-21T10:29:28+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -46169,7 +45157,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -46181,7 +45169,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
@@ -46363,6 +45351,7 @@
       "discovered_at": "2026-12-18T15:57:26+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -47214,6 +46203,7 @@
       "discovered_at": "2026-12-18T15:58:16+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -47584,6 +46574,7 @@
       "discovered_at": "2026-12-18T15:59:36+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -47724,6 +46715,7 @@
       "discovered_at": "2026-12-18T15:59:50+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -47973,6 +46965,7 @@
       "discovered_at": "2026-12-18T16:00:17+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -48769,6 +47762,7 @@
       "discovered_at": "2026-12-17T17:30:15+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -49578,6 +48572,7 @@
       "discovered_at": "2026-12-18T16:00:30+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -50089,9 +49084,10 @@
       "name": "San Donato di Ninea",
       "platform": "siscom",
       "transparency_url": "https://www.comune.sandonatodininea.cs.it/Menu?IDVoceMenu=265806",
-      "discovered_at": "2026-12-17T17:30:26+00:00",
+      "discovered_at": "2026-12-21T10:30:00+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -50271,7 +49267,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -50757,27 +49753,16 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 16,
+              "item_count": 14,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente \u00B7 Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente e della tutela del territor",
+                  "title": "Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente (32,9 KB - Pubblicato il 04/04/2022) Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente \u00B7 Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente e della tutela del territor",
                   "published_on": "2022-04-04",
                   "documents": [
                     {
                       "url": "https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/INFORMAZIONI_RELATIVE_AI_COSTI_UNITARI_DI_REALIZZAZIONE_OOPP2022_002.pdf",
-                      "name": "Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente \u00B7 Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente e della tutela del territor",
-                  "published_on": "2022-04-04",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/INFORMAZIONI_RELATIVE_AI_COSTI_UNITARI_DI_REALIZZAZIONE_OOPP2022_002.pdf",
-                      "name": "Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente",
+                      "name": "Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente (32,9 KB - Pubblicato il 04/04/2022) Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente",
                       "format": "PDF"
                     }
                   ]
@@ -50849,23 +49834,12 @@
                   ]
                 },
                 {
-                  "title": "Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente \u00B7 Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente e della tutela del territor",
+                  "title": "Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente (32,9 KB - Pubblicato il 04/04/2022) Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente \u00B7 Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente e della tutela del territor",
                   "published_on": "2022-04-04",
                   "documents": [
                     {
                       "url": "https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/INFORMAZIONI_RELATIVE_AI_COSTI_UNITARI_DI_REALIZZAZIONE_OOPP2022_002.pdf",
-                      "name": "Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente \u00B7 Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente e della tutela del territor",
-                  "published_on": "2022-04-04",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/INFORMAZIONI_RELATIVE_AI_COSTI_UNITARI_DI_REALIZZAZIONE_OOPP2022_002.pdf",
-                      "name": "Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente",
+                      "name": "Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente (32,9 KB - Pubblicato il 04/04/2022) Relazione sullo stato dell\u0027ambiente redatta dal Ministero dell\u0027Ambiente",
                       "format": "PDF"
                     }
                   ]
@@ -51269,6 +50243,7 @@
       "discovered_at": "2026-12-18T16:01:03+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -51952,6 +50927,7 @@
       "discovered_at": "2026-12-18T16:02:54+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -52092,6 +51068,7 @@
       "discovered_at": "2026-12-21T02:30:20+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -52506,9 +51483,10 @@
       "name": "San Lorenzo Bellizzi",
       "platform": "siscom",
       "transparency_url": "https://www.comune.sanlorenzobellizzi.cs.it/Menu?IDVoceMenu=289970",
-      "discovered_at": "2026-12-17T17:30:41+00:00",
+      "discovered_at": "2026-12-21T10:30:11+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -52520,7 +51498,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -52532,7 +51510,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
@@ -52699,7 +51677,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -52936,9 +51914,10 @@
       "name": "San Lorenzo del Vallo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.sanlorenzodelvallo.cs.it/Menu?IDVoceMenu=220528",
-      "discovered_at": "2026-12-17T17:31:19+00:00",
+      "discovered_at": "2026-12-21T10:30:28+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -52950,7 +51929,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -52962,7 +51941,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
@@ -53178,7 +52157,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -54461,6 +53440,7 @@
       "discovered_at": "2026-12-17T17:31:27+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -55789,6 +54769,7 @@
       "discovered_at": "2026-12-18T16:03:34+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -56297,6 +55278,7 @@
       "discovered_at": "2026-12-18T16:03:50+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -57409,6 +56391,7 @@
       "discovered_at": "2026-12-18T16:04:25+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -57827,6 +56810,7 @@
       "discovered_at": "2026-12-17T17:32:31+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -58005,6 +56989,7 @@
       "discovered_at": "2026-12-18T16:05:59+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -58150,6 +57135,7 @@
       "discovered_at": "2026-12-17T17:33:00+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -59344,6 +58330,7 @@
       "discovered_at": "2026-12-17T17:33:59+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -60747,6 +59734,7 @@
       "discovered_at": "2026-12-17T17:34:02+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -61337,6 +60325,7 @@
       "discovered_at": "2026-12-18T16:06:27+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -61912,6 +60901,7 @@
       "discovered_at": "2026-12-21T02:30:32+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -62767,6 +61757,7 @@
       "discovered_at": "2026-12-18T16:07:55+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -63315,6 +62306,7 @@
       "discovered_at": "2026-12-17T17:34:24+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -63722,9 +62714,10 @@
       "name": "Terranova Da Sibari",
       "platform": "siscom",
       "transparency_url": "https://amministrazionetrasparente.comune.terranova-da-sibari.cs.it/Menu?IDDettaglio=330207",
-      "discovered_at": "2026-12-17T17:36:03+00:00",
+      "discovered_at": "2026-12-21T10:30:44+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -64765,6 +63758,7 @@
       "discovered_at": "2026-12-18T16:08:44+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -65133,6 +64127,7 @@
       "discovered_at": "2026-12-18T16:10:32+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -67765,9 +66760,10 @@
       "name": "Trebisacce",
       "platform": "siscom",
       "transparency_url": "https://www.comune.trebisacce.cs.it/Menu?IDVoceMenu=287132",
-      "discovered_at": "2026-12-17T17:36:12+00:00",
+      "discovered_at": "2026-12-21T10:30:47+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -67779,7 +66775,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -67791,7 +66787,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
@@ -67846,7 +66842,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -68557,6 +67553,7 @@
       "discovered_at": "2026-12-17T17:36:22+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

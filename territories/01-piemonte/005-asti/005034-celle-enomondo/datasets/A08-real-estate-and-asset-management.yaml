@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Celle Enomondo"
 landing_page: https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=90434&Portale=10136
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleeDGC62del18_11_25Alien26.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDGC64del14_11_24ApprPianolValImm25_27.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleDGC64del14_11_24PianolValImm25_27.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC65del15_11_23PianoAlieValorImm.pdf
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC65del15_11_23PianoAlieValorImmImmobili.pdf
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10136/SiscomArchivio/8/CelleEDGC65del15_11_23PianoAlieValorImmTerreni.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Piano alienazioni valorizzazioni immobiliari - El immobili non strumentali all'eserc funz istituzion'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

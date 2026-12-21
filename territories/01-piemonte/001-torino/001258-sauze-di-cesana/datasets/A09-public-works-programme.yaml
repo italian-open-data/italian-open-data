@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Sauze di Cesana"
 landing_page: https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=62118&Portale=10099
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10099/SiscomArchivio/8/biennale_23-24_sauze_cesana_agg_mar23.pdf
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10099/SiscomArchivio/8/trienn_sauze_cesana_23-25_mar23.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10099/SiscomArchivio/8/biennale_Sauze_Cesana_agg_ott_2022.pdf
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10099/SiscomArchivio/8/Piano_trienale_22_24_agg_nov_22.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10099/SiscomArchivio/8/PianotriennaleSauzediCesana2021_2023.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Comunicazione'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

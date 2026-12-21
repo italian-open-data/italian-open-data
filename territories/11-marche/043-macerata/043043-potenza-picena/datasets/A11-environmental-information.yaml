@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Potenza Picena"
 landing_page: https://www.comune.potenza-picena.mc.it/amministrazione-trasparente/documenti-cms/?cat-documenti=informazioni-ambientali&a=informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.potenza-picena.mc.it/wp-content/blogs.dir/15/files/rapporti-di-prova.pdf
+        declared_format: PDF
+      - url: https://www.comune.potenza-picena.mc.it/wp-content/blogs.dir/15/files/2249-4_Y2026_R0_signed_20260514_13_21_43_signed_20260514_13_26_23.zip
+        declared_format: ZIP
+      - url: https://www.comune.potenza-picena.mc.it/wp-content/blogs.dir/15/files/0000130000062025D.pdf-1.p7m
+        declared_format: null
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-20
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 1 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

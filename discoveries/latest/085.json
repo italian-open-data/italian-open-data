@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T05:44:29+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -12,6 +12,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 3,
+      "reader_version": 1,
       "datasets": []
     }
   ]

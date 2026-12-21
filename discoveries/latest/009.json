@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:35:39+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11,6 +11,7 @@
       "discovered_at": "2026-12-21T03:22:53+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -965,157 +966,12 @@
       "name": "Altare",
       "platform": "siscom",
       "transparency_url": "https://www.comune.altare.sv.it/Home/Menu?IDVoceMenu=160275",
-      "discovered_at": "2026-12-21T06:45:24+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160382"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160382"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160420"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160390"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160381"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160358"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160352"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160384"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160428"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160313"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160314"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160339",
-            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=222829",
-            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160362"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:33:46+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "009008",
@@ -1125,6 +981,7 @@
       "discovered_at": "2026-12-20T00:16:47+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2346,6 +2203,7 @@
       "discovered_at": "2026-12-20T00:16:48+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -3992,6 +3850,7 @@
       "discovered_at": "2026-12-21T03:22:56+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -5735,9 +5594,10 @@
       "name": "Calice Ligure",
       "platform": "siscom",
       "transparency_url": "https://www.comune.calice-ligure.sv.it/Menu?IDVoceMenu=239482",
-      "discovered_at": "2026-12-20T00:17:34+00:00",
+      "discovered_at": "2026-12-21T09:33:49+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -6074,7 +5934,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -7597,9 +7457,10 @@
       "name": "Casanova Lerrone",
       "platform": "siscom",
       "transparency_url": "https://www.comune.casanovalerrone.sv.it/Menu?IDVoceMenu=250721",
-      "discovered_at": "2026-12-20T00:17:39+00:00",
+      "discovered_at": "2026-12-21T09:34:06+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -7720,7 +7581,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -7955,6 +7816,7 @@
       "discovered_at": "2026-12-20T00:17:46+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -8799,157 +8661,12 @@
       "name": "Erli",
       "platform": "siscom",
       "transparency_url": "https://www.comune.erli.sv.it/Home/Menu?IDVoceMenu=110022",
-      "discovered_at": "2026-12-21T06:45:41+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110084"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110084"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110096"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110098"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110083"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110059"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110061"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110086"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110101"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110040"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110041"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110045",
-            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110107",
-            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110068"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:34:12+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "009036",
@@ -8959,6 +8676,7 @@
       "discovered_at": "2026-12-20T00:18:17+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -10703,6 +10421,7 @@
       "discovered_at": "2026-12-20T00:19:03+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -10995,6 +10714,7 @@
       "discovered_at": "2026-12-20T00:19:16+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11516,157 +11236,12 @@
       "name": "Osiglia",
       "platform": "siscom",
       "transparency_url": "https://www.comuneosiglia.it/Home/Menu?IDVoceMenu=156191",
-      "discovered_at": "2026-12-21T06:45:49+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156253"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156253"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156265"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156267"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156252"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156228"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156230"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156255"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156270"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156209"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156210"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156214",
-            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156276",
-            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156237"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:34:15+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "009050",
@@ -11676,6 +11251,7 @@
       "discovered_at": "2026-12-20T00:19:26+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -12687,6 +12263,7 @@
       "discovered_at": "2026-12-20T00:19:44+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -12992,9 +12569,10 @@
       "name": "Roccavignale",
       "platform": "siscom",
       "transparency_url": "https://www.comune.roccavignale.sv.it/Menu?IDVoceMenu=132652",
-      "discovered_at": "2026-12-20T00:20:01+00:00",
+      "discovered_at": "2026-12-21T09:34:17+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -13052,7 +12630,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -13246,6 +12824,7 @@
       "discovered_at": "2026-12-20T00:20:08+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

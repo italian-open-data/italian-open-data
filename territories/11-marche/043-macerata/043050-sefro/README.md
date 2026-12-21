@@ -6,9 +6,9 @@ ISTAT 043050 · Province of Macerata · Marche · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 8.5 | 10 % | 33.3 % | 1 / 44 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,23 +16,103 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 68.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Nota_integrativa_previsione_2024.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Bilancio-di-previsione-2024.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Delibera-approvazione-bilancio.pdf?t=1797847998> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/bilancio.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/ilovepdf_merged-3.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Delibera-copia-uso-amministrativo-56.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/VARIAZIONE-1.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Delibera-copia-uso-amministrativo-41.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/ALLEGATI.zip> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Allegati-2.zip> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Delibera-copia-uso-amministrativo-22.pdf?t=1797848010> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/INDICATORI-SPESE.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Delibera-copia-uso-amministrativo-52.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/DOCUMENTI.zip> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Mandati-per-codice-bilancio-1.xlsx> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/PDFF520557.pdf> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Mandati-per-numero.xlsx> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Immagine-2026-04-02-093815.jpg> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Pcc-II-Trimestre.jpg> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Immagine-2026-10-08-072513.jpg> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/MODELLO-INTERO-CONTO-ANNUALE.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/DELIBERA-GIUNTA.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/CALCOLO-CAPACITA-ASSUNZIONALE.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/CONTO-ANNUALE-MODELLO-INTERO.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Delibera-fabbisogno-2.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/all-b-capacita-assunzionale-1.xlsx> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/DOTAZIONE-ORGANICA-1.xlsx> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Dicembre.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/nOVEMBRE.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Ottobre.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Mandati-per-numero-1.xlsx> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Aprile.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Marzo.pdf> | blocked_by_robots | 2026-12-21 |
+| A08 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/INVENTARIO-ANNO-2024.xlsx> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/AGGIORNAMENTO-PIANO-TRIENNALE.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Delibera-copia-uso-amministrativo-24.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/variazione-piano-triennale-opere-1.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Delibera-copia-uso-amministrativo-57.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/I-VARIAZIONE-PROGRAMA-TRIENNALE-OO.PP_.-2026-1.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Delibera-copia-uso-amministrativo-36.pdf> | blocked_by_robots | 2026-12-21 |
+| A11 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/RP-0168-2025.pdf> | blocked_by_robots | 2026-12-21 |
+| A11 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Autocontrolli-acque-potabili-Gennaio-2025.pdf> | blocked_by_robots | 2026-12-21 |
+| A11 | <https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Autocontrolli-acquedotti-2024.pdf> | blocked_by_robots | 2026-12-21 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 6 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2025 | 2025 | HTML | 1 / 1 | 68.3 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 7 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 6 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
@@ -55,5 +135,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A10, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

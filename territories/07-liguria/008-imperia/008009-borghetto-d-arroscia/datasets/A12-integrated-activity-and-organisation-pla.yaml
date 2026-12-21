@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Borghetto d'Arroscia"
 landing_page: https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233304&Portale=10222
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/PIANOINTEGRATODIATTIVITAEORGANIZZAZIONEPIAO2026-2028_001.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/PIANOINTEGRATODIATTIVITAEORGANIZZAZIONEPIAO2025-2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/doc01163020240511125857.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-21
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

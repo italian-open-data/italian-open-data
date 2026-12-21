@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T07:45:31+00:00",
+  "generated_at": "2026-12-21T10:36:16+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T06:51:57+00:00",
+  "links_checked_at": "2026-12-21T10:36:28+00:00",
   "municipalities": [
     {
       "istat_code": "040001",
@@ -30,7 +30,7 @@
         "scope": "website",
         "reason": "refused",
         "problem": "website: HTTP 403",
-        "surveyed_at": "2026-12-20T18:04:57+00:00"
+        "surveyed_at": "2026-12-21T08:01:23+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -2365,7 +2365,7 @@
         "scope": "website",
         "reason": "refused",
         "problem": "website: HTTP 403",
-        "surveyed_at": "2026-12-20T18:04:57+00:00"
+        "surveyed_at": "2026-12-21T08:01:23+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -9606,7 +9606,7 @@
         "scope": "website",
         "reason": "refused",
         "problem": "website: HTTP 403",
-        "surveyed_at": "2026-12-20T18:05:04+00:00"
+        "surveyed_at": "2026-12-21T08:01:24+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -10809,7 +10809,7 @@
         "scope": "website",
         "reason": "refused",
         "problem": "website: HTTP 403",
-        "surveyed_at": "2026-12-20T18:05:05+00:00"
+        "surveyed_at": "2026-12-21T08:01:25+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -15809,7 +15809,7 @@
         "scope": "website",
         "reason": "refused",
         "problem": "website: HTTP 403",
-        "surveyed_at": "2026-12-20T18:05:10+00:00"
+        "surveyed_at": "2026-12-21T08:01:25+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -18518,7 +18518,7 @@
         "scope": "website",
         "reason": "refused",
         "problem": "website: HTTP 403",
-        "surveyed_at": "2026-12-20T18:05:13+00:00"
+        "surveyed_at": "2026-12-21T08:01:26+00:00"
       },
       "links_total": 0,
       "links_working": 0,

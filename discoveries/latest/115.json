@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:43:20+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11,6 +11,7 @@
       "discovered_at": "2026-12-19T01:49:48+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2081,6 +2082,7 @@
       "discovered_at": "2026-12-19T01:49:49+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2743,6 +2745,7 @@
       "discovered_at": "2026-12-19T01:50:39+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6577,6 +6580,7 @@
       "discovered_at": "2026-12-19T01:51:10+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -8746,6 +8750,7 @@
       "discovered_at": "2026-12-19T01:51:57+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -10519,6 +10524,7 @@
       "discovered_at": "2026-12-19T01:52:29+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11793,6 +11799,7 @@
       "discovered_at": "2026-12-19T01:53:54+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -14270,6 +14277,7 @@
       "discovered_at": "2026-12-19T01:54:00+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -15688,6 +15696,7 @@
       "discovered_at": "2026-12-19T01:54:23+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -18293,6 +18302,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -18303,6 +18313,7 @@
       "discovered_at": "2026-12-19T01:55:22+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -18678,6 +18689,7 @@
       "discovered_at": "2026-12-19T01:55:39+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -19885,6 +19897,7 @@
       "discovered_at": "2026-12-19T01:56:14+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -20826,6 +20839,7 @@
       "discovered_at": "2026-12-19T01:57:04+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -21549,6 +21563,7 @@
       "discovered_at": "2026-12-19T01:57:07+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -24421,6 +24436,7 @@
       "discovered_at": "2026-12-19T01:57:26+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -25142,6 +25158,7 @@
       "discovered_at": "2026-12-19T01:57:53+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -26259,6 +26276,7 @@
       "problem": "transparency root: The response ended prematurely. (ResponseEnded)",
       "reason": "unreachable",
       "failures": 4,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -26269,6 +26287,7 @@
       "discovered_at": "2026-12-19T01:58:28+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -30831,6 +30850,7 @@
       "discovered_at": "2026-12-19T01:58:31+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

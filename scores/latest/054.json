@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T07:45:31+00:00",
+  "generated_at": "2026-12-21T10:36:16+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T06:51:57+00:00",
+  "links_checked_at": "2026-12-21T10:36:28+00:00",
   "municipalities": [
     {
       "istat_code": "054001",
@@ -7741,23 +7741,23 @@
       "directory": "territories/10-umbria/054-perugia/054013-citta-di-castello",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 70,
       "categories": {
         "A": 0,
-        "B": null,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
+      "to_verify": 9,
+      "unreadable": 21,
       "access": {
-        "scope": "transparency",
-        "reason": "refused",
-        "problem": "transparency page: HTTP 403 (platform recognised from DNS)",
-        "surveyed_at": "2026-12-20T18:24:15+00:00"
+        "scope": "website",
+        "reason": "anti_bot",
+        "problem": "website: anti-bot challenge page instead of content (retry later)",
+        "surveyed_at": "2026-12-21T08:01:55+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -7781,7 +7781,7 @@
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -7803,7 +7803,7 @@
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -7825,7 +7825,7 @@
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -7847,7 +7847,7 @@
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -7869,7 +7869,7 @@
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -7891,7 +7891,7 @@
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -7913,7 +7913,7 @@
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -7935,7 +7935,7 @@
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -7957,7 +7957,7 @@
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -7977,7 +7977,7 @@
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -7997,7 +7997,7 @@
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -8019,7 +8019,7 @@
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -8030,14 +8030,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B02",
@@ -8047,14 +8050,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B03",
@@ -8064,8 +8070,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -8073,7 +8080,9 @@
           "available_anywhere": false,
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B04",
@@ -8083,14 +8092,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B05",
@@ -8100,14 +8112,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B06",
@@ -8117,14 +8132,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B07",
@@ -8134,14 +8152,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B08",
@@ -8151,14 +8172,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B09",
@@ -8168,14 +8192,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/10-umbria/054-perugia/054013-citta-di-castello/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "C01",

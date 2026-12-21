@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Urbisaglia"
 landing_page: https://www.comune.urbisaglia.mc.it/amministrazione-trasparente/documenti-cms/?cat-documenti=programma-triennale-oopp&a=opere-pubbliche
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/DELIBERA-N.5_2024.zip
+        declared_format: ZIP
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/DELIBERA_Num_20_Delibera-copia-uso-amministrativo-2.pdf
+        declared_format: PDF
+      - url: https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/DELIBERA_Num_7_Delibera-copia-conforme.pdf
+        declared_format: PDF
+      - url: https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/DELIBERA_Num_7__Allegato2_VERIFICA-DEGLI-EQUILIBRI-1.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/DELIBERA_Num_20_Delibera-copia-uso-amministrativo.pdf
+        declared_format: PDF
+      - url: https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/DELIBERA_Num_20__Allegato1_prog_OOPP_2021-2023_agg-09-2021.pdf
+        declared_format: PDF
+      - url: https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/DELIBERA_Num_20__Allegato2_prog_OOPP_2021-2023_agg-09-2021.pdf.p7m
+        declared_format: null
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-20
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:58:22+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11,6 +11,7 @@
       "discovered_at": "2026-12-18T10:30:44+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -1654,6 +1655,7 @@
       "discovered_at": "2026-12-18T10:34:49+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2186,6 +2188,7 @@
       "discovered_at": "2026-12-18T15:47:08+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -3961,6 +3964,7 @@
       "discovered_at": "2026-12-18T10:36:40+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4580,6 +4584,7 @@
       "discovered_at": "2026-12-18T10:39:40+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6484,6 +6489,7 @@
       "discovered_at": "2026-12-18T10:40:32+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7932,6 +7938,7 @@
       "discovered_at": "2026-12-18T10:41:01+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -8733,6 +8740,7 @@
       "discovered_at": "2026-12-18T10:42:32+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -9684,9 +9692,10 @@
       "name": "Savoia di Lucania",
       "platform": "siscom",
       "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDPagina=172619\u0026Portale=1649",
-      "discovered_at": "2026-12-18T10:44:43+00:00",
+      "discovered_at": "2026-12-21T10:24:25+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -9698,7 +9707,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -9710,31 +9719,145 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=172729"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti2024-Comune di Savoia di Lucania",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/Pagamenti2024-ComunediSavoiadiLucania.CSV",
+                      "name": "Pagamenti2024-Comune di Savoia di Lucania",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti2023-Comune di Savoia di Lucania",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/Pagamenti2023-ComunediSavoiadiLucania.CSV",
+                      "name": "Pagamenti2023-Comune di Savoia di Lucania",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti2022-Comune di Savoia di Lucania",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/Pagamenti2022-ComunediSavoiadiLucania.CSV",
+                      "name": "Pagamenti2022-Comune di Savoia di Lucania",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=172661"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TEMPESTIVITA\u0027 PAGAMENTI 3\u00B0 TRIM. 2025",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/TEMPESTIVITAPAGAMENTI3TRIM2025.pdf",
+                      "name": "TEMPESTIVITA\u0027 PAGAMENTI 3\u00B0 TRIM. 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TEMPESTIVITA\u0027 PAGAMENTI 2\u00B0 TRIM. 2025",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/TEMPESTIVITAPAGAMENTI2TRIM2025.pdf",
+                      "name": "TEMPESTIVITA\u0027 PAGAMENTI 2\u00B0 TRIM. 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TEMPESTIVITA\u0027 PAGAMENTI 1\u00B0 TRIM. 2025",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/TEMPESTIVITAPAGAMENTI1TRIM2025.pdf",
+                      "name": "TEMPESTIVITA\u0027 PAGAMENTI 1\u00B0 TRIM. 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
@@ -9746,92 +9869,189 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=172669"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2022-2024 adottato per l\u0027ANNO 2022 con DGC Nr. 84 del 25 10 2022",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/PIAO2022-2024_SAVOIADILUCANIA_001.pdf",
+                      "name": "PIAO 2022-2024 adottato per l\u0027ANNO 2022 con DGC Nr. 84 del 25 10 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "dotazione organica"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=172654"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2017",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TrasparenzaPresenzeAssenze2017",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/TrasparenzaPresenzeAssenze2017.pdf",
+                      "name": "TrasparenzaPresenzeAssenze2017",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2016",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TrasparenzaPresenzeAssenze2016",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/TrasparenzaPresenzeAssenze2016.pdf",
+                      "name": "TrasparenzaPresenzeAssenze2016",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2015",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TrasparenzaPresenzeAssenze2015",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/TrasparenzaPresenzeAssenze2015.pdf",
+                      "name": "TrasparenzaPresenzeAssenze2015",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Presenze e assenze del personale"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=172688"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Adempimenti di cui all\u2019Art 30 D. Lgs.n. 33/2013: Obblighi di pubblicazione concernenti i beni immobi"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=172699"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=172640"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=172641"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=172710",
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=172647"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2022-2024 adottato per l\u0027ANNO 2022 con DGC Nr. 84 del 25 10 2022",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/1649/SiscomArchivio/8/PIAO2022-2024_SAVOIADILUCANIA_004.pdf",
+                      "name": "PIAO 2022-2024 adottato per l\u0027ANNO 2022 con DGC Nr. 84 del 25 10 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     }

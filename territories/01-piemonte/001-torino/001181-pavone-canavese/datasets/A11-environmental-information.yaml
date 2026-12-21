@@ -3,8 +3,8 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
+status: missing
+holder: "Comune di Pavone Canavese"
 landing_page: https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=48655&Portale=10081
 license: null
 documented: false
@@ -12,5 +12,5 @@ editions: []
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "The section exists in 'Amministrazione trasparente' (platform siscom) but lists no publication. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

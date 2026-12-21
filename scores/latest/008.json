@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T06:51:44+00:00",
+  "generated_at": "2026-12-21T10:36:16+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T06:51:57+00:00",
+  "links_checked_at": "2026-12-21T10:36:28+00:00",
   "municipalities": [
     {
       "istat_code": "008001",
@@ -6690,20 +6690,22 @@
       "region": "Liguria",
       "size_class": "small",
       "directory": "territories/07-liguria/008-imperia/008009-borghetto-d-arroscia",
-      "census_progress": 0,
+      "publication_index": 9.3,
+      "coverage_index": 11.1,
+      "census_progress": 30,
       "categories": {
-        "A": null,
+        "A": 9.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 6,
+      "missing": 3,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 24,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -6713,16 +6715,72 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008009-borghetto-d-arroscia/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/DOCUMENTO%20UNICO%20DI%20PROGRAMMAZIONE%20BILANCIO%20DI%20PREVISIONE%20ESERCIZI%20FINANZIARI%202022-2024.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/APPROVAZIONE%20DUP%202023-25%20E%20BOZZA%20BILANCIO%202023-25.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/Documento%20unico%20di%20programmazione%20DUP%20-%20periodo%202023-2025.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/APPROVAZIONE%20DEL%20BILANCIO%20DI%20PREVISIONE%20FINANZIARIO%202023-2025.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/BILANCIO%20DI%20PREVISIONE%20FINANZIARIO%202024-2026.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/BILANCIO%20DI%20PREVISIONE%202024-2026.rar",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A02",
@@ -6732,16 +6790,72 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008009-borghetto-d-arroscia/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/CONTO%20CONSUNTIVO%20ANNO%202021.rar",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/Conto%20consuntivo%202021.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/APPROVAZIONE%20DELLO%20SCHEMA%20DI%20RENDICONTO%202022.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/RENDICONTO%20DI%20GESTIONE%20PER%20LESERCIZIO%202022.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/CONTO%20CONSUNTIVO%20ANNO%202022.rar",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/RENDICONTO%20DELLA%20GESTIONE%202023.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A03",
@@ -6751,8 +6865,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -6760,7 +6875,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008009-borghetto-d-arroscia/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payments data\u0022 as CSV."
+          ]
         },
         {
           "id": "A04",
@@ -6770,16 +6887,62 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008009-borghetto-d-arroscia/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/ATTESTAZIONE%20TEMPI%20DI%20PAGAMENTO%20ANNO%202021.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/Attestazione%20tempi%202022.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/ATTESTAZIONE%20TEMPI%20DI%20PAGAMENTO%20ANNO%202022.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/ATTESTAZIONE%20DI%20PAGAMENTO%20ANNO%202023.jpeg",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -6789,16 +6952,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 65,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/07-liguria/008-imperia/008009-borghetto-d-arroscia/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -6808,16 +7000,62 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008009-borghetto-d-arroscia/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/APPROVAZIONE%20VARIAZIONE%20PIANO%20DEL%20FABBISOGNO%20DEL%20PERSONALE%202023-2025.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/dlg_00033_30-05-2023_001.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/doc01163020240511125857.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/pianodeifabbisogni2026-2028.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -6884,14 +7122,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008009-borghetto-d-arroscia/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -6901,14 +7142,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008009-borghetto-d-arroscia/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -6918,16 +7162,57 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008009-borghetto-d-arroscia/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/doc01163020240511125857.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/PIANOINTEGRATODIATTIVITAEORGANIZZAZIONEPIAO2025-2027.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/PIANOINTEGRATODIATTIVITAEORGANIZZAZIONEPIAO2026-2028_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",

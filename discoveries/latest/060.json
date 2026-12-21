@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:43:20+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11,6 +11,7 @@
       "discovered_at": "2026-12-18T21:45:36+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -641,6 +642,7 @@
       "discovered_at": "2026-12-18T21:46:09+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -1428,6 +1430,7 @@
       "discovered_at": "2026-12-18T21:46:50+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2294,6 +2297,7 @@
       "discovered_at": "2026-12-18T21:49:11+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2856,6 +2860,7 @@
       "discovered_at": "2026-12-18T21:51:52+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4373,6 +4378,7 @@
       "discovered_at": "2026-12-18T21:52:05+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -5643,6 +5649,7 @@
       "discovered_at": "2026-12-19T00:18:57+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -5788,6 +5795,7 @@
       "discovered_at": "2026-12-19T00:18:57+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6294,6 +6302,7 @@
       "discovered_at": "2026-12-19T00:18:57+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7232,6 +7241,7 @@
       "discovered_at": "2026-12-19T00:18:57+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -8161,6 +8171,7 @@
       "discovered_at": "2026-12-19T00:21:55+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -8701,6 +8712,7 @@
       "discovered_at": "2026-12-19T00:27:37+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -10147,6 +10159,7 @@
       "discovered_at": "2026-12-19T00:30:40+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -10735,6 +10748,7 @@
       "discovered_at": "2026-12-19T00:37:03+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11712,6 +11726,7 @@
       "discovered_at": "2026-12-19T00:40:22+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -13067,6 +13082,7 @@
       "problem": "transparency root: no answer within 25 s",
       "reason": "unreachable",
       "failures": 4,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -13077,6 +13093,7 @@
       "discovered_at": "2026-12-19T00:41:29+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -13493,6 +13510,7 @@
       "discovered_at": "2026-12-19T00:43:04+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -14304,6 +14322,7 @@
       "discovered_at": "2026-12-19T00:49:51+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

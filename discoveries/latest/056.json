@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:58:22+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11,6 +11,7 @@
       "discovered_at": "2026-12-18T19:52:19+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2471,6 +2472,7 @@
       "discovered_at": "2026-12-18T19:52:19+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -3502,6 +3504,7 @@
       "discovered_at": "2026-12-18T19:52:19+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -5298,6 +5301,7 @@
       "discovered_at": "2026-12-18T19:52:19+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6402,6 +6406,7 @@
       "discovered_at": "2026-12-18T19:54:10+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7800,6 +7805,7 @@
       "discovered_at": "2026-12-18T19:55:08+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -8992,6 +8998,7 @@
       "discovered_at": "2026-12-18T19:56:03+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -10510,6 +10517,7 @@
       "discovered_at": "2026-12-18T19:56:03+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11625,6 +11633,7 @@
       "discovered_at": "2026-12-18T19:57:18+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -12463,6 +12472,7 @@
       "discovered_at": "2026-12-18T19:57:45+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -13942,6 +13952,7 @@
       "discovered_at": "2026-12-18T19:58:32+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -14681,6 +14692,7 @@
       "discovered_at": "2026-12-18T20:00:59+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -16300,6 +16312,7 @@
       "discovered_at": "2026-12-18T20:03:21+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -17815,6 +17828,7 @@
       "discovered_at": "2026-12-18T20:05:40+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -20215,6 +20229,7 @@
       "discovered_at": "2026-12-18T20:06:22+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -21855,6 +21870,7 @@
       "discovered_at": "2026-12-18T20:06:47+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

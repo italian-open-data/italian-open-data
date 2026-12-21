@@ -6,9 +6,9 @@ ISTAT 078009 · Province of Cosenza · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 30 % | 0 / 23 |
+| 0 | 0 % | 30 % | 0 / 24 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -51,14 +51,15 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | A03 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/Pagamenti2023-ComunediAltomonte_001.CSV> | blocked_by_robots | 2026-12-17 |
 | A03 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/Pagamenti2024-ComunediAltomonte.CSV> | blocked_by_robots | 2026-12-17 |
 | A03 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/Pagamenti2025-ComunediAltomonte.CSV> | blocked_by_robots | 2026-12-17 |
+| A04 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/IndicatoretrimestraleditempestivitdipagamentiItrim2026.pdf> | blocked_by_robots | 2026-12-17 |
 | A04 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/IndicatoretrimestraleditempestivitdipagamentiIItrim2026.pdf> | blocked_by_robots | 2026-12-17 |
 | A04 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/IndicatoretrimestraleditempestivitdipagamentiIIItrim2026.pdf> | blocked_by_robots | 2026-12-17 |
-| A04 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/IndicatoretrimestraleditempestivitdipagamentiItrim2026.pdf> | blocked_by_robots | 2026-12-17 |
 | A07 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/TassidiAssenzepersonale3trimestre2021.pdf> | blocked_by_robots | 2026-12-17 |
 | A07 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/TassidiAssenzepersonale4trimestre2021.pdf> | blocked_by_robots | 2026-12-17 |
 | A07 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/TassidiAssenzepersonale1semestre2022.pdf> | blocked_by_robots | 2026-12-17 |
 | A07 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/Assenzedelpersonalesecondosemestre2022.pdf> | blocked_by_robots | 2026-12-17 |
 | A08 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/IMMOBILI_001.pdf> | blocked_by_robots | 2026-12-17 |
+| A09 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/DeliberaProgrammaTriennaleOOPP2013-2015eElencoAnnuale2013.pdf> | blocked_by_robots | 2026-12-21 |
 | A09 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2019-00077_001.pdf> | blocked_by_robots | 2026-12-17 |
 | A09 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2019-00077_002.pdf> | blocked_by_robots | 2026-12-17 |
 | A09 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2020-00004_001.pdf> | blocked_by_robots | 2026-12-17 |
@@ -85,7 +86,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | missing | – | 2025 | – | – | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 4 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 5 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 1 | 0 |

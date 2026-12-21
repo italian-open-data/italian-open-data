@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Treia"
 landing_page: https://www.comune.treia.mc.it/amministrazione-trasparente/bilanci-cms/?bil=bilanci&a=bilanci
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-22-2026.pdf?t=1797848225
+        declared_format: PDF
+      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/rendiconto-2025.zip
+        declared_format: ZIP
+      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/entrate2025.csv
+        declared_format: CSV
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/Delibera-85-del-10.04.2025.pdf?t=1797848228
+        declared_format: PDF
+      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/Rendiconto-2024.zip
+        declared_format: ZIP
+      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/rendiconto2024-entrate.csv
+        declared_format: CSV
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/rendiconto-2023.zip
+        declared_format: ZIP
+      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/entrate_2023.csv
+        declared_format: CSV
+      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/uscite_2023.csv
+        declared_format: CSV
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-20
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

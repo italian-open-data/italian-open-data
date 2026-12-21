@@ -6,9 +6,9 @@ ISTAT 043038 · Province of Macerata · Marche · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 26.7 % | 0 / 33 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,86 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/20.-Verbale-Bilancio-2024_2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/QUADRO-GENERALE-RIASSUNTIVO-10.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/ENTRATE.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/06_Quadro_generale_riassuntivo_2025.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/01_Bilancio_entrate_2025.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/02_Bilancio_spese_2025.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/stampe_previsione_2026-2.zip> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/INDICATORI-SINTETICI.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/27.-VERBALE-DEL-20_12_2025-BILANCIO-DI-PREVISIONE-2026_2028.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/USCITE.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/USCITE-PER-MISSIONI-PROGRAMMI-E-MAGROAGGREGATI-SPESE-IN-C-CAPITALE-PAGAMENTI-IN-CONTO-RESIDUI.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/USCITE-PER-MISSIONI-PROGRAMMI-E-MAGROAGGREGATI-SPESE-IN-C-CAPITALE-PAGAMENTI-IN-CONTO-COMPETENZA.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/Delibera-copia-uso-amministrativo-13-del-28_04_2025.pdf?t=1797847540> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/stampe_bilancio_2024-2.zip> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/Relazione-rendiconto-2024-8.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/01_Conto_del_bilancio_2025.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/2.-Parere-n.-2-del-11_05_2026-Relazione_rendiconto_2025_firmato.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/Relazione-rendiconto-2025.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/Tempestivita-pagamenti-1%C2%B0trim.-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/TEMPESTIVITA-PAGAMENTI-II-TRIM.-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/Tempestivita-pagamenti-3%C2%B0trim.-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/modello_2013_C_5487_1_RALN.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/TASSI-PRESENZA-ED-ASSENZA-DEL-PERSONALE-DIPENDENTE-SETTEMBRE-2017-1.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/TASSI-PRESENZA-ED-ASSENZA-DEL-PERSONALE-DIPENDENTE-AGOSTO-2017.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/TASSI-PRESENZA-ED-ASSENZA-DEL-PERSONALE-DIPENDENTE-LUGLIO-2017.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/TASSI-PRESENZA-ED-ASSENZA-DEL-PERSONALE-DIPENDENTE-DICEMBRE-2017.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/TASSI-PRESENZA-ED-ASSENZA-DEL-PERSONALE-DIPENDENTE-NOVEMBRE-2017.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/TASSI-PRESENZA-ED-ASSENZA-DEL-PERSONALE-DIPENDENTE-OTTOBRE-2017.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/TASSI-PRESENZA-ED-ASSENZA-DEL-PERSONALE-DIPENDENTE-GENNAIO-2018-1.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/PROGRAMMATRIENNALE-2014-2016.pdf> | blocked_by_robots | 2026-12-21 |
+| A11 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/PIANO-COMUNALE-DI-EMERGENZA-PER-IL-RISCHIO-INCENDI-BOSCHIVI-E-DI-INTERFACCIA.pdf> | blocked_by_robots | 2026-12-21 |
+| A11 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/del.-G.C.n.108-2008-Appr.-Piano-Emerg.Incendi-boschivi.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/Piao-2026-2028-1.pdf> | blocked_by_robots | 2026-12-21 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 7 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 1 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 2 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 1 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +117,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+22 datasets still have to be researched: A03, A05, A08, A10, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

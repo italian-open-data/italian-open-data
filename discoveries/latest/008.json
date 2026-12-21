@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:35:39+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11,6 +11,7 @@
       "discovered_at": "2026-12-21T03:21:15+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -954,6 +955,7 @@
       "discovered_at": "2026-12-20T00:06:16+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -1996,6 +1998,7 @@
       "discovered_at": "2026-12-20T00:06:37+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2820,6 +2823,7 @@
       "discovered_at": "2026-12-20T00:06:50+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -3522,6 +3526,7 @@
       "discovered_at": "2026-12-20T00:07:23+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4478,155 +4483,582 @@
       "name": "Borghetto d\u0027Arroscia",
       "platform": "siscom",
       "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10222",
-      "discovered_at": "2026-12-21T03:21:45+00:00",
+      "discovered_at": "2026-12-21T09:33:07+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233343\u0026Portale=10222"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO DI PREVISIONE FINANZIARIO 2024-2026",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/BILANCIO%20DI%20PREVISIONE%20FINANZIARIO%202024-2026.zip",
+                      "name": "BILANCIO DI PREVISIONE FINANZIARIO 2024-2026",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "BILANCIO DI PREVISIONE 2024-2026",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/BILANCIO%20DI%20PREVISIONE%202024-2026.rar",
+                      "name": "BILANCIO DI PREVISIONE 2024-2026",
+                      "format": "RAR"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE DUP 2023-25 E BOZZA BILANCIO 2023-25",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/APPROVAZIONE%20DUP%202023-25%20E%20BOZZA%20BILANCIO%202023-25.zip",
+                      "name": "APPROVAZIONE DUP 2023-25 E BOZZA BILANCIO 2023-25",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "Documento unico di programmazione DUP - periodo 2023-2025",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/Documento%20unico%20di%20programmazione%20DUP%20-%20periodo%202023-2025.zip",
+                      "name": "Documento unico di programmazione DUP - periodo 2023-2025",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2023-2025",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/APPROVAZIONE%20DEL%20BILANCIO%20DI%20PREVISIONE%20FINANZIARIO%202023-2025.zip",
+                      "name": "APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2023-2025",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "BILANCIO DI PREVISIONE 2023-2025",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/BILANCIO%20DI%20PREVISIONE%202023-2025.rar",
+                      "name": "BILANCIO DI PREVISIONE 2023-2025",
+                      "format": "RAR"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DOCUMENTO UNICO DI PROGRAMMAZIONE BILANCIO DI PREVISIONE ESERCIZI FINANZIARI 2022-2024",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/DOCUMENTO%20UNICO%20DI%20PROGRAMMAZIONE%20BILANCIO%20DI%20PREVISIONE%20ESERCIZI%20FINANZIARI%202022-2024.zip",
+                      "name": "DOCUMENTO UNICO DI PROGRAMMAZIONE BILANCIO DI PREVISIONE ESERCIZI FINANZIARI 2022-2024",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233343\u0026Portale=10222"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "RENDICONTO DELLA GESTIONE 2023",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/RENDICONTO%20DELLA%20GESTIONE%202023.zip",
+                      "name": "RENDICONTO DELLA GESTIONE 2023",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE DELLO SCHEMA DI RENDICONTO 2022",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/APPROVAZIONE%20DELLO%20SCHEMA%20DI%20RENDICONTO%202022.zip",
+                      "name": "APPROVAZIONE DELLO SCHEMA DI RENDICONTO 2022",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "RENDICONTO DI GESTIONE PER LESERCIZIO 2022",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/RENDICONTO%20DI%20GESTIONE%20PER%20LESERCIZIO%202022.zip",
+                      "name": "RENDICONTO DI GESTIONE PER LESERCIZIO 2022",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "CONTO CONSUNTIVO ANNO 2022",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/CONTO%20CONSUNTIVO%20ANNO%202022.rar",
+                      "name": "CONTO CONSUNTIVO ANNO 2022",
+                      "format": "RAR"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO CONSUNTIVO ANNO 2021",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/CONTO%20CONSUNTIVO%20ANNO%202021.rar",
+                      "name": "CONTO CONSUNTIVO ANNO 2021",
+                      "format": "RAR"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto consuntivo 2021",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/Conto%20consuntivo%202021.zip",
+                      "name": "Conto consuntivo 2021",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233355\u0026Portale=10222"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233357\u0026Portale=10222"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ATTESTAZIONE DI PAGAMENTO ANNO 2023",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/ATTESTAZIONE%20DI%20PAGAMENTO%20ANNO%202023.jpeg",
+                      "name": "ATTESTAZIONE DI PAGAMENTO ANNO 2023",
+                      "format": "JPEG"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Attestazione tempi 2022",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/Attestazione%20tempi%202022.zip",
+                      "name": "Attestazione tempi 2022",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "ATTESTAZIONE TEMPI DI PAGAMENTO ANNO 2022",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/ATTESTAZIONE%20TEMPI%20DI%20PAGAMENTO%20ANNO%202022.zip",
+                      "name": "ATTESTAZIONE TEMPI DI PAGAMENTO ANNO 2022",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ATTESTAZIONE TEMPI DI PAGAMENTO ANNO 2021",
+                  "published_on": "2024-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/ATTESTAZIONE%20TEMPI%20DI%20PAGAMENTO%20ANNO%202021.zip",
+                      "name": "ATTESTAZIONE TEMPI DI PAGAMENTO ANNO 2021",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233342\u0026Portale=10222"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "without_period_withheld": 2,
+          "withheld_formats": [
+            "PDF"
+          ]
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233318\u0026Portale=10222"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "VARIAZIONE AL PIANO DEI FABBISOGNI DEL PERSONALE 2026/2028",
+                  "published_on": "2026-07-03",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/pianodeifabbisogni2026-2028.pdf",
+                      "name": "VARIAZIONE AL PIANO DEI FABBISOGNI DEL PERSONALE 2026/2028",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0027 ED ORGANIZZAZIONE (PIAO) 2024-2026 APPROVAZIONE.",
+                  "published_on": "2024-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/doc01163020240511125857.pdf",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u0027 ED ORGANIZZAZIONE (PIAO) 2024-2026 APPROVAZIONE.",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE VARIAZIONE PIANO DEL FABBISOGNO DEL PERSONALE 2023-2025",
+                  "published_on": "2024-01-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/APPROVAZIONE%20VARIAZIONE%20PIANO%20DEL%20FABBISOGNO%20DEL%20PERSONALE%202023-2025.zip",
+                      "name": "APPROVAZIONE VARIAZIONE PIANO DEL FABBISOGNO DEL PERSONALE 2023-2025",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO) 2023-2025 - approvazione.",
+                  "published_on": "2023-05-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/dlg_00033_30-05-2023_001.zip",
+                      "name": "Piano integrato di attivit\u00E0 e organizzazione (PIAO) 2023-2025 - approvazione.",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "DOTAZIONE ORGANICA",
+            "ASSUNZIONE UNITA PERSONALE PART-TIME A TEMPO DETERMINATO"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233320\u0026Portale=10222"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "TASSI DI ASSENZA"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233345\u0026Portale=10222"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "1393331091666_vis_2",
+            "1393331092451_vis_3",
+            "1393331093123_vis_4",
+            "1393331093629_vis_5",
+            "1393331094222_vis_6",
+            "1393331094852_vis_7",
+            "1393331095386_vis_8",
+            "1393405817259_vis_8",
+            "1393405818424_vis_9",
+            "1393405819630_vis_10",
+            "1393405820269_vis_11",
+            "1393405821022_vis_12",
+            "1393405822287_vis_13",
+            "1393405823251_vis_14"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233360\u0026Portale=10222"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Delibera Consiglio Comunale n.33 del 30/12/2024",
+            "Delibera Consiglio Comunale n.34 del 30/12/2024"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233299\u0026Portale=10222"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233300\u0026Portale=10222"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233304\u0026Portale=10222",
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233366\u0026Portale=10222",
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233327\u0026Portale=10222"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE (PIAO) 2026-2028",
+                  "published_on": "2026-03-03",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/PIANOINTEGRATODIATTIVITAEORGANIZZAZIONEPIAO2026-2028_001.pdf",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE (PIAO) 2026-2028",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE (PIAO) 2025-2027",
+                  "published_on": "2025-10-10",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/PIANOINTEGRATODIATTIVITAEORGANIZZAZIONEPIAO2025-2027.pdf",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE (PIAO) 2025-2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0027 ED ORGANIZZAZIONE (PIAO) 2024-2026 APPROVAZIONE.",
+                  "published_on": "2024-12-27",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10222/SiscomArchivio/8/doc01163020240511125857.pdf",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u0027 ED ORGANIZZAZIONE (PIAO) 2024-2026 APPROVAZIONE.",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     },
@@ -4638,6 +5070,7 @@
       "discovered_at": "2026-12-20T00:08:09+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -5930,6 +6363,7 @@
       "discovered_at": "2026-12-20T00:08:20+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6134,6 +6568,7 @@
       "discovered_at": "2026-12-20T00:08:37+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7803,6 +8238,7 @@
       "discovered_at": "2026-12-20T00:09:15+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -8552,6 +8988,7 @@
       "discovered_at": "2026-12-20T00:09:31+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -8935,6 +9372,7 @@
       "discovered_at": "2026-12-20T00:10:33+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -9323,9 +9761,10 @@
       "name": "Cipressa",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cipressa.im.it/Menu?IDVoceMenu=274587",
-      "discovered_at": "2026-12-20T00:10:38+00:00",
+      "discovered_at": "2026-12-21T09:33:33+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -9565,7 +10004,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -10283,6 +10722,7 @@
       "discovered_at": "2026-12-20T00:10:44+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11100,6 +11540,7 @@
       "discovered_at": "2026-12-21T03:21:51+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11268,6 +11709,7 @@
       "discovered_at": "2026-12-21T03:21:52+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11701,157 +12143,12 @@
       "name": "Dolcedo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.dolcedo.im.it/Home/Menu?IDVoceMenu=156095",
-      "discovered_at": "2026-12-21T06:44:32+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156157"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156157"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156169"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156171"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156156"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156132"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156134"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156159"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156174"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156113"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156114"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156118",
-            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156180",
-            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156141"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:33:43+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "008035",
@@ -11861,6 +12158,7 @@
       "discovered_at": "2026-12-20T00:11:32+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -12566,6 +12864,7 @@
       "discovered_at": "2026-12-20T00:11:37+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -13400,6 +13699,7 @@
       "discovered_at": "2026-12-20T00:11:46+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -14037,6 +14337,7 @@
       "discovered_at": "2026-12-20T00:11:52+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -15006,6 +15307,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -15016,6 +15318,7 @@
       "discovered_at": "2026-12-20T00:12:38+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -16781,6 +17084,7 @@
       "discovered_at": "2026-12-20T00:12:38+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -18110,6 +18414,7 @@
       "discovered_at": "2026-12-20T00:12:46+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -18906,6 +19211,7 @@
       "discovered_at": "2026-12-20T00:13:07+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -19908,6 +20214,7 @@
       "discovered_at": "2026-12-20T00:13:49+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -20777,6 +21084,7 @@
       "discovered_at": "2026-12-20T00:14:00+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -21199,6 +21507,7 @@
       "discovered_at": "2026-12-20T00:14:03+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -22445,6 +22754,7 @@
       "discovered_at": "2026-12-20T00:14:07+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -24354,6 +24664,7 @@
       "discovered_at": "2026-12-20T00:14:26+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -26730,6 +27041,7 @@
       "discovered_at": "2026-12-20T00:14:57+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -27626,6 +27938,7 @@
       "discovered_at": "2026-12-20T00:15:12+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -29898,6 +30211,7 @@
       "discovered_at": "2026-12-20T00:15:13+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -30660,6 +30974,7 @@
       "discovered_at": "2026-12-21T03:22:41+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -30835,6 +31150,7 @@
       "discovered_at": "2026-12-20T00:15:56+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -31536,6 +31852,7 @@
       "discovered_at": "2026-12-20T00:16:01+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -32201,6 +32518,7 @@
       "discovered_at": "2026-12-20T00:16:06+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

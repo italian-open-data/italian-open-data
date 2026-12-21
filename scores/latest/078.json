@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T06:51:44+00:00",
+  "generated_at": "2026-12-21T10:36:16+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T06:51:57+00:00",
+  "links_checked_at": "2026-12-21T10:36:28+00:00",
   "municipalities": [
     {
       "istat_code": "078001",
@@ -5284,7 +5284,7 @@
       "not_applicable": 0,
       "to_verify": 21,
       "unreadable": 0,
-      "links_total": 23,
+      "links_total": 24,
       "links_working": 0,
       "datasets": [
         {
@@ -5426,17 +5426,17 @@
           "record_file": "territories/18-calabria/078-cosenza/078009-altomonte/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [
             {
+              "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/IndicatoretrimestraleditempestivitdipagamentiItrim2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-17T19:31:30+00:00"
+            },
+            {
               "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/IndicatoretrimestraleditempestivitdipagamentiIItrim2026.pdf",
               "outcome": "blocked_by_robots",
               "failing_since": "2026-12-17T19:31:30+00:00"
             },
             {
               "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/IndicatoretrimestraleditempestivitdipagamentiIIItrim2026.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-17T19:31:30+00:00"
-            },
-            {
-              "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/IndicatoretrimestraleditempestivitdipagamentiItrim2026.pdf",
               "outcome": "blocked_by_robots",
               "failing_since": "2026-12-17T19:31:30+00:00"
             }
@@ -5636,11 +5636,16 @@
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "format_class": "none",
-          "links_total": 5,
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078009-altomonte/datasets/A09-public-works-programme.yaml",
           "link_problems": [
+            {
+              "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/DeliberaProgrammaTriennaleOOPP2013-2015eElencoAnnuale2013.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            },
             {
               "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2019-00077_001.pdf",
               "outcome": "blocked_by_robots",
@@ -37835,12 +37840,12 @@
         "C": null
       },
       "datasets_total": 30,
-      "published": 4,
-      "missing": 3,
+      "published": 5,
+      "missing": 2,
       "not_applicable": 0,
       "to_verify": 23,
       "unreadable": 0,
-      "links_total": 12,
+      "links_total": 13,
       "links_working": 0,
       "datasets": [
         {
@@ -38189,16 +38194,36 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
-          "links_total": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078056-francavilla-marittima/datasets/A10-town-planning.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://amministrazionetrasparente.comune.francavillamarittima.cs.it/portals/20049/SiscomArchivio/8/Programma%20di%20Fabbricazione.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T10:36:28+00:00"
+            }
+          ],
           "actions": [
-            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {

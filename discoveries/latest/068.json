@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:43:20+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8,155 +8,748 @@
       "name": "Collecorvino",
       "platform": "wordpress-agid",
       "transparency_url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/",
-      "discovered_at": "2026-12-19T00:57:18+00:00",
+      "discovered_at": "2026-12-21T10:19:48+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/bilancio-preventivo-e-consuntivo/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2025-2027.pdf",
+                      "name": "Bilancio di previsione triennale 2025-2027",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2025-2027-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 12 del 25/03/2025)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2024-2026.pdf",
+                      "name": "Bilancio di previsione triennale 2024-2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2024-2026-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 5 del 09/04/2024)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2023-2025.pdf",
+                      "name": "Bilancio di previsione triennale 2023-2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Bilanci/Bilancio-di-previsione-2023-2025-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 10 del 13/06/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/bilancio-preventivo-e-consuntivo/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della gestione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2024.pdf",
+                      "name": "Conto consuntivo 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2024-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 15 del 29/04/2024)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della gestione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2023.pdf",
+                      "name": "Conto consuntivo 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2023-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 7 del 30/04/2024)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della gestione",
+                  "published_on": "2025-11-24",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2022.pdf",
+                      "name": "Conto consuntivo 2022",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Bilanci/Conto-consuntivo-2022-Delibera.pdf",
+                      "name": "Delibera di C.C. n. 7 del 18/05/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/dati-sui-pagamenti/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Dati sui pagamenti"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/indicatore-di-tempestivita-dei-pagamenti/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Indicatore di tempestivit\u00E0 dei pagamenti"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/atti-di-concessione/"
           ],
           "editions": [],
           "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "without_period_withheld": 1,
+          "withheld_formats": []
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/dotazione-organica/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dotazione organica",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Personale/Piano-triennale-dei-fabbisogni-di-personale-Annualita-2025-2027.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2025-2027.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dotazione organica",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Personale/Piano-triennale-dei-fabbisogni-di-personale-Annualita-2024-2026.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2024-2026.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2023-2025.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/tassi-di-assenza/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Tassi di assenza"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/patrimonio-immobiliare/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Patrimonio immobiliare"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/atti-di-programmazione-delle-opere-pubbliche/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2025-2027.pdf",
+                      "name": "visualizza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2023-2025.pdf",
+                      "name": "visualizza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Opere-pubbliche/Programma-triennale-OOPP-2022-2024.pdf",
+                      "name": "visualizza",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/pianificazione-e-governo-del-territorio/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pianificazione e governo del territorio",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Regolamento%20edilizio%20comunale.pdf",
+                      "name": "Regolamento edilizio comunale",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Norme-Tecniche-di-Attuazione.pdf",
+                      "name": "Norme Tecniche di Attuazione",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Legenda.pdf",
+                      "name": "Legenda",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-01.pdf",
+                      "name": "Foglio 1",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-02.pdf",
+                      "name": "Foglio 2",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-03.pdf",
+                      "name": "Foglio 3",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-04.pdf",
+                      "name": "Foglio 4",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-05.pdf",
+                      "name": "Foglio 5",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-06.pdf",
+                      "name": "Foglio 6",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-07.pdf",
+                      "name": "Foglio 7",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-08.pdf",
+                      "name": "Foglio 8",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-09.pdf",
+                      "name": "Foglio 9",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-10.pdf",
+                      "name": "Foglio 10",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-11.pdf",
+                      "name": "Foglio 11",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-12.pdf",
+                      "name": "Foglio 12",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-13.pdf",
+                      "name": "Foglio 13",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-14.pdf",
+                      "name": "Foglio 14",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-15.pdf",
+                      "name": "Foglio 15",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-16.pdf",
+                      "name": "Foglio 16",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-17.pdf",
+                      "name": "Foglio 17",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-18.pdf",
+                      "name": "Foglio 18",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-19.pdf",
+                      "name": "Foglio 19",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-19-Vincolo-cimiteriale.pdf",
+                      "name": "Foglio 19 \u2013 Vincolo cimiteriale",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-20.pdf",
+                      "name": "Foglio 20",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-21.pdf",
+                      "name": "Foglio 21",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-22.pdf",
+                      "name": "Foglio 22",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-23.pdf",
+                      "name": "Foglio 23",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-24.pdf",
+                      "name": "Foglio 24",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-25.pdf",
+                      "name": "Foglio 25",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-26.pdf",
+                      "name": "Foglio 26",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-27.pdf",
+                      "name": "Foglio 27",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-28.pdf",
+                      "name": "Foglio 28",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-29.pdf",
+                      "name": "Foglio 29",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Variante-generale-PRG-foglio-30.pdf",
+                      "name": "Foglio 30",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Pianificazione-e-governo-del-territorio/Piano-particolareggiato-Stazione.pdf",
+                      "name": "Piano particolareggiato \u201CStazione\u201D",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/informazioni-ambientali/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Informazioni ambientali",
+                  "published_on": "2025-11-05",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/",
             "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/prevenzione-della-corruzione/",
             "https://amministrazione-trasparente.comune.collecorvino.pe.it/trasparenza/piano-della-performance/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2025-2027.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2025-2027.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2024-2026.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2024-2026.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2023-2025.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+                  "published_on": "2025-11-05",
+                  "documents": [
+                    {
+                      "url": "https://amministrazione-trasparente.comune.collecorvino.pe.it/Amministrazione-trasparente/Disposizioni-generali/Piano-integrato-di-attivita-e-organizzazione-PIAO-2023-2025.pdf",
+                      "name": "Consulta qui",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     },
@@ -168,6 +761,7 @@
       "discovered_at": "2026-12-19T00:58:06+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -1016,6 +1610,7 @@
       "problem": "transparency root: no answer within 25 s",
       "reason": "unreachable",
       "failures": 4,
+      "reader_version": 1,
       "datasets": []
     }
   ]

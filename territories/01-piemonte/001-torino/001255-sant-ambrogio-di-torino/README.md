@@ -8,7 +8,7 @@ ISTAT 001255 · Province of Torino · Piemonte · small municipality
 |---|---|---|---|
 | 0 | 0 % | 26.7 % | 0 / 16 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -45,10 +45,10 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
+| A03 | <https://www.comune.santambrogioditorino.to.it/portals/1499/SiscomArchivio/8/Pagamenti2026-ComunediSantAmbrogiodiTorino-1TRIMESTRE2026.CSV> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.comune.santambrogioditorino.to.it/portals/1499/SiscomArchivio/8/Pagamenti2026-ComunediSantAmbrogiodiTorino2TRIMESTRE2026.CSV> | blocked_by_robots | 2026-12-19 |
 | A03 | <https://www.comune.santambrogioditorino.to.it/portals/1499/SiscomArchivio/8/TRIM32026_Pagamentidellamministrazione2trimestre2026.csv> | blocked_by_robots | 2026-12-19 |
 | A04 | <https://www.comune.santambrogioditorino.to.it/portals/1499/SiscomArchivio/8/Indicatoretrimestraletempimedidipagamento-1TRIMESTRE2026.pdf> | blocked_by_robots | 2026-12-19 |
-| A04 | <https://www.comune.santambrogioditorino.to.it/portals/1499/SiscomArchivio/8/Ammontarecomplessivodeidebitienumerodelleimpresecreditrici-1TRIMESTRE2026.pdf> | blocked_by_robots | 2026-12-19 |
 | A04 | <https://www.comune.santambrogioditorino.to.it/portals/1499/SiscomArchivio/8/Indicatoretrimestraletempimedidipagamento-2TRIMESTRE_001.pdf> | blocked_by_robots | 2026-12-19 |
 | A04 | <https://www.comune.santambrogioditorino.to.it/portals/1499/SiscomArchivio/8/TRIM32026_Indicatoreditempestivit.pdf> | blocked_by_robots | 2026-12-19 |
 | A07 | <https://www.comune.santambrogioditorino.to.it/portals/1499/SiscomArchivio/8/TrasparenzaPresenzeAssenze2024.pdf> | blocked_by_robots | 2026-12-19 |
@@ -69,8 +69,8 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 |---|---|---|---|---|---|---|---|
 | A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 2 | 0 |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 4 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | missing | – | 2025 | – | – | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |

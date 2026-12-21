@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:35:39+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11,6 +11,7 @@
       "discovered_at": "2026-12-20T03:43:52+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -1990,6 +1991,7 @@
       "discovered_at": "2026-12-20T03:44:08+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -3188,6 +3190,7 @@
       "discovered_at": "2026-12-20T03:44:18+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4250,6 +4253,7 @@
       "discovered_at": "2026-12-20T03:45:28+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6120,6 +6124,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -6130,6 +6135,7 @@
       "discovered_at": "2026-12-20T03:47:03+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7074,6 +7080,7 @@
       "discovered_at": "2026-12-20T03:47:33+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -8495,6 +8502,7 @@
       "discovered_at": "2026-12-20T03:48:46+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -10984,6 +10992,7 @@
       "discovered_at": "2026-12-20T03:48:55+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11797,6 +11806,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11916,6 +11926,7 @@
       "discovered_at": "2026-12-20T03:49:37+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -13876,6 +13887,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -13886,6 +13898,7 @@
       "discovered_at": "2026-12-20T03:51:48+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -15613,6 +15626,7 @@
       "discovered_at": "2026-12-20T03:52:24+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -17661,6 +17675,7 @@
       "discovered_at": "2026-12-20T03:55:16+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -18104,6 +18119,7 @@
       "discovered_at": "2026-12-20T03:55:21+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -19880,6 +19896,7 @@
       "discovered_at": "2026-12-20T03:55:58+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -20923,6 +20940,7 @@
       "discovered_at": "2026-12-20T03:57:24+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -22178,6 +22196,7 @@
       "problem": "transparency root: HTTP 410",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -22188,6 +22207,7 @@
       "discovered_at": "2026-12-20T03:59:04+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -24280,6 +24300,7 @@
       "discovered_at": "2026-12-20T04:00:40+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -27224,6 +27245,7 @@
       "discovered_at": "2026-12-20T04:00:52+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -30298,6 +30320,7 @@
       "discovered_at": "2026-12-20T04:03:11+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -31491,6 +31514,7 @@
       "discovered_at": "2026-12-20T04:04:13+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -32570,6 +32594,7 @@
       "discovered_at": "2026-12-20T04:04:16+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -34907,6 +34932,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -34917,6 +34943,7 @@
       "discovered_at": "2026-12-20T04:04:24+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -35394,6 +35421,7 @@
       "discovered_at": "2026-12-20T04:05:46+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -36965,6 +36993,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -36975,6 +37004,7 @@
       "discovered_at": "2026-12-20T04:06:27+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -37753,6 +37783,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -37764,6 +37795,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -37884,6 +37916,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -38003,6 +38036,7 @@
       "discovered_at": "2026-12-20T04:07:01+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -39519,6 +39553,7 @@
       "discovered_at": "2026-12-20T04:07:53+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -40958,6 +40993,7 @@
       "discovered_at": "2026-12-20T04:08:48+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -42289,6 +42325,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -42405,9 +42442,10 @@
       "name": "Paderno Franciacorta",
       "platform": "siscom",
       "transparency_url": "https://www.comune.padernofranciacorta.bs.it/Menu?IDVoceMenu=334498",
-      "discovered_at": "2026-12-20T04:09:09+00:00",
+      "discovered_at": "2026-12-21T09:36:34+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -44436,7 +44474,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -46544,7 +46582,8 @@
           ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "the section page could not be downloaded: HTTP 302"
         }
       ]
     },
@@ -46556,6 +46595,7 @@
       "discovered_at": "2026-12-21T06:47:10+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -48572,6 +48612,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -48691,6 +48732,7 @@
       "discovered_at": "2026-12-20T04:09:46+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -50229,6 +50271,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -50348,6 +50391,7 @@
       "discovered_at": "2026-12-20T04:11:10+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -51289,6 +51333,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -51409,6 +51454,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -51528,6 +51574,7 @@
       "discovered_at": "2026-12-20T04:11:39+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -52746,6 +52793,7 @@
       "discovered_at": "2026-12-20T04:11:56+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -53801,6 +53849,7 @@
       "discovered_at": "2026-12-20T04:14:56+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -54890,6 +54939,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -55009,6 +55059,7 @@
       "discovered_at": "2026-12-20T04:15:18+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -55946,6 +55997,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -55956,6 +56008,7 @@
       "discovered_at": "2026-12-20T04:16:06+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -57866,6 +57919,7 @@
       "discovered_at": "2026-12-20T04:16:58+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -59533,6 +59587,7 @@
       "discovered_at": "2026-12-20T04:19:28+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -61011,6 +61066,7 @@
       "discovered_at": "2026-12-20T04:20:17+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -62259,6 +62315,7 @@
       "discovered_at": "2026-12-20T04:22:09+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

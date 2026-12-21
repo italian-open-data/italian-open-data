@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:35:39+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -12,6 +12,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -131,6 +132,7 @@
       "discovered_at": "2026-12-20T07:59:19+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -1533,145 +1535,272 @@
       "name": "Bonavigo",
       "platform": "siscom",
       "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10176",
-      "discovered_at": "2026-12-20T08:00:06+00:00",
+      "discovered_at": "2026-12-21T09:38:47+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=185281\u0026Portale=10176"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO DI PREVISIONE ARMONIZZATO 2026 - 2028",
+                  "published_on": "2026-07-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10176/SiscomArchivio/8/99-BILANCIODIPREVISIONEARMONIZZATO2026.pdf",
+                      "name": "BILANCIO DI PREVISIONE ARMONIZZATO 2026 - 2028",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO DI PREVISIONE ARMONIZZATO 2025 - 2027",
+                  "published_on": "2025-05-22",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10176/SiscomArchivio/8/99-BILANCIOPREVISIONE2025_2027.pdf",
+                      "name": "BILANCIO DI PREVISIONE ARMONIZZATO 2025 - 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO DI PREVISIONE ARMONIZZATO 2024 - 2026",
+                  "published_on": "2025-05-22",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10176/SiscomArchivio/8/BILANCIODIPREVISIONEARMONIZZATO2024_2026.pdf",
+                      "name": "BILANCIO DI PREVISIONE ARMONIZZATO 2024 - 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=185281\u0026Portale=10176"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO CONSUNTIVO 2025",
+                  "published_on": "2026-07-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10176/SiscomArchivio/8/01CONTOCONSUNTIVO2025.pdf",
+                      "name": "CONTO CONSUNTIVO 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO CONSUNTIVO 2024",
+                  "published_on": "2025-05-22",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10176/SiscomArchivio/8/CONTOCONSUNTIVO2024.pdf",
+                      "name": "CONTO CONSUNTIVO 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO CONSUNTIVO 2023",
+                  "published_on": "2025-05-22",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10176/SiscomArchivio/8/CONTOCONSUNTIVO2023.pdf",
+                      "name": "CONTO CONSUNTIVO 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=185293\u0026Portale=10176"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "SEZIONE IN AGGIORNAMENTO O NON PERTINENTE"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=185295\u0026Portale=10176"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=185280\u0026Portale=10176"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "PDF"
+          ]
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=185256\u0026Portale=10176"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=185258\u0026Portale=10176"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=185283\u0026Portale=10176"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "SEZIONE IN AGGIORNAMENTO O NON PERTINENTE"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=185298\u0026Portale=10176"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=185237\u0026Portale=10176"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=185238\u0026Portale=10176"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=185242\u0026Portale=10176",
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=185304\u0026Portale=10176",
@@ -1680,8 +1809,7 @@
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     },
@@ -1690,134 +1818,333 @@
       "name": "Bovolone",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.bovolone.vr.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-20T08:00:50+00:00",
+      "discovered_at": "2026-12-21T09:39:50+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://www.comune.bovolone.vr.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://www.comune.bovolone.vr.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.bovolone.vr.it/amministrazione-trasparente/pagamenti-dellamministrazione/dati-sui-pagamenti/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Mandati di pagamento \u2013 Anno 2026",
+                  "published_on": "2026-06-02",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Mandati di pagamento \u2013 Anno 2025",
+                  "published_on": "2026-06-02",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Mandati di pagamento \u2013 Anno 2024",
+                  "published_on": "2026-06-02",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.bovolone.vr.it/amministrazione-trasparente/pagamenti-dellamministrazione/indicatore-di-tempestivita-dei-pagamenti/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 dei pagamenti \u2013 Anno 2026",
+                  "published_on": "2026-04-07",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 dei pagamenti \u2013 Anno 2025",
+                  "published_on": "2025-04-02",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 dei pagamenti \u2013 Anno 2024",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.bovolone.vr.it/amministrazione-trasparente/sovvenzioni-contributi-sussidi-vantaggi-economici/atti-di-concessione/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.bovolone.vr.it/amministrazione-trasparente/personale/dotazione-organica/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.bovolone.vr.it/amministrazione-trasparente/personale/tassi-di-assenza/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.bovolone.vr.it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.bovolone.vr.it/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Programma Triennale Opere Pubbliche"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.bovolone.vr.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio/",
             "https://www.comune.bovolone.vr.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio/pianificazione-e-governo-del-territorio-pianificazione-e-governo-del-territorio/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 22,
+              "files_not_loaded": 14,
+              "items": [
+                {
+                  "title": "Variante n. 4 al Piano degli Interventi \u2013 Apposizione del vincolo preordinato all\u2019esproprio",
+                  "published_on": "2025-03-13",
+                  "documents": []
+                },
+                {
+                  "title": "Varianti urbanistiche con procedura SUAP \u2013 L.R. n. 55/2012 e DPR n. 160/2010",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Variante n. 3 al Piano degli Interventi \u2013 Variante verde 2023",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Variante n. 2 al Piano degli Interventi \u2013 Variante verde 2022",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Variante n. 1 al Piano degli Interventi",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Piano degli Interventi",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Piano di Eliminazione delle Barriere Architettoniche P.E.B.A.",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Piano Zonizzazione Acustica",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Piano di Assetto del Territorio P.A.T.",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Autorizzazioni Paesaggistiche",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Piani Urbanistici Attuativi",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Variante n. 4 al Piano degli Interventi \u2013 Apposizione del vincolo preordinato all\u2019esproprio",
+                  "published_on": "2025-03-13",
+                  "documents": []
+                },
+                {
+                  "title": "Varianti urbanistiche con procedura SUAP \u2013 L.R. n. 55/2012 e DPR n. 160/2010",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Variante n. 3 al Piano degli Interventi \u2013 Variante verde 2023",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Variante n. 2 al Piano degli Interventi \u2013 Variante verde 2022",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Variante n. 1 al Piano degli Interventi",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Piano degli Interventi",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Piano di Eliminazione delle Barriere Architettoniche P.E.B.A.",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Piano Zonizzazione Acustica",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Piano di Assetto del Territorio P.A.T.",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Autorizzazioni Paesaggistiche",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                },
+                {
+                  "title": "Piani Urbanistici Attuativi",
+                  "published_on": "2024-11-04",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.bovolone.vr.it/amministrazione-trasparente/informazioni-ambientali/",
             "https://www.comune.bovolone.vr.it/amministrazione-trasparente/informazioni-ambientali/informazioni-ambientali-informazioni-ambientali/"
@@ -1825,22 +2152,22 @@
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.bovolone.vr.it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/",
             "https://www.comune.bovolone.vr.it/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione/",
             "https://www.comune.bovolone.vr.it/amministrazione-trasparente/performance/piano-della-performance/"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Piano Integrato di Attivit\u00E0 ed Organizzazione \u2013 Sottosezione 2.2 Performance"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     },
@@ -1852,6 +2179,7 @@
       "discovered_at": "2026-12-20T08:01:02+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2858,6 +3186,7 @@
       "discovered_at": "2026-12-20T08:01:27+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4729,6 +5058,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4848,6 +5178,7 @@
       "discovered_at": "2026-12-20T08:04:44+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6481,6 +6812,7 @@
       "discovered_at": "2026-12-20T08:05:12+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7611,6 +7943,7 @@
       "discovered_at": "2026-12-20T08:11:52+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -9227,6 +9560,7 @@
       "discovered_at": "2026-12-20T08:14:14+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11189,6 +11523,7 @@
       "discovered_at": "2026-12-20T08:15:13+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -17740,6 +18075,7 @@
       "discovered_at": "2026-12-20T08:18:33+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -20221,6 +20557,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 1,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -20231,6 +20568,7 @@
       "discovered_at": "2026-12-20T08:19:17+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -21442,6 +21780,7 @@
       "discovered_at": "2026-12-20T08:19:48+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -23892,6 +24231,7 @@
       "discovered_at": "2026-12-20T08:21:45+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -25551,6 +25891,7 @@
       "discovered_at": "2026-12-20T08:23:39+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -28630,6 +28971,7 @@
       "discovered_at": "2026-12-20T08:25:33+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -30653,6 +30995,7 @@
       "discovered_at": "2026-12-20T08:27:18+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -32770,6 +33113,7 @@
       "discovered_at": "2026-12-20T08:27:58+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

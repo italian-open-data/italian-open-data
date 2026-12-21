@@ -3,14 +3,34 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Pieve Torina"
 landing_page: https://www.comune.pievetorina.mc.it/amministrazione-trasparente/documenti-cms/?cat-documenti=assenza-presenza-personale&a=personale
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2018-Q1"
+    distributions:
+      - url: https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/TASSI-PRESENZA-ED-ASSENZA-DEL-PERSONALE-DIPENDENTE-GENNAIO-2018-1.pdf
+        declared_format: PDF
+  - period: "2017-Q4"
+    distributions:
+      - url: https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/TASSI-PRESENZA-ED-ASSENZA-DEL-PERSONALE-DIPENDENTE-DICEMBRE-2017.pdf
+        declared_format: PDF
+      - url: https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/TASSI-PRESENZA-ED-ASSENZA-DEL-PERSONALE-DIPENDENTE-NOVEMBRE-2017.pdf
+        declared_format: PDF
+      - url: https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/TASSI-PRESENZA-ED-ASSENZA-DEL-PERSONALE-DIPENDENTE-OTTOBRE-2017.pdf
+        declared_format: PDF
+  - period: "2017-Q3"
+    distributions:
+      - url: https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/TASSI-PRESENZA-ED-ASSENZA-DEL-PERSONALE-DIPENDENTE-SETTEMBRE-2017-1.pdf
+        declared_format: PDF
+      - url: https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/TASSI-PRESENZA-ED-ASSENZA-DEL-PERSONALE-DIPENDENTE-AGOSTO-2017.pdf
+        declared_format: PDF
+      - url: https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/TASSI-PRESENZA-ED-ASSENZA-DEL-PERSONALE-DIPENDENTE-LUGLIO-2017.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-20
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Adapter note: the section has more pages of cards than the adapter reads (10): only the most recent were read. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

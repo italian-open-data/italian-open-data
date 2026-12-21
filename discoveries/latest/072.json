@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:27:00+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -10,6 +10,7 @@
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsaltamura/portale/trasparenza/trasparenzaamministrativa.aspx",
       "discovered_at": "2026-12-17T12:20:50+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -1775,6 +1776,7 @@
       "transparency_url": "https://bitonto.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T12:20:50+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4419,6 +4421,7 @@
       "discovered_at": "2026-12-21T02:27:10+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6293,6 +6296,7 @@
       "transparency_url": "https://corato.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T12:20:50+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -8086,6 +8090,7 @@
       "transparency_url": "https://trasparenza.parsec326.it/it/web/gravina-in-puglia/amministrazione-trasparente",
       "discovered_at": "2026-12-17T13:47:46+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -9350,6 +9355,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -9359,6 +9365,7 @@
       "transparency_url": "https://monopoli.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T12:20:50+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -12638,6 +12645,7 @@
       "transparency_url": "https://noicattaro.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T12:24:18+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -14686,6 +14694,7 @@
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssanteramo/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
       "discovered_at": "2026-12-17T12:24:25+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -15996,6 +16005,7 @@
       "transparency_url": "https://triggiano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
       "discovered_at": "2026-12-17T12:24:30+00:00",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -17471,6 +17481,7 @@
       "discovered_at": "2026-12-21T02:30:03+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

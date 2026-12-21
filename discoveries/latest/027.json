@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:43:20+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -12,6 +12,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -131,6 +132,7 @@
       "discovered_at": "2026-12-20T18:47:08+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2128,6 +2130,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2248,6 +2251,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2367,6 +2371,7 @@
       "discovered_at": "2026-12-20T18:47:54+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4818,155 +4823,12 @@
       "name": "Jesolo",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.jesolo.ve.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T07:43:27+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.jesolo.ve.it/trasparenza/bilancio-preventivo-e-consuntivo/"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.jesolo.ve.it/trasparenza/bilancio-preventivo-e-consuntivo/"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.jesolo.ve.it/trasparenza/dati-sui-pagamenti/"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.jesolo.ve.it/trasparenza/indicatore-di-tempestivita-dei-pagamenti/"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.jesolo.ve.it/trasparenza/atti-di-concessione/"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.jesolo.ve.it/trasparenza/dotazione-organica/"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.jesolo.ve.it/trasparenza/tassi-di-assenza/"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.jesolo.ve.it/trasparenza/patrimonio-immobiliare/"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.jesolo.ve.it/trasparenza/atti-di-programmazione-delle-opere-pubbliche/"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_empty",
-          "section_urls": [
-            "https://www.comune.jesolo.ve.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio/"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": []
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_empty",
-          "section_urls": [
-            "https://www.comune.jesolo.ve.it/amministrazione-trasparente/informazioni-ambientali/"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": []
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.jesolo.ve.it/trasparenza/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/",
-            "https://www.comune.jesolo.ve.it/trasparenza/prevenzione-della-corruzione/",
-            "https://www.comune.jesolo.ve.it/trasparenza/piano-della-performance/"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:40:18+00:00",
+      "problem": "transparency root: HTTP 403",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "027024",
@@ -4977,6 +4839,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 1,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -4987,6 +4850,7 @@
       "discovered_at": "2026-12-20T18:48:05+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7201,6 +7065,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7321,6 +7186,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7441,6 +7307,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7560,6 +7427,7 @@
       "discovered_at": "2026-12-20T18:49:53+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -9178,6 +9046,7 @@
       "discovered_at": "2026-12-20T18:51:27+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11828,6 +11697,7 @@
       "discovered_at": "2026-12-20T18:51:28+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

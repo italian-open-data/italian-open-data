@@ -6,9 +6,9 @@ ISTAT 043041 · Province of Macerata · Marche · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 3.3 % | 0 / 0 |
+| 0 | 0 % | 36.7 % | 0 / 50 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,26 +16,112 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 
 ## What is missing and how to fix it
 
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
 **A05 · Grants, subsidies and economic benefits** — score 0, high priority
 - Publish "Grants, subsidies and economic benefits" as CSV.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Bilancio-Quadro-generale-riassuntivo-2024-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Bilancio-Entrate-2024-2026-Riepilogo-Titoli.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Bilancio-Entrate-2024-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Allegato-1-a-Piano-indicatori-bilancio-2025-2027-Indicatori-sintetici.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Allegato-1-b-Piano-indicatori-bilancio-2025-2027-Indicatori-composizione-entrate-e-capacita-di-riscosione.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Allegato-1-c-Piano-indicatori-bilancio-2025-2027-Indicatori-composizione-spese-e-capacita-di-pagare.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Allegato-1-a-Piano-indicatori-bilancio-2026-2028-Indicatori-sintetici.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Allegato-1-b-Piano-indicatori-bilancio-2026-2028-Indicatori-entrate-e-capacita-riscossione.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Allegato-1-c-Piano-indicatori-bilancio-2026-2028-Indicatori-spese-e-capacita-pagamento.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/2024-04-02-verbale-n.-69-del-03-04-2024-parere-sul-rendiconto.pdf.p7m> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Spese-rappresentanza-2023-1.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Relazione-sulla-gestione-economico-patrimoniale-2023.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Allegato-2-a-Indicatori-sintetici-2024.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Allegato-2-b-Indicati-analitici-composizione-entrate-e-capacita-riscossione-2024.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Allegato-2-c-Indicatori-analitici-composizione-spese-per-missioni-e-programmi-2024.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Delibera-CC-17-del-28-04-2026-approvazione-rendiconto-di-gestione-2025-2.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/allegati-rendiconto-di-gestione-2025-1.pdf> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Dati-sui-pagamenti-1%C2%B0-trimestre-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/DATI-SUI-PAGAMENTI-2-TRIMESTRE-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/DATI-SUI-PAGAMENTI-3-TRIMESTRE-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/INDICATORE-DI-TEMPESTIVITA-PAGAMENTI-1-TRIMESTRE-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/INDICATORE-DI-TEMPESTIVITA-PAGAMENTI-2-TRIMESTRE-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/INDICATORE-DI-TEMPESTIVITA-PAGAMENTI-3-TRIMESTRE-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/modello_2024_C_4605_1_RALN.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/DOTAZIONE-ORGANICA-2024.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/PIAO-2024-2026-4.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/PIAO_2025-2027-1.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/PIAO-2026-2028.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/TASSI-ASSENZA-PRIMO-TRIMESTRE-2026-1.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/TASSI-ASSENZA-PRIMO-TRIMESTRE-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/TASSI-ASSENZA-SECONDO-TRIMESTRE-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/TASSI-ASSENZA-TERZO-TRIMESTRE-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A08 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/patrimonio_immobiliare.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/PTLP_2024-2026_Fascicolo-signed.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/ApprovazionePTLP_del_CC_52_29-12-2023_2024-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/PTLP_2024-2026_VarGennaio_Fascicolo.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/PABS2025_Fascicolo-signed-1.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Approvazione_del_CC_56_19-12-2024_PTAFS_2025-2027-1.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Approvazione_del_CC_57_19-12-2024_PTLP_2025-2027.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/PABS2026_Approvazione_del_CC_49_22-12-2025.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/ProgrammaBeniServizi_2026_FascicoloApprovazione-signed.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Approvazione_del_CC_50_22-12-2025_PTLP2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A11 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/2%C2%B0-REPORT-Pollenza-13-marzo-2026-COMPLETO.pdf> | blocked_by_robots | 2026-12-21 |
+| A11 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/RELAZIONE-GENERALE.fase-2.-29.07.2025.firmata.pdf> | blocked_by_robots | 2026-12-21 |
+| A11 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/Allegato-1.-Sopralluoghi.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/PIAO-2024-2026-3.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/PAIO-2023-2025.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/PIAO-2024-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/PIAO_2025-2027-1.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.pollenza.mc.it/wp-content/blogs.dir/52/files/PIAO-2026-2028.pdf> | blocked_by_robots | 2026-12-21 |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 8 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 5 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 4 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 5 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -57,5 +143,5 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 
 ## Not researched yet
 
-29 datasets still have to be researched: A01, A02, A03, A04, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A10, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

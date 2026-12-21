@@ -6,9 +6,9 @@ ISTAT 078056 · Province of Cosenza · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 23.3 % | 0 / 12 |
+| 0 | 0 % | 23.3 % | 0 / 13 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -29,7 +29,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A10 · Town planning** — score 0, medium priority
-- Publish "Town planning" as SHP or GEOJSON.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A11 · Environmental information** — score 0, medium priority
 - Publish "Environmental information" as CSV.
@@ -54,6 +54,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | A09 | <https://amministrazionetrasparente.comune.francavillamarittima.cs.it/portals/20049/SiscomArchivio/8/programmatriennaleOperePubbliche2020-2022.zip> | blocked_by_robots | 2026-12-17 |
 | A09 | <https://amministrazionetrasparente.comune.francavillamarittima.cs.it/portals/20049/SiscomArchivio/8/PROGRAMMATRIENNALELAVORIPUBBLICI2021-2023EBIENNALEDEGLIACQUISTIDIBENIESERVIZI2021-2022_001.zip> | blocked_by_robots | 2026-12-17 |
 | A09 | <https://amministrazionetrasparente.comune.francavillamarittima.cs.it/portals/20049/SiscomArchivio/8/programmatriennaledeilavoripubblici2022-2024edellelencoannualedeilavoriperlanno2022.zip> | blocked_by_robots | 2026-12-17 |
+| A10 | <https://amministrazionetrasparente.comune.francavillamarittima.cs.it/portals/20049/SiscomArchivio/8/Programma%20di%20Fabbricazione.zip> | blocked_by_robots | 2026-12-21 |
 
 
 ## All datasets
@@ -69,7 +70,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 3 | 0 |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 1 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |

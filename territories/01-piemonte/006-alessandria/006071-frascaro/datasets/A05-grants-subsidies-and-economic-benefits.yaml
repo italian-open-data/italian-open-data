@@ -9,6 +9,10 @@ landing_page: https://www.comune.frascaro.al.it/Menu?IDDettaglio=249046
 license: null
 documented: false
 editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.frascaro.al.it/Menu?IDDettaglio=249046
+        declared_format: HTML
   - period: "2025"
     distributions:
       - url: https://www.comune.frascaro.al.it/Menu?IDDettaglio=249046
@@ -17,12 +21,8 @@ editions:
     distributions:
       - url: https://www.comune.frascaro.al.it/Menu?IDDettaglio=249046
         declared_format: HTML
-  - period: "2023"
-    distributions:
-      - url: https://www.comune.frascaro.al.it/Menu?IDDettaglio=249046
-        declared_format: HTML
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. These publications name the people who received the money: only the section page is linked here, never the files. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. These publications name the people who received the money: only the section page is linked here, never the files. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

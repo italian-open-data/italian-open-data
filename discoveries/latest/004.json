@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:35:39+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8,9 +8,10 @@
       "name": "Acceglio",
       "platform": "siscom",
       "transparency_url": "https://www.comune.acceglio.cn.it/Menu?IDVoceMenu=233872",
-      "discovered_at": "2026-12-19T09:41:59+00:00",
+      "discovered_at": "2026-12-21T09:00:54+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -559,7 +560,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 80,
+              "item_count": 78,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -849,23 +850,12 @@
                   ]
                 },
                 {
-                  "title": "_001.relazioneerapportopreliminare.p7m \u00B7 Piano Regolatore",
+                  "title": "_001.relazioneerapportopreliminare.p7m (6,88 MB - Pubblicato il 05/12/2025) _001.relazioneerapportopreliminare.p7m \u00B7 Piano Regolatore",
                   "published_on": "2025-12-05",
                   "documents": [
                     {
                       "url": "https://www.comune.acceglio.cn.it/portals/1901/SiscomArchivio/8/_001.relazioneerapportopreliminare.p7m",
-                      "name": "_001.relazioneerapportopreliminare.p7m",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "_001.relazioneerapportopreliminare.p7m \u00B7 Piano Regolatore",
-                  "published_on": "2025-12-05",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.acceglio.cn.it/portals/1901/SiscomArchivio/8/_001.relazioneerapportopreliminare.p7m",
-                      "name": "_001.relazioneerapportopreliminare.p7m",
+                      "name": "_001.relazioneerapportopreliminare.p7m (6,88 MB - Pubblicato il 05/12/2025) _001.relazioneerapportopreliminare.p7m",
                       "format": "P7M"
                     }
                   ]
@@ -1289,23 +1279,12 @@
                   ]
                 },
                 {
-                  "title": "_001.relazioneerapportopreliminare.p7m \u00B7 Piano Regolatore",
+                  "title": "_001.relazioneerapportopreliminare.p7m (6,88 MB - Pubblicato il 05/12/2025) _001.relazioneerapportopreliminare.p7m \u00B7 Piano Regolatore",
                   "published_on": "2025-12-05",
                   "documents": [
                     {
                       "url": "https://www.comune.acceglio.cn.it/portals/1901/SiscomArchivio/8/_001.relazioneerapportopreliminare.p7m",
-                      "name": "_001.relazioneerapportopreliminare.p7m",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "_001.relazioneerapportopreliminare.p7m \u00B7 Piano Regolatore",
-                  "published_on": "2025-12-05",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.acceglio.cn.it/portals/1901/SiscomArchivio/8/_001.relazioneerapportopreliminare.p7m",
-                      "name": "_001.relazioneerapportopreliminare.p7m",
+                      "name": "_001.relazioneerapportopreliminare.p7m (6,88 MB - Pubblicato il 05/12/2025) _001.relazioneerapportopreliminare.p7m",
                       "format": "P7M"
                     }
                   ]
@@ -1611,6 +1590,7 @@
       "discovered_at": "2026-12-19T09:42:26+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2768,6 +2748,7 @@
       "discovered_at": "2026-12-19T09:42:39+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4208,6 +4189,7 @@
       "discovered_at": "2026-12-19T09:43:56+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6104,6 +6086,7 @@
       "discovered_at": "2026-12-19T09:44:14+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7274,9 +7257,10 @@
       "name": "Bagnasco",
       "platform": "siscom",
       "transparency_url": "https://www.comune.bagnasco.cn.it/Menu?IDVoceMenu=349628",
-      "discovered_at": "2026-12-19T09:45:20+00:00",
+      "discovered_at": "2026-12-21T09:00:55+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -7576,7 +7560,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -7822,6 +7806,7 @@
       "discovered_at": "2026-12-19T09:45:44+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -9372,6 +9357,7 @@
       "discovered_at": "2026-12-19T09:45:49+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -10905,9 +10891,10 @@
       "name": "Bastia Mondovi",
       "platform": "siscom",
       "transparency_url": "https://www.comune.bastiamondovi.cn.it/Menu?IDVoceMenu=256943",
-      "discovered_at": "2026-12-19T09:46:09+00:00",
+      "discovered_at": "2026-12-21T09:01:45+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -11085,7 +11072,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -11203,27 +11190,16 @@
               "period": "2025",
               "whole_year": true,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
                 {
-                  "title": "TrasparenzaPresenzeAssenze2025",
-                  "published_on": "2025-07-02",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.bastiamondovi.cn.it/portals/2021/SiscomArchivio/8/TrasparenzaPresenzeAssenze2025.pdf",
-                      "name": "TrasparenzaPresenzeAssenze2025",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "TrasparenzaPresenzeAssenze2025_Lug_Ago_Sett",
+                  "title": "TrasparenzaPresenzeAssenze2025 (44,11 KB - Pubblicato il 02/07/2025) TrasparenzaPresenzeAssenze2025_Lug_Ago_Sett",
                   "published_on": "2025-10-01",
                   "documents": [
                     {
                       "url": "https://www.comune.bastiamondovi.cn.it/portals/2021/SiscomArchivio/8/TrasparenzaPresenzeAssenze2025.pdf",
-                      "name": "TrasparenzaPresenzeAssenze2025_Lug_Ago_Sett",
+                      "name": "TrasparenzaPresenzeAssenze2025 (44,11 KB - Pubblicato il 02/07/2025) TrasparenzaPresenzeAssenze2025_Lug_Ago_Sett",
                       "format": "PDF"
                     }
                   ]
@@ -11670,6 +11646,7 @@
       "discovered_at": "2026-12-19T09:46:59+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -16005,9 +15982,10 @@
       "name": "Belvedere Langhe",
       "platform": "siscom",
       "transparency_url": "https://www.comune.belvederelanghe.cn.it/Menu?IDVoceMenu=232775",
-      "discovered_at": "2026-12-19T09:47:27+00:00",
+      "discovered_at": "2026-12-21T09:02:32+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -16246,7 +16224,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -16402,6 +16380,7 @@
       "discovered_at": "2026-12-19T09:48:07+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -17954,6 +17933,7 @@
       "discovered_at": "2026-12-19T09:48:19+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -18479,6 +18459,7 @@
       "discovered_at": "2026-12-19T09:48:23+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -19704,6 +19685,7 @@
       "discovered_at": "2026-12-19T09:49:19+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -21038,6 +21020,7 @@
       "discovered_at": "2026-12-19T09:50:16+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -22763,9 +22746,10 @@
       "name": "Boves",
       "platform": "siscom",
       "transparency_url": "https://www.comune.boves.cn.it/Menu?IDVoceMenu=271914",
-      "discovered_at": "2026-12-19T09:50:49+00:00",
+      "discovered_at": "2026-12-21T09:03:05+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -22963,7 +22947,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -23727,6 +23711,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -23843,9 +23828,10 @@
       "name": "Brondello",
       "platform": "siscom",
       "transparency_url": "https://www.comune.brondello.cn.it/Menu?IDVoceMenu=319165",
-      "discovered_at": "2026-12-19T09:51:08+00:00",
+      "discovered_at": "2026-12-21T09:03:33+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -24108,7 +24094,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -24893,6 +24879,7 @@
       "discovered_at": "2026-12-19T09:51:10+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -25931,9 +25918,10 @@
       "name": "Canale",
       "platform": "siscom",
       "transparency_url": "https://amministrazionetrasparente.comune.canale.cn.it/Menu?IDDettaglio=331642",
-      "discovered_at": "2026-12-19T09:51:52+00:00",
+      "discovered_at": "2026-12-21T09:03:47+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -26414,9 +26402,10 @@
       "name": "Canosio",
       "platform": "siscom",
       "transparency_url": "https://www.comune.canosio.cn.it/Menu?IDVoceMenu=259433",
-      "discovered_at": "2026-12-19T09:52:08+00:00",
+      "discovered_at": "2026-12-21T09:03:50+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -26627,7 +26616,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: no answer within 25 s"
         },
         {
           "dataset": "A06",
@@ -27279,7 +27268,8 @@
           ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "the section page could not be downloaded: HTTP 302"
         }
       ]
     },
@@ -27291,6 +27281,7 @@
       "discovered_at": "2026-12-19T09:52:17+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -28162,6 +28153,7 @@
       "discovered_at": "2026-12-19T09:53:03+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -29368,9 +29360,10 @@
       "name": "Caramagna Piemonte",
       "platform": "siscom",
       "transparency_url": "https://www.comune.caramagnapiemonte.cn.it/Menu?IDVoceMenu=347163",
-      "discovered_at": "2026-12-19T09:53:23+00:00",
+      "discovered_at": "2026-12-21T09:04:19+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -29382,7 +29375,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -29394,7 +29387,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
@@ -29550,7 +29543,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -30118,6 +30111,7 @@
       "discovered_at": "2026-12-19T09:53:46+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -32536,6 +32530,7 @@
       "discovered_at": "2026-12-19T09:54:08+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -33064,6 +33059,7 @@
       "discovered_at": "2026-12-19T09:54:28+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -34350,6 +34346,7 @@
       "discovered_at": "2026-12-19T09:55:00+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -34582,6 +34579,7 @@
       "discovered_at": "2026-12-19T09:55:05+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -35232,9 +35230,10 @@
       "name": "Castellinaldo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.castellinaldo.cn.it/Menu?IDVoceMenu=205988",
-      "discovered_at": "2026-12-19T09:55:55+00:00",
+      "discovered_at": "2026-12-21T09:04:24+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -35372,7 +35371,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -35718,317 +35717,34 @@
       "name": "Castellino Tanaro",
       "platform": "siscom",
       "transparency_url": "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDVoceMenu=121139",
-      "discovered_at": "2026-12-21T06:38:50+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": []
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": []
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121249"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121182"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121206"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121190"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121175"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121209"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121219"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121160"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121161"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121167",
-            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121237",
-            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121168"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:05:13+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "004053",
       "name": "Castelmagno",
       "platform": "siscom",
       "transparency_url": "https://www.comune.castelmagno.cn.it/Home/Menu?IDVoceMenu=162370",
-      "discovered_at": "2026-12-21T06:39:56+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162445"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162445"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162466"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162452"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162444"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162421"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162415"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162447"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162474"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162393"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162394"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162401",
-            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162455",
-            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162425"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:05:16+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "004054",
       "name": "Castelnuovo di Ceva",
       "platform": "siscom",
       "transparency_url": "https://www.comune.castelnuovodiceva.cn.it/Menu?IDVoceMenu=337948",
-      "discovered_at": "2026-12-19T09:56:33+00:00",
+      "discovered_at": "2026-12-21T09:05:17+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -36291,7 +36007,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -36918,6 +36634,7 @@
       "discovered_at": "2026-12-19T09:56:42+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -38122,6 +37839,7 @@
       "discovered_at": "2026-12-19T09:56:49+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -38424,9 +38142,10 @@
       "name": "Cavallerleone",
       "platform": "siscom",
       "transparency_url": "https://www.comunecavallerleone.it/Menu?IDVoceMenu=355718",
-      "discovered_at": "2026-12-19T09:57:17+00:00",
+      "discovered_at": "2026-12-21T09:05:19+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -38541,7 +38260,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -38942,9 +38661,10 @@
       "name": "Celle di Macra",
       "platform": "siscom",
       "transparency_url": "https://www.comune.celledimacra.cn.it/Menu?IDVoceMenu=260681",
-      "discovered_at": "2026-12-19T09:57:29+00:00",
+      "discovered_at": "2026-12-21T09:05:26+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -39184,7 +38904,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -39368,9 +39088,10 @@
       "name": "Centallo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.centallo.cn.it/Menu?IDVoceMenu=256159",
-      "discovered_at": "2026-12-19T09:57:56+00:00",
+      "discovered_at": "2026-12-21T09:05:53+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -39506,7 +39227,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -40783,6 +40504,7 @@
       "discovered_at": "2026-12-19T09:58:01+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -42265,6 +41987,7 @@
       "discovered_at": "2026-12-19T09:58:24+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -45374,6 +45097,7 @@
       "discovered_at": "2026-12-19T09:58:26+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -46246,9 +45970,10 @@
       "name": "Ceva",
       "platform": "siscom",
       "transparency_url": "https://www.comune.ceva.cn.it/Menu?IDVoceMenu=234398",
-      "discovered_at": "2026-12-19T09:59:27+00:00",
+      "discovered_at": "2026-12-21T09:05:59+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -46481,7 +46206,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -47114,6 +46839,7 @@
       "discovered_at": "2026-12-19T09:59:45+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -48799,6 +48525,7 @@
       "discovered_at": "2026-12-19T09:59:54+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -49380,6 +49107,7 @@
       "discovered_at": "2026-12-19T10:00:14+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -50804,6 +50532,7 @@
       "discovered_at": "2026-12-19T10:01:10+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -52538,6 +52267,7 @@
       "discovered_at": "2026-12-19T10:02:06+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -54323,6 +54053,7 @@
       "discovered_at": "2026-12-19T10:02:15+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -56632,6 +56363,7 @@
       "discovered_at": "2026-12-19T10:03:24+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -57500,9 +57232,10 @@
       "name": "Elva",
       "platform": "siscom",
       "transparency_url": "https://www.comune.elva.cn.it/Menu?IDVoceMenu=272346",
-      "discovered_at": "2026-12-19T10:03:35+00:00",
+      "discovered_at": "2026-12-21T09:06:00+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -57691,7 +57424,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -58179,156 +57912,12 @@
       "name": "Entracque",
       "platform": "siscom",
       "transparency_url": "https://www.comune.entracque.cn.it/Home/Menu?IDVoceMenu=126586",
-      "discovered_at": "2026-12-21T06:40:04+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126660"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126660"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126696"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126619"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126659"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126645"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126629"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126662"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126674"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126611"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126612"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126685",
-            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126623"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:06:02+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "004085",
@@ -58338,6 +57927,7 @@
       "discovered_at": "2026-12-19T10:04:30+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -61505,151 +61095,12 @@
       "name": "Farigliano",
       "platform": "siscom",
       "transparency_url": "https://www.comune.farigliano.cn.it/Home/Menu?IDVoceMenu=136437",
-      "discovered_at": "2026-12-21T06:40:11+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": []
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": []
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136511"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136513"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136498"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136474"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136476"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136501"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136516"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136455"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136456"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136460",
-            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136522",
-            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136483"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:06:04+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "004087",
@@ -61659,6 +61110,7 @@
       "discovered_at": "2026-12-19T10:04:32+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -62550,6 +62002,7 @@
       "discovered_at": "2026-12-19T10:04:56+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -63582,6 +63035,7 @@
       "discovered_at": "2026-12-19T10:05:26+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -64593,6 +64047,7 @@
       "discovered_at": "2026-12-19T10:06:42+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -65731,6 +65186,7 @@
       "discovered_at": "2026-12-19T10:06:56+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -66922,6 +66378,7 @@
       "discovered_at": "2026-12-19T10:07:09+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -67876,6 +67333,7 @@
       "discovered_at": "2026-12-19T10:07:55+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -68540,6 +67998,7 @@
       "discovered_at": "2026-12-19T10:08:15+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -69379,6 +68838,7 @@
       "discovered_at": "2026-12-19T10:08:48+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -70681,9 +70141,10 @@
       "name": "Igliano",
       "platform": "siscom",
       "transparency_url": "https://www.comune.igliano.cn.it/Menu?IDVoceMenu=118983",
-      "discovered_at": "2026-12-19T10:09:16+00:00",
+      "discovered_at": "2026-12-21T09:06:06+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -70922,7 +70383,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -71911,9 +71372,10 @@
       "name": "La Morra",
       "platform": "siscom",
       "transparency_url": "https://www.comune.lamorra.cn.it/Menu?IDVoceMenu=351742",
-      "discovered_at": "2026-12-19T10:09:50+00:00",
+      "discovered_at": "2026-12-21T09:07:20+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -72091,7 +71553,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -72636,6 +72098,7 @@
       "discovered_at": "2026-12-19T10:10:06+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -74351,6 +73814,7 @@
       "discovered_at": "2026-12-19T10:10:35+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -75588,6 +75052,7 @@
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -75595,166 +75060,22 @@
       "name": "Lisio",
       "platform": "siscom",
       "transparency_url": "https://www.comune.lisio.cn.it/Home/Menu?IDVoceMenu=144815",
-      "discovered_at": "2026-12-21T06:40:15+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144882"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144882"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144913"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144857"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144881"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144865"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144850"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144884"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144895"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144836"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144837"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144842",
-            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144905",
-            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144843"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:07:28+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "004112",
       "name": "Macra",
       "platform": "siscom",
       "transparency_url": "https://www.comune.macra.cn.it/Menu?IDVoceMenu=256836",
-      "discovered_at": "2026-12-19T10:11:00+00:00",
+      "discovered_at": "2026-12-21T09:07:32+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -75871,7 +75192,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -76751,6 +76072,7 @@
       "discovered_at": "2026-12-19T10:11:16+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -77336,6 +76658,7 @@
       "discovered_at": "2026-12-19T10:11:51+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -78645,6 +77968,7 @@
       "discovered_at": "2026-12-19T10:12:13+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -79575,6 +78899,7 @@
       "discovered_at": "2026-12-19T10:13:16+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -80336,6 +79661,7 @@
       "discovered_at": "2026-12-19T10:13:42+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -81192,6 +80518,7 @@
       "discovered_at": "2026-12-19T10:14:00+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -82439,9 +81766,10 @@
       "name": "Monastero di Vasco",
       "platform": "siscom",
       "transparency_url": "https://www.comune.monasterodivasco.cn.it/Menu?IDVoceMenu=217337",
-      "discovered_at": "2026-12-19T10:14:10+00:00",
+      "discovered_at": "2026-12-21T09:07:34+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -82453,7 +81781,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -82465,7 +81793,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
@@ -82624,7 +81952,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -83901,9 +83229,10 @@
       "name": "Monasterolo Casotto",
       "platform": "siscom",
       "transparency_url": "https://www.comune.monasterolocasotto.cn.it/Menu?IDVoceMenu=148829",
-      "discovered_at": "2026-12-19T10:14:21+00:00",
+      "discovered_at": "2026-12-21T09:08:38+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -84214,7 +83543,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -84472,6 +83801,7 @@
       "discovered_at": "2026-12-19T10:14:53+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -85681,6 +85011,7 @@
       "discovered_at": "2026-12-19T10:15:01+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -87039,6 +86370,7 @@
       "discovered_at": "2026-12-19T10:15:49+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -88559,6 +87891,7 @@
       "discovered_at": "2026-12-19T10:16:24+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -89391,157 +88724,12 @@
       "name": "Montaldo di Mondovi",
       "platform": "siscom",
       "transparency_url": "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDVoceMenu=165273",
-      "discovered_at": "2026-12-21T06:41:17+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165346"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165346"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165370"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165354"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165345"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165322"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165316"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165348"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165378"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165295"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165296"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165302",
-            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165357",
-            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165326"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:08:42+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "004137",
@@ -89551,6 +88739,7 @@
       "discovered_at": "2026-12-19T10:17:08+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -92023,6 +91212,7 @@
       "discovered_at": "2026-12-19T10:17:08+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -92833,6 +92023,7 @@
       "discovered_at": "2026-12-19T10:17:49+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -94130,314 +93321,24 @@
       "name": "Montezemolo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.montezemolo.cn.it/Home/Menu?IDVoceMenu=162799",
-      "discovered_at": "2026-12-21T06:41:25+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162871"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162871"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162902"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162845"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162870"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162854"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162838"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162873"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162883"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162823"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162824"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162830",
-            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162847",
-            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162831"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:08:45+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "004142",
       "name": "Monticello D\u0027Alba",
       "platform": "siscom",
       "transparency_url": "https://www.comune.monticellodalba.cn.it/Home/Menu?IDVoceMenu=140911",
-      "discovered_at": "2026-12-21T06:41:42+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140986"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140986"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=141027"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140993"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140985"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140965"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140959"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140988"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=141035"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140937"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140938"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140948",
-            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140996",
-            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140969"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:08:47+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "004147",
@@ -94447,6 +93348,7 @@
       "discovered_at": "2026-12-19T10:19:10+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -95283,6 +94185,7 @@
       "discovered_at": "2026-12-19T10:19:12+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -95667,6 +94570,7 @@
       "discovered_at": "2026-12-19T10:19:29+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -95900,9 +94804,10 @@
       "name": "Niella Tanaro",
       "platform": "siscom",
       "transparency_url": "https://www.comune.niellatanaro.cn.it/Menu?IDVoceMenu=216152",
-      "discovered_at": "2026-12-19T10:19:48+00:00",
+      "discovered_at": "2026-12-21T09:08:52+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -96104,7 +95009,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -96359,6 +95264,7 @@
       "discovered_at": "2026-12-19T10:19:54+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -97576,166 +96482,22 @@
       "name": "Pamparato",
       "platform": "siscom",
       "transparency_url": "https://www.comune.pamparato.cn.it/Home/Menu?IDVoceMenu=125598",
-      "discovered_at": "2026-12-21T06:41:46+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125660"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125660"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125672"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125674"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125659"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125635"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125637"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125662"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125677"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125616"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125617"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125621",
-            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125683",
-            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125644"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:09:11+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "004160",
       "name": "Paroldo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.paroldo.cn.it/Menu?IDVoceMenu=318569",
-      "discovered_at": "2026-12-19T10:20:27+00:00",
+      "discovered_at": "2026-12-21T09:09:14+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -97846,7 +96608,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -98244,6 +97006,7 @@
       "discovered_at": "2026-12-19T10:20:33+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -99179,6 +97942,7 @@
       "discovered_at": "2026-12-19T10:20:43+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -99683,6 +98447,7 @@
       "discovered_at": "2026-12-19T10:21:29+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -101446,6 +100211,7 @@
       "discovered_at": "2026-12-19T10:22:08+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -103251,6 +102017,7 @@
       "discovered_at": "2026-12-19T10:22:33+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -105346,6 +104113,7 @@
       "discovered_at": "2026-12-19T10:22:49+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -105596,9 +104364,10 @@
       "name": "Piozzo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.piozzo.cn.it/Menu?IDVoceMenu=270339",
-      "discovered_at": "2026-12-19T10:23:30+00:00",
+      "discovered_at": "2026-12-21T09:09:32+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -105905,7 +104674,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -106581,7 +105350,8 @@
           ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "the section page could not be downloaded: HTTP 302"
         }
       ]
     },
@@ -106590,9 +105360,10 @@
       "name": "Pocapaglia",
       "platform": "siscom",
       "transparency_url": "https://www.comune.pocapaglia.cn.it/Menu?IDVoceMenu=251978",
-      "discovered_at": "2026-12-19T10:23:51+00:00",
+      "discovered_at": "2026-12-21T09:09:34+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -106604,7 +105375,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -106616,7 +105387,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
@@ -106709,7 +105480,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -107051,7 +105822,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 274,
+              "item_count": 270,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -108298,45 +107069,23 @@
                   ]
                 },
                 {
-                  "title": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.1 \u00B7 Pianificazione e governo del territorio",
+                  "title": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.1 (11,25 MB - Pubblicato il 06/05/2022) VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.1 \u00B7 Pianificazione e governo del territorio",
                   "published_on": "2022-05-06",
                   "documents": [
                     {
                       "url": "https://www.comune.pocapaglia.cn.it/portals/2000/SiscomArchivio/8/tavunione15000.pdf",
-                      "name": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.1",
+                      "name": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.1 (11,25 MB - Pubblicato il 06/05/2022) VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.1",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.1 \u00B7 Pianificazione e governo del territorio",
-                  "published_on": "2022-05-06",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.pocapaglia.cn.it/portals/2000/SiscomArchivio/8/tavunione15000.pdf",
-                      "name": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.1",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.2.1 \u00B7 Pianificazione e governo del territorio",
+                  "title": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.2.1 (5,55 MB - Pubblicato il 06/05/2022) VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.2.1 \u00B7 Pianificazione e governo del territorio",
                   "published_on": "2022-05-06",
                   "documents": [
                     {
                       "url": "https://www.comune.pocapaglia.cn.it/portals/2000/SiscomArchivio/8/tavmacellai12000.pdf",
-                      "name": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.2.1",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.2.1 \u00B7 Pianificazione e governo del territorio",
-                  "published_on": "2022-05-06",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.pocapaglia.cn.it/portals/2000/SiscomArchivio/8/tavmacellai12000.pdf",
-                      "name": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.2.1",
+                      "name": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.2.1 (5,55 MB - Pubblicato il 06/05/2022) VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.2.1",
                       "format": "PDF"
                     }
                   ]
@@ -109860,45 +108609,23 @@
                   ]
                 },
                 {
-                  "title": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.1",
+                  "title": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.1 (11,25 MB - Pubblicato il 06/05/2022) VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.1",
                   "published_on": "2022-05-06",
                   "documents": [
                     {
                       "url": "https://www.comune.pocapaglia.cn.it/portals/2000/SiscomArchivio/8/tavunione15000.pdf",
-                      "name": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.1",
+                      "name": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.1 (11,25 MB - Pubblicato il 06/05/2022) VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.1",
                       "format": "PDF"
                     }
                   ]
                 },
                 {
-                  "title": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.1",
-                  "published_on": "2022-05-06",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.pocapaglia.cn.it/portals/2000/SiscomArchivio/8/tavunione15000.pdf",
-                      "name": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.1",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.2.1",
+                  "title": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.2.1 (5,55 MB - Pubblicato il 06/05/2022) VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.2.1",
                   "published_on": "2022-05-06",
                   "documents": [
                     {
                       "url": "https://www.comune.pocapaglia.cn.it/portals/2000/SiscomArchivio/8/tavmacellai12000.pdf",
-                      "name": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.2.1",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.2.1",
-                  "published_on": "2022-05-06",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.pocapaglia.cn.it/portals/2000/SiscomArchivio/8/tavmacellai12000.pdf",
-                      "name": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.2.1",
+                      "name": "VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.2.1 (5,55 MB - Pubblicato il 06/05/2022) VARIANTE AL PRGC 20 - PROGETTO PRELIMINARE - TAV. 3.2.1",
                       "format": "PDF"
                     }
                   ]
@@ -110654,6 +109381,7 @@
       "discovered_at": "2026-12-19T10:24:19+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -112100,157 +110828,12 @@
       "name": "Pradleves",
       "platform": "siscom",
       "transparency_url": "https://www.comune.pradleves.cn.it/Home/Menu?IDVoceMenu=128023",
-      "discovered_at": "2026-12-21T06:42:41+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128085"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128085"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128097"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128099"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128084"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128060"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128062"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128087"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128102"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128041"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128042"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128046",
-            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128108",
-            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128069"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:10:11+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "004174",
@@ -112260,6 +110843,7 @@
       "discovered_at": "2026-12-19T10:24:32+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -113544,6 +112128,7 @@
       "discovered_at": "2026-12-19T10:24:54+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -114314,9 +112899,10 @@
       "name": "Priola",
       "platform": "siscom",
       "transparency_url": "https://www.comune.priola.cn.it/Menu?IDVoceMenu=347485",
-      "discovered_at": "2026-12-19T10:25:01+00:00",
+      "discovered_at": "2026-12-21T09:10:13+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -114366,7 +112952,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -114778,6 +113364,7 @@
       "discovered_at": "2026-12-19T10:26:14+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -115890,6 +114477,7 @@
       "discovered_at": "2026-12-19T10:26:29+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -116747,9 +115335,10 @@
       "name": "Roaschia",
       "platform": "siscom",
       "transparency_url": "https://www.comune.roaschia.cn.it/Menu?IDVoceMenu=306999",
-      "discovered_at": "2026-12-19T10:26:41+00:00",
+      "discovered_at": "2026-12-21T09:10:36+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -116761,7 +115350,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -116773,7 +115362,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
@@ -117411,9 +116000,10 @@
       "name": "Roascio",
       "platform": "siscom",
       "transparency_url": "https://www.comune.roascio.cn.it/Menu?IDVoceMenu=292785",
-      "discovered_at": "2026-12-19T10:27:59+00:00",
+      "discovered_at": "2026-12-21T09:10:41+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -117802,6 +116392,7 @@
       "discovered_at": "2026-12-19T10:28:13+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -119234,157 +117825,12 @@
       "name": "Roburent",
       "platform": "siscom",
       "transparency_url": "https://www.comune.roburent.cn.it/Home/Menu?IDVoceMenu=144412",
-      "discovered_at": "2026-12-21T06:43:03+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144483"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144483"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144505"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144491"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144482"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144459"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144453"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144485"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144513"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144433"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144434"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144440",
-            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144494",
-            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144463"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:11:03+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "004189",
@@ -119394,6 +117840,7 @@
       "discovered_at": "2026-12-19T10:28:22+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -119961,6 +118408,7 @@
       "discovered_at": "2026-12-19T10:28:43+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -122167,6 +120615,7 @@
       "discovered_at": "2026-12-19T10:28:56+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -123770,6 +122219,7 @@
       "discovered_at": "2026-12-19T10:29:33+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -127051,6 +125501,7 @@
       "discovered_at": "2026-12-19T10:29:52+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -128579,6 +127030,7 @@
       "discovered_at": "2026-12-19T22:58:28+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -128904,6 +127356,7 @@
       "discovered_at": "2026-12-19T22:58:28+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -129895,9 +128348,10 @@
       "name": "Sale Delle Langhe",
       "platform": "siscom",
       "transparency_url": "https://www.comune.saledellelanghe.cn.it/Menu?IDVoceMenu=312896",
-      "discovered_at": "2026-12-19T22:58:28+00:00",
+      "discovered_at": "2026-12-21T09:11:06+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -130263,7 +128717,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -130727,9 +129181,10 @@
       "name": "Sale San Giovanni",
       "platform": "siscom",
       "transparency_url": "https://www.comune.salesangiovanni.cn.it/Menu?IDVoceMenu=112774",
-      "discovered_at": "2026-12-19T22:58:28+00:00",
+      "discovered_at": "2026-12-21T09:11:27+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -130741,7 +129196,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -130753,7 +129208,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
@@ -131652,6 +130107,7 @@
       "discovered_at": "2026-12-19T22:59:15+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -131977,9 +130433,10 @@
       "name": "Sanfre\u0027",
       "platform": "siscom",
       "transparency_url": "https://www.comune.sanfre.cn.it/Menu?IDVoceMenu=218470",
-      "discovered_at": "2026-12-19T22:59:31+00:00",
+      "discovered_at": "2026-12-21T09:11:44+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -133261,15 +131718,156 @@
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.sanfre.cn.it/Menu?IDDettaglio=218509"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Stato massima pericolosit\u00E0 incendi boschivi dal 16/01/2022",
+                  "published_on": "2022-01-18",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sanfre.cn.it/portals/1819/SiscomArchivio/8/massimapericolositgennaio2022.pdf",
+                      "name": "Stato massima pericolosit\u00E0 incendi boschivi dal 16/01/2022",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Revoca stato massima pericolosit\u00E0 incendi boschivi dall\u002708/03/2022",
+                  "published_on": "2022-03-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sanfre.cn.it/portals/1819/SiscomArchivio/8/2022revocamassimapericolositgennaio.pdf",
+                      "name": "Revoca stato massima pericolosit\u00E0 incendi boschivi dall\u002708/03/2022",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Stato massima pericolosit\u00E0 incendi boschivi a partire dal 21/07/2022",
+                  "published_on": "2022-07-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sanfre.cn.it/portals/1819/SiscomArchivio/8/luglio2022.pdf",
+                      "name": "Stato massima pericolosit\u00E0 incendi boschivi a partire dal 21/07/2022",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Revoca stato massima pericolosit\u00E0 incendi boschivi dal 18/08/2022",
+                  "published_on": "2022-08-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sanfre.cn.it/portals/1819/SiscomArchivio/8/agosto2022revoca.pdf",
+                      "name": "Revoca stato massima pericolosit\u00E0 incendi boschivi dal 18/08/2022",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC 20/2021 - PEF 2021 \u00B7 Fattori inquinanti",
+                  "published_on": "2025-05-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sanfre.cn.it/portals/1819/SiscomArchivio/8/CC_N_%2020_del_29-06-2021_Originale.pdf",
+                      "name": "DCC 20/2021 - PEF 2021",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Approvazione PEF 2022/2025 \u00B7 Fattori inquinanti",
+                  "published_on": "2022-07-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sanfre.cn.it/portals/1819/SiscomArchivio/8/2022-000290-1.PDF",
+                      "name": "Approvazione PEF 2022/2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PEF 2022/2025 \u00B7 Fattori inquinanti",
+                  "published_on": "2022-07-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sanfre.cn.it/portals/1819/SiscomArchivio/8/2022-000290-2.PDF",
+                      "name": "PEF 2022/2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC 12/2024 - Approvazione PEF 2024 \u00B7 Fattori inquinanti",
+                  "published_on": "2024-05-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sanfre.cn.it/portals/1819/SiscomArchivio/8/_2024-000284-1.PDF",
+                      "name": "DCC 12/2024 - Approvazione PEF 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC 12/2024 - Approvazione PEF 2024 - Allegato \u00B7 Fattori inquinanti",
+                  "published_on": "2024-05-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sanfre.cn.it/portals/1819/SiscomArchivio/8/_2024-000284-2.PDF",
+                      "name": "DCC 12/2024 - Approvazione PEF 2024 - Allegato",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC 15/2026 - PEF 2026/2029 - Approvazione \u00B7 Fattori inquinanti",
+                  "published_on": "2026-06-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sanfre.cn.it/portals/1819/SiscomArchivio/8/_2026-000482-1.PDF",
+                      "name": "DCC 15/2026 - PEF 2026/2029 - Approvazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC 15/2026 - PEF 2026/2029 - Allegato A \u00B7 Fattori inquinanti",
+                  "published_on": "2026-06-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sanfre.cn.it/portals/1819/SiscomArchivio/8/_2026-000482-2.pdf",
+                      "name": "DCC 15/2026 - PEF 2026/2029 - Allegato A",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC 15/2026 - PEF 2026/2029 - Allegato B \u00B7 Fattori inquinanti",
+                  "published_on": "2026-06-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sanfre.cn.it/portals/1819/SiscomArchivio/8/_2026-000482-3.pdf",
+                      "name": "DCC 15/2026 - PEF 2026/2029 - Allegato B",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
@@ -133294,6 +131892,7 @@
       "discovered_at": "2026-12-19T22:59:43+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -133794,9 +132393,10 @@
       "name": "Serralunga D\u0027Alba",
       "platform": "siscom",
       "transparency_url": "https://www.comune.serralungadalba.cn.it/Menu?IDVoceMenu=303978",
-      "discovered_at": "2026-12-19T23:00:19+00:00",
+      "discovered_at": "2026-12-21T09:12:09+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -133913,7 +132513,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -134072,27 +132672,46 @@
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.serralungadalba.cn.it/Menu?IDDettaglio=304087"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale 2022-2024",
+                  "published_on": "2021-11-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.serralungadalba.cn.it/portals/2206/SiscomArchivio/8/Triennale2022-2024_novembre2021-perstampe_001.pdf",
+                      "name": "Programma triennale 2022-2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.serralungadalba.cn.it/Menu?IDDettaglio=304003"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
@@ -134107,17 +132726,37 @@
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.serralungadalba.cn.it/Menu?IDDettaglio=304013",
             "https://www.comune.serralungadalba.cn.it/Menu?IDDettaglio=304063",
             "https://www.comune.serralungadalba.cn.it/Menu?IDDettaglio=304035"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Modulo per segnalazione aggiornamento sezione del PIAO sull\u0027anticorruzione e trasparenza 2023-20",
+                  "published_on": "2023-01-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.serralungadalba.cn.it/portals/2206/SiscomArchivio/8/Modelloosservazioni2023-2025.docx",
+                      "name": "Modulo per segnalazione aggiornamento sezione del PIAO sull\u0027anticorruzione e trasparenza 2023-20",
+                      "format": "DOCX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     },
@@ -134126,9 +132765,10 @@
       "name": "Sinio",
       "platform": "siscom",
       "transparency_url": "https://www.comune.sinio.cn.it/Menu?IDVoceMenu=230967",
-      "discovered_at": "2026-12-19T23:00:26+00:00",
+      "discovered_at": "2026-12-21T09:12:19+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -134673,15 +133313,41 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.sinio.cn.it/Menu?IDDettaglio=231041"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "without_period_withheld": 2,
+          "withheld_formats": [
+            "PDF"
+          ]
         },
         {
           "dataset": "A06",
@@ -136141,6 +134807,7 @@
       "discovered_at": "2026-12-19T23:00:35+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -136490,9 +135157,10 @@
       "name": "Stroppo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.stroppo.cn.it/Menu?IDVoceMenu=262446",
-      "discovered_at": "2026-12-21T02:54:49+00:00",
+      "discovered_at": "2026-12-21T09:13:23+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -136838,7 +135506,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: no answer within 25 s"
         },
         {
           "dataset": "A06",
@@ -137077,9 +135745,10 @@
       "name": "Tarantasca",
       "platform": "siscom",
       "transparency_url": "https://www.comune.tarantasca.cn.it/Menu?IDVoceMenu=313155",
-      "discovered_at": "2026-12-19T23:02:01+00:00",
+      "discovered_at": "2026-12-21T09:13:43+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -137203,7 +135872,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: no answer within 25 s"
         },
         {
           "dataset": "A06",
@@ -137727,9 +136396,10 @@
       "name": "Torre Mondovi",
       "platform": "siscom",
       "transparency_url": "https://www.comune.torremondovi.cn.it/Menu?IDVoceMenu=320246",
-      "discovered_at": "2026-12-19T23:02:38+00:00",
+      "discovered_at": "2026-12-21T09:13:58+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -138077,7 +136747,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A06",
@@ -138479,7 +137149,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 11,
+              "item_count": 10,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -138538,23 +137208,12 @@
                   ]
                 },
                 {
-                  "title": "Relazione illustrativa \u00B7 Piano regolatore",
+                  "title": "Relazione illustrativa (12,13 MB - Pubblicato il 27/06/2022) Relazione illustrativa \u00B7 Piano regolatore",
                   "published_on": "2022-06-27",
                   "documents": [
                     {
                       "url": "https://www.comune.torremondovi.cn.it/portals/2248/SiscomArchivio/8/RElIllDEfin.pdf",
-                      "name": "Relazione illustrativa",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Relazione illustrativa \u00B7 Piano regolatore",
-                  "published_on": "2022-06-27",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.torremondovi.cn.it/portals/2248/SiscomArchivio/8/RElIllDEfin.pdf",
-                      "name": "Relazione illustrativa",
+                      "name": "Relazione illustrativa (12,13 MB - Pubblicato il 27/06/2022) Relazione illustrativa",
                       "format": "PDF"
                     }
                   ]
@@ -138968,6 +137627,7 @@
       "discovered_at": "2026-12-21T02:54:50+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -139560,6 +138220,7 @@
       "discovered_at": "2026-12-21T02:55:02+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -140497,154 +139158,12 @@
       "name": "Valgrana",
       "platform": "siscom",
       "transparency_url": "https://www.comune.valgrana.cn.it/Home/Menu?IDVoceMenu=120055",
-      "discovered_at": "2026-12-21T06:43:09+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120127"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120127"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120166"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120102"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120126"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120110"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": []
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120129"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120139"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120079"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120080"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120087",
-            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120152",
-            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120088"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:14:28+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "004235",
@@ -140654,6 +139173,7 @@
       "discovered_at": "2026-12-21T02:56:07+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -141626,157 +140146,12 @@
       "name": "Verduno",
       "platform": "siscom",
       "transparency_url": "https://www.comune.verduno.cn.it/Home/Menu?IDVoceMenu=116557",
-      "discovered_at": "2026-12-21T06:43:12+00:00",
-      "reason": "ok",
-      "failures": 0,
-      "datasets": [
-        {
-          "dataset": "A01",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116628"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A02",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116628"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A03",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116654"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A04",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116635"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A05",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116627"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A06",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116607"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A07",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116601"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A08",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116630"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A09",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116662"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A10",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116580"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A11",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116581"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        },
-        {
-          "dataset": "A12",
-          "outcome": "section_unreadable",
-          "section_urls": [
-            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116589",
-            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116644",
-            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116611"
-          ],
-          "editions": [],
-          "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
-        }
-      ]
+      "discovered_at": "2026-12-21T09:14:30+00:00",
+      "problem": "transparency root: HTTP 401",
+      "reason": "refused",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "004239",
@@ -141786,6 +140161,7 @@
       "discovered_at": "2026-12-21T02:56:17+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -142629,6 +141005,7 @@
       "discovered_at": "2026-12-21T02:56:23+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -144328,6 +142705,7 @@
       "discovered_at": "2026-12-21T02:56:48+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -145381,6 +143759,7 @@
       "discovered_at": "2026-12-21T02:57:46+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -146108,6 +144487,7 @@
       "discovered_at": "2026-12-21T02:57:49+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

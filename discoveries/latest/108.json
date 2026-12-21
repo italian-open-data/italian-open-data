@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T05:44:29+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11,6 +11,7 @@
       "discovered_at": "2026-12-21T02:33:17+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2283,6 +2284,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 2,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2403,6 +2405,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 1,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -2413,6 +2416,7 @@
       "discovered_at": "2026-12-21T02:33:22+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -3442,6 +3446,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 2,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -3561,6 +3566,7 @@
       "discovered_at": "2026-12-21T02:33:59+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -5362,6 +5368,7 @@
       "discovered_at": "2026-12-21T02:34:06+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7668,6 +7675,7 @@
       "discovered_at": "2026-12-21T02:35:51+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -9504,6 +9512,7 @@
       "discovered_at": "2026-12-21T02:36:24+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11729,6 +11738,7 @@
       "discovered_at": "2026-12-21T02:37:01+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -13160,6 +13170,7 @@
       "discovered_at": "2026-12-21T02:37:32+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -14243,6 +14254,7 @@
       "discovered_at": "2026-12-21T02:39:27+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -14399,6 +14411,7 @@
       "discovered_at": "2026-12-21T02:39:46+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -16456,6 +16469,7 @@
       "discovered_at": "2026-12-21T02:39:58+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -18254,6 +18268,7 @@
       "discovered_at": "2026-12-21T02:40:30+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -21064,6 +21079,7 @@
       "discovered_at": "2026-12-21T02:40:30+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -22142,6 +22158,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 2,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -22261,6 +22278,7 @@
       "discovered_at": "2026-12-21T02:43:06+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -24569,6 +24587,7 @@
       "discovered_at": "2026-12-21T02:43:12+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -27498,6 +27517,7 @@
       "discovered_at": "2026-12-21T02:43:33+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -29511,6 +29531,7 @@
       "discovered_at": "2026-12-21T02:44:06+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -31422,6 +31443,7 @@
       "discovered_at": "2026-12-21T02:46:12+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -34007,6 +34029,7 @@
       "discovered_at": "2026-12-21T02:46:27+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -35517,6 +35540,7 @@
       "discovered_at": "2026-12-21T02:46:37+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -37179,6 +37203,7 @@
       "discovered_at": "2026-12-21T02:47:48+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -38612,6 +38637,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 2,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -38732,6 +38758,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 2,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -38851,6 +38878,7 @@
       "discovered_at": "2026-12-21T02:49:37+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -40519,6 +40547,7 @@
       "discovered_at": "2026-12-21T02:49:56+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

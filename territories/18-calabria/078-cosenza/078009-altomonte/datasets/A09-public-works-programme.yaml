@@ -23,14 +23,12 @@ editions:
         declared_format: PDF
       - url: https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2020-00004_001.pdf
         declared_format: PDF
-  - period: "2019"
+  - period: "2013"
     distributions:
-      - url: https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2019-00077_001.pdf
-        declared_format: PDF
-      - url: https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2019-00077_002.pdf
+      - url: https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/DeliberaProgrammaTriennaleOOPP2013-2015eElencoAnnuale2013.pdf
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-17
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Allegato Programma Triennale e Annuale OO.PP.'. Proposed by iod discover on 2026-12-17: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Allegato Programma Triennale e Annuale OO.PP. Pubblicato il 22/01/2014(1,14 MB)'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

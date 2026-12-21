@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:27:00+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11,6 +11,7 @@
       "discovered_at": "2026-12-17T18:11:09+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -1871,9 +1872,10 @@
       "name": "Ali\u0027",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.ali.me.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T18:12:04+00:00",
+      "discovered_at": "2026-12-21T10:31:35+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -1885,7 +1887,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A02",
@@ -1897,7 +1899,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A03",
@@ -1909,7 +1911,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A04",
@@ -1922,7 +1924,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A05",
@@ -1934,7 +1936,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A06",
@@ -1948,7 +1950,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A07",
@@ -1960,7 +1962,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A08",
@@ -1972,7 +1974,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A09",
@@ -1984,7 +1986,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A10",
@@ -1996,7 +1998,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A11",
@@ -2008,7 +2010,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A12",
@@ -2022,7 +2024,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         }
       ]
     },
@@ -2035,6 +2037,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 6,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2151,9 +2154,10 @@
       "name": "Antillo",
       "platform": "wordpress-agid",
       "transparency_url": "https://amministrazionetrasparente.servizipa.cloud/antillo/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T18:12:14+00:00",
+      "discovered_at": "2026-12-21T10:32:00+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -2165,7 +2169,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A02",
@@ -2177,7 +2181,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A03",
@@ -2189,7 +2193,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A04",
@@ -2202,7 +2206,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A05",
@@ -2214,7 +2218,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A06",
@@ -2228,7 +2232,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A07",
@@ -2240,7 +2244,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A08",
@@ -2252,7 +2256,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A09",
@@ -2264,7 +2268,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A10",
@@ -2276,7 +2280,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A11",
@@ -2288,7 +2292,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A12",
@@ -2302,7 +2306,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         }
       ]
     },
@@ -2314,6 +2318,7 @@
       "discovered_at": "2026-12-17T18:12:56+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -3391,6 +3396,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 6,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -3511,6 +3517,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 6,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -3630,6 +3637,7 @@
       "discovered_at": "2026-12-17T18:13:05+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4526,9 +4534,10 @@
       "name": "Falcone",
       "platform": "wordpress-agid",
       "transparency_url": "https://comune.falcone.me.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T18:13:08+00:00",
+      "discovered_at": "2026-12-21T10:32:21+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -4540,7 +4549,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A02",
@@ -4552,7 +4561,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A03",
@@ -4564,7 +4573,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A04",
@@ -4577,7 +4586,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A05",
@@ -4600,7 +4609,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A07",
@@ -4612,7 +4621,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A08",
@@ -4624,7 +4633,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A09",
@@ -4636,7 +4645,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A10",
@@ -4648,7 +4657,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A11",
@@ -4660,7 +4669,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A12",
@@ -4674,7 +4683,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         }
       ]
     },
@@ -4687,6 +4696,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 6,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4803,9 +4813,10 @@
       "name": "Furci Siculo",
       "platform": "wordpress-agid",
       "transparency_url": "https://comune.furcisiculo.me.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-17T18:13:56+00:00",
+      "discovered_at": "2026-12-21T10:33:04+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -4817,7 +4828,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A02",
@@ -4829,7 +4840,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A03",
@@ -4841,7 +4852,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A04",
@@ -4854,7 +4865,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A05",
@@ -4866,7 +4877,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A06",
@@ -4881,7 +4892,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A07",
@@ -4893,7 +4904,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A08",
@@ -4905,7 +4916,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A09",
@@ -4917,7 +4928,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A10",
@@ -4929,7 +4940,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A11",
@@ -4941,7 +4952,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         },
         {
           "dataset": "A12",
@@ -4955,7 +4966,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section is a category (tipi_cat_amm_trasp) that the WordPress API does not publish"
         }
       ]
     },
@@ -4967,6 +4978,7 @@
       "discovered_at": "2026-12-17T18:14:54+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -5753,6 +5765,7 @@
       "discovered_at": "2026-12-17T18:15:40+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6725,6 +6738,7 @@
       "discovered_at": "2026-12-17T18:24:57+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6884,6 +6898,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 6,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7003,6 +7018,7 @@
       "discovered_at": "2026-12-17T18:25:56+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7313,6 +7329,7 @@
       "discovered_at": "2026-12-17T18:26:44+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -8717,6 +8734,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 6,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -8836,6 +8854,7 @@
       "discovered_at": "2026-12-17T18:27:18+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -9381,6 +9400,7 @@
       "discovered_at": "2026-12-17T18:29:54+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -10163,6 +10183,7 @@
       "discovered_at": "2026-12-17T18:30:14+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -10320,6 +10341,7 @@
       "discovered_at": "2026-12-17T18:31:02+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -10477,6 +10499,7 @@
       "discovered_at": "2026-12-17T18:31:48+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11588,6 +11611,7 @@
       "discovered_at": "2026-12-17T18:39:47+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -14146,6 +14170,7 @@
       "discovered_at": "2026-12-17T18:40:31+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -15171,6 +15196,7 @@
       "discovered_at": "2026-12-17T18:43:13+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -16368,6 +16394,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 6,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -16487,6 +16514,7 @@
       "discovered_at": "2026-12-17T18:46:34+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -17238,6 +17266,7 @@
       "discovered_at": "2026-12-17T18:46:48+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -19304,6 +19333,7 @@
       "discovered_at": "2026-12-17T18:55:55+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -20221,6 +20251,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 6,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -20340,6 +20371,7 @@
       "discovered_at": "2026-12-17T18:56:39+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -20497,6 +20529,7 @@
       "discovered_at": "2026-12-17T18:57:29+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -20650,6 +20683,7 @@
       "discovered_at": "2026-12-17T18:58:17+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -21986,6 +22020,7 @@
       "discovered_at": "2026-12-17T18:58:25+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -23038,6 +23073,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 6,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -23157,6 +23193,7 @@
       "discovered_at": "2026-12-17T19:05:00+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -24648,6 +24685,7 @@
       "discovered_at": "2026-12-17T19:06:10+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -24809,6 +24847,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 6,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -24928,6 +24967,7 @@
       "discovered_at": "2026-12-18T01:58:32+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -25801,6 +25841,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 6,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -25920,6 +25961,7 @@
       "discovered_at": "2026-12-17T19:07:01+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -27077,6 +27119,7 @@
       "discovered_at": "2026-12-17T19:08:52+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -28623,6 +28666,7 @@
       "discovered_at": "2026-12-17T19:10:10+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -29589,6 +29633,7 @@
       "discovered_at": "2026-12-17T19:10:45+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

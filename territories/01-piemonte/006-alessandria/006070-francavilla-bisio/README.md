@@ -6,9 +6,9 @@ ISTAT 006070 · Province of Alessandria · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 11.3 | 11.1 % | 30 % | 1 / 49 |
+| 10.7 | 10 % | 33.3 % | 1 / 58 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 10:36 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -43,6 +43,9 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 
@@ -98,6 +101,15 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | A11 | <https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/DD1300-A1821A-2026.pdf> | blocked_by_robots | 2026-12-20 |
 | A11 | <https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/dda1820001725_10500.pdf> | blocked_by_robots | 2026-12-20 |
 | A11 | <https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/GC-2025-00016.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/PIAO%202024%202026_001.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/GC-2024-00011_003.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/PIAO%202024%202026.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/GC12-2025-Delibera_003.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/PIAO%20Francavilla%202025%202027_003.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/PIAO%20Francavilla%202025%202027_002.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/PIAO%202026-2028.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/GC-2026-00025.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.francavillabisio.al.it/portals/1970/SiscomArchivio/8/GC-2026-00025-A1.PDF> | blocked_by_robots | 2026-12-21 |
 
 
 ## All datasets
@@ -115,7 +127,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | missing | – | 2026 | – | – | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -137,5 +149,5 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 
 ## Not researched yet
 
-21 datasets still have to be researched: A01, A02, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A01, A02, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

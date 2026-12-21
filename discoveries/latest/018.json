@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:35:39+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11,6 +11,7 @@
       "discovered_at": "2026-12-20T04:22:38+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -581,6 +582,7 @@
       "discovered_at": "2026-12-20T04:22:59+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -1798,6 +1800,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -1918,6 +1921,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -2037,6 +2041,7 @@
       "discovered_at": "2026-12-20T04:23:33+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -3020,6 +3025,7 @@
       "discovered_at": "2026-12-20T04:24:07+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4635,9 +4641,10 @@
       "name": "Cergnago",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cergnago.pv.it/Menu?IDVoceMenu=357732",
-      "discovered_at": "2026-12-20T04:25:16+00:00",
+      "discovered_at": "2026-12-21T09:36:43+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -4649,7 +4656,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A02",
@@ -4661,7 +4668,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "the section page could not be downloaded: HTTP 302"
         },
         {
           "dataset": "A03",
@@ -6619,7 +6626,7 @@
               "period": "2024",
               "whole_year": false,
               "withheld": false,
-              "item_count": 9,
+              "item_count": 8,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -6634,23 +6641,12 @@
                   ]
                 },
                 {
-                  "title": "Delibera di approvazione PIAO 2024-2026",
+                  "title": "Delibera di approvazione PIAO 2024-2026 (340,19 KB - Pubblicato il 26/04/2024) Delibera di approvazione PIAO 2024-2026",
                   "published_on": "2024-04-26",
                   "documents": [
                     {
                       "url": "https://www.comune.cergnago.pv.it/portals/2308/SiscomArchivio/8/BP-30C25_20240426_101520_001.pdf",
-                      "name": "Delibera di approvazione PIAO 2024-2026",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Delibera di approvazione PIAO 2024-2026",
-                  "published_on": "2024-04-26",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.cergnago.pv.it/portals/2308/SiscomArchivio/8/BP-30C25_20240426_101520_001.pdf",
-                      "name": "Delibera di approvazione PIAO 2024-2026",
+                      "name": "Delibera di approvazione PIAO 2024-2026 (340,19 KB - Pubblicato il 26/04/2024) Delibera di approvazione PIAO 2024-2026",
                       "format": "PDF"
                     }
                   ]
@@ -6934,6 +6930,7 @@
       "discovered_at": "2026-12-20T04:26:38+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -8931,6 +8928,7 @@
       "discovered_at": "2026-12-20T04:26:42+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11264,9 +11262,10 @@
       "name": "Cilavegna",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cilavegna.pv.it/Menu?IDVoceMenu=306909",
-      "discovered_at": "2026-12-20T04:27:20+00:00",
+      "discovered_at": "2026-12-21T09:36:58+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -12362,6 +12361,7 @@
       "discovered_at": "2026-12-20T04:31:41+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -14103,6 +14103,7 @@
       "discovered_at": "2026-12-20T04:33:56+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -15942,6 +15943,7 @@
       "discovered_at": "2026-12-20T04:34:30+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -16887,6 +16889,7 @@
       "discovered_at": "2026-12-20T04:36:08+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -17958,6 +17961,7 @@
       "discovered_at": "2026-12-20T04:36:10+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -21277,6 +21281,7 @@
       "discovered_at": "2026-12-20T04:36:18+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -23330,6 +23335,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -23340,6 +23346,7 @@
       "discovered_at": "2026-12-20T04:37:27+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -23826,6 +23833,7 @@
       "discovered_at": "2026-12-20T06:52:15+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -25750,6 +25758,7 @@
       "discovered_at": "2026-12-20T06:52:15+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -27624,6 +27633,7 @@
       "discovered_at": "2026-12-20T06:52:15+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -29424,6 +29434,7 @@
       "discovered_at": "2026-12-20T06:52:15+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -30280,6 +30291,7 @@
       "discovered_at": "2026-12-20T07:04:06+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -31715,6 +31727,7 @@
       "discovered_at": "2026-12-20T07:06:00+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -32042,145 +32055,423 @@
       "name": "Torre d\u0027Isola",
       "platform": "siscom",
       "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10190",
-      "discovered_at": "2026-12-20T07:08:45+00:00",
+      "discovered_at": "2026-12-21T09:38:41+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222107\u0026Portale=10190"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222107\u0026Portale=10190"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222119\u0026Portale=10190"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "I_dati_sui_pagamenti_tipo_spesa_2022",
+                  "published_on": "2023-12-01",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/I_dati_sui_pagamenti_tipo_spesa_2022.pdf",
+                      "name": "I_dati_sui_pagamenti_tipo_spesa_2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "II_dati_sui_pagamenti_tipo_spesa_2021",
+                  "published_on": "2023-12-01",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/II_dati_sui_pagamenti_tipo_spesa_2021.pdf",
+                      "name": "II_dati_sui_pagamenti_tipo_spesa_2021",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "III_dati_sui_pagamenti_tipo_spesa_2021",
+                  "published_on": "2023-12-01",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/III_dati_sui_pagamenti_tipo_spesa_2021.pdf",
+                      "name": "III_dati_sui_pagamenti_tipo_spesa_2021",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "IV_dati_sui_pagamenti_tipo_spesa_2021",
+                  "published_on": "2023-12-01",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/IV_dati_sui_pagamenti_tipo_spesa_2021.pdf",
+                      "name": "IV_dati_sui_pagamenti_tipo_spesa_2021",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "I_dati_sui_pagamenti_tipo_spesa_2021",
+                  "published_on": "2023-12-01",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/I_dati_sui_pagamenti_tipo_spesa_2021.pdf",
+                      "name": "I_dati_sui_pagamenti_tipo_spesa_2021",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222121\u0026Portale=10190"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indice di tempestivit II trimestre 2026",
+                  "published_on": "2026-07-29",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/Indice%20di%20tempestivit%20II%20trimestre%202026.pdf",
+                      "name": "Indice di tempestivit II trimestre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "IndiceditempestivitIIItrimestre2026",
+                  "published_on": "2026-10-29",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/IndiceditempestivitIIItrimestre2026_signed.pdf",
+                      "name": "IndiceditempestivitIIItrimestre2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indice di tempestivit I trimestre 2026",
+                  "published_on": "2026-04-21",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/Indice%20di%20tempestivit%20I%20trimestre%202026.pdf",
+                      "name": "Indice di tempestivit I trimestre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222106\u0026Portale=10190"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "PDF"
+          ]
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222082\u0026Portale=10190"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222084\u0026Portale=10190"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "assenze_gennaio-febbraio_marzo_2026",
+                  "published_on": "2026-04-21",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/assenze_gennaio-febbraio_marzo_2026.pdf",
+                      "name": "assenze_gennaio-febbraio_marzo_2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "assenze_aprile-maggio-giugno_2026",
+                  "published_on": "2026-07-29",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/assenze_aprile-maggio-giugno_2026.pdf",
+                      "name": "assenze_aprile-maggio-giugno_2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "assenze_luglio-agosto-settembre_2026",
+                  "published_on": "2026-10-14",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/assenze_luglio-agosto-settembre_2026.pdf",
+                      "name": "assenze_luglio-agosto-settembre_2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Assemze trimestre ottobre-dicembre 2025",
+                  "published_on": "2026-01-20",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/assenze_ottobre-dicembre2025.pdf",
+                      "name": "Assemze trimestre ottobre-dicembre 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "assenze_terzo_trimestre_2025",
+                  "published_on": "2025-10-06",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/assenze_terzo_trimestre_2025.pdf",
+                      "name": "assenze_terzo_trimestre_2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222109\u0026Portale=10190"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BeniImmobili-Fabbricati_CF-80000930182_Anno-2023",
+                  "published_on": "2024-05-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/BeniImmobili-Fabbricati_CF-80000930182_Anno-2023.pdf",
+                      "name": "BeniImmobili-Fabbricati_CF-80000930182_Anno-2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "BeniImmobili-Terreni_CF-80000930182_Anno-2023",
+                  "published_on": "2024-05-30",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/BeniImmobili-Terreni_CF-80000930182_Anno-2023.pdf",
+                      "name": "BeniImmobili-Terreni_CF-80000930182_Anno-2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Affitti 2023",
+                  "published_on": "2024-11-29",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/AffittiISEM23_001.pdf",
+                      "name": "Affitti 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222124\u0026Portale=10190"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222063\u0026Portale=10190"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222064\u0026Portale=10190"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222068\u0026Portale=10190",
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222130\u0026Portale=10190",
@@ -32189,8 +32480,7 @@
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     },
@@ -32203,6 +32493,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -32322,6 +32613,7 @@
       "discovered_at": "2026-12-20T07:09:11+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -33803,6 +34095,7 @@
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
       "failures": 3,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -33922,6 +34215,7 @@
       "discovered_at": "2026-12-20T07:09:44+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

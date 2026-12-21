@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:35:39+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11,6 +11,7 @@
       "discovered_at": "2026-12-20T23:19:05+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -1370,6 +1371,7 @@
       "discovered_at": "2026-12-20T23:20:33+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -3316,6 +3318,7 @@
       "discovered_at": "2026-12-20T23:21:05+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -4585,6 +4588,7 @@
       "discovered_at": "2026-12-20T23:22:17+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -6688,6 +6692,7 @@
       "problem": "transparency root: HTTP 301",
       "reason": "unreachable",
       "failures": 3,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -6698,6 +6703,7 @@
       "discovered_at": "2026-12-20T23:22:28+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",

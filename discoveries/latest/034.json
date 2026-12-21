@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:35:39+00:00",
+  "updated_at": "2026-12-21T08:33:12+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11,6 +11,7 @@
       "discovered_at": "2026-12-20T19:13:51+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -1290,6 +1291,7 @@
       "problem": "transparency root: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
       "reason": "unreachable",
       "failures": 3,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -1300,6 +1302,7 @@
       "discovered_at": "2026-12-20T19:14:43+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -3597,6 +3600,7 @@
       "discovered_at": "2026-12-20T19:16:03+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -5060,6 +5064,7 @@
       "discovered_at": "2026-12-20T19:17:05+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -7643,6 +7648,7 @@
       "discovered_at": "2026-12-20T19:17:10+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -11252,6 +11258,7 @@
       "discovered_at": "2026-12-20T19:18:11+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -13738,6 +13745,7 @@
       "discovered_at": "2026-12-20T19:19:28+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -14398,6 +14406,7 @@
       "discovered_at": "2026-12-20T19:20:27+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -15052,6 +15061,7 @@
       "discovered_at": "2026-12-20T19:20:29+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -16136,6 +16146,7 @@
       "discovered_at": "2026-12-20T19:21:39+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -16642,6 +16653,7 @@
       "discovered_at": "2026-12-20T19:22:27+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -18583,6 +18595,7 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 1,
+      "reader_version": 1,
       "datasets": []
     },
     {
@@ -18593,6 +18606,7 @@
       "discovered_at": "2026-12-20T19:23:52+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
@@ -20188,6 +20202,7 @@
       "discovered_at": "2026-12-20T19:25:25+00:00",
       "reason": "ok",
       "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
