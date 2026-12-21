@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:27:00+00:00",
+  "updated_at": "2026-12-21T06:35:39+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1705,6 +1705,163 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
+        }
+      ]
+    },
+    {
+      "istat_code": "005008",
+      "name": "Belveglio",
+      "platform": "siscom",
+      "transparency_url": "https://www.comune.belveglio.at.it/Home/Menu?IDVoceMenu=83273",
+      "discovered_at": "2026-12-21T06:44:00+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.belveglio.at.it/Home/Menu?IDDettaglio=83335"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.belveglio.at.it/Home/Menu?IDDettaglio=83335"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.belveglio.at.it/Home/Menu?IDDettaglio=83347"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.belveglio.at.it/Home/Menu?IDDettaglio=83349"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.belveglio.at.it/Home/Menu?IDDettaglio=83334"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.belveglio.at.it/Home/Menu?IDDettaglio=83310"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.belveglio.at.it/Home/Menu?IDDettaglio=83312"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.belveglio.at.it/Home/Menu?IDDettaglio=83337"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.belveglio.at.it/Home/Menu?IDDettaglio=83352"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.belveglio.at.it/Home/Menu?IDDettaglio=83291"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.belveglio.at.it/Home/Menu?IDDettaglio=83292"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.belveglio.at.it/Home/Menu?IDDettaglio=83296",
+            "https://www.comune.belveglio.at.it/Home/Menu?IDDettaglio=83358",
+            "https://www.comune.belveglio.at.it/Home/Menu?IDDettaglio=83319"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
         }
       ]
     },
@@ -67503,6 +67660,163 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
+        }
+      ]
+    },
+    {
+      "istat_code": "005106",
+      "name": "Settime",
+      "platform": "siscom",
+      "transparency_url": "https://www.comune.settime.at.it/Home/Menu?IDVoceMenu=159663",
+      "discovered_at": "2026-12-21T06:44:25+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.settime.at.it/Home/Menu?IDDettaglio=159777"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.settime.at.it/Home/Menu?IDDettaglio=159777"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.settime.at.it/Home/Menu?IDDettaglio=159800"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.settime.at.it/Home/Menu?IDDettaglio=159785"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.settime.at.it/Home/Menu?IDDettaglio=159776"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.settime.at.it/Home/Menu?IDDettaglio=159753"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.settime.at.it/Home/Menu?IDDettaglio=159747"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.settime.at.it/Home/Menu?IDDettaglio=159779"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.settime.at.it/Home/Menu?IDDettaglio=159805"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.settime.at.it/Home/Menu?IDDettaglio=159704"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.settime.at.it/Home/Menu?IDDettaglio=159705"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.settime.at.it/Home/Menu?IDDettaglio=159734",
+            "https://www.comune.settime.at.it/Home/Menu?IDDettaglio=159788",
+            "https://www.comune.settime.at.it/Home/Menu?IDDettaglio=159757"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
         }
       ]
     },

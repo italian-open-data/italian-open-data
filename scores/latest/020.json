@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T05:46:14+00:00",
+  "generated_at": "2026-12-21T06:51:44+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T05:46:23+00:00",
+  "links_checked_at": "2026-12-21T06:51:57+00:00",
   "municipalities": [
     {
       "istat_code": "020001",
@@ -15537,7 +15537,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T01:59:10+00:00"
+        "surveyed_at": "2026-12-21T05:59:18+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -16713,7 +16713,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-20T01:59:14+00:00"
+        "surveyed_at": "2026-12-21T05:59:19+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -23997,7 +23997,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T01:59:41+00:00"
+        "surveyed_at": "2026-12-21T05:59:19+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -25244,7 +25244,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-20T01:59:48+00:00"
+        "surveyed_at": "2026-12-21T05:59:31+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -26447,7 +26447,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-20T01:59:53+00:00"
+        "surveyed_at": "2026-12-21T05:59:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -30549,7 +30549,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T02:00:14+00:00"
+        "surveyed_at": "2026-12-21T05:59:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -35611,7 +35611,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-20T02:00:32+00:00"
+        "surveyed_at": "2026-12-21T05:59:50+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -36869,23 +36869,23 @@
       "directory": "territories/03-lombardia/020-mantova/020062-serravalle-a-po",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 40,
       "categories": {
         "A": 0,
-        "B": 0,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
+      "to_verify": 18,
+      "unreadable": 12,
       "access": {
-        "scope": "website",
-        "reason": "server_error",
-        "problem": "website: HTTP 503",
-        "surveyed_at": "2026-12-20T02:00:34+00:00"
+        "scope": "transparency",
+        "reason": "unreachable",
+        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
+        "surveyed_at": "2026-12-21T05:59:52+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -37158,17 +37158,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020062-serravalle-a-po/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -37178,17 +37175,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020062-serravalle-a-po/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -37198,9 +37192,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -37208,9 +37201,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020062-serravalle-a-po/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -37220,17 +37211,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020062-serravalle-a-po/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -37240,17 +37228,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020062-serravalle-a-po/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -37260,17 +37245,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020062-serravalle-a-po/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -37280,17 +37262,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020062-serravalle-a-po/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -37300,17 +37279,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020062-serravalle-a-po/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -37320,17 +37296,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020062-serravalle-a-po/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -38072,23 +38045,23 @@
       "directory": "territories/03-lombardia/020-mantova/020064-sustinente",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 40,
       "categories": {
         "A": 0,
-        "B": 0,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
+      "to_verify": 18,
+      "unreadable": 12,
       "access": {
-        "scope": "website",
-        "reason": "server_error",
-        "problem": "website: HTTP 503",
-        "surveyed_at": "2026-12-20T02:00:36+00:00"
+        "scope": "transparency",
+        "reason": "unreachable",
+        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
+        "surveyed_at": "2026-12-21T05:59:52+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -38361,17 +38334,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020064-sustinente/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -38381,17 +38351,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020064-sustinente/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -38401,9 +38368,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -38411,9 +38377,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020064-sustinente/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -38423,17 +38387,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020064-sustinente/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -38443,17 +38404,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020064-sustinente/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -38463,17 +38421,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020064-sustinente/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -38483,17 +38438,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020064-sustinente/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -38503,17 +38455,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020064-sustinente/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -38523,17 +38472,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020064-sustinente/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "C01",

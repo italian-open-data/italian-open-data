@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T05:44:29+00:00",
+  "updated_at": "2026-12-21T06:35:39+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -5559,10 +5559,10 @@
       "name": "Bernate Ticino",
       "platform": "siscom",
       "transparency_url": "https://www.comune.bernateticino.mi.it/Dettaglioareetematiche?IDCategoria=3776",
-      "discovered_at": "2026-12-21T03:49:21+00:00",
+      "discovered_at": "2026-12-21T06:49:28+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -5679,10 +5679,10 @@
       "name": "Binasco",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://binasco.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T03:49:22+00:00",
+      "discovered_at": "2026-12-21T06:49:29+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -12510,10 +12510,10 @@
       "name": "Cambiago",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://cambiago.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T03:50:33+00:00",
+      "discovered_at": "2026-12-21T06:49:30+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -16979,10 +16979,10 @@
       "name": "Castano Primo",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://castanoprimo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T03:50:34+00:00",
+      "discovered_at": "2026-12-21T06:49:30+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -17099,10 +17099,10 @@
       "name": "Cerro al Lambro",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://cerroallambro.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T03:50:35+00:00",
+      "discovered_at": "2026-12-21T06:49:31+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -19130,10 +19130,10 @@
       "name": "Colturano",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://colturano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T03:50:36+00:00",
+      "discovered_at": "2026-12-21T06:49:32+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -23664,10 +23664,10 @@
       "name": "Inzago",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsinzago/listaservizi.aspx?U=1\u0026S=500",
-      "discovered_at": "2026-12-21T03:50:37+00:00",
+      "discovered_at": "2026-12-21T06:49:33+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -25493,10 +25493,10 @@
       "name": "Lainate",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://lainate.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T03:50:38+00:00",
+      "discovered_at": "2026-12-21T06:49:34+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -28008,10 +28008,10 @@
       "name": "Motta Visconti",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://www.hspromilaprod.hypersicapp.net/hypersicmottavisconti/login.aspx",
-      "discovered_at": "2026-12-21T03:50:40+00:00",
+      "discovered_at": "2026-12-21T06:49:34+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -33375,10 +33375,10 @@
       "name": "Pantigliate",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://pantigliate.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T03:50:41+00:00",
+      "discovered_at": "2026-12-21T06:49:35+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -47415,6 +47415,1510 @@
       ]
     },
     {
+      "istat_code": "015189",
+      "name": "Rozzano",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-21T06:46:45+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2149\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2150",
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2149\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2150"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PUBBLICAZIONE BILANCI IN FORMATO APERTO: PREVISIONE -TRIENNIO 2026/2028",
+                  "published_on": "2025-12-23",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10201082\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "USCITE 2026",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10201083\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ENTRATE 2026",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10201084\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ENTRATE 2027",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10201085\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "USCITE 2027",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10201086\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ENTRATE 2028",
+                      "format": "XLSX"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10201087\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "USCITE 2028",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE DEL DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) DI CUI ALL\u2019ART. 170, COMMA 1, D.LGS. N. 267/2000 \u2013 PERIODO 2025/2027.",
+                  "published_on": "2025-03-06",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765377\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Consiglio n. 00059/2024",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765378\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765379\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765380\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO A DUP 2025 2027",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765381\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "3.2 allegato B Parere Revisori DUP 2025 2027",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "PUBBLICAZIONE BILANCI IN FORMATO APERTO: PREVISIONE -TRIENNIO 2025/2027",
+                  "published_on": "2025-01-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765371\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "USCITE 2025"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765372\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "USCITE 2026"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765373\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "USCITE 2027"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765374\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ENTRATE 2025"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765375\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ENTRATE 2026"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765376\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ENTRATE 2027"
+                    }
+                  ]
+                },
+                {
+                  "title": "BILANCIO DI PREVISIONE FINANZIARIO 2025/2027: APPROVAZIONE AI SENSI DELL\u2019ART. 151 DEL D.LGS. N. 267/2000 E DELL\u2019ART. 10 DEL D.LGS. N. 118/2011 E SS.MM.II.",
+                  "published_on": "2024-12-23",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765365\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Consiglio n. 00061/2024",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765366\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765367\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765368\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO A BILANCIO 2025 2027",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765369\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO B NOTA INTEGRATIVA",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8765370\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "4.3 Parere Revisori Bilancio Previsione 2025 2027",
+                      "format": "P7M"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE DEL DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) 2024-2026 DI CUI ALL\u2019ART. 170, COMMA 1, D.LGS. N. 267/2000 E RICOGNIZIONE SULLO STATO DI ATTUAZIONE DEI PROGRAMMI - I.E.",
+                  "published_on": "2024-01-15",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7067022\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Consiglio n. 00031/2023",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7067023\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7067024\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7067025\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "allegato a dup 2024 2026",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7067026\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PARERE ORGANO DUP 2024 2026",
+                      "format": "P7M"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of 4 read (newest publications)"
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2149\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2150",
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2149\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2150"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PUBBLICAZIONE BILANCI IN FORMATO APERTO: CONSUNTIVO (D.LGS 118/2011) SU CLASSIFICAZIONE - ESERCIZIO 2025 - CHIUSO",
+                  "published_on": "2026-07-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11035927\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Pubblicazione bilanci in formato aperto: Consuntivo (D.Lgs 118/2011) su classificazione esercizio 2025 chiuso ENTRATE",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11035928\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Pubblicazione bilanci in formato aperto: Consuntivo (D.Lgs 118/2011) su classificazione esercizio 2025 chiuso USCITE",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PUBBLICAZIONE BILANCI IN FORMATO APERTO: CONSUNTIVO (D.LGS 118/2011) SU CLASSIFICAZIONE - ESERCIZIO 2024 - CHIUSO",
+                  "published_on": "2025-04-28",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9037769\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Pubblicazione bilanci in formato aperto: Consuntivo (D.Lgs 118/2011) su classificazione esercizio 2024 chiuso ENTRATE",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9037770\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Pubblicazione bilanci in formato aperto: Consuntivo (D.Lgs 118/2011) su classificazione esercizio 2024 chiuso USCITE",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PUBBLICAZIONE BILANCI IN FORMATO APERTO: CONSUNTIVO (D.LGS 118/2011) SU CLASSIFICAZIONE - ESERCIZIO 2023 - CHIUSO",
+                  "published_on": "2024-10-04",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8068446\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Pubblicazione bilanci in formato aperto: Consuntivo (D.Lgs 118/2011) su classificazione esercizio 2023 chiuso ENTRATE",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8068447\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Pubblicazione bilanci in formato aperto: Consuntivo (D.Lgs 118/2011) su classificazione esercizio 2023 chiuso USCITE",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "BILANCIO CONSUNTIVO ANNO 2023",
+                  "published_on": "2024-05-10",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7507775\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Consiglio n.10 del 23 04 2024",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7507776\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATOA)SCHEMAALRENDICONTODIGESTIONEANNO2023",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7507777\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATOB) RELAZIONE RENDICONTO 2023",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7507778\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATOC) NOTAINTEGRATIVAALRENDICONTO2023",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7507779\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATOD)RELAZIONECOLLEGIODEIREVISORI",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7507780\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATOE)SPESERAPPRESENTANZA2023",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7507781\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATOF) Asseverazionedebiticrediticomune partecipate",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "PUBBLICAZIONE BILANCI IN FORMATO APERTO: CONSUNTIVO (D.LGS 118/2011) SU CLASSIFICAZIONE - ESERCIZIO 2023 - CHIUSO",
+                  "published_on": "2024-05-07",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7490802\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Pubblicazione bilanci in formato aperto: Consuntivo (D.Lgs 118/2011) su classificazione esercizio 2023 chiuso ENTRATE",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7490803\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Pubblicazione bilanci in formato aperto: Consuntivo (D.Lgs 118/2011) su classificazione esercizio 2023 chiuso USCITE",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of 4 read (newest publications)"
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2161\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2185",
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2161\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2185"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/07/2026 AL 30/09/2026)",
+                  "published_on": "2026-10-08",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11417341\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PAGAMENTI PER TIPOLOGIA DI SPESA III TRIM. 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/04/2026 AL 30/06/2026)",
+                  "published_on": "2026-07-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11035823\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PAGAMENTI PER TITOLOGIA DI SPESA II TRIM. 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/01/2026 AL 31/03/2026)",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10676408\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PAGAMENTI PER TIPOLOGIA DI SPESA I TRIM. 2026",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/10/2025 AL 31/12/2025)",
+            "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/07/2025 AL 30/09/2025)",
+            "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/04/2025 AL 30/06/2025)",
+            "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/01/2025 AL 31/03/2025)",
+            "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/10/2024 AL 31/12/2024)",
+            "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/07/2024 AL 30/09/2024)",
+            "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/04/2024 AL 30/06/2024)",
+            "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/01/2024 AL 31/03/2024)",
+            "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/10/2023 AL 31/12/2023)",
+            "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/07/2023 AL 30/09/2023",
+            "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/04/2023 AL 30/06/2023",
+            "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/01/2023 AL 31/03/2023",
+            "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/10/2022 AL 31/12/2022)",
+            "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/06/2022 AL 30/09/2022)",
+            "PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/04/2022 AL 30/06/2022)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of 2 read (newest publications)"
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2161\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2162",
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2161\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2162"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICE DELLA TEMPESTIVITA\u0027 DEI PAGAMENTI III TRIM. 2026",
+                  "published_on": "2026-10-07",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11416506\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "INDICE DELLA TEMPESTIVITA\u0027 DEI PAGAMENTI III TRIM. 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICE DELLA TEMPESTIVITA\u0027 DEI PAGAMENTI II TRIM. 2026",
+                  "published_on": "2026-07-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11035653\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "INDICE TEMPESTIVITA\u0027 DEI PAGAMENTI II TRIM. 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICE DELLA TEMPESTIVITA\u0027 DEI PAGAMENTI I TRIM. 2026",
+                  "published_on": "2026-04-10",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10676377\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "INDICE TEMPESTIVITA PAGAMENTI I TRIM. 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "INDICE DELLA TEMPESTIVITA\u0027 DEI PAGAMENTI",
+            "INDICE DELLA TEMPESTIVITA\u0027 DEI PAGAMENTI"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of 2 read (newest publications)"
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2146\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2148",
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2146\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2148"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 7,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 13,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of 183 read (newest publications)"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2113\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2117",
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2113\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2117"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "COSTO ANNO 2025 - CONTO ANNUALE",
+                  "published_on": "2026-07-30",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11156637\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "COSTO ANNO 2025 CONTO ANNUALE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CONTO ANNUALE 2025",
+                  "published_on": "2026-07-30",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11156344\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "modello 2025 C 6236 1 RALN",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "COSTO ANNO 2024 - CONTO ANNUALE",
+                  "published_on": "2025-07-21",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9430743\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "COSTO ANNO 2024 CONTO ANNUALE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CONTO ANNUALE 2024",
+                  "published_on": "2025-07-21",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9430637\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "sub 2155549877432628819 modello 2024 C 6236 1 RALN 1 certificato",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "COSTO_ANNO 2023_CONTO ANNUALE",
+                  "published_on": "2025-03-18",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8811596\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "COSTO ANNO 2023 CONTO ANNUALE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CONTO ANNUALE 2023",
+                  "published_on": "2024-11-14",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8232504\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "conto annuale 2023 certificato e firmato",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2113\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2119",
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2113\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2119"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA DEL PERSONALE - ANNO 2024",
+                  "published_on": "2025-03-18",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8811240\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "1 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8811241\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "2 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8811242\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "3 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8811243\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "4 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2152\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2153",
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2152\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2153"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI 2026 \u2013 2028, APPROVAZIONE.",
+                  "published_on": "2026-01-09",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10267218\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Consiglio n. 00062/2025",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10267219\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10267220\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10267221\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PIANO ALIENAZ. E VALORIZZ.",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "PROCEDURA DI ALIENAZIONE MEDIANTE CONCESSIONE IN DIRITTO DI SUPERFICIE DI AREA COMUNALE SITA A ROZZANO PRESSO VIA GALILEO GALILEI. APPROVAZIONE E PUBBLICAZIONE BANDO E DISCIPLINARE.",
+                  "published_on": "2026-05-07",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10788511\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Bando 5.2026",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10788512\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Discplinare 5.2026",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "PROCEDURA DI VENDITA AREA COMUNALE SITA A ROZZANO PRESSO VIA GALILEO GALILEI. APPROVAZIONE E PUBBLICAZIONE BANDO, DISCIPLINARE E PERIZIA DI STIMA.",
+                  "published_on": "2026-02-10",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10422625\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "bando 2026",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10422626\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Discplinare 2026",
+                      "format": "P7M"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 6,
+              "files_not_loaded": 2,
+              "items": [
+                {
+                  "title": "AFFITTI ATTIVI E PASSIVI ANNO 2025",
+                  "published_on": "2026-01-28",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10364904\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "AFFITTI 2025 art 30 DLgs 33.2013",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PUBBLICAZIONE AI SENSI DELL\u0027ART.48 COMMA 3 LETT. C DEL D.LGS. N. 159/2011: ELENCO BENI CONFISCATI E DESTINATI DALL\u0027ANBSC ALL\u0027ENTE LOCALE (2025)",
+                  "published_on": "2026-01-28",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10362708\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ANBSC D.Lgs 159.2011 art. 48 comma 3 lett. C",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PATRIMONIO IMMOBILIARE ANNO 2025",
+                  "published_on": "2026-01-28",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10362161\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PATRIMONIO IMMOBILIARE 2025 art. 30 D.Lgs 33.2013",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DETERMINAZIONE DEI VALORI DI MERCATO DA APPLICARE PER LA RIVALUTAZIONE DEL PREZZO DI CESSIONE DI ALLOGGI E PERTINENZE IN EDILIZIA CONVENZIONATA \u2013 ANNO 2025",
+                  "published_on": "2025-05-07",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9086266\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Atto \u2013 Copia Conforme",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO DELLE ALIENAZIONI E VALORIZZAZIONI 2025-2027, APPROVATO CON DL CC 199/2024 \u0022DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) DI CUI ALL\u2019ART. 170, COMMA 1, D.LGS. N. 267/2000 - PERIODO 2025/2027- APPROVAZIONE E PRESENTAZIONE AL CONSIGLIO COMUNALE\u0022",
+                  "published_on": "2025-02-12",
+                  "documents": []
+                },
+                {
+                  "title": "PROGRAMMA DELLE OPERE PUBBLICHE TRIENNIO 2025-2027 ED ANNUALITA\u2019 2025. APPROVAZIONE",
+                  "published_on": "2024-12-24",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 4,
+              "items": [
+                {
+                  "title": "PATRIMONIO IMMOBILIARE ANNO 2024",
+                  "published_on": "2025-02-19",
+                  "documents": []
+                },
+                {
+                  "title": "AFFITTI ATTIVI E PASSIVI ANNO 2024",
+                  "published_on": "2025-02-19",
+                  "documents": []
+                },
+                {
+                  "title": "APPROVAZIONE SCHEMA DI CONVENZIONE PER SCAMBIO COMODATI D\u2019USO CON ALER MILANO IN ATTAUZIONE DI ATTO DI INDIRIZZO APPROVATO CON DELIBERAZIONE DELLA GIUNTA COMUNALE N. 133 DEL 6 AGOSTO 2024",
+                  "published_on": "2024-10-11",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI TRIENNIO 2024-2026. ANNUALITA\u0027 2024, PRIMO AGGIORNAMENTO",
+                  "published_on": "2024-07-24",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "ACQUISIZIONE DI IMMOBILI SITI IN VIA OLEANDRI PREVISTA NEL QUADRO DEL PROGETTO DI RIGENERAZIONE VIA OLEANDRI, CUP J28E25000080006. IMPEGNO DI SPESA A FAVORE DI ALER MILANO.",
+            "PUBBLICAZIONE AI SENSI DELL\u0027ART.48 COMMA 3 LETT. C DEL D.LGS. N. 159/2011: ELENCO BENI CONFISCATI E DESTINATI DALL\u0027ANBSC ALL\u0027ENTE LOCALE",
+            "REGOLAMENTAZIONE PARCHEGGI PRESSO VIA MONTE AMIATA. INDIVIDUAZIONE POSTI AUTO DA CONCEDERE TEMPORANEAMENTE IN USO ESCLUSIVO TRAMITE AVVISO PUBBLICO",
+            "REIMPUTAZIONE CATASTALE AL COMUNE DI ROZZANO DELLE AREE CONCESSE IN DIRITTO DI SUPERFICIE ALLA COOPERATIVA \u201CLA NUOVA ROZZANO\u201D FALLITA",
+            "ATTO DI INDIRIZZO PER SCAMBIO COMODATI D\u2019USO CON ALER MILANO",
+            "APPROVAZIONE SCHEMA DI ATTO PER LA CESSIONE BONARIA DI AREE CENSITE AL CATASTO TERRENI DEL COMUNE DI ROZZANO AL FOGLIO 20 MAPPALI 207, 208, 209 (AREE OVE INSISTE LO SCAVALCO DEL NAVIGLIO PAVESE ALL\u2019INTERSEZIONE CON LA SP EX SS 35 DEI GIOVI E VIA LA MALFA) DA PARTE DELLA SOCIET\u00C0 INFRAFIN S.R.L. AL COMUNE DI ROZZANO SENZA CORRISPETTIVO",
+            "CONVENZIONE CON LIDL ITALIA SRL PER REGOLAMENTAZIONE PARCHEGGIO USO PUBBLICO UNITA\u0027 COMMERCIALE VIALE LOMBARDIA - VIA COMO"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of 4 read (newest publications)"
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2164\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2188",
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2164\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2188"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE LAVORI PUBBLICI 2027 \u2013 2029 ED ELENCO ANNUALITA\u2019 2027. ADOZIONE.",
+                  "published_on": "2026-10-29",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11515881\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Giunta n. 00238/2026",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11515882\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11515883\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11515884\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PTLLPP 2027 2029",
+                      "format": "P7M"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "AGGIORNAMENTO PROGRAMMA TRIENNALE LAVORI PUBBLICI 2026-2028 ED ANNUALITA\u2019 2026, APPROVAZIONE.",
+                  "published_on": "2026-04-23",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10743666\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Consiglio n. 00011/2026",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10743667\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10743668\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10743669\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "P.T.LL.PP. 2026 2028 AGGIORNAMENTO",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "PROGRAMMA TRIENNALE LAVORI PUBBLICI 2026-2028 ED ANNUALITA\u2019 2026, APPROVAZIONE.",
+                  "published_on": "2026-01-09",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10267222\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Consiglio n. 00061/2025",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10267223\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10267224\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10267225\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "P.T.LL.PP 2026 2028",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "PROGRAMMA TRIENNALE LAVORI PUBBLICI 2026 \u2013 2028 ED ELENCO ANNUALITA\u2019 2026. ADOZIONE.",
+                  "published_on": "2025-10-09",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9829535\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Giunta n. 00184/2025",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9829536\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9829537\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9829538\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "P.T.LL.PP. 2026 2028",
+                      "format": "P7M"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA DELLE OPERE PUBBLICHE TRIENNIO 2025-2027 ED ANNUALITA\u2019 2025. APPROVAZIONE",
+                  "published_on": "2024-12-24",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8470234\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Consiglio n. 00060/2024",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8470235\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Certificato Esecutivita firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8470236\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8470237\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8470238\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO OOPP",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "PROGRAMMA TRIENNALE 2025 \u2013 2027 DELLE OPERE PUBBLICHE ED ELENCO ANNUALITA\u2019 2025. ADOZIONE",
+                  "published_on": "2024-11-11",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8215156\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Giunta n. 00183/2024",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8215157\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Certificato Esecutivita firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8215158\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO OOPP",
+                      "format": "P7M"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2165",
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2165"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 20,
+              "files_not_loaded": 12,
+              "items": [
+                {
+                  "title": "APPROVAZIONE DEFINITIVA SCHEMA DI CONVENZIONE PER LA REALIZZAZIONE DI INTERVENTO SOGGETTO A PERMESSO DI COSTRUIRE CONVENZIONATO PER L\u2019AREA PRESSO VIA BORGOMANERI, AI SENSI DELLA L.R. N. 12/2005 E S.M.I. E DELLE NORME DI ATTUAZIONE DEL PIANO DELLE REGOLE DEL PGT VIGENTE DEL COMUNE DI ROZZANO",
+                  "published_on": "2026-11-27",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11648186\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Giunta n. 00260/2026",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11648187\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11648188\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "ADOZIONE PERMESSO DI COSTRUIRE CONVENZIONATO INERENTE AREA PRESSO VIA STROMBOLI - VIA VESUVIO DESTINATA A \u201CP1 - TESSUTO OMOGENEO PER ATTIVIT\u00C0 PRODUTTIVE\u201D, AI SENSI DELL\u0027ART. 14 DELLA LR N. 12/2005 E S.M.I. E DELL\u0027ART. 10.3 E ART. 16 DELLE NTA DEL PIANO DELLE REGOLE DEL PGT VIGENTE DEL COMUNE DI ROZZANO E DELL\u2019ART. 38 DELLE NTA DEL PGT ADOTTATO IN VARIANTE.",
+                  "published_on": "2026-11-19",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11612255\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Giunta n. 00254/2026",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11612256\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11612257\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11612258\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "SchemadiConvenzione",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "ADOZIONE PERMESSO DI COSTRUIRE CONVENZIONATO PER AREA PRESSO VIA BORGOMANERI, AI SENSI DEGLI ARTT. 11 E 40 BIS DELLA L.R. N. 12/2005 E S.M.I. E DEGLI ARTT. 10.3, 25 E 29 DELLE NORME DI ATTUAZIONE DEL PIANO DELLE REGOLE DEL PGT VIGENTE DEL COMUNE DI ROZZANO",
+                  "published_on": "2026-10-22",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11480922\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Giunta n. 00225/2026",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11480923\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11480924\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO STRAORDINARIO DI INTERVENTI INFRASTRUTTURALI E DI PROGETTI DI RIQUALIFICAZIONE SOCIALE E AMBIENTALE FUNZIONALI AI COMUNI O ALLE AREE METROPOLITANE AD ALTA VULNERABILIT\u00C0 SOCIALE PREDISPOSTO IN ATTUAZIONE DELL\u2019ART. 1 DEL DL N. 208/2024 CONVERTITO CON MODIFICAZIONI DALLA LEGGE N. 201/2025 - PRESA D\u2019ATTO PFTE INERENTE IL PROGETTO \u201CCOMPLETAMENTO DEL PROGETTO DI RIGENERAZIONE DEL CENTRO CITTADINO NEL QUARTIERE ALER IPOTIZZANDO ESAURIMENTO POSSIBILITA\u0027 EDIFICATORIE PER SERVIZI DI INTERESSE PUBBLICO O GENERALE, CUP J29G25000020006\u201D",
+                  "published_on": "2026-09-29",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11385162\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Giunta n. 00207/2026",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11385163\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11385164\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale ND firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11385165\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "E.09 00326.26217.02.05.E0090.E.001.MDC.ge signed",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11385166\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "E.10 00326.26217.02.05.E0100.E.001.MDC.ge signed",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11385167\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "E.11 00326.26217.02.05.E0110.E.001.MDC.ge signed",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11385168\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "E.12 00326.26217.02.05.E0120.E.001.MDC.ge signed",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11385169\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "E.13 00326.26217.02.05.E0130.E.001.MDC.ge signed",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11385170\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "A.01 00326.26217.02.06.A0010.E.001.MDC.ge signed",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "PRESA D\u2019ATTO PFTE INERENTE IL PROGETTO \u201CPARCO PONTE SESTO - RIQUALIFICAZIONE E RIASSETTO DELL\u0027AREA VERDE, REALIZZAZIONE CICLOPEDONALE, CAMPI POLIVALENTI E PERCORSO FITNESS\u0022 COMPRESO NEL \u201CPIANO STRAORDINARIO DI INTERVENTI INFRASTRUTTURALI E DI PROGETTI DI RIQUALIFICAZIONE SOCIALE E AMBIENTALE FUNZIONALI AI COMUNI O ALLE AREE METROPOLITANE AD ALTA VULNERABILIT\u00C0 SOCIALE, PREDISPOSTO IN ATTUAZIONE DELL\u2019ART. 1 DEL DL N. 208/2024 CONVERTITO CON MODIFICAZIONI DALLA LEGGE N. 201/2025\u201D",
+                  "published_on": "2026-08-03",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170975\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Giunta n. 00178/2026",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170976\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170977\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170978\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PRG.RZ13.00.001.PF.00.RTI.001 Relazione tecnica illustrativa",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170979\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PRG.RZ13.00.001.PF.00.AR.009 Planimetria generale e sezioni paesaggistiche",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170980\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PRG.RZ13.00.001.PF.00.AR.014 Modellazione tridimensionale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170981\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PRG.RZ13.00.001.PF.00.QE.001 Quadro Economico",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE DOCUMENTO DI INDIRIZZO ALLA PROGETTAZIONE FINALIZZATO ALLA REALIZZAZIONE DI UN PARCHEGGIO A RASO PRESSO VIA TORRIGGIO, CUP B21B26000230004",
+                  "published_on": "2026-08-03",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170971\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Giunta n. 00179/2026",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170972\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170973\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170974\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DIP PARCHEGGIO TORRIGGIO signed",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE DOCUMENTO DI INDIRIZZO ALLA PROGETTAZIONE FINALIZZATO ALLA MANUTENZIONE STRAORDINARIA MEDIANTE RIFACIMENTO PARZIALE DEL SOTTOFONDO STRADALE E REALIZZAZIONE MANTO D\u0027USURA PRESSO VIA BUOZZI, VIA CURIEL E VIA GRANDI, CUP B27H25001530006",
+                  "published_on": "2026-08-03",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170967\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Giunta n. 00180/2026",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170968\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170969\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170970\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DIP ASFALTI signed",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE DOCUMENTO DI INDIRIZZO ALLA PROGETTAZIONE FINALIZZATO ALLA MANUTENZIONE STRAORDINARIA MEDIANTE RIFACIMENTO PARZIALE DEL SOTTOFONDO STRADALE E REALIZZAZIONE MANTO D\u0027USURA PRESSO VIA PARINI, VIA MONTE PENICE, VIA MONTE AMIATA E VIA TORRIGGIO, CUP B27H25001540006",
+                  "published_on": "2026-08-03",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170963\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Delibera di Giunta n. 00181/2026",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170964\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Tecnico Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170965\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Parere Contabile Digitale firma digitale",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11170966\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DIP ASFALTI signed",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE DOCUMENTO DI INDIRIZZO ALLA PROGETTAZIONE FINALIZZATO ALLA MANUTENZIONE STRAORDINARIA MEDIANTE RIFACIMENTO PARZIALE DEL SOTTOFONDO STRADALE E REALIZZAZIONE MANTO D\u0027USURA PRESSO VIA CURIEL, VIA PERSEGHETTO E VIA MANZONI, CUP B27H25001710002",
+                  "published_on": "2026-08-03",
+                  "documents": []
+                },
+                {
+                  "title": "ADOZIONE VARIANTE PARZIALE DEL PGT VIGENTE, FINALIZZATA AL RECEPIMENTO DELLO STUDIO PAESAGGISTICO PER IL PERFEZIONAMENTO DELLA FASCIA DI TUTELA 100MT LUNGO LE SPONDE DEL NAVIGLIO PAVESE",
+                  "published_on": "2026-07-30",
+                  "documents": []
+                },
+                {
+                  "title": "APPROVAZIONE DOCUMENTO DI INDIRIZZO ALLA PROGETTAZIONE FINALIZZATO ALLA MANUTENZIONE STRAORDINARIA DELLE AREE ESTERNE AL CENTRO MULTIMEDIALE \u201CCASCINA GRANDE\u201D, CUP B22B2600037",
+                  "published_on": "2026-07-20",
+                  "documents": []
+                },
+                {
+                  "title": "APPROVAZIONE PROTOCOLLO D\u2019INTESA PER LA RIGENERAZIONE URBANA DI AMBITO EDILIZIO DISMESSO IN VIA MONVISO-ASPROMONTE-MONTEROSA ART. 40 BIS DELLA LEGGE REGIONALE N. 12/2005",
+                  "published_on": "2026-07-20",
+                  "documents": []
+                },
+                {
+                  "title": "APPROVAZIONE BANDO E DISCIPLINARE DI GARA PER LA PROCEDURA DI ALIENAZIONE DELL\u2019AMBITO DI TRASFORMAZIONE AT3 DI VIA SOLIDARIETA\u2019, VIA TOGLIATTI E VIA COOPERAZIONE, DESTINATO A RESIDENZA IN FORZA DI PIANO ATTUATIVO DI INIZIATIVA PUBBLICA",
+                  "published_on": "2026-06-25",
+                  "documents": []
+                },
+                {
+                  "title": "APPROVAZIONE PIANO ATTUATIVO RELATIVO ALL\u2019AMBITO DI TRASFORMAZIONE AT3 DI VIA TOGLIATTI, VIA DELLA COOPERAZIONE E VIA DELLA SOLIDARIET\u00C0, CONFORME AGLI ATTI DEL PGT VIGENTE.",
+                  "published_on": "2026-06-25",
+                  "documents": []
+                },
+                {
+                  "title": "APPROVAZIONE SCHEMA DI CONVENZIONE STIPULATA AI SENSI DELL\u2019ART. 25 COMMA 1QUATER DEL D. LGS. N. 285/1992 E S.M.I. (NUOVO CODICE DELLA STRADA) A REGOLAZIONE DEI RAPPORTI RELATIVI ALLA GESTIONE E ALLA MANUTENZIONE DEL MANUFATTO \u201CSOVRAPPASSO\u201D ESISTENTE A SCAVALCO DELLA VIABILITA\u2019 AUTOSTRADALE SITUATO ALLE PROGRESSIVA KM 21\u002B740 (CV. N\u00B0 14), ED INTERESSATI DA VIABILITA\u2019 SECONDARIA IN GESTIONE AL COMUNE DI ROZZANO.",
+                  "published_on": "2026-06-05",
+                  "documents": []
+                },
+                {
+                  "title": "APPROVAZIONE SCHEMA DI ATTO AGGIUNTIVO ALLA CONVENZIONE URBANISTICA PER L\u0027ATTUAZIONE DEL PROGRAMMA INTEGRATO DI INTERVENTO (P.I.I.) DENOMINATO \u201CPARCO DELLE ROGGE\u201D, AI SENSI DELLA L.R. N. 12/2005.",
+                  "published_on": "2026-06-05",
+                  "documents": []
+                },
+                {
+                  "title": "APPROVAZIONE DEFINITIVA SCHEMA DI CONVENZIONE PER LA REALIZZAZIONE DI INTERVENTO SOGGETTO A PERMESSO DI COSTRUIRE CONVENZIONATO PER L\u2019AREA DI PROPRIETA\u2019 DI PRIMITALIA REAL ESTATE SRL COMPRESA TRA VIA PO E VIA ADIGE, AI SENSI DELLA L.R. N. 12/2005 E S.M.I. E DELLE NORME DI ATTUAZIONE DEL PIANO DELLE REGOLE DEL PGT VIGENTE DEL COMUNE DI ROZZANO",
+                  "published_on": "2026-06-05",
+                  "documents": []
+                },
+                {
+                  "title": "PRESA D\u2019ATTO PFTE INERENTE \u201CINTERVENTO DI RIQUALIFICAZIONE DEL PARCO GIOCHI MARTIRI DI BESLAN, CUP J24J25000630006\u201D, COMPRESO NEL \u201CPIANO STRAORDINARIO DI INTERVENTI INFRASTRUTTURALI E DI PROGETTI DI RIQUALIFICAZIONE SOCIALE E AMBIENTALE FUNZIONALI AI COMUNI O ALLE AREE METROPOLITANE AD ALTA VULNERABILIT\u00C0 SOCIALE\u201D, PREDISPOSTO IN ATTUAZIONE DELL\u2019ART. 1 DEL DL N. 208/2024 CONVERTITO CON MODIFICAZIONI DALLA LEGGE N. 20/2025\u201D",
+                  "published_on": "2026-05-29",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO STRAORDINARIO DI INTERVENTI INFRASTRUTTURALI E DI PROGETTI DI RIQUALIFICAZIONE SOCIALE E AMBIENTALE FUNZIONALI AI COMUNI O ALLE AREE METROPOLITANE AD ALTA VULNERABILIT\u00C0 SOCIALE DI ROZZANO (MI)\u201D PREDISPOSTO IN ATTUAZIONE DELL\u2019ART. 1 DEL DL N. 208/2024 CONVERTITO CON MODIFICAZIONI DALLA LEGGE N. 201/2025 - PRESA D\u2019ATTO PFTE INERENTE IL PROGETTO \u201CRIGENERAZIONE VIA OLEANDRI CON PREVISIONE DI DEMOLIZIONE EDIFICIO COMMERCIALE IN DISUSO PER RISTRUTTURAZIONE EDILIZIA EDIFICI, CUP J28E25000080006\u0022",
+                  "published_on": "2026-05-21",
+                  "documents": []
+                },
+                {
+                  "title": "APPROVAZIONE PROGETTO DI FATTIBILITA\u2019 TECNICO ECONOMICA (PFTE) FINALIZZATO ALLA PROGETTAZIONE E REALIZZAZIONE DI OPERE DI URBANIZZAZIONE A SCOMPUTO DI ONERI RELATIVE AD INTERVENTI SOGGETTI A PERMESSO DI COSTRUIRE CONVENZIONATO (IN ATTUAZIONE DI CONVENZIONE SOTTOSCRITTA IL 5 MAGGIO 2025), PER AREA COMPRESA TRA VIA ALBERELLE, VIA STELVIO E VIA MONVISO",
+                  "published_on": "2026-05-14",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of 5 read (newest publications)"
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2166",
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2166"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2102\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2103",
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2102\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2103",
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2169\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2191",
+            "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=2169\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2191"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026/2028",
+                  "published_on": "2026-06-09",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10929349\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Piao 26 28",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026/2028",
+                  "published_on": "2026-05-07",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025",
+                  "published_on": "2025-02-18",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8696587\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "17 PIAO",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024-2026",
+                  "published_on": "2024-01-26",
+                  "documents": [
+                    {
+                      "url": "https://trasparenza.comune.rozzano.mi.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7113677\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "15 PIAO",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "first page of 2 read (newest publications)"
+        }
+      ]
+    },
+    {
       "istat_code": "015191",
       "name": "San Colombano al Lambro",
       "platform": "maggioli-jcitygov",
@@ -50524,10 +52028,10 @@
       "name": "San Zenone al Lambro",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://sanzenoneallambro.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T03:50:42+00:00",
+      "discovered_at": "2026-12-21T06:49:35+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -60964,10 +62468,10 @@
       "name": "Vizzolo Predabissi",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://vizzolopredabissi.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T03:50:43+00:00",
+      "discovered_at": "2026-12-21T06:49:36+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -61084,10 +62588,10 @@
       "name": "Baranzate",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://comune-baranzate.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T03:50:44+00:00",
+      "discovered_at": "2026-12-21T06:49:36+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T05:46:14+00:00",
+  "generated_at": "2026-12-21T06:51:44+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T05:46:23+00:00",
+  "links_checked_at": "2026-12-21T06:51:57+00:00",
   "municipalities": [
     {
       "istat_code": "012001",
@@ -1797,9 +1797,9 @@
       "unreadable": 12,
       "access": {
         "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T22:13:37+00:00"
+        "reason": "robots_txt",
+        "problem": "transparency page: robots.txt forbids automated access",
+        "surveyed_at": "2026-12-21T05:53:06+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -1823,7 +1823,7 @@
           "record_file": "territories/03-lombardia/012-varese/012004-arcisate/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -1845,7 +1845,7 @@
           "record_file": "territories/03-lombardia/012-varese/012004-arcisate/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -1867,7 +1867,7 @@
           "record_file": "territories/03-lombardia/012-varese/012004-arcisate/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -1889,7 +1889,7 @@
           "record_file": "territories/03-lombardia/012-varese/012004-arcisate/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -1911,7 +1911,7 @@
           "record_file": "territories/03-lombardia/012-varese/012004-arcisate/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -1933,7 +1933,7 @@
           "record_file": "territories/03-lombardia/012-varese/012004-arcisate/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -1955,7 +1955,7 @@
           "record_file": "territories/03-lombardia/012-varese/012004-arcisate/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -1977,7 +1977,7 @@
           "record_file": "territories/03-lombardia/012-varese/012004-arcisate/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -1999,7 +1999,7 @@
           "record_file": "territories/03-lombardia/012-varese/012004-arcisate/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -2019,7 +2019,7 @@
           "record_file": "territories/03-lombardia/012-varese/012004-arcisate/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -2039,7 +2039,7 @@
           "record_file": "territories/03-lombardia/012-varese/012004-arcisate/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -2061,7 +2061,7 @@
           "record_file": "territories/03-lombardia/012-varese/012004-arcisate/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -2409,7 +2409,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:13:38+00:00"
+        "surveyed_at": "2026-12-21T05:53:06+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -5762,11 +5762,11 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/012-varese/012011-besano",
-      "publication_index": 59,
-      "coverage_index": 91.7,
-      "census_progress": 40,
+      "publication_index": 63.7,
+      "coverage_index": 100,
+      "census_progress": 36.7,
       "categories": {
-        "A": 59,
+        "A": 63.7,
         "B": null,
         "C": null
       },
@@ -5774,14 +5774,8 @@
       "published": 11,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 1,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:14:08+00:00"
-      },
+      "to_verify": 19,
+      "unreadable": 0,
       "links_total": 61,
       "links_working": 61,
       "datasets": [
@@ -6265,17 +6259,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012011-besano/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -9210,9 +9201,9 @@
       "unreadable": 12,
       "access": {
         "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T22:14:13+00:00"
+        "reason": "robots_txt",
+        "problem": "transparency page: robots.txt forbids automated access",
+        "surveyed_at": "2026-12-21T05:53:09+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -9236,7 +9227,7 @@
           "record_file": "territories/03-lombardia/012-varese/012016-bodio-lomnago/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -9258,7 +9249,7 @@
           "record_file": "territories/03-lombardia/012-varese/012016-bodio-lomnago/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -9280,7 +9271,7 @@
           "record_file": "territories/03-lombardia/012-varese/012016-bodio-lomnago/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -9302,7 +9293,7 @@
           "record_file": "territories/03-lombardia/012-varese/012016-bodio-lomnago/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -9324,7 +9315,7 @@
           "record_file": "territories/03-lombardia/012-varese/012016-bodio-lomnago/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -9346,7 +9337,7 @@
           "record_file": "territories/03-lombardia/012-varese/012016-bodio-lomnago/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -9368,7 +9359,7 @@
           "record_file": "territories/03-lombardia/012-varese/012016-bodio-lomnago/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -9390,7 +9381,7 @@
           "record_file": "territories/03-lombardia/012-varese/012016-bodio-lomnago/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -9412,7 +9403,7 @@
           "record_file": "territories/03-lombardia/012-varese/012016-bodio-lomnago/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -9432,7 +9423,7 @@
           "record_file": "territories/03-lombardia/012-varese/012016-bodio-lomnago/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -9452,7 +9443,7 @@
           "record_file": "territories/03-lombardia/012-varese/012016-bodio-lomnago/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -9474,7 +9465,7 @@
           "record_file": "territories/03-lombardia/012-varese/012016-bodio-lomnago/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -10952,9 +10943,9 @@
       "unreadable": 12,
       "access": {
         "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T22:14:36+00:00"
+        "reason": "robots_txt",
+        "problem": "transparency page: robots.txt forbids automated access",
+        "surveyed_at": "2026-12-21T05:53:10+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -10978,7 +10969,7 @@
           "record_file": "territories/03-lombardia/012-varese/012020-brezzo-di-bedero/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -11000,7 +10991,7 @@
           "record_file": "territories/03-lombardia/012-varese/012020-brezzo-di-bedero/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -11022,7 +11013,7 @@
           "record_file": "territories/03-lombardia/012-varese/012020-brezzo-di-bedero/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -11044,7 +11035,7 @@
           "record_file": "territories/03-lombardia/012-varese/012020-brezzo-di-bedero/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -11066,7 +11057,7 @@
           "record_file": "territories/03-lombardia/012-varese/012020-brezzo-di-bedero/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -11088,7 +11079,7 @@
           "record_file": "territories/03-lombardia/012-varese/012020-brezzo-di-bedero/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -11110,7 +11101,7 @@
           "record_file": "territories/03-lombardia/012-varese/012020-brezzo-di-bedero/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -11132,7 +11123,7 @@
           "record_file": "territories/03-lombardia/012-varese/012020-brezzo-di-bedero/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -11154,7 +11145,7 @@
           "record_file": "territories/03-lombardia/012-varese/012020-brezzo-di-bedero/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -11174,7 +11165,7 @@
           "record_file": "territories/03-lombardia/012-varese/012020-brezzo-di-bedero/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -11194,7 +11185,7 @@
           "record_file": "territories/03-lombardia/012-varese/012020-brezzo-di-bedero/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -11216,7 +11207,7 @@
           "record_file": "territories/03-lombardia/012-varese/012020-brezzo-di-bedero/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -14714,12 +14705,6 @@
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:14:48+00:00"
-      },
       "links_total": 59,
       "links_working": 59,
       "datasets": [
@@ -16808,26 +16793,18 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/012-varese/012030-cantello",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
-        "B": 0,
+        "A": null,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
-      "access": {
-        "scope": "website",
-        "reason": "anti_bot",
-        "problem": "website: anti-bot challenge page instead of content (retry later)",
-        "surveyed_at": "2026-12-19T22:15:08+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -16839,9 +16816,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -16849,9 +16825,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -16861,9 +16835,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -16871,9 +16844,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -16883,9 +16854,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -16893,9 +16863,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -16905,9 +16873,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -16915,9 +16882,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -16927,9 +16892,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -16937,9 +16901,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -16949,9 +16911,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -16959,9 +16920,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -16971,9 +16930,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -16981,9 +16939,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -16993,9 +16949,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -17003,9 +16958,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -17015,9 +16968,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -17025,9 +16977,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -17037,17 +16987,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -17057,17 +17004,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -17077,9 +17021,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -17087,9 +17030,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -17099,17 +17040,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -17119,17 +17057,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -17139,9 +17074,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -17149,9 +17083,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -17161,17 +17093,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -17181,17 +17110,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -17201,17 +17127,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -17221,17 +17144,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -17241,17 +17161,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -17261,17 +17178,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012030-cantello/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -17445,11 +17359,9 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/012-varese/012031-caravate",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
+        "A": null,
         "B": null,
         "C": null
       },
@@ -17457,14 +17369,8 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:15:09+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -17476,9 +17382,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -17486,9 +17391,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012031-caravate/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -17498,9 +17401,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -17508,9 +17410,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012031-caravate/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -17520,9 +17420,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -17530,9 +17429,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012031-caravate/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -17542,9 +17439,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -17552,9 +17448,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012031-caravate/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -17564,9 +17458,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -17574,9 +17467,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012031-caravate/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -17586,9 +17477,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -17596,9 +17486,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012031-caravate/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -17608,9 +17496,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -17618,9 +17505,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012031-caravate/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -17630,9 +17515,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -17640,9 +17524,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012031-caravate/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -17652,9 +17534,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -17662,9 +17543,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012031-caravate/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -17674,17 +17553,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012031-caravate/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -17694,17 +17570,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012031-caravate/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -17714,9 +17587,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -17724,9 +17596,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012031-caravate/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -18073,7 +17943,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:15:10+00:00"
+        "surveyed_at": "2026-12-21T06:28:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -20417,12 +20287,6 @@
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:15:17+00:00"
-      },
       "links_total": 34,
       "links_working": 34,
       "datasets": [
@@ -23404,7 +23268,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:15:24+00:00"
+        "surveyed_at": "2026-12-21T05:53:15+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -25463,26 +25327,18 @@
       "region": "Lombardia",
       "size_class": "medium",
       "directory": "territories/03-lombardia/012-varese/012042-castellanza",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
-        "B": 0,
+        "A": null,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
-      "access": {
-        "scope": "website",
-        "reason": "unreachable",
-        "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T22:15:49+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -25494,9 +25350,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -25504,9 +25359,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -25516,9 +25369,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -25526,9 +25378,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -25538,9 +25388,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -25548,9 +25397,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -25560,9 +25407,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -25570,9 +25416,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -25582,9 +25426,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -25592,9 +25435,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -25604,9 +25445,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -25614,9 +25454,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -25626,9 +25464,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -25636,9 +25473,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -25648,9 +25483,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -25658,9 +25492,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -25670,9 +25502,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -25680,9 +25511,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -25692,17 +25521,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -25712,17 +25538,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -25732,9 +25555,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -25742,9 +25564,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -25754,17 +25574,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -25774,17 +25591,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -25794,9 +25608,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -25804,9 +25617,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -25816,17 +25627,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -25836,17 +25644,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -25856,17 +25661,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -25876,17 +25678,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -25896,17 +25695,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -25916,17 +25712,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012042-castellanza/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -32878,11 +32671,11 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/012-varese/012053-cocquio-trevisago",
-      "publication_index": 60.8,
-      "coverage_index": 91.7,
-      "census_progress": 40,
+      "publication_index": 68.4,
+      "coverage_index": 100,
+      "census_progress": 36.7,
       "categories": {
-        "A": 60.8,
+        "A": 68.4,
         "B": null,
         "C": null
       },
@@ -32890,14 +32683,8 @@
       "published": 11,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 1,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:16:06+00:00"
-      },
+      "to_verify": 19,
+      "unreadable": 0,
       "links_total": 57,
       "links_working": 57,
       "datasets": [
@@ -32957,9 +32744,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -32967,9 +32753,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012053-cocquio-trevisago/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -33773,9 +33557,9 @@
       "unreadable": 12,
       "access": {
         "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T22:16:08+00:00"
+        "reason": "robots_txt",
+        "problem": "transparency page: robots.txt forbids automated access",
+        "surveyed_at": "2026-12-21T05:53:22+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -33799,7 +33583,7 @@
           "record_file": "territories/03-lombardia/012-varese/012054-comabbio/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -33821,7 +33605,7 @@
           "record_file": "territories/03-lombardia/012-varese/012054-comabbio/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -33843,7 +33627,7 @@
           "record_file": "territories/03-lombardia/012-varese/012054-comabbio/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -33865,7 +33649,7 @@
           "record_file": "territories/03-lombardia/012-varese/012054-comabbio/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -33887,7 +33671,7 @@
           "record_file": "territories/03-lombardia/012-varese/012054-comabbio/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -33909,7 +33693,7 @@
           "record_file": "territories/03-lombardia/012-varese/012054-comabbio/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -33931,7 +33715,7 @@
           "record_file": "territories/03-lombardia/012-varese/012054-comabbio/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -33953,7 +33737,7 @@
           "record_file": "territories/03-lombardia/012-varese/012054-comabbio/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -33975,7 +33759,7 @@
           "record_file": "territories/03-lombardia/012-varese/012054-comabbio/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -33995,7 +33779,7 @@
           "record_file": "territories/03-lombardia/012-varese/012054-comabbio/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -34015,7 +33799,7 @@
           "record_file": "territories/03-lombardia/012-varese/012054-comabbio/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -34037,7 +33821,7 @@
           "record_file": "territories/03-lombardia/012-varese/012054-comabbio/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -34385,7 +34169,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-19T22:16:19+00:00"
+        "surveyed_at": "2026-12-21T05:53:25+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -41938,7 +41722,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:16:43+00:00"
+        "surveyed_at": "2026-12-21T06:28:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -42530,11 +42314,11 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/012-varese/012068-ferno",
-      "publication_index": 51.5,
-      "coverage_index": 75,
-      "census_progress": 40,
+      "publication_index": 57.9,
+      "coverage_index": 81.8,
+      "census_progress": 36.7,
       "categories": {
-        "A": 51.5,
+        "A": 57.9,
         "B": null,
         "C": null
       },
@@ -42542,14 +42326,8 @@
       "published": 9,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 1,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:16:45+00:00"
-      },
+      "to_verify": 19,
+      "unreadable": 0,
       "links_total": 24,
       "links_working": 24,
       "datasets": [
@@ -42608,9 +42386,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -42618,9 +42395,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012068-ferno/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -45715,12 +45490,6 @@
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:17:00+00:00"
-      },
       "links_total": 54,
       "links_working": 54,
       "datasets": [
@@ -47261,12 +47030,6 @@
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:17:01+00:00"
-      },
       "links_total": 46,
       "links_working": 46,
       "datasets": [
@@ -51607,11 +51370,11 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/012-varese/012081-grantola",
-      "publication_index": 54.7,
-      "coverage_index": 83.3,
-      "census_progress": 40,
+      "publication_index": 67.2,
+      "coverage_index": 100,
+      "census_progress": 33.3,
       "categories": {
-        "A": 54.7,
+        "A": 67.2,
         "B": null,
         "C": null
       },
@@ -51619,14 +51382,8 @@
       "published": 10,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 2,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:17:25+00:00"
-      },
+      "to_verify": 20,
+      "unreadable": 0,
       "links_total": 45,
       "links_working": 45,
       "datasets": [
@@ -51783,9 +51540,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -51793,9 +51549,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012081-grantola/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -51805,9 +51559,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -51815,9 +51568,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012081-grantola/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -53881,28 +53632,22 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/012-varese/012084-ispra",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 70,
+      "publication_index": 63.3,
+      "coverage_index": 100,
+      "census_progress": 36.7,
       "categories": {
-        "A": 0,
-        "B": 0,
+        "A": 63.3,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
+      "published": 11,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
-      "access": {
-        "scope": "website",
-        "reason": "unreachable",
-        "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T22:17:32+00:00"
-      },
-      "links_total": 0,
-      "links_working": 0,
+      "to_verify": 19,
+      "unreadable": 0,
+      "links_total": 53,
+      "links_working": 53,
       "datasets": [
         {
           "id": "A01",
@@ -53912,18 +53657,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -53934,18 +53705,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -53956,18 +53753,44 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -53978,18 +53801,44 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -54000,18 +53849,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 65,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -54022,18 +53897,44 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 63.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "BINARY",
+          "format_class": "none",
+          "links_total": 7,
+          "links_working": 7,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -54044,18 +53945,44 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -54066,18 +53993,45 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 43.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
+          "latest_available_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV or GEOJSON).",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -54088,18 +54042,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 32,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
+          "latest_available_period": "2023",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "BINARY",
+          "format_class": "none",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -54110,16 +54091,34 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 61.5,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (SHP or GEOJSON).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -54130,17 +54129,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -54150,18 +54146,43 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 63.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "BINARY",
+          "format_class": "none",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -54172,17 +54193,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -54192,17 +54210,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -54212,9 +54227,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -54222,9 +54236,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -54234,17 +54246,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -54254,17 +54263,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -54274,17 +54280,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -54294,17 +54297,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -54314,17 +54314,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -54334,17 +54331,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012084-ispra/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -55974,12 +55968,6 @@
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:17:38+00:00"
-      },
       "links_total": 48,
       "links_working": 48,
       "datasets": [
@@ -62426,11 +62414,9 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/012-varese/012098-marnate",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
+        "A": null,
         "B": null,
         "C": null
       },
@@ -62438,14 +62424,8 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:18:03+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -62457,9 +62437,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -62467,9 +62446,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012098-marnate/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -62479,9 +62456,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -62489,9 +62465,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012098-marnate/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -62501,9 +62475,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -62511,9 +62484,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012098-marnate/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -62523,9 +62494,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -62533,9 +62503,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012098-marnate/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -62545,9 +62513,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -62555,9 +62522,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012098-marnate/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -62567,9 +62532,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -62577,9 +62541,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012098-marnate/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -62589,9 +62551,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -62599,9 +62560,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012098-marnate/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -62611,9 +62570,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -62621,9 +62579,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012098-marnate/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -62633,9 +62589,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -62643,9 +62598,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012098-marnate/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -62655,17 +62608,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012098-marnate/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -62675,17 +62625,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012098-marnate/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -62695,9 +62642,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -62705,9 +62651,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012098-marnate/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -63054,7 +62998,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-19T22:18:04+00:00"
+        "surveyed_at": "2026-12-21T05:53:37+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -67026,11 +66970,9 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/012-varese/012105-morazzone",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
+        "A": null,
         "B": null,
         "C": null
       },
@@ -67038,14 +66980,8 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:18:10+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -67057,9 +66993,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -67067,9 +67002,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012105-morazzone/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -67079,9 +67012,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -67089,9 +67021,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012105-morazzone/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -67101,9 +67031,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -67111,9 +67040,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012105-morazzone/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -67123,9 +67050,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -67133,9 +67059,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012105-morazzone/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -67145,9 +67069,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -67155,9 +67078,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012105-morazzone/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -67167,9 +67088,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -67177,9 +67097,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012105-morazzone/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -67189,9 +67107,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -67199,9 +67116,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012105-morazzone/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -67211,9 +67126,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -67221,9 +67135,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012105-morazzone/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -67233,9 +67145,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -67243,9 +67154,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012105-morazzone/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -67255,17 +67164,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012105-morazzone/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -67275,17 +67181,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012105-morazzone/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -67295,9 +67198,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -67305,9 +67207,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012105-morazzone/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -73669,7 +73569,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:18:34+00:00"
+        "surveyed_at": "2026-12-21T06:28:33+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -74279,7 +74179,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:18:35+00:00"
+        "surveyed_at": "2026-12-21T06:28:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -76480,11 +76380,11 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/012-varese/012122-solbiate-olona",
-      "publication_index": 57.4,
-      "coverage_index": 83.3,
-      "census_progress": 40,
+      "publication_index": 62,
+      "coverage_index": 90.9,
+      "census_progress": 36.7,
       "categories": {
-        "A": 57.4,
+        "A": 62,
         "B": null,
         "C": null
       },
@@ -76492,14 +76392,8 @@
       "published": 10,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 1,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:18:40+00:00"
-      },
+      "to_verify": 19,
+      "unreadable": 0,
       "links_total": 42,
       "links_working": 42,
       "datasets": [
@@ -76823,9 +76717,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -76833,9 +76726,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012122-solbiate-olona/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -78539,11 +78430,11 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/012-varese/012125-taino",
-      "publication_index": 57.3,
-      "coverage_index": 91.7,
-      "census_progress": 40,
+      "publication_index": 64.5,
+      "coverage_index": 100,
+      "census_progress": 36.7,
       "categories": {
-        "A": 57.3,
+        "A": 64.5,
         "B": null,
         "C": null
       },
@@ -78551,14 +78442,8 @@
       "published": 11,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 1,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:18:42+00:00"
-      },
+      "to_verify": 19,
+      "unreadable": 0,
       "links_total": 49,
       "links_working": 49,
       "datasets": [
@@ -78955,9 +78840,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -78965,9 +78849,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012125-taino/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -81910,12 +81792,6 @@
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:18:45+00:00"
-      },
       "links_total": 38,
       "links_working": 38,
       "datasets": [
@@ -83677,11 +83553,11 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/012-varese/012132-varano-borghi",
-      "publication_index": 55.4,
-      "coverage_index": 83.3,
-      "census_progress": 40,
+      "publication_index": 62.3,
+      "coverage_index": 100,
+      "census_progress": 33.3,
       "categories": {
-        "A": 55.4,
+        "A": 62.3,
         "B": null,
         "C": null
       },
@@ -83689,14 +83565,8 @@
       "published": 10,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 2,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:19:11+00:00"
-      },
+      "to_verify": 20,
+      "unreadable": 0,
       "links_total": 36,
       "links_working": 36,
       "datasets": [
@@ -83997,9 +83867,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -84007,9 +83876,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012132-varano-borghi/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -84019,9 +83886,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -84029,9 +83895,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012132-varano-borghi/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -86501,11 +86365,11 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/012-varese/012137-venegono-superiore",
-      "publication_index": 42.2,
-      "coverage_index": 75,
-      "census_progress": 40,
+      "publication_index": 45.6,
+      "coverage_index": 81.8,
+      "census_progress": 36.7,
       "categories": {
-        "A": 42.2,
+        "A": 45.6,
         "B": null,
         "C": null
       },
@@ -86513,14 +86377,8 @@
       "published": 9,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 1,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:19:16+00:00"
-      },
+      "to_verify": 19,
+      "unreadable": 0,
       "links_total": 46,
       "links_working": 46,
       "datasets": [
@@ -86953,17 +86811,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012137-venegono-superiore/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -89745,11 +89600,11 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/012-varese/012142-maccagno-con-pino-e-veddasca",
-      "publication_index": 65.7,
-      "coverage_index": 91.7,
-      "census_progress": 40,
+      "publication_index": 70.9,
+      "coverage_index": 100,
+      "census_progress": 36.7,
       "categories": {
-        "A": 65.7,
+        "A": 70.9,
         "B": null,
         "C": null
       },
@@ -89757,14 +89612,8 @@
       "published": 11,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 1,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:19:22+00:00"
-      },
+      "to_verify": 19,
+      "unreadable": 0,
       "links_total": 55,
       "links_working": 55,
       "datasets": [
@@ -89921,9 +89770,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -89931,9 +89779,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/012-varese/012142-maccagno-con-pino-e-veddasca/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -90644,7 +90490,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "no usable website address in IndicePA",
-        "surveyed_at": "2026-12-19T22:19:23+00:00"
+        "surveyed_at": "2026-12-21T05:53:46+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -91281,7 +91127,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "no usable website address in IndicePA",
-        "surveyed_at": "2026-12-19T22:19:23+00:00"
+        "surveyed_at": "2026-12-21T05:53:46+00:00"
       },
       "links_total": 0,
       "links_working": 0,

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T05:46:14+00:00",
+  "generated_at": "2026-12-21T06:51:44+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T05:46:23+00:00",
+  "links_checked_at": "2026-12-21T06:51:57+00:00",
   "municipalities": [
     {
       "istat_code": "066001",
@@ -9970,7 +9970,7 @@
         "scope": "transparency",
         "reason": "not_found",
         "problem": "transparency page: HTTP 404 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T19:07:55+00:00"
+        "surveyed_at": "2026-12-21T05:52:56+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -21316,7 +21316,7 @@
         "scope": "transparency",
         "reason": "not_found",
         "problem": "transparency page: HTTP 404 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T19:08:45+00:00"
+        "surveyed_at": "2026-12-21T05:52:56+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -27135,7 +27135,7 @@
         "scope": "transparency",
         "reason": "not_found",
         "problem": "transparency page: HTTP 404 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T19:10:04+00:00"
+        "surveyed_at": "2026-12-21T05:52:56+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -27729,23 +27729,23 @@
       "directory": "territories/13-abruzzo/066-l-aquila/066048-introdacqua",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 70,
       "categories": {
         "A": 0,
-        "B": null,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
+      "to_verify": 9,
+      "unreadable": 21,
       "access": {
-        "scope": "transparency",
-        "reason": "not_found",
-        "problem": "transparency page: HTTP 404 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T19:10:16+00:00"
+        "scope": "website",
+        "reason": "unreachable",
+        "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
+        "surveyed_at": "2026-12-21T05:53:00+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -27769,7 +27769,7 @@
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Fix the address of the site or of its transparency section: it leads nowhere."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -27791,7 +27791,7 @@
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Fix the address of the site or of its transparency section: it leads nowhere."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -27813,7 +27813,7 @@
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Fix the address of the site or of its transparency section: it leads nowhere."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -27835,7 +27835,7 @@
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Fix the address of the site or of its transparency section: it leads nowhere."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -27857,7 +27857,7 @@
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Fix the address of the site or of its transparency section: it leads nowhere."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -27879,7 +27879,7 @@
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Fix the address of the site or of its transparency section: it leads nowhere."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -27901,7 +27901,7 @@
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Fix the address of the site or of its transparency section: it leads nowhere."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -27923,7 +27923,7 @@
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Fix the address of the site or of its transparency section: it leads nowhere."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -27945,7 +27945,7 @@
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Fix the address of the site or of its transparency section: it leads nowhere."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -27965,7 +27965,7 @@
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Fix the address of the site or of its transparency section: it leads nowhere."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -27985,7 +27985,7 @@
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Fix the address of the site or of its transparency section: it leads nowhere."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -28007,7 +28007,7 @@
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Fix the address of the site or of its transparency section: it leads nowhere."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -28018,14 +28018,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B02",
@@ -28035,14 +28038,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B03",
@@ -28052,8 +28058,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -28061,7 +28068,9 @@
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B04",
@@ -28071,14 +28080,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B05",
@@ -28088,14 +28100,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B06",
@@ -28105,14 +28120,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B07",
@@ -28122,14 +28140,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B08",
@@ -28139,14 +28160,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B09",
@@ -28156,14 +28180,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066048-introdacqua/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "C01",
@@ -52145,7 +52172,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:34:34+00:00"
+        "surveyed_at": "2026-12-21T05:52:05+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -55815,7 +55842,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:34:37+00:00"
+        "surveyed_at": "2026-12-21T05:52:08+00:00"
       },
       "links_total": 0,
       "links_working": 0,

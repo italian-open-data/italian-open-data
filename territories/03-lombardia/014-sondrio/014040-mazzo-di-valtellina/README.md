@@ -8,7 +8,7 @@ ISTAT 014040 · Province of Sondrio · Lombardia · small municipality
 |---|---|---|---|
 | 0 | 0 % | 40 % | 0 / 0 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 05:46 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -17,40 +17,40 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 05:46 UTC �
 ## What is missing and how to fix it
 
 **A01 · Budget forecast** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt: data that a program cannot read cannot be reused.
 
 **A02 · Annual financial statement** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt: data that a program cannot read cannot be reused.
 
 **A03 · Payments data** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt: data that a program cannot read cannot be reused.
 
 **A05 · Grants, subsidies and economic benefits** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt: data that a program cannot read cannot be reused.
 
 **A09 · Public works programme** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt: data that a program cannot read cannot be reused.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt: data that a program cannot read cannot be reused.
 
 **A06 · Staff headcount and cost** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt: data that a program cannot read cannot be reused.
 
 **A08 · Real estate and asset management** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt: data that a program cannot read cannot be reused.
 
 **A10 · Town planning** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt: data that a program cannot read cannot be reused.
 
 **A11 · Environmental information** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt: data that a program cannot read cannot be reused.
 
 **A07 · Staff absence rates** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt: data that a program cannot read cannot be reused.
 
 **A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Allow automated clients in robots.txt: data that a program cannot read cannot be reused.
 
 
 ## All datasets

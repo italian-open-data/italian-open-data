@@ -6,24 +6,15 @@ ISTAT 016024 · Province of Bergamo · Lombardia · large municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 33.5 | 50 % | 40 % | 22 / 22 |
+| 64.6 | 100 % | 20 % | 22 / 22 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 05:46 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
 - **Census progress**: share of the catalog that has been researched so far.
 
 ## What is missing and how to fix it
-
-**A01 · Budget forecast** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**A02 · Annual financial statement** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**A03 · Payments data** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
 
 **A05 · Grants, subsidies and economic benefits** — score 65, high priority
 - Also publish it in a machine-readable format (CSV).
@@ -34,9 +25,6 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 05:46 UTC �
 - Also publish it in a machine-readable format (CSV).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
-
-**A10 · Town planning** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
 
 **A08 · Real estate and asset management** — score 55.3, medium priority
 - Also publish it in a machine-readable format (CSV or GEOJSON).
@@ -59,29 +47,23 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 05:46 UTC �
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A07 · Staff absence rates** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | unreadable | – | 2026 | – | – | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | unreadable | – | 2026-Q3 | – | – | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2026-Q3 | 2026-Q3 | PDF-TEXT | 3 / 3 | 75 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 65 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2026 | 2025 | BINARY | 6 / 6 | 60.3 |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | unreadable | – | 2026-Q3 | – | – | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2024 | 2025 | PDF-TEXT | 5 / 5 | 55.3 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2027 | 2026 | PDF-TEXT | 6 / 6 | 68.3 |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | unreadable | – | – | – | – | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | current | – | PDF-TEXT | 1 / 1 | 61.5 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | unreadable | – | 2026 | – | – | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -103,5 +85,5 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 05:46 UTC �
 
 ## Not researched yet
 
-18 datasets still have to be researched: B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+24 datasets still have to be researched: A01, A02, A03, A07, A10, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

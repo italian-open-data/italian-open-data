@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T05:46:14+00:00",
+  "generated_at": "2026-12-21T06:51:44+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T05:46:23+00:00",
+  "links_checked_at": "2026-12-21T06:51:57+00:00",
   "municipalities": [
     {
       "istat_code": "014001",
@@ -1868,9 +1868,9 @@
       "unreadable": 12,
       "access": {
         "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T22:25:11+00:00"
+        "reason": "robots_txt",
+        "problem": "transparency page: robots.txt forbids automated access",
+        "surveyed_at": "2026-12-21T05:54:11+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -1894,7 +1894,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014004-aprica/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -1916,7 +1916,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014004-aprica/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -1938,7 +1938,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014004-aprica/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -1960,7 +1960,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014004-aprica/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -1982,7 +1982,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014004-aprica/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -2004,7 +2004,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014004-aprica/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -2026,7 +2026,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014004-aprica/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -2048,7 +2048,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014004-aprica/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -2070,7 +2070,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014004-aprica/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -2090,7 +2090,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014004-aprica/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -2110,7 +2110,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014004-aprica/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -2132,7 +2132,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014004-aprica/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -4389,9 +4389,9 @@
       "unreadable": 12,
       "access": {
         "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T22:25:13+00:00"
+        "reason": "robots_txt",
+        "problem": "transparency page: robots.txt forbids automated access",
+        "surveyed_at": "2026-12-21T05:54:11+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -4415,7 +4415,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014008-bianzone/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -4437,7 +4437,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014008-bianzone/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -4459,7 +4459,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014008-bianzone/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -4481,7 +4481,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014008-bianzone/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -4503,7 +4503,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014008-bianzone/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -4525,7 +4525,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014008-bianzone/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -4547,7 +4547,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014008-bianzone/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -4569,7 +4569,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014008-bianzone/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -4591,7 +4591,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014008-bianzone/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -4611,7 +4611,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014008-bianzone/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -4631,7 +4631,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014008-bianzone/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -4653,7 +4653,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014008-bianzone/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -4983,11 +4983,9 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/014-sondrio/014009-bormio",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
+        "A": null,
         "B": null,
         "C": null
       },
@@ -4995,14 +4993,8 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:25:14+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -5014,9 +5006,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -5024,9 +5015,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014009-bormio/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -5036,9 +5025,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -5046,9 +5034,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014009-bormio/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -5058,9 +5044,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -5068,9 +5053,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014009-bormio/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -5080,9 +5063,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -5090,9 +5072,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014009-bormio/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -5102,9 +5082,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -5112,9 +5091,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014009-bormio/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -5124,9 +5101,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -5134,9 +5110,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014009-bormio/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -5146,9 +5120,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -5156,9 +5129,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014009-bormio/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -5168,9 +5139,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -5178,9 +5148,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014009-bormio/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -5190,9 +5158,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -5200,9 +5167,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014009-bormio/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -5212,17 +5177,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014009-bormio/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -5232,17 +5194,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014009-bormio/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -5252,9 +5211,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -5262,9 +5220,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014009-bormio/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -20189,9 +20145,9 @@
       "unreadable": 12,
       "access": {
         "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T22:25:49+00:00"
+        "reason": "robots_txt",
+        "problem": "transparency page: robots.txt forbids automated access",
+        "surveyed_at": "2026-12-21T05:54:14+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -20215,7 +20171,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014033-grosio/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20237,7 +20193,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014033-grosio/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20259,7 +20215,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014033-grosio/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20281,7 +20237,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014033-grosio/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20303,7 +20259,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014033-grosio/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20325,7 +20281,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014033-grosio/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20347,7 +20303,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014033-grosio/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20369,7 +20325,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014033-grosio/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20391,7 +20347,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014033-grosio/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20411,7 +20367,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014033-grosio/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20431,7 +20387,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014033-grosio/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20453,7 +20409,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014033-grosio/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20799,9 +20755,9 @@
       "unreadable": 12,
       "access": {
         "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T22:25:50+00:00"
+        "reason": "robots_txt",
+        "problem": "transparency page: robots.txt forbids automated access",
+        "surveyed_at": "2026-12-21T05:54:15+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -20825,7 +20781,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014034-grosotto/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20847,7 +20803,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014034-grosotto/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20869,7 +20825,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014034-grosotto/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20891,7 +20847,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014034-grosotto/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20913,7 +20869,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014034-grosotto/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20935,7 +20891,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014034-grosotto/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20957,7 +20913,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014034-grosotto/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -20979,7 +20935,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014034-grosotto/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -21001,7 +20957,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014034-grosotto/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -21021,7 +20977,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014034-grosotto/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -21041,7 +20997,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014034-grosotto/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -21063,7 +21019,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014034-grosotto/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -22667,11 +22623,9 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/014-sondrio/014037-livigno",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
+        "A": null,
         "B": null,
         "C": null
       },
@@ -22679,14 +22633,8 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:25:51+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -22698,9 +22646,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -22708,9 +22655,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014037-livigno/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -22720,9 +22665,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -22730,9 +22674,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014037-livigno/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -22742,9 +22684,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -22752,9 +22693,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014037-livigno/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -22764,9 +22703,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -22774,9 +22712,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014037-livigno/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -22786,9 +22722,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -22796,9 +22731,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014037-livigno/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -22808,9 +22741,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -22818,9 +22750,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014037-livigno/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -22830,9 +22760,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -22840,9 +22769,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014037-livigno/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -22852,9 +22779,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -22862,9 +22788,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014037-livigno/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -22874,9 +22798,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -22884,9 +22807,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014037-livigno/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -22896,17 +22817,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014037-livigno/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -22916,17 +22834,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014037-livigno/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -22936,9 +22851,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -22946,9 +22860,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014037-livigno/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -23295,7 +23207,7 @@
         "scope": "website",
         "reason": "server_error",
         "problem": "website: HTTP 503",
-        "surveyed_at": "2026-12-19T22:26:03+00:00"
+        "surveyed_at": "2026-12-21T05:54:20+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -24567,9 +24479,9 @@
       "unreadable": 12,
       "access": {
         "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T22:26:07+00:00"
+        "reason": "robots_txt",
+        "problem": "transparency page: robots.txt forbids automated access",
+        "surveyed_at": "2026-12-21T05:54:22+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -24593,7 +24505,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014040-mazzo-di-valtellina/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24615,7 +24527,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014040-mazzo-di-valtellina/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24637,7 +24549,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014040-mazzo-di-valtellina/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24659,7 +24571,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014040-mazzo-di-valtellina/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24681,7 +24593,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014040-mazzo-di-valtellina/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24703,7 +24615,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014040-mazzo-di-valtellina/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24725,7 +24637,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014040-mazzo-di-valtellina/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24747,7 +24659,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014040-mazzo-di-valtellina/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24769,7 +24681,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014040-mazzo-di-valtellina/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24789,7 +24701,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014040-mazzo-di-valtellina/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24809,7 +24721,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014040-mazzo-di-valtellina/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24831,7 +24743,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014040-mazzo-di-valtellina/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -35914,9 +35826,9 @@
       "unreadable": 12,
       "access": {
         "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T22:26:50+00:00"
+        "reason": "robots_txt",
+        "problem": "transparency page: robots.txt forbids automated access",
+        "surveyed_at": "2026-12-21T05:54:22+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -35940,7 +35852,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014059-sernio/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -35962,7 +35874,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014059-sernio/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -35984,7 +35896,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014059-sernio/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -36006,7 +35918,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014059-sernio/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -36028,7 +35940,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014059-sernio/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -36050,7 +35962,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014059-sernio/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -36072,7 +35984,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014059-sernio/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -36094,7 +36006,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014059-sernio/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -36116,7 +36028,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014059-sernio/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -36136,7 +36048,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014059-sernio/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -36156,7 +36068,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014059-sernio/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -36178,7 +36090,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014059-sernio/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -36508,11 +36420,9 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/014-sondrio/014060-sondalo",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
+        "A": null,
         "B": null,
         "C": null
       },
@@ -36520,14 +36430,8 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:26:51+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -36539,9 +36443,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -36549,9 +36452,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014060-sondalo/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -36561,9 +36462,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -36571,9 +36471,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014060-sondalo/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -36583,9 +36481,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -36593,9 +36490,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014060-sondalo/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -36605,9 +36500,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -36615,9 +36509,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014060-sondalo/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -36627,9 +36519,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -36637,9 +36528,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014060-sondalo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -36649,9 +36538,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -36659,9 +36547,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014060-sondalo/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -36671,9 +36557,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -36681,9 +36566,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014060-sondalo/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -36693,9 +36576,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -36703,9 +36585,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014060-sondalo/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -36715,9 +36595,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -36725,9 +36604,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014060-sondalo/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -36737,17 +36614,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014060-sondalo/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -36757,17 +36631,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014060-sondalo/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -36777,9 +36648,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -36787,9 +36657,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014060-sondalo/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -39526,23 +39394,23 @@
       "directory": "territories/03-lombardia/014-sondrio/014065-teglio",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 40,
       "categories": {
         "A": 0,
-        "B": 0,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
+      "to_verify": 18,
+      "unreadable": 12,
       "access": {
-        "scope": "website",
-        "reason": "anti_bot",
-        "problem": "website: anti-bot challenge page instead of content (retry later)",
-        "surveyed_at": "2026-12-19T22:27:05+00:00"
+        "scope": "transparency",
+        "reason": "unreachable",
+        "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+        "surveyed_at": "2026-12-21T06:28:36+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -39566,7 +39434,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -39588,7 +39456,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -39610,7 +39478,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -39632,7 +39500,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -39654,7 +39522,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -39676,7 +39544,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -39698,7 +39566,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -39720,7 +39588,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -39742,7 +39610,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -39762,7 +39630,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -39782,7 +39650,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -39804,7 +39672,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -39815,17 +39683,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -39835,17 +39700,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -39855,9 +39717,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -39865,9 +39726,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -39877,17 +39736,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -39897,17 +39753,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -39917,17 +39770,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -39937,17 +39787,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -39957,17 +39804,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -39977,17 +39821,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014065-teglio/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -41380,9 +41221,9 @@
       "unreadable": 12,
       "access": {
         "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T22:27:11+00:00"
+        "reason": "robots_txt",
+        "problem": "transparency page: robots.txt forbids automated access",
+        "surveyed_at": "2026-12-21T05:54:25+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -41406,7 +41247,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014068-tovo-di-sant-agata/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -41428,7 +41269,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014068-tovo-di-sant-agata/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -41450,7 +41291,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014068-tovo-di-sant-agata/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -41472,7 +41313,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014068-tovo-di-sant-agata/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -41494,7 +41335,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014068-tovo-di-sant-agata/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -41516,7 +41357,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014068-tovo-di-sant-agata/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -41538,7 +41379,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014068-tovo-di-sant-agata/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -41560,7 +41401,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014068-tovo-di-sant-agata/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -41582,7 +41423,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014068-tovo-di-sant-agata/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -41602,7 +41443,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014068-tovo-di-sant-agata/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -41622,7 +41463,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014068-tovo-di-sant-agata/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -41644,7 +41485,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014068-tovo-di-sant-agata/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -43248,11 +43089,9 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/014-sondrio/014071-valdidentro",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
+        "A": null,
         "B": null,
         "C": null
       },
@@ -43260,14 +43099,8 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:27:13+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -43279,9 +43112,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -43289,9 +43121,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014071-valdidentro/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -43301,9 +43131,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -43311,9 +43140,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014071-valdidentro/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -43323,9 +43150,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -43333,9 +43159,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014071-valdidentro/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -43345,9 +43169,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -43355,9 +43178,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014071-valdidentro/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -43367,9 +43188,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -43377,9 +43197,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014071-valdidentro/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -43389,9 +43207,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -43399,9 +43216,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014071-valdidentro/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -43411,9 +43226,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -43421,9 +43235,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014071-valdidentro/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -43433,9 +43245,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -43443,9 +43254,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014071-valdidentro/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -43455,9 +43264,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -43465,9 +43273,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014071-valdidentro/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -43477,17 +43283,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014071-valdidentro/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -43497,17 +43300,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014071-valdidentro/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -43517,9 +43317,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -43527,9 +43326,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014071-valdidentro/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -43858,11 +43655,9 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/014-sondrio/014072-valdisotto",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
+        "A": null,
         "B": null,
         "C": null
       },
@@ -43870,14 +43665,8 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:27:23+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -43889,9 +43678,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -43899,9 +43687,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014072-valdisotto/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -43911,9 +43697,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -43921,9 +43706,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014072-valdisotto/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -43933,9 +43716,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -43943,9 +43725,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014072-valdisotto/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -43955,9 +43735,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -43965,9 +43744,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014072-valdisotto/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -43977,9 +43754,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -43987,9 +43763,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014072-valdisotto/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -43999,9 +43773,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -44009,9 +43782,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014072-valdisotto/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -44021,9 +43792,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -44031,9 +43801,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014072-valdisotto/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -44043,9 +43811,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -44053,9 +43820,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014072-valdisotto/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -44065,9 +43830,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -44075,9 +43839,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014072-valdisotto/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -44087,17 +43849,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014072-valdisotto/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -44107,17 +43866,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014072-valdisotto/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -44127,9 +43883,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -44137,9 +43892,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014072-valdisotto/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -44468,11 +44221,9 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/014-sondrio/014073-valfurva",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
+        "A": null,
         "B": null,
         "C": null
       },
@@ -44480,14 +44231,8 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T22:27:26+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -44499,9 +44244,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -44509,9 +44253,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014073-valfurva/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -44521,9 +44263,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -44531,9 +44272,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014073-valfurva/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -44543,9 +44282,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -44553,9 +44291,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014073-valfurva/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -44565,9 +44301,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -44575,9 +44310,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014073-valfurva/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -44587,9 +44320,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -44597,9 +44329,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014073-valfurva/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -44609,9 +44339,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -44619,9 +44348,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014073-valfurva/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -44631,9 +44358,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -44641,9 +44367,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014073-valfurva/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -44653,9 +44377,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -44663,9 +44386,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014073-valfurva/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -44675,9 +44396,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -44685,9 +44405,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014073-valfurva/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -44697,17 +44415,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014073-valfurva/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -44717,17 +44432,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014073-valfurva/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -44737,9 +44449,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -44747,9 +44458,7 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/014-sondrio/014073-valfurva/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -46297,9 +46006,9 @@
       "unreadable": 12,
       "access": {
         "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T22:27:45+00:00"
+        "reason": "robots_txt",
+        "problem": "transparency page: robots.txt forbids automated access",
+        "surveyed_at": "2026-12-21T05:54:28+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -46323,7 +46032,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014076-vervio/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -46345,7 +46054,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014076-vervio/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -46367,7 +46076,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014076-vervio/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -46389,7 +46098,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014076-vervio/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -46411,7 +46120,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014076-vervio/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -46433,7 +46142,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014076-vervio/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -46455,7 +46164,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014076-vervio/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -46477,7 +46186,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014076-vervio/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -46499,7 +46208,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014076-vervio/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -46519,7 +46228,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014076-vervio/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -46539,7 +46248,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014076-vervio/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -46561,7 +46270,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014076-vervio/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -47544,9 +47253,9 @@
       "unreadable": 12,
       "access": {
         "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T22:27:52+00:00"
+        "reason": "robots_txt",
+        "problem": "transparency page: robots.txt forbids automated access",
+        "surveyed_at": "2026-12-21T05:54:29+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -47570,7 +47279,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014078-villa-di-tirano/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -47592,7 +47301,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014078-villa-di-tirano/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -47614,7 +47323,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014078-villa-di-tirano/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -47636,7 +47345,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014078-villa-di-tirano/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -47658,7 +47367,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014078-villa-di-tirano/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -47680,7 +47389,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014078-villa-di-tirano/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -47702,7 +47411,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014078-villa-di-tirano/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -47724,7 +47433,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014078-villa-di-tirano/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -47746,7 +47455,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014078-villa-di-tirano/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -47766,7 +47475,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014078-villa-di-tirano/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -47786,7 +47495,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014078-villa-di-tirano/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -47808,7 +47517,7 @@
           "record_file": "territories/03-lombardia/014-sondrio/014078-villa-di-tirano/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {

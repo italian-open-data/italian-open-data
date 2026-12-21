@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T05:46:14+00:00",
+  "generated_at": "2026-12-21T06:51:44+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T05:46:23+00:00",
+  "links_checked_at": "2026-12-21T06:51:57+00:00",
   "municipalities": [
     {
       "istat_code": "078001",
@@ -1501,7 +1501,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T15:45:47+00:00"
+        "surveyed_at": "2026-12-21T05:52:25+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -2721,7 +2721,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T15:45:47+00:00"
+        "surveyed_at": "2026-12-21T05:52:27+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -30196,7 +30196,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T15:45:49+00:00"
+        "surveyed_at": "2026-12-21T05:52:28+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -68538,7 +68538,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T15:45:49+00:00"
+        "surveyed_at": "2026-12-21T05:52:30+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -82869,7 +82869,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T15:45:50+00:00"
+        "surveyed_at": "2026-12-21T05:52:30+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -99773,7 +99773,7 @@
         "scope": "website",
         "reason": "refused",
         "problem": "website: HTTP 403",
-        "surveyed_at": "2026-12-18T15:45:51+00:00"
+        "surveyed_at": "2026-12-21T05:52:33+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -103831,7 +103831,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T15:35:12+00:00"
+        "surveyed_at": "2026-12-21T05:52:22+00:00"
       },
       "links_total": 0,
       "links_working": 0,

@@ -6,18 +6,15 @@ ISTAT 016157 · Province of Bergamo · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 51.9 | 66.7 % | 40 % | 38 / 38 |
+| 63.7 | 80 % | 33.3 % | 38 / 38 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 05:46 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
 - **Census progress**: share of the catalog that has been researched so far.
 
 ## What is missing and how to fix it
-
-**A03 · Payments data** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
 
 **A09 · Public works programme** — score 58.7, high priority
 - Also publish it in a machine-readable format (CSV).
@@ -42,9 +39,6 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 05:46 UTC �
 
 **A08 · Real estate and asset management** — score 0, medium priority
 - Publish "Real estate and asset management" as CSV or GEOJSON.
-
-**A11 · Environmental information** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
 
 **A10 · Town planning** — score 61.5, medium priority
 - Also publish it in a machine-readable format (SHP or GEOJSON).
@@ -75,7 +69,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 05:46 UTC �
 |---|---|---|---|---|---|---|---|
 | A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2026 | 2026 | XLS | 9 / 9 | 85 |
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | XLS | 9 / 9 | 85 |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | unreadable | – | 2026-Q3 | – | – | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2026-Q3 | 2026-Q3 | XLS | 3 / 3 | 81.7 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2027 | 2025 | HTML | 1 / 1 | 68.3 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2025 | 2025 | PDF-TEXT | 3 / 3 | 75 |
@@ -83,7 +77,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 05:46 UTC �
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | missing | – | 2025 | – | – | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2025 | 2026 | PDF-TEXT | 5 / 5 | 58.7 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | unreadable | – | – | – | – | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2026 | 2026 | PDF-TEXT | 5 / 5 | 75 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
@@ -106,5 +100,5 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 05:46 UTC �
 
 ## Not researched yet
 
-18 datasets still have to be researched: B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A03, A11, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

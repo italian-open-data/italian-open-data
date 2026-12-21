@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T05:46:14+00:00",
+  "generated_at": "2026-12-21T06:51:44+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T05:46:23+00:00",
+  "links_checked_at": "2026-12-21T06:51:57+00:00",
   "municipalities": [
     {
       "istat_code": "019001",
@@ -7395,7 +7395,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T01:56:15+00:00"
+        "surveyed_at": "2026-12-21T05:59:09+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -25304,7 +25304,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-20T01:56:47+00:00"
+        "surveyed_at": "2026-12-21T05:59:12+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -53872,7 +53872,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-20T01:57:49+00:00"
+        "surveyed_at": "2026-12-21T05:59:14+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -69796,7 +69796,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid)",
-        "surveyed_at": "2026-12-20T01:58:28+00:00"
+        "surveyed_at": "2026-12-21T05:59:15+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -71891,7 +71891,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors)",
-        "surveyed_at": "2026-12-20T01:58:31+00:00"
+        "surveyed_at": "2026-12-21T05:59:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
