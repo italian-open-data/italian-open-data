@@ -25,8 +25,8 @@ public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
 {
     public string PlatformId => "wordpress-agid";
 
-    /// <summary>2: sections that are categories of posts, and lists of cards.</summary>
-    public int ReaderVersion => 2;
+    /// <summary>2: sections that are categories of posts, and lists of cards. 3: lists loaded with JavaScript (admin-ajax).</summary>
+    public int ReaderVersion => 3;
 
     /// <summary>Levels of pages read below a section (section → year → part).</summary>
     public const int MaxDepth = 3;
@@ -48,7 +48,7 @@ public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
         {
             if (TermOf(sectionUrl, html) is { } term)
             {
-                return await ReadTermAsync(web, sectionUrl, term, cancellationToken);
+                return await ReadTermAsync(web, sectionUrl, html, term, cancellationToken);
             }
 
             if (IsCardArchive(html))
@@ -221,8 +221,14 @@ public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
             : null;
     }
 
-    private async Task<SectionListing> ReadTermAsync(PoliteFetcher web, Uri sectionUrl, (Uri Api, string Taxonomy, int Id) term, CancellationToken cancellationToken)
+    private async Task<SectionListing> ReadTermAsync(PoliteFetcher web, Uri sectionUrl, string html, (Uri Api, string Taxonomy, int Id) term, CancellationToken cancellationToken)
     {
+        // Theme that loads the list of a section with JavaScript, the category being outside the API.
+        if (AsyncList.Of(sectionUrl, html) is not null)
+        {
+            return await ReadAsyncListAsync(web, sectionUrl, html, cancellationToken);
+        }
+
         var (api, taxonomy, id) = term;
         var taxonomies = await web.GetAsync(new Uri(api, "wp/v2/taxonomies"), cancellationToken);
         var types = await web.GetAsync(new Uri(api, "wp/v2/types"), cancellationToken);
@@ -328,6 +334,161 @@ public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
             .Select(e => e.TryGetProperty("id", out var id) && id.TryGetInt32(out var value) ? value : 0)
             .Where(v => v > 0)
             .ToList();
+    }
+
+    // ---- Sections whose list is loaded with JavaScript (theme "design-comuni-wordpress-theme", "trasparenza-risultati-paginati") ----
+
+    /// <summary>Subsections read at most below a section whose own list is empty.</summary>
+    public const int MaxSubsections = 12;
+
+    /// <summary>Publications asked for per list, newest first (the most the page offers).</summary>
+    public const int AsyncListSize = 30;
+
+    /// <summary>
+    /// The placeholder a section page fills with JavaScript: the list is asked from <c>admin-ajax.php</c>
+    /// (<c>action=dci_load_template_part</c>, the section's taxonomy and term), as the page's own script does.
+    /// </summary>
+    internal sealed record AsyncList(Uri AjaxUrl, string TemplateKey, string PageId, string TermId, string Taxonomy)
+    {
+        public static AsyncList? Of(Uri pageUrl, string html)
+        {
+            var tag = AsyncListRegex().Match(html);
+            if (!tag.Success)
+            {
+                return null;
+            }
+
+            string Attr(string name) => Regex.Match(tag.Value, $@"\b{name}=""([^""]*)""") is { Success: true } m ? WebUtility.HtmlDecode(m.Groups[1].Value) : string.Empty;
+            var ajax = AjaxUrlRegex().Match(html) is { Success: true } a && Uri.TryCreate(pageUrl, a.Groups[1].Value.Replace("\\/", "/", StringComparison.Ordinal), out var u) && u.Host == pageUrl.Host
+                ? u
+                : new Uri(pageUrl, "/wp-admin/admin-ajax.php");
+            return new AsyncList(ajax, Attr("data-template-key"), Attr("data-page-id"), Attr("data-term-id"), Attr("data-taxonomy"));
+        }
+
+        public IEnumerable<KeyValuePair<string, string>> Fields(Uri pageUrl) =>
+        [
+            new("action", "dci_load_template_part"),
+            new("current_url", pageUrl.AbsoluteUri),
+            new("page_id", PageId),
+            new("query_string", $"max_posts={AsyncListSize}"),
+            new("taxonomy", Taxonomy),
+            new("template_key", TemplateKey),
+            new("term_id", TermId),
+        ];
+    }
+
+    private async Task<SectionListing> ReadAsyncListAsync(PoliteFetcher web, Uri sectionUrl, string html, CancellationToken cancellationToken)
+    {
+        var notes = new List<string>();
+        var (items, ok) = await AsyncItemsAsync(web, sectionUrl, html, notes, cancellationToken);
+        if (!ok)
+        {
+            return new SectionListing { Url = sectionUrl, Recognised = false, Note = string.Join("; ", notes) };
+        }
+
+        // A section above others lists nothing itself: its subsections do.
+        var subsections = Subcategories(sectionUrl, html).ToList();
+        if (items.Count == 0)
+        {
+            foreach (var (url, name) in subsections.Take(MaxSubsections))
+            {
+                var page = await web.GetAsync(url, cancellationToken);
+                if (!page.Ok)
+                {
+                    notes.Add($"subsection {name}: {page.Problem}");
+                    continue;
+                }
+
+                var (more, _) = await AsyncItemsAsync(web, page.FinalUrl ?? url, page.Html!, notes, cancellationToken);
+                items.AddRange(more);
+            }
+
+            if (subsections.Count > MaxSubsections)
+            {
+                notes.Add($"only {MaxSubsections} of {subsections.Count} subsections read");
+            }
+        }
+
+        return new SectionListing { Url = sectionUrl, Recognised = true, Items = items, Note = notes.Count > 0 ? string.Join("; ", notes) : null };
+    }
+
+    /// <summary>The publications of one section page whose list is loaded with JavaScript; false when the list did not come.</summary>
+    private static async Task<(List<Publication> Items, bool Ok)> AsyncItemsAsync(PoliteFetcher web, Uri pageUrl, string html, List<string> notes, CancellationToken cancellationToken)
+    {
+        var list = AsyncList.Of(pageUrl, html);
+        if (list is null)
+        {
+            notes.Add($"{pageUrl.AbsolutePath}: no list to load");
+            return ([], false);
+        }
+
+        var answer = await web.PostFormAsync(list.AjaxUrl, list.Fields(pageUrl), cancellationToken);
+        var content = answer.Ok ? AsyncHtml(answer.Html!) : null;
+        if (content is null)
+        {
+            notes.Add($"{pageUrl.AbsolutePath}: the list did not load ({answer.Problem ?? "not the expected answer"})");
+            return ([], false);
+        }
+
+        var items = AsyncCards(pageUrl, content).ToList();
+        if (FoundRegex().Match(html) is { Success: true } found && int.Parse(found.Groups[1].Value, CultureInfo.InvariantCulture) > items.Count)
+        {
+            notes.Add($"{pageUrl.AbsolutePath}: the newest {items.Count} of {found.Groups[1].Value} publications read");
+        }
+
+        return (items, true);
+    }
+
+    /// <summary>The HTML of an admin-ajax answer (<c>{"success":true,"data":{"html":"…"}}</c>); null otherwise.</summary>
+    internal static string? AsyncHtml(string json)
+    {
+        using var document = Parse(json);
+        return document?.RootElement.ValueKind == JsonValueKind.Object
+            && document.RootElement.TryGetProperty("success", out var success) && success.ValueKind == JsonValueKind.True
+            && document.RootElement.TryGetProperty("data", out var data) && data.ValueKind == JsonValueKind.Object
+            && data.TryGetProperty("html", out var html) && html.ValueKind == JsonValueKind.String
+            ? html.GetString()
+            : null;
+    }
+
+    /// <summary>The publications of a loaded list: date ("Pubblicato il" &lt;time&gt;), title, and the files linked in each card.</summary>
+    internal static IEnumerable<Publication> AsyncCards(Uri pageUrl, string html)
+    {
+        foreach (var card in html.Split("cmp-card-latest-messages", StringSplitOptions.None).Skip(1))
+        {
+            var title = AsyncTitleRegex().Match(card);
+            if (!title.Success || Text(title.Groups[1].Value) is not { Length: > 0 } name)
+            {
+                continue;
+            }
+
+            var date = TimeRegex().Match(card);
+            var item = new Publication
+            {
+                Title = name,
+                PublishedOn = date.Success && DateOnly.TryParseExact(date.Groups[1].Value, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var d) ? d : null,
+            };
+            var resources = card.IndexOf("dci-at-card-resources", StringComparison.Ordinal);
+            if (resources >= 0)
+            {
+                item.Documents.AddRange(FileLinks(card[resources..], pageUrl));
+            }
+
+            yield return item;
+        }
+    }
+
+    /// <summary>The subsections a section page lists (<c>class="dci-at-subcategory"</c>).</summary>
+    internal static IEnumerable<(Uri Url, string Name)> Subcategories(Uri pageUrl, string html)
+    {
+        var seen = new HashSet<string>(StringComparer.Ordinal) { pageUrl.AbsoluteUri };
+        foreach (Match a in SubcategoryRegex().Matches(html))
+        {
+            if (Uri.TryCreate(pageUrl, WebUtility.HtmlDecode(a.Groups[1].Value), out var url) && url.Host == pageUrl.Host && seen.Add(url.AbsoluteUri))
+            {
+                yield return (url, Text(a.Groups[2].Value));
+            }
+        }
     }
 
     // ---- Sections that are a list of cards (Design Comuni themes whose sections are not in the API) ----
@@ -732,6 +893,24 @@ public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
 
     [GeneratedRegex(@"class=""[^""]*\bcategory-top\b[^""]*""[^>]*>(.*?)</div>", RegexOptions.Singleline | RegexOptions.IgnoreCase)]
     private static partial Regex CardDateRegex();
+
+    [GeneratedRegex(@"<div\b[^>]*\bdata-template-key=""trasparenza-risultati-paginati""[^>]*>", RegexOptions.IgnoreCase)]
+    private static partial Regex AsyncListRegex();
+
+    [GeneratedRegex(@"dciAsyncTemplateParts\s*=\s*\{""ajaxurl"":""([^""]+)""")]
+    private static partial Regex AjaxUrlRegex();
+
+    [GeneratedRegex(@"\b(\d+)\s+elementi\s+trovati", RegexOptions.IgnoreCase)]
+    private static partial Regex FoundRegex();
+
+    [GeneratedRegex(@"class=""card-title[^""]*""[^>]*>\s*<a\b[^>]*>(.*?)</a>", RegexOptions.Singleline | RegexOptions.IgnoreCase)]
+    private static partial Regex AsyncTitleRegex();
+
+    [GeneratedRegex(@"<time\b[^>]*datetime=""(\d{4}-\d{2}-\d{2})")]
+    private static partial Regex TimeRegex();
+
+    [GeneratedRegex(@"<a\b(?=[^>]*\bclass=""[^""]*\bdci-at-subcategory\b)[^>]*href=""([^""]+)""[^>]*>(.*?)</a>", RegexOptions.Singleline | RegexOptions.IgnoreCase)]
+    private static partial Regex SubcategoryRegex();
 
     [GeneratedRegex(@"/page/(\d+)/")]
     private static partial Regex PageNumberRegex();

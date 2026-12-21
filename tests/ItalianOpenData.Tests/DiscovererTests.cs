@@ -148,7 +148,7 @@ public class DiscovererTests
         };
 
         Assert.True(discoverer.ReaderImproved(Previous("wordpress-agid", "section_unreadable", 1)));
-        Assert.False(discoverer.ReaderImproved(Previous("wordpress-agid", "section_unreadable", 2))); // already read by this version
+        Assert.False(discoverer.ReaderImproved(Previous("wordpress-agid", "section_unreadable", new WordPressPagesAdapter().ReaderVersion))); // already read by this version
         Assert.False(discoverer.ReaderImproved(Previous("wordpress-agid", "found", 1)));              // nothing to gain: its turn as usual
         Assert.False(discoverer.ReaderImproved(Previous("apkappa-hypersic", "section_unreadable", 1))); // that adapter did not change
 

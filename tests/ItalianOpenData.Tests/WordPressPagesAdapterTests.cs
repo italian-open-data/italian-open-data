@@ -324,4 +324,109 @@ public class WordPressPagesAdapterTests
     [InlineData("31 FEB 2024")]
     public void Ignores_what_is_not_an_italian_date(string text) =>
         Assert.Null(WordPressPagesAdapter.ItalianDate(text));
+
+    // Messina's theme (Alì, December 2026): the section's list is loaded with JavaScript from admin-ajax.php.
+    private static string AsyncPage(int term, string subcategories = "", int found = 0) => $$"""
+        <body class="archive tax-tipi_cat_amm_trasp term-bilanci term-{{term}} wp-theme-design-comuni-wordpress-theme">
+        <script>var dciAsyncTemplateParts = {"ajaxurl":"\/wp-admin\/admin-ajax.php","maxConcurrent":"2"};</script>
+        {{subcategories}}
+        <p>{{found}} elementi trovati in ordine di pubblicazione</p>
+        <div id="dci-async-trasparenza-risultati-paginati-2719" class="dci-async-template" data-template-key="trasparenza-risultati-paginati" data-page-id="0" data-term-id="{{term}}" data-taxonomy="tipi_cat_amm_trasp" role="status"></div>
+        <a class="dci-amm-sidebar__term-link" href="https://www.comune.esempio.me.it/tipi_cat_amm_trasp/altro/">Altro</a>
+        """;
+
+    private const string AsyncCardsHtml = """
+        <div class="row g-4" id="load-more">
+        <div class="cmp-card-latest-messages card-wrapper"><div class="card"><div class="card-body p-0 my-2">
+          <div class="data dci-at-card-dates"><span class="dci-at-card-dates__text">Pubblicato il <time datetime="2026-05-08">8 Maggio 2026</time></span></div>
+          <h3 class="card-title green-title-big t-primary mb-8"><a class="text-decoration-none" href="https://www.comune.esempio.me.it/elemento_trasparenza/conto-consuntivo-anno-2025/" data-element="service-link"> Conto consuntivo Anno 2025 </a></h3>
+          <div class="dci-at-card-resources"><ul><li><a href="https://www.comune.esempio.me.it/wp-content/uploads/2026/09/Conto-consuntivo-Anno-2025.pdf" title="Conto consuntivo Anno 2025"><span>PDF</span><span> Conto consuntivo Anno 2025 </span></a></li></ul></div>
+          <div class="dci-at-card-actions"><a href="https://www.comune.esempio.me.it/elemento_trasparenza/conto-consuntivo-anno-2025/">Apri dettaglio</a></div>
+        </div></div></div>
+        <div class="cmp-card-latest-messages card-wrapper"><div class="card"><div class="card-body p-0 my-2">
+          <time datetime="2025-05-10">10 Maggio 2025</time>
+          <h3 class="card-title"><a href="https://www.comune.esempio.me.it/elemento_trasparenza/conto-consuntivo-anno-2024/">Conto Consuntivo Anno 2024</a></h3>
+          <div class="dci-at-card-resources"><ul>
+            <li><a href="https://www.comune.esempio.me.it/wp-content/uploads/2025/05/Conto-Consuntivo-Anno-2024.pdf">PDF Conto Consuntivo Anno 2024</a></li>
+            <li><a href="https://www.comune.esempio.me.it/wp-content/uploads/2025/05/Allegati-2024.xlsx">XLSX Allegati</a></li>
+          </ul></div>
+        </div></div></div>
+        </div>
+        """;
+
+    [Fact]
+    public void Reads_a_list_loaded_with_javascript()
+    {
+        var url = new Uri("https://www.comune.esempio.me.it/tipi_cat_amm_trasp/bilanci-bilancio-consuntivo/");
+        var list = WordPressPagesAdapter.AsyncList.Of(url, AsyncPage(2263));
+
+        Assert.NotNull(list);
+        Assert.Equal("https://www.comune.esempio.me.it/wp-admin/admin-ajax.php", list.AjaxUrl.AbsoluteUri);
+        var fields = list.Fields(url).ToDictionary(f => f.Key, f => f.Value);
+        Assert.Equal("dci_load_template_part", fields["action"]);
+        Assert.Equal("2263", fields["term_id"]);
+        Assert.Equal("tipi_cat_amm_trasp", fields["taxonomy"]);
+        Assert.Equal("trasparenza-risultati-paginati", fields["template_key"]);
+
+        var json = System.Text.Json.JsonSerializer.Serialize(new Dictionary<string, object> { ["success"] = true, ["data"] = new Dictionary<string, string> { ["html"] = AsyncCardsHtml } });
+        var items = WordPressPagesAdapter.AsyncCards(url, WordPressPagesAdapter.AsyncHtml(json)!).ToList();
+
+        Assert.Equal(2, items.Count);
+        Assert.Equal("Conto consuntivo Anno 2025", items[0].Title);
+        Assert.Equal(new DateOnly(2026, 5, 8), items[0].PublishedOn);
+        Assert.Equal("PDF", Assert.Single(items[0].Documents).Format);
+        Assert.Equal(["PDF", "XLSX"], items[1].Documents.Select(d => d.Format));
+        Assert.Null(WordPressPagesAdapter.AsyncHtml("""{"success":false,"data":"error"}"""));
+    }
+
+    [Fact]
+    public async Task A_section_listing_nothing_itself_is_read_through_its_subsections()
+    {
+        const string host = "https://www.comune.esempio.me.it";
+        var parent = new Uri($"{host}/tipi_cat_amm_trasp/bilanci-bilancio-preventivo-e-consuntivo/");
+        var parentPage = AsyncPage(2262, $"""
+            <a class="dci-at-subcategory" href="{host}/tipi_cat_amm_trasp/bilanci-bilancio-consuntivo/"><span>Bilancio consuntivo</span> Rendiconto della gestione</a>
+            <a class="dci-at-subcategory" href="{host}/tipi_cat_amm_trasp/bilanci-bilancio-preventivo/"><span>Bilancio preventivo</span></a>
+            """);
+        var handler = new AjaxPortal(
+            new() { [$"{host}/tipi_cat_amm_trasp/bilanci-bilancio-consuntivo/"] = AsyncPage(2263, found: 2), [$"{host}/tipi_cat_amm_trasp/bilanci-bilancio-preventivo/"] = AsyncPage(2264) },
+            new() { ["2262"] = "<div id=\"load-more\"></div>", ["2263"] = AsyncCardsHtml, ["2264"] = "<div id=\"load-more\"></div>" });
+        using var client = new HttpClient(handler);
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+
+        var listing = await new WordPressPagesAdapter().ReadSectionAsync(web, parent, parentPage, CancellationToken.None);
+
+        Assert.True(listing.Recognised);
+        Assert.Equal(["Conto consuntivo Anno 2025", "Conto Consuntivo Anno 2024"], listing.Items.Select(i => i.Title));
+        Assert.Equal(["2262", "2263", "2264"], handler.Terms);
+        Assert.Null(listing.Note);
+    }
+
+    /// <summary>Pages by address for GET; for POST to admin-ajax.php, the list of the term asked for.</summary>
+    private sealed class AjaxPortal(Dictionary<string, string> pages, Dictionary<string, string> lists) : HttpMessageHandler
+    {
+        public List<string> Terms { get; } = [];
+
+        protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            string? body = null;
+            if (request.Method == HttpMethod.Post && request.RequestUri!.AbsolutePath == "/wp-admin/admin-ajax.php")
+            {
+                var form = (await request.Content!.ReadAsStringAsync(cancellationToken)).Split('&')
+                    .Select(p => p.Split('=')).ToDictionary(p => WebUtility.UrlDecode(p[0]), p => WebUtility.UrlDecode(p[1]));
+                Terms.Add(form["term_id"]);
+                body = System.Text.Json.JsonSerializer.Serialize(new Dictionary<string, object> { ["success"] = true, ["data"] = new Dictionary<string, string> { ["html"] = lists[form["term_id"]] } });
+            }
+            else if (request.Method == HttpMethod.Get)
+            {
+                pages.TryGetValue(request.RequestUri!.AbsoluteUri, out body);
+            }
+
+            var response = body is null
+                ? new HttpResponseMessage(HttpStatusCode.NotFound) { Content = new StringContent("not found") }
+                : new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent(body, Encoding.UTF8, "text/html") };
+            response.RequestMessage = request;
+            return response;
+        }
+    }
 }
