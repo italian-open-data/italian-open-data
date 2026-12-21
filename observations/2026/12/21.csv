@@ -14608,3 +14608,5 @@ checked_at,istat_code,expected_id,period,url,outcome,problem,http_status,detecte
 2026-12-21T12:53:46Z,083076,A12,2022,https://www.servizipubblicaamministrazione.it/cms/portals/10192/SiscomArchivio/8/02-PIAO2022.pdf,blocked_by_robots,,,,,,,,,0.1
 2026-12-21T12:53:46Z,115008,A05,2026,https://www.comune.assolo.or.it/Menu?IDDettaglio=219703,broken_link,,302,,,,,,,0.1
 2026-12-21T12:53:46Z,115008,A05,2025,https://www.comune.assolo.or.it/Menu?IDDettaglio=219703,broken_link,,302,,,,,,,0.1
+2026-12-21T13:50:13Z,023096,A05,2027,http://jcity.comune.villafranca.vr.it/web/trasparenza/trasparenza,timeout,,,,,,,,,0.1
+2026-12-21T13:50:13Z,023096,A05,2026,http://jcity.comune.villafranca.vr.it/web/trasparenza/trasparenza,timeout,,,,,,,,,0.1

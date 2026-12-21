@@ -27,8 +27,8 @@ and file fingerprints.
 | | |
 |---|---:|
 | Municipalities indexed | **7893** |
-| Datasets researched | **75443** of 236790 (31.9 %) |
-| Published · Missing · Not applicable · Closed to robots | 14343 · 2987 · 2 · 58111 |
+| Datasets researched | **75416** of 236790 (31.8 %) |
+| Published · Missing · Not applicable · Closed to robots | 14343 · 2987 · 2 · 58084 |
 | Links checked | 60324, working **68.2 %** |
 | Machine-readable files | **1.9 %** of working links (CSV, JSON, XML, GTFS…) |
 | Closed to robots | **3263** of 7893: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
@@ -2209,7 +2209,7 @@ and file fingerprints.
 | Cogollo del Cengio 🔒 | 0 | 0 | 70 % |
 | Cogorno 🔒 | 0 | 0 | 70 % |
 | Colazza | – | – | 0 % |
-| Colceresa 🔒 | 0 | 0 | 70 % |
+| Colceresa 🔒 | 0 | 0 | 40 % |
 | Colere 🔒 | 0 | 0 | 70 % |
 | Colfelice | – | – | 0 % |
 | Coli 🔒 | 0 | 0 | 70 % |
@@ -5090,7 +5090,7 @@ and file fingerprints.
 | Piazza Brembana | – | – | 0 % |
 | Piazza al Serchio | – | – | 0 % |
 | Piazzatorre | – | – | 0 % |
-| Piazzola Sul Brenta 🔒 | 0 | 0 | 70 % |
+| Piazzola Sul Brenta 🔒 | 0 | 0 | 40 % |
 | Piazzolo | – | – | 0 % |
 | Picciano 🔒 | 0 | 0 | 70 % |
 | Picerno 🔒 | 0 | 0 | 70 % |
@@ -6103,7 +6103,7 @@ and file fingerprints.
 | San Giorgio a Liri 🔒 | 0 | 0 | 40 % |
 | San Giorgio del Sannio 🔒 | 0 | 0 | 70 % |
 | San Giorgio della Richinvelda | – | – | 0 % |
-| San Giorgio delle Pertiche 🔒 | 0 | 0 | 70 % |
+| San Giorgio delle Pertiche 🔒 | 0 | 0 | 40 % |
 | San Giorgio di Lomellina | 58 | 88.9 | 30 % |
 | San Giorgio di Nogaro | – | – | 0 % |
 | San Giorgio di Piano | – | – | 0 % |
@@ -7933,7 +7933,7 @@ and file fingerprints.
 
 In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings](https://italian-open-data.github.io/italian-open-data/rankings.html)**: category A only, same size, full research only.
 
-**Platform survey** (7893 municipalities): platform recognised for 4788, robots.txt forbids automated access for 1365, website unreachable from the cloud for 1091 → [details](survey/README.md)
+**Platform survey** (7893 municipalities): platform recognised for 4790, robots.txt forbids automated access for 1365, website unreachable from the cloud for 1088 → [details](survey/README.md)
 
 📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data.
 <!-- iod:stats:end -->

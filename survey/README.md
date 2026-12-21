@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-21 10:43 UTC · 7893 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-21 13:03 UTC · 7893 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,22 +10,22 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 3598 | 46 % |
-| Unknown platform: to study | 1515 | 19 % |
+| Known transparency platform | 3600 | 46 % |
+| Unknown platform: to study | 1516 | 19 % |
 | No 'Amministrazione trasparente' link found | 324 | 4 % |
 | robots.txt forbids automated access | 1365 | 17 % |
-| Website unreachable | 1091 | 14 % |
+| Website unreachable | 1088 | 14 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 3105 | – |
-| Halley Informatica (`halley`) | 2103 | planned |
+| *not recognised* | 3103 | – |
+| Halley Informatica (`halley`) | 2104 | planned |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 707 | available |
 | Siscom (`siscom`) | 676 | available |
 | APKAPPA Hypersic (`apkappa-hypersic`) | 342 | available |
-| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 209 | none |
+| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 210 | none |
 | ComuneWeb (comuneweb.it) (`comuneweb`) | 151 | none |
 | Asmenet (ASMEL consortium), AV2 Framework (`asmenet-av2`) | 100 | available |
 | DG eGov PA (`dg-egov`) | 68 | none |
@@ -50,10 +50,10 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 4046 | – |
+| *not recognised* | 4043 | – |
 | Halley Informatica (hosted website) (`halley`) | 1058 | planned |
 | Municipium (Maggioli) (`municipium`) | 1016 | planned |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 734 | planned |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 737 | planned |
 | WordPress (other theme) (`wordpress`) | 396 | none |
 | OpenCity Italia (OpenContent) (`opencity`) | 360 | none |
 | Drupal (`drupal`) | 151 | none |
@@ -1803,7 +1803,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 024122 | Zugliano | website unreachable | – | – | website: no answer within 25 s |
 | 024123 | Val Liona | website unreachable | – | – | website: no answer within 25 s |
 | 024125 | Valbrenta | website unreachable | – | – | website: no answer within 25 s |
-| 024126 | Colceresa | website unreachable | – | – | website: no answer within 25 s |
+| 024126 | Colceresa | unknown platform | [colceresa-documentale.palgpi.it](https://colceresa-documentale.palgpi.it/traspa/trasparenzaonline/avviotrasparenza.jsf) | colceresa-documentale.palgpi.it | transparency page: HTTP 403 |
 | 024127 | Lusiana Conco | website unreachable | – | – | website: no answer within 25 s |
 | 024128 | SOVIZZO | website unreachable | – | – | website: no answer within 25 s |
 | 024129 | Castegnero Nanto | no transparency link | – | – | the home page is built by JavaScript: it has no link a program can follow |
@@ -1969,13 +1969,11 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 028060 | Padova | no transparency link | – | server: cloudflare | the home page is built by JavaScript: it has no link a program can follow |
 | 028061 | Pernumia | website unreachable | – | – | website: no answer within 25 s |
 | 028062 | Piacenza D'Adige | website unreachable | – | – | website: no answer within 25 s |
-| 028063 | Piazzola Sul Brenta | website unreachable | – | – | website: no answer within 25 s |
 | 028066 | Polverara | no transparency link | – | – | the home page is built by JavaScript: it has no link a program can follow |
 | 028067 | Ponso | website unreachable | – | – | website: no answer within 25 s |
 | 028069 | Ponte San Nicolo' | website unreachable | – | – | website: no answer within 25 s |
 | 028071 | Rovolon | website unreachable | – | – | website: no answer within 25 s |
 | 028073 | Saccolongo | website unreachable | – | – | website: no answer within 25 s |
-| 028075 | San Giorgio delle Pertiche | website unreachable | – | – | website: no answer within 25 s |
 | 028076 | San Giorgio In Bosco | website unreachable | – | – | website: no answer within 25 s |
 | 028077 | San Martino di Lupari | website unreachable | – | – | website: no answer within 25 s |
 | 028078 | San Pietro In Gu | website unreachable | – | – | website: no answer within 25 s |
@@ -7494,7 +7492,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 024123 | Val Liona | [www.comune.valliona.vi.it](https://www.comune.valliona.vi.it/) | – | – | – |
 | 024124 | Barbarano Mossano | [www.comune.barbaranomossano.vi.it](https://www.comune.barbaranomossano.vi.it/) | – | comuneweb | none |
 | 024125 | Valbrenta | [www.comune.valbrenta.vi.it](https://www.comune.valbrenta.vi.it/) | – | – | – |
-| 024126 | Colceresa | [www.comune.colceresa.vi.it](https://www.comune.colceresa.vi.it/) | – | – | – |
+| 024126 | Colceresa | [www.comune.colceresa.vi.it](https://www.comune.colceresa.vi.it/) | wordpress-agid | – | – |
 | 024127 | Lusiana Conco | [www.comune.lusianaconco.vi.it](https://www.comune.lusianaconco.vi.it/) | – | – | – |
 | 024128 | SOVIZZO | [www.comune.sovizzo.vi.it](https://www.comune.sovizzo.vi.it/) | – | – | – |
 | 024129 | Castegnero Nanto | [www.comune.castegneronanto.vi.it](https://www.comune.castegneronanto.vi.it/home) | – | – | – |
@@ -7754,7 +7752,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 028060 | Padova | [www.comune.padova.it](https://www.comune.padova.it/) | – | – | – |
 | 028061 | Pernumia | [www.comune.pernumia.pd.it](https://www.comune.pernumia.pd.it/) | – | – | – |
 | 028062 | Piacenza D'Adige | [www.comune.piacenza-d-adige.pd.it](https://www.comune.piacenza-d-adige.pd.it/) | – | – | – |
-| 028063 | Piazzola Sul Brenta | [www.comune.piazzolasulbrenta.pd.it](https://www.comune.piazzolasulbrenta.pd.it/) | – | – | – |
+| 028063 | Piazzola Sul Brenta | [www.comune.piazzolasulbrenta.pd.it](https://www.comune.piazzolasulbrenta.pd.it/) | wordpress-agid | soluzionipa-openweb | none |
 | 028064 | Piombino Dese | [www.comune.piombinodese.pd.it](https://www.comune.piombinodese.pd.it/) | – | comuneweb | none |
 | 028065 | Piove di Sacco | [www.comune.piovedisacco.pd.it](https://www.comune.piovedisacco.pd.it/it) | municipium | maggioli-jcitygov | available |
 | 028066 | Polverara | [www.comune.polverara.pd.it](https://www.comune.polverara.pd.it/home) | – | – | – |
@@ -7765,7 +7763,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 028071 | Rovolon | [www.comune.rovolon.pd.it](https://www.comune.rovolon.pd.it/) | – | – | – |
 | 028072 | Rubano | [www.comune.rubano.pd.it](https://www.comune.rubano.pd.it/it) | municipium | maggioli-jcitygov | available |
 | 028073 | Saccolongo | [www.comune.saccolongo.pd.it](https://www.comune.saccolongo.pd.it/) | – | – | – |
-| 028075 | San Giorgio delle Pertiche | [www.comune.sangiorgiodellepertiche.pd.it](https://www.comune.sangiorgiodellepertiche.pd.it/) | – | – | – |
+| 028075 | San Giorgio delle Pertiche | [www.comune.sangiorgiodellepertiche.pd.it](https://www.comune.sangiorgiodellepertiche.pd.it/) | wordpress-agid | halley | planned |
 | 028076 | San Giorgio In Bosco | [www.comune.sangiorgioinbosco.pd.it](https://www.comune.sangiorgioinbosco.pd.it/) | – | – | – |
 | 028077 | San Martino di Lupari | [www.comune.sanmartinodilupari.pd.it](https://www.comune.sanmartinodilupari.pd.it/) | – | – | – |
 | 028078 | San Pietro In Gu | [www.comune.sanpietroingu.pd.it](https://www.comune.sanpietroingu.pd.it/) | – | – | – |

@@ -27,8 +27,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | | |
 |---|---:|
 | Comuni indicizzati | **7893** |
-| Dataset censiti | **75443** su 236790 (31,9 %) |
-| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 14343 · 2987 · 2 · 58111 |
+| Dataset censiti | **75416** su 236790 (31,8 %) |
+| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 14343 · 2987 · 2 · 58084 |
 | Link controllati | 60324, funzionanti **68,2 %** |
 | File leggibili da una macchina | **1,9 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
 | Chiusi ai robot | **3263** su 7893: il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0 |
@@ -2209,7 +2209,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Cogollo del Cengio 🔒 | 0 | 0 | 70 % |
 | Cogorno 🔒 | 0 | 0 | 70 % |
 | Colazza | – | – | 0 % |
-| Colceresa 🔒 | 0 | 0 | 70 % |
+| Colceresa 🔒 | 0 | 0 | 40 % |
 | Colere 🔒 | 0 | 0 | 70 % |
 | Colfelice | – | – | 0 % |
 | Coli 🔒 | 0 | 0 | 70 % |
@@ -5090,7 +5090,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Piazza Brembana | – | – | 0 % |
 | Piazza al Serchio | – | – | 0 % |
 | Piazzatorre | – | – | 0 % |
-| Piazzola Sul Brenta 🔒 | 0 | 0 | 70 % |
+| Piazzola Sul Brenta 🔒 | 0 | 0 | 40 % |
 | Piazzolo | – | – | 0 % |
 | Picciano 🔒 | 0 | 0 | 70 % |
 | Picerno 🔒 | 0 | 0 | 70 % |
@@ -6103,7 +6103,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | San Giorgio a Liri 🔒 | 0 | 0 | 40 % |
 | San Giorgio del Sannio 🔒 | 0 | 0 | 70 % |
 | San Giorgio della Richinvelda | – | – | 0 % |
-| San Giorgio delle Pertiche 🔒 | 0 | 0 | 70 % |
+| San Giorgio delle Pertiche 🔒 | 0 | 0 | 40 % |
 | San Giorgio di Lomellina | 58 | 88,9 | 30 % |
 | San Giorgio di Nogaro | – | – | 0 % |
 | San Giorgio di Piano | – | – | 0 % |
@@ -7933,7 +7933,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 
 In ordine alfabetico: comuni di dimensione diversa, e censiti in misura diversa, non sono confrontabili. 🏆 **[Classifiche](https://italian-open-data.github.io/italian-open-data/it/rankings.html)**: solo categoria A, stessa dimensione, solo comuni censiti per intero.
 
-**Censimento delle piattaforme** (7893 comuni): piattaforma riconosciuta per 4788, il robots.txt vieta l'accesso automatico per 1365, sito irraggiungibile dal cloud per 1091 → [dettagli](survey/README.md)
+**Censimento delle piattaforme** (7893 comuni): piattaforma riconosciuta per 4790, il robots.txt vieta l'accesso automatico per 1365, sito irraggiungibile dal cloud per 1088 → [dettagli](survey/README.md)
 
 📊 **[Apri la pagina delle statistiche](https://italian-open-data.github.io/italian-open-data/it/)**: grafici, storico e tutti i dati in formato aperto.
 <!-- iod:stats:end -->

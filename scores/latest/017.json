@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T12:53:39+00:00",
+  "generated_at": "2026-12-21T13:50:01+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T12:53:46+00:00",
+  "links_checked_at": "2026-12-21T13:50:13+00:00",
   "municipalities": [
     {
       "istat_code": "017001",
@@ -43913,7 +43913,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T06:29:02+00:00"
+        "surveyed_at": "2026-12-21T13:12:03+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -109530,7 +109530,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T06:29:21+00:00"
+        "surveyed_at": "2026-12-21T13:12:03+00:00"
       },
       "links_total": 0,
       "links_working": 0,

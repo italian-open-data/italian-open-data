@@ -2,7 +2,7 @@
 
 # Territories
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 12:53 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 13:50 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|
@@ -7460,7 +7460,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 12:53 UTC �
 | [Padova](05-veneto/028-padova/028060-padova/) | Padova | large | – | – | 0 % | 0 / 0 |
 | [Pernumia](05-veneto/028-padova/028061-pernumia/) | Padova | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Piacenza D'Adige](05-veneto/028-padova/028062-piacenza-d-adige/) | Padova | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Piazzola Sul Brenta](05-veneto/028-padova/028063-piazzola-sul-brenta/) | Padova | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Piazzola Sul Brenta](05-veneto/028-padova/028063-piazzola-sul-brenta/) | Padova | medium | 0 | 0 % | 40 % | 0 / 0 |
 | [Piombino Dese](05-veneto/028-padova/028064-piombino-dese/) | Padova | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Piove di Sacco](05-veneto/028-padova/028065-piove-di-sacco/) | Padova | medium | 74.8 | 100 % | 36.7 % | 54 / 54 |
 | [Polverara](05-veneto/028-padova/028066-polverara/) | Padova | small | – | – | 0 % | 0 / 0 |
@@ -7473,7 +7473,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 12:53 UTC �
 | [SANTA CATERINA D'ESTE](05-veneto/028-padova/028108-santa-caterina-d-este/) | Padova | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Saccolongo](05-veneto/028-padova/028073-saccolongo/) | Padova | small | 0 | 0 % | 70 % | 0 / 0 |
 | [San Giorgio In Bosco](05-veneto/028-padova/028076-san-giorgio-in-bosco/) | Padova | small | 0 | 0 % | 70 % | 0 / 0 |
-| [San Giorgio delle Pertiche](05-veneto/028-padova/028075-san-giorgio-delle-pertiche/) | Padova | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [San Giorgio delle Pertiche](05-veneto/028-padova/028075-san-giorgio-delle-pertiche/) | Padova | medium | 0 | 0 % | 40 % | 0 / 0 |
 | [San Martino di Lupari](05-veneto/028-padova/028077-san-martino-di-lupari/) | Padova | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [San Pietro In Gu](05-veneto/028-padova/028078-san-pietro-in-gu/) | Padova | small | 0 | 0 % | 70 % | 0 / 0 |
 | [San Pietro Viminario](05-veneto/028-padova/028079-san-pietro-viminario/) | Padova | small | 0 | 0 % | 70 % | 0 / 0 |
@@ -7817,7 +7817,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 12:53 UTC �
 | [Chiampo](05-veneto/024-vicenza/024029-chiampo/) | Vicenza | medium | 0 | 0 % | 40 % | 0 / 0 |
 | [Chiuppano](05-veneto/024-vicenza/024030-chiuppano/) | Vicenza | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Cogollo del Cengio](05-veneto/024-vicenza/024032-cogollo-del-cengio/) | Vicenza | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Colceresa](05-veneto/024-vicenza/024126-colceresa/) | Vicenza | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Colceresa](05-veneto/024-vicenza/024126-colceresa/) | Vicenza | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Cornedo Vicentino](05-veneto/024-vicenza/024034-cornedo-vicentino/) | Vicenza | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Costabissara](05-veneto/024-vicenza/024035-costabissara/) | Vicenza | small | – | – | 0 % | 0 / 0 |
 | [Creazzo](05-veneto/024-vicenza/024036-creazzo/) | Vicenza | medium | – | – | 0 % | 0 / 0 |

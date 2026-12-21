@@ -9623,9 +9623,8 @@ date,istat_code,method_version,metric,value
 2026-12-21,024125,0.2,category_B,0.0
 2026-12-21,024126,0.2,publication_index,0.0
 2026-12-21,024126,0.2,coverage_index,0.0
-2026-12-21,024126,0.2,census_progress,70.0
+2026-12-21,024126,0.2,census_progress,40.0
 2026-12-21,024126,0.2,category_A,0.0
-2026-12-21,024126,0.2,category_B,0.0
 2026-12-21,024127,0.2,publication_index,0.0
 2026-12-21,024127,0.2,coverage_index,0.0
 2026-12-21,024127,0.2,census_progress,70.0
@@ -10589,9 +10588,8 @@ date,istat_code,method_version,metric,value
 2026-12-21,028062,0.2,category_B,0.0
 2026-12-21,028063,0.2,publication_index,0.0
 2026-12-21,028063,0.2,coverage_index,0.0
-2026-12-21,028063,0.2,census_progress,70.0
+2026-12-21,028063,0.2,census_progress,40.0
 2026-12-21,028063,0.2,category_A,0.0
-2026-12-21,028063,0.2,category_B,0.0
 2026-12-21,028064,0.2,publication_index,0.0
 2026-12-21,028064,0.2,coverage_index,0.0
 2026-12-21,028064,0.2,census_progress,40.0
@@ -10639,9 +10637,8 @@ date,istat_code,method_version,metric,value
 2026-12-21,028073,0.2,category_B,0.0
 2026-12-21,028075,0.2,publication_index,0.0
 2026-12-21,028075,0.2,coverage_index,0.0
-2026-12-21,028075,0.2,census_progress,70.0
+2026-12-21,028075,0.2,census_progress,40.0
 2026-12-21,028075,0.2,category_A,0.0
-2026-12-21,028075,0.2,category_B,0.0
 2026-12-21,028076,0.2,publication_index,0.0
 2026-12-21,028076,0.2,coverage_index,0.0
 2026-12-21,028076,0.2,census_progress,70.0
