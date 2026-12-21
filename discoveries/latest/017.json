@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:27:00+00:00",
+  "updated_at": "2026-12-21T05:44:29+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -6116,10 +6116,10 @@
       "name": "Borno",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://www.comune.borno.bs.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T03:47:01+00:00",
+      "discovered_at": "2026-12-21T05:44:45+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -13872,10 +13872,10 @@
       "name": "Castel Mella",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://castelmella.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T03:51:46+00:00",
+      "discovered_at": "2026-12-21T05:44:46+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -22174,10 +22174,10 @@
       "name": "Desenzano del Garda",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://www.comune.desenzano.brescia.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T03:59:01+00:00",
+      "discovered_at": "2026-12-21T05:44:46+00:00",
       "problem": "transparency root: HTTP 410",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -34903,10 +34903,10 @@
       "name": "Malegno",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://www.comune.malegno.bs.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T04:04:23+00:00",
+      "discovered_at": "2026-12-21T05:44:47+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -36961,10 +36961,10 @@
       "name": "Monte Isola",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://www.comune.monteisola.bs.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T04:06:26+00:00",
+      "discovered_at": "2026-12-21T05:44:47+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -37749,10 +37749,10 @@
       "name": "Montichiari",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://montichiari.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T04:06:55+00:00",
+      "discovered_at": "2026-12-21T05:44:48+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -53927,10 +53927,10 @@
       "name": "Torbole Casaglia",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://torbolecasaglia.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T04:16:04+00:00",
+      "discovered_at": "2026-12-21T05:44:48+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {

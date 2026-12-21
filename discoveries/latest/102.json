@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:27:00+00:00",
+  "updated_at": "2026-12-21T05:44:29+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1169,11 +1169,140 @@
       "name": "Francavilla Angitola",
       "platform": "asmenet-av2",
       "transparency_url": "https://servizionline.asmecal.it/",
-      "discovered_at": "2026-12-21T02:32:47+00:00",
-      "problem": "transparency root: no answer within 25 s",
-      "reason": "unreachable",
-      "failures": 1,
-      "datasets": []
+      "discovered_at": "2026-12-21T05:44:42+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://servizionline.asmecal.it/?voceamt=80",
+            "https://servizionline.asmecal.it/\u0026sol;\u0026quest;voceamt\u0026equals;80"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://servizionline.asmecal.it/?voceamt=187"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://servizionline.asmecal.it/?voceamt=72",
+            "https://servizionline.asmecal.it/\u0026sol;\u0026quest;voceamt\u0026equals;72"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://servizionline.asmecal.it/?voceamt=73",
+            "https://servizionline.asmecal.it/\u0026sol;\u0026quest;voceamt\u0026equals;73"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://servizionline.asmecal.it/?voceamt=10",
+            "https://servizionline.asmecal.it/?voceamt=290",
+            "https://servizionline.asmecal.it/\u0026sol;\u0026quest;voceamt\u0026equals;10",
+            "https://servizionline.asmecal.it/?voceamt=204"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        }
+      ]
     },
     {
       "istat_code": "102016",

@@ -2,7 +2,7 @@
 
 # Territories
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 04:00 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 05:46 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|
@@ -816,7 +816,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 04:00 UTC �
 | [Joppolo](18-calabria/102-vibo-valentia/102018-joppolo/) | Vibo Valentia | small | 30 | 50 % | 6.7 % | 1 / 1 |
 | [Limbadi](18-calabria/102-vibo-valentia/102019-limbadi/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Maierato](18-calabria/102-vibo-valentia/102020-maierato/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Mileto](18-calabria/102-vibo-valentia/102021-mileto/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Mileto](18-calabria/102-vibo-valentia/102021-mileto/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Mongiana](18-calabria/102-vibo-valentia/102022-mongiana/) | Vibo Valentia | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Monterosso Calabro](18-calabria/102-vibo-valentia/102023-monterosso-calabro/) | Vibo Valentia | small | 6.7 | 20 % | 33.3 % | 7 / 7 |
 | [Nardodipace](18-calabria/102-vibo-valentia/102024-nardodipace/) | Vibo Valentia | small | 0 | 0 % | 70 % | 0 / 0 |
@@ -7330,7 +7330,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 04:00 UTC �
 | [Saint-Pierre](02-valle-d-aosta/007-valle-d-aosta/007063-saint-pierre/) | Valle d'Aosta/Vallée d'Aoste | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Saint-denis](02-valle-d-aosta/007-valle-d-aosta/007059-saint-denis/) | Valle d'Aosta/Vallée d'Aoste | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Saint-nicolas](02-valle-d-aosta/007-valle-d-aosta/007061-saint-nicolas/) | Valle d'Aosta/Vallée d'Aoste | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Saint-vincent](02-valle-d-aosta/007-valle-d-aosta/007065-saint-vincent/) | Valle d'Aosta/Vallée d'Aoste | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Saint-vincent](02-valle-d-aosta/007-valle-d-aosta/007065-saint-vincent/) | Valle d'Aosta/Vallée d'Aoste | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Sarre](02-valle-d-aosta/007-valle-d-aosta/007066-sarre/) | Valle d'Aosta/Vallée d'Aoste | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Torgnon](02-valle-d-aosta/007-valle-d-aosta/007067-torgnon/) | Valle d'Aosta/Vallée d'Aoste | small | – | – | 0 % | 0 / 0 |
 | [Valgrisenche](02-valle-d-aosta/007-valle-d-aosta/007068-valgrisenche/) | Valle d'Aosta/Vallée d'Aoste | small | 0 | 0 % | 70 % | 0 / 0 |

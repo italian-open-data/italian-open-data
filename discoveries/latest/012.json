@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:27:00+00:00",
+  "updated_at": "2026-12-21T05:44:29+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -39731,10 +39731,10 @@
       "name": "Luino",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsluino/listaservizi.aspx?U=1\u0026S=1400",
-      "discovered_at": "2026-12-21T03:32:37+00:00",
+      "discovered_at": "2026-12-21T05:44:52+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -40997,10 +40997,10 @@
       "name": "Marnate",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://comunemarnate.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T03:32:38+00:00",
+      "discovered_at": "2026-12-21T05:44:56+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",

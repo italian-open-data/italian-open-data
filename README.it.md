@@ -27,8 +27,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | | |
 |---|---:|
 | Comuni indicizzati | **7893** |
-| Dataset censiti | **77703** su 236790 (32,8 %) |
-| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 13567 · 2715 · 2 · 61419 |
+| Dataset censiti | **77685** su 236790 (32,8 %) |
+| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 13567 · 2715 · 2 · 61401 |
 | Link controllati | 57471, funzionanti **70,8 %** |
 | File leggibili da una macchina | **1,9 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
 | Chiusi ai robot | **3549** su 7893: il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0 |
@@ -4019,7 +4019,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Milano 🔒 | 0 | 0 | 70 % |
 | Milazzo | – | – | 0 % |
 | Milena 🔒 | 0 | 0 | 70 % |
-| Mileto 🔒 | 0 | 0 | 70 % |
+| Mileto 🔒 | 0 | 0 | 40 % |
 | Milis | – | – | 0 % |
 | Militello Rosmarino | 58,7 | 100 | 40 % |
 | Militello in Val di Catania 🔒 | 0 | 0 | 70 % |
@@ -5930,7 +5930,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Saint-Pierre 🔒 | 0 | 0 | 70 % |
 | Saint-denis 🔒 | 0 | 0 | 70 % |
 | Saint-nicolas 🔒 | 0 | 0 | 70 % |
-| Saint-vincent 🔒 | 0 | 0 | 70 % |
+| Saint-vincent 🔒 | 0 | 0 | 40 % |
 | Sala Baganza | 58,2 | 87,5 | 26,7 % |
 | Sala Biellese | – | – | 0 % |
 | Sala Bolognese | – | – | 0 % |
@@ -7933,7 +7933,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 
 In ordine alfabetico: comuni di dimensione diversa, e censiti in misura diversa, non sono confrontabili. 🏆 **[Classifiche](https://italian-open-data.github.io/italian-open-data/it/rankings.html)**: solo categoria A, stessa dimensione, solo comuni censiti per intero.
 
-**Censimento delle piattaforme** (7893 comuni): piattaforma riconosciuta per 4740, il robots.txt vieta l'accesso automatico per 1340, sito irraggiungibile dal cloud per 1190 → [dettagli](survey/README.md)
+**Censimento delle piattaforme** (7893 comuni): piattaforma riconosciuta per 4741, il robots.txt vieta l'accesso automatico per 1340, sito irraggiungibile dal cloud per 1188 → [dettagli](survey/README.md)
 
 📊 **[Apri la pagina delle statistiche](https://italian-open-data.github.io/italian-open-data/it/)**: grafici, storico e tutti i dati in formato aperto.
 <!-- iod:stats:end -->

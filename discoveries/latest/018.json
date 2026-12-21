@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:27:00+00:00",
+  "updated_at": "2026-12-21T05:44:29+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -23326,10 +23326,10 @@
       "name": "Pavia",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://pavia.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T04:37:25+00:00",
+      "discovered_at": "2026-12-21T05:44:48+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {

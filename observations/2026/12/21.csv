@@ -11519,3 +11519,5 @@ checked_at,istat_code,expected_id,period,url,outcome,problem,http_status,detecte
 2026-12-21T04:00:55Z,101026,A12,2024,http://trasparenzaumbriatico.asmenet.it/index.php?action=index&p=423&event=vediallegato&id=137&seq=fileupload&allegato=fileupload&bid=793,ok,,200,PDF-TEXT,683248,27e70a6c4be923d1db0149307e2e77c2f71f20f3bd1e06b17abed66fd5a6c19d,,,,0.1
 2026-12-21T04:00:55Z,101026,A12,2023,http://trasparenzaumbriatico.asmenet.it/index.php?action=index&p=423&event=vediallegato&id=132&seq=fileupload&allegato=fileupload&bid=793,ok,,200,PDF-TEXT,954101,98f53d82faec949c8ae884dccc37d120179569b662d17adf9139560f36d3f7d7,,,,0.1
 2026-12-21T04:00:55Z,101026,A12,2023,http://trasparenzaumbriatico.asmenet.it/index.php?action=index&p=423&event=vediallegato&id=132&seq=fileupload_1&allegato=fileupload&bid=793,ok,,200,PDF-TEXT,779021,0c22bb4ef834cbbc9cc081595066285d34a13fb2a4cf3fc35f3994f63bd1abdc,,,,0.1
+2026-12-21T05:46:23Z,023096,A05,2027,http://jcity.comune.villafranca.vr.it/web/trasparenza/trasparenza,timeout,,,,,,,,,0.1
+2026-12-21T05:46:23Z,023096,A05,2026,http://jcity.comune.villafranca.vr.it/web/trasparenza/trasparenza,timeout,,,,,,,,,0.1

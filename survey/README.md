@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-21 01:41 UTC · 7893 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-21 04:59 UTC · 7893 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,23 +10,23 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 3537 | 45 % |
-| Unknown platform: to study | 1502 | 19 % |
+| Known transparency platform | 3538 | 45 % |
+| Unknown platform: to study | 1503 | 19 % |
 | No 'Amministrazione trasparente' link found | 324 | 4 % |
 | robots.txt forbids automated access | 1340 | 17 % |
-| Website unreachable | 1190 | 15 % |
+| Website unreachable | 1188 | 15 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 3153 | – |
+| *not recognised* | 3152 | – |
 | Halley Informatica (`halley`) | 2118 | planned |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 703 | available |
 | Siscom (`siscom`) | 642 | available |
 | APKAPPA Hypersic (`apkappa-hypersic`) | 341 | available |
 | Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 212 | none |
-| ComuneWeb (comuneweb.it) (`comuneweb`) | 148 | none |
+| ComuneWeb (comuneweb.it) (`comuneweb`) | 149 | none |
 | Asmenet (ASMEL consortium), AV2 Framework (`asmenet-av2`) | 101 | available |
 | Gazzetta Amministrativa (`gazzetta-amministrativa`) | 68 | none |
 | DG eGov PA (`dg-egov`) | 67 | none |
@@ -645,7 +645,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 007062 | Saint-Oyen | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/Saint-Oyen) | trasparenza.partout.it | transparency page: no answer within 25 s |
 | 007063 | Saint-Pierre | website unreachable | – | – | website: no answer within 25 s |
 | 007064 | Saint Rhemy en Bosses | unknown platform | [trasparenza.partout.it](http://trasparenza.partout.it/enti/Saint-Rhemy-En-Bosses) | trasparenza.partout.it | transparency page: no answer within 25 s |
-| 007065 | Saint-vincent | website unreachable | – | – | website: connection refused or reset (Connection refused) |
+| 007065 | Saint-vincent | unknown platform | [trasparenza.partout.it](https://trasparenza.partout.it/enti/Saint-Vincent) | trasparenza.partout.it | transparency page: no answer within 25 s |
 | 007066 | Sarre | website unreachable | – | – | website: no answer within 25 s |
 | 007067 | Torgnon | unknown platform | [www.comune.torgnon.ao.it](https://www.comune.torgnon.ao.it/it-it/amministrazione/amministrazione-trasparente) | ComWeb - www.epublic.it | – |
 | 007068 | Valgrisenche | website unreachable | – | – | website: no answer within 25 s |
@@ -688,7 +688,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 009011 | Boissano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 009012 | Borghetto Santo Spirito | unknown platform | [trasparenza.comune.borghettosantospirito.sv.it](https://trasparenza.comune.borghettosantospirito.sv.it/amministrazione-trasparente) | trasparenza.comune.borghettosantospirito.sv.it | – |
 | 009013 | Borgio Verezzi | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
-| 009017 | Calizzano | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 009017 | Calizzano | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
 | 009018 | Carcare | robots blocked | [carcare.halleyegov.it](https://carcare.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
 | 009023 | Cengio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 009024 | Ceriale | unknown platform | [atceriale.diaphanum.it](https://atceriale.diaphanum.it/amministrazione-trasparente) | atceriale.diaphanum.it | – |
@@ -723,7 +723,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 010003 | Bargagli | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010004 | Bogliasco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010005 | Borzonasca | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 010006 | Busalla | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 010006 | Busalla | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
 | 010007 | Camogli | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010009 | Campomorone | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010010 | Carasco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
@@ -753,7 +753,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 010044 | Portofino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010047 | Recco | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010048 | Rezzoaglio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 010050 | Rondanina | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 010050 | Rondanina | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
 | 010051 | Rossiglione | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010056 | Santo Stefano D'Aveto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 010059 | Sestri Levante | unknown platform | [atsestrilevante.diaphanum.it](https://atsestrilevante.diaphanum.it/amministrazione-trasparente) | atsestrilevante.diaphanum.it | – |
@@ -3433,11 +3433,11 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 071013 | Casalnuovo Monterotaro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 071016 | Castelluccio Valmaggiore | website unreachable | – | platform: parsec326 | website: HTTP 403 (platform recognised from DNS) |
 | 071025 | Ischitella | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 071026 | Isole Tremiti | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 071026 | Isole Tremiti | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
 | 071027 | Lesina | robots blocked | [lesina.halleyegov.it](https://lesina.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
 | 071028 | Lucera | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 071032 | Monteleone di Puglia | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
-| 071036 | Orta Nova | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 071032 | Monteleone di Puglia | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
+| 071036 | Orta Nova | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
 | 071037 | Panni | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 071038 | Peschici | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 071040 | Poggio Imperiale | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
@@ -3446,7 +3446,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 071047 | San Marco In Lamis | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 071048 | San Marco La Catola | website unreachable | – | platform: parsec326 | website: HTTP 403 (platform recognised from DNS) |
 | 071049 | San Nicandro Garganico | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 071050 | San Paolo di Civitate | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS) |
+| 071050 | San Paolo di Civitate | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
 | 071051 | San Severo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 071052 | Sant'Agata di Puglia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 071056 | Torremaggiore | robots blocked | [dgegovpa.it](https://dgegovpa.it/Torremaggiore/AmministrazioneTrasparente/AmministrazioneTrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
@@ -4104,7 +4104,6 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 102015 | Francica | website unreachable | – | – | website: no answer within 25 s |
 | 102017 | Jonadi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 102020 | Maierato | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 102021 | Mileto | website unreachable | – | – | website: no answer within 25 s |
 | 102024 | Nardodipace | website unreachable | – | – | website: no answer within 25 s |
 | 102025 | Nicotera | website unreachable | – | – | website: no answer within 25 s |
 | 102030 | Ricadi | website unreachable | – | – | website: the address does not exist (DNS) |
@@ -11733,7 +11732,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 102018 | Joppolo | [www.comune.joppolo.vv.it](https://www.comune.joppolo.vv.it/) | – | asmenet-av2 | available |
 | 102019 | Limbadi | [www.comune.limbadi.vv.it](https://www.comune.limbadi.vv.it/) | opencity | comuneweb | none |
 | 102020 | Maierato | [www.comune.maierato.vv.it](https://www.comune.maierato.vv.it/) | halley | halley | planned |
-| 102021 | Mileto | [www.comune.mileto.vv.it](https://www.comune.mileto.vv.it/) | – | – | – |
+| 102021 | Mileto | [www.comune.mileto.vv.it](https://www.comune.mileto.vv.it/) | – | comuneweb | none |
 | 102022 | Mongiana | [www.comune.mongiana.vv.it](https://www.comune.mongiana.vv.it/) | – | comuneweb | none |
 | 102023 | Monterosso Calabro | [comune.monterossocalabro.vv.it](https://comune.monterossocalabro.vv.it/it) | municipium | asmenet-av2 | available |
 | 102024 | Nardodipace | [www.comune.nardodipace.vv.it](https://www.comune.nardodipace.vv.it/) | – | – | – |

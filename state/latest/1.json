@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T04:00:55+00:00",
+  "updated_at": "2026-12-21T05:46:23+00:00",
   "urls": {
     "http://casalbore.openacta.it/index.php?action=index\u0026p=367\u0026event=vediallegato\u0026id=98\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=696": {
       "url": "http://casalbore.openacta.it/index.php?action=index\u0026p=367\u0026event=vediallegato\u0026id=98\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=696",
@@ -19,11 +19,11 @@
     "http://jcity.comune.villafranca.vr.it/web/trasparenza/trasparenza": {
       "url": "http://jcity.comune.villafranca.vr.it/web/trasparenza/trasparenza",
       "first_seen_at": "2026-12-20T09:00:27+00:00",
-      "last_checked_at": "2026-12-21T00:30:21+00:00",
+      "last_checked_at": "2026-12-21T05:46:23+00:00",
       "outcome": "timeout",
       "failing_since": "2026-12-20T09:00:27+00:00",
       "reason": "unreachable",
-      "failures": 3,
+      "failures": 4,
       "detail": "no answer within 30 s"
     },
     "http://salvitelle.openacta.it/index.php?action=index\u0026p=337\u0026event=vediallegato\u0026id=520\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=619": {

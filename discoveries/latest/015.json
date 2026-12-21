@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:27:00+00:00",
+  "updated_at": "2026-12-21T05:44:29+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -19108,10 +19108,10 @@
       "name": "Cesate",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://cesate.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T02:38:01+00:00",
+      "discovered_at": "2026-12-21T05:44:39+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -19119,10 +19119,10 @@
       "name": "Cologno Monzese",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://colognomonzese.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T02:38:03+00:00",
+      "discovered_at": "2026-12-21T05:44:39+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -21429,10 +21429,10 @@
       "name": "Dresano",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://dresano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T02:41:26+00:00",
+      "discovered_at": "2026-12-21T05:44:39+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -23653,10 +23653,10 @@
       "name": "Gorgonzola",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://gorgonzola.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T02:41:40+00:00",
+      "discovered_at": "2026-12-21T05:44:39+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -25733,10 +25733,10 @@
       "name": "Melegnano",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://melegnano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T02:41:44+00:00",
+      "discovered_at": "2026-12-21T05:44:40+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -47419,10 +47419,10 @@
       "name": "San Colombano al Lambro",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://sancolombanoallambro.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T02:52:35+00:00",
+      "discovered_at": "2026-12-21T05:44:40+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {

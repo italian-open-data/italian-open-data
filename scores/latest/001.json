@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T04:00:45+00:00",
+  "generated_at": "2026-12-21T05:46:14+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T04:00:55+00:00",
+  "links_checked_at": "2026-12-21T05:46:23+00:00",
   "municipalities": [
     {
       "istat_code": "001001",
@@ -20351,7 +20351,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-19T07:50:24+00:00"
+        "surveyed_at": "2026-12-21T05:25:04+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -77853,7 +77853,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-19T07:51:50+00:00"
+        "surveyed_at": "2026-12-21T05:25:06+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -87787,7 +87787,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-19T07:52:01+00:00"
+        "surveyed_at": "2026-12-21T05:25:08+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -90193,7 +90193,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T07:52:04+00:00"
+        "surveyed_at": "2026-12-21T05:25:08+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -154515,7 +154515,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T07:53:47+00:00"
+        "surveyed_at": "2026-12-21T05:25:13+00:00"
       },
       "links_total": 0,
       "links_working": 0,

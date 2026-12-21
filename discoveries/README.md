@@ -2,7 +2,7 @@
 
 # Discoveries
 
-Updated 2026-12-21 02:27 UTC · 1905 municipalities · sections map v0.1
+Updated 2026-12-21 05:44 UTC · 1905 municipalities · sections map v0.1
 
 What the platform adapters found, without any human help, in each municipality's *Amministrazione trasparente*. These are **proposals**: a person checks them before they become records.
 
@@ -1791,7 +1791,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Capistrano | **2026** PDF+ZIP | **2025** PDF | ≠ | **2024-Q1** PDF | ∅ | **2022** PDF | ∅ | (no period) | ∅ | **current** PDF | ∅ | **2022** PDF |
 | Filadelfia | ∅ | ∅ | ∅ | (no period) | – | (no period) | ∅ | (no period) | – | **current** | **current** | – |
 | Filogaso | **2025** PDF | **2024** PDF | ∅ | ∅ | – | **2012** PDF | **2013-Q4** PDF | ∅ | – | **current** PDF | ∅ | – |
-| Francavilla Angitola | transparency root: no answer within 25 s | | | | | | | | | | | |
+| Francavilla Angitola | – | – | ? | – | – | ? | – | – | – | ? | ? | ? |
 | Gerocarne | **2026** PDF+ZIP | **2025** PDF+ZIP | ∅ | ∅ | (no period) | **2025** PDF | ∅ | (no period) | – | ∅ | ∅ | – |
 | Joppolo | ? | ? | ? | ? | **2013** | ? | ? | ? | – | ? | ? | ∅ |
 | Monterosso Calabro | ∅ | ∅ | ∅ | ≠ | **2014** | ∅ | **2014*** PDF | ∅ | ∅ | ∅ | ∅ | ≠ |
@@ -1916,7 +1916,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Giba | ∅ | ∅ | **2026-Q1** XLS | **2025-Q3** PDF | **2026** | **2024** PDF | **2026-Q3** PDF | ∅ | **2027** P7M+PDF | **current** PDF | ∅ | **2026** DOCX+PDF+XLSX |
 | Santadi | **2026** | **2025** | **2025*** | **2025*** | (no period) | **2026** 2028 | **2026-Q1** | (no period) | **2025** PDF | **current** | **current** | **2025** |
 
-Found: **14479** of 19788 dataset searches.
+Found: **14479** of 19800 dataset searches.
 
 Datasets: A01 Bilancio di previsione · A02 Rendiconto di gestione (bilancio consuntivo) · A03 Dati sui pagamenti · A04 Indicatore di tempestività dei pagamenti · A05 Sovvenzioni, contributi, sussidi e vantaggi economici · A06 Dotazione organica e costo del personale · A07 Tassi di assenza del personale · A08 Beni immobili e gestione del patrimonio · A09 Opere pubbliche (programma triennale) · A10 Pianificazione e governo del territorio · A11 Informazioni ambientali · A12 Piano integrato di attività e organizzazione (PIAO)
 
@@ -59417,6 +59417,11 @@ Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzafiloga
   - 2013-Q2: assenze personale aprile-giugno 2013 — 1 files (PDF)
 - **A10** Pianificazione e governo del territorio ([section](http://trasparenzafilogaso.asmenet.it/index.php?action=index&p=295))
   - current: Deliberazione C.C. n. 30/2012 " Adozione Piano Strutturale Comunale" · Delibera C.C. n. 33-2012 " approvazione Piano Emergenza Comunale" · Schede tecniche — 12 files (PDF)
+
+### Francavilla Angitola (102014)
+
+Platform `asmenet-av2` · [Amministrazione trasparente](https://servizionline.asmecal.it/)
+
 
 ### Gerocarne (102016)
 

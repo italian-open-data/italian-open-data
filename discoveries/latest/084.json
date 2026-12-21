@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:58:22+00:00",
+  "updated_at": "2026-12-21T05:44:29+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -2602,10 +2602,10 @@
       "name": "Canicatti\u0027",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://canicatti.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-19T03:40:46+00:00",
+      "discovered_at": "2026-12-21T05:44:43+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 2,
+      "failures": 3,
       "datasets": []
     },
     {

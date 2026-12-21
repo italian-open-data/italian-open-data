@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:27:00+00:00",
+  "updated_at": "2026-12-21T05:44:29+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -2279,10 +2279,10 @@
       "name": "Arcore",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T02:33:19+00:00",
+      "discovered_at": "2026-12-21T05:44:43+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 1,
+      "failures": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -3438,10 +3438,10 @@
       "name": "Bernareggio",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T02:33:58+00:00",
+      "discovered_at": "2026-12-21T05:44:43+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 1,
+      "failures": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -22138,10 +22138,10 @@
       "name": "Muggio\u0027",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://muggio.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T02:43:05+00:00",
+      "discovered_at": "2026-12-21T05:44:45+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 1,
+      "failures": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -38608,10 +38608,10 @@
       "name": "Vimercate",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://vimercate.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T02:49:34+00:00",
+      "discovered_at": "2026-12-21T05:44:45+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 1,
+      "failures": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -38728,10 +38728,10 @@
       "name": "Busnago",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://busnago.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T02:49:35+00:00",
+      "discovered_at": "2026-12-21T05:44:46+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 1,
+      "failures": 2,
       "datasets": [
         {
           "dataset": "A01",

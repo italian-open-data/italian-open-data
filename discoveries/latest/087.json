@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:27:00+00:00",
+  "updated_at": "2026-12-21T05:44:29+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -20877,10 +20877,10 @@
       "name": "Pedara",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://pedara.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-19T03:40:47+00:00",
+      "discovered_at": "2026-12-21T05:44:44+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 2,
+      "failures": 3,
       "datasets": []
     },
     {

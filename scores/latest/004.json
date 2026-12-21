@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T04:00:45+00:00",
+  "generated_at": "2026-12-21T05:46:14+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T04:00:55+00:00",
+  "links_checked_at": "2026-12-21T05:46:23+00:00",
   "municipalities": [
     {
       "istat_code": "004001",
@@ -149916,7 +149916,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-19T08:01:09+00:00"
+        "surveyed_at": "2026-12-21T05:25:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -155491,7 +155491,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors)",
-        "surveyed_at": "2026-12-19T08:01:17+00:00"
+        "surveyed_at": "2026-12-21T05:25:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -157260,7 +157260,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: HTTP 302",
-        "surveyed_at": "2026-12-19T08:01:19+00:00"
+        "surveyed_at": "2026-12-21T05:25:33+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -161030,7 +161030,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: HTTP 302",
-        "surveyed_at": "2026-12-19T08:01:26+00:00"
+        "surveyed_at": "2026-12-21T05:25:33+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -176164,7 +176164,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "no usable website address in IndicePA",
-        "surveyed_at": "2026-12-19T08:01:47+00:00"
+        "surveyed_at": "2026-12-21T05:25:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -182322,7 +182322,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Authentication failed, see inner exception.)",
-        "surveyed_at": "2026-12-19T08:01:57+00:00"
+        "surveyed_at": "2026-12-21T05:25:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,

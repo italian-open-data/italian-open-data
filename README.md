@@ -27,8 +27,8 @@ and file fingerprints.
 | | |
 |---|---:|
 | Municipalities indexed | **7893** |
-| Datasets researched | **77703** of 236790 (32.8 %) |
-| Published · Missing · Not applicable · Closed to robots | 13567 · 2715 · 2 · 61419 |
+| Datasets researched | **77685** of 236790 (32.8 %) |
+| Published · Missing · Not applicable · Closed to robots | 13567 · 2715 · 2 · 61401 |
 | Links checked | 57471, working **70.8 %** |
 | Machine-readable files | **1.9 %** of working links (CSV, JSON, XML, GTFS…) |
 | Closed to robots | **3549** of 7893: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
@@ -4019,7 +4019,7 @@ and file fingerprints.
 | Milano 🔒 | 0 | 0 | 70 % |
 | Milazzo | – | – | 0 % |
 | Milena 🔒 | 0 | 0 | 70 % |
-| Mileto 🔒 | 0 | 0 | 70 % |
+| Mileto 🔒 | 0 | 0 | 40 % |
 | Milis | – | – | 0 % |
 | Militello Rosmarino | 58.7 | 100 | 40 % |
 | Militello in Val di Catania 🔒 | 0 | 0 | 70 % |
@@ -5930,7 +5930,7 @@ and file fingerprints.
 | Saint-Pierre 🔒 | 0 | 0 | 70 % |
 | Saint-denis 🔒 | 0 | 0 | 70 % |
 | Saint-nicolas 🔒 | 0 | 0 | 70 % |
-| Saint-vincent 🔒 | 0 | 0 | 70 % |
+| Saint-vincent 🔒 | 0 | 0 | 40 % |
 | Sala Baganza | 58.2 | 87.5 | 26.7 % |
 | Sala Biellese | – | – | 0 % |
 | Sala Bolognese | – | – | 0 % |
@@ -7933,7 +7933,7 @@ and file fingerprints.
 
 In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings](https://italian-open-data.github.io/italian-open-data/rankings.html)**: category A only, same size, full research only.
 
-**Platform survey** (7893 municipalities): platform recognised for 4740, robots.txt forbids automated access for 1340, website unreachable from the cloud for 1190 → [details](survey/README.md)
+**Platform survey** (7893 municipalities): platform recognised for 4741, robots.txt forbids automated access for 1340, website unreachable from the cloud for 1188 → [details](survey/README.md)
 
 📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data.
 <!-- iod:stats:end -->

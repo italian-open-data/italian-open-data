@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T04:00:45+00:00",
+  "generated_at": "2026-12-21T05:46:14+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T04:00:55+00:00",
+  "links_checked_at": "2026-12-21T05:46:23+00:00",
   "municipalities": [
     {
       "istat_code": "073001",
@@ -8142,7 +8142,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T23:51:47+00:00"
+        "surveyed_at": "2026-12-21T05:03:12+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -8752,7 +8752,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T23:51:50+00:00"
+        "surveyed_at": "2026-12-21T05:03:17+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -11192,7 +11192,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T23:51:52+00:00"
+        "surveyed_at": "2026-12-21T05:03:21+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -11802,7 +11802,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T23:51:52+00:00"
+        "surveyed_at": "2026-12-21T05:03:23+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -14473,7 +14473,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid)",
-        "surveyed_at": "2026-12-18T23:51:54+00:00"
+        "surveyed_at": "2026-12-21T05:03:24+00:00"
       },
       "links_total": 0,
       "links_working": 0,

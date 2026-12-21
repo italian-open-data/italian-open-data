@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:27:00+00:00",
+  "updated_at": "2026-12-21T05:44:29+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -12380,10 +12380,10 @@
       "name": "Faloppio",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsfaloppio/portale/delibere/deliberericerca.aspx?P=700\u0026ANNO=2025\u0026CATEGORIA=1",
-      "discovered_at": "2026-12-21T03:41:28+00:00",
+      "discovered_at": "2026-12-21T05:44:57+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -17303,10 +17303,10 @@
       "name": "Lurago D\u0027erba",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://luragoderba.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T03:43:46+00:00",
+      "discovered_at": "2026-12-21T05:44:59+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -18795,10 +18795,10 @@
       "name": "Mariano Comense",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://marianocomense.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T03:44:12+00:00",
+      "discovered_at": "2026-12-21T05:45:00+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -18915,10 +18915,10 @@
       "name": "Montano Lucino",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://montanolucino.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T03:44:13+00:00",
+      "discovered_at": "2026-12-21T05:45:02+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 2,
+      "failures": 3,
       "datasets": [
         {
           "dataset": "A01",

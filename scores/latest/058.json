@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T04:00:45+00:00",
+  "generated_at": "2026-12-21T05:46:14+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T04:00:55+00:00",
+  "links_checked_at": "2026-12-21T05:46:23+00:00",
   "municipalities": [
     {
       "istat_code": "058001",
@@ -7308,7 +7308,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid)",
-        "surveyed_at": "2026-12-19T03:37:28+00:00"
+        "surveyed_at": "2026-12-21T04:59:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -9148,7 +9148,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:37:28+00:00"
+        "surveyed_at": "2026-12-21T04:59:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -11696,7 +11696,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:37:30+00:00"
+        "surveyed_at": "2026-12-21T04:59:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -13184,7 +13184,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:37:34+00:00"
+        "surveyed_at": "2026-12-21T04:59:50+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -22990,7 +22990,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-19T03:37:47+00:00"
+        "surveyed_at": "2026-12-21T04:59:51+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -25052,7 +25052,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-19T03:37:47+00:00"
+        "surveyed_at": "2026-12-21T04:59:51+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -26255,7 +26255,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:37:48+00:00"
+        "surveyed_at": "2026-12-21T04:59:51+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -32299,7 +32299,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:37:52+00:00"
+        "surveyed_at": "2026-12-21T04:59:55+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -33573,7 +33573,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:37:58+00:00"
+        "surveyed_at": "2026-12-21T05:00:19+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -39921,7 +39921,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:38:00+00:00"
+        "surveyed_at": "2026-12-21T05:00:20+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -42032,7 +42032,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-19T03:38:04+00:00"
+        "surveyed_at": "2026-12-21T05:00:20+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -42669,7 +42669,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from DNS)",
-        "surveyed_at": "2026-12-19T03:38:14+00:00"
+        "surveyed_at": "2026-12-21T05:00:26+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -43279,7 +43279,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:38:22+00:00"
+        "surveyed_at": "2026-12-21T05:00:30+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -45170,7 +45170,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:38:29+00:00"
+        "surveyed_at": "2026-12-21T05:00:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -47863,7 +47863,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:38:31+00:00"
+        "surveyed_at": "2026-12-21T05:00:50+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -48500,7 +48500,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-19T03:38:45+00:00"
+        "surveyed_at": "2026-12-21T05:00:57+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -49137,7 +49137,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-19T03:38:46+00:00"
+        "surveyed_at": "2026-12-21T05:00:57+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -53880,7 +53880,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-19T03:38:46+00:00"
+        "surveyed_at": "2026-12-21T05:00:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -54517,7 +54517,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:38:53+00:00"
+        "surveyed_at": "2026-12-21T05:01:00+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -57418,7 +57418,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-19T03:38:56+00:00"
+        "surveyed_at": "2026-12-21T05:01:07+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -60319,7 +60319,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:38:59+00:00"
+        "surveyed_at": "2026-12-21T05:01:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -61593,7 +61593,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:39:01+00:00"
+        "surveyed_at": "2026-12-21T05:01:20+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -62796,7 +62796,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors)",
-        "surveyed_at": "2026-12-19T03:39:05+00:00"
+        "surveyed_at": "2026-12-21T05:01:20+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -64043,7 +64043,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-19T03:39:07+00:00"
+        "surveyed_at": "2026-12-21T05:01:21+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -65317,7 +65317,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:39:09+00:00"
+        "surveyed_at": "2026-12-21T05:01:23+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -70107,7 +70107,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-19T03:39:23+00:00"
+        "surveyed_at": "2026-12-21T05:01:30+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -72745,7 +72745,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:39:24+00:00"
+        "surveyed_at": "2026-12-21T05:01:31+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -74019,7 +74019,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: HTTP 301",
-        "surveyed_at": "2026-12-19T03:39:29+00:00"
+        "surveyed_at": "2026-12-21T05:01:46+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -77079,7 +77079,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:39:30+00:00"
+        "surveyed_at": "2026-12-21T05:01:47+00:00"
       },
       "links_total": 0,
       "links_working": 0,

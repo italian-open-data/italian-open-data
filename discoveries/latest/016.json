@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:27:00+00:00",
+  "updated_at": "2026-12-21T05:44:29+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1332,10 +1332,10 @@
       "name": "Albino",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://albino.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T02:57:07+00:00",
+      "discovered_at": "2026-12-21T05:44:40+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -11947,10 +11947,10 @@
       "name": "Calcio",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://calcio.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T03:03:55+00:00",
+      "discovered_at": "2026-12-21T05:44:40+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -19164,10 +19164,10 @@
       "name": "Clusone",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://clusone.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T03:09:04+00:00",
+      "discovered_at": "2026-12-21T05:44:41+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -35673,10 +35673,10 @@
       "name": "Gandino",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://gandino.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T03:15:27+00:00",
+      "discovered_at": "2026-12-21T05:44:41+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -62023,10 +62023,10 @@
       "name": "Pumenengo",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://pumenengo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T03:27:11+00:00",
+      "discovered_at": "2026-12-21T05:44:41+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -69727,10 +69727,10 @@
       "name": "Sovere",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://www.comune.sovere.bg.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T03:30:32+00:00",
+      "discovered_at": "2026-12-21T05:44:41+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -72977,10 +72977,10 @@
       "name": "Treviolo",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://treviolo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T03:32:25+00:00",
+      "discovered_at": "2026-12-21T05:44:42+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {

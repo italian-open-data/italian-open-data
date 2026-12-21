@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T04:00:45+00:00",
+  "generated_at": "2026-12-21T05:46:14+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T04:00:55+00:00",
+  "links_checked_at": "2026-12-21T05:46:23+00:00",
   "municipalities": [
     {
       "istat_code": "061001",
@@ -11392,7 +11392,7 @@
         "scope": "transparency",
         "reason": "not_found",
         "problem": "transparency page: HTTP 404",
-        "surveyed_at": "2026-12-18T09:00:21+00:00"
+        "surveyed_at": "2026-12-21T05:25:25+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -29321,7 +29321,7 @@
         "scope": "transparency",
         "reason": "not_found",
         "problem": "transparency page: HTTP 404",
-        "surveyed_at": "2026-12-18T09:00:46+00:00"
+        "surveyed_at": "2026-12-21T05:25:29+00:00"
       },
       "links_total": 0,
       "links_working": 0,
