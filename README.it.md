@@ -7996,6 +7996,7 @@ Il repository, i file YAML e il codice sono in inglese, per dare al progetto un'
 internazionale e permettere a chiunque di riusarlo o di contribuire. La documentazione principale è
 tradotta in italiano nella cartella [`docs/it/`](docs/it/):
 
+- [Roadmap](docs/it/ROADMAP.md): i traguardi, dalla raccolta dei dati al gioco e al portale
 - [Piano d'azione](docs/it/PIANO.md)
 - [Metodologia del punteggio](docs/it/METODOLOGIA.md)
 - [Punti aperti](docs/it/PUNTI-APERTI.md): questioni messe da parte per più avanti
