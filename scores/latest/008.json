@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T00:30:09+00:00",
+  "generated_at": "2026-12-21T04:00:45+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T00:30:21+00:00",
+  "links_checked_at": "2026-12-21T04:00:55+00:00",
   "municipalities": [
     {
       "istat_code": "008001",
@@ -12,20 +12,22 @@
       "region": "Liguria",
       "size_class": "small",
       "directory": "territories/07-liguria/008-imperia/008001-airole",
-      "census_progress": 0,
+      "publication_index": 4.8,
+      "coverage_index": 8.3,
+      "census_progress": 40,
       "categories": {
-        "A": null,
+        "A": 4.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
+      "published": 12,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 37,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -35,16 +37,67 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008001-airole/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/bilancio%20di%20%20previsione%20QUADRO%20GENERALE%20RIASSUNTIVO%20Anno%202024-2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/_2024-000303-4%20Bilancio%20di%20previsione%202025-2027.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/_2024-000303-3%20Nota%20integrativa%20al%20bilancio%20di%20previsione%202025-2026-2027.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/2025-000294-4%20BILANCIO%20PREVISIONE%20AIROLE%202026-2028.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/2025-000294-3%20NOTA%20INTEGRATIVA%202026-2028.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A02",
@@ -54,16 +107,62 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008001-airole/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/Delibera%20di%20approvazione.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/Rendiconto%202022.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/_2025-000115-1%20Rendiconto%20esercizio%202024.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/rendiconto%202025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A03",
@@ -73,16 +172,57 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008001-airole/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/Pagamenti2025_1-Comune%20di%20Airole.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/Pagamenti2025_2-Comune%20di%20Airole.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/Pagamenti2025_3-Comune%20di%20Airole.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -92,16 +232,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008001-airole/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/INDICATOREPAGAMENTI2tri.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/INDICATOREPAGAMENTIvtri.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/INDICATOREPAGAMENTIANNO2022.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -111,16 +292,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 43.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
+          "latest_available_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/07-liguria/008-imperia/008001-airole/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -130,16 +341,72 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008001-airole/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/modello_2021_C_295_1_RALN.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/deliberafabbisognopersonale22-24.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/Calcolocapacitassunzionali-Fabbisognooccupazionale2022-2024.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/modello_2022_C_295_1_RALN.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/fabbisognopersonale.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/modello_2023_C_295_1_RALN.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -149,16 +416,57 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024-Q2",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008001-airole/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/tabella_tassi_di_assenze_Airole.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/tassi%20airole.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/tabella_tassi_di_assenze_2%20TRI%2024%20AIROLE.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -168,16 +476,52 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008001-airole/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/DUP_2019_2021.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/2025-000248-1%20Acquisto%20di%20due%20particelle%20di%20terreno.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -187,16 +531,57 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008001-airole/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/ELENCO%20OPERE%20DA%20REALIZZARE%20TRIENNIO%202023-2024-2025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/_2024-000268-1%20piano%20oopp.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/2025-000247-1%20PROGRAMMA%20TRIENNALE%20LAVORI%20PUBBLICI.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -206,14 +591,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008001-airole/datasets/A10-town-planning.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/interventodoc.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/intervento3.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/intervento4.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A11",
@@ -223,14 +641,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008001-airole/datasets/A11-environmental-information.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/pef21doc.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/AIROLEpef2021f.xlsx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/approvazionepef.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A12",
@@ -240,16 +691,47 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008001-airole/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/_2025-000019-4%20ptpct.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -16122,19 +16604,21 @@
       "region": "Liguria",
       "size_class": "small",
       "directory": "territories/07-liguria/008-imperia/008023-cosio-d-arroscia",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 1,
+      "missing": 10,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 0,
+      "links_total": 1,
       "links_working": 0,
       "datasets": [
         {
@@ -16145,8 +16629,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -16154,7 +16639,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008023-cosio-d-arroscia/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A02",
@@ -16164,8 +16651,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -16173,7 +16661,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008023-cosio-d-arroscia/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A03",
@@ -16183,16 +16673,47 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2021-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008023-cosio-d-arroscia/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.cosiodarroscia.im.it/portals/1765/SiscomArchivio/8/stock_debito_dati_al_01_02_2021.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -16202,8 +16723,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -16211,7 +16733,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008023-cosio-d-arroscia/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payment timeliness indicator\u0022 as CSV."
+          ]
         },
         {
           "id": "A05",
@@ -16221,8 +16745,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -16230,7 +16755,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008023-cosio-d-arroscia/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -16240,8 +16767,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -16249,7 +16777,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008023-cosio-d-arroscia/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff headcount and cost\u0022 as CSV."
+          ]
         },
         {
           "id": "A07",
@@ -16278,8 +16808,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -16287,7 +16818,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008023-cosio-d-arroscia/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
+          ]
         },
         {
           "id": "A09",
@@ -16297,8 +16830,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -16306,7 +16840,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008023-cosio-d-arroscia/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -16316,14 +16852,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008023-cosio-d-arroscia/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -16333,14 +16872,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008023-cosio-d-arroscia/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -16350,8 +16892,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -16359,7 +16902,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008023-cosio-d-arroscia/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Integrated activity and organisation plan (PIAO)\u0022 as PDF."
+          ]
         },
         {
           "id": "B01",
@@ -16688,20 +17233,22 @@
       "region": "Liguria",
       "size_class": "small",
       "directory": "territories/07-liguria/008-imperia/008024-costarainera",
-      "census_progress": 0,
+      "publication_index": 6.4,
+      "coverage_index": 9.1,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 6.4,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 4,
+      "missing": 7,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 10,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -16711,8 +17258,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -16720,7 +17268,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008024-costarainera/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A02",
@@ -16730,8 +17280,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -16739,7 +17290,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008024-costarainera/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A03",
@@ -16749,8 +17302,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -16758,7 +17312,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008024-costarainera/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payments data\u0022 as CSV."
+          ]
         },
         {
           "id": "A04",
@@ -16768,8 +17324,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -16777,7 +17334,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008024-costarainera/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payment timeliness indicator\u0022 as CSV."
+          ]
         },
         {
           "id": "A05",
@@ -16787,16 +17346,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 55.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/07-liguria/008-imperia/008024-costarainera/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -16806,8 +17395,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -16815,7 +17405,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008024-costarainera/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff headcount and cost\u0022 as CSV."
+          ]
         },
         {
           "id": "A07",
@@ -16825,16 +17417,57 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008024-costarainera/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/modello_2020_C_2664_1_ass.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/modello_2021_C_2664_1_ass.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/modello_2022_C_2664_1_ass.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -16844,16 +17477,57 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008024-costarainera/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/2022-000189-1pianoalienazionievalorizzazioniimmobili.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/2023-000120-1pianoalienazionivalorizzazioniimmobiliari.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/Pianodellealienazionievalorizzazioniimmobili2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -16863,16 +17537,57 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008024-costarainera/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/2023-000119-2Programmatriennaledelleoperepubbliche2023-2025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/Programmatriennaledeilavoripubblici2024-2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/_GC-2024-00045-A2appendicealdups-pianotriennaleoopp.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -16882,14 +17597,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008024-costarainera/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -16899,14 +17617,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008024-costarainera/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -46714,20 +47435,22 @@
       "region": "Liguria",
       "size_class": "medium",
       "directory": "territories/07-liguria/008-imperia/008065-ventimiglia",
-      "census_progress": 0,
+      "publication_index": 7.2,
+      "coverage_index": 8.3,
+      "census_progress": 40,
       "categories": {
-        "A": null,
+        "A": 7.2,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 1,
+      "missing": 11,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 1,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -46737,8 +47460,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -46746,7 +47470,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008065-ventimiglia/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A02",
@@ -46756,8 +47482,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -46765,7 +47492,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008065-ventimiglia/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A03",
@@ -46775,8 +47504,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -46784,7 +47514,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008065-ventimiglia/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payments data\u0022 as CSV."
+          ]
         },
         {
           "id": "A04",
@@ -46794,8 +47526,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -46803,7 +47536,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008065-ventimiglia/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payment timeliness indicator\u0022 as CSV."
+          ]
         },
         {
           "id": "A05",
@@ -46813,16 +47548,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 65,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
+          "latest_available_period": "2027",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/07-liguria/008-imperia/008065-ventimiglia/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -46832,8 +47596,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -46841,7 +47606,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008065-ventimiglia/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff headcount and cost\u0022 as CSV."
+          ]
         },
         {
           "id": "A07",
@@ -46851,8 +47618,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -46860,7 +47628,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008065-ventimiglia/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff absence rates\u0022 as CSV."
+          ]
         },
         {
           "id": "A08",
@@ -46870,8 +47640,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -46879,7 +47650,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008065-ventimiglia/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
+          ]
         },
         {
           "id": "A09",
@@ -46889,8 +47662,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -46898,7 +47672,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008065-ventimiglia/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -46908,14 +47684,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008065-ventimiglia/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -46925,14 +47704,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008065-ventimiglia/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -46942,8 +47724,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -46951,7 +47734,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008065-ventimiglia/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Integrated activity and organisation plan (PIAO)\u0022 as PDF."
+          ]
         },
         {
           "id": "B01",

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Masio"
+landing_page: https://www.comune.masio.al.it/Menu?IDDettaglio=273193
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.masio.al.it/portals/1989/SiscomArchivio/8/Masio%20DGC%2022%20del%2027_03_26%20ApprRendiconto25.PDF
+        declared_format: PDF
+      - url: https://www.comune.masio.al.it/portals/1989/SiscomArchivio/8/Masio%20DGC%2022%20del%2027_03_26%20Rendiconto25Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.masio.al.it/portals/1989/SiscomArchivio/8/Masio%20DGC%2022%20del%2027_03_26%20Rendiconto25Spese.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.masio.al.it/portals/1989/SiscomArchivio/8/Masio%20Rendiconto24%20GestioneEntrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.masio.al.it/portals/1989/SiscomArchivio/8/Masio%20Rendiconto24%20GestioneSpese.pdf
+        declared_format: PDF
+      - url: https://www.comune.masio.al.it/portals/1989/SiscomArchivio/8/Masio%20Rendiconto24%20QuadroGeneraleRiassuntivo.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.masio.al.it/portals/1989/SiscomArchivio/8/Masio%20Rendiconto%2023%20Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.masio.al.it/portals/1989/SiscomArchivio/8/Masio%20Rendiconto%2023%20Spese.pdf
+        declared_format: PDF
+      - url: https://www.comune.masio.al.it/portals/1989/SiscomArchivio/8/Masio%20Rendiconto%2023%20Quadro.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 13 subsections read. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

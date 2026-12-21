@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mirabello Monferrato"
+landing_page: https://www.comune.mirabellomonferrato.al.it/Menu?IDDettaglio=311588
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.mirabellomonferrato.al.it/portals/2225/SiscomArchivio/8/parereorganodirevisione.pdf
+        declared_format: PDF
+      - url: https://www.comune.mirabellomonferrato.al.it/portals/2225/SiscomArchivio/8/RelazioneRendiconto118_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.mirabellomonferrato.al.it/portals/2225/SiscomArchivio/8/CC16RendicontoGestione.pdf
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.mirabellomonferrato.al.it/portals/2225/SiscomArchivio/8/parererevisore.pdf
+        declared_format: PDF
+      - url: https://www.comune.mirabellomonferrato.al.it/portals/2225/SiscomArchivio/8/RelazioneRendiconto118.pdf
+        declared_format: PDF
+      - url: https://www.comune.mirabellomonferrato.al.it/portals/2225/SiscomArchivio/8/CC18ApprovazioneRendicontodiGestione.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. 2 more publications whose title gives no period, e.g. 'Relazione al Rendiconto'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

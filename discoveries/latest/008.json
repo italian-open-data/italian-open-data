@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:58:22+00:00",
+  "updated_at": "2026-12-21T02:27:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8,11 +8,943 @@
       "name": "Airole",
       "platform": "siscom",
       "transparency_url": "https://comune.airole.im.it/Menu?IDVoceMenu=221463",
-      "discovered_at": "2026-12-20T00:05:46+00:00",
-      "problem": "transparency root: no answer within 25 s",
-      "reason": "unreachable",
-      "failures": 1,
-      "datasets": []
+      "discovered_at": "2026-12-21T03:21:15+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.airole.im.it/Menu?IDDettaglio=221538"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2026-2028",
+                  "published_on": "2025-12-23",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/2025-000294-4%20BILANCIO%20PREVISIONE%20AIROLE%202026-2028.pdf",
+                      "name": "Bilancio di previsione 2026-2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Nota integrativa al bilancio di previsione 2026-2028",
+                  "published_on": "2025-12-23",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/2025-000294-3%20NOTA%20INTEGRATIVA%202026-2028.PDF",
+                      "name": "Nota integrativa al bilancio di previsione 2026-2028",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2025-2027",
+                  "published_on": "2025-02-22",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/_2024-000303-4%20Bilancio%20di%20previsione%202025-2027.PDF",
+                      "name": "Bilancio di previsione 2025-2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Nota integrativa al bilancio di previsione 2025-2027",
+                  "published_on": "2025-02-22",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/_2024-000303-3%20Nota%20integrativa%20al%20bilancio%20di%20previsione%202025-2026-2027.PDF",
+                      "name": "Nota integrativa al bilancio di previsione 2025-2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione QUADRO GENERALE RIASSUNTIVO Anno 2024-2026",
+                  "published_on": "2024-01-02",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/bilancio%20di%20%20previsione%20QUADRO%20GENERALE%20RIASSUNTIVO%20Anno%202024-2026.pdf",
+                      "name": "Bilancio di previsione QUADRO GENERALE RIASSUNTIVO Anno 2024-2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Nota integrativa Bilancio di previsione 21.23",
+            "Nota integrativa bilancio previsione 24-26",
+            "Nota integrativa bilancio previsione parte contabile 24-26",
+            "Nota integrativa bilancio previsione descrittiva 24-26"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.airole.im.it/Menu?IDDettaglio=221538"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2025",
+                  "published_on": "2026-05-26",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/rendiconto%202025.pdf",
+                      "name": "Rendiconto 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto esercizio 2024",
+                  "published_on": "2025-05-19",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/_2025-000115-1%20Rendiconto%20esercizio%202024.PDF",
+                      "name": "Rendiconto esercizio 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Delibera di approvazione del Rendiconto 2022",
+                  "published_on": "2023-07-12",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/Delibera%20di%20approvazione.pdf",
+                      "name": "Delibera di approvazione del Rendiconto 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rendiconto 2022",
+                  "published_on": "2023-07-12",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/Rendiconto%202022.pdf",
+                      "name": "Rendiconto 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.airole.im.it/Menu?IDDettaglio=221550"
+          ],
+          "editions": [
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti - 3\u00B0 trimestre 2025",
+                  "published_on": "2025-10-29",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/Pagamenti2025_3-Comune%20di%20Airole.CSV",
+                      "name": "Dati sui pagamenti - 3\u00B0 trimestre 2025",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti - 2\u00B0 trimestre 2025",
+                  "published_on": "2025-07-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/Pagamenti2025_2-Comune%20di%20Airole.CSV",
+                      "name": "Dati sui pagamenti - 2\u00B0 trimestre 2025",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti - 1\u00B0 trimestre 2025",
+                  "published_on": "2025-04-24",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/Pagamenti2025_1-Comune%20di%20Airole.CSV",
+                      "name": "Dati sui pagamenti - 1\u00B0 trimestre 2025",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "IMPORTO DEI PAGAMENTI EFFETTUATI DOPO LA SCADENZA DEL 31/12/2022",
+            "Pagamenti 22 4 semestre PDF",
+            "Pagamenti 22 3 semestre PDF",
+            "Pagamenti 22 1 semestre PDF"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.airole.im.it/Menu?IDDettaglio=221552"
+          ],
+          "editions": [
+            {
+              "period": "2022-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 dei pagamenti IV trimestre 2022",
+                  "published_on": "2023-02-06",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/INDICATOREPAGAMENTIvtri.pdf",
+                      "name": "Indicatore di tempestivit\u00E0 dei pagamenti IV trimestre 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE DI TEMPESTIVITA\u2019 2 trimestre 2022",
+                  "published_on": "2022-07-19",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/INDICATOREPAGAMENTI2tri.pdf",
+                      "name": "INDICATORE DI TEMPESTIVITA\u2019 2 trimestre 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE DI TEMPESTIVITA\u0027 ANNO 2022",
+                  "published_on": "2023-02-06",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/INDICATOREPAGAMENTIANNO2022.pdf",
+                      "name": "INDICATORE DI TEMPESTIVITA\u0027 ANNO 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "INDICATORE PAGAMENTI 3 Trimestre 22",
+            "INDICATORE DI TEMPESTIVITA\u2019 4 trimestre 20"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.airole.im.it/Menu?IDDettaglio=221537"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 2,
+          "withheld_formats": [
+            "PDF"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.airole.im.it/Menu?IDDettaglio=221513"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programmazione triennale del fabbisogno personale 2023-25",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/fabbisognopersonale.pdf",
+                      "name": "Programmazione triennale del fabbisogno personale 2023-25",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto Annuale del Personale - Anno 2023",
+                  "published_on": "2025-07-18",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/modello_2023_C_295_1_RALN.pdf",
+                      "name": "Conto Annuale del Personale - Anno 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "FABBISOGNO PERSONALE - TRIENNIO 2022/2024. APPROVAZIONE.",
+                  "published_on": "2022-03-14",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/deliberafabbisognopersonale22-24.PDF",
+                      "name": "FABBISOGNO PERSONALE - TRIENNIO 2022/2024. APPROVAZIONE.",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Calcolo capacit\u00E0 assunzionali - Fabbisogno occupazionale 2022-2024",
+                  "published_on": "2022-03-14",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/Calcolocapacitassunzionali-Fabbisognooccupazionale2022-2024.PDF",
+                      "name": "Calcolo capacit\u00E0 assunzionali - Fabbisogno occupazionale 2022-2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto Annuale del Personale 2022",
+                  "published_on": "2023-11-10",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/modello_2022_C_295_1_RALN.pdf",
+                      "name": "Conto Annuale del Personale 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto Annuale del Personale 2021",
+                  "published_on": "2022-09-08",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/modello_2021_C_295_1_RALN.pdf",
+                      "name": "Conto Annuale del Personale 2021",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.airole.im.it/Menu?IDDettaglio=221515"
+          ],
+          "editions": [
+            {
+              "period": "2024-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza 2\u00B0 trimestre 2024",
+                  "published_on": "2024-08-02",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/tabella_tassi_di_assenze_2%20TRI%2024%20AIROLE.pdf",
+                      "name": "Tassi di assenza 2\u00B0 trimestre 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza 1\u00B0 trimestre 2024",
+                  "published_on": "2024-05-07",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/tassi%20airole.pdf",
+                      "name": "Tassi di assenza 1\u00B0 trimestre 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza 4\u00B0 trimestre 2023",
+                  "published_on": "2024-01-25",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/tabella_tassi_di_assenze_Airole.pdf",
+                      "name": "Tassi di assenza 4\u00B0 trimestre 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.airole.im.it/Menu?IDDettaglio=221540"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DCC n. 19/2025 - Acquisto di due particelle di terreno",
+                  "published_on": "2025-10-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/2025-000248-1%20Acquisto%20di%20due%20particelle%20di%20terreno.PDF",
+                      "name": "DCC n. 19/2025 - Acquisto di due particelle di terreno",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2019",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano delle Alienazioni 2019",
+                  "published_on": "2024-01-08",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/DUP_2019_2021.pdf",
+                      "name": "Piano delle Alienazioni 2019",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.airole.im.it/Menu?IDDettaglio=221555"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale lavori pubblici 2026-2027-2028",
+                  "published_on": "2025-10-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/2025-000247-1%20PROGRAMMA%20TRIENNALE%20LAVORI%20PUBBLICI.PDF",
+                      "name": "Programma triennale lavori pubblici 2026-2027-2028",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Deliberazione del Consiglio Comunale N.39 del 20/11/2024",
+                  "published_on": "2024-11-22",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/_2024-000268-1%20piano%20oopp.PDF",
+                      "name": "Deliberazione del Consiglio Comunale N.39 del 20/11/2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ELENCO OPERE DA REALIZZARE TRIENNIO 2023-2024-2025",
+                  "published_on": "2023-09-20",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/ELENCO%20OPERE%20DA%20REALIZZARE%20TRIENNIO%202023-2024-2025.pdf",
+                      "name": "ELENCO OPERE DA REALIZZARE TRIENNIO 2023-2024-2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "AGGIORNAMENTO DEL PIANO TRIENNALE OPERE PUBBLICHE 22-24",
+            "PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE n. 2",
+            "PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE n. 3",
+            "scheda 1 variazione",
+            "scheda 2 variazione",
+            "scheda 3 variazione"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.airole.im.it/Menu?IDDettaglio=221487"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 10,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "LAVORI DI MESSA IN SICUREZZA DI TRATTI DISSESTATI",
+                  "published_on": "2022-10-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/interventodoc.pdf",
+                      "name": "LAVORI DI MESSA IN SICUREZZA DI TRATTI DISSESTATI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "OPERE DI MIGLIORAMENTO SISMICO DEL PALAZZO COMUNALE",
+                  "published_on": "2022-10-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/intervento3.pdf",
+                      "name": "OPERE DI MIGLIORAMENTO SISMICO DEL PALAZZO COMUNALE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "MANUTENZIONE STRAORDINARIA ARREDO URBANO NEGLI ABITATI DI AIROLE",
+                  "published_on": "2022-10-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/intervento4.pdf",
+                      "name": "MANUTENZIONE STRAORDINARIA ARREDO URBANO NEGLI ABITATI DI AIROLE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RECUPERO ANTICO SENTIERO DELLA LAVANDA",
+                  "published_on": "2021-06-01",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/recuperoanticosentiero.PDF",
+                      "name": "RECUPERO ANTICO SENTIERO DELLA LAVANDA",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "INTERVENTO PER ABBATTIMENTO DI BARRIERE ARCHITETTONICHE NEI PUBBLICI SERVIZI IGIENICI",
+                  "published_on": "2022-10-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/intervento6.pdf",
+                      "name": "INTERVENTO PER ABBATTIMENTO DI BARRIERE ARCHITETTONICHE NEI PUBBLICI SERVIZI IGIENICI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "INTERVENTO DI MANUTENZIONE",
+                  "published_on": "2019-04-17",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/INTERVENTODIMANUTENZIONE.pdf",
+                      "name": "INTERVENTO DI MANUTENZIONE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "URBANIZZAZIONE \u00B7 PIANI REGOLATORI E ONERI",
+                  "published_on": "2022-11-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/URBANIZZAZIONE_001.pdf",
+                      "name": "URBANIZZAZIONE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "NORMATIVA AMBIENTALE : ORGANISMO TERRITORIALE ELEMENTARE \u00B7 PIANI REGOLATORI E ONERI",
+                  "published_on": "2022-11-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/NORMATIVA-AMBIENTALE_001.pdf",
+                      "name": "NORMATIVA AMBIENTALE : ORGANISMO TERRITORIALE ELEMENTARE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "NORMATIVA DI ZONA ADEGUAMENTO ALLA PROVINCIA MODIFICATO 2015 \u00B7 PIANI REGOLATORI E ONERI",
+                  "published_on": "2022-11-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/NORMATIVA-DI-ZONA-ADEGUAMENTO-ALLA-PROVINCIA-MODIFICATO-021215_001.pdf",
+                      "name": "NORMATIVA DI ZONA ADEGUAMENTO ALLA PROVINCIA MODIFICATO 2015",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "NORMATIVA-GENERALE-MODIFICATA-ART_14 \u00B7 PIANI REGOLATORI E ONERI",
+                  "published_on": "2022-11-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/NORMATIVA-AMBIENTALE_002.pdf",
+                      "name": "NORMATIVA-GENERALE-MODIFICATA-ART_14",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.airole.im.it/Menu?IDDettaglio=221488"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano Economico Finanziario servizio rifiuti 2021",
+                  "published_on": "2021-11-18",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/pef21doc.pdf",
+                      "name": "Piano Economico Finanziario servizio rifiuti 2021",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PEF 2021",
+                  "published_on": "2021-11-22",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/AIROLEpef2021f.xlsx",
+                      "name": "PEF 2021",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano Economico Finanziario servizio rifiuti 2022",
+                  "published_on": "2022-05-30",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/approvazionepef.PDF",
+                      "name": "Piano Economico Finanziario servizio rifiuti 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PEF 2022",
+                  "published_on": "2022-05-30",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/pef.PDF",
+                      "name": "PEF 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera di Consiglio Comunale N\u00B0 16 del 30/07/26",
+                  "published_on": "2026-07-31",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/2026-000159-1_Unisci.pdf",
+                      "name": "Delibera di Consiglio Comunale N\u00B0 16 del 30/07/26",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ELENCO AREE PERCORSE DAL FUOCO DA GENNAIO 2008 A DICEMBRE 2022",
+                  "published_on": "2023-08-02",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/ELENCO%20AREE%20PERCORSE%20DAL%20FUOCO.xls",
+                      "name": "ELENCO AREE PERCORSE DAL FUOCO DA GENNAIO 2008 A DICEMBRE 2022",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.airole.im.it/Menu?IDDettaglio=221499",
+            "https://comune.airole.im.it/Menu?IDDettaglio=221557",
+            "https://comune.airole.im.it/Menu?IDDettaglio=221522"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano Triennale di Prevenzione della Corruzione e per la Trasparenza - Allegato al PIAO 2025/2027",
+                  "published_on": "2025-02-13",
+                  "documents": [
+                    {
+                      "url": "https://comune.airole.im.it/portals/1830/SiscomArchivio/8/_2025-000019-4%20ptpct.PDF",
+                      "name": "Piano Triennale di Prevenzione della Corruzione e per la Trasparenza - Allegato al PIAO 2025/2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "008003",
@@ -3546,11 +4478,157 @@
       "name": "Borghetto d\u0027Arroscia",
       "platform": "siscom",
       "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10222",
-      "discovered_at": "2026-12-20T00:07:44+00:00",
-      "problem": "transparency root: no answer within 25 s",
-      "reason": "unreachable",
-      "failures": 1,
-      "datasets": []
+      "discovered_at": "2026-12-21T03:21:45+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233343\u0026Portale=10222"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233343\u0026Portale=10222"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233355\u0026Portale=10222"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233357\u0026Portale=10222"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233342\u0026Portale=10222"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233318\u0026Portale=10222"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233320\u0026Portale=10222"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233345\u0026Portale=10222"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233360\u0026Portale=10222"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233299\u0026Portale=10222"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233300\u0026Portale=10222"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233304\u0026Portale=10222",
+            "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233366\u0026Portale=10222",
+            "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=233327\u0026Portale=10222"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        }
+      ]
     },
     {
       "istat_code": "008012",
@@ -10019,22 +11097,604 @@
       "name": "Cosio D\u0027Arroscia",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cosiodarroscia.im.it/Menu?IDVoceMenu=209719",
-      "discovered_at": "2026-12-20T00:10:46+00:00",
-      "problem": "transparency root: no answer within 25 s",
-      "reason": "unreachable",
-      "failures": 1,
-      "datasets": []
+      "discovered_at": "2026-12-21T03:21:51+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.cosiodarroscia.im.it/Menu.aspx?IDDettaglio=209781"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.cosiodarroscia.im.it/Menu.aspx?IDDettaglio=209781"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.cosiodarroscia.im.it/Menu.aspx?IDDettaglio=209793"
+          ],
+          "editions": [
+            {
+              "period": "2021",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pubblicato il 22/09/2023(333,04 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.cosiodarroscia.im.it/portals/1765/SiscomArchivio/8/stock_debito_dati_al_01_02_2021.pdf",
+                      "name": "Pubblicato il 22/09/2023(333,04 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.cosiodarroscia.im.it/Menu.aspx?IDDettaglio=209795"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.cosiodarroscia.im.it/Menu.aspx?IDDettaglio=209780"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.cosiodarroscia.im.it/Menu.aspx?IDDettaglio=209756"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.cosiodarroscia.im.it/Menu.aspx?IDDettaglio=209758"
+          ],
+          "editions": [],
+          "without_period": [
+            "Giorni medi assenza",
+            "Pubblicato il 17/09/2026(28,28 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.cosiodarroscia.im.it/Menu.aspx?IDDettaglio=209783"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.cosiodarroscia.im.it/Menu.aspx?IDDettaglio=209798"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.cosiodarroscia.im.it/Menu.aspx?IDDettaglio=209737"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.cosiodarroscia.im.it/Menu.aspx?IDDettaglio=209738"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.cosiodarroscia.im.it/Menu.aspx?IDDettaglio=209742",
+            "https://www.comune.cosiodarroscia.im.it/Menu.aspx?IDDettaglio=209804",
+            "https://www.comune.cosiodarroscia.im.it/Menu.aspx?IDDettaglio=209765"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "008024",
       "name": "Costarainera",
       "platform": "siscom",
       "transparency_url": "https://www.comune.costarainera.im.it/Menu?IDVoceMenu=105141",
-      "discovered_at": "2026-12-20T00:11:12+00:00",
-      "problem": "transparency root: no answer within 25 s",
-      "reason": "unreachable",
-      "failures": 1,
-      "datasets": []
+      "discovered_at": "2026-12-21T03:21:52+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.costarainera.im.it/Menu.aspx?IDDettaglio=105206"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.costarainera.im.it/Menu.aspx?IDDettaglio=105206"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.costarainera.im.it/Menu.aspx?IDDettaglio=105244"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.costarainera.im.it/Menu.aspx?IDDettaglio=105213"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.costarainera.im.it/Menu.aspx?IDDettaglio=105205"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 13,
+          "withheld_formats": [
+            "PDF"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.costarainera.im.it/Menu.aspx?IDDettaglio=105189"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.costarainera.im.it/Menu.aspx?IDDettaglio=105175"
+          ],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Assenze Anno 2022",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/modello_2022_C_2664_1_ass.pdf",
+                      "name": "Assenze Anno 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pubblicato il 02/02/2024(98,54 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/modello_2022_C_2664_1_ass.pdf",
+                      "name": "Pubblicato il 02/02/2024(98,54 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Assenze Anno 2021",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/modello_2021_C_2664_1_ass.pdf",
+                      "name": "Assenze Anno 2021",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pubblicato il 14/07/2023(119,51 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/modello_2021_C_2664_1_ass.pdf",
+                      "name": "Pubblicato il 14/07/2023(119,51 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Assenze Anno 2020",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/modello_2020_C_2664_1_ass.pdf",
+                      "name": "Assenze Anno 2020",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pubblicato il 14/07/2023(117,95 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/modello_2020_C_2664_1_ass.pdf",
+                      "name": "Pubblicato il 14/07/2023(117,95 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.costarainera.im.it/Menu.aspx?IDDettaglio=105208"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano delle alienazioni e valorizzazioni immobili 2024",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/Pianodellealienazionievalorizzazioniimmobili2024.pdf",
+                      "name": "Piano delle alienazioni e valorizzazioni immobili 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pubblicato il 28/12/2023(644,27 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/Pianodellealienazionievalorizzazioniimmobili2024.pdf",
+                      "name": "Pubblicato il 28/12/2023(644,27 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano delle alienazioni e valorizzazioni immobili 2023",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/2023-000120-1pianoalienazionivalorizzazioniimmobiliari.PDF",
+                      "name": "Piano delle alienazioni e valorizzazioni immobili 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pubblicato il 30/05/2023(831,12 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/2023-000120-1pianoalienazionivalorizzazioniimmobiliari.PDF",
+                      "name": "Pubblicato il 30/05/2023(831,12 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano delle alienazioni e valorizzazioni immobili 2022",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/2022-000189-1pianoalienazionievalorizzazioniimmobili.PDF",
+                      "name": "Piano delle alienazioni e valorizzazioni immobili 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pubblicato il 07/07/2022(406,58 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/2022-000189-1pianoalienazionievalorizzazioniimmobili.PDF",
+                      "name": "Pubblicato il 07/07/2022(406,58 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.costarainera.im.it/Menu.aspx?IDDettaglio=105220"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale delle opere pubbliche 2025/2027",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/_GC-2024-00045-A2appendicealdups-pianotriennaleoopp.pdf",
+                      "name": "Programma triennale delle opere pubbliche 2025/2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale dei lavori pubblici 2024/2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/Programmatriennaledeilavoripubblici2024-2026.pdf",
+                      "name": "Programma triennale dei lavori pubblici 2024/2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pubblicato il 28/12/2023(339,37 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/Programmatriennaledeilavoripubblici2024-2026.pdf",
+                      "name": "Pubblicato il 28/12/2023(339,37 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pubblicato il 23/02/2025(343,24 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/_GC-2024-00045-A2appendicealdups-pianotriennaleoopp.pdf",
+                      "name": "Pubblicato il 23/02/2025(343,24 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale delle opere pubbliche 2023/2025",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/2023-000119-2Programmatriennaledelleoperepubbliche2023-2025.pdf",
+                      "name": "Programma triennale delle opere pubbliche 2023/2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pubblicato il 30/05/2023(341,63 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/2023-000119-2Programmatriennaledelleoperepubbliche2023-2025.pdf",
+                      "name": "Pubblicato il 30/05/2023(341,63 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.costarainera.im.it/Menu.aspx?IDDettaglio=105162"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.costarainera.im.it/Menu.aspx?IDDettaglio=105163"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.costarainera.im.it/Menu.aspx?IDDettaglio=105167",
+            "https://www.comune.costarainera.im.it/Menu.aspx?IDDettaglio=105231",
+            "https://www.comune.costarainera.im.it/Menu.aspx?IDDettaglio=105168"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "008035",
@@ -13185,10 +14845,10 @@
       "name": "Pontedassio",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://atpontedassio.diaphanum.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T00:12:37+00:00",
-      "problem": "transparency root: no answer within 25 s",
-      "reason": "unreachable",
-      "failures": 1,
+      "discovered_at": "2026-12-21T03:22:40+00:00",
+      "problem": "transparency root: HTTP 404",
+      "reason": "not_found",
+      "failures": 2,
       "datasets": []
     },
     {
@@ -28840,11 +30500,175 @@
       "name": "Ventimiglia",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T00:15:36+00:00",
-      "problem": "transparency root: no answer within 25 s",
-      "reason": "unreachable",
-      "failures": 1,
-      "datasets": []
+      "discovered_at": "2026-12-21T03:22:41+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21547\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21548",
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21547\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21548"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21547\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21548",
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21547\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21548"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21559\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=57979",
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21559\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=57979"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21559\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21560",
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21559\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21560"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21544\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21546",
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21544\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21546"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 11,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 4,
+          "withheld_formats": [],
+          "note": "first page of 22 read (newest publications)"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21512\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21516",
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21512\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21516"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21512\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21571",
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21512\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21571"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21550\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21551",
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21550\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21551"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21562\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=57982",
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21562\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=57982"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21563",
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21563"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21564",
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21564"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21501\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21502",
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21501\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21502",
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21523\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21524",
+            "https://ventimiglia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=21523\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=21524"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "008066",

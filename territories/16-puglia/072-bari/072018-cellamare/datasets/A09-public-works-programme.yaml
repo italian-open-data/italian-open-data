@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cellamare"
+landing_page: https://comune.cellamare.ba.it/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.cellamare.ba.it/wp-content/uploads/2026/01/SERVIZI-4.pdf
+        declared_format: PDF
+      - url: https://comune.cellamare.ba.it/wp-content/uploads/2026/01/dgc-11-del-15-01-2026.pdf
+        declared_format: PDF
+      - url: https://comune.cellamare.ba.it/wp-content/uploads/2026/01/LAVORI-3.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.cellamare.ba.it/wp-content/uploads/2026/01/PROGRAMMA-LAVORI-1.pdf
+        declared_format: PDF
+      - url: https://comune.cellamare.ba.it/wp-content/uploads/2026/01/DCC_Nr.-57-del-30-12-2024_TRIENNALE.pdf
+        declared_format: PDF
+      - url: https://comune.cellamare.ba.it/wp-content/uploads/2026/01/PROGRAMMA-SERVIZI-1.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.cellamare.ba.it/wp-content/uploads/2026/01/TRIENNALE-OOPP.pdf
+        declared_format: PDF
+      - url: https://comune.cellamare.ba.it/wp-content/uploads/2026/01/PUBBLICAZIONE-PIANO.pdf
+        declared_format: PDF
+      - url: https://comune.cellamare.ba.it/wp-content/uploads/2026/01/DG_Nr.-72-del-29-08-2024_AGG.-AGOSOT.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

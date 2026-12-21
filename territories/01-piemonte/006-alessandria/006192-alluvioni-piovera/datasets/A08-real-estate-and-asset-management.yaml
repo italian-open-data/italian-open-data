@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alluvioni Piovera"
+landing_page: https://www.comune.alluvionipiovera.al.it/Menu?IDDettaglio=218896
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/_2026-000479-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/_2026-000479-2.pdf
+        declared_format: PDF
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/_2026-000534-1.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/gc-2025-00055.pdf
+        declared_format: PDF
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/GC-2025-00055-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/GC-2025-00055-A2.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/All1-Elenco-Immobili-Patrimonio-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/gc-2024-00061.pdf
+        declared_format: PDF
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/GC-2024-00061-A2.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Elenco dei beni immobili facenti parte del patrimonio a inventario'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

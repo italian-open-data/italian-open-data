@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T00:30:09+00:00",
+  "generated_at": "2026-12-21T04:00:45+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T00:30:21+00:00",
+  "links_checked_at": "2026-12-21T04:00:55+00:00",
   "municipalities": [
     {
       "istat_code": "053001",
@@ -12708,28 +12708,28 @@
       "region": "Toscana",
       "size_class": "small",
       "directory": "territories/09-toscana/053-grosseto/053021-roccastrada",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 54.3,
+      "coverage_index": 75,
       "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 54.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 9,
+      "missing": 1,
       "not_applicable": 0,
       "to_verify": 18,
-      "unreadable": 12,
+      "unreadable": 2,
       "access": {
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
         "surveyed_at": "2026-12-20T18:23:25+00:00"
       },
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 38,
+      "links_working": 38,
       "datasets": [
         {
           "id": "A01",
@@ -12739,18 +12739,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "ZIP",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/09-toscana/053-grosseto/053021-roccastrada/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -12761,18 +12787,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "ZIP",
+          "format_class": "document",
+          "links_total": 4,
+          "links_working": 4,
+          "available_anywhere": true,
           "record_file": "territories/09-toscana/053-grosseto/053021-roccastrada/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -12783,7 +12835,7 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026-Q3",
@@ -12794,7 +12846,7 @@
           "record_file": "territories/09-toscana/053-grosseto/053021-roccastrada/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Publish \u0022Payments data\u0022 as CSV."
           ]
         },
         {
@@ -12805,18 +12857,44 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 5,
+          "links_working": 5,
+          "available_anywhere": true,
           "record_file": "territories/09-toscana/053-grosseto/053021-roccastrada/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -12827,18 +12905,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/09-toscana/053-grosseto/053021-roccastrada/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -12849,18 +12953,44 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/09-toscana/053-grosseto/053021-roccastrada/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -12871,18 +13001,44 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/09-toscana/053-grosseto/053021-roccastrada/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -12915,18 +13071,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 7,
+          "links_working": 7,
+          "available_anywhere": true,
           "record_file": "territories/09-toscana/053-grosseto/053021-roccastrada/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -12937,16 +13119,34 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 61.5,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/09-toscana/053-grosseto/053021-roccastrada/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Also publish it in a machine-readable format (SHP or GEOJSON).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -12977,18 +13177,43 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/09-toscana/053-grosseto/053021-roccastrada/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {

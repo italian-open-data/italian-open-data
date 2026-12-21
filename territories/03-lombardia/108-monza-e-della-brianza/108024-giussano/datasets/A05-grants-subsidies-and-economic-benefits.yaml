@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, artt. 26-27
 # Field reference: CONTRIBUTING.md
 expected: A05
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Giussano"
+landing_page: https://albo.comune.giussano.mb.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=28517&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=28519
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://albo.comune.giussano.mb.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=28517&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=28519
+        declared_format: HTML
+  - period: "2026"
+    distributions:
+      - url: https://albo.comune.giussano.mb.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=28517&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=28519
+        declared_format: HTML
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform maggioli-jcitygov); the latest 2 periods are listed. These publications name the people who received the money: only the section page is linked here, never the files. Adapter note: first page of 116 read (newest publications). Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

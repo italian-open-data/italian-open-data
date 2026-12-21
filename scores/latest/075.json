@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T00:30:09+00:00",
+  "generated_at": "2026-12-21T04:00:45+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T00:30:21+00:00",
+  "links_checked_at": "2026-12-21T04:00:55+00:00",
   "municipalities": [
     {
       "istat_code": "075002",
@@ -1827,23 +1827,23 @@
       "directory": "territories/16-puglia/075-lecce/075005-andrano",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 40,
       "categories": {
         "A": 0,
-        "B": 0,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
+      "to_verify": 18,
+      "unreadable": 12,
       "access": {
-        "scope": "website",
-        "reason": "anti_bot",
-        "problem": "website: anti-bot challenge page instead of content (retry later)",
-        "surveyed_at": "2026-12-18T15:35:30+00:00"
+        "scope": "transparency",
+        "reason": "refused",
+        "problem": "transparency page: HTTP 403 (platform recognised from its address)",
+        "surveyed_at": "2026-12-21T01:44:10+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -1867,7 +1867,7 @@
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -1889,7 +1889,7 @@
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -1911,7 +1911,7 @@
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -1933,7 +1933,7 @@
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -1955,7 +1955,7 @@
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -1977,7 +1977,7 @@
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -1999,7 +1999,7 @@
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -2021,7 +2021,7 @@
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -2043,7 +2043,7 @@
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -2063,7 +2063,7 @@
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -2083,7 +2083,7 @@
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -2105,7 +2105,7 @@
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
           ]
         },
         {
@@ -2116,17 +2116,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -2136,17 +2133,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -2156,9 +2150,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -2166,9 +2159,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -2178,17 +2169,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -2198,17 +2186,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -2218,17 +2203,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -2238,17 +2220,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -2258,17 +2237,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -2278,17 +2254,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075005-andrano/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -4479,26 +4452,18 @@
       "region": "Puglia",
       "size_class": "small",
       "directory": "territories/16-puglia/075-lecce/075009-botrugno",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
-        "B": 0,
+        "A": null,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
-      "access": {
-        "scope": "website",
-        "reason": "anti_bot",
-        "problem": "website: anti-bot challenge page instead of content (retry later)",
-        "surveyed_at": "2026-12-18T15:06:31+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -4510,9 +4475,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -4520,9 +4484,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -4532,9 +4494,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -4542,9 +4503,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -4554,9 +4513,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -4564,9 +4522,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -4576,9 +4532,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -4586,9 +4541,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -4598,9 +4551,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -4608,9 +4560,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -4620,9 +4570,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -4630,9 +4579,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -4642,9 +4589,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -4652,9 +4598,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -4664,9 +4608,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -4674,9 +4617,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -4686,9 +4627,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -4696,9 +4636,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -4708,17 +4646,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -4728,17 +4663,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -4748,9 +4680,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -4758,9 +4689,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -4770,17 +4699,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -4790,17 +4716,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -4810,9 +4733,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -4820,9 +4742,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -4832,17 +4752,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -4852,17 +4769,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -4872,17 +4786,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -4892,17 +4803,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -4912,17 +4820,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -4932,17 +4837,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075009-botrugno/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -5771,7 +5673,7 @@
         "scope": "website",
         "reason": "refused",
         "problem": "website: HTTP 403 (platform recognised from DNS)",
-        "surveyed_at": "2026-12-18T15:35:31+00:00"
+        "surveyed_at": "2026-12-21T01:44:10+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -12536,26 +12438,18 @@
       "region": "Puglia",
       "size_class": "small",
       "directory": "territories/16-puglia/075-lecce/075021-collepasso",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
-        "B": 0,
+        "A": null,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
-      "access": {
-        "scope": "website",
-        "reason": "anti_bot",
-        "problem": "website: anti-bot challenge page instead of content (retry later)",
-        "surveyed_at": "2026-12-18T15:06:33+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -12567,9 +12461,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -12577,9 +12470,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -12589,9 +12480,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -12599,9 +12489,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -12611,9 +12499,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -12621,9 +12508,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -12633,9 +12518,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -12643,9 +12527,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -12655,9 +12537,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -12665,9 +12546,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -12677,9 +12556,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -12687,9 +12565,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -12699,9 +12575,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -12709,9 +12584,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -12721,9 +12594,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -12731,9 +12603,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -12743,9 +12613,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -12753,9 +12622,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -12765,17 +12632,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -12785,17 +12649,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -12805,9 +12666,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -12815,9 +12675,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -12827,17 +12685,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -12847,17 +12702,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -12867,9 +12719,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -12877,9 +12728,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -12889,17 +12738,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -12909,17 +12755,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -12929,17 +12772,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -12949,17 +12789,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -12969,17 +12806,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -12989,17 +12823,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075021-collepasso/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -14465,7 +14296,7 @@
         "scope": "website",
         "reason": "refused",
         "problem": "website: HTTP 403 (platform recognised from DNS)",
-        "surveyed_at": "2026-12-18T15:35:31+00:00"
+        "surveyed_at": "2026-12-21T01:44:10+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -17659,23 +17490,23 @@
       "directory": "territories/16-puglia/075-lecce/075029-galatina",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 70,
       "categories": {
         "A": 0,
-        "B": null,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
+      "to_verify": 9,
+      "unreadable": 21,
       "access": {
-        "scope": "transparency",
+        "scope": "website",
         "reason": "refused",
-        "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T15:35:32+00:00"
+        "problem": "website: HTTP 403",
+        "surveyed_at": "2026-12-21T01:44:11+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -17948,14 +17779,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075029-galatina/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "B02",
@@ -17965,14 +17799,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075029-galatina/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "B03",
@@ -17982,8 +17819,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -17991,7 +17829,9 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075029-galatina/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "B04",
@@ -18001,14 +17841,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075029-galatina/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "B05",
@@ -18018,14 +17861,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075029-galatina/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "B06",
@@ -18035,14 +17881,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075029-galatina/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "B07",
@@ -18052,14 +17901,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075029-galatina/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "B08",
@@ -18069,14 +17921,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075029-galatina/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "B09",
@@ -18086,14 +17941,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075029-galatina/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "C01",
@@ -27825,7 +27683,7 @@
         "scope": "website",
         "reason": "refused",
         "problem": "website: HTTP 403 (platform recognised from DNS)",
-        "surveyed_at": "2026-12-18T15:35:32+00:00"
+        "surveyed_at": "2026-12-21T01:44:11+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -29720,23 +29578,23 @@
       "directory": "territories/16-puglia/075-lecce/075047-minervino-di-lecce",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 40,
       "categories": {
         "A": 0,
-        "B": 0,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
+      "to_verify": 18,
+      "unreadable": 12,
       "access": {
-        "scope": "website",
-        "reason": "anti_bot",
-        "problem": "website: anti-bot challenge page instead of content (retry later)",
-        "surveyed_at": "2026-12-18T15:06:37+00:00"
+        "scope": "transparency",
+        "reason": "unreachable",
+        "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
+        "surveyed_at": "2026-12-21T01:42:00+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -29760,7 +29618,7 @@
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -29782,7 +29640,7 @@
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -29804,7 +29662,7 @@
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -29826,7 +29684,7 @@
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -29848,7 +29706,7 @@
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -29870,7 +29728,7 @@
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -29892,7 +29750,7 @@
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -29914,7 +29772,7 @@
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -29936,7 +29794,7 @@
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -29956,7 +29814,7 @@
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -29976,7 +29834,7 @@
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -29998,7 +29856,7 @@
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -30009,17 +29867,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -30029,17 +29884,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -30049,9 +29901,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -30059,9 +29910,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -30071,17 +29920,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -30091,17 +29937,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -30111,17 +29954,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -30131,17 +29971,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -30151,17 +29988,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -30171,17 +30005,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075047-minervino-di-lecce/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -30373,7 +30204,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T15:35:33+00:00"
+        "surveyed_at": "2026-12-21T01:44:11+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -34455,7 +34286,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T15:35:33+00:00"
+        "surveyed_at": "2026-12-21T01:44:12+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -36197,7 +36028,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T15:35:33+00:00"
+        "surveyed_at": "2026-12-21T01:44:14+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -36789,26 +36620,18 @@
       "region": "Puglia",
       "size_class": "small",
       "directory": "territories/16-puglia/075-lecce/075058-palmariggi",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
-        "B": 0,
+        "A": null,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
-      "access": {
-        "scope": "website",
-        "reason": "anti_bot",
-        "problem": "website: anti-bot challenge page instead of content (retry later)",
-        "surveyed_at": "2026-12-18T15:06:38+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -36820,9 +36643,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -36830,9 +36652,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -36842,9 +36662,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -36852,9 +36671,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -36864,9 +36681,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -36874,9 +36690,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -36886,9 +36700,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -36896,9 +36709,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -36908,9 +36719,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -36918,9 +36728,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -36930,9 +36738,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -36940,9 +36747,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -36952,9 +36757,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -36962,9 +36766,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -36974,9 +36776,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -36984,9 +36785,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -36996,9 +36795,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -37006,9 +36804,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -37018,17 +36814,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -37038,17 +36831,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -37058,9 +36848,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -37068,9 +36857,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -37080,17 +36867,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -37100,17 +36884,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -37120,9 +36901,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -37130,9 +36910,7 @@
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -37142,17 +36920,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -37162,17 +36937,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -37182,17 +36954,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -37202,17 +36971,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -37222,17 +36988,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -37242,17 +37005,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075058-palmariggi/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -42697,7 +42457,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403",
-        "surveyed_at": "2026-12-18T15:35:35+00:00"
+        "surveyed_at": "2026-12-21T01:44:17+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -48152,7 +47912,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T15:35:37+00:00"
+        "surveyed_at": "2026-12-21T01:44:22+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -48762,7 +48522,7 @@
         "scope": "website",
         "reason": "refused",
         "problem": "website: HTTP 403 (platform recognised from DNS)",
-        "surveyed_at": "2026-12-18T15:35:37+00:00"
+        "surveyed_at": "2026-12-21T01:44:27+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -54186,7 +53946,7 @@
         "scope": "website",
         "reason": "refused",
         "problem": "website: HTTP 403 (platform recognised from DNS)",
-        "surveyed_at": "2026-12-18T15:35:39+00:00"
+        "surveyed_at": "2026-12-21T01:44:28+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -56719,7 +56479,7 @@
         "scope": "website",
         "reason": "refused",
         "problem": "website: HTTP 403 (platform recognised from DNS)",
-        "surveyed_at": "2026-12-18T15:35:39+00:00"
+        "surveyed_at": "2026-12-21T01:44:29+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -60232,7 +59992,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-18T15:35:40+00:00"
+        "surveyed_at": "2026-12-21T01:44:30+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -61974,7 +61734,7 @@
         "scope": "website",
         "reason": "refused",
         "problem": "website: HTTP 403 (platform recognised from DNS)",
-        "surveyed_at": "2026-12-18T15:35:40+00:00"
+        "surveyed_at": "2026-12-21T01:44:31+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -62581,6 +62341,572 @@
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/16-puglia/075-lecce/075097-porto-cesareo/datasets/C09-land-consumption.yaml",
+          "link_problems": [],
+          "actions": []
+        }
+      ]
+    },
+    {
+      "istat_code": "075098",
+      "name": "Presicce - Acquarica",
+      "province": "Lecce",
+      "region": "Puglia",
+      "size_class": "small",
+      "directory": "territories/16-puglia/075-lecce/075098-presicce-acquarica",
+      "census_progress": 0,
+      "categories": {
+        "A": null,
+        "B": null,
+        "C": null
+      },
+      "datasets_total": 30,
+      "published": 0,
+      "missing": 0,
+      "not_applicable": 0,
+      "to_verify": 30,
+      "unreadable": 0,
+      "links_total": 0,
+      "links_working": 0,
+      "datasets": [
+        {
+          "id": "A01",
+          "category": "A",
+          "title": "Budget forecast",
+          "title_it": "Bilancio di previsione",
+          "priority": "high",
+          "frequency": "annual",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "expected_latest_period": "2026",
+          "expected_latest_due_date": "2026-05-01",
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/A01-budget-forecast.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "A02",
+          "category": "A",
+          "title": "Annual financial statement",
+          "title_it": "Rendiconto di gestione (bilancio consuntivo)",
+          "priority": "high",
+          "frequency": "annual",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "expected_latest_period": "2025",
+          "expected_latest_due_date": "2026-06-01",
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/A02-annual-financial-statement.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "A03",
+          "category": "A",
+          "title": "Payments data",
+          "title_it": "Dati sui pagamenti",
+          "priority": "high",
+          "frequency": "quarterly",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "expected_latest_period": "2026-Q3",
+          "expected_latest_due_date": "2026-11-01",
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/A03-payments-data.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "A04",
+          "category": "A",
+          "title": "Payment timeliness indicator",
+          "title_it": "Indicatore di tempestivit\u00E0 dei pagamenti",
+          "priority": "medium",
+          "frequency": "quarterly",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "expected_latest_period": "2026-Q3",
+          "expected_latest_due_date": "2026-11-01",
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/A04-payment-timeliness-indicator.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "A05",
+          "category": "A",
+          "title": "Grants, subsidies and economic benefits",
+          "title_it": "Sovvenzioni, contributi, sussidi e vantaggi economici",
+          "priority": "high",
+          "frequency": "annual",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "expected_latest_period": "2025",
+          "expected_latest_due_date": "2026-03-01",
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "A06",
+          "category": "A",
+          "title": "Staff headcount and cost",
+          "title_it": "Dotazione organica e costo del personale",
+          "priority": "medium",
+          "frequency": "annual",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "expected_latest_period": "2025",
+          "expected_latest_due_date": "2026-07-01",
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/A06-staff-headcount-and-cost.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "A07",
+          "category": "A",
+          "title": "Staff absence rates",
+          "title_it": "Tassi di assenza del personale",
+          "priority": "low",
+          "frequency": "quarterly",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "expected_latest_period": "2026-Q3",
+          "expected_latest_due_date": "2026-12-01",
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/A07-staff-absence-rates.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "A08",
+          "category": "A",
+          "title": "Real estate and asset management",
+          "title_it": "Beni immobili e gestione del patrimonio",
+          "priority": "medium",
+          "frequency": "annual",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "expected_latest_period": "2025",
+          "expected_latest_due_date": "2026-03-01",
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/A08-real-estate-and-asset-management.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "A09",
+          "category": "A",
+          "title": "Public works programme",
+          "title_it": "Opere pubbliche (programma triennale)",
+          "priority": "high",
+          "frequency": "annual",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "expected_latest_period": "2026",
+          "expected_latest_due_date": "2026-05-01",
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/A09-public-works-programme.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "A10",
+          "category": "A",
+          "title": "Town planning",
+          "title_it": "Pianificazione e governo del territorio",
+          "priority": "medium",
+          "frequency": "on_event",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/A10-town-planning.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "A11",
+          "category": "A",
+          "title": "Environmental information",
+          "title_it": "Informazioni ambientali",
+          "priority": "medium",
+          "frequency": "on_event",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/A11-environmental-information.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "A12",
+          "category": "A",
+          "title": "Integrated activity and organisation plan (PIAO)",
+          "title_it": "Piano integrato di attivit\u00E0 e organizzazione (PIAO)",
+          "priority": "low",
+          "frequency": "annual",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "expected_latest_period": "2026",
+          "expected_latest_due_date": "2026-05-01",
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/A12-integrated-activity-and-organisation-pla.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "B01",
+          "category": "B",
+          "title": "Urban public transport timetables and stops",
+          "title_it": "Trasporto pubblico urbano - orari e fermate",
+          "priority": "high",
+          "frequency": "current",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/B01-urban-public-transport-timetables-and-st.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "B02",
+          "category": "B",
+          "title": "Urban public transport real-time positions",
+          "title_it": "Trasporto pubblico urbano - posizioni in tempo reale",
+          "priority": "medium",
+          "frequency": "continuous",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/B02-urban-public-transport-real-time-positio.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "B03",
+          "category": "B",
+          "title": "Waste collection calendar and zones",
+          "title_it": "Raccolta rifiuti - calendario e zone",
+          "priority": "high",
+          "frequency": "annual",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "expected_latest_period": "2026",
+          "expected_latest_due_date": "2026-02-01",
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/B03-waste-collection-calendar-and-zones.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "B04",
+          "category": "B",
+          "title": "Municipal facilities (offices, sports facilities, libraries)",
+          "title_it": "Strutture comunali (uffici, impianti sportivi, biblioteche)",
+          "priority": "medium",
+          "frequency": "current",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "B05",
+          "category": "B",
+          "title": "Parking, limited traffic zones and disabled parking spaces",
+          "title_it": "Parcheggi, ZTL e stalli per disabili",
+          "priority": "medium",
+          "frequency": "current",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "B06",
+          "category": "B",
+          "title": "Public defibrillators (AED)",
+          "title_it": "Defibrillatori (DAE) pubblici",
+          "priority": "medium",
+          "frequency": "current",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/B06-public-defibrillators-aed.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "B07",
+          "category": "B",
+          "title": "Events and culture",
+          "title_it": "Eventi e cultura",
+          "priority": "low",
+          "frequency": "current",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/B07-events-and-culture.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "B08",
+          "category": "B",
+          "title": "Public Wi-Fi hotspots",
+          "title_it": "Wi-Fi pubblico",
+          "priority": "low",
+          "frequency": "current",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/B08-public-wi-fi-hotspots.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "B09",
+          "category": "B",
+          "title": "Markets and fairs",
+          "title_it": "Mercati e fiere",
+          "priority": "low",
+          "frequency": "current",
+          "holder": "municipality",
+          "status": "to_verify",
+          "counts_for_publication_index": true,
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/B09-markets-and-fairs.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "C01",
+          "category": "C",
+          "title": "Resident population",
+          "title_it": "Popolazione residente",
+          "priority": "high",
+          "frequency": "annual",
+          "holder": "other",
+          "status": "to_verify",
+          "counts_for_publication_index": false,
+          "expected_latest_period": "2025",
+          "expected_latest_due_date": "2026-07-01",
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/C01-resident-population.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "C02",
+          "category": "C",
+          "title": "Harmonised budgets",
+          "title_it": "Bilanci armonizzati",
+          "priority": "high",
+          "frequency": "annual",
+          "holder": "other",
+          "status": "to_verify",
+          "counts_for_publication_index": false,
+          "expected_latest_period": "2025",
+          "expected_latest_due_date": "2026-09-01",
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/C02-harmonised-budgets.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "C03",
+          "category": "C",
+          "title": "Receipts and payments (SIOPE)",
+          "title_it": "Incassi e pagamenti (SIOPE)",
+          "priority": "medium",
+          "frequency": "monthly",
+          "holder": "other",
+          "status": "to_verify",
+          "counts_for_publication_index": false,
+          "expected_latest_period": "2026-09",
+          "expected_latest_due_date": "2026-12-01",
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/C03-receipts-and-payments-siope.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "C04",
+          "category": "C",
+          "title": "Municipal waste and separate collection",
+          "title_it": "Rifiuti urbani e raccolta differenziata",
+          "priority": "high",
+          "frequency": "annual",
+          "holder": "other",
+          "status": "to_verify",
+          "counts_for_publication_index": false,
+          "expected_latest_period": "2024",
+          "expected_latest_due_date": "2026-01-01",
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/C04-municipal-waste-and-separate-collection.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "C05",
+          "category": "C",
+          "title": "Public contracts",
+          "title_it": "Contratti pubblici",
+          "priority": "high",
+          "frequency": "continuous",
+          "holder": "other",
+          "status": "to_verify",
+          "counts_for_publication_index": false,
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/C05-public-contracts.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "C06",
+          "category": "C",
+          "title": "Funded projects (cohesion policy, PNRR)",
+          "title_it": "Progetti finanziati (coesione, PNRR)",
+          "priority": "medium",
+          "frequency": "current",
+          "holder": "other",
+          "status": "to_verify",
+          "counts_for_publication_index": false,
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/C06-funded-projects-cohesion-policy-pnrr.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "C07",
+          "category": "C",
+          "title": "Transparency compliance checks",
+          "title_it": "Esiti dei controlli di trasparenza",
+          "priority": "low",
+          "frequency": "current",
+          "holder": "other",
+          "status": "to_verify",
+          "counts_for_publication_index": false,
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/C07-transparency-compliance-checks.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "C08",
+          "category": "C",
+          "title": "Election results",
+          "title_it": "Risultati elettorali",
+          "priority": "low",
+          "frequency": "on_event",
+          "holder": "other",
+          "status": "to_verify",
+          "counts_for_publication_index": false,
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/C08-election-results.yaml",
+          "link_problems": [],
+          "actions": []
+        },
+        {
+          "id": "C09",
+          "category": "C",
+          "title": "Land consumption",
+          "title_it": "Consumo di suolo",
+          "priority": "low",
+          "frequency": "annual",
+          "holder": "other",
+          "status": "to_verify",
+          "counts_for_publication_index": false,
+          "expected_latest_period": "2025",
+          "expected_latest_due_date": "2026-11-01",
+          "links_total": 0,
+          "links_working": 0,
+          "available_anywhere": false,
+          "record_file": "territories/16-puglia/075-lecce/075098-presicce-acquarica/datasets/C09-land-consumption.yaml",
           "link_problems": [],
           "actions": []
         }

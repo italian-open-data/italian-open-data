@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Masio"
+landing_page: https://www.comune.masio.al.it/Menu?IDDettaglio=273210
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.masio.al.it/portals/1989/SiscomArchivio/8/Masio%20DGC%2061%20del%2015_11_24%20ProgrOOPP25_27.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.masio.al.it/portals/1989/SiscomArchivio/8/Masio%20DGC%2048%20del%2029_08_24%20EdifCom.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.masio.al.it/portals/1989/SiscomArchivio/8/Masio%20DGC%2044%20del%2026_09_23%20Parco.pdf
+        declared_format: PDF
+      - url: https://www.comune.masio.al.it/portals/1989/SiscomArchivio/8/Masio%20DGC%2052%20del%2026_10_23%20AreeSportive.pdf
+        declared_format: PDF
+      - url: https://www.comune.masio.al.it/portals/1989/SiscomArchivio/8/Masio%20DGC%2024%20del%2012_05_23%20AreaVerdeAbazia.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'approvazione dello studio di fattibilita tecnico economica · Contributo per interventi di efficientamento energetico e sviluppo territoriale sostenibile'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

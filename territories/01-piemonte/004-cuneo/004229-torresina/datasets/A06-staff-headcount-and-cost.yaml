@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torresina"
+landing_page: https://www.comune.torresina.cn.it/Menu?IDDettaglio=269756
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/modello_2020_C_7532_1_RALN.pdf
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/modello_2019_C_7532_1_RALN.pdf
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/contoannualetorresina_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

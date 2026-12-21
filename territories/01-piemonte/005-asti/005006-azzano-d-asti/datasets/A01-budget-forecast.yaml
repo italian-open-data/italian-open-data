@@ -3,14 +3,20 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Azzano D'Asti"
+landing_page: https://www.comune.azzanodasti.at.it/Menu?IDDettaglio=281274
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.azzanodasti.at.it/portals/1936/SiscomArchivio/8/2023-000099-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.azzanodasti.at.it/portals/1936/SiscomArchivio/8/Bilanciodiprevisione2023_2025.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

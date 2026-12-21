@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montechiaro d'Acqui"
+landing_page: https://www.comune.montechiarodacqui.al.it/Menu?IDDettaglio=219105
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.montechiarodacqui.al.it/portals/1821/SiscomArchivio/8/19%20-%20Approvazione%20PIAO.pdf
+        declared_format: PDF
+      - url: https://www.comune.montechiarodacqui.al.it/portals/1821/SiscomArchivio/8/PIAO%202026-2028_Montechiaro%20dAcqui_rev1.pdf
+        declared_format: PDF
+      - url: https://www.comune.montechiarodacqui.al.it/portals/1821/SiscomArchivio/8/_2026-000162-1.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montechiarodacqui.al.it/portals/1821/SiscomArchivio/8/PIAO%202025-2027_Montechiaro%20dAcqui_rev1_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.montechiarodacqui.al.it/portals/1821/SiscomArchivio/8/14%20-%20APPROVAZIONE%20PIAO%202025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montechiarodacqui.al.it/portals/1821/SiscomArchivio/8/2024-000020-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.montechiarodacqui.al.it/portals/1821/SiscomArchivio/8/2024-000020-4.pdf
+        declared_format: PDF
+      - url: https://www.comune.montechiarodacqui.al.it/portals/1821/SiscomArchivio/8/2024-000020-2.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

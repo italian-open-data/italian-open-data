@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Airole"
+landing_page: https://comune.airole.im.it/Menu?IDDettaglio=221540
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://comune.airole.im.it/portals/1830/SiscomArchivio/8/2025-000248-1%20Acquisto%20di%20due%20particelle%20di%20terreno.PDF
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://comune.airole.im.it/portals/1830/SiscomArchivio/8/DUP_2019_2021.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

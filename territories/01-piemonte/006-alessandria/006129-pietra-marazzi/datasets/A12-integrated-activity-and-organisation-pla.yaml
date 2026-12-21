@@ -3,14 +3,22 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pietra Marazzi"
+landing_page: https://www.comune.pietramarazzi.al.it/Menu?IDDettaglio=343137
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pietramarazzi.al.it/portals/2283/SiscomArchivio/8/PIANO%20INTEGRATO%20PER%20LATTIVITA%20E%20LORGANIZZAZIONE%20PIAO%20%202025-2027%20APPROVAZIONE.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pietramarazzi.al.it/portals/2283/SiscomArchivio/8/PIAO%202024%20-%202026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

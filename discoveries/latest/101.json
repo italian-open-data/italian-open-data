@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:58:22+00:00",
+  "updated_at": "2026-12-21T02:27:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -7138,10 +7138,10 @@
       "name": "SAN NICOLA DELL\u0027ALTO",
       "platform": "asmenet-av2",
       "transparency_url": "https://trasparenzasannicoladellalto.asmenet.it/",
-      "discovered_at": "2026-12-19T02:11:19+00:00",
+      "discovered_at": "2026-12-21T02:53:13+00:00",
       "problem": "transparency root: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors)",
       "reason": "unreachable",
-      "failures": 2,
+      "failures": 3,
       "datasets": []
     },
     {
@@ -8113,6 +8113,518 @@
                     {
                       "url": "http://trasparenzascandale.asmenet.it/index.php?action=index\u0026p=377\u0026event=vediallegato\u0026id=402\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=739",
                       "name": "Delibera_G.C._29_15.04.2024.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
+      "istat_code": "101026",
+      "name": "Umbriatico",
+      "platform": "asmenet-av2",
+      "transparency_url": "http://trasparenzaumbriatico.asmenet.it/",
+      "discovered_at": "2026-12-21T02:31:57+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=337"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO DI PREVISIONE 2026-2028 \u00B7 Bilancio preventivo",
+                  "published_on": "2026-12-10",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=403\u0026event=vediallegato\u0026id=173\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=742",
+                      "name": "Bilancio_di_previsione_2026_2028.zip",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "bilancio di previsione 2025-2027 \u00B7 Bilancio preventivo",
+                  "published_on": "2025-04-02",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=403\u0026event=vediallegato\u0026id=162\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=742",
+                      "name": "DEL.C.C._N._6_DEL_17.03.2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=403\u0026event=vediallegato\u0026id=162\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=742",
+                      "name": "Bil_prev_2025_2027.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=403\u0026event=vediallegato\u0026id=162\u0026seq=fileupload_2\u0026allegato=fileupload\u0026bid=742",
+                      "name": "Verbale_n._16_Parere_Bilancio_Previsione_2025-202.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "bilancio di previsione 2023/2025 \u00B7 Bilancio preventivo",
+                  "published_on": "2023-08-18",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=403\u0026event=vediallegato\u0026id=131\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=742",
+                      "name": "Bilanciodiprevisione_2023_2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "bilancio di previsione \u00B7 Bilancio preventivo",
+            "allegati al bilancio di previsione \u00B7 Bilancio preventivo"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=337"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO CONSUNTIVO 2025",
+                  "published_on": "2026-12-10",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=404\u0026event=vediallegato\u0026id=174\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=741",
+                      "name": "Conto_del_bilancio_2025.zip",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "spese di rappresentanza 2023 \u00B7 Bilancio consuntivo",
+                  "published_on": "2024-07-15",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=404\u0026event=vediallegato\u0026id=143\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=741",
+                      "name": "SPESE_RAPPRESENTANZA_2023_signed_signed-signed-signed.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "conto al Bilancio \u00B7 Bilancio consuntivo",
+                  "published_on": "2024-07-05",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=404\u0026event=vediallegato\u0026id=140\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=741",
+                      "name": "Contobilancio_2023.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "conto al Bilancio \u00B7 Bilancio consuntivo",
+                  "published_on": "2023-05-22",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=404\u0026event=vediallegato\u0026id=130\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=741",
+                      "name": "Contobilancio_2022.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=394"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=345"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "iindicatore trimestrale di tempestivit\u00E0 dei pagamenti-1-2026",
+                  "published_on": "2026-05-04",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=410\u0026event=vediallegato\u0026id=171\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=748",
+                      "name": "TRIMESTRE_1_2026.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TRIMESTRALE DELLA TEMPESTIVITA\u0027 DEI PAGAMENTI III TRIMESTRE \u00B7 Indicatore trimestrale di tempestivit\u00E0 dei pagamenti",
+                  "published_on": "2025-12-04",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=410\u0026event=vediallegato\u0026id=166\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=748",
+                      "name": "TRIMESTRE_3_2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ind. tempestivit\u00E0 dei pagamenti secondo trimestre \u00B7 Indicatore trimestrale di tempestivit\u00E0 dei pagamenti",
+                  "published_on": "2025-07-10",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=410\u0026event=vediallegato\u0026id=164\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=748",
+                      "name": "TRIM_2_2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=334"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=312"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano inetegrato di attivit\u00E0 e organizzazione PIAO \u00B7 Piano Integrato di Attivita\u0027 e Organizzazione (PIAO)",
+                  "published_on": "2025-04-02",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=423\u0026event=vediallegato\u0026id=163\u0026seq=fileupload_2\u0026allegato=fileupload\u0026bid=793",
+                      "name": "Piao_2025-2027.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione 2024-2026 \u00B7 Piano Integrato di Attivita\u0027 e Organizzazione (PIAO)",
+                  "published_on": "2025-03-07",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=423\u0026event=vediallegato\u0026id=159\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=793",
+                      "name": "Piao_2024-2026.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=423\u0026event=vediallegato\u0026id=159\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=793",
+                      "name": "Del._g.m._10_del_29.01.2024.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "piano 2024-2026 \u00B7 Piano Integrato di Attivita\u0027 e Organizzazione (PIAO)",
+                  "published_on": "2024-03-21",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=423\u0026event=vediallegato\u0026id=137\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=793",
+                      "name": "Piao_2024-2026.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2023/2025 \u00B7 Piano Integrato di Attivita\u0027 e Organizzazione (PIAO)",
+                  "published_on": "2023-09-22",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=423\u0026event=vediallegato\u0026id=132\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=793",
+                      "name": "PIAO_2023-2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=423\u0026event=vediallegato\u0026id=132\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=793",
+                      "name": "DEL._G.M._N._33_DEL_14.09.2023_PIANO.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=314"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=339"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=295"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=296"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=353"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano inetegrato di attivit\u00E0 e organizzazione PIAO \u00B7 Piano Integrato di Attivita\u0027 e Organizzazione (PIAO)",
+                  "published_on": "2025-04-02",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=423\u0026event=vediallegato\u0026id=163\u0026seq=fileupload_2\u0026allegato=fileupload\u0026bid=793",
+                      "name": "Piao_2025-2027.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano integrato di attivit\u00E0 e organizzazione 2024-2026 \u00B7 Piano Integrato di Attivita\u0027 e Organizzazione (PIAO)",
+                  "published_on": "2025-03-07",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=423\u0026event=vediallegato\u0026id=159\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=793",
+                      "name": "Piao_2024-2026.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=423\u0026event=vediallegato\u0026id=159\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=793",
+                      "name": "Del._g.m._10_del_29.01.2024.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "piano 2024-2026 \u00B7 Piano Integrato di Attivita\u0027 e Organizzazione (PIAO)",
+                  "published_on": "2024-03-21",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=423\u0026event=vediallegato\u0026id=137\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=793",
+                      "name": "Piao_2024-2026.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2023/2025 \u00B7 Piano Integrato di Attivita\u0027 e Organizzazione (PIAO)",
+                  "published_on": "2023-09-22",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=423\u0026event=vediallegato\u0026id=132\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=793",
+                      "name": "PIAO_2023-2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzaumbriatico.asmenet.it/index.php?action=index\u0026p=423\u0026event=vediallegato\u0026id=132\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=793",
+                      "name": "DEL._G.M._N._33_DEL_14.09.2023_PIANO.pdf",
                       "format": "PDF"
                     }
                   ]

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T00:30:09+00:00",
+  "generated_at": "2026-12-21T04:00:45+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T00:30:21+00:00",
+  "links_checked_at": "2026-12-21T04:00:55+00:00",
   "municipalities": [
     {
       "istat_code": "004001",
@@ -164593,19 +164593,21 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004224-stroppo",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 7,
+      "missing": 4,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 0,
+      "links_total": 25,
       "links_working": 0,
       "datasets": [
         {
@@ -164616,16 +164618,67 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2015",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004224-stroppo/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/Bilanciodiprevisione-Spese2013.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/Bilanciodiprevisione-Entrate2013.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/DCC_22_2014_BilancioPrevisione2014.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/Bilanciodiprevisione-Spese2014.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/Bilanciodiprevisione-Entrate2015.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A02",
@@ -164635,16 +164688,62 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2014",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004224-stroppo/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/Contodelbilancio-Entrate2013.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/Contodelbilancio-Spese2013.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/Contodelbilancio-Entrate2014.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/Contodelbilancio-Spese2014.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A03",
@@ -164654,16 +164753,57 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004224-stroppo/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/Pagamenti2022-ComunediStroppo.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/Pagamenti2023-Comune%20di%20Stroppo.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/Pagamenti2024-Comune%20di%20Stroppo.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -164673,16 +164813,67 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004224-stroppo/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14_2023.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim1_2024.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim3_2025.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim2_2025.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim1_2025.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -164711,16 +164902,52 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004224-stroppo/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/GC-2023-00035_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/GC-2023-00035-A1_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -164730,8 +164957,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -164739,7 +164967,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004224-stroppo/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff absence rates\u0022 as CSV."
+          ]
         },
         {
           "id": "A08",
@@ -164749,8 +164979,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -164758,7 +164989,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004224-stroppo/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
+          ]
         },
         {
           "id": "A09",
@@ -164768,8 +165001,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -164777,7 +165011,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004224-stroppo/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -164787,14 +165023,37 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004224-stroppo/datasets/A10-town-planning.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/CC-2018-00022-A1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A11",
@@ -164804,14 +165063,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004224-stroppo/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -164821,16 +165083,67 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004224-stroppo/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/GC-2022-00058.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/GC-2022-00058-A1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/GC-2023-00035_005.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/GC-2023-00035-A1_005.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppo.cn.it/portals/2043/SiscomArchivio/8/GC-2023-00035-A1_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -168187,19 +168500,21 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004229-torresina",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 26.7,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 7,
+      "missing": 1,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 22,
       "unreadable": 0,
-      "links_total": 0,
+      "links_total": 23,
       "links_working": 0,
       "datasets": [
         {
@@ -168210,16 +168525,57 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2021",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004229-torresina/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/DUP_2019_2021.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/DUP2020-2022.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/DUP2021-2023.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A02",
@@ -168248,16 +168604,72 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004229-torresina/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/Pagamenti%20art.4-bis-2026_01.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/Pagamenti%20art.4-bis-2026_01.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/Pagamenti%20art.4-bis-2026_02.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/Pagamenti%20art.4-bis-2026_02.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/Pagamenti%20art.4-bis-2026_03.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/Pagamenti%20art.4-bis-2026_03.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -168267,16 +168679,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004229-torresina/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/ITP%202026_01.xlsx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/ITP%202026_02.xlsx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/ITP%202026_03.xlsx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -168305,16 +168758,57 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2020",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004229-torresina/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/contoannualetorresina_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/modello_2019_C_7532_1_RALN.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/modello_2020_C_7532_1_RALN.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -168324,16 +168818,52 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2014-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004229-torresina/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/TASSODIASSENZA.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/TASSODIASSENZA2014.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -168362,8 +168892,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -168371,7 +168902,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004229-torresina/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -168381,14 +168914,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004229-torresina/datasets/A10-town-planning.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/NORMEDIATTUAZIONE-TESTOINTEGRATO-.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/tav113V3defZonizzazioneTerritorioComunale.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/tav123bisV3Zonizzazionecapoluogoconclassipericolositgeomorfologica.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A11",
@@ -168398,14 +168964,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004229-torresina/datasets/A11-environmental-information.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/DAGAL2018-2021_Torresina_Agg2020.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/DICHIARAZIONEAMBIENTALE%5D.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/CERTIFICATODIREGISTRAZIONE.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A12",
@@ -170451,19 +171050,21 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004233-valdieri",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 30,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 6,
+      "missing": 3,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 0,
+      "links_total": 23,
       "links_working": 0,
       "datasets": [
         {
@@ -170474,8 +171075,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -170483,7 +171085,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004233-valdieri/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A02",
@@ -170493,8 +171097,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -170502,7 +171107,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004233-valdieri/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A03",
@@ -170512,16 +171119,57 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004233-valdieri/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/Pagamenti2023-Comune%20di%20Valdieri.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/Pagamenti2024-Comune_di_Valdieri.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Valdieri.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -170531,16 +171179,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004233-valdieri/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/I_trimestre_2026_signed.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/II%20trimestre_signed.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/III%20trimestre_signed.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -170569,16 +171258,62 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004233-valdieri/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/Valdieri_conto_ann_rif_2023_certificazione.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/modello_2024_C_7753_1_RALN.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/sub_9374857412496570979_VALDIERI_signed.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/_modello_2025_C_7753_1_RALN_1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -170588,16 +171323,62 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004233-valdieri/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/TrasparenzaPresenzeAssenze2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/TrasparenzaPresenzeAssenze2025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/TrasparenzaPresenzeAssenze2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/_TrasparenzaPresenzeAssenze2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -170626,16 +171407,72 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004233-valdieri/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/CC-2021-00017.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/DOC090921-001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/DOC240322.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/PRCC-2022-00555-A1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/CC-2022-00049-A1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/CC-2022-00049-A2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -170645,14 +171482,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004233-valdieri/datasets/A10-town-planning.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/Vp1-25-Tav5-1000pdfp7mp7m.p7m",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/Vp1-25-Tav4-5000pdfp7mp7m.p7m",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/Vp1-25-Tav0pdfp7mp7m.p7m",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A11",
@@ -170662,14 +171532,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004233-valdieri/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -171654,20 +172527,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004235-valloriate",
-      "census_progress": 0,
+      "publication_index": 7.6,
+      "coverage_index": 8.3,
+      "census_progress": 40,
       "categories": {
-        "A": null,
+        "A": 7.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 9,
+      "missing": 3,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 34,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -171677,16 +172552,87 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004235-valloriate/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/StampaBilancioPrevisione118%20-%20Entrate22112023-105750.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/StampaBilancioPrevisione118%20-%20Spese22112023-105815.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/StampaBilancioPrevisione118%20-%20RiepGenSpeseTitoli08122023-170529.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/Bilancio%20Previsione_Entrate.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/Bilancio%20Previsione_riepilogo.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/Bilancio%20Previsione_Spese.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/bilancio%20previsione_entrate_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/Bilancio%20Previsione_quadro%20generale.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/Bilancio%20previsione_spese_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A02",
@@ -171696,16 +172642,57 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004235-valloriate/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/AllegatoA_RisultatoAmministrazione.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/AllegatoA1_ElencoAnaliticoRisorseAccantonate.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/AllegatoA2_ElencoAnaliticoRisorseVincolate.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A03",
@@ -171715,8 +172702,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -171724,7 +172712,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004235-valloriate/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payments data\u0022 as CSV."
+          ]
         },
         {
           "id": "A04",
@@ -171734,16 +172724,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004235-valloriate/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/I%20trimestre%202.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/II%20trimestre_signed.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/III%20Trimestre_signed.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -171753,16 +172784,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004235-valloriate/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -171772,16 +172832,77 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 7,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004235-valloriate/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/ANNO%202022_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/ANNO%202022T12.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/ANNO%202022T13.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/ANNO%202023T12.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/ANNO%202023T13.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/ANNO%202023T14.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/Dotazione%20organica.jpg",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -171791,16 +172912,57 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q2",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004235-valloriate/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/annuale%202024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/I%20trimestre%202025_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/II%20trimestre%202025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -171810,8 +172972,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -171819,7 +172982,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004235-valloriate/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
+          ]
         },
         {
           "id": "A09",
@@ -171829,16 +172994,47 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004235-valloriate/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/LP005089100492027001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -171848,14 +173044,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004235-valloriate/datasets/A10-town-planning.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/normediattuazioneetabelledizona.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/TAV1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/TAV1_1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A11",
@@ -171865,14 +173094,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004235-valloriate/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -171882,16 +173114,62 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004235-valloriate/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/VALLORIATE%20PIAO2023_2025%2030-11_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/VALLORIATE%20PIAO2023_2025%2030-11_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/VALLORIATE%20PIAO2024_2026versioneDEF.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/VALLORIATE%20PIAO2025_2027_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -173423,19 +174701,21 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004239-vernante",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 7,
+      "missing": 4,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 0,
+      "links_total": 25,
       "links_working": 0,
       "datasets": [
         {
@@ -173446,8 +174726,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -173455,7 +174736,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004239-vernante/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A02",
@@ -173465,8 +174748,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -173474,7 +174758,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004239-vernante/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A03",
@@ -173484,16 +174770,72 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004239-vernante/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/CertificazioneDebiti_Imprese_Art29.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/Pagamenti2023-ComunediVernante.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/ProspettoPagamentiDopoScadenza.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/Pagamenti2024-ComunediVernante.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/ProspettoPagamentiDopoScadenza2025.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Vernante.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -173503,16 +174845,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004239-vernante/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/INDICATORE_003.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/INDICATORE%20TEMPESTIVITA%20PAGAMENTI%202%20TRIMESTRE%202026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/INDICATORE_004.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -173522,8 +174905,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -173531,7 +174915,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004239-vernante/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -173541,16 +174927,52 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004239-vernante/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/GC-2026-00043_003.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/GC-2026-00043-A11_003.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -173560,16 +174982,57 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004239-vernante/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/TASSIASSENZA_006.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/TASSIASSENZA_007.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/_TrasparenzaPresenzeAssenze.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -173579,16 +175042,57 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004239-vernante/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/Immobiliperamministrazionetrasparente.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/PATRIMONIOIMMOBILIARE2023.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/INVENTARIO%2031122024_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -173598,16 +175102,67 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004239-vernante/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/DeliberazionedellaGiuntaComunalen106del29-10-2019Adozioneprogrammi_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/DeliberazionedelConsiglioComunalen35del23-12-2019Approvazioneprogrammi.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/Programmadiacquisizionedibenieservizi2020-2021.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/Programmatriennaleedelencoannuale2020-2022.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/allegato_110320221320.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -173617,14 +175172,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004239-vernante/datasets/A10-town-planning.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/NORMEDIATTUAZIONEETABELLEDIZONA.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/tav_1-1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vernante.cn.it/portals/2178/SiscomArchivio/8/tav_1-2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A11",
@@ -173634,14 +175222,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004239-vernante/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -175758,20 +177349,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004243-vignolo",
-      "census_progress": 0,
+      "publication_index": 5.7,
+      "coverage_index": 10,
+      "census_progress": 33.3,
       "categories": {
-        "A": null,
+        "A": 5.7,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
+      "published": 10,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 29,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -175819,16 +177412,57 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004243-vignolo/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/2%20Trim%20Pagamenti2025-Comune%20di%20Vignolo.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/3%20Trim%20Pagamenti2025-Comune%20di%20Vignolo.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/4%20Trim%20Pagamenti2025-Comune%20di%20Vignolo.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -175838,16 +177472,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004243-vignolo/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/2025%202%20trim%20TempestivitaPagamenti.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/2025%203%20trim%20TempestivitaPagamenti.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/2025%204%20trim%20TempestivitaPagamenti.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -175857,16 +177532,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 40,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2019",
+          "latest_available_period": "2019",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004243-vignolo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -175876,16 +177581,67 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004243-vignolo/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/GC-2021-00023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/GC-2021-00023-A1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/GC-2021-00023-A2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/GC-2021-00069.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/delibera%20PIAO_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -175895,16 +177651,57 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004243-vignolo/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/tabellaassenze_011.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/tabellaassenze_013.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/tabellaassenze_014.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -175914,16 +177711,62 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004243-vignolo/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/_CC-2023-00043.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/_PRCC-2023-00045-A1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/doc00417720250122100326.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/doc02745620260114092611.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -175933,16 +177776,57 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004243-vignolo/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/XeroxScan_11012024104536.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/doc00415020250122083341.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/doc02742020260113152551.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -175952,14 +177836,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004243-vignolo/datasets/A10-town-planning.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/tavola%20generale%201_5000.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/tavola%20capoluogo%2012000.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/tavola%20scroce%201_2000.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A11",
@@ -175969,14 +177886,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004243-vignolo/datasets/A11-environmental-information.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/RICHIESTAACCESSOINFORMAZIONIAMBIENTALI200716813.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/Informazioneambientale_001281016.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/INFORMAZIONIAMBIENTALIxsitoweb16118.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A12",
@@ -175986,16 +177936,47 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004243-vignolo/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vignolo.cn.it/portals/2008/SiscomArchivio/8/delibera%20PIAO_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -177456,20 +179437,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004246-villanova-solaro",
-      "census_progress": 0,
+      "publication_index": 8.7,
+      "coverage_index": 9.1,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 8.7,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 9,
+      "missing": 2,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 32,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -177479,16 +179462,62 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004246-villanova-solaro/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/BILANCIODIPREVISIONE20222024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/Approvazione%20bilancio%20di%20previsione%202023-2025%20%20DC%2026-2022.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/Bilancio%20di%20previsione%202023-2025.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/Bilancio%20di%20previsione%202025_2027.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A02",
@@ -177498,16 +179527,62 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004246-villanova-solaro/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/2023-000055-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/2023-000055-2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/RENDICONTO%202023.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/RENDICONTO2024.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A03",
@@ -177517,16 +179592,67 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004246-villanova-solaro/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/febbraio2023.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/marzo2023.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/Aprile2023.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/giugno2023.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/luglio2023.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -177536,8 +179662,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -177545,7 +179672,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004246-villanova-solaro/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payment timeliness indicator\u0022 as CSV."
+          ]
         },
         {
           "id": "A05",
@@ -177555,16 +179684,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004246-villanova-solaro/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -177574,16 +179732,57 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004246-villanova-solaro/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/CONTO%20ANNUALE%202021_C_8090_1_RALN.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/CONTO%20ANNUALE%202022.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/NUOVI%20PROFILI.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -177593,8 +179792,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -177602,7 +179802,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004246-villanova-solaro/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff absence rates\u0022 as CSV."
+          ]
         },
         {
           "id": "A08",
@@ -177612,16 +179814,57 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004246-villanova-solaro/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/alienazioni23.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/alienazioni24.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/alienazioni26.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -177631,16 +179874,72 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004246-villanova-solaro/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/2023-000174-2.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/acquisti24.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/_2025-000241-2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/_2025-000340-2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/_2026-000132-2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/_2026-000268-2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -177650,14 +179949,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004246-villanova-solaro/datasets/A10-town-planning.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/VARIANTEPRGC.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/Norme%20di%20attuazione%20e%20tabelle%20di%20zona.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/Tavola%201.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A11",
@@ -177667,14 +179999,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004246-villanova-solaro/datasets/A11-environmental-information.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/Delibera%20di%20Consiglio%20Comunale%207-2022.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/Allegato%20A_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villanovasolaro.cn.it/portals/1750/SiscomArchivio/8/Allegato%20B_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A12",
@@ -178022,19 +180387,21 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004247-villar-san-costanzo",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 8,
+      "missing": 3,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 0,
+      "links_total": 30,
       "links_working": 0,
       "datasets": [
         {
@@ -178045,16 +180412,87 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004247-villar-san-costanzo/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/SPESE%20PER%20SERVIZI%20CTERZI%20E%20PART%20GIRO%20PER%20MISSIONI%20PROGRAMMI%20MACROAGGR-%20PREVISIONI%20IN%20COMPETENZA%202023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/SPESE%20RIMBORSO%20PRESTITI%20PER%20MISSIONI%20PROGRAMMI%20MACROAGGR-%20PREVISIONI%20IN%20COMPETENZA%202023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/SPESE%20CONTO%20CAPITALE%20PER%20MISSIONI%20PROGRAMMI%20MACROAGGR-%20PREVISIONI%20IN%20COMPETENZA%202023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/DUP%202024-2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/SPESE%20SERVIZI%20CTERZI%20E%20PARTITE%20GIRO%20PER%20MISSIONI%20PROGRAMMI%20MACROAGGR-%20PREVISIONI%20IN%20COMPETENZA%202024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/SPESE%20RIMBORSO%20PRESTITI%20PER%20MISSIONI%20PROGRAMMI%20MACROAGGR-%20PREVISIONI%20IN%20COMPETENZA%202024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/SPESE%20RIMBORSO%20PRESTITI%20PER%20MISSIONI%20PROGRAMMI%20MACROAGGR-%20PREVISIONI%20IN%20COMPETENZA%202025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/SPESE%20CONTO%20CAPITALE%20PER%20MISSIONI%20PROGRAMMI%20MACROAGGR-%20PREVISIONI%20IN%20COMPETENZA%202025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/SPESE%20CORRENTI%20PER%20MISSIONI%20PROGRAMMI%20MACROAGGR-%20PREVISIONI%20IN%20COMPETENZA%202025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A02",
@@ -178064,16 +180502,52 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004247-villar-san-costanzo/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/RENDICONTO%202023.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/RENDICONTO%20DELLA%20GESTIONE%202024_001.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A03",
@@ -178083,16 +180557,57 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q1",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004247-villar-san-costanzo/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/Pagamenti2024-Comune%20di%20Villar%20San%20Costanzo.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Villar%20San%20Costanzo.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/Pagamenti2026-Comune%20di%20Villar%20San%20Costanzo.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -178102,16 +180617,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004247-villar-san-costanzo/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/TEMPESTIVITA%20I%20TRIM%202026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/TEMPESTIVITA%20II%20TRIM.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/TEMPESTIVITA%20III%20TRIM.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -178121,8 +180677,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -178130,7 +180687,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004247-villar-san-costanzo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -178140,16 +180699,57 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004247-villar-san-costanzo/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/CONTO%20ANNUALE%202022.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/CONTO%20ANNUALE%202023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/CONTO%20ANNUALE%202024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -178159,16 +180759,47 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q2",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004247-villar-san-costanzo/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/TrasparenzaPresenzeAssenze2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -178197,16 +180828,52 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004247-villar-san-costanzo/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/Delibera%20CC%2045-2024_001.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/_PRCC-2024-00046-A1_001.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -178216,14 +180883,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004247-villar-san-costanzo/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -178233,14 +180903,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004247-villar-san-costanzo/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -178250,16 +180923,77 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 7,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004247-villar-san-costanzo/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/PRGC-2024-00028-A1_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/PRGC-2024-00028-A2.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/PRGC-2024-00028-A3.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/PIAO%202025_Sottosezione%20rischi%20corrutivi%20e%20trasparenza.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/Piano%20integrato%20di%20attivit%20e%20organizzazione%202025-2027.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/PIAO%20ALLEGATO%20DELIBERA.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/Piano%20integrato%20di%20attivit%20e%20organizzazione%202026-2028.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -178588,20 +181322,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004248-vinadio",
-      "census_progress": 0,
+      "publication_index": 6.4,
+      "coverage_index": 9.1,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 6.4,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 10,
+      "missing": 1,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 32,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -178611,16 +181347,62 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004248-vinadio/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/prev2022.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/2023-000050-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/2023-000050-7.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/Bilancio%20di%20previsione%202026.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A02",
@@ -178630,16 +181412,57 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004248-vinadio/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/RENDICONTO%202023%20-%20APPROVAZIONE%202024.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/RENDICONTO%202024%20-%20APPROVAZIONE%202025.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/RENDICONTO%202025%20-%20APPROVAZIONE%202026.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A03",
@@ -178649,16 +181472,57 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004248-vinadio/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/giugno2023.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/luglio2023.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/Dati%20sui%20pagamenti%20II%20semestre%202023.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -178668,16 +181532,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004248-vinadio/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/I%20trimestre.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/II%20trimestre.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/III%20trimestre.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -178687,16 +181592,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 55.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004248-vinadio/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -178706,16 +181641,57 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004248-vinadio/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/Vinadio_conto%20annrif%202023_certificazione.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/Vinadio_conto%20ann%20rif%202024_certificazione.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/Vinadio_Conto%20annuale%20certificato%20ann%20rif%202025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -178725,16 +181701,57 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004248-vinadio/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/_TrasparenzaPresenzeAssenzeMaggio22Agosto22.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/_TrasparenzaPresenzeAssenze%201.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/_TrasparenzaPresenzeAssenze%202.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -178744,16 +181761,52 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004248-vinadio/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/cc-2022-00002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/gc-2023-00078.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -178763,16 +181816,77 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 7,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004248-vinadio/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/_2024-000521-6.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/_2026-000249-7.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/_2025-000200-3.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/_2025-000437-7.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/LP800022000482026001%201.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/1_quadro_risorse.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/_2026-000404-7.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -178782,14 +181896,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004248-vinadio/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -178799,14 +181916,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004248-vinadio/datasets/A11-environmental-information.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "http://www.comune.vinadio.cn.it/portals/1242/SiscomArchivio/2/MONITORAGGIOQUALITAACQUE2018.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/E02-Schede%20incendi.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            },
+            {
+              "url": "https://www.comune.vinadio.cn.it/portals/2024/SiscomArchivio/8/luglio2022.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-21T04:00:55+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A12",

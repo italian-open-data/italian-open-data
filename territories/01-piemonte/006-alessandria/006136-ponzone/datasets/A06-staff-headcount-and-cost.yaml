@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ponzone"
+landing_page: https://www.comune.ponzone.al.it/Menu?IDDettaglio=179448
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.ponzone.al.it/portals/1678/SiscomArchivio/8/GC-2026-00018%20-%20Approvazione%20dellorganigramma%20dellente%20in%20attuazione%20del%20Regolamento%20sullordinamento%20degli%20uffici%20e%20dei%20servizi.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ponzone.al.it/portals/1678/SiscomArchivio/8/_GC-2025-00013%20Ricognizione%20per%20lanno%202025%20di%20eventuali%20situazioni%20di%20esubero%20di%20personale.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ponzone.al.it/portals/1678/SiscomArchivio/8/modello_2024_C_5670_1_RALN%201.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

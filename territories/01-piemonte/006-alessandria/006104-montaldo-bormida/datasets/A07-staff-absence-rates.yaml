@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montaldo Bormida"
+landing_page: https://www.comune.montaldobormida.al.it/Menu?IDDettaglio=243550
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.montaldobormida.al.it/portals/1966/SiscomArchivio/8/TASSI%20DI%20ASSENZA%2001_2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.montaldobormida.al.it/portals/1966/SiscomArchivio/8/TASSI%20DI%20ASSENZA%2002_2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.montaldobormida.al.it/portals/1966/SiscomArchivio/8/TASSI%20DI%20ASSENZA%2003_2026.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.montaldobormida.al.it/portals/1966/SiscomArchivio/8/TASSI%20DI%20ASSENZA%2001_2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.montaldobormida.al.it/portals/1966/SiscomArchivio/8/TASSI%20DI%20ASSENZA%2002_2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.montaldobormida.al.it/portals/1966/SiscomArchivio/8/TASSI%20DI%20ASSENZA%2003_2025.pdf
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.montaldobormida.al.it/portals/1966/SiscomArchivio/8/TASSI-DI-ASSENZA-01_2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.montaldobormida.al.it/portals/1966/SiscomArchivio/8/TASSI-DI-ASSENZA-02_2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.montaldobormida.al.it/portals/1966/SiscomArchivio/8/TASSI-DI-ASSENZA-03_2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

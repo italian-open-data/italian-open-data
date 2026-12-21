@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Frassineto Po"
+landing_page: https://www.comune.frassinetopo.al.it/Menu?IDDettaglio=328819
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2025-00065-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/CC-2025-00018-A1_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/CC-2025-00019-A1.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2025-00019.PDF
+        declared_format: PDF
+      - url: https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2025-00019-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2025-00065.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/2023-000501-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2024-00052.PDF
+        declared_format: PDF
+      - url: https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/_CC-2024-00014.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Avviso contributo assegnato_DECRETO LEGGE 30 APRILE 2019 N. 34'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

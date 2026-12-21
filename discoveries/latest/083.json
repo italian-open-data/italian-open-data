@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:58:22+00:00",
+  "updated_at": "2026-12-21T02:27:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -2031,10 +2031,10 @@
       "name": "Ali\u0027 Terme",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.aliterme.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10208",
-      "discovered_at": "2026-12-19T03:40:40+00:00",
+      "discovered_at": "2026-12-21T02:54:38+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 5,
+      "failures": 6,
       "datasets": [
         {
           "dataset": "A01",
@@ -3387,10 +3387,10 @@
       "name": "Capri Leone",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscaprileone/listaservizi.aspx?U=1\u0026S=1200",
-      "discovered_at": "2026-12-19T03:40:40+00:00",
+      "discovered_at": "2026-12-21T02:54:38+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 5,
+      "failures": 6,
       "datasets": [
         {
           "dataset": "A01",
@@ -3507,10 +3507,10 @@
       "name": "Casalvecchio Siculo",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.casalvecchiosiculo.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10201",
-      "discovered_at": "2026-12-19T03:40:40+00:00",
+      "discovered_at": "2026-12-21T02:54:39+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 5,
+      "failures": 6,
       "datasets": [
         {
           "dataset": "A01",
@@ -4683,10 +4683,10 @@
       "name": "Forza D\u0027Agro\u0027",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.forzadagro.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10212",
-      "discovered_at": "2026-12-19T03:40:40+00:00",
+      "discovered_at": "2026-12-21T02:54:40+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 5,
+      "failures": 6,
       "datasets": [
         {
           "dataset": "A01",
@@ -6880,10 +6880,10 @@
       "name": "Itala",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.itala.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10209",
-      "discovered_at": "2026-12-19T03:40:42+00:00",
+      "discovered_at": "2026-12-21T02:54:41+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 5,
+      "failures": 6,
       "datasets": [
         {
           "dataset": "A01",
@@ -8713,10 +8713,10 @@
       "name": "Limina",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.limina.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10214",
-      "discovered_at": "2026-12-19T03:40:42+00:00",
+      "discovered_at": "2026-12-21T02:54:42+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 5,
+      "failures": 6,
       "datasets": [
         {
           "dataset": "A01",
@@ -16364,10 +16364,10 @@
       "name": "Nizza di Sicilia",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.nizzadisicilia.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10202",
-      "discovered_at": "2026-12-19T03:40:42+00:00",
+      "discovered_at": "2026-12-21T02:54:43+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 5,
+      "failures": 6,
       "datasets": [
         {
           "dataset": "A01",
@@ -20217,10 +20217,10 @@
       "name": "Roccafiorita",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.roccafiorita.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10210",
-      "discovered_at": "2026-12-19T03:40:43+00:00",
+      "discovered_at": "2026-12-21T02:54:44+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 5,
+      "failures": 6,
       "datasets": [
         {
           "dataset": "A01",
@@ -23034,10 +23034,10 @@
       "name": "Santa Marina Salina",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssmariasalina/listaservizi.aspx?U=1\u0026S=500",
-      "discovered_at": "2026-12-19T03:40:43+00:00",
+      "discovered_at": "2026-12-21T02:54:44+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 5,
+      "failures": 6,
       "datasets": [
         {
           "dataset": "A01",
@@ -24805,10 +24805,10 @@
       "name": "Scaletta Zanclea",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.scalettazanclea.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10197https://servizi.comune.scalettazanclea.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10197",
-      "discovered_at": "2026-12-19T03:40:43+00:00",
+      "discovered_at": "2026-12-21T02:54:45+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 5,
+      "failures": 6,
       "datasets": [
         {
           "dataset": "A01",
@@ -25797,10 +25797,10 @@
       "name": "Spadafora",
       "platform": "siscom",
       "transparency_url": "https://servizi.comune.spadafora.me.it/cms/trasparenza/Home/tabid/20789/Default.aspx?Portale=10216",
-      "discovered_at": "2026-12-19T03:40:45+00:00",
+      "discovered_at": "2026-12-21T02:54:46+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 5,
+      "failures": 6,
       "datasets": [
         {
           "dataset": "A01",

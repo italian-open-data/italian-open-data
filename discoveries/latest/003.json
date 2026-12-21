@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:58:22+00:00",
+  "updated_at": "2026-12-21T02:27:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -2892,10 +2892,10 @@
       "name": "Casaleggio Novara",
       "platform": "traspare",
       "transparency_url": "https://unionebassasesia.traspare.com/transparency",
-      "discovered_at": "2026-12-19T09:33:38+00:00",
+      "discovered_at": "2026-12-21T02:54:13+00:00",
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -2903,10 +2903,10 @@
       "name": "Castellazzo Novarese",
       "platform": "traspare",
       "transparency_url": "https://unionebassasesia.traspare.com/transparency",
-      "discovered_at": "2026-12-19T09:33:39+00:00",
+      "discovered_at": "2026-12-21T02:54:14+00:00",
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -22288,10 +22288,10 @@
       "name": "Sillavengo",
       "platform": "traspare",
       "transparency_url": "https://unionebassasesia.traspare.com/transparency",
-      "discovered_at": "2026-12-19T09:41:08+00:00",
+      "discovered_at": "2026-12-21T02:54:16+00:00",
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {

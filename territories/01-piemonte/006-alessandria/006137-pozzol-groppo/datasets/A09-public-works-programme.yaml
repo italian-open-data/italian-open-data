@@ -3,14 +3,20 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pozzol Groppo"
+landing_page: https://www.comune.pozzolgroppo.al.it/Menu?IDDettaglio=243323
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.pozzolgroppo.al.it/portals/1963/SiscomArchivio/8/DGC8%20PIANO%20OOPP.pdf
+        declared_format: PDF
+      - url: https://www.comune.pozzolgroppo.al.it/portals/1963/SiscomArchivio/8/DGC8%20PIANO%20OOPP.doc
+        declared_format: DOC
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

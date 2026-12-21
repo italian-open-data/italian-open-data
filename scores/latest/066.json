@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T00:30:09+00:00",
+  "generated_at": "2026-12-21T04:00:45+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T00:30:21+00:00",
+  "links_checked_at": "2026-12-21T04:00:55+00:00",
   "municipalities": [
     {
       "istat_code": "066001",
@@ -1162,7 +1162,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:01:09+00:00"
+        "surveyed_at": "2026-12-21T01:50:56+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -4107,7 +4107,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:01:15+00:00"
+        "surveyed_at": "2026-12-21T01:51:00+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -7025,7 +7025,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:01:16+00:00"
+        "surveyed_at": "2026-12-21T01:51:04+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -9333,7 +9333,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: UntrustedRoot)",
-        "surveyed_at": "2026-12-19T03:01:18+00:00"
+        "surveyed_at": "2026-12-21T01:51:04+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -11146,7 +11146,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:01:20+00:00"
+        "surveyed_at": "2026-12-21T01:51:06+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -11756,7 +11756,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-19T03:01:21+00:00"
+        "surveyed_at": "2026-12-21T01:51:06+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -12393,7 +12393,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-19T03:01:22+00:00"
+        "surveyed_at": "2026-12-21T01:51:08+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -19486,7 +19486,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:01:32+00:00"
+        "surveyed_at": "2026-12-21T01:51:14+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -23042,23 +23042,23 @@
       "directory": "territories/13-abruzzo/066-l-aquila/066040-collepietro",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 40,
       "categories": {
         "A": 0,
-        "B": 0,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
+      "to_verify": 18,
+      "unreadable": 12,
       "access": {
-        "scope": "website",
+        "scope": "transparency",
         "reason": "unreachable",
-        "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:01:38+00:00"
+        "problem": "transparency page: no answer within 25 s",
+        "surveyed_at": "2026-12-21T01:51:17+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -23331,17 +23331,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066040-collepietro/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -23351,17 +23348,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066040-collepietro/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -23371,9 +23365,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -23381,9 +23374,7 @@
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066040-collepietro/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -23393,17 +23384,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066040-collepietro/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -23413,17 +23401,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066040-collepietro/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -23433,17 +23418,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066040-collepietro/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -23453,17 +23435,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066040-collepietro/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -23473,17 +23452,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066040-collepietro/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -23493,17 +23469,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/13-abruzzo/066-l-aquila/066040-collepietro/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -25393,7 +25366,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-19T03:01:49+00:00"
+        "surveyed_at": "2026-12-21T01:51:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -29514,7 +29487,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:01:49+00:00"
+        "surveyed_at": "2026-12-21T01:51:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -31256,7 +31229,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:02:13+00:00"
+        "surveyed_at": "2026-12-21T01:52:05+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -33069,7 +33042,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:02:19+00:00"
+        "surveyed_at": "2026-12-21T01:52:24+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -33679,7 +33652,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:02:50+00:00"
+        "surveyed_at": "2026-12-21T01:52:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -34289,7 +34262,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:03:08+00:00"
+        "surveyed_at": "2026-12-21T01:52:53+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -39118,7 +39091,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:03:21+00:00"
+        "surveyed_at": "2026-12-21T01:53:06+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -50996,7 +50969,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:03:51+00:00"
+        "surveyed_at": "2026-12-21T01:53:36+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -52782,7 +52755,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:04:22+00:00"
+        "surveyed_at": "2026-12-21T01:54:07+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -53392,7 +53365,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-19T03:04:53+00:00"
+        "surveyed_at": "2026-12-21T01:54:37+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -54029,7 +54002,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:05:02+00:00"
+        "surveyed_at": "2026-12-21T01:54:47+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -54639,7 +54612,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-19T03:05:23+00:00"
+        "surveyed_at": "2026-12-21T01:55:08+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -57018,7 +56991,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors)",
-        "surveyed_at": "2026-12-19T03:05:33+00:00"
+        "surveyed_at": "2026-12-21T01:55:17+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -58221,7 +58194,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Cannot determine the frame size or a corrupted frame was received.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:05:35+00:00"
+        "surveyed_at": "2026-12-21T01:55:18+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -59397,7 +59370,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:05:40+00:00"
+        "surveyed_at": "2026-12-21T01:55:24+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -61139,7 +61112,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid)",
-        "surveyed_at": "2026-12-19T03:05:54+00:00"
+        "surveyed_at": "2026-12-21T01:55:38+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -61776,7 +61749,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:05:56+00:00"
+        "surveyed_at": "2026-12-21T01:55:40+00:00"
       },
       "links_total": 0,
       "links_working": 0,

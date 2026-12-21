@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Umbriatico"
+landing_page: http://trasparenzaumbriatico.asmenet.it/index.php?action=index&p=312
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: http://trasparenzaumbriatico.asmenet.it/index.php?action=index&p=423&event=vediallegato&id=163&seq=fileupload_2&allegato=fileupload&bid=793
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: http://trasparenzaumbriatico.asmenet.it/index.php?action=index&p=423&event=vediallegato&id=159&seq=fileupload&allegato=fileupload&bid=793
+        declared_format: PDF
+      - url: http://trasparenzaumbriatico.asmenet.it/index.php?action=index&p=423&event=vediallegato&id=159&seq=fileupload_1&allegato=fileupload&bid=793
+        declared_format: PDF
+      - url: http://trasparenzaumbriatico.asmenet.it/index.php?action=index&p=423&event=vediallegato&id=137&seq=fileupload&allegato=fileupload&bid=793
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: http://trasparenzaumbriatico.asmenet.it/index.php?action=index&p=423&event=vediallegato&id=132&seq=fileupload&allegato=fileupload&bid=793
+        declared_format: PDF
+      - url: http://trasparenzaumbriatico.asmenet.it/index.php?action=index&p=423&event=vediallegato&id=132&seq=fileupload_1&allegato=fileupload&bid=793
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Airole"
+landing_page: https://comune.airole.im.it/Menu?IDDettaglio=221538
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://comune.airole.im.it/portals/1830/SiscomArchivio/8/rendiconto%202025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.airole.im.it/portals/1830/SiscomArchivio/8/_2025-000115-1%20Rendiconto%20esercizio%202024.PDF
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://comune.airole.im.it/portals/1830/SiscomArchivio/8/Delibera%20di%20approvazione.pdf
+        declared_format: PDF
+      - url: https://comune.airole.im.it/portals/1830/SiscomArchivio/8/Rendiconto%202022.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

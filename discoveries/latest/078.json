@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:58:22+00:00",
+  "updated_at": "2026-12-21T02:27:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -52085,6 +52085,423 @@
       ]
     },
     {
+      "istat_code": "078119",
+      "name": "San Giovanni In Fiore",
+      "platform": "asmenet-av2",
+      "transparency_url": "http://trasparenzasangiovanniinfiore.asmenet.it/",
+      "discovered_at": "2026-12-21T02:30:20+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=337"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=337"
+          ],
+          "editions": [
+            {
+              "period": "2013",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DELIBERA C.C. N.09 DEL 30 APRILE 2013 \u00B7 Bilancio consuntivo",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=490\u0026event=vediallegato\u0026id=64\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=836",
+                      "name": "Approvazione_Conto_di_Bilancio_2012.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2012",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ANNO 2012 \u00B7 Bilancio consuntivo",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=490\u0026event=vediallegato\u0026id=66\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=836",
+                      "name": "Spese_di_Rappresentanza_relative_all__anno_2012.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=477"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=345"
+          ],
+          "editions": [
+            {
+              "period": "2023-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 DEI PAGAMENTI 1\u00B0 TRIMESTRE 2023 \u00B7 Indicatore trimestrale di tempestivit\u00E0 dei pagamenti",
+                  "published_on": "2023-11-30",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=496\u0026event=vediallegato\u0026id=552\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=847",
+                      "name": "TEMPESTIVITA__.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatori sintetici Rendiconto esercizio 2022 \u00B7 Indicatore annuale di tempestivit\u00E0 dei pagamenti",
+                  "published_on": "2023-11-30",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=495\u0026event=vediallegato\u0026id=550\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=846",
+                      "name": "Piano_degli_indicatori_di_bilancio_2022.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2013",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Delibera G.M. 35 del 23 Aprile 2013",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=345\u0026event=vediallegato\u0026id=89\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=629",
+                      "name": "Delibera_G.M._35_del_23_Aprile_2013.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=334"
+          ],
+          "editions": [
+            {
+              "period": "2013",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2009",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 16,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=312"
+          ],
+          "editions": [],
+          "without_period": [
+            "RIDETERMINAZIONE DELLA DOTAZIONE ORGANICA, AI SENSI DELL\u0027ART.259 COMMA 6 DEL TUEL, A SEGUITO DELLA DICHIARAZIONE DELLO STATO DI DISSESTO FINANZIARIO."
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=314"
+          ],
+          "editions": [
+            {
+              "period": "2015",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi presenze e assenze relativi al mese di Maggio 2015 \u00B7 Tassi di assenza - presenza personale anno 2015",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=458\u0026event=vediallegato\u0026id=216\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=791",
+                      "name": "Mese_di_Maggio_2015_pdf.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2014",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi Assenze - Presenze Mese di Luglio 2014 \u00B7 Tassi di assenza - presenza personale anno 2014",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=441\u0026event=vediallegato\u0026id=196\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=783",
+                      "name": "Mese_di_Luglio_2014_ok.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2013",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 9,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi Presenza Assenza mese di Dicembre 2013 \u00B7 Tassi di assenza - presenza personale anno 2013",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=440\u0026event=vediallegato\u0026id=181\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=782",
+                      "name": "Mese_di_Dicembre__2013_pdf.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi Presenze Assenze mese Agosto 2013 \u00B7 Tassi di assenza - presenza personale anno 2013",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=440\u0026event=vediallegato\u0026id=120\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=782",
+                      "name": "08_Mese_di_Agosto_2013.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi Presenze Assenze mese Luglio 2013 \u00B7 Tassi di assenza - presenza personale anno 2013",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=440\u0026event=vediallegato\u0026id=119\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=782",
+                      "name": "07_Mese_di_Luglio_2013.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi Presenze Assenze mese Giugno 2013 \u00B7 Tassi di assenza - presenza personale anno 2013",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=440\u0026event=vediallegato\u0026id=79\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=782",
+                      "name": "06_Mese_di_Giugno_2013_ok.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi Presenze Assenze mese Maggio 2013 \u00B7 Tassi di assenza - presenza personale anno 2013",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=440\u0026event=vediallegato\u0026id=78\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=782",
+                      "name": "05_Mese_di_Maggio2013_pdf.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi Presenze Assenze mese Aprile 2013 \u00B7 Tassi di assenza - presenza personale anno 2013",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=440\u0026event=vediallegato\u0026id=77\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=782",
+                      "name": "04_Tassi_Presenze_Assenze_mese_Aprile_2013.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi Presenze Assenze mese Marzo 2013 \u00B7 Tassi di assenza - presenza personale anno 2013",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=440\u0026event=vediallegato\u0026id=76\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=782",
+                      "name": "03_Tassi_Presenze_Assenze_mese_Marzo_2013.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi Presenze Assenze mese Febbraio 2013 \u00B7 Tassi di assenza - presenza personale anno 2013",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=440\u0026event=vediallegato\u0026id=75\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=782",
+                      "name": "02_Tassi_Presenze_Assenze_mese_Febbraio_2013.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi Presenze Assenze mese Gennaio 2013 \u00B7 Tassi di assenza - presenza personale anno 2013",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=440\u0026event=vediallegato\u0026id=74\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=782",
+                      "name": "01_Tassi_Presenze_Assenze_mese_Gennaio_2013.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=339"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=535"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=295"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "AVVISO DI ADOZIONE Piano di Lottizzazione art. 30 della L.R. n\u00B0 19/2002 e s.m.i.",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=105\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=632",
+                      "name": "AVVISO_LOTTIZZAZIONE_SPADAFORA.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "http://trasparenzasangiovanniinfiore.asmenet.it/index.php?action=index\u0026p=296"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
       "istat_code": "078120",
       "name": "San Lorenzo Bellizzi",
       "platform": "siscom",
@@ -61484,6 +61901,861 @@
           "without_period_withheld": 0,
           "withheld_formats": [],
           "note": "only 12 subsections read (2 older left); only 12 subsections read (8 older left)"
+        }
+      ]
+    },
+    {
+      "istat_code": "078139",
+      "name": "Scigliano",
+      "platform": "asmenet-av2",
+      "transparency_url": "http://trasparenzascigliano.asmenet.it/",
+      "discovered_at": "2026-12-21T02:30:32+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=337"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2025 - 2027 \u00B7 Bilancio preventivo",
+                  "published_on": "2025-08-11",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=382\u0026event=vediallegato\u0026id=323\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=721",
+                      "name": "DELIBERA_Num_14_Delibera_copia_conforme.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=382\u0026event=vediallegato\u0026id=323\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=721",
+                      "name": "DELIBERA_Num_14__Allegato1_Nota_integrativa_previs.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=382\u0026event=vediallegato\u0026id=323\u0026seq=fileupload_2\u0026allegato=fileupload\u0026bid=721",
+                      "name": "DELIBERA_Num_14__Allegato2_Parere_153_TUEL_Bilanci.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=382\u0026event=vediallegato\u0026id=323\u0026seq=fileupload_3\u0026allegato=fileupload\u0026bid=721",
+                      "name": "DELIBERA_Num_14__Allegato3_Bilancio_Previsione_202.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2024 - 2026 \u00B7 Bilancio preventivo",
+                  "published_on": "2025-08-11",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=382\u0026event=vediallegato\u0026id=322\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=721",
+                      "name": "DELIBERA_Num_6_Delibera_copia_conforme.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=382\u0026event=vediallegato\u0026id=322\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=721",
+                      "name": "DELIBERA_Num_6__Allegato1_DOCUMENTI_-_2024-03-27T1.zip",
+                      "format": "ZIP"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=382\u0026event=vediallegato\u0026id=322\u0026seq=fileupload_2\u0026allegato=fileupload\u0026bid=721",
+                      "name": "DELIBERA_Num_6__Allegato2_Nota_integrativa_previsi.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=382\u0026event=vediallegato\u0026id=322\u0026seq=fileupload_3\u0026allegato=fileupload\u0026bid=721",
+                      "name": "DELIBERA_Num_6__Allegato3_Parere_Bilancio_Previsio.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2023 - 2025 \u00B7 Bilancio preventivo",
+                  "published_on": "2025-08-11",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=382\u0026event=vediallegato\u0026id=321\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=721",
+                      "name": "DELIBERA_Num_13_Delibera_copia_conforme.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=382\u0026event=vediallegato\u0026id=321\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=721",
+                      "name": "DELIBERA_Num_13__Allegato1_Nota_Integrativa_al_Bil.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=382\u0026event=vediallegato\u0026id=321\u0026seq=fileupload_2\u0026allegato=fileupload\u0026bid=721",
+                      "name": "DELIBERA_Num_13__Allegato2_stampe_previsione_2023.zip",
+                      "format": "ZIP"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=382\u0026event=vediallegato\u0026id=321\u0026seq=fileupload_3\u0026allegato=fileupload\u0026bid=721",
+                      "name": "DELIBERA_Num_13__Allegato3_PARERE_REVISORE_BILANCI.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=337"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della Gestione Esercizio Finanziario 2025. \u00B7 Bilancio consuntivo",
+                  "published_on": "2026-07-01",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=383\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=720",
+                      "name": "DELIBERA_Num_36_Delibera_copia_conforme.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=383\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=720",
+                      "name": "PROPOSTA_Num_4_Proposta.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=383\u0026seq=fileupload_2\u0026allegato=fileupload\u0026bid=720",
+                      "name": "PROPOSTA_Num_4__Allegato1_CONTO_DI_BILANCIO_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=383\u0026seq=fileupload_3\u0026allegato=fileupload\u0026bid=720",
+                      "name": "PROPOSTA_Num_4__Allegato2_Relazione_rendiconto_2025_definitiva.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=383\u0026seq=fileupload_4\u0026allegato=fileupload\u0026bid=720",
+                      "name": "PROPOSTA_Num_4__Allegato3_Indicatore_di_tempestivitA__pagamenti_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=383\u0026seq=fileupload_5\u0026allegato=fileupload\u0026bid=720",
+                      "name": "PROPOSTA_Num_4__Allegato4_Indicatori_analitici_concernenti_la_composizione_delle_spese_per_missioni_e_programmi.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=383\u0026seq=fileupload_6\u0026allegato=fileupload\u0026bid=720",
+                      "name": "PROPOSTA_Num_4__Allegato5_Indicatori_concernenti_la_capacitA__di_pagare_spese_per_missioni_e_programmi.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=383\u0026seq=fileupload_7\u0026allegato=fileupload\u0026bid=720",
+                      "name": "PROPOSTA_Num_4__Allegato6_Indicatori_entrate_e_capacita_riscossione.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=383\u0026seq=fileupload_8\u0026allegato=fileupload\u0026bid=720",
+                      "name": "PROPOSTA_Num_4__Allegato7_Piano_degli_indicatori_di_bilancio_2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=383\u0026seq=fileupload_9\u0026allegato=fileupload\u0026bid=720",
+                      "name": "PROPOSTA_Num_4__Allegato8_Quadro_sinottico_rendiconto_finanziario_-_Allegato_n._2.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=383\u0026seq=fileupload_10\u0026allegato=fileupload\u0026bid=720",
+                      "name": "PROPOSTA_Num_4__Allegato9_Relazione_rendiconto_2025_verb_32.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto gestione anno 2024 \u00B7 Bilancio consuntivo",
+                  "published_on": "2025-09-01",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=357\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=720",
+                      "name": "CONTO_DI_BILANCIO_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=357\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=720",
+                      "name": "Relazione_rendiconto_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=357\u0026seq=fileupload_2\u0026allegato=fileupload\u0026bid=720",
+                      "name": "Verbale_n.17_parere_Rendiconto_2024.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto gestione anno 2023 \u00B7 Bilancio consuntivo",
+                  "published_on": "2025-09-01",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=356\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=720",
+                      "name": "01_Conto_del_bilancio_entrate_2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=356\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=720",
+                      "name": "03_Conto_del_bilancio_spese_2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=356\u0026seq=fileupload_2\u0026allegato=fileupload\u0026bid=720",
+                      "name": "06_Quadro_generale_riassuntivo_2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=356\u0026seq=fileupload_3\u0026allegato=fileupload\u0026bid=720",
+                      "name": "09_Prospetto_dimostrativo_del_risultato_di_amministrazione_2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=356\u0026seq=fileupload_4\u0026allegato=fileupload\u0026bid=720",
+                      "name": "Relazione_al_rendiconto_2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=383\u0026event=vediallegato\u0026id=356\u0026seq=fileupload_5\u0026allegato=fileupload\u0026bid=720",
+                      "name": "Verbale_n._4_Relazione_rendiconto_2023_definitiva.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=372"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Mandati_I SEM 2025",
+                  "published_on": "2025-09-01",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=372\u0026event=vediallegato\u0026id=371\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=732",
+                      "name": "Mandati_I_SEM_2025.xls",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "MANDATI ANNO 2024",
+                  "published_on": "2025-09-01",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=372\u0026event=vediallegato\u0026id=370\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=732",
+                      "name": "Mandati_2024.xls",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti 2023",
+                  "published_on": "2024-05-29",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=372\u0026event=vediallegato\u0026id=263\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=732",
+                      "name": "Dati_sui_pagamenti_2023.xls",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=345"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 DEI PAGAMENTI ANNUALE 2024",
+                  "published_on": "2025-09-01",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=345\u0026event=vediallegato\u0026id=369\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=629",
+                      "name": "INDICATORE_TEMPESTIVITA___DEI_PAGAMENTI_ANNUALE_2024.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 dei pagamenti (D.Lgs. n. 33 Art. 33) 2023 ANNUALE",
+                  "published_on": "2024-05-29",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=345\u0026event=vediallegato\u0026id=261\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=629",
+                      "name": "Indicatore_di_tempestivitA__dei_pagamenti_2023.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 dei pagamenti (D.Lgs. n. 33 Art. 33) annuale 2022",
+                  "published_on": "2024-05-29",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=345\u0026event=vediallegato\u0026id=260\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=629",
+                      "name": "Indicatore_di_tempestivitA__dei_pagamenti_2022.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Indicatore di tempestivit\u00E0 dei pagamenti (D.Lgs. n. 33 Art. 33)."
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=334"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 6,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=312"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025-2027 Dotazione organica",
+                  "published_on": "2025-09-08",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=329\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=588",
+                      "name": "PIAO_2025-2027_Dotazione_organica.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE PER GLI ANNI 2025/2027 E RIDETERMINAZIONE DOTAZIONE ORGANICA.",
+                  "published_on": "2025-05-01",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=301\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=588",
+                      "name": "DELIBERA_Num_9_Delibera_copia_conforme.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=301\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=588",
+                      "name": "DELIBERA_Num_9_Delibera_Allegato.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE PER GLI ANNI 2024/2026 E RIDETERMINAZIONE DOTAZIONE organic A.",
+                  "published_on": "2024-05-29",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=275\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=588",
+                      "name": "DELIBERA_Num_22_Delibera_copia_conforme.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=275\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=588",
+                      "name": "Download.php_(12).pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "RETTIFICA PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE 2023-2025 E PIANO ASSUNZIONALE DELL\u0027ANNO 2023 AGGIORNAMENTO E RIDETERMINAZIONE DELLA DOTAZIONE organic A DELL\u2019ENTE.",
+                  "published_on": "2024-05-29",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=274\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=588",
+                      "name": "73_2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=274\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=588",
+                      "name": "Download.php_(10).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=274\u0026seq=fileupload_2\u0026allegato=fileupload\u0026bid=588",
+                      "name": "Download.php_(11).pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE PER GLI ANNI 2023/2025 E RIDETERMINAZIONE DOTAZIONE organic A.",
+                  "published_on": "2024-05-29",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=273\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=588",
+                      "name": "46_2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=273\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=588",
+                      "name": "46_2023_allegato.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=314"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Percentuale assenze del Personale Dipendente 1\u00B0 semestre 2025.",
+                  "published_on": "2025-08-13",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=314\u0026event=vediallegato\u0026id=326\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=590",
+                      "name": "Doc02919020250813164051.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Percentuale Assenze anno 2024",
+                  "published_on": "2025-08-13",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=314\u0026event=vediallegato\u0026id=325\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=590",
+                      "name": "Doc02918820250813163526.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=339"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Situazione patrimoniale 2024",
+                  "published_on": "2025-08-13",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=339\u0026event=vediallegato\u0026id=327\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=621",
+                      "name": "08_Stato_patrimoniale_2024.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Situazione patrimoniale 2023",
+                  "published_on": "2024-05-29",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=339\u0026event=vediallegato\u0026id=266\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=621",
+                      "name": "08_Stato_patrimoniale_2023.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Situazione patrimoniale 2021",
+                  "published_on": "2024-05-29",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=339\u0026event=vediallegato\u0026id=264\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=621",
+                      "name": "08_Stato_patrimoniale_2021.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=295"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA DI FABBRICAZIONE - COMUNE DI SCIGLIANO Delibera di adozione n\u00B0 39 di C.C. del 04-11-1994 - approvata il 18-11-1994 al n\u00B0 10667",
+                  "published_on": "2026-12-14",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=389\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=632",
+                      "name": "PROGRAMMA_DI_FABBRICAZIONE_-_NORME_TECNICHE_DI_ATTUAZIONE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=389\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=632",
+                      "name": "PLANIMETRIA_ZONIZZAZIONE_FRAZIONI_ALTE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=389\u0026seq=fileupload_2\u0026allegato=fileupload\u0026bid=632",
+                      "name": "PLANIMETRIA_ZONIZZAZIONE_FRAZIONI_BASSE.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=389\u0026seq=fileupload_3\u0026allegato=fileupload\u0026bid=632",
+                      "name": "DELIBERA_CC_NAo_39_DEL_04_11_1994.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE PIANO DI VALORIZZAZIONE E ALIENAZIONE IMMOBILIARE COMUNALE",
+                  "published_on": "2025-05-01",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=300\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=632",
+                      "name": "DELIBERA_Num_28_Delibera_copia_conforme.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=300\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=632",
+                      "name": "DELIBERA_Num_28__Allegato1_Allegato_A_Piano_Alienazione.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO DELLE ALIENAZIONI EO VALORIZZAZIONI IMMOBILIARI, ANNO 2023",
+                  "published_on": "2024-05-29",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=270\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=632",
+                      "name": "DELIBERA_Num_8__PIANO_DI_VALORIZZAZIONE_E_ALIENAZIONE_2023..pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO DELLE ALIENAZIONI EO VALORIZZAZIONI IMMOBILIARI, ANNO 2020",
+                  "published_on": "2024-05-29",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=269\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=632",
+                      "name": "Delibera_c.c._n19_PIANO_DI_VALORIZZAZIONE_E_ALIENAZIONE_2020_2022.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=296"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Monitoraggio ambientali 2025",
+                  "published_on": "2025-09-01",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=296\u0026event=vediallegato\u0026id=347\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=633",
+                      "name": "Monitoraggio_e_rilevazione_qualitA__dell__aria_-_Scigliano.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=400",
+            "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=365"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Adozione del Piano Triennale di Prevenzione della Corruzione 2024/2026. Approvazione sottosezione 2.3 PIAO 2024/2026: Rischi corruttivi e trasparenza. \u00B7 link alla sotto-sezione Altri contenuti/Anticorruzione",
+                  "published_on": "2025-09-01",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=403\u0026event=vediallegato\u0026id=340\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=774",
+                      "name": "DELIBERA_Num_33_Delibera_copia_conforme.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Adozione del Piano Triennale di Prevenzione della Corruzione 2024/2026. Approvazione sottosezione 2.3 PIAO 2024/2026: Rischi corruttivi e trasparenza. \u00B7 Piano triennale di prevenzione della corruzione e della trasparenza",
+                  "published_on": "2025-09-01",
+                  "documents": [
+                    {
+                      "url": "http://trasparenzascigliano.asmenet.it/index.php?action=index\u0026p=403\u0026event=vediallegato\u0026id=340\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=774",
+                      "name": "DELIBERA_Num_33_Delibera_copia_conforme.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
         }
       ]
     },

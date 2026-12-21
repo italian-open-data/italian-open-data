@@ -3,14 +3,18 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Serralunga di Crea"
+landing_page: https://www.comune.serralungadicrea.al.it/Menu?IDDettaglio=198167
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.serralungadicrea.al.it/portals/1743/SiscomArchivio/8/avviso%20finanziametno%20statale%20%20per%2050mila%20euro%202020.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. 4 more publications whose title gives no period, e.g. 'avviso affidamento lavori'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

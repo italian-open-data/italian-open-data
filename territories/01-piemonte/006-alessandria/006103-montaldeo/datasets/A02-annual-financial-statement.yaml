@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montaldeo"
+landing_page: https://www.comune.montaldeo.al.it/Menu?IDDettaglio=222863
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.montaldeo.al.it/portals/1809/SiscomArchivio/8/CC-RENDICONTO2026pdf1.p7m
+        declared_format: null
+      - url: https://www.comune.montaldeo.al.it/portals/1809/SiscomArchivio/8/sub_15154098774500704250_CC-RENDICONTO2026pdf1%202.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montaldeo.al.it/portals/1809/SiscomArchivio/8/Stampe%20Rendiconto%202025.zip
+        declared_format: ZIP
+      - url: https://www.comune.montaldeo.al.it/portals/1809/SiscomArchivio/8/33748-3-Relazione_Organo_di_Revisione_rendiconto_2025_signed.pdf
+        declared_format: PDF
+      - url: https://www.comune.montaldeo.al.it/portals/1809/SiscomArchivio/8/Stampe%20Rendiconto%202025%202.zip
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montaldeo.al.it/portals/1809/SiscomArchivio/8/Delibera%20Consiglio%20Comunale%20n%203%20del%2030-04-2025%20Approvazione%20rendiconto%202024.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:58:22+00:00",
+  "updated_at": "2026-12-21T02:27:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -4412,6 +4412,1881 @@
       ]
     },
     {
+      "istat_code": "072018",
+      "name": "Cellamare",
+      "platform": "wordpress-agid",
+      "transparency_url": "https://comune.cellamare.ba.it/amministrazione-trasparente/",
+      "discovered_at": "2026-12-21T02:27:10+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.cellamare.ba.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DUP periodo 2026-2028",
+                  "published_on": "2026-01-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/Deliberazione-del-Consiglio-Comunale-N-56-del-29-12-2025.pdf",
+                      "name": "Deliberazione del Consiglio Comunale N 56 del 29-12-2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/Doc.29-Parere-DUP-2026-2028-1-1.pdf",
+                      "name": "Doc.29-Parere DUP 2026-2028-",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/02-DUP-2026-COMUNE-DI-CELLAMARE.pdf",
+                      "name": "02-DUP 2026 COMUNE DI CELLAMARE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di previsione 2026 \u2013 2028",
+                  "published_on": "2026-01-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/Deliberazione-del-Consiglio-Comunale-N-57-del-29-12-2025.pdf",
+                      "name": "Deliberazione del Consiglio Comunale N 57 del 29-12-2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/DOC.30-Parere_Bilancio_Previsione_2026-2028-1.pdf",
+                      "name": "DOC.30 \u2013 Parere_Bilancio_Previsione_2026-2028",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/NOTA-INTEGRATIVA-COMUNE-DI-CELLAMARE-2026-2028.pdf",
+                      "name": "NOTA INTEGRATIVA COMUNE DI CELLAMARE 2026-2028",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/BILANCIO-DI-PREVISIONE-2026-2028.pdf",
+                      "name": "BILANCIO DI PREVISIONE 2026-2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio preventivo",
+                  "published_on": "2026-10-19",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/10/P.E.G.-periodo-2026-2028.pdf",
+                      "name": "P.E.G. periodo 2026-2028",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 11,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio preventivo \u00B7 DUP periodo 2025-2027",
+                  "published_on": "2025-01-29",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/01/DUP-2025-2027-COMUNE-DI-CELLAMARE.pdf",
+                      "name": "DUP 2025 -2027 COMUNE DI CELLAMARE",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/01/Verbale-Revisore-n_9.pdf",
+                      "name": "Verbale Revisore n_9",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/01/DCC-n_61-del-31-12-2024.pdf",
+                      "name": "DCC n_61 del 31-12-2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio preventivo \u00B7 Bilancio di previsione 2025 \u2013 2027",
+                  "published_on": "2025-01-29",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/01/DCC-n_56-del-30-12-2024.pdf",
+                      "name": "DCC n_56 del 30-12-2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio preventivo",
+                  "published_on": "2025-01-29",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/01/Parere_Bilancio_Previsione_2025-2027.pdf",
+                      "name": "Parere_Bilancio_Previsione_2025-2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio preventivo",
+                  "published_on": "2025-01-29",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/01/NOTA-INTEGRATIVA-COMUNE-DI-CELLAMARE-2025-2027.pdf",
+                      "name": "NOTA INTEGRATIVA COMUNE DI CELLAMARE 2025-2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio preventivo",
+                  "published_on": "2025-01-29",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/01/Bilancio_Previsione_2025.pdf",
+                      "name": "Bilancio_Previsione_2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio preventivo",
+                  "published_on": "2025-01-29",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/01/Relazione-Sindaco_25.pdf",
+                      "name": "Relazione Sindaco_25",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio preventivo",
+                  "published_on": "2025-01-29",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/01/Relazione-Assessori_25.pdf",
+                      "name": "Relazione Assessori_25",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio preventivo",
+                  "published_on": "2025-01-29",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/01/Quadro-Sinottico_25.pdf",
+                      "name": "Quadro Sinottico_25",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio preventivo",
+                  "published_on": "2025-01-29",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/01/3-Indicatori-Uscite-e-Capacita-di-Pagamento_25.pdf",
+                      "name": "3 Indicatori Uscite e Capacita; di Pagamento_25",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio preventivo",
+                  "published_on": "2025-01-29",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/01/2-Indicatori-Entrate-e-Capacita-di-Riscossione_25.pdf",
+                      "name": "2 Indicatori Entrate e Capacita; di Riscossione_25",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio preventivo",
+                  "published_on": "2025-01-29",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/01/1-Indicatori-Sintetici_25.pdf",
+                      "name": "1 Indicatori Sintetici_25",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio preventivo \u00B7 P.E.G. periodo 2024-2026",
+                  "published_on": "2024-05-21",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/PEG-USCITE-2024-2026.pdf",
+                      "name": "PEG USCITE 2024-2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/PEG-ENTRATE-2024-2026.pdf",
+                      "name": "PEG ENTRATE 2024-2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/DGC-n-9-del-01-02-2024.pdf",
+                      "name": "DGC n 9 del 01-02-2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio preventivo \u00B7 DUP periodo 2024-2026",
+                  "published_on": "2024-05-21",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/VERBALE-REVISORE-N-31-DEL-14-12-2023.pdf",
+                      "name": "VERBALE REVISORE N 31 DEL 14-12-2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/DUP-2024-2026.pdf",
+                      "name": "DUP 2024-2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/DCC-n-55-del-22-12-2023.pdf",
+                      "name": "DCC n 55 del 22-12-2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio preventivo \u00B7 Bilancio di previsione 2024-2026",
+                  "published_on": "2024-05-20",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/04-Parere_sulla-proposta-di-Bilancio_Previsione_2024-2026.pdf",
+                      "name": "04-Parere_sulla proposta di Bilancio_Previsione_2024-2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/03-NOTA-INTEGRATIVA-COMUNE-DI-CELLAMARE.pdf",
+                      "name": "03-NOTA INTEGRATIVA COMUNE DI CELLAMARE",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/02-Bilancio-di-previsione-2024-2026.pdf",
+                      "name": "02-Bilancio di previsione 2024-2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/01-DCC-Nr.-56-del-28-12-202.pdf",
+                      "name": "01-DCC Nr. 56 del 28-12-202",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio preventivo",
+                  "published_on": "2024-05-20",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/DCC-Nr.-56-del-28-12-202.pdf",
+                      "name": "DCC Nr. 56 del 28-12-202",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.cellamare.ba.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio consuntivo \u00B7 Rendiconto 2025 \u2013 Accrual",
+                  "published_on": "2026-07-22",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/07/SP-Accrual-2025.pdf",
+                      "name": "SP Accrual 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/07/Schema-aggiuntivo-SP-Accrual-2025.pdf",
+                      "name": "Schema aggiuntivo SP Accrual 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/07/CE-Accrual-2025.pdf",
+                      "name": "CE Accrual 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/07/Nota-Integrativa-Accrual-riconciliazione-2025.pdf",
+                      "name": "Nota Integrativa Accrual \u2013 riconciliazione 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/07/DETERMINA-n-55-del-04-06-2026.pdf",
+                      "name": "DETERMINA n 55 del 04-06-2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio consuntivo \u00B7 Rendiconto 2025",
+                  "published_on": "2026-05-13",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/36_Indicatori-quadro-sinottico.pdf",
+                      "name": "36_Indicatori quadro sinottico",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/35_Indicatori-spese-e-capacita-di-pagamento.pdf",
+                      "name": "35_Indicatori spese e capacit\u00E0 di pagamento",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/34_Indicatori-spese.pdf",
+                      "name": "34_Indicatori spese",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/33_Indicatori-entrata-e-capacita-di-riscossione.pdf",
+                      "name": "33_Indicatori entrata e capacit\u00E0 di riscossione",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/32_Indicatori-sintetici.pdf",
+                      "name": "32_Indicatori sintetici",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/Indicatore-tempestivita-pagamenti-anno-2025.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti \u2013 anno 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/Relazione-Rendiconto-2025.pdf",
+                      "name": "Relazione Rendiconto 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/Revisore-Relazione-al-Rendiconto-2025-prot-4635.pdf",
+                      "name": "Revisore-Relazione al Rendiconto 2025- prot 4635",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/doc-41_Spese-di-rappresentanza-_signed.pdf.p7m",
+                      "name": "doc 41_Spese di rappresentanza-_signed.pdf",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/42_Elenco-crediti-con-anzianita-superiori-a-5-anni.pdf",
+                      "name": "42_Elenco crediti con anzianit\u00E0 superiori a 5 anni",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/39_Elenco-crediti-inesigibili.pdf",
+                      "name": "39_Elenco crediti inesigibili",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/SIOPE-PAGAMENTI-2025.pdf",
+                      "name": "SIOPE PAGAMENTI 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/SIOPE-INCASSI-2025.pdf",
+                      "name": "SIOPE INCASSI 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/dcc-27-del-31-07-2025.pdf",
+                      "name": "dcc 27 del 31-07-2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/Determina-10-del-29-01-2026.pdf",
+                      "name": "Determina 10 del 29-01-2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/CONTO-DI-BILANCIO_2025.pdf",
+                      "name": "CONTO DI BILANCIO_2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio consuntivo",
+                  "published_on": "2025-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Elenco-crediti-inesigibili.pdf",
+                      "name": "Elenco crediti inesigibili",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio consuntivo",
+                  "published_on": "2025-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Delibera-di-Consiglio-Comunale-Nr.-13-del-17-04-2025.pdf",
+                      "name": "Delibera di Consiglio Comunale Nr. 13 del 17-04-2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio consuntivo",
+                  "published_on": "2025-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Attestazione-Debiti-Fuori-Bilancio.pdf",
+                      "name": "Attestazione Debiti Fuori Bilancio",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 10,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio consuntivo \u00B7 Rendiconto 2024",
+                  "published_on": "2025-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Delibera-di-Consiglio-Comunale-Nr.-13-del-17-04-2025.pdf",
+                      "name": "Delibera di Consiglio Comunale Nr. 13 del 17-04-2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/DET-FIN-4-del-29-01-2025-Conti-della-gestione-degli-agenti-contabili-esercizio-2024.pdf",
+                      "name": "DET FIN 4 del 29-01-2025 \u2013 Conti della gestione degli agenti contabili esercizio 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Dcc-Salvaguardia-degli-equilibri-2024.pdf",
+                      "name": "Dcc -Salvaguardia degli equilibri 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Indicatore-tempestivita-pagamenti-intero-anno-2024.pdf",
+                      "name": "Indicatore tempestivita pagamenti \u2013 intero anno 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Attestazione-Debiti-Fuori-Bilancio.pdf",
+                      "name": "Attestazione Debiti Fuori Bilancio",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Spese-di-Rappresentanza-2024.pdf",
+                      "name": "Spese di Rappresentanza 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Elenco-crediti-inesigibili.pdf",
+                      "name": "Elenco crediti inesigibili",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/SIOPE-PAGAMENTI-2024.pdf",
+                      "name": "SIOPE PAGAMENTI 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/SIOPE-INCASSI-2024.pdf",
+                      "name": "SIOPE INCASSI 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/CONTO-DI-BILANCIO_2024.pdf",
+                      "name": "CONTO DI BILANCIO_2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Parere-revisore-dei-conti-Rendiconto-2024.pdf",
+                      "name": "Parere revisore dei conti Rendiconto 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Relazione-sulla-gestione-Rendiconto-2024.pdf",
+                      "name": "Relazione sulla gestione Rendiconto 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio consuntivo",
+                  "published_on": "2025-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Spese-di-Rappresentanza-2024.pdf",
+                      "name": "Spese di Rappresentanza 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio consuntivo",
+                  "published_on": "2025-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/SIOPE-PAGAMENTI-2024.pdf",
+                      "name": "SIOPE PAGAMENTI 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio consuntivo",
+                  "published_on": "2025-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/SIOPE-INCASSI-2024.pdf",
+                      "name": "SIOPE INCASSI 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio consuntivo",
+                  "published_on": "2025-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Relazione-sulla-gestione-Rendiconto-2024.pdf",
+                      "name": "Relazione sulla gestione Rendiconto 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio consuntivo",
+                  "published_on": "2025-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Parere-revisore-dei-conti-Rendiconto-2024.pdf",
+                      "name": "Parere revisore dei conti Rendiconto 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio consuntivo",
+                  "published_on": "2025-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Indicatore-tempestivita-pagamenti-intero-anno-2024.pdf",
+                      "name": "Indicatore tempestivita pagamenti \u2013 intero anno 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio consuntivo",
+                  "published_on": "2025-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/DET-FIN-4-del-29-01-2025-Conti-della-gestione-degli-agenti-contabili-esercizio-2024.pdf",
+                      "name": "DET FIN 4 del 29-01-2025 \u2013 Conti della gestione degli agenti contabili esercizio 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio consuntivo",
+                  "published_on": "2025-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Dcc-Salvaguardia-degli-equilibri-2024.pdf",
+                      "name": "Dcc -Salvaguardia degli equilibri 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio consuntivo",
+                  "published_on": "2025-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/CONTO-DI-BILANCIO_2024.pdf",
+                      "name": "CONTO DI BILANCIO_2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio consuntivo \u00B7 Rendiconto 2023",
+                  "published_on": "2024-05-20",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/12-DET-FIN-2-del-29-01-2024-Conti-della-gestione-degli-agenti-contabili-esercizio-2023.pdf",
+                      "name": "12- DET FIN 2 del 29-01-2024- Conti della gestione degli agenti contabili esercizio 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/11-DCC-Salvaguardia-degli-equilibri-2023.pdf",
+                      "name": "11- DCC -Salvaguardia degli equilibri 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/10-Indicatore-tempestivita-pagamenti-intero-anno-2023.pdf",
+                      "name": "10-Indicatore tempestivit\u00E0 pagamenti \u2013 intero anno 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/09-Attestazione-Debiti-fuori-bilancio.pdf",
+                      "name": "09-Attestazione Debiti fuori bilancio",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/08-Spese-di-Rappresentanza-2023.pdf",
+                      "name": "08-Spese di Rappresentanza 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/07-Elenco-crediti-inesigibili.pdf",
+                      "name": "07-Elenco crediti inesigibili",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/06_SIOPE-Pagamenti-2023.pdf",
+                      "name": "06_SIOPE \u2013 Pagamenti 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/05_SIOPE-Incassi-2023.pdf",
+                      "name": "05_SIOPE \u2013 Incassi 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/04-CONTO-DI-BILANCIO_2023.pdf",
+                      "name": "04-CONTO DI BILANCIO_2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/03-Parere-revisore-dei-conti-Rendiconto-2023.pdf",
+                      "name": "03-Parere revisore dei conti Rendiconto 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/02-Relazione-sulla-gestione-Rendiconto-2023.pdf",
+                      "name": "02-Relazione sulla gestione Rendiconto 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/01-Delibera-di-Consiglio-Comunale-Nr.-10-del-11-04-2024.pdf",
+                      "name": "01-Delibera di Consiglio Comunale Nr. 10 del 11-04-2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.cellamare.ba.it/amministrazione-trasparente/pagamenti-dellamministrazione/dati-sui-pagamenti/"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Cerca",
+                  "published_on": "2026-01-30",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/Pagamenti-2025.pdf",
+                      "name": "Pagamenti 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2024",
+                  "published_on": "2024-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/Mandati-2024-Primo-trimestre.pdf",
+                      "name": "Mandati 2024-Primo trimestre",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2023",
+                  "published_on": "2024-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/Mandati-2023.pdf",
+                      "name": "Mandati 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.cellamare.ba.it/amministrazione-trasparente/pagamenti-dellamministrazione/indicatore-di-tempestivita-dei-pagamenti/"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 dei pagamenti 2026",
+                  "published_on": "2026-05-13",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/10/Indicatore-tempestivita-pagamenti-III-trimestre-2026.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti \u2013 III trimestre 2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/07/Indicatore-tempestivita-pagamenti-II-trimestre-2026.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti \u2013 II trimestre 2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/Indicatore-tempestivita-pagamenti-I-trimestre-2026.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti \u2013 I trimestre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 dei pagamenti 2025",
+                  "published_on": "2025-12-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/Indicatore-tempestivita-pagamenti-anno-2025.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti \u2013 anno 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/Indicatore-tempestivita-pagamenti-IV-trimestre-2025.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti \u2013 IV trimestre 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/Indicatore-tempestivita-pagamenti-III-trimestre-2025.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti \u2013 III trimestre 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/Indicatore-tempestivita-pagamenti-II-trimestre-2025.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti \u2013 II trimestre 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/Indicatore-tempestivita-pagamenti-I-trimestre-2025.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti \u2013 I trimestre 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2026-01-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/Stock-debito-commerciale-e-numero-imprese-creditrici-2025.pdf",
+                      "name": "Stock debito commerciale e numero imprese creditrici 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 dei pagamenti 2024",
+                  "published_on": "2024-05-20",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/02/Indicatore-tempestivita-pagamenti-IV-trimestre-2024.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti \u2013 IV trimestre 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/02/Indicatore-tempestivita-pagamenti-III-trimestre-2024.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti \u2013 III trimestre 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/02/Indicatore-tempestivita-pagamenti-II-trimestre-2024.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti \u2013 II trimestre 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/02/Indicatore-tempestivita-pagamenti-I-trimestre-2024.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti \u2013 I trimestre 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/02/Indicatore-tempestivita-pagamenti-anno-2024.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti anno 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/08/Indicatore-tempestivita-pagamenti-II-trimestre-2024.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti \u2013 II trimestre 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/Indicatore-tempestivita-pagamenti-I-trimestre-2024.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti \u2013 I trimestre 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.cellamare.ba.it/amministrazione-trasparente/sovvenzioni-contributi-sussidi-vantaggi-economici/atti-di-concessione/"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "PDF"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.cellamare.ba.it/amministrazione-trasparente/personale/dotazione-organica/"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale del personale",
+                  "published_on": "2023-07-31",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/11/modello_2025_C_2134_1_RALN.pdf",
+                      "name": "modello_2025_C_2134_1_RALN",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/08/modello_2025_C_2134_1_RALN.pdf",
+                      "name": "modello_2025_C_2134_1_RALN",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale del personale",
+                  "published_on": "2023-07-31",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/10/modello_2024_C_2134_1_RALN.pdf",
+                      "name": "modello_2024_C_2134_1_RALN",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale del personale",
+                  "published_on": "2023-07-31",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/10/modello_2023_C_2134_1_RALN.pdf",
+                      "name": "modello_2023_C_2134_1_RALN",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.cellamare.ba.it/amministrazione-trasparente/personale/tassi-di-assenza/"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza anno 2026",
+                  "published_on": "2026-03-24",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/10/Tassi-di-assenza-del-personale-dipendente-III%C2%B0-trim.-2026.pdf",
+                      "name": "Tassi di assenza del personale dipendente III\u00B0 trim. 2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/07/Tassi-di-assenza-del-personale-dipendente-II%C2%B0-trim.-2026.pdf",
+                      "name": "Tassi di assenza del personale dipendente II\u00B0 trim. 2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/04/Tassi-di-assenza-del-personale-dipendente-I%C2%B0-trim.-2026.pdf",
+                      "name": "Tassi di assenza del personale dipendente I\u00B0 trim. 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza 2025",
+                  "published_on": "2025-04-03",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/Tassi-di-assenza-del-personale-dipendente-IV%C2%B0-trim.-2025.pdf",
+                      "name": "Tassi di assenza del personale dipendente IV\u00B0 trim. 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/10/Tassi-di-assenza-del-personale-dipendente-III%C2%B0-trim.-2025.pdf",
+                      "name": "Tassi di assenza del personale dipendente III\u00B0 trim. 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/07/Tassi-di-assenza-del-personale-dipendente-II%C2%B0-trim.-2025.pdf",
+                      "name": "Tassi di assenza del personale dipendente II\u00B0 trim. 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/04/Tassi-di-assenza-del-personale-dipendente-I%C2%B0-trim.-2025.pdf",
+                      "name": "Tassi di assenza del personale dipendente I\u00B0 trim. 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza anno 2024",
+                  "published_on": "2024-05-16",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/01/Tassi-di-assenza-del-personale-dipendente-IV%C2%B0-trim.-2024.pdf",
+                      "name": "Tassi di assenza del personale dipendente IV\u00B0 trim. 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/10/Tassi-di-assenza-del-personale-dipendente-III%C2%B0-trim.-2024.pdf",
+                      "name": "Tassi di assenza del personale dipendente III\u00B0 trim. 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/07/Tassi-di-assenza-del-personale-dipendente-II%C2%B0-trim.-2024.pdf",
+                      "name": "Tassi di assenza del personale dipendente II\u00B0 trim. 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/Tassi-di-assenza-del-personale-dipendente-I%C2%B0-trim.-2024-1.pdf",
+                      "name": "Tassi di assenza del personale dipendente I\u00B0 trim. 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.cellamare.ba.it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare/"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Cerca",
+                  "published_on": "2026-05-25",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/05/monitoraggio_beni-confiscati-CELLAMARE-2026.xlsx",
+                      "name": "monitoraggio_beni confiscati CELLAMARE 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Cerca",
+                  "published_on": "2025-03-25",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/03/Cellamare-MONITORAGGIO-BENI-CONFISCATI-MARZO-2025.xlsx",
+                      "name": "Cellamare MONITORAGGIO BENI CONFISCATI MARZO 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Cerca",
+                  "published_on": "2024-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/09_Stato_patrimoniale_2023.pdf",
+                      "name": "09_Stato_patrimoniale_2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2024-05-27",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/08_Conto_economico_2023.pdf",
+                      "name": "08_Conto_economico_2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/10/Elenco-beni-coniscati.xlsx",
+                      "name": "Elenco dei beni confiscati",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.cellamare.ba.it/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano triennale OO.PP. 2026-2028 ed elenco annuale 2026",
+                  "published_on": "2026-01-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/SERVIZI-4.pdf",
+                      "name": "SERVIZI",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/dgc-11-del-15-01-2026.pdf",
+                      "name": "dgc 11 del 15-01-2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/LAVORI-3.pdf",
+                      "name": "LAVORI",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/SERVIZI-3.pdf",
+                      "name": "SERVIZI",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/dcc-Nr.-52-Del-29-12-2025.pdf",
+                      "name": "dcc Nr. 52 Del 29-12-2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/SERVIZI-2.pdf",
+                      "name": "SERVIZI",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/LAVORI-2.pdf",
+                      "name": "LAVORI",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/DG_Nr.-120-Del-16-10-2025_ADOZIONE.pdf",
+                      "name": "DG_Nr. 120 Del 16-10-2025_ADOZIONE",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano triennale OO.PP. 2025-2027 ed elenco annuale 2025",
+                  "published_on": "2026-01-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/PROGRAMMA-LAVORI-1.pdf",
+                      "name": "PROGRAMMA LAVORI",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/DCC_Nr.-57-del-30-12-2024_TRIENNALE.pdf",
+                      "name": "DCC_Nr. 57 del 30-12-2024_TRIENNALE",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/PROGRAMMA-SERVIZI-1.pdf",
+                      "name": "PROGRAMMA SERVIZI",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/TRIENNALE.pdf",
+                      "name": "TRIENNALE",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/DG_Nr.-76-Del-26-06-2025_AGG.-TRIENNALE.pdf",
+                      "name": "DG_Nr. 76 Del 26-06-2025_AGG. TRIENNALE",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/DG_Nr.-107-del-21-11-2024_ADOZIONE-TRIENNALE.pdf",
+                      "name": "DG_Nr. 107 del 21-11-2024_ADOZIONE TRIENNALE",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/PROGRAMMA-SERVIZI.pdf",
+                      "name": "PROGRAMMA SERVIZI",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/PROGRAMMA-LAVORI.pdf",
+                      "name": "PROGRAMMA LAVORI",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano triennale OO.PP. 2024-2026 ed elenco annuale 2024",
+                  "published_on": "2026-01-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/TRIENNALE-OOPP.pdf",
+                      "name": "TRIENNALE OOPP",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/PUBBLICAZIONE-PIANO.pdf",
+                      "name": "PUBBLICAZIONE PIANO",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/DG_Nr.-72-del-29-08-2024_AGG.-AGOSOT.pdf",
+                      "name": "DG_Nr. 72 del 29-08-2024_AGG. AGOSOT",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/LAVORI-1.pdf",
+                      "name": "LAVORI",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/DCC_Nr.-54-del-22-12-2023_APPROVAZ.-TRIENNALE.pdf",
+                      "name": "DCC_Nr. 54 del 22-12-2023_APPROVAZ. TRIENNALE",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/SERVIZI-1.pdf",
+                      "name": "SERVIZI",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/SERVIZI.pdf",
+                      "name": "SERVIZI",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/LAVORI.pdf",
+                      "name": "LAVORI",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/DGC_Nr.-108-del-30-11-2023_ADOZ.-TRIENNALE.pdf",
+                      "name": "DGC_Nr. 108 del 30-11-2023_ADOZ. TRIENNALE",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.cellamare.ba.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio/"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Variante al PUG programmatico",
+                  "published_on": "2026-01-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/Relazione-variante-normativa_verde_PIRP.pdf",
+                      "name": "Relazione variante normativa_verde_PIRP",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/NTA_Cellamare_VERSIONE-DEFINITIVA-DEFINITIVA_mod_DCC_35_2024_.pdf",
+                      "name": "NTA_Cellamare_VERSIONE DEFINITIVA-DEFINITIVA_mod_DCC_35_2024_",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/VERIFICA-DI-ESCLUSIONE-VAS_NTA_.pdf",
+                      "name": "VERIFICA DI ESCLUSIONE VAS_NTA_",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/DCC_Nr.-31-Del-31-07-2025_VARIANTE-PIRP.pdf",
+                      "name": "DCC_Nr. 31 Del 31-07-2025_VARIANTE PIRP",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/01/DCC_Nr.-8-Del-20-03-2025_ADOZIONE.pdf",
+                      "name": "DCC_Nr. 8 Del 20-03-2025_ADOZIONE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Variante correzione errori materiali",
+                  "published_on": "2023-07-31",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/DCC-Nr.-25-del-30-05-2022-ADOZIONE-VARIANTE-ERRORI-MATERIALE.pdf",
+                      "name": "DCC Nr. 25 del 30-05-2022 ADOZIONE VARIANTE ERRORI MATERIALE",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/DCC_Nr._25_del_30-05-2022_ADOZIONE_VARIANTE_ERRORI_MATERIALE.pdf",
+                      "name": "DCC_Nr._25_del_30-05-2022_ADOZIONE_VARIANTE_ERRORI_MATERIALE",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/DCC-Nr.-45-del-22-09-2022-APPROVAZIONE-DEFINITVA-VARIANTE.pdf",
+                      "name": "DCC Nr. 45 del 22-09-2022 APPROVAZIONE DEFINITVA VARIANTE",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/La-correzione-degli-errori-materiali-rilevati-nel-PUG-vigente.pdf",
+                      "name": "La correzione degli errori materiali rilevati nel PUG vigente",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/TAV11-PS1-1.pdf",
+                      "name": "TAV11 PS1",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/Tavola-23P-del-PUG.pdf",
+                      "name": "Tavola 23P del PUG",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/Verifica-di-esclusione-alle-procedure-di-VAS.pdf",
+                      "name": "Verifica di esclusione alle procedure di VAS",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Variante Piano Strategico dei Servizi",
+                  "published_on": "2023-07-31",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/Articoli-NTA-PP-da-modificare.pdf",
+                      "name": "Articoli NTA PP da modificare",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/Articoli-NTA-previsioni-programmatiche-da-modificare.pdf",
+                      "name": "Articoli NTA previsioni programmatiche da modificare",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/DCC-Nr.-11-del-24-03-2022-ADOZIONE-VARIANTE.pdf",
+                      "name": "DCC Nr. 11 del 24-03-2022 ADOZIONE VARIANTE",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/DCC-Nr.-35-del-28-07-2022-APPROVAZIONE-VARIANTE.pdf",
+                      "name": "DCC Nr. 35 del 28-07-2022 APPROVAZIONE VARIANTE",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/Relazione-variante-normativa.pdf",
+                      "name": "Relazione variante normativa",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/Tavola-SERVIZI.pdf",
+                      "name": "Tavola SERVIZI",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/VERIFICA-DI-ESCLUSIONE-VAS-NTA.pdf",
+                      "name": "VERIFICA DI ESCLUSIONE VAS NTA",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/NTA-Cellamare-VERSIONE-DEFINITIVA-DEFINITIVA-mod-DCC-35-2022.pdf",
+                      "name": "NTA Cellamare VERSIONE DEFINITIVA-DEFINITIVA mod DCC 35 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.cellamare.ba.it/amministrazione-trasparente/informazioni-ambientali/"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Cerca",
+                  "published_on": "2026-09-21",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/09/3849260_Informazioni_ambientali_000038408.pdf",
+                      "name": "3849260_Informazioni_ambientali_000038408",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2026-09-21",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/09/4169353_relazione_sullo_stato_ambiente_MASE_000043337.pdf",
+                      "name": "4169353_relazione_sullo_stato_ambiente_MASE_000043337",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2026-09-21",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/09/4169342_STATO_DELLA_SALUTE_E_SICUREZZA_UMANA_000043336.pdf",
+                      "name": "4169342_STATO_DELLA_SALUTE_E_SICUREZZA_UMANA_000043336",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2026-09-21",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/09/4169330_relazione_attuazione_legislazione_ambientale_MASE_000043335.pdf",
+                      "name": "4169330_relazione_attuazione_legislazione_ambientale_MASE_000043335",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2025-05-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Report-_-WMySir-_RIFIUTI-2024-1.pdf",
+                      "name": "Report _ WMySir _RIFIUTI 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2025-05-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/05/Report-_-WMySir-_RIFIUTI-2024.pdf",
+                      "name": "Report _ WMySir _RIFIUTI 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2023-07-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/Rilevazioni-della-qualita-dellaria-anno-2019.pdf",
+                      "name": "Rilevazioni della qualit\u00E0 dell\u2019aria anno 2019",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2023-07-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/Report-Raccolta-Differenziata-2019.pdf",
+                      "name": "Report Raccolta Differenziata 2019",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2023-07-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/Conteggi-Raccolta-Differenziata-2019.pdf",
+                      "name": "Conteggi Raccolta Differenziata 2019",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2023-07-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/Conteggi-Raccolta-Differenziata-2018.pdf",
+                      "name": "Conteggi Raccolta Differenziata 2018",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2023-07-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/Report-Raccolta-Differenziata-2018.pdf",
+                      "name": "Report Raccolta Differenziata 2018",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2023-07-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2023/07/Promemoria-raccolta-differenziata-2018.pdf",
+                      "name": "Promemoria raccolta differenziata 2018",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.cellamare.ba.it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/",
+            "https://comune.cellamare.ba.it/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione/",
+            "https://comune.cellamare.ba.it/amministrazione-trasparente/performance/piano-della-performance/"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Cerca",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2026/02/P.I.A.O.-2026-2028-COMUNE-DI-CELLAMARE.pdf",
+                      "name": "P.I.A.O. 2026-2028",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Cerca",
+                  "published_on": "2025-08-20",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2025/08/PIAO-2025-2027.pdf",
+                      "name": "PIAO 2025-2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Cerca",
+                  "published_on": "2024-05-20",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/Allegato-4-PIAO-2024_2026.pdf",
+                      "name": "Allegato 4 PIAO 2024_2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2024-05-20",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/Allegato-3-PIAO-2024_2026-1.pdf",
+                      "name": "Allegato 3 PIAO 2024_2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2024-05-20",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/Allegato-3-PIAO-2024_2026.pdf",
+                      "name": "Allegato 3 PIAO 2024_2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2024-05-20",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/Allegato-2-PIAO-2024_2026.pdf",
+                      "name": "Allegato 2 PIAO 2024_2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2024-05-20",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/Allegato-1-PIAO-2024_2026.pdf",
+                      "name": "Allegato 1 PIAO 2024_2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cerca",
+                  "published_on": "2024-05-20",
+                  "documents": [
+                    {
+                      "url": "https://comune.cellamare.ba.it/wp-content/uploads/2024/05/PIAO-2024_2026.pdf",
+                      "name": "PIAO 2024_2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
       "istat_code": "072020",
       "name": "Corato",
       "platform": "maggioli-jcitygov",
@@ -7471,10 +9346,10 @@
       "name": "Locorotondo",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://locorotondo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-18T16:38:44+00:00",
+      "discovered_at": "2026-12-21T02:54:19+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -15585,6 +17460,1646 @@
           "without_period_withheld": 0,
           "withheld_formats": [],
           "note": "first page of 3 read (newest publications)"
+        }
+      ]
+    },
+    {
+      "istat_code": "072047",
+      "name": "Turi",
+      "platform": "wordpress-agid",
+      "transparency_url": "https://www.comune.turi.ba.it/amministrazione-trasparente/",
+      "discovered_at": "2026-12-21T02:30:03+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turi.ba.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio preventivo \u2013 Anni 2025-2027",
+                  "published_on": "2025-05-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/Uscite_formato_tabellare_2025.csv",
+                      "name": "Uscite_formato_tabellare_2025",
+                      "format": "CSV"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/Entrate_formato_tabellare_2025.csv",
+                      "name": "Entrate_formato_tabellare_2025",
+                      "format": "CSV"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/01/7_Bilancio_2025_2027_forma_sempl.pdf",
+                      "name": "7_Bilancio_2025_2027_forma_sempl",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/allegato-dgc-63_Allegato-A.pdf",
+                      "name": "allegato dgc 63_Allegato A)",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/delibera-dgc-63.pdf",
+                      "name": "delibera dgc 63",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/allegato-dgc-63_Allegato-B.pdf",
+                      "name": "allegato dgc 63_Allegato B)",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/allegato-dgc-62-all-a.pdf",
+                      "name": "allegato dgc 62 \u2013 all a",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/allegato-dgc-62.pdf",
+                      "name": "allegato dgc 62",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/allegato-dgc-62-all-b.pdf",
+                      "name": "allegato dgc 62 \u2013 all b",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/delibera-dgc-62.pdf",
+                      "name": "delibera dgc 62",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/documento-dgc-11-del-31.01.2025.pdf",
+                      "name": "documento \u2013 dgc 11 del 31.01.2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/delibera_giunta_n_56.pdf",
+                      "name": "delibera_giunta_n_56",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/delibera_giunta_n_40.pdf",
+                      "name": "delibera_giunta_n_40",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/delibera-dgc-35_giunta_n_35.pdf",
+                      "name": "delibera dgc 35_giunta_n_35",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/allegato-dgc-56-b.pdf",
+                      "name": "allegato dgc 56 b)",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/allegato-dgc-56-a.pdf",
+                      "name": "allegato dgc 56 a)",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/allegato-dgc-40-b.pdf",
+                      "name": "allegato dgc 40 b",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/allegato-dgc-40-a.pdf",
+                      "name": "allegato dgc 40 a",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/allegato-dgc-35_c.pdf",
+                      "name": "allegato dgc 35_c",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/allegato-dgc-35_b.pdf",
+                      "name": "allegato dgc 35_b",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/allegato-dgc-35_a.pdf",
+                      "name": "allegato dgc 35_a",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/allegato-dgc-11-all_c_equilibri.pdf",
+                      "name": "allegato dgc 11- all_c_equilibri",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/allegato-dgc-11-verbale_n._2-del_28.01.2025-prop.preconsuntivo-al-31.12.2024.pdf",
+                      "name": "allegato dgc 11 \u2013 verbale_n._2 del_28.01.2025 prop.preconsuntivo al 31.12.2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/allegato-dgc-11-all_b_variazione.pdf",
+                      "name": "allegato dgc 11 \u2013 all_b_variazione",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/allegato-dgc-11-all_a_ris_amm_pres_2024.pdf",
+                      "name": "allegato dgc 11 \u2013 all_a_ris_amm_pres_2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio preventivo \u2013 Anni 2024-2026",
+                  "published_on": "2024-03-19",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/Uscite_formato_tabellare_2024.csv",
+                      "name": "Uscite_formato_tabellare_2024",
+                      "format": "CSV"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/Entrate_formato_tabellare_2024.csv",
+                      "name": "Entrate_formato_tabellare_2024",
+                      "format": "CSV"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/01/6_Bilancio_2024_2026_forma_sempl.pdf",
+                      "name": "6_Bilancio_2024_2026_forma_sempl",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio preventivo \u2013 Anni 2023-2025",
+                  "published_on": "2024-03-19",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/01/5_Bilancio_2023_2025_forma_sempl.pdf",
+                      "name": "5_Bilancio_2023_2025_forma_sempl",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turi.ba.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio Consuntivo \u2013 Anno 2025",
+                  "published_on": "2026-07-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/Uscite_formato_tabellare_2025-1.csv",
+                      "name": "Uscite_formato_tabellare_2025",
+                      "format": "CSV"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/Rendiconto-2025.zip",
+                      "name": "Rendiconto 2025",
+                      "format": "ZIP"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/relazione-Verbale-10.2026-Rendiconto-2025-1.pdf",
+                      "name": "relazione Verbale 10.2026 Rendiconto 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/Entrate_formato_tabellare_2025-1.csv",
+                      "name": "Entrate_formato_tabellare_2025",
+                      "format": "CSV"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/D.C.C.-n.-10-del-29.04.2026-Approvazione_rend_2025.pdf",
+                      "name": "D.C.C. n. 10 del 29.04.2026 Approvazione_rend_2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio Consuntivo \u2013 Anno 2024",
+                  "published_on": "2025-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/01/9_Rendiconto-2024_sempl.pdf",
+                      "name": "9_Rendiconto 2024_sempl",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/11/documento-dccc-n.-13-del28.04.2025.pdf",
+                      "name": "Documento \u2013 dccc n. 13 del 28.04.2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/11/Verbale-3.2025-Relazionerendiconto-2024.pdf",
+                      "name": "Verbale 3.2025 \u2013 Relazione rendiconto 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/11/Verbale-Revisore_Prot_Arr-0008848del-24-04-2025-Allegato-Emend_Rend_2024_all_43.pdf",
+                      "name": "Verbale Revisore Prot Arr 0008848del 24-04-2025 \u2013 Allegato Emend Rend 2024 all 43",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/11/Entrate_2024.csv",
+                      "name": "Entrate 2024",
+                      "format": "CSV"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/11/Uscite_2024.csv",
+                      "name": "Uscite 2024",
+                      "format": "CSV"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/11/allegato-1.-approvazionerendiconto-di-gestio-es.-2024-1.rar",
+                      "name": "Allegato \u2013 1. approvazione rendiconto di gestio es. 2024",
+                      "format": "RAR"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio Consuntivo \u2013 Anno 2023",
+                  "published_on": "2024-06-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/01/8_Rendiconto-2023_sempl.pdf",
+                      "name": "8_Rendiconto 2023_sempl",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/06/Verbale-n.20-del-24-04-2024.pdf",
+                      "name": "Verbale n.20 del 24-04-2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/06/DCCC-n.18-del-29-04-2024.pdf",
+                      "name": "DCCC n.18 del 29-04-2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/06/Allegati-consuntivo-2023.zip",
+                      "name": "Allegati consuntivo 2023",
+                      "format": "ZIP"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/06/Verbale-parere-n.15-del-22-04-2024.pdf",
+                      "name": "Verbale parere n.15 del 22-04-2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/06/Resoconto-verbale-2023.pdf",
+                      "name": "Resoconto verbale 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/06/Uscite-consuntivo-2023.xls",
+                      "name": "Uscite consuntivo 2023",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/06/Entrate-consuntivo-2023.xls",
+                      "name": "Entrate consuntivo 2023",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turi.ba.it/amministrazione-trasparente/pagamenti-dellamministrazione/dati-sui-pagamenti/"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti",
+                  "published_on": "2026-07-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/PAGAMENTI-PER-TITOLO-DI-SPESA-I-SEMESTRE-2026.xlsx",
+                      "name": "Pagamenti per titolo di spesa I trimestre 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti",
+                  "published_on": "2026-07-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/PAGAMENTI-PER-TITOLO-DI-SPESA-ANNO-2025.xlsx",
+                      "name": "Pagamenti per titolo di spesa anno 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti",
+                  "published_on": "2026-07-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/PAGAMENTI-PER-TITOLO-DI-SPESA-ANNO-2024.xlsx",
+                      "name": "Pagamenti per titolo di spesa anno 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turi.ba.it/amministrazione-trasparente/pagamenti-dellamministrazione/indicatore-di-tempestivita-dei-pagamenti/"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 dei pagamenti \u2013 Anno 2026",
+                  "published_on": "2026-07-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/II-trimestre-2026.pdf",
+                      "name": "II trimestre 2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/I-Trimestre-2026.pdf",
+                      "name": "I Trimestre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 dei pagamenti \u2013 Anno 2025",
+                  "published_on": "2026-07-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/IV-trimestre-2025.pdf",
+                      "name": "IV trimestre 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/III-trimestre-2025.pdf",
+                      "name": "III trimestre 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/II-trimestre-2025.pdf",
+                      "name": "II trimestre 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/I-Trimestre-2025.pdf",
+                      "name": "I Trimestre 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 dei pagamenti \u2013 Anno 2024",
+                  "published_on": "2024-04-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/01/IV-trimestre-2.pdf",
+                      "name": "IV trimestre 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/01/indice-di-tempestivita-dei-pagamenti-III-trimestre.pdf",
+                      "name": "III trimestre 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/01/indice-di-tempestivita-dei-pagamenti-II-trimestre.pdf",
+                      "name": "II trimestre 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/04/Indicatore-della-tempestivita-dei-pagamenti-I-trimestre-2024.pdf",
+                      "name": "I Trimestre 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turi.ba.it/amministrazione-trasparente/sovvenzioni-contributi-sussidi-vantaggi-economici/atti-di-concessione/"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 2,
+          "withheld_formats": [
+            "PDF",
+            "XLSX"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turi.ba.it/amministrazione-trasparente/personale/dotazione-organica/"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano Integrato di Attivit\u00E0 e Organizzazione (PIAO) 2026-2028 in forma semplificata",
+                  "published_on": "2026-09-30",
+                  "documents": []
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano Integrato di Attivit\u00E0 e Organizzazione (PIAO) 2025-2027 in forma semplificata",
+                  "published_on": "2025-08-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/08/DGC-N.95-DEL-06.08.2025.pdf",
+                      "name": "DGC N.95 del 06.08.2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/08/Allegato-C1.pdf",
+                      "name": "Allegato-C1",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/08/Allegato-C.pdf",
+                      "name": "Allegato-C",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/08/Allegato-A-e-Allegato-B.pdf",
+                      "name": "Allegato-A-e-Allegato-B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/08/Allegati-1-2-2-bis-3-4-5-5-bis-6-7.pdf",
+                      "name": "Allegati-1-2-2-bis-3-4-5-5-bis-6-7",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/08/PIAO-COMUNE-DI-TURI-2025_2027_agg_05_06.pdf",
+                      "name": "PIAO Comune di Turi 2025-2027 agg.05-06",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano Triennale del Fabbisogno di Personale 2024-2026",
+                  "published_on": "2024-04-19",
+                  "documents": []
+                },
+                {
+                  "title": "Dotazione organica",
+                  "published_on": "2026-01-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/01/1_Costo_compl_pers_2024.ods",
+                      "name": "1_Costo_compl_pers_2024",
+                      "format": "ODS"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dotazione organica",
+                  "published_on": "2025-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/12/modello_2024_C_7687_1_RALN.pdf",
+                      "name": "Conto Annuale 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dotazione organica",
+                  "published_on": "2024-08-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/08/PIiao-SEZ.3_mod_13_37_22_08_2024.pdf",
+                      "name": "Modifica PIAO 2024-2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dotazione organica",
+                  "published_on": "2024-08-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/08/DGCc-91-del-28.08.2024.pdf",
+                      "name": "DGCc n.91 del 28.08.2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dotazione organica",
+                  "published_on": "2024-03-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/03/Presa-datto-dellinquadramento-del-personale-dipendente-nel-nuovo-sistema-di-classificazione.pdf",
+                      "name": "Presa d\u2019atto dell\u2019inquadramento del personale dipendente nel nuovo sistema di classificazione",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turi.ba.it/amministrazione-trasparente/personale/tassi-di-assenza/"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza \u2013 Anno 2026",
+                  "published_on": "2026-02-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/12/PDFE059247.pdf",
+                      "name": "Novembre",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/11/report-tassi-di-assenza-ottobre-26.pdf",
+                      "name": "Ottobre",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/10/Settembre-2026.pdf",
+                      "name": "Settembre",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/10/Agosto-2026.pdf",
+                      "name": "Agosto 2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/09/PDFC199758.pdf",
+                      "name": "Settembre",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/08/PDFB326743.pdf",
+                      "name": "Luglio",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/07/Giugno-2026.pdf",
+                      "name": "Giugno",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/06/Maggio-2026.pdf",
+                      "name": "Maggio 2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/05/APRILE-2026.pdf",
+                      "name": "Aprile",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/04/MARZO-2026.pdf",
+                      "name": "Marzo",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/04/GENNAIO-2026.pdf",
+                      "name": "Gennaio",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/04/FEBBRAIO-2026.pdf",
+                      "name": "Febbraio",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/03/Dato-generale-FEBBRAIO-2026.pdf",
+                      "name": "Dato generale FEBBRAIO 2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/02/Dato-generale-GENNAIO-2026.pdf",
+                      "name": "Gennaio",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza \u2013 Anno 2025",
+                  "published_on": "2025-04-16",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/02/dato-generale-OTTOBRE-2025.pdf",
+                      "name": "Ottobre",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/02/dato-generale-NOVEMBRE-2025.pdf",
+                      "name": "Novembre",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/02/dato-generale-DICEMBRE-2025.pdf",
+                      "name": "Dicembre",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/02/Dato-generale-AGOSTO-2025.pdf",
+                      "name": "Dato generale AGOSTO 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2026/02/Dato-generale-SETTEMBRE-2025.pdf",
+                      "name": "Settembre",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/Segretario-ASSENZE-APRILE-2025.pdf",
+                      "name": "Aprile",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/Dato-generale-APRILE-2025.pdf",
+                      "name": "Dato generale APRILE 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/04/Segretario-ASSENZE-MARZO-2025.pdf",
+                      "name": "Marzo",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/04/Dato-generale-MARZO2025.pdf",
+                      "name": "Marzo",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/04/Segretario-ASSENZE-FEBBRAIO2025.pdf",
+                      "name": "Febbraio",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/04/Segretario-ASSENZE-GENNAIO2025.pdf",
+                      "name": "Gennaio",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/04/Dato-generale-FEBBRAIO-2025.pdf",
+                      "name": "Febbraio",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/04/Dato-generale-GENNAIO-2025.pdf",
+                      "name": "Gennaio",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza \u2013 Anno 2024",
+                  "published_on": "2024-03-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/01/Segretario-ASSENZE-DICEMBRE2024.pdf",
+                      "name": "Dicembre",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/01/Segretario-ASSENZE-NOVEMBRE2024.pdf",
+                      "name": "Novembre",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/01/dato-generale-NOVEMBRE-2024.pdf",
+                      "name": "dato generale NOVEMBRE 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/01/dato-generale-DICEMBRE-2024.pdf",
+                      "name": "Dicembre",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/12/Segretario-ASSENZE-OTTOBRE2024.xls",
+                      "name": "Ottobre",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/12/dato-generale-OTTOBRE-2024.xls",
+                      "name": "Ottobre",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/11/Segretario-ASSENZE-SETTEMBRE2024.xls",
+                      "name": "Settembre",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/11/dato-generale-SETTEMBRE-2024.xls",
+                      "name": "Settembre",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/09/Segretario-ASSENZE-AGOSTO-2024.pdf",
+                      "name": "Agosto",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/09/dato-generale-AGOSTO-2024.pdf",
+                      "name": "Agosto",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/08/Segretario-ASSENZE-LUGLIO-2024.pdf",
+                      "name": "Luglio",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/08/dato-generale-LUGLIO-2024.pdf",
+                      "name": "Luglio",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/07/Segretario-ASSENZE-GIUGNO-2024.pdf",
+                      "name": "Giugno",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/07/dato-generale-GIUGNO-2024.pdf",
+                      "name": "dato generale GIUGNO 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/07/Segretario-ASSENZE-MAGGIO-2024.pdf",
+                      "name": "Segretario ASSENZE MAGGIO 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/07/dato-generale-MAGGIO-2024.pdf",
+                      "name": "dato generale MAGGIO 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/Segretario-ASSENZE-MARZO-2024.pdf",
+                      "name": "Segretario ASSENZE MARZO 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/Segretario-ASSENZE-APRILE-2024.pdf",
+                      "name": "Segretario ASSENZE APRILE 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/dato-generale-APRILE-2024.pdf",
+                      "name": "dato generale APRILE 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/dato-generale-MARZO-2024.pdf",
+                      "name": "dato generale MARZO 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/03/Segretario-ASSENZE-FEBBRAIO2024.pdf",
+                      "name": "Segretario ASSENZE FEBBRAIO2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/03/dato-generale-FEBBRAIO-2024.pdf",
+                      "name": "dato generale FEBBRAIO 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/03/Segretario-Gennaio-2024.pdf",
+                      "name": "Segretario Gennaio 2024",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/03/Dato-generale-Gennaio-2024.pdf",
+                      "name": "Dato generale Gennaio 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turi.ba.it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare/"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare",
+                  "published_on": "2024-05-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/Risultato-immobili-2023.pdf",
+                      "name": "Risultato immobili 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare",
+                  "published_on": "2024-05-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/Risultato-immobili-2022.pdf",
+                      "name": "Risultato immobili 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare",
+                  "published_on": "2024-05-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/Risultato-immobili-2021.pdf",
+                      "name": "Risultato immobili 2021",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.turi.ba.it/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turi.ba.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio/"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 14,
+              "files_not_loaded": 4,
+              "items": [
+                {
+                  "title": "PAESC (Piano d\u2019Azione per l\u2019Energia Sostenibile ed il Clima)",
+                  "published_on": "2024-05-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PAESC-2023.pdf",
+                      "name": "PAESC 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/Allegati-al-PAESC.pdf",
+                      "name": "Allegati al PAESC",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/DCCC-n.69-del-29-12-2023.pdf",
+                      "name": "DCCC n.69 del 29-12-2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Progetto S.P. 61 \u201CTuri-Gioia del Colle\u201D",
+                  "published_on": "2024-03-20",
+                  "documents": []
+                },
+                {
+                  "title": "Progetto di allargamento stradale",
+                  "published_on": "2024-03-20",
+                  "documents": []
+                },
+                {
+                  "title": "P.E.B.A. (Piano Eliminazione Barriere Architettoniche)",
+                  "published_on": "2024-03-20",
+                  "documents": []
+                },
+                {
+                  "title": "P.U.G. (Piano Urbanistico Generale) \u00B7 P.U.E. (Piano Urbanistico Generale)",
+                  "published_on": "2025-05-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/089_dir_2025_00095_determinapub.pdf",
+                      "name": "089_dir_2025_00095_determinapub",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/schema-convenzione-urbanistica-piano-attuativo-di-iniziativa-privata.pdf",
+                      "name": "schema convenzione urbanistica piano attuativo di iniziativa privata",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/prot-par-0028440-del-04-04-2025-documento-piano-esecutivo.pdf",
+                      "name": "prot-par-0028440-del-04-04-2025-documento-piano-esecutivo",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/prot_par-0004678-del-28-02-2025-documento-piano-di-lottizzazione.pdf",
+                      "name": "prot_par 0004678 del 28-02-2025 \u2013 documento piano di lottizzazione",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/delibera_giunta_n_49.pdf",
+                      "name": "delibera_giunta_n_49",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/05926110726-16102024-2009.005-1.pdf",
+                      "name": "05926110726-16102024-2009.005",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/05926110726-16102024-2009.005.pdf",
+                      "name": "05926110726-16102024-2009.005",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/05926110726-16102024-2009.006.pdf",
+                      "name": "05926110726-16102024-2009.006",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/05926110726-16102024-2009.007.pdf",
+                      "name": "05926110726-16102024-2009.007",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/05926110726-16102024-2009.008.pdf",
+                      "name": "05926110726-16102024-2009.008",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/05926110726-16102024-2009.009.pdf",
+                      "name": "05926110726-16102024-2009.009",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/05926110726-16102024-2009.010.pdf",
+                      "name": "05926110726-16102024-2009.010",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/05926110726-16102024-2009.011.pdf",
+                      "name": "05926110726-16102024-2009.011",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/05926110726-16102024-2009.012.pdf",
+                      "name": "05926110726-16102024-2009.012",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/05926110726-16102024-2009.013.pdf",
+                      "name": "05926110726-16102024-2009.013",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/05926110726-16102024-2009.014.pdf",
+                      "name": "05926110726-16102024-2009.014",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/05926110726-16102024-2009.015.pdf",
+                      "name": "05926110726-16102024-2009.015",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/05926110726-16102024-2009.016.pdf",
+                      "name": "05926110726-16102024-2009.016",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/05926110726-16102024-2009.020.pdf",
+                      "name": "05926110726-16102024-2009.020",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/05926110726-16102024-2009.021.pdf",
+                      "name": "05926110726-16102024-2009.021",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/esclusione-procedura-vas.pdf",
+                      "name": "esclusione-procedura-vas",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2025/05/05926110726-16102024-2009.004.pdf",
+                      "name": "05926110726-16102024-2009.004",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.U.G. (Piano Urbanistico Generale) \u00B7 P.U.G. Allegati",
+                  "published_on": "2024-05-02",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-PAI-Norme-Tecniche-di-Attuazione-e-Atto-di-Indirizzo-per-la-messa-in-Sicurezza-dei-Territori-a-Rischio-Cavita-Sotterranee.pdf",
+                      "name": "PUG PAI \u2013 Norme Tecniche di Attuazione e Atto di Indirizzo per la messa in Sicurezza dei Territori a Rischio Cavit\u00E0 Sotterranee",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-RG-Relazione-Generale.pdf",
+                      "name": "PUG RG \u2013 Relazione Generale",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-NTA-Norme-Tecniche-di-Attuazione.pdf",
+                      "name": "PUG NTA \u2013 Norme Tecniche di Attuazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.U.G. (Piano Urbanistico Generale) \u00B7 P.U.G. Sistema delle conoscenze",
+                  "published_on": "2024-05-02",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/SC-011b-Carta-delle-Rilevanze-Ambientali-Zona-B.pdf",
+                      "name": "SC 011b \u2013 Carta delle Rilevanze Ambientali Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/SC-011a-Carta-delle-Rilevanze-Ambientali-Zona-A.pdf",
+                      "name": "SC 011a \u2013 Carta delle Rilevanze Ambientali Zona A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/SC-B-Stato-di-Fatto-con-Edifici-Oggetto-di-Istanza-per-Costruire-in-Fase-di-Istruttoria.pdf",
+                      "name": "SC B \u2013 Stato di Fatto con Edifici Oggetto di Istanza per Costruire in Fase di Istruttoria",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/SC-A-Stato-di-Fatto-con-Edifici-Esistenti-nel-2008.pdf",
+                      "name": "SC A \u2013 Stato di Fatto con Edifici Esistenti nel 2008",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/SC-10-Mobilita-delle-Merci-e-delle-Persone.pdf",
+                      "name": "SC 10 \u2013 Mobilit\u00E0 delle Merci e delle Persone",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/SC-08-Densita-Edilizie.pdf",
+                      "name": "SC 08 \u2013 Densit\u00E0 Edilizie",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/SC-06-Carta-dei-Servizi-Esistenti.pdf",
+                      "name": "SC 06 \u2013 Carta dei Servizi Esistenti",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/SC-05-Carta-delle-Criticita-Urbane.pdf",
+                      "name": "SC 05 \u2013 Carta delle Criticit\u00E0 Urbane",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/SC-04-Carta-delle-Criticita-Rurali.pdf",
+                      "name": "SC 04 \u2013 Carta delle Criticit\u00E0 Rurali",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/SC-03-Carta-delle-Risorse-Urbane.pdf",
+                      "name": "SC 03 \u2013 Carta delle Risorse Urbane",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/SC-01-Inquadramento-Territoriale-Urbanistico.pdf",
+                      "name": "SC 01 \u2013 Inquadramento Territoriale Urbanistico",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/SC-rel-Relazione-illustrativa.pdf",
+                      "name": "SC rel \u2013 Relazione illustrativa",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.U.G. (Piano Urbanistico Generale) \u00B7 P.U.G. Strutturale",
+                  "published_on": "2024-05-02",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-12b-Carta-della-Capacita-delluso-Agricolo-Zona-B.pdf",
+                      "name": "PUG S-12b \u2013 Carta della Capacit\u00E0 dell\u2019uso Agricolo Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-12a-Carta-della-Capacita-delluso-Agricolo-Zona-A.pdf",
+                      "name": "PUG S-12a \u2013 Carta della Capacit\u00E0 dell\u2019uso Agricolo Zona A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-11b-Carta-Pedologica-Zona-B.pdf",
+                      "name": "PUG S-11b \u2013 Carta Pedologica Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-11a-Carta-Pedologica-Zona-A.pdf",
+                      "name": "PUG S-11a \u2013 Carta Pedologica Zona A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-10b-Carta-delle-Permeabilita-Zona-B.pdf",
+                      "name": "PUG S-10b \u2013 Carta delle Permeabilit\u00E0 Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-10a-Carta-delle-Permeabilita-Zona-A.pdf",
+                      "name": "PUG S-10a \u2013 Carta delle Permeabilit\u00E0 Zona A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-09b-Carta-delle-Emergenze-Idrogeomorfologiche-PAI-Zona-B.pdf",
+                      "name": "PUG S-09b \u2013 Carta delle Emergenze Idrogeomorfologiche (PAI) Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-09a-Carta-delle-Emergenze-Idrogeomorfologiche-PAI-Zona-A.pdf",
+                      "name": "PUG S-09a \u2013 Carta delle Emergenze Idrogeomorfologiche (PAI) Zona A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-08b-Carta-delle-Esposizioni-Zona-B.pdf",
+                      "name": "PUG S-08b \u2013 Carta delle Esposizioni Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-08a-Carta-delle-Esposizioni-Zona-A.pdf",
+                      "name": "PUG S-08a \u2013 Carta delle Esposizioni Zona A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-07b-Carta-delle-Pendenze-Zona-B.pdf",
+                      "name": "PUG S-07b \u2013 Carta delle Pendenze Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-07a-Carta-delle-Pendenze-Zona-A.pdf",
+                      "name": "PUG S-07a \u2013 Carta delle Pendenze Zona A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-06b-Carta-Geomorfologica-Zona-B.pdf",
+                      "name": "PUG S-06b \u2013 Carta Geomorfologica Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-06a-Carta-Geomorfologica-Zona-A.pdf",
+                      "name": "PUG S-06a \u2013 Carta Geomorfologica Zona A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-05b-Carta-Geologica-Zona-B.pdf",
+                      "name": "PUG S-05b \u2013 Carta Geologica Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-05a-Carta-Geologica-Zona-A.pdf",
+                      "name": "PUG S-05a \u2013 Carta Geologica Zona A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-04b-Carta-delluso-del-Suolo-Zona-B.pdf",
+                      "name": "PUG S-04b \u2013 Carta dell\u2019uso del Suolo Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-04a-Carta-delluso-del-Suolo-Zona-A.pdf",
+                      "name": "PUG S-04a \u2013 Carta dell\u2019uso del Suolo Zona A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-03b-Ambiti-Territoriali-Estesi-del-Putt-Zona-B.pdf",
+                      "name": "PUG S-03b \u2013 Ambiti Territoriali Estesi del Putt Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-03a-Ambiti-Territoriali-Estesi-del-Putt-Zona-A.pdf",
+                      "name": "PUG S-03a \u2013 Ambiti Territoriali Estesi del Putt Zona A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-02-Inquadramento-di-Area-Vasta-Ciclo-dei-Trasporti-Infrastrutture-Rischio-Idraulico-Pericolosita-Inondazione-IFFI.pdf",
+                      "name": "PUG S-02 \u2013 Inquadramento di Area Vasta Ciclo dei Trasporti, Infrastrutture, Rischio Idraulico, Pericolosit\u00E0 Inondazione, IFFI",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-01-Il-Sistema-di-Area-Vasta-Sic-Zps-Ate-Prae.pdf",
+                      "name": "PUG S-01 \u2013 Il Sistema di Area Vasta Sic, Zps, Ate, Prae",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-00-Programma-di-Fabbricazione.pdf",
+                      "name": "PUG S-00 \u2013 Programma di Fabbricazione",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-20-Contesti-Territoriali.pdf",
+                      "name": "PUG S-20 \u2013 Contesti Territoriali",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-19-Invarianti-Infrastrutturali.pdf",
+                      "name": "PUG S-19 \u2013 Invarianti Infrastrutturali",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-18b-Ambiti-Territoriali-Estesi-Zona-B.pdf",
+                      "name": "PUG S-18b -Ambiti Territoriali Estesi \u2013 Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-18a-Ambiti-Territoriali-Estesi-Zona-A.pdf",
+                      "name": "PUG S-18a \u2013 Ambiti Territoriali Estesi \u2013 Zona A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-17b-Carta-delle-Emergenze-del-Sistema-Storico-Culturale-Zona-B.pdf",
+                      "name": "PUG S-17b \u2013 Carta delle Emergenze del Sistema Storico Culturale Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-17a-Carta-delle-Emergenze-del-Sistema-Storico-Culturale-Zona-A.pdf",
+                      "name": "PUG S-17a \u2013 Carta delle Emergenze del Sistema Storico Culturale Zona A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-16b-Carta-delle-Emergenze-del-Sistema-Botanico-Vegetazionale-Zona-B.pdf",
+                      "name": "PUG S-16b \u2013 Carta delle Emergenze del Sistema Botanico Vegetazionale Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-16a-Carta-delle-Emergenze-del-Sistema-Botanico-Vegetazionale-Zona-A.pdf",
+                      "name": "PUG S-16a \u2013 Carta delle Emergenze del Sistema Botanico Vegetazionale Zona A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-15b-Carta-delle-Emergenze-del-Sistema-Geomorfoidrologico-Zona-B.pdf",
+                      "name": "PUG S-15b \u2013 Carta delle Emergenze del Sistema Geomorfoidrologico Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-15a-Carta-delle-Emergenze-del-Sistema-Geomorfoidrologico-Zona-A.pdf",
+                      "name": "PUG S-15a \u2013 Carta delle Emergenze del Sistema Geomorfoidrologico Zona A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-14b-Carta-della-Stratificazione-Storica-Zona-B.pdf",
+                      "name": "PUG S-14b \u2013 Carta della Stratificazione Storica Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-14a-Carta-della-Stratificazione-Storica-Zona-A.pdf",
+                      "name": "PUG S-14a \u2013 Carta della Stratificazione Storica Zona A",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-13b-Carta-del-Sistema-Botanico-Vegetazionale-Zona-B.pdf",
+                      "name": "PUG S-13b \u2013 Carta del Sistema Botanico-Vegetazionale Zona B",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/05/PUG-S-13a-Carta-del-Sistema-Botanico-Vegetazionale-Zona-A.pdf",
+                      "name": "PUG S-13a \u2013 Carta del Sistema Botanico-Vegetazionale Zona A",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.U.G. (Piano Urbanistico Generale) \u00B7 P.U.G. Programmatico",
+                  "published_on": "2024-05-02",
+                  "documents": []
+                },
+                {
+                  "title": "Indizione conferenza dei servizi decisoria e asincrona relativa al progetto \u2013 Ampliamento della struttura turistico-ricettiva Villa Menelao \u2013 Verifica assoggettabilit\u00E0 VAS",
+                  "published_on": "2024-03-20",
+                  "documents": []
+                },
+                {
+                  "title": "Indizione conferenza dei servizi decisoria e asincrona relativa al progetto \u2013 Ampliamento della struttura turistico-ricettiva Villa Menelao \u2013 Elaborati Progettuali",
+                  "published_on": "2024-03-20",
+                  "documents": []
+                },
+                {
+                  "title": "Indizione conferenza dei servizi decisoria e asincrona relativa al progetto \u2013 Ampliamento della struttura turistico-ricettiva Villa Menelao \u2013 Conclusione Conferenza di Servizi \u2013 Villa Menelao",
+                  "published_on": "2024-03-20",
+                  "documents": []
+                },
+                {
+                  "title": "Pianificazione e Governo del Territorio",
+                  "published_on": "2024-03-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/03/Avviso-pubblico-per-lassegnazione-di-concessioni-di-posteggi-alle-fiere.pdf",
+                      "name": "Avviso pubblico per l\u2019assegnazione di concessioni di posteggi alle fiere",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pianificazione e Governo del Territorio",
+                  "published_on": "2024-03-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turi.ba.it/wp-content/uploads/2024/03/Avviso-di-deposito-della-approvazione-della-variante-al-PUG-del-Comune-di-Turi.pdf",
+                      "name": "Avviso di deposito della approvazione della variante al PUG del Comune di Turi",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.turi.ba.it/amministrazione-trasparente/informazioni-ambientali/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.turi.ba.it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/",
+            "https://www.comune.turi.ba.it/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione/",
+            "https://www.comune.turi.ba.it/amministrazione-trasparente/performance/piano-della-performance/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
         }
       ]
     }

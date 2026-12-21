@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Calosso"
+landing_page: https://www.comune.calosso.at.it/Menu?IDDettaglio=260400
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.calosso.at.it/portals/2034/SiscomArchivio/8/_2026-000135-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.calosso.at.it/portals/2034/SiscomArchivio/8/Quadro%20Generale%20Riassuntivo%20Anno%202025.PDF
+        declared_format: PDF
+      - url: https://www.comune.calosso.at.it/portals/2034/SiscomArchivio/8/VERIFICA%20EQUILIBRI%20Anno%202025.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.calosso.at.it/portals/2034/SiscomArchivio/8/Rendiconto%202023.zip
+        declared_format: ZIP
+      - url: https://www.comune.calosso.at.it/portals/2034/SiscomArchivio/8/_2024-000130-1.PDF
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.calosso.at.it/portals/2034/SiscomArchivio/8/227_010Rendiconto_Quadro_Generale_Riassuntivo.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

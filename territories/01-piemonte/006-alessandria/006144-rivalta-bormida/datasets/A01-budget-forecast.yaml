@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rivalta Bormida"
+landing_page: https://www.comune.rivalta.al.it/Menu?IDDettaglio=209498
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.rivalta.al.it/portals/1764/SiscomArchivio/8/DUPS%202023-2025.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.rivalta.al.it/portals/1764/SiscomArchivio/8/Bilancio%20di%20Previsione%202021%20-%20ENTRATA.pdf
+        declared_format: PDF
+      - url: https://www.comune.rivalta.al.it/portals/1764/SiscomArchivio/8/Bilancio%20di%20Previsione%202021%20-%20Quadro%20generale%20riassuntivo.pdf
+        declared_format: PDF
+      - url: https://www.comune.rivalta.al.it/portals/1764/SiscomArchivio/8/Bilancio%20di%20Previsione%202021%20-%20SPESA.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.rivalta.al.it/portals/1764/SiscomArchivio/8/Bilancio%20di%20Previsione%202020%20-%20ENTRATA.pdf
+        declared_format: PDF
+      - url: https://www.comune.rivalta.al.it/portals/1764/SiscomArchivio/8/Bilancio%20di%20Previsione%202020%20-%20Quadro%20gen%20riassuntivo.pdf
+        declared_format: PDF
+      - url: https://www.comune.rivalta.al.it/portals/1764/SiscomArchivio/8/Bilancio%20di%20Previsione%202020%20-%20SPESA.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Stampa Bilancio Previsione - Entrate Titoli · Bilancio Preventivo'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

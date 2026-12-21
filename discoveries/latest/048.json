@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T22:23:27+00:00",
+  "updated_at": "2026-12-21T02:27:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8,10 +8,10 @@
       "name": "Bagno a Ripoli",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://trasparenza.comune.bagno-a-ripoli.fi.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T22:44:59+00:00",
+      "discovered_at": "2026-12-21T03:52:28+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 1,
+      "failures": 2,
       "datasets": [
         {
           "dataset": "A01",

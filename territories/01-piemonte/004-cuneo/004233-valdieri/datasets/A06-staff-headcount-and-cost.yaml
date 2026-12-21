@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valdieri"
+landing_page: https://www.comune.valdieri.cn.it/Menu?IDDettaglio=126877
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/sub_9374857412496570979_VALDIERI_signed.pdf
+        declared_format: PDF
+      - url: https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/_modello_2025_C_7753_1_RALN_1.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/modello_2024_C_7753_1_RALN.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/Valdieri_conto_ann_rif_2023_certificazione.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

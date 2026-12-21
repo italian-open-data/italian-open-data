@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mornese"
+landing_page: https://www.comune.mornese.al.it/Menu?IDDettaglio=249674
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.mornese.al.it/portals/1982/SiscomArchivio/8/III%20%20trimestre%202026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.mornese.al.it/portals/1982/SiscomArchivio/8/II%20trimestre%202026.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.mornese.al.it/portals/1982/SiscomArchivio/8/I%20trimestre%202026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'CertificazioneTempiPagamentoDcpm22-9-14Trim1'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T00:30:09+00:00",
+  "generated_at": "2026-12-21T04:00:45+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T00:30:21+00:00",
+  "links_checked_at": "2026-12-21T04:00:55+00:00",
   "municipalities": [
     {
       "istat_code": "101001",
@@ -4965,23 +4965,23 @@
       "directory": "territories/18-calabria/101-crotone/101008-ciro-marina",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 40,
       "categories": {
         "A": 0,
-        "B": 0,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
+      "to_verify": 18,
+      "unreadable": 12,
       "access": {
-        "scope": "website",
-        "reason": "anti_bot",
-        "problem": "website: anti-bot challenge page instead of content (retry later)",
-        "surveyed_at": "2026-12-18T15:11:47+00:00"
+        "scope": "transparency",
+        "reason": "unreachable",
+        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
+        "surveyed_at": "2026-12-21T01:42:15+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -5005,7 +5005,7 @@
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -5027,7 +5027,7 @@
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -5049,7 +5049,7 @@
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -5071,7 +5071,7 @@
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -5093,7 +5093,7 @@
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -5115,7 +5115,7 @@
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -5137,7 +5137,7 @@
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -5159,7 +5159,7 @@
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -5181,7 +5181,7 @@
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -5201,7 +5201,7 @@
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -5221,7 +5221,7 @@
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -5243,7 +5243,7 @@
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -5254,17 +5254,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -5274,17 +5271,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -5294,9 +5288,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -5304,9 +5297,7 @@
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -5316,17 +5307,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -5336,17 +5324,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -5356,17 +5341,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -5376,17 +5358,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -5396,17 +5375,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -5416,17 +5392,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101008-ciro-marina/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -16975,28 +16948,22 @@
       "region": "Calabria",
       "size_class": "small",
       "directory": "territories/18-calabria/101-crotone/101026-umbriatico",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 70,
+      "publication_index": 30.2,
+      "coverage_index": 45.5,
+      "census_progress": 36.7,
       "categories": {
-        "A": 0,
-        "B": 0,
+        "A": 30.2,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 5,
+      "missing": 6,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
-      "access": {
-        "scope": "website",
-        "reason": "anti_bot",
-        "problem": "website: anti-bot challenge page instead of content (retry later)",
-        "surveyed_at": "2026-12-18T15:11:51+00:00"
-      },
-      "links_total": 0,
-      "links_working": 0,
+      "to_verify": 19,
+      "unreadable": 0,
+      "links_total": 24,
+      "links_working": 24,
       "datasets": [
         {
           "id": "A01",
@@ -17006,18 +16973,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "ZIP",
+          "format_class": "document",
+          "links_total": 5,
+          "links_working": 5,
+          "available_anywhere": true,
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -17028,18 +17021,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "ZIP",
+          "format_class": "document",
+          "links_total": 4,
+          "links_working": 4,
+          "available_anywhere": true,
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -17050,7 +17069,7 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026-Q3",
@@ -17061,7 +17080,7 @@
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Publish \u0022Payments data\u0022 as CSV."
           ]
         },
         {
@@ -17072,18 +17091,45 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 43.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q1",
+          "latest_available_period": "2026-Q1",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026-Q3 edition (due since 2026-11).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -17094,7 +17140,7 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2025",
@@ -17105,7 +17151,7 @@
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
           ]
         },
         {
@@ -17116,18 +17162,44 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -17138,7 +17210,7 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026-Q3",
@@ -17149,7 +17221,7 @@
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Publish \u0022Staff absence rates\u0022 as CSV."
           ]
         },
         {
@@ -17160,7 +17232,7 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2025",
@@ -17171,7 +17243,7 @@
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
           ]
         },
         {
@@ -17182,9 +17254,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -17192,9 +17263,7 @@
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -17204,7 +17273,7 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "links_total": 0,
@@ -17213,7 +17282,7 @@
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
           ]
         },
         {
@@ -17224,7 +17293,7 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "links_total": 0,
@@ -17233,7 +17302,7 @@
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Publish \u0022Environmental information\u0022 as CSV."
           ]
         },
         {
@@ -17244,18 +17313,44 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -17266,17 +17361,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -17286,17 +17378,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -17306,9 +17395,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -17316,9 +17404,7 @@
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -17328,17 +17414,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -17348,17 +17431,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -17368,17 +17448,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -17388,17 +17465,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -17408,17 +17482,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -17428,17 +17499,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/101-crotone/101026-umbriatico/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "C01",

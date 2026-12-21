@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T22:23:27+00:00",
+  "updated_at": "2026-12-21T02:27:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -4260,11 +4260,842 @@
       "name": "Roccastrada",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
-      "discovered_at": "2026-12-20T23:18:19+00:00",
-      "problem": "transparency root: no answer within 25 s",
-      "reason": "unreachable",
-      "failures": 1,
-      "datasets": []
+      "discovered_at": "2026-12-21T03:52:33+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=110"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2026/2028 \u00B7 ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=512",
+                      "name": "Bilancio di previsione 2026/2028"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di Previsione 2025/2027 \u00B7 ANNO 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=188",
+                      "name": "Bilancio di Previsione 2025/2027"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di Previsione 2024/2026 \u00B7 ANNO 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=48",
+                      "name": "Bilancio di previsione 2024/2026"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=110"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2025 \u00B7 ANNO 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=532",
+                      "name": "RENDICONTO 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2024 \u00B7 ANNO 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=483",
+                      "name": "RENDICONTO 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=653",
+                      "name": "Misure correttive rendiconti 2022 2023 2024"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2023 \u00B7 ANNO 2023",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=44",
+                      "name": "Rendiconto 2023"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=127"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=130"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatori tempestivit\u00E0 dei pagamenti anno 2026 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=528",
+                      "name": "1\u00B0 trimestre 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=605",
+                      "name": "2 BIMESTRE 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=644",
+                      "name": "TERZO TRIMESTRE 2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatori tempestivit\u00E0 dei pagamenti anno 2025 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=435",
+                      "name": "Indicatore tempestivit\u00E0 dei pagamenti 1\u00B0 trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=486",
+                      "name": "Indicatore tempestivit\u00E0 dei pagamenti 2\u00B0 trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=487",
+                      "name": "Indicatore tempestivit\u00E0 dei pagamenti 3\u00B0 trimestre 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=513",
+                      "name": "Indicatore tempestivit\u00E0 dei pagamenti annuale 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=514",
+                      "name": "Indicatore tempestivit\u00E0 dei pagamenti 4\u00B0 trimestre 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatori tempestivit\u00E0 dei pagamenti anno 2024 \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=68",
+                      "name": "Indicatore tempestivit\u00E0 dei pagamenti 1\u00B0 trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=69",
+                      "name": "Indicatore tempestivit\u00E0 dei pagamenti 2\u00B0 trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=70",
+                      "name": "Indicatore tempestivit\u00E0 dei pagamenti 3\u00B0 trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=160",
+                      "name": "Indicatore tempestivit\u00E0 dei pagamenti 4\u00B0 trimestre 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=161",
+                      "name": "ANNUALE 2024"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            ". \u00B7 Fascicolo documentale \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti art.9 DPCM 22/09/2014"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=107"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "?"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=39"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Costo del personale a tempo indeterminato Anno 2025 \u00B7 Costo personale tempo indeterminato",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=643",
+                      "name": "Costo del personale a tempo indeterminato Anno 2025"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto Annuale \u00B7 Fascicolo documentale \u00B7 Conto annuale del personale",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=642",
+                      "name": "Conto Annuale 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Costo del personale a tempo indeterminato Anno 2024 \u00B7 Costo personale tempo indeterminato",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=489",
+                      "name": "Costo del personale a tempo indeterminato Anno 2024"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto Annuale \u00B7 Fascicolo documentale \u00B7 Conto annuale del personale",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=491",
+                      "name": "Conto Annuale 2024"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Costo del personale a tempo indeterminato Anno 2023 \u00B7 Costo personale tempo indeterminato",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=113",
+                      "name": "Costo_del_personale_a_tempo_indeterminato_anno_2023.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto Annuale \u00B7 Fascicolo documentale \u00B7 Conto annuale del personale",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=37",
+                      "name": "Conto Annuale 2023"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=44"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA 2026 III TRIMESTRE \u00B7 ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=645",
+                      "name": "TASSI DI ASSENZA 2026 III TRIMESTRE"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA 2026 II TRIMESTRE \u00B7 ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=606",
+                      "name": "TASSI DI ASSENZA 2026 II TRIMESTRE"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA 2026 I TRIMESTRE \u00B7 ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=525",
+                      "name": "TASSI DI ASSENZA 2026 I TRIMESTRE"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=113"
+          ],
+          "editions": [],
+          "without_period": [
+            "Immobili Roccastrada \u00B7 Fascicolo documentale"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=136"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano Triennale delle Opere Pubbliche \u00B7 Anno 2026",
+                  "published_on": "2025-10-07",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=508",
+                      "name": "Delibera di Giunta"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=509",
+                      "name": "Piano triennale OO.PP",
+                      "format": "PP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano Triennale delle Opere Pubbliche \u00B7 Anno 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=402",
+                      "name": "Delibera di Giunta"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=403",
+                      "name": "Piano triennale OO.PP",
+                      "format": "PP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano Triennale delle Opere Pubbliche \u00B7 Anno 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=354",
+                      "name": "Piano triennale OO.PP",
+                      "format": "PP"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=356",
+                      "name": "Delibera di Giunta"
+                    }
+                  ]
+                },
+                {
+                  "title": "Integrazione e Approvazione modifiche Piano Triennale delle Opere Pubbliche \u00B7 Anno 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=400",
+                      "name": "Delibera di Consiglio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=401",
+                      "name": "Piano triennale OO.PP",
+                      "format": "PP"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano Triennale Acquisti Beni e Servizi \u00B7 Anno 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=365",
+                      "name": "Delibera di Consiglio"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=366",
+                      "name": "Programma triennale acquisti forniture e servizi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=138"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "delibera approvazione ed elaborati \u00B7 PIANO OPERATIVO COMUNALE",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=367",
+                      "name": "delibera approvazione piano operativo 2019"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO OPERATIVO TAVOLE VIGENTI E NTA \u00B7 PIANO OPERATIVO COMUNALE",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=368",
+                      "name": "NORME TECNICHE DI ATTUAZIONE PIANO OPERATIVO"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA APPROVAZIONE VARIANTE PIANO STRUTTURALE \u00B7 VARIANTE PIANO STRUTTURALE 2019",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=371",
+                      "name": "DCC 43del19092019ApprovazioneVarPS"
+                    }
+                  ]
+                },
+                {
+                  "title": "VARIANTE PIANO STRUTTURALE TAVOLE VIGENTI \u00B7 VARIANTE PIANO STRUTTURALE 2019",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=372",
+                      "name": "RELAZIONE VARIANTE PIANO STRUTTURALE 2019"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA C.C. N.29/2025 APPROVAZIONE P.U.C. CON ESENZIONE DALLA STIPULA DI CONVENZIONE RELATIVA ALLA SCHEDA DI AMBITO DI TRASFORMAZIONE AT6 - VIA TOSCANA RIBOLLA \u00B7 SCHEDA AMBITO DI TRASFORMAZIONE AT6 VIA TOSCANA RIBOLLA",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=578",
+                      "name": "DELIBERA C.C. N.29/2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=579",
+                      "name": "AT5 Via Toscana riadozione"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=580",
+                      "name": "ROC_A Tav-01 Inserimento nel lotto _ Deposito"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=581",
+                      "name": "ROC_A Tav. Piante Prospetti Sezioni_Deposito"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=582",
+                      "name": "Relazione sala Roccastrada rev.2",
+                      "format": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "DOCUMENTI \u00B7 Fascicolo documentale",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=139"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 16,
+              "files_not_loaded": 8,
+              "items": [
+                {
+                  "title": "RELAZIONE SULLO STATO DELL\u0027AMBIENTE - MINISTERO DELL\u0027AMBIENTE E DEL TERRITORIO",
+                  "documents": []
+                },
+                {
+                  "title": "QUALITA\u0027 DELL\u0027ARIA",
+                  "documents": []
+                },
+                {
+                  "title": "QUALITA DELL\u0027ARIA - COMUNE DI ROCCASTRADA",
+                  "documents": []
+                },
+                {
+                  "title": "SITUAZIONE OZONO",
+                  "documents": []
+                },
+                {
+                  "title": "LINK A NOTIZIE \u00B7 AGGIORNAMENTI E INFO - AMBIENTE",
+                  "documents": []
+                },
+                {
+                  "title": "LINK ALLA DOCUMENTAZIONE \u00B7 AGGIORNAMENTI E INFO - AMBIENTE",
+                  "documents": []
+                },
+                {
+                  "title": "LINK A DATI E MAPPE \u00B7 AGGIORNAMENTI E INFO - AMBIENTE",
+                  "documents": []
+                },
+                {
+                  "title": "CHI FA COSA IN TOSCANA \u00B7 AGGIORNAMENTI E INFO - AMBIENTE",
+                  "documents": []
+                },
+                {
+                  "title": "FAQ - RISPOSTE A DOMANDE FREQUENTI \u00B7 AGGIORNAMENTI E INFO - AMBIENTE",
+                  "documents": []
+                },
+                {
+                  "title": "ATTIVITA\u0027 RUMOROSE - REGOLAMENTO E PROCEDURE \u00B7 RUMORE",
+                  "documents": []
+                },
+                {
+                  "title": "ISTITUZIONE SERVIZIO CANILE RIFUGIO COMUNE DI ROCCASTRADA ANNUALITA 2023-2025 \u00B7 TUTELA DEGLI ANIMALI",
+                  "documents": []
+                },
+                {
+                  "title": "LINK COLLEGAMENTO SITO CANILE \u00B7 TUTELA DEGLI ANIMALI",
+                  "documents": []
+                },
+                {
+                  "title": "ISTITUZIONE CONVENZIONE O.D.V. - A.V.R.A.I. - RECUPERO E ASSISTENZA ANIMALI DA AFFEZIONE E PREVENZIONE DEL RANDAGISMO - GATTILE \u00B7 TUTELA DEGLI ANIMALI",
+                  "documents": []
+                },
+                {
+                  "title": "SOCCORSO ANIMALI SELVATICI IN DIFFICOLTA\u0027 \u00B7 TUTELA DEGLI ANIMALI",
+                  "documents": []
+                },
+                {
+                  "title": "REGOLAMENTO COMPOSTAGGIO DOMESTICO \u00B7 RIFIUTI",
+                  "documents": []
+                },
+                {
+                  "title": "LINK COLLEGAMENTO ENTE GESTORE \u00B7 RIFIUTI",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=143",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=54"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026 2028 \u00B7 anno 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=524",
+                      "name": "PIAO 2026 2028"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025 2027 \u00B7 anno 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=256",
+                      "name": "PIAO 2025 - 2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=495",
+                      "name": "aggiornamento PIAO 25-27 sez PERFORMANCE e FABBISOGNO"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024 - 2026 \u00B7 anno 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=208",
+                      "name": "PTPC anno 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=209",
+                      "name": "Relazione RPCT 2023"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=220",
+                      "name": "Prima Modifica Piao 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=221",
+                      "name": "Seconda modifica Piao 2024"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "053025",

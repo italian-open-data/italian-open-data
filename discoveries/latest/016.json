@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T02:37:51+00:00",
+  "updated_at": "2026-12-21T02:27:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -2877,10 +2877,10 @@
       "name": "Almenno San Salvatore",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsalmennosansal/portale/gente77/consultaanticorruzione.aspx?P=6300",
-      "discovered_at": "2026-12-20T02:58:57+00:00",
+      "discovered_at": "2026-12-21T03:50:45+00:00",
       "problem": "transparency root: HTTP 302",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -11827,10 +11827,10 @@
       "name": "Brembate di Sopra",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://brembatedisopra.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T03:03:53+00:00",
+      "discovered_at": "2026-12-21T03:50:49+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 1,
+      "failures": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -35684,10 +35684,10 @@
       "name": "Gazzaniga",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://gazzaniga.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T03:15:29+00:00",
+      "discovered_at": "2026-12-21T03:50:50+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 1,
+      "failures": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -66613,10 +66613,10 @@
       "name": "Scanzorosciate",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://scanzorosciate.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T03:29:33+00:00",
+      "discovered_at": "2026-12-21T03:50:51+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 1,
+      "failures": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -69738,10 +69738,10 @@
       "name": "Spinone Al  Lago",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://spinoneallago.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T03:30:33+00:00",
+      "discovered_at": "2026-12-21T03:50:52+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 1,
+      "failures": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -75646,10 +75646,10 @@
       "name": "Villongo",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://villongo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T03:41:50+00:00",
+      "discovered_at": "2026-12-21T03:50:53+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 1,
+      "failures": 2,
       "datasets": [
         {
           "dataset": "A01",

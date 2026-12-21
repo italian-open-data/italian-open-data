@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Costarainera"
+landing_page: https://www.comune.costarainera.im.it/Menu.aspx?IDDettaglio=105175
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/modello_2022_C_2664_1_ass.pdf
+        declared_format: PDF
+  - period: "2021-Q4"
+    distributions:
+      - url: https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/modello_2021_C_2664_1_ass.pdf
+        declared_format: PDF
+  - period: "2020-Q4"
+    distributions:
+      - url: https://www.comune.costarainera.im.it/portals/1295/SiscomArchivio/8/modello_2020_C_2664_1_ass.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

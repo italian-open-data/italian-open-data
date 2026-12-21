@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T00:30:09+00:00",
+  "generated_at": "2026-12-21T04:00:45+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T00:30:21+00:00",
+  "links_checked_at": "2026-12-21T04:00:55+00:00",
   "municipalities": [
     {
       "istat_code": "102001",
@@ -8254,23 +8254,23 @@
       "directory": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 40,
       "categories": {
         "A": 0,
-        "B": 0,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
+      "to_verify": 18,
+      "unreadable": 12,
       "access": {
-        "scope": "website",
-        "reason": "anti_bot",
-        "problem": "website: anti-bot challenge page instead of content (retry later)",
-        "surveyed_at": "2026-12-18T15:12:00+00:00"
+        "scope": "transparency",
+        "reason": "unreachable",
+        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
+        "surveyed_at": "2026-12-21T01:42:20+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -8294,7 +8294,7 @@
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -8316,7 +8316,7 @@
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -8338,7 +8338,7 @@
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -8360,7 +8360,7 @@
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -8382,7 +8382,7 @@
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -8404,7 +8404,7 @@
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -8426,7 +8426,7 @@
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -8448,7 +8448,7 @@
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -8470,7 +8470,7 @@
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -8490,7 +8490,7 @@
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -8510,7 +8510,7 @@
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -8532,7 +8532,7 @@
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
           ]
         },
         {
@@ -8543,17 +8543,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -8563,17 +8560,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -8583,9 +8577,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -8593,9 +8586,7 @@
           "available_anywhere": false,
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -8605,17 +8596,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -8625,17 +8613,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -8645,17 +8630,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -8665,17 +8647,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -8685,17 +8664,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -8705,17 +8681,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/102-vibo-valentia/102014-francavilla-angitola/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Serve the pages to automated clients too, without an anti-bot challenge."
-          ]
+          "actions": []
         },
         {
           "id": "C01",

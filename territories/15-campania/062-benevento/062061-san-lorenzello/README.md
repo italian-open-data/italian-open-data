@@ -8,7 +8,7 @@ ISTAT 062061 · Province of Benevento · Campania · small municipality
 |---|---|---|---|
 | 0 | 0 % | 40 % | 0 / 0 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 00:30 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 04:00 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -17,40 +17,40 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 00:30 UTC �
 ## What is missing and how to fix it
 
 **A01 · Budget forecast** — score 0, high priority
-- Let automated clients in: the server refuses them (HTTP 401 or 403).
+- Make the site reachable by automated clients: the server refuses or drops their connections.
 
 **A02 · Annual financial statement** — score 0, high priority
-- Let automated clients in: the server refuses them (HTTP 401 or 403).
+- Make the site reachable by automated clients: the server refuses or drops their connections.
 
 **A03 · Payments data** — score 0, high priority
-- Let automated clients in: the server refuses them (HTTP 401 or 403).
+- Make the site reachable by automated clients: the server refuses or drops their connections.
 
 **A05 · Grants, subsidies and economic benefits** — score 0, high priority
-- Let automated clients in: the server refuses them (HTTP 401 or 403).
+- Make the site reachable by automated clients: the server refuses or drops their connections.
 
 **A09 · Public works programme** — score 0, high priority
-- Let automated clients in: the server refuses them (HTTP 401 or 403).
+- Make the site reachable by automated clients: the server refuses or drops their connections.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
-- Let automated clients in: the server refuses them (HTTP 401 or 403).
+- Make the site reachable by automated clients: the server refuses or drops their connections.
 
 **A06 · Staff headcount and cost** — score 0, medium priority
-- Let automated clients in: the server refuses them (HTTP 401 or 403).
+- Make the site reachable by automated clients: the server refuses or drops their connections.
 
 **A08 · Real estate and asset management** — score 0, medium priority
-- Let automated clients in: the server refuses them (HTTP 401 or 403).
+- Make the site reachable by automated clients: the server refuses or drops their connections.
 
 **A10 · Town planning** — score 0, medium priority
-- Let automated clients in: the server refuses them (HTTP 401 or 403).
+- Make the site reachable by automated clients: the server refuses or drops their connections.
 
 **A11 · Environmental information** — score 0, medium priority
-- Let automated clients in: the server refuses them (HTTP 401 or 403).
+- Make the site reachable by automated clients: the server refuses or drops their connections.
 
 **A07 · Staff absence rates** — score 0, low priority
-- Let automated clients in: the server refuses them (HTTP 401 or 403).
+- Make the site reachable by automated clients: the server refuses or drops their connections.
 
 **A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
-- Let automated clients in: the server refuses them (HTTP 401 or 403).
+- Make the site reachable by automated clients: the server refuses or drops their connections.
 
 
 ## All datasets

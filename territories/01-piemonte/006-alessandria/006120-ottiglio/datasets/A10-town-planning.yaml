@@ -3,14 +3,20 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ottiglio"
+landing_page: https://www.comune.ottiglio.al.it/Menu?IDDettaglio=264915
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.ottiglio.al.it/portals/2064/SiscomArchivio/8/ORDINANZA%20ATTIVAZIONE%20COC%20PER%20EMERGENZA%20CORONAVIRUS.pdf
+        declared_format: PDF
+      - url: https://www.comune.ottiglio.al.it/portals/2064/SiscomArchivio/8/2023-000085-1.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

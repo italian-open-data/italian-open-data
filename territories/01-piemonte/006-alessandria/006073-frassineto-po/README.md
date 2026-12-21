@@ -6,9 +6,9 @@ ISTAT 006073 · Province of Alessandria · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 4.4 | 8.3 % | 40 % | 1 / 63 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 00:30 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 04:00 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,130 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 00:30 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 40, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2025 edition (due since 2026-03).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Publish "Environmental information" as CSV.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/CC-2023-00005.PDF> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/Parere_006.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/PAREREBILANCIODIPREVISIONEFINANZIARIO2023-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/APPROVAZIONEBILANCIODIPREVISIONEFINANZIARIO2024-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/BILANCIODIPREVISIONEFINANZIARIO2024-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/CC-2024-00032.PDF> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2025-00062_001.pdf> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/CC-2025-00020_001.PDF> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/RELAZIONEALRENDICONTODIGESIONE2023.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/_CC-2025-00003.PDF> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/_RelazioneRendiconto.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/_Allegatialrendiconto2024.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/CC-2026-00003-A1_allegati%20al%20rendiconto.pdf> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/CC-2026-00003-A3_relazione%20al%20rendiconto.pdf> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/2025_Pagamenti2025-ComunediFrassinetoPo.pdf> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/2025_ProspettoPagamentiDopoScadenza.pdf> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/_GC-2025-000221.pdf> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2026-00024.PDF> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2026-00024-A1.pdf> | blocked_by_robots | 2026-12-21 |
+| A03 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/FlussiCassaTrim2%201.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/INDICATORE%201%20TRIM%202026.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/INDICATORE%202%20TRIM%202026.pdf> | blocked_by_robots | 2026-12-21 |
+| A04 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/INDICATORE%203%20TRIM.%202026.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/PTFP2024-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2024-00023-A1_001.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2024-00023_001.PDF> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/_GC-2025-00007PTFP.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/_GC-2025-00039-A1_merged.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/PIAO_2026-2028.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/PIAO_2026-2028_allegati.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2026-00033.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/Tassi%20assenza_042026.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/Tassi%20assenza_052026.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/Tassi%20assenza_062026.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/Tassi%20assenza_072026_001.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/Tassi%20assenza_082026.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/Tassi%20assenza_092026.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/Tassi%20assenza_102026.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/Tassi%20assenza_112026.pdf> | blocked_by_robots | 2026-12-21 |
+| A08 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/Ricognizione%20patrimonio%20immobiliare_2013.pdf> | blocked_by_robots | 2026-12-21 |
+| A08 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/BeniImmobili-Fabbricati_CF-82001150067_Anno-2025.pdf> | blocked_by_robots | 2026-12-21 |
+| A08 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/BeniImmobili-Terreni_CF-82001150067_Anno-2025.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/2023-000501-1.PDF> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2024-00052.PDF> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/_CC-2024-00014.PDF> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2025-00019.PDF> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2025-00019-A1.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2025-00065.PDF> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2025-00065-A1.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/CC-2025-00018-A1_001.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/CC-2025-00019-A1.pdf> | blocked_by_robots | 2026-12-21 |
+| A10 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/Tav_4c1_5000TerritorioSud.pdf> | blocked_by_robots | 2026-12-21 |
+| A10 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/Tav_4c2_5000TerritorioNord.pdf> | blocked_by_robots | 2026-12-21 |
+| A10 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/Tav_6c_2000SviluppoConcentrico.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2024-00023-A1_003.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2024-00023_003.PDF> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2024-00023-A1_002.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/_GC-2025-00039-A1_001.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/_GC-2025-00039-A1_merged_002.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2026-00033.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/GC-2026-00033_001.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/PIAO_2026-2028_allegati.pdf> | blocked_by_robots | 2026-12-21 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 6 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 6 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2020 | 2025 | HTML | 1 / 1 | 40 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 8 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 8 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +161,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+18 datasets still have to be researched: B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

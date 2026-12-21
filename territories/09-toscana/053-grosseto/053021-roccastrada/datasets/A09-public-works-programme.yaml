@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Roccastrada"
+landing_page: https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=136
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=508
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=509
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=402
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=403
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=354
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=356
+        declared_format: null
+      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsroccastrada/portale/trasparenza/getfile.aspx?ref=400
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

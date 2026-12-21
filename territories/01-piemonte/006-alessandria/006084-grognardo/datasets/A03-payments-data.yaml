@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Grognardo"
+landing_page: https://www.comune.grognardo.al.it/Menu?IDDettaglio=214669
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.grognardo.al.it/portals/1789/SiscomArchivio/8/art.4-bis-20260701-20260930.csv
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.grognardo.al.it/portals/1789/SiscomArchivio/8/Pagamenti2026-Comune%20di%20Grognardo_001.CSV
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.grognardo.al.it/portals/1789/SiscomArchivio/8/Pagamenti2026-Comune%20di%20Grognardo.CSV
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

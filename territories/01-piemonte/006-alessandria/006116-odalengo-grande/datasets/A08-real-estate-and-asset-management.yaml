@@ -3,14 +3,20 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Odalengo Grande"
+landing_page: https://www.comune.odalengogrande.al.it/Menu?IDDettaglio=225810
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.odalengogrande.al.it/portals/1850/SiscomArchivio/8/MonitoraggioCensimento_CF-82007860065_Anno-2022.pdf
+        declared_format: PDF
+      - url: https://www.comune.odalengogrande.al.it/portals/1850/SiscomArchivio/8/Patrimonio%20Immobiliare%20Anno-2022.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

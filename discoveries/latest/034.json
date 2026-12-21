@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T18:37:40+00:00",
+  "updated_at": "2026-12-21T02:27:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1286,10 +1286,10 @@
       "name": "Collecchio",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://old.comune.collecchio.pr.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T19:14:41+00:00",
+      "discovered_at": "2026-12-21T03:52:18+00:00",
       "problem": "transparency root: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {

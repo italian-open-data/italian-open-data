@@ -3,14 +3,20 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sardigliano"
+landing_page: https://www.comune.sardigliano.al.it/Menu?IDDettaglio=243145
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.sardigliano.al.it/portals/1960/SiscomArchivio/8/GM%20042021%20Approvazione%20programma%20triennale%20OOPP%202022-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.sardigliano.al.it/portals/1960/SiscomArchivio/8/Allegato%20Piano%20Triennale%20OOPP%202022-2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. 4 more publications whose title gives no period, e.g. 'COMUNICAZIONE AMMNE TRASPTE CONTRIBUTO 100000000'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

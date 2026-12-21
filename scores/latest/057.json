@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T00:30:09+00:00",
+  "generated_at": "2026-12-21T04:00:45+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T00:30:21+00:00",
+  "links_checked_at": "2026-12-21T04:00:55+00:00",
   "municipalities": [
     {
       "istat_code": "057001",
@@ -3591,7 +3591,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-19T03:36:25+00:00"
+        "surveyed_at": "2026-12-21T02:25:36+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -10443,7 +10443,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-19T03:36:26+00:00"
+        "surveyed_at": "2026-12-21T02:25:37+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -14112,7 +14112,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:36:26+00:00"
+        "surveyed_at": "2026-12-21T02:25:37+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -16044,7 +16044,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:36:26+00:00"
+        "surveyed_at": "2026-12-21T02:25:40+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -16681,7 +16681,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-19T03:36:29+00:00"
+        "surveyed_at": "2026-12-21T02:25:43+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -20246,7 +20246,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:36:30+00:00"
+        "surveyed_at": "2026-12-21T02:25:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -21422,7 +21422,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:36:35+00:00"
+        "surveyed_at": "2026-12-21T02:25:45+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -22032,7 +22032,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:36:37+00:00"
+        "surveyed_at": "2026-12-21T02:25:47+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -29332,7 +29332,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:36:46+00:00"
+        "surveyed_at": "2026-12-21T02:26:00+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -29969,7 +29969,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
-        "surveyed_at": "2026-12-19T03:36:54+00:00"
+        "surveyed_at": "2026-12-21T02:26:04+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -30606,7 +30606,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:36:56+00:00"
+        "surveyed_at": "2026-12-21T02:26:05+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -31243,7 +31243,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: HTTP 307",
-        "surveyed_at": "2026-12-19T03:36:56+00:00"
+        "surveyed_at": "2026-12-21T02:26:10+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -35341,7 +35341,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:36:57+00:00"
+        "surveyed_at": "2026-12-21T02:26:11+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -37972,7 +37972,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:37:03+00:00"
+        "surveyed_at": "2026-12-21T02:26:17+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -38609,7 +38609,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:37:17+00:00"
+        "surveyed_at": "2026-12-21T02:26:30+00:00"
       },
       "links_total": 0,
       "links_working": 0,

@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Molare"
+landing_page: https://www.comune.molare.al.it/Menu?IDDettaglio=262097
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.molare.al.it/portals/2054/SiscomArchivio/8/GC-2023-00046.PDF
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.molare.al.it/portals/2054/SiscomArchivio/8/BILANCIO_001.pdf
+        declared_format: PDF
+  - period: "2016"
+    distributions:
+      - url: https://www.comune.molare.al.it/portals/2054/SiscomArchivio/8/BILANCIOPREVISIONE201-20181182_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.molare.al.it/portals/2054/SiscomArchivio/8/BILANCIOPREVISIONE2016-20181181modificato_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.molare.al.it/portals/2054/SiscomArchivio/8/ALLEGATIBILANCIOPREVISIONE2016-2018_001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T00:30:09+00:00",
+  "generated_at": "2026-12-21T04:00:45+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T00:30:21+00:00",
+  "links_checked_at": "2026-12-21T04:00:55+00:00",
   "municipalities": [
     {
       "istat_code": "067001",
@@ -4249,7 +4249,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:06:24+00:00"
+        "surveyed_at": "2026-12-21T01:56:09+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -14865,7 +14865,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from DNS)",
-        "surveyed_at": "2026-12-19T03:06:55+00:00"
+        "surveyed_at": "2026-12-21T01:56:39+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -16678,7 +16678,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:07:26+00:00"
+        "surveyed_at": "2026-12-21T01:57:10+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -17288,7 +17288,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:07:27+00:00"
+        "surveyed_at": "2026-12-21T01:57:11+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -21409,7 +21409,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: HTTP 301",
-        "surveyed_at": "2026-12-19T03:07:56+00:00"
+        "surveyed_at": "2026-12-21T01:57:40+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -24617,7 +24617,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:07:58+00:00"
+        "surveyed_at": "2026-12-21T01:57:42+00:00"
       },
       "links_total": 0,
       "links_working": 0,

@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Frassineto Po"
+landing_page: https://www.comune.frassinetopo.al.it/Menu?IDDettaglio=328802
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/CC-2026-00003-A1_allegati%20al%20rendiconto.pdf
+        declared_format: PDF
+      - url: https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/CC-2026-00003-A3_relazione%20al%20rendiconto.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/_CC-2025-00003.PDF
+        declared_format: PDF
+      - url: https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/_RelazioneRendiconto.pdf
+        declared_format: PDF
+      - url: https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/_Allegatialrendiconto2024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.frassinetopo.al.it/portals/2257/SiscomArchivio/8/RELAZIONEALRENDICONTODIGESIONE2023.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Delibera C.C. n. 02 del 20/04/2024 - APPROVAZIONE CONTO CONSUNTIVO + ALLEGATI'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

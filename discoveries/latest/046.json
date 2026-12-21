@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T22:23:27+00:00",
+  "updated_at": "2026-12-21T02:27:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -7822,11 +7822,1278 @@
       "name": "Gallicano",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
-      "discovered_at": "2026-12-20T20:26:24+00:00",
-      "problem": "transparency root: no answer within 25 s",
-      "reason": "unreachable",
-      "failures": 1,
-      "datasets": []
+      "discovered_at": "2026-12-21T03:52:26+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=113"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO DI PREVISIONE 2026/2028 - ENTRATE E SPESE IN FORMATO TABELLARE APERTO",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1844",
+                      "name": "Bilancio di previsione 2026-2028 - ENTRATE in formato tabellare aperto"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1845",
+                      "name": "Bilancio di previsione 2026-2028 - SPESE in formato tabellare aperto"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di previsione 2026/2028 - approvato con Deliberazione di C.C. n. 49 del 18/12/2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1532",
+                      "name": "Deliberazione C.C. n. 49 del 18.12.2025",
+                      "format": "2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1533",
+                      "name": "All. A - BILANCIO DI PREVISIONE 2026-2028"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1534",
+                      "name": "All. B - COMPOSIZIONE PER MISSIONI E PROGRAMMI DEL FONDO PLURIENNALE VINCOLATO"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1535",
+                      "name": "All. C - COMPOSIZIONE FCDE"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1536",
+                      "name": "All. D - PROSPETTO DIMOSTRATIVO RISPETTO VINCOLI INDEBITAMENTO"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1537",
+                      "name": "All. E - UTILIZZO DI CONTRIBUTI E TRASFERIMENTI ORGANISMI COMUNITARI E INTERNAZIONALI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1538",
+                      "name": "All. F - FUNZIONI DELEGATE DALLE REGIONI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1539",
+                      "name": "All. G - TABELLA DEI PARAMETRI DEFICITARIETA\u0027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1540",
+                      "name": "All. H - PUBBLICAZIONE RENDICONTO 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1541",
+                      "name": "All. I - ELENCO SITI INTERNET RENDICONTO 2024-GRUPPO AMMINISTRAZIONE PUBBLICA"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1542",
+                      "name": "All. L - DELIBERA APPROVAZIONE ADDIZIONALE COMUNALE IRPEF 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1543",
+                      "name": "All. M - DELIBERA APPROVAZIONE ALIQUOTE IMU 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1544",
+                      "name": "All. N - DELIBERA VERIFICA QUALITA\u0027 E QUANTITA\u0027 AREE EDIFICABILI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1545",
+                      "name": "All. O - DELIBERA APPROVAZIONE DUPS 2026-2028"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1546",
+                      "name": "All. P - DELIBERAZIONE APPROVAZIONE RENDICONTO 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1547",
+                      "name": "All. Q - NOTA INTEGRATIVA"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1548",
+                      "name": "All. R - PIANO DEGLI INDICATORI E DEI RISULTATI ATTESI DI BILANCIO"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1549",
+                      "name": "All. S - RELAZIONE ORGANO REVISIONE ECONOMICO FINANZIARIA"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Deliberazione di C.C. n. 56 del 19/12/2024 \u00B7 BILANCIO DI PREVISIONE 2025/2027",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=300",
+                      "name": "DELIBERA DEL CONSIGLIO COMUNALE N. 56 DEL 19/12/2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=280",
+                      "name": "Allegato A"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=281",
+                      "name": "Allegato B"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=282",
+                      "name": "Allegato C"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=283",
+                      "name": "Allegato D"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=284",
+                      "name": "Allegato E"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=285",
+                      "name": "Allegato F"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=286",
+                      "name": "Allegato G"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=288",
+                      "name": "Allegato H"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=289",
+                      "name": "Allegato I"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=301",
+                      "name": "Allegato L"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=302",
+                      "name": "Allegato M"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=303",
+                      "name": "Allegato N"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=304",
+                      "name": "Allegato O"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=305",
+                      "name": "Allegato P"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=306",
+                      "name": "Allegato Q"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=307",
+                      "name": "Allegato R"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=308",
+                      "name": "Allegato S"
+                    }
+                  ]
+                },
+                {
+                  "title": "BILANCIO DI PREVISIONE 2025/2027. ENTRATE E SPESE IN FORMATO TABELLARE APERTO",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1830",
+                      "name": "Bilancio di previsione 2025-2027 - ENTRATE in formato tabellare aperto"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1831",
+                      "name": "Bilancio di previsione 2025-2027 - SPESE in formato tabellare aperto"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2024/2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=145",
+                      "name": "Bilancio di previsione 2024/2026 - Entrata"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=146",
+                      "name": "Bilancio di previsione 2024/2026 - Spesa"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=147",
+                      "name": "Parere revisore bilancio di previsione 2024/2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1907",
+                      "name": "Fondo pluriennale vincolato esercizio 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1908",
+                      "name": "Fondo pluriennale vincolato esercizio 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1909",
+                      "name": "Fondo pluriennale vincolato esercizio 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1910",
+                      "name": "Fondo crediti dubbia esigibilit\u00E0 anno 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1911",
+                      "name": "Fondo crediti dubbia esigibilit\u00E0 anno 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1912",
+                      "name": "Fondo crediti dubbia esigibilit\u00E0 anno 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1913",
+                      "name": "Quadro rispetto vincoli indebitamento 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1914",
+                      "name": "Utilizzo contributi organismi comunitari"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1915",
+                      "name": "Spese per funzioni delegate Regione 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1916",
+                      "name": "Tabella parametri deficitariet\u00E0 strutturale"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1917",
+                      "name": "Delibera C.C. n. 11 del 17.04.2023- Approvazione Rendiconto 2022"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1918",
+                      "name": "Nota integrativa"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1919",
+                      "name": "Piano indicatori e risultati attesi"
+                    }
+                  ]
+                },
+                {
+                  "title": "BILANCIO DI PREVISIONE 2024/206 - ENTRATE E SPESE IN FORMATO TABELLARE APERTO \u00B7 BILANCIO DI PREVISIONE 2024/2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1852",
+                      "name": "Bilancio di previsione 2024-2026 - ENTRATE in formato tabellare aperto"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1853",
+                      "name": "Bilancio di previsione 2024-2026 - SPESE in formato tabellare aperto"
+                    }
+                  ]
+                },
+                {
+                  "title": "Adozione dello schema del documento unico di programmazione (dup) triennio 2024/2026, ai sensi dell\u2019art. 170 del d.lgs. 267/2000.",
+                  "published_on": "2023-07-27",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=973",
+                      "name": "dup-2024-2026-versione-definitiva"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=974",
+                      "name": "g000095"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=113"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Approvato con Deliberazione di Consiglio Comunale n. 9 del 23 aprile 2026 \u00B7 RENDICONTO DELLA GESTIONE ESERCIZIO 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1677",
+                      "name": "Deliberazione C.C. n. 9 del 23.04.2026",
+                      "format": "2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1678",
+                      "name": "Relazione Revisore dei Conti"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1679",
+                      "name": "Relazione sulla gestione - organo esecutivo"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1680",
+                      "name": "All. A-PROSPETTO DIMOSTRATIVO DEL RISULTATO DI AMMINISTRAZIONE-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1682",
+                      "name": "All. 10 - CONTO DEL BILANCIO-GESTIONE DELLE SPESE-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1683",
+                      "name": "All. 10 - CONTO DEL BILANCIO-RIEPILOGO GENERALE DELLE ENTRATE-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1684",
+                      "name": "All. 10 - CONTO DEL BILANCIO-RIEPILOGO GENERALE DELLE SPESE-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1686",
+                      "name": "All. 10 - QUADRO GENERALE RIASSUNTIVO-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1687",
+                      "name": "All. 10 - VERIFICA EQUILIBRI-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1688",
+                      "name": "All. B - COMPOSIZIONE FONDO PLURIENNALE VINCOLATO"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1689",
+                      "name": "All. C - COMPOSIZIONE FONDO CREDITI DI DUBBIA ESIGIBILITA"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1690",
+                      "name": "All. D-PROSPETTO DELLE ENTRATE PER TITOLI TIPOLOGIE E CATEGORIE-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1691",
+                      "name": "All. E- PROSPETTO DELLE SPESE PER MISSIONI PROGRAMMI E MACROAGGREGATI-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1692",
+                      "name": "All. E - PROSPETTO DELLE SPESE DI BILANCIO PER MISSIONI PROGRAMMI E MACROAGGREGATI-TITOLO1-PAGAMENTI RESIDUI-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1693",
+                      "name": "All. E- PROSPETTO DELLE SPESE DI BILANCIO PER MISSIONI PROGRAMMI E MACROAGGREGATI PAGAMENTI COMPETENZA-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1694",
+                      "name": "All. E - RIEPILOGO SPESE PER TITOLI E MACROAGGREGATI-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1695",
+                      "name": "All. F- ACCERTAMENTI PLURIENNALI-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1696",
+                      "name": "All. G-IMPEGNI PLURIENNALI-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1697",
+                      "name": "All. H- CONTO DEL BILANCIO-RIEPILOGO GENERALE DELLE SPESE PER MISSIONI-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1698",
+                      "name": "All. J-PROSPETTO DIMOSTRATIVO SPESE ORGANISMI COMUNITARI E INTERNAZIONALI 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1699",
+                      "name": "All. K - PROSPETTO DELLE SPESE SOSTENUTE PER FUNZIONI DELEGATE DALLE REGIONI 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1700",
+                      "name": "All. L- PROSPETTI SIOPE INCASSI-PAGAMENTI 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1701",
+                      "name": "All. M - ELENCO RESIDUI ATTIVI DISTINTI PER ESERCIZIO DI PROVENIENZA E CAPITOLO"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1702",
+                      "name": "All. N- PROSPETTO RENDICONTO 2025-CREDITI INESIGIBILI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1703",
+                      "name": "All. 1-SITI INTERNET PUBBLICAZIONE BILANCI E RENDICONTI"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1704",
+                      "name": "All. 2-PROSPETTO DEL CONTO ECONOMICO 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1705",
+                      "name": "All. 2-PROSPETTO DELLO STATO PATRIMONIALE 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1706",
+                      "name": "All. 3-PARAMETRI ENTI STRUTTURALMENTE DEFICITARI-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1707",
+                      "name": "All. 4-COMUNICAZIONE STOCK DEL DEBITO AL 31.12.2025",
+                      "format": "2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1708",
+                      "name": "All. 6-PROSPETTO DELLE PREVISIONI E DEI RISULTATI DI CASSA-ENTRATE-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1709",
+                      "name": "All. 6-PROSPETTO DELLE PREVISIONI E DEI RISULTATI DI CASSA-SPESE-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1710",
+                      "name": "All. 7-PROSPETTO DELLE SPESE DI BILANCIO PER MISSIONI PROGRAMMI E MACROAGGREGATI-TITOLO 2 e 3-IMPEGNI-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1711",
+                      "name": "All. 8-PROSPETTO DELLE SPESE DI BILANCIO PER MISSIONI PROGRAMMI E MACROAGGREGATI-TITOLO 2 e 3-PAGAMENTI-RESIDUI-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1712",
+                      "name": "All. 9-PROSPETTO DELLE SPESE DI BILANCIO PER MISSIONI PROGRAMMI E MACROAGGREGATI-TITOLO 2 e 3-PAGAMENTI COMPETENZA-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1714",
+                      "name": "All. 10-PROSPETTO DELLE SPESE DI BILANCIO PER MISSIONI PROGRAMMI E MACROAGGREGATI-TITOLO 4-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1715",
+                      "name": "All. 11- PROSPETTO DELLE SPESE DI BILANCIO PER MISSIONI PROGRAMMI E MACROAGGREGATI-TITOLO 7-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1716",
+                      "name": "All. 12-PROSPETTO DIMOSTRATIVO DEI SERVIZI A DOMANDA INDIVIDUALE 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1717",
+                      "name": "All. 13- NOTA INFORMATIVA SUI RAPPORTI DEBITI CREDITI SOCIETA PARTECIPATE 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1718",
+                      "name": "All. 14-PROSPETTO SPESA DI PERSONALE-RENDICONTO 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1719",
+                      "name": "All. 15-SCHEDA DI MONITORAGGIO PER LA RENDICONTAZIONE OBIETTIVI ASILI NIDO 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1720",
+                      "name": "All. 16-SCHEDA DI MONITORAGGIO PER LA RENDICONTAZIONE OBIETTIVI SOCIALE 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1721",
+                      "name": "All. 17- PROSPETTO SPESE DI RAPPRESENTANZA 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1722",
+                      "name": "All. ATTESTAZIONE TEMPI DI PAGAMENTO ANNO 2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1723",
+                      "name": "All. A1-ELENCO ANALITICO DELLE RISORSE ACCANTONATE NEL RISULTATO DI AMMINISTRAZIONE-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1724",
+                      "name": "All. A2- ELENCO ANALITICO DELLE RISORSE VINCOLATE NEL RISULTATO DI AMMINISTRAZIONE-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1725",
+                      "name": "All. A3-ELENCO ANALITICO DELLE RISORSE DESTINATE AGLI INVESTIMENTI NEL RISULTATO DI AMMINISTRAZIONE-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1726",
+                      "name": "All. 2A-PIANO DEGLI INDICATORI DI BILANCIO-INDICATORI SINTETICI-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1727",
+                      "name": "All. 2B-PIANO DEGLI INDICATORI DI BILANCIO-INDICATORI ANALITICI ENTRATA-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1728",
+                      "name": "All. 2C- PIANO DEGLI INDICATORI DI BILANCIO-INDICATORI ANALITICI SPESA-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1729",
+                      "name": "All. 2D-PIANO DEGLI INDICATORI DI BILANCIO-INDICATORI CAPACITA DI PAGARE-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1730",
+                      "name": "All. 2E-QUADRO SINOTTICO INDICATORI ANALITICI-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1731",
+                      "name": "All. 19-Deliberazione C.C. n. 23 del 31.07.2025",
+                      "format": "2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "RENDICONTO DELLA GESTIONE 2025 - ENTRATE E SPESE IN FORMATO TABELLARE APERTO \u00B7 RENDICONTO DELLA GESTIONE ESERCIZIO 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1842",
+                      "name": "Rendiconto 2025 - ENTRATE in formato tabellare aperto"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1843",
+                      "name": "Rendiconto 2025 - SPESE in formato tabellare aperto"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto della gestione esercizio 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=366",
+                      "name": "Conto del Bilancio - Rendiconto Entrate 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=367",
+                      "name": "Conto del Bilancio - Rendiconto Spese 2024"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=368",
+                      "name": "Relazione revisore rendiconto 2024"
+                    }
+                  ]
+                },
+                {
+                  "title": "RENDICONTO DELLA GESTIONE 2024 - ENTRATE E SPESE IN FORMATO TABELLARE APERTO \u00B7 RENDICONTO DELLA GESTIONE ESERCIZIO 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1854",
+                      "name": "Rendiconto 2024 - ENTRATE in formato tabellare aperto"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1855",
+                      "name": "Rendiconto 2024 - SPESE in formato tabellare aperto"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=130"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=133"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE DI TEMPESTIVITA\u0027 DEI PAGAMENTI - III TRIMESTRE ANNO 2026 \u00B7 INDICATORE DI TEMPESTIVITA\u0027 DEI PAGAMENTI ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1902",
+                      "name": "TEMPESTIVITA DEI PAGAMENTI III TRIMESTRE ANNO 2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE DI TEMPESTIVITA\u0027 DEI PAGAMENTI II TRIMESTRE ANNO 2026 \u00B7 INDICATORE DI TEMPESTIVITA\u0027 DEI PAGAMENTI ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1825",
+                      "name": "RILEVAZIONE TEMPESTIVITA DEI PAGAMENTI II TRIMESTRE 2026"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE DI TEMPESTIVITA\u0027 DEI PAGAMENTI I TRIMESTRE ANNO 2026 \u00B7 INDICATORE DI TEMPESTIVITA\u0027 DEI PAGAMENTI ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1671",
+                      "name": "TEMPESTIVITA DEI PAGAMENTI I TRIMESTRE ANNO 2026"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=110"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 5,
+          "withheld_formats": [
+            "?"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=40"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026/2028 SEZIONE 3 - SOTTOSEZIONI 3.1 E 3.3 \u00B7 P.I.A.O. SOTTOSEZIONE 3.3",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1619",
+                      "name": "PIAO 2026/2028 SOTTOSEZIONI 3.1 E 3.3",
+                      "format": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "AGGIORNAMENTO DEL PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2026/2028, AI SENSI DELL\u0027ART. 6 DEL D.L. N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021- MODIFICA SEZIONE 3 - SOTTOSEZIONE 3.3 - PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE. \u00B7 P.I.A.O. SOTTOSEZIONE 3.3",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1746",
+                      "name": "All. Sez. 3.3-Piano triennale dei fabbisogni di personale"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "P.IA.O. 2025-2027 SEZIONE 3. ORGANIZZAZIONE E CAPITALE UMANO \u00B7 P.I.A.O. SOTTOSEZIONE 3.3",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=338",
+                      "name": "SOTTOSEZIONE 3.3 - PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE"
+                    }
+                  ]
+                },
+                {
+                  "title": "AGGIORNAMENTO DEL PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2025-2027 AI SENSI DELL\u0027ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021. MODIFICA ALLEGATO SEZIONE 3 SOTTOSEZIONE 3.3 - PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE. \u00B7 P.I.A.O. SOTTOSEZIONE 3.3",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=605",
+                      "name": "Modifica All. Sez. 3 - Sottosezione 3.3 \u0022Piano triennale dei fabbisogni di personale\u0022"
+                    }
+                  ]
+                },
+                {
+                  "title": "AGGIORNAMENTO DEL PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE (P.I.A.O.) 2025/2027 - MODIFICA SEZIONE 3.3 \u0022FABBISOGNO TRIENNALE DI PERSONALE\u0022 \u00B7 P.I.A.O. SOTTOSEZIONE 3.3",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1445",
+                      "name": "Modifica Sez. 3.3 \u0022Piano triennale dei fabbisogni di personale\u0022"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 2,
+              "items": [
+                {
+                  "title": "CONSUNTIVAZIONE SPESE - CONTO ANNUALE 2024 \u00B7 CONTO ANNUALE DEL PERSONALE",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1157",
+                      "name": "Conto Annuale 2024"
+                    }
+                  ]
+                },
+                {
+                  "title": "COSTO DEL PERSONALE A TEMPO INDETERMINATO ANNO 2024",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1158",
+                      "name": "Conto Annuale - Tabella T12 - T13 e T14 - Costo del personale a tempo indeterminato"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2024-2026 SOTTOSEZIONE 3.3 \u00B7 P.I.A.O. SOTTOSEZIONE 3.3",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=32",
+                      "name": "PIAO 2024-2026 - SOTTOSEZIONE 3"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.IA.O. 2024-2026 SEZIONE 3. ORGANIZZAZIONE E CAPITALE UMANO Aggiornamento 23/05/2024 \u00B7 P.I.A.O. SOTTOSEZIONE 3.3",
+                  "documents": []
+                },
+                {
+                  "title": "P.I.A.O. 2024-2026 SEZIONE 3. ORGANIZZAZIONE E CAPITALE UMANO Aggiornamento 19/12/2024 \u00B7 P.I.A.O. SOTTOSEZIONE 3.3",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=45"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA ANNO 2026 \u00B7 Tassi di assenza trimestrali",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1905",
+                      "name": "III TRIMESTRE 2026"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1738",
+                      "name": "I TRIMESTRE"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1898",
+                      "name": "II TRIMESTRE"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA IV\u00B0 TRIMESTRE ANNO 2025 \u00B7 Tassi di assenza trimestrali",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1586",
+                      "name": "IV trimestre 2025"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA III\u00B0 TRIMESTRE ANNO 2025 \u00B7 Tassi di assenza trimestrali",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1463",
+                      "name": "Tasso di assenza III trimestre 2025"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=116"
+          ],
+          "editions": [],
+          "without_period": [
+            "Elenco beni immobili al 31/12/2023 \u00B7 Patrimonio immobiliare",
+            "Elenco beni immobili al 31.12.2020 \u00B7 Patrimonio immobiliare",
+            "ELENCO IMMOBILI AL 31.12.2024 \u00B7 Patrimonio immobiliare",
+            "ELENCO IMMOBILI AL 31.12.2025 \u00B7 Patrimonio immobiliare"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=139"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ADOZIONE DELLO SCHEMA DEL DOCUMENTO UNICO DI PROGRAMMAZIONE SEMPLIFICATO (DUPS) TRIENNIO 2026/2028, AI SENSI DELL\u0027ART. 170 DEL D.LGS. 267/2000. \u00B7 Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-08-18",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1631",
+                      "name": "Delibera G.C 116/2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1632",
+                      "name": "ALBOPRETORIO 000032164 003 Dups2026-2028-Luglio2025"
+                    }
+                  ]
+                },
+                {
+                  "title": "DOCUMENTO UNICO DI PROGRAMMAZIONE SEMPLIFICATO (DUPS) DEL TRIENNIO 2026/2028 - APPROVAZIONE. \u00B7 Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-12-23",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1633",
+                      "name": "Delibera C.C 48 del 18/12/2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1634",
+                      "name": "DUPS 2026-2028"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Approvazione triennale acquisti beni e servizi e triennale opere pubbliche 2025-2027 \u00B7 Programma triennale dei lavori pubblici",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=351",
+                      "name": "Nota di aggiornamento al dup estratto programma OO.PP",
+                      "format": "PP"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=352",
+                      "name": "Delibera di Consiglio comunale n. 55 del 19/12/2024"
+                    }
+                  ]
+                },
+                {
+                  "title": "Aggiornamento della programmazione triennale dei lavori pubblici 2025/2027, elenco annuale 2025. \u00B7 Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-10",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1480",
+                      "name": "D000506610 022000 OCN 506610"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1481",
+                      "name": "P000506620 003000 LP810001604652025002-1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Aggiornamento della programmazione triennale dei lavori pubblici 2025/2027, elenco annuale 2025. \u00B7 Atti di programmazione delle opere pubbliche",
+                  "published_on": "2025-11-18",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1485",
+                      "name": "DELIBERA CC 45-2025"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1486",
+                      "name": "TRIENNALE 2025-2027"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 3,
+              "items": [
+                {
+                  "title": "Prima variazione triennale opere pubbliche 2024-2026 ed elenco annuale \u00B7 Programma triennale dei lavori pubblici",
+                  "documents": []
+                },
+                {
+                  "title": "Aggiornamento della programmazione triennale dei lavori pubblici 2024/2026, elenco annuale 2024. \u00B7 Programma triennale dei lavori pubblici",
+                  "documents": []
+                },
+                {
+                  "title": "PROGRAMMA TRIENNALE OPERE PUBBLICHE 2024-26 ED ELENCO ANNUALE 2024 E PROGRAMMA TRIENNAL FORNITURE E SERVIZI 2024-2026. APPROVAZIONE. \u00B7 Atti di programmazione delle opere pubbliche",
+                  "published_on": "2024-01-16",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Rigenerazione del campo sportivo comunale di Gallicano \u201CS. Toti\u201D tramite opere di messa in sicurezza \u2013 AVVISO APPALTO AGGIUDICATO \u00B7 Avvisi appalti aggiudicati",
+            "Ricostruzione del ponte sul torrente Turrite in loc. Campilato \u2013 AVVISO APPALTO AGGIUDICATO \u00B7 Avvisi appalti aggiudicati",
+            "Indagine di mercato tramite MANIFESTAZIONE D\u2019INTERESSE per l\u2019affidamento dei lavori di: Ricostruzione del ponte sul torrente Turrite in loc. Campilato \u00B7 Avvisi appalti aggiudicati",
+            "Realizzazione opere di difesa idrogeologica a protezione del campo sportivo \u201CS. Toti\u201D \u2013 AVVISO APPALTO AGGIUDICATO \u00B7 Avvisi appalti aggiudicati",
+            "Restauro e riqualificazione della pavimentazione interna all\u2019anello fortificato di Perpoli \u2013 AVVISO APPALTO AGGIUDICATO \u00B7 Avvisi appalti aggiudicati",
+            "Regimazione acque di versante in loc. Ponte di Campia \u2013 AVVISO APPALTO AGGIUDICATO \u00B7 Avvisi appalti aggiudicati",
+            "Ripristino reticolo idraulico minore e viabilit\u00E0 interna nella frazione di Bolognana \u2013 AVVISO APPALTO AGGIUDICATO \u00B7 Avvisi appalti aggiudicati",
+            "Centro Commerciale Naturale di Gallicano \u2013 2\u00B0 lotto funzionale \u2013 Riqualificazione di via Cavour del capoluogo \u2013 AVVISO APPALTO AGGIUDICATO \u00B7 Avvisi appalti aggiudicati",
+            "Interventi di prevenzione dal dissesto idrogeologico lungo la strada comunale Verni-Trassilico \u2013 1\u00B0 lotto funzionale \u2013 AVVISO APPALTO AGGIUDICATO \u00B7 Avvisi appalti aggiudicati",
+            "Realizzazione nuovo parcheggio tra via della Rena e via Roma \u2013 AVVISO APPALTO AGGIUDICATO \u00B7 Avvisi appalti aggiudicati",
+            "Bonifica movimento franoso a salvaguardia della Viabilit\u00E0 comunale in loc. La Rocca del capoluogo. AVVISO APPALTO AGGIUDICATO. \u00B7 Avvisi appalti aggiudicati",
+            "CUP ART\u20ACA: 860197 \u2013 PIT A.P.U.A.N.E. \u2013 Centro Commerciale Naturale di Gallicano \u2013 Riqualificazione di Via Cavour del capoluogo e consolidamento strutturale del marciapiede per realizzazione area mercato contadino. AVVISO APPALTO AGGIUDICATO. \u00B7 Avvisi appalti aggiudicati",
+            "Realizzazione opere di difesa idrogeologica a protezione del campo sportivo \u201CS. Toti\u201D. CUP: I45B18000400001. Determinazione conclusiva positiva della conferenza di servizi decisoria ex art. 14, comma 2, della legge 7/8/1990 n. 241. \u00B7 Fascicolo documentale",
+            "Ripristino strada per Chieva di Sopra e Chieva di Sotto \u2013 somma urgenza attivata. \u00B7 Fascicolo documentale"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=141"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "RETTIFICA ERRORI MATERIALI PRESENTI NEL REGOLAMENTO URBANISTICO AGLI ARTICOLI 83 E 90 DELLA NORMATIVA TECNICA DI ATTUAZIONE (NTA). ATTIVAZIONE PROCEDIMENTO EX ART. 21 DELLA DELLA L.R. 65 DEL 10/11/2014. \u00B7 Pianificazione e governo del territorio",
+                  "published_on": "2021-05-06",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1088",
+                      "name": "a42-artt.83-90"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1089",
+                      "name": "c000015"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1090",
+                      "name": "relazione-30.03-2"
+                    }
+                  ]
+                },
+                {
+                  "title": "ADOZIONE VARIANTE DI ADEGUAMENTO DEL PIANO STRUTTURALE INTERCOMUNALE AL PIANO REGIONALE CAVE AI SENSI DELL\u0027ART.9 DELLA LR 35/2015 E DELL\u0027ART. 30 DELLA LR 65/2014 \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1653",
+                      "name": "avviso ADOZIONE"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE DEL PIANO DI PROTEZIONE CIVILE DEL COMUNE DI GALLICANO \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1805",
+                      "name": "delibera di consiglio"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=142"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DEROGA ACUSTICA \u00B7 DEROGHE ACUSTICHE 2025",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1595",
+                      "name": "deroga-acustica-festa-PD-2025"
+                    }
+                  ]
+                },
+                {
+                  "title": "INFORMAZIONE SUI LIVELLI DI OZONO. https://www.regione.toscana.it/-/situazione-ozono-o3 https://www.regione.toscana.it/inquinamento \u00B7 Servizio Ozono \u2013 informazione al pubblico",
+                  "documents": []
+                },
+                {
+                  "title": "RELAZIONE SULLO STATO DELL\u0027AMBIENTE https://www.regione.toscana.it/speciali/rsa",
+                  "documents": []
+                },
+                {
+                  "title": "ANNUARIO DEI DATI AMBIENTALI ANNO 2024 https://www.arpat.toscana.it/annuario/",
+                  "documents": []
+                },
+                {
+                  "title": "Non risultano disponibili informazioni ambientali detenute dall\u0027ente nell\u0027ambito delle proprie attivit\u00E0 istituzionali da pubblicare nella presente sezione. \u00B7 Misure incidenti sull\u0027ambiente e relative analisi di impatto",
+                  "documents": []
+                },
+                {
+                  "title": "Non risultano disponibili informazioni ambientali detenute dall\u0027ente nell\u0027ambito delle proprie attivit\u00E0 istituzionali da pubblicare nella presente sezione. \u00B7 Misure a protezione dell\u0027ambiente e relative analisi di impatto",
+                  "documents": []
+                },
+                {
+                  "title": "Non risultano disponibili informazioni ambientali detenute dall\u0027ente nell\u0027ambito delle proprie attivit\u00E0 istituzionali da pubblicare nella presente sezione. \u00B7 Relazioni sull\u0027attuazione della legislazione",
+                  "documents": []
+                },
+                {
+                  "title": "Non risultano disponibili informazioni ambientali detenute dall\u0027ente nell\u0027ambito delle proprie attivit\u00E0 istituzionali da pubblicare nella presente sezione. \u00B7 Stato della salute e della sicurezza umana",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=146",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=55"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE 2026/2028 DEL COMUNE DI GALLICANO SEZIONE 2 - VALORE PUBBLICO, PERFORMANCE E ANTICORRUZIONE - PIANO DEGLI OBIETTIVI E DELLA PERFORMANCE 2026/2028 \u00B7 Piano della Performance/Piano esecutivo di gestione",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1620",
+                      "name": "PIAO 2026-2028 - sez 2 POP GALLICANOa"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=1621",
+                      "name": "Piano Azioni Positive 2026-2028"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE 2025/2027 DEL COMUNE DI GALLICANO SEZIONE 2 - VALORE PUBBLICO, PERFORMANCE E ANTICORRUZIONE - PIANO DEGLI OBIETTIVI E DELLA PERFORMANCE 2025/2027 \u00B7 Piano della Performance/Piano esecutivo di gestione",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=337",
+                      "name": "PIANO DEGLI OBIETTIVI E DELLA PERFORMANCE 2025-2027"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=604",
+                      "name": "Modifica All. Sez. 2 - Sottosezione 2.2 \u0022Piano degli obiettivi e della performance\u0022"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE 2024-2026 DEL COMUNE DI GALLICANO SEZIONE 2 - VALORE PUBBLICO, PERFORMANCE E ANTICORRUZIONE - PIANO DEGLI OBIETTIVI E DELLA PERFORMANCE 2024/2026 \u00B7 Piano della Performance/Piano esecutivo di gestione",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsgallicano/portale/trasparenza/getfile.aspx?ref=66",
+                      "name": "PIANO DEGLI OBIETTIVI E DELLA PERFORMANCE 2024/2026"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "046017",

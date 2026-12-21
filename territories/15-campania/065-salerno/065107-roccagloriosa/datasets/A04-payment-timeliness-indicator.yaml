@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Roccagloriosa"
+landing_page: http://roccagloriosa.openacta.it/index.php?action=index&p=345
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023-Q4"
+    distributions:
+      - url: http://roccagloriosa.openacta.it/index.php?action=index&p=460&event=vediallegato&id=854&seq=fileupload&allegato=fileupload&bid=716
+        declared_format: PDF
+  - period: "2023-Q3"
+    distributions:
+      - url: http://roccagloriosa.openacta.it/index.php?action=index&p=460&event=vediallegato&id=853&seq=fileupload&allegato=fileupload&bid=716
+        declared_format: PDF
+  - period: "2023-Q2"
+    distributions:
+      - url: http://roccagloriosa.openacta.it/index.php?action=index&p=460&event=vediallegato&id=779&seq=fileupload&allegato=fileupload&bid=716
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform asmenet-av2); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

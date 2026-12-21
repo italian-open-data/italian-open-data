@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Murisengo"
+landing_page: https://www.comune.murisengo.al.it/Menu?IDDettaglio=277006
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.murisengo.al.it/portals/2151/SiscomArchivio/8/Piano%20alienazioni%20e%20valorizzazioni%20immobiliari%20anno%202024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.murisengo.al.it/portals/2151/SiscomArchivio/8/CC-2023-00036.PDF
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.murisengo.al.it/portals/2151/SiscomArchivio/8/2022-000053-1.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Elenco beni immobili disponibili'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

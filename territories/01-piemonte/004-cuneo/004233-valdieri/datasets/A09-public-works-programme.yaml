@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valdieri"
+landing_page: https://www.comune.valdieri.cn.it/Menu?IDDettaglio=126910
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/CC-2022-00049-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/CC-2022-00049-A2.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/DOC090921-001.pdf
+        declared_format: PDF
+      - url: https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/DOC240322.pdf
+        declared_format: PDF
+      - url: https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/PRCC-2022-00555-A1.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.valdieri.cn.it/portals/1402/SiscomArchivio/8/CC-2021-00017.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'AVVISO DI AVVENUTA AGGIUDICAZIONE - RIPRISTINO VIABILITA' COMUNALE DI ACCESSO AL PIAN DEL VALASCO'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

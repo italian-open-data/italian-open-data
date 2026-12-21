@@ -3,14 +3,20 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rivarone"
+landing_page: https://www.comune.rivarone.al.it/Menu?IDDettaglio=243751
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.rivarone.al.it/portals/1968/SiscomArchivio/8/Consuntivo%20-%20Gestione%20delle%20Entrate%202021.pdf
+        declared_format: PDF
+      - url: https://www.comune.rivarone.al.it/portals/1968/SiscomArchivio/8/Consuntivo%20-%20Gestione%20delle%20Spese%202021.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

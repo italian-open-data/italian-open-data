@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:58:22+00:00",
+  "updated_at": "2026-12-21T02:27:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -18289,10 +18289,10 @@
       "name": "Samugheo",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://samugheo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-19T01:55:21+00:00",
+      "discovered_at": "2026-12-21T03:47:36+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -26255,10 +26255,10 @@
       "name": "Uras",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizi.comune.uras.or.it/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
-      "discovered_at": "2026-12-19T03:40:50+00:00",
+      "discovered_at": "2026-12-21T02:53:38+00:00",
       "problem": "transparency root: The response ended prematurely. (ResponseEnded)",
       "reason": "unreachable",
-      "failures": 2,
+      "failures": 3,
       "datasets": []
     },
     {

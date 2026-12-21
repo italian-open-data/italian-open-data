@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Malvicino"
+landing_page: https://www.comune.malvicino.al.it/Menu?IDDettaglio=213243
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.malvicino.al.it/portals/1780/SiscomArchivio/8/Quadro%20generale%20riassuntivo%20rendiconto%202019.pdf
+        declared_format: PDF
+      - url: https://www.comune.malvicino.al.it/portals/1780/SiscomArchivio/8/Rendiconto%202019%20ENTRATE.pdf
+        declared_format: PDF
+      - url: https://www.comune.malvicino.al.it/portals/1780/SiscomArchivio/8/Rendiconto%202019%20SPESE.pdf
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.malvicino.al.it/portals/1780/SiscomArchivio/8/Allegato10_ContoEconomico.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

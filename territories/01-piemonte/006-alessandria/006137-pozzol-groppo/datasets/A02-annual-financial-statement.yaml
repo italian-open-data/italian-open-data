@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pozzol Groppo"
+landing_page: https://www.comune.pozzolgroppo.al.it/Menu?IDDettaglio=243306
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.pozzolgroppo.al.it/portals/1963/SiscomArchivio/8/Conto%20del%20Bilancio%202022.rar
+        declared_format: null
+      - url: https://www.comune.pozzolgroppo.al.it/portals/1963/SiscomArchivio/8/Relazione%20GC%20al%20rendiconto%202022.pdf
+        declared_format: PDF
+      - url: https://www.comune.pozzolgroppo.al.it/portals/1963/SiscomArchivio/8/Parere%20revisone%20rendiconto%202022.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.pozzolgroppo.al.it/portals/1963/SiscomArchivio/8/Conto%20del%20bilancio%202021.rar
+        declared_format: null
+      - url: https://www.comune.pozzolgroppo.al.it/portals/1963/SiscomArchivio/8/Relazione%20giunta%20conto%20del%20bilancio%202021.pdf
+        declared_format: PDF
+      - url: https://www.comune.pozzolgroppo.al.it/portals/1963/SiscomArchivio/8/Parare%20revisore%20conto%20del%20bilancio%202021.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.pozzolgroppo.al.it/portals/1963/SiscomArchivio/8/Conto%20del%20Bilancio%202020.rar
+        declared_format: null
+      - url: https://www.comune.pozzolgroppo.al.it/portals/1963/SiscomArchivio/8/relazione%20giunta%20rendiconto%202020.pdf
+        declared_format: PDF
+      - url: https://www.comune.pozzolgroppo.al.it/portals/1963/SiscomArchivio/8/Parere%20revisore%20conto%20del%20bilancio%202020.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 4 more publications whose title gives no period, e.g. 'Consuntivo spese'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

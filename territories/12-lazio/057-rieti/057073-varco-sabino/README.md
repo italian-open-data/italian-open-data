@@ -8,7 +8,7 @@ ISTAT 057073 · Province of Rieti · Lazio · small municipality
 |---|---|---|---|
 | 37.2 | 55.6 % | 30 % | 27 / 27 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 00:30 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 04:00 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.

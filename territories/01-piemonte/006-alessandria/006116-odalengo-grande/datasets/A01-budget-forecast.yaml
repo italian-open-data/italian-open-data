@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Odalengo Grande"
+landing_page: https://www.comune.odalengogrande.al.it/Menu?IDDettaglio=225808
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.odalengogrande.al.it/portals/1850/SiscomArchivio/8/Nota%20integrativa%202025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.odalengogrande.al.it/portals/1850/SiscomArchivio/8/DUP_2024_2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.odalengogrande.al.it/portals/1850/SiscomArchivio/8/Nota%20aggiornamento%20DUP2024-2026.PDF
+        declared_format: PDF
+      - url: https://www.comune.odalengogrande.al.it/portals/1850/SiscomArchivio/8/Bilancio%20di%20previsione%202024-26%20Entrate.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.odalengogrande.al.it/portals/1850/SiscomArchivio/8/DUP_2023_2025%20odalengo.pdf
+        declared_format: PDF
+      - url: https://www.comune.odalengogrande.al.it/portals/1850/SiscomArchivio/8/Nota%20Aggiornamento%20al%20%20DUP_2023_2025%20CC.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'QuadroGeneraleRiassuntivo Bilancio 20252027 · Bilancio di previsione'. Adapter note: only the 12 most recent of 16 subsections read. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

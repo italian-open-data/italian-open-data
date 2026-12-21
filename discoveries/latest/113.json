@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:58:22+00:00",
+  "updated_at": "2026-12-21T02:27:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8,10 +8,10 @@
       "name": "Arzachena",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizi.comune.arzachena.ss.it/portale/trasparenza/trasparenzaamministrativa.aspx",
-      "discovered_at": "2026-12-19T03:40:48+00:00",
+      "discovered_at": "2026-12-21T02:53:29+00:00",
       "problem": "transparency root: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 2,
+      "failures": 3,
       "datasets": []
     },
     {
@@ -19,10 +19,10 @@
       "name": "Berchidda",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://berchidda.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-19T01:42:46+00:00",
+      "discovered_at": "2026-12-21T03:34:47+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -172,10 +172,10 @@
       "name": "San Teodoro",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://www.comune.santeodoro.ss.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-19T01:43:31+00:00",
+      "discovered_at": "2026-12-21T03:35:34+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {

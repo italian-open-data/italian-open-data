@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Turi"
+landing_page: https://www.comune.turi.ba.it/amministrazione-trasparente/personale/dotazione-organica/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.turi.ba.it/wp-content/uploads/2025/08/DGC-N.95-DEL-06.08.2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.turi.ba.it/wp-content/uploads/2025/08/Allegato-C1.pdf
+        declared_format: PDF
+      - url: https://www.comune.turi.ba.it/wp-content/uploads/2025/08/Allegato-C.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.turi.ba.it/wp-content/uploads/2026/01/1_Costo_compl_pers_2024.ods
+        declared_format: ODS
+      - url: https://www.comune.turi.ba.it/wp-content/uploads/2025/12/modello_2024_C_7687_1_RALN.pdf
+        declared_format: PDF
+      - url: https://www.comune.turi.ba.it/wp-content/uploads/2024/08/PIiao-SEZ.3_mod_13_37_22_08_2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 2 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

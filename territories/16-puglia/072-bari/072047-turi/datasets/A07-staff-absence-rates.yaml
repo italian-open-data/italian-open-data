@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Turi"
+landing_page: https://www.comune.turi.ba.it/amministrazione-trasparente/personale/tassi-di-assenza/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q4"
+    distributions:
+      - url: https://www.comune.turi.ba.it/wp-content/uploads/2026/12/PDFE059247.pdf
+        declared_format: PDF
+      - url: https://www.comune.turi.ba.it/wp-content/uploads/2026/11/report-tassi-di-assenza-ottobre-26.pdf
+        declared_format: PDF
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.turi.ba.it/wp-content/uploads/2026/10/Settembre-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.turi.ba.it/wp-content/uploads/2026/10/Agosto-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.turi.ba.it/wp-content/uploads/2026/09/PDFC199758.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.turi.ba.it/wp-content/uploads/2026/07/Giugno-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.turi.ba.it/wp-content/uploads/2026/06/Maggio-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.turi.ba.it/wp-content/uploads/2026/05/APRILE-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

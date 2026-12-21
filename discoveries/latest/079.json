@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:58:22+00:00",
+  "updated_at": "2026-12-21T02:27:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1924,6 +1924,684 @@
                     {
                       "url": "https://trasparenzabelcastro.asmenet.it/index.php?action=index\u0026p=468\u0026event=vediallegato\u0026id=148\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=835",
                       "name": "Delibera_C.G.n._73_-2023.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
+      "istat_code": "079017",
+      "name": "Caraffa di Catanzaro",
+      "platform": "asmenet-av2",
+      "transparency_url": "https://trasparenzacaraffadicatanzaro.asmenet.it/",
+      "discovered_at": "2026-12-21T02:31:08+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=337"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=337"
+          ],
+          "editions": [
+            {
+              "period": "2015",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2015",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=337\u0026event=vediallegato\u0026id=181\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=619",
+                      "name": "2015_Class._Spese.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=337\u0026event=vediallegato\u0026id=181\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=619",
+                      "name": "C.I.Sindaco.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=337\u0026event=vediallegato\u0026id=181\u0026seq=fileupload_2\u0026allegato=fileupload\u0026bid=619",
+                      "name": "Quadro_Entrate.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=337\u0026event=vediallegato\u0026id=181\u0026seq=fileupload_3\u0026allegato=fileupload\u0026bid=619",
+                      "name": "Quadro_Riass._Gest._Comp..pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=337\u0026event=vediallegato\u0026id=181\u0026seq=fileupload_4\u0026allegato=fileupload\u0026bid=619",
+                      "name": "Quadro_Risult._Diff..pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=337\u0026event=vediallegato\u0026id=181\u0026seq=fileupload_5\u0026allegato=fileupload\u0026bid=619",
+                      "name": "Quadro_Spese.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2013",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2013 - Rendicontazione",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=337\u0026event=vediallegato\u0026id=113\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=619",
+                      "name": "Rend._2013.zip",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "2013 - Relazione Consuntivo",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=337\u0026event=vediallegato\u0026id=112\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=619",
+                      "name": "Relazione_consuntivo_2013_1_.doc",
+                      "format": "DOC"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=411"
+          ],
+          "editions": [
+            {
+              "period": "2022-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ATTESTAZIONE INDICATORE DI TEMPESTIVITA\u0027 DEI PGAMENTI I TRIMESTRE",
+                  "published_on": "2022-05-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=411\u0026event=vediallegato\u0026id=319\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=788",
+                      "name": "Doc01710520220530124719.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=411\u0026event=vediallegato\u0026id=319\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=788",
+                      "name": "Indicazione_tempestivitA__pagamenti.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2016",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "dati sui propri pagamenti in relazione alla tipologia di spesa sostenuta, all\u0027ambito temporale di riferimento e ai beneficiari",
+                  "published_on": "2022-10-28",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=411\u0026event=vediallegato\u0026id=353\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=788",
+                      "name": "Pagamenti_D.lgs_97_2016_.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=345"
+          ],
+          "editions": [
+            {
+              "period": "2022-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ATTESTAZIONE INDICATORE TEMPESTIVITA\u0027 DEI PAGAMENTI I TRIMESTRE 2022 \u00B7 Indicatore trimestrale di tempestivit\u00E0 dei pagamenti",
+                  "published_on": "2022-05-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=427\u0026event=vediallegato\u0026id=320\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=780",
+                      "name": "Indicazione_tempestivitA__pagamenti.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=427\u0026event=vediallegato\u0026id=320\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=780",
+                      "name": "Doc01710520220530124719.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "attestazione pagamenti IV TRIMESTRE 2021 \u00B7 Indicatore trimestrale di tempestivit\u00E0 dei pagamenti",
+                  "published_on": "2022-05-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=427\u0026event=vediallegato\u0026id=335\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=780",
+                      "name": "Attestazione_pagamenti_IV_TRIMESTRE_2021.docx",
+                      "format": "DOCX"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=427\u0026event=vediallegato\u0026id=335\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=780",
+                      "name": "Indice_tempestivita_pagamenti_4_trimestre_2021.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "attestazione pagamenti III TRIMESTRE 2021 \u00B7 Indicatore trimestrale di tempestivit\u00E0 dei pagamenti",
+                  "published_on": "2022-05-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=427\u0026event=vediallegato\u0026id=332\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=780",
+                      "name": "Indice_tempestivita_pagamenti_3_trimestre_2021.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=427\u0026event=vediallegato\u0026id=332\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=780",
+                      "name": "Attestazione_pagamenti_III_TRIMESTRE_2021.docx",
+                      "format": "DOCX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=334"
+          ],
+          "editions": [
+            {
+              "period": "2016",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2015",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2000",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 26,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=312"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE 2023_2025",
+                  "published_on": "2023-07-27",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=432\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=588",
+                      "name": "PIAO__2023.2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=432\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=588",
+                      "name": "Delibera_di_GC_n_67_del_12_07_2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=432\u0026seq=fileupload_2\u0026allegato=fileupload\u0026bid=588",
+                      "name": "PIAO__2023.2025_rettificato.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=432\u0026seq=fileupload_3\u0026allegato=fileupload\u0026bid=588",
+                      "name": "G.C._77_del_30_08_2023_rettifica_delibera_67_2023_Approvazione_Piano_integrato_di_attivitA__e_organizzazione_P.I.A.O.)_2023_2025_per_errore_materiale._Integrazione..pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Attribuzione al personale in servizio del nuovo profilo professionale in applicazione del CCNL Funzioni Locali del 16 novembre 2022 con decorrenza 1\u00B0 aprile 2023 \u2013 art. 13, c. 3.",
+                  "published_on": "2023-04-05",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=403\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=588",
+                      "name": "Det_46_del_30_03_2023_Attribuzione_al_personale_in_servizio_del_nuovo_profilo_professionale.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=403\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=588",
+                      "name": "Allegato_A_Ordinamento_dei_profili___(1).pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=403\u0026seq=fileupload_2\u0026allegato=fileupload\u0026bid=588",
+                      "name": "ALLEGATO_B_(1).pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.I.A.O. 2022_2024 (Allegato alla delibera di G.C. n. 99 del 29_12_2022)",
+                  "published_on": "2023-01-12",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=372\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=588",
+                      "name": "Piano_integrato_attivitA__e_organizzazione_2022_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=372\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=588",
+                      "name": "Del_99_del_29_12_2022_PIAO.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2017",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "dotazione organica del personale dell\u0027Ente anno 2017",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=153\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=588",
+                      "name": "DELIBERA__dotazione_organica_ANNO_2017_n._3.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "mappe delle attivit\u00E0 personale dell\u0027 ENTE",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=152\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=588",
+                      "name": "FRONTESPIZIO_DELIBERA_GIUNTA_ANNO_2017_N._2_mappe_attivitA_.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "programmazione triennale del personale",
+            "Regolamento generale funzionamento uffici e servizi",
+            "PROSPETTO DOTAZIONE ORGANICA AL 28.07.2014"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=314"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=339"
+          ],
+          "editions": [
+            {
+              "period": "2014",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto del Patrimonio - ESERCIZIO 2014",
+                  "published_on": "2016-02-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=339\u0026event=vediallegato\u0026id=142\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=621",
+                      "name": "Conto_del_Patrimonio.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=295"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "P.S.C. PIANO STRUTTURALE COMUNALE",
+                  "published_on": "2024-01-11",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=459\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=812",
+                      "name": "GC_n._88_del_10_10_2023_PSC_DELIBERA_GIUNTA_ISTRUZIONI_(1).pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ATTESTAZIONE NEGATIVA ATTI DI PIANIFICAZIONE E DI GOVERNO DEL TERRITORIO. Con riferimento all\u2019anno 2021",
+                  "published_on": "2022-10-27",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=343\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=812",
+                      "name": "Attestazione__pianificazione.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "delibera Consiglio Comunale n. 23 del 27.04.2022. Atto di impulso per iter conclusivo redazione ed approvazione PSC",
+                  "published_on": "2022-05-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=318\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=812",
+                      "name": "Delibera_CC_23_27.04.2022_-_Atto_di_impulso_per_iter_conclusvo_redazione_ed_approvazione_PSC.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Permesso in deroga . AZ SPA delibera Consiglio Comunale n. 43 del 29/10/2021",
+                  "published_on": "2022-05-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=317\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=812",
+                      "name": "Delibera_CC_43_29.10.2021_riconoscimento_pubblica_utilita_AZ_spa.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Permesso in deroga . Polifunzionale Germaneto delibera Consiglio Comunale n. 14 del 12/04/2019",
+                  "published_on": "2022-05-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=316\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=812",
+                      "name": "Delibera_C.C_14_12.04.2019_polifunzionale_Germaneto.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Permesso in deroga . Argamedicali delibera Consiglio Comunale n. 36 del 30/08/2018",
+                  "published_on": "2022-05-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=315\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=812",
+                      "name": "Delibera_C.C._n_36_30_08_2018_arga_medicali_autorizzazione_in_deroga_Argam.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Permesso in deroga . Polifunzionale Germaneto delibera Consiglio Comunale n. 35 del 30/08/2018",
+                  "published_on": "2022-05-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=314\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=812",
+                      "name": "Delibera_C.C35_30.08.2018_polifunzionale_Germaneto.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Permesso in deroga . Polifunzionale Germaneto delibera Consiglio Comunale n. 41 del 16/10/2018",
+                  "published_on": "2022-05-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=313\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=812",
+                      "name": "Delibera_Consiglio_41_16_10_2018_attestazione_interesse_pubbl_Polifunzionale_Germaneto.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=296"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=361"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano della Prevenzione della Corruzione e Trasparenza_PTPCT_2023.2025_sottosezione 2.3. rischi corruttivi e trasparenza del PIAO 2023.2025 approvato con delibera di G.C. n. 67 del 12.07.2023. Conferma con integrazioni per l\u2019anno 2024.",
+                  "published_on": "2024-02-01",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=361\u0026event=vediallegato\u0026id=465\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=766",
+                      "name": "GC_n.__12.2024___PTPCT_2023.2025_CONFERMA_CON_INTEGRAZIONI_PER_IL_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=361\u0026event=vediallegato\u0026id=465\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=766",
+                      "name": "PTPCT_2023.2025_Comune_di_Caraffa_di_Catanzaro.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=361\u0026event=vediallegato\u0026id=465\u0026seq=fileupload_2\u0026allegato=fileupload\u0026bid=766",
+                      "name": "Integrazioni.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE 2023_2025",
+                  "published_on": "2023-07-27",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=361\u0026event=vediallegato\u0026id=434\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=766",
+                      "name": "PIAO__2023.2025.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=361\u0026event=vediallegato\u0026id=434\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=766",
+                      "name": "Delibera_di_GC_n_67_del_12_07_2023.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=361\u0026event=vediallegato\u0026id=434\u0026seq=fileupload_2\u0026allegato=fileupload\u0026bid=766",
+                      "name": "PIAO__2023.2025_rettificato.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=361\u0026event=vediallegato\u0026id=434\u0026seq=fileupload_3\u0026allegato=fileupload\u0026bid=766",
+                      "name": "G.C._77_del_30_08_2023_rettifica_delibera_67_2023_Approvazione_Piano_integrato_di_attivitA__e_organizzazione_P.I.A.O.)_2023_2025_per_errore_materiale._Integrazione..pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "P.I.A.O. 2022_2024 (Allegato alla delibera di G.C. n. 99 del 29_12_2022)",
+                  "published_on": "2023-01-12",
+                  "documents": [
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=361\u0026event=vediallegato\u0026id=374\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=766",
+                      "name": "Piano_integrato_attivitA__e_organizzazione_2022_2024.pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://trasparenzacaraffadicatanzaro.asmenet.it/index.php?action=index\u0026p=361\u0026event=vediallegato\u0026id=374\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=766",
+                      "name": "Del_99_del_29_12_2022_PIAO.pdf",
                       "format": "PDF"
                     }
                   ]
@@ -11786,10 +12464,10 @@
       "name": "Isca sullo Ionio",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsiscasulloionio/listaservizi.aspx?U=1\u0026S=500",
-      "discovered_at": "2026-12-19T03:40:38+00:00",
+      "discovered_at": "2026-12-21T02:54:20+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 5,
+      "failures": 6,
       "datasets": [
         {
           "dataset": "A01",

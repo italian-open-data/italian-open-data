@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:58:22+00:00",
+  "updated_at": "2026-12-21T02:27:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -21534,10 +21534,10 @@
       "name": "San Cassiano",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssancassiano/portale/delibere/deliberericerca.aspx?P=700",
-      "discovered_at": "2026-12-19T02:11:28+00:00",
+      "discovered_at": "2026-12-21T02:54:02+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "datasets": [
         {
           "dataset": "A01",

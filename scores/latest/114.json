@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T00:30:09+00:00",
+  "generated_at": "2026-12-21T04:00:45+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T00:30:21+00:00",
+  "links_checked_at": "2026-12-21T04:00:55+00:00",
   "municipalities": [
     {
       "istat_code": "114001",
@@ -6489,7 +6489,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:21:25+00:00"
+        "surveyed_at": "2026-12-21T02:11:03+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -9929,7 +9929,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:21:27+00:00"
+        "surveyed_at": "2026-12-21T02:11:04+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -10539,7 +10539,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-19T03:21:36+00:00"
+        "surveyed_at": "2026-12-21T02:11:12+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -11176,7 +11176,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:21:38+00:00"
+        "surveyed_at": "2026-12-21T02:11:13+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -13528,7 +13528,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:21:41+00:00"
+        "surveyed_at": "2026-12-21T02:11:19+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -17821,7 +17821,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:21:54+00:00"
+        "surveyed_at": "2026-12-21T02:11:31+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -18431,7 +18431,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:21:59+00:00"
+        "surveyed_at": "2026-12-21T02:11:36+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -19607,7 +19607,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:22:24+00:00"
+        "surveyed_at": "2026-12-21T02:12:01+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -20217,7 +20217,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:22:55+00:00"
+        "surveyed_at": "2026-12-21T02:12:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -22525,7 +22525,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:23:12+00:00"
+        "surveyed_at": "2026-12-21T02:12:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -24267,7 +24267,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-19T03:23:25+00:00"
+        "surveyed_at": "2026-12-21T02:13:02+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -25470,7 +25470,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:23:28+00:00"
+        "surveyed_at": "2026-12-21T02:13:05+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -27212,7 +27212,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:23:56+00:00"
+        "surveyed_at": "2026-12-21T02:13:33+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -27822,7 +27822,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:23:56+00:00"
+        "surveyed_at": "2026-12-21T02:13:33+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -28998,7 +28998,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-19T03:24:13+00:00"
+        "surveyed_at": "2026-12-21T02:13:50+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -30470,7 +30470,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors)",
-        "surveyed_at": "2026-12-19T03:24:26+00:00"
+        "surveyed_at": "2026-12-21T02:14:03+00:00"
       },
       "links_total": 0,
       "links_working": 0,

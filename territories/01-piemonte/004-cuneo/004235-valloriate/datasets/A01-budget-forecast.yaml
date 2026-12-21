@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valloriate"
+landing_page: https://www.comune.valloriate.cn.it/Menu?IDDettaglio=137108
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/bilancio%20previsione_entrate_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/Bilancio%20Previsione_quadro%20generale.pdf
+        declared_format: PDF
+      - url: https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/Bilancio%20previsione_spese_001.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/Bilancio%20Previsione_Entrate.PDF
+        declared_format: PDF
+      - url: https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/Bilancio%20Previsione_riepilogo.PDF
+        declared_format: PDF
+      - url: https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/Bilancio%20Previsione_Spese.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/StampaBilancioPrevisione118%20-%20Entrate22112023-105750.PDF
+        declared_format: PDF
+      - url: https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/StampaBilancioPrevisione118%20-%20Spese22112023-105815.PDF
+        declared_format: PDF
+      - url: https://www.comune.valloriate.cn.it/portals/1469/SiscomArchivio/8/StampaBilancioPrevisione118%20-%20RiepGenSpeseTitoli08122023-170529.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."
